@@ -1,17 +1,18 @@
 # Kontent qoidalari — GLOBAL (majburiy)
 
-> **Versiya:** 2.0.0 · **Oxirgi o'zgarish:** 2026-11-21 · **Holat:** OCHIQ
+> **Versiya:** 2.1.0 · **Oxirgi o'zgarish:** 2026-11-21 · **Holat:** OCHIQ
 >
 > Bu fayl — kontent quvurining **yagona qoida manbai** (single source of truth).
-> Kod, `PROFILE.json` fayllari va testlar shu fayldan kelib chiqadi. Qoida
-> **doimo o'zgarish uchun ochiq**: har bir yangi fan, PDF yoki sertifikat
-> amaliyotidan keyin 7-bo'limdagi tartib bilan yangilanadi.
+> Kod, `content/schema/*.json` registrlari, `PROFILE.json` fayllari va testlar shu
+> fayldan kelib chiqadi. Qoida **doimo o'zgarish uchun ochiq**: har bir yangi fan,
+> fan turi, PDF yoki sertifikat amaliyotidan keyin 7-bo'limdagi tartib bilan yangilanadi.
 >
-> **Tekshiruv (majburiy):**
+> **Tekshiruv:**
 >
 > ```bash
 > python content/tools/validate_structure.py           # 0 xato bo'lishi shart
 > python content/tools/validate_structure.py --strict  # faqat status: active uchun
+> python content/tools/validate_structure.py --coverage # katalog qamrovi
 > python manage.py test catalog                        # qoida testlari
 > ```
 
@@ -27,12 +28,16 @@
 | **Yo'nalish** | Bilet/karta kodi (`EVENT`, `PERSON`, `SUBSTANCE`, …). Har fan o'z yo'nalishlarini profilda e'lon qiladi. |
 | **Sertifikat** | `ExamProgram`: milliy sertifikat, attestatsiya, SAT, IELTS, TOEFL, CEFR. |
 | **Profil** | `content/<fan>/PROFILE.json` yoki `content/certificates/<kod>.json` — fan/yo'nalish/sertifikatning **o'ziga xos** shartnomasi. |
-| **Seed** | Tayyor 4 variantli savol: `question`, `options[4]`, `answer`, `answer_index`, `explanation`, `evidence`, `page`. |
+| **Arxetip** | Fan **turi**: `fact_extraction`, `problem_solving`, `skill_language`, `data_interpretation`. Fan qanday manbadan, qanday savol yasashini belgilaydi. |
+| **Generator** | Savol ishlab chiqaruvchi strategiya (`seed_templates`, `book_bank`, `numeric_variants`, `passage_comprehension`, `skill_task`, `map_table`). |
+| **Registr** | `content/schema/*.json` — arxetiplar, generatorlar va sertifikat turlari ro'yxati. Yangi tur = registrga yozuv, kod o'zgarmaydi. |
+| **Siyosat (`evidence_policy`)** | Savol nimaga tayanishi: `textbook` (darslik + sahifa), `spec` (rasmiy spetsifikatsiya/sillabus), `original` (o'zimiz yozgan, spetsifikatsiyaga mos savol). |
+| **Seed** | Tayyor 4 variantli savol: `question`, `options[4]`, `answer`, `answer_index`, `explanation` + siyosat maydonlari. |
 | **Sifat qarzi (gate)** | Validator ogohlantirishi; `status: active` bo'lganda **xatoga** aylanadi. |
 
 ---
 
-## 1. Universal invariants — U1–U8
+## 1. Universal invariants — U1–U9
 
 Har fan, har yo'nalish va har sertifikat uchun **istisnosiz** amal qiladi.
 
@@ -46,6 +51,11 @@ Har fan, har yo'nalish va har sertifikat uchun **istisnosiz** amal qiladi.
 | **U6** | Repoda PDF saqlanmaydi — faqat matn va strukturali ma'lumot. | `.gitignore` + validator |
 | **U7** | Manba — o'z darsligimiz yoki **original** savol. Birovning imtihon savollari ko'chirilmaydi (mualliflik huquqi). | ko'rib chiqish |
 | **U8** | Profilsiz fan/yo'nalish/sertifikat yo'q: papka, kod, test va app bir xil `code` ga tayanadi. | `validate_structure.py` |
+| **U9** | Fan va sertifikat **turi** registrda (`content/schema/`) e'lon qilinadi. Yangi fan turi yoki imtihon qo'shilsa **kod o'zgarmaydi** — registr yozuvi + profil yetarli. | `validate_structure.py`, `test_content_structure.py` |
+
+**Muhim:** U1 "darslik sahifasi" degani **siyosatga bog'liq**. Har fan o'z
+`evidence_policy` ni tanlaydi (3.7): tarix/kimyo — `textbook`, til fanlari —
+`spec`, SAT/IELTS — `original`. Busiz "hamma fan kimyo kabi" bo'lib qolardi.
 
 ---
 
