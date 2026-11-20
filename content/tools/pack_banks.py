@@ -1,8 +1,8 @@
 """Pack the generated question banks into small, git-friendly archives.
 
 Each `<book>/generated/questions.ndjson` (~90 MB) is compressed with xz
-(~3 MB) into testcity/content/banks/<book>.ndjson.xz and described in
-testcity/content/banks/manifest.json. The archives are what is committed to
+(~3 MB) into testcity/content/tarix/banks/<book>.ndjson.xz and described in
+testcity/content/tarix/banks/manifest.json. The archives are what is committed to
 git; `manage.py restore_content` rebuilds the database from them.
 
 Usage (from testcity/):
@@ -18,8 +18,9 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BOOKS = ROOT / "books"
-BANKS = ROOT / "banks"
+TARIX = ROOT / "tarix"
+BOOKS = TARIX / "books"
+BANKS = TARIX / "banks"
 
 SUBJECTS = {
     "Jahon_tarixi": "Jahon tarixi",

@@ -1,0 +1,294 @@
+{
+ "subject": "fizika",
+ "books": {
+  "10-sinf_Fizika": {
+   "book": "10-sinf_Fizika",
+   "subject": "fizika",
+   "grade": 10,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 45,
+   "pages": 167,
+   "entities": 316,
+   "entities_by_kind": {
+    "application": 3,
+    "constant": 5,
+    "device": 2,
+    "formula": 49,
+    "law": 45,
+    "phenomenon": 9,
+    "quantity": 29,
+    "scientist": 13,
+    "term": 114,
+    "topic": 44,
+    "unit": 3
+   },
+   "relations": 402,
+   "relations_by_type": {
+    "device_measures": 3,
+    "formula_quantity": 129,
+    "in_topic": 251,
+    "law_scientist": 15,
+    "quantity_unit": 3,
+    "term_phenomenon": 1
+   },
+   "seeds": 136,
+   "seeds_by_template": {
+    "book_mcq": 27,
+    "constant_value": 3,
+    "law_scientist": 13,
+    "quantity_unit": 23,
+    "term_definition": 70
+   },
+   "quiz_items": 114,
+   "topics_covered": 44
+  },
+  "11-sinf_Fizika": {
+   "book": "11-sinf_Fizika",
+   "subject": "fizika",
+   "grade": 11,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 45,
+   "pages": 183,
+   "entities": 378,
+   "entities_by_kind": {
+    "application": 14,
+    "concept": 2,
+    "constant": 14,
+    "device": 5,
+    "formula": 91,
+    "law": 28,
+    "phenomenon": 19,
+    "quantity": 31,
+    "scientist": 15,
+    "term": 107,
+    "topic": 42,
+    "unit": 10
+   },
+   "relations": 541,
+   "relations_by_type": {
+    "application_of": 7,
+    "device_measures": 2,
+    "formula_quantity": 196,
+    "in_topic": 311,
+    "law_scientist": 12,
+    "quantity_unit": 4,
+    "term_phenomenon": 9
+   },
+   "seeds": 175,
+   "seeds_by_template": {
+    "book_mcq": 58,
+    "constant_value": 5,
+    "law_scientist": 8,
+    "quantity_unit": 25,
+    "term_definition": 79
+   },
+   "quiz_items": 133,
+   "topics_covered": 42
+  },
+  "6-sinf_Fizika": {
+   "book": "6-sinf_Fizika",
+   "subject": "fizika",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 53,
+   "pages": 177,
+   "entities": 240,
+   "entities_by_kind": {
+    "application": 9,
+    "concept": 1,
+    "constant": 1,
+    "device": 9,
+    "formula": 25,
+    "law": 14,
+    "phenomenon": 8,
+    "quantity": 18,
+    "scientist": 12,
+    "term": 86,
+    "topic": 46,
+    "unit": 11
+   },
+   "relations": 243,
+   "relations_by_type": {
+    "application_of": 1,
+    "device_measures": 3,
+    "formula_quantity": 54,
+    "in_topic": 175,
+    "law_scientist": 5,
+    "quantity_unit": 5
+   },
+   "seeds": 88,
+   "seeds_by_template": {
+    "book_mcq": 1,
+    "constant_value": 1,
+    "law_scientist": 4,
+    "quantity_unit": 12,
+    "term_definition": 70
+   },
+   "quiz_items": 123,
+   "topics_covered": 46
+  },
+  "7-sinf_Fizika": {
+   "book": "7-sinf_Fizika",
+   "subject": "fizika",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 35,
+   "pages": 159,
+   "entities": 285,
+   "entities_by_kind": {
+    "application": 9,
+    "constant": 20,
+    "device": 1,
+    "formula": 57,
+    "law": 33,
+    "quantity": 30,
+    "scientist": 6,
+    "term": 88,
+    "topic": 32,
+    "unit": 9
+   },
+   "relations": 369,
+   "relations_by_type": {
+    "formula_quantity": 110,
+    "in_topic": 237,
+    "law_scientist": 16,
+    "quantity_unit": 6
+   },
+   "seeds": 112,
+   "seeds_by_template": {
+    "book_mcq": 8,
+    "constant_value": 11,
+    "law_scientist": 15,
+    "quantity_unit": 17,
+    "term_definition": 61
+   },
+   "quiz_items": 85,
+   "topics_covered": 32
+  },
+  "8-sinf_Fizika": {
+   "book": "8-sinf_Fizika",
+   "subject": "fizika",
+   "grade": 8,
+   "quality": "ocr",
+   "topic_quality": "pages",
+   "topics": 22,
+   "pages": 169,
+   "entities": 302,
+   "entities_by_kind": {
+    "application": 30,
+    "concept": 1,
+    "constant": 26,
+    "device": 8,
+    "formula": 83,
+    "law": 17,
+    "phenomenon": 10,
+    "quantity": 29,
+    "scientist": 10,
+    "term": 57,
+    "topic": 22,
+    "unit": 9
+   },
+   "relations": 449,
+   "relations_by_type": {
+    "application_of": 9,
+    "device_measures": 6,
+    "formula_quantity": 162,
+    "in_topic": 258,
+    "law_scientist": 9,
+    "quantity_unit": 5
+   },
+   "seeds": 95,
+   "seeds_by_template": {
+    "book_mcq": 20,
+    "constant_value": 4,
+    "law_scientist": 7,
+    "quantity_unit": 22,
+    "term_definition": 42
+   },
+   "quiz_items": 215,
+   "topics_covered": 22
+  },
+  "9-sinf_Fizika": {
+   "book": "9-sinf_Fizika",
+   "subject": "fizika",
+   "grade": 9,
+   "quality": "ocr",
+   "topic_quality": "headings",
+   "topics": 54,
+   "pages": 166,
+   "entities": 386,
+   "entities_by_kind": {
+    "application": 8,
+    "constant": 13,
+    "device": 1,
+    "formula": 116,
+    "law": 26,
+    "phenomenon": 14,
+    "quantity": 26,
+    "scientist": 14,
+    "term": 114,
+    "topic": 45,
+    "unit": 9
+   },
+   "relations": 605,
+   "relations_by_type": {
+    "application_of": 1,
+    "formula_quantity": 261,
+    "in_topic": 322,
+    "law_scientist": 7,
+    "quantity_unit": 4,
+    "term_phenomenon": 10
+   },
+   "seeds": 146,
+   "seeds_by_template": {
+    "book_mcq": 39,
+    "constant_value": 4,
+    "law_scientist": 6,
+    "quantity_unit": 20,
+    "term_definition": 77
+   },
+   "quiz_items": 158,
+   "topics_covered": 45
+  }
+ },
+ "totals": {
+  "books": 6,
+  "entities": 1907,
+  "relations": 2609,
+  "seeds": 752,
+  "entities_by_kind": {
+   "application": 73,
+   "concept": 4,
+   "constant": 79,
+   "device": 26,
+   "formula": 421,
+   "law": 163,
+   "phenomenon": 60,
+   "quantity": 163,
+   "scientist": 70,
+   "term": 566,
+   "topic": 231,
+   "unit": 51
+  },
+  "relations_by_type": {
+   "application_of": 18,
+   "device_measures": 14,
+   "formula_quantity": 912,
+   "in_topic": 1554,
+   "law_scientist": 64,
+   "quantity_unit": 27,
+   "term_phenomenon": 20
+  },
+  "seeds_by_template": {
+   "book_mcq": 153,
+   "constant_value": 28,
+   "law_scientist": 53,
+   "quantity_unit": 119,
+   "term_definition": 399
+  }
+ }
+}

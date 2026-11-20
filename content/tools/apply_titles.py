@@ -13,7 +13,7 @@ import argparse
 import json
 from pathlib import Path
 
-BOOKS = Path(__file__).resolve().parents[1] / "books"
+BOOKS = Path(__file__).resolve().parents[1] / "tarix" / "books"
 MAX_TITLE = 120
 
 

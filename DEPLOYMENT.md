@@ -2,7 +2,7 @@
 
 Tarix Ustoz uses Django REST Framework and a WSGI entry point in
 `passenger_wsgi.py`. Android consumes the same REST routes through Retrofit.
-The release source includes 11 question banks and 11 PDFs under `content/`.
+The release source includes 11 question banks and 11 PDFs under `content/tarix/`.
 
 ## Deployment target
 

@@ -1,0 +1,863 @@
+{
+ "book": "11-sinf_Fizika",
+ "kind": "scientist",
+ "count": 107,
+ "items": [
+  {
+   "kind": "scientist",
+   "page": 8,
+   "evidence": "BIR JINSLI MAGNIT MAYDONNING TOKLI RAMKANI AYLANTIRUVCHI MOMENTI Magnit maydonning faqat doimiy magnitlar emas, balki tokli o‘tkazgichlar atrofida ham hosil bo‘lishini Ersted o‘z tajribalarida ko‘rsatib bergan edi.",
+   "name": "Ersted",
+   "statement": "BIR JINSLI MAGNIT MAYDONNING TOKLI RAMKANI AYLANTIRUVCHI MOMENTI Magnit maydonning faqat doimiy magnitlar emas, balki tokli o‘tkazgichlar atrofida ham hosil bo‘lishini Ersted o‘z tajribalarida ko‘rsatib bergan edi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 9,
+   "evidence": "Ramkaning burilishi prujinaning elastiklik kuchi va Amper kuchlari tenglashgunga qadar davom etadi.",
+   "name": "Amper",
+   "statement": "Ramkaning burilishi prujinaning elastiklik kuchi va Amper kuchlari tenglashgunga qadar davom etadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 14,
+   "evidence": "Bunda l uzunlikdagi tokli o‘tkazgichga magnit maydoni tоmonidan F = I · B · l Amper kuchi ta’sir qiladi.",
+   "name": "Amper",
+   "statement": "Bunda l uzunlikdagi tokli o‘tkazgichga magnit maydoni tоmonidan F = I · B · l Amper kuchi ta’sir qiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 15,
+   "evidence": "Demak, tokli o‘tkazgichni magnit maydonda ko‘chirishda Amper kuchining bajargan ishi o‘tkazgichdan o‘tayotgan tok kuchi va magnit oqimi o‘zgarishining ko‘paytmasiga teng ekan.",
+   "name": "Amper",
+   "statement": "Demak, tokli o‘tkazgichni magnit maydonda ko‘chirishda Amper kuchining bajargan ishi o‘tkazgichdan o‘tayotgan tok kuchi va magnit oqimi o‘zgarishining ko‘paytmasiga teng ekan.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 15,
+   "evidence": "O‘tkazgich Amper kuchi yo‘nalishida 4 cm ga ko‘chganda qanday ish bajariladi?",
+   "name": "Amper",
+   "statement": "O‘tkazgich Amper kuchi yo‘nalishida 4 cm ga ko‘chganda qanday ish bajariladi?",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 16,
+   "evidence": "Amper qonunidan foydalanib, vakuumdagi cheksiz uzun parallel tokli o‘tkazgichlar orasida hosil bo‘ladigan o‘zaro ta’sir kuchining yo‘nalishi va son qiymatining kattaligini aniqlaylik.",
+   "name": "Amper",
+   "statement": "Amper qonunidan foydalanib, vakuumdagi cheksiz uzun parallel tokli o‘tkazgichlar orasida hosil bo‘ladigan o‘zaro ta’sir kuchining yo‘nalishi va son qiymatining kattaligini aniqlaylik.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 16,
+   "evidence": "Birinchi tokning magnit maydoni tomonidan ikkinchi tokka ko‘rsatiladigan F ta’sir kuchi kattalik jihatdan, Amper qonuniga muvofiq quyidagiga teng bo‘ladi: F = B · I · ∆l; (1–15) 2 1 2 bunda: ∆l – ikkinchi o‘tkazgichning magnit maydonda joylashgan qismining I uzunligi.",
+   "name": "Amper",
+   "statement": "Birinchi tokning magnit maydoni tomonidan ikkinchi tokka ko‘rsatiladigan F ta’sir kuchi kattalik jihatdan, Amper qonuniga muvofiq quyidagiga teng bo‘ladi: F = B · I · ∆l; (1–15) 2 1 2 bunda: ∆l – ikkinchi o‘tkazgichning magnit maydonda joylashgan qismining I uzunligi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 17,
+   "evidence": "Amper – vakuumda bir-biridan 1 m masofada parallel joylashgan, ko‘ndalang kesim yuzi hisobga olmas darajada kichik bo‘lgan cheksiz uzun to‘g‘ri o‘tkazgichlardan tok o‘tganda, o‘tkazgichlarning har bir metr uzunligida 2 · 10–7 N o‘zaro ta’sir kuchi hosil qiladigan o‘zgarmas tok kuchidir.",
+   "name": "Amper",
+   "statement": "Amper – vakuumda bir-biridan 1 m masofada parallel joylashgan, ko‘ndalang kesim yuzi hisobga olmas darajada kichik bo‘lgan cheksiz uzun to‘g‘ri o‘tkazgichlardan tok o‘tganda, o‘tkazgichlarning har bir metr uzunligida 2 · 10–7 N o‘zaro ta’sir kuchi hosil qiladigan o‘zgarmas tok kuchidir.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 18,
+   "evidence": "LORENS KUCHI Magnit maydonga kiritilgan tokli o‘tkazgichga magnit maydon tomonidan ta’sir qiluvchi Amper kuchi, o‘tkazgichning shu qismidagi har bir zarraga magnit maydon tomonidan ta’sir qilayotgan kuchlarning yig‘indisidan iborat deb qarash mumkin.",
+   "name": "Amper",
+   "statement": "LORENS KUCHI Magnit maydonga kiritilgan tokli o‘tkazgichga magnit maydon tomonidan ta’sir qiluvchi Amper kuchi, o‘tkazgichning shu qismidagi har bir zarraga magnit maydon tomonidan ta’sir qilayotgan kuchlarning yig‘indisidan iborat deb qarash mumkin.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 22,
+   "evidence": "O‘tkazgich Amper kuchi yo‘nalishida 3 cm ga ko‘chganda qanday ish bajariladi?",
+   "name": "Amper",
+   "statement": "O‘tkazgich Amper kuchi yo‘nalishida 3 cm ga ko‘chganda qanday ish bajariladi?",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 26,
+   "evidence": "Tok kuchi birligi Amper – vakuumda bir-biridan 1 m masofada parallel Amperning ta’rifi joylashgan, cheksiz uzun to‘g‘ri o‘tkazgichlardan tok o‘tganda, o‘tkazgichlarning har bir metr uzunligiga 2 · 10–7 N o‘zaro ta’sir kuchi hosil qiladigan o‘zgarmas tok kuchidir.",
+   "name": "Amper",
+   "statement": "Tok kuchi birligi Amper – vakuumda bir-biridan 1 m masofada parallel Amperning ta’rifi joylashgan, cheksiz uzun to‘g‘ri o‘tkazgichlardan tok o‘tganda, o‘tkazgichlarning har bir metr uzunligiga 2 · 10–7 N o‘zaro ta’sir kuchi hosil qiladigan o‘zgarmas tok kuchidir.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 27,
+   "evidence": "Ersted tokning magnit ta’sirini kashf qilgach, ingliz olimi Maykl Faradey magnit maydon orqali elektr tokini hosil qilishni o‘ziga maqsad qildi.",
+   "name": "Faradey",
+   "statement": "Ersted tokning magnit ta’sirini kashf qilgach, ingliz olimi Maykl Faradey magnit maydon orqali elektr tokini hosil qilishni o‘ziga maqsad qildi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 27,
+   "evidence": "Ko‘rgazmali asboblardan foydalangan holda Faradey tomonidan o‘tkazilgan tajribani qaraylik.",
+   "name": "Faradey",
+   "statement": "Ko‘rgazmali asboblardan foydalangan holda Faradey tomonidan o‘tkazilgan tajribani qaraylik.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 28,
+   "evidence": "Faradey o‘zi amalga oshirgan tajriba natijalarini tahlil qilib, quyidagi xulosaga keldi: induksion tok berk konturda faqat o‘tkazgich konturi orqali o‘tayotgan magnit induksiya oqimi o‘zgarganda yuzaga keladi, ya’ni magnit oqimi o‘zgarib turgan vaqt davomidagina mavjud bo‘ladi.",
+   "name": "Faradey",
+   "statement": "Faradey o‘zi amalga oshirgan tajriba natijalarini tahlil qilib, quyidagi xulosaga keldi: induksion tok berk konturda faqat o‘tkazgich konturi orqali o‘tayotgan magnit induksiya oqimi o‘zgarganda yuzaga keladi, ya’ni magnit oqimi o‘zgarib turgan vaqt davomidagina mavjud bo‘ladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 28,
+   "evidence": "(2–1) i ∆t Bunga elektromagnit induksiya qonuni yoki Faradey – Maksvell qonuni deyiladi.",
+   "name": "Faradey",
+   "statement": "(2–1) i ∆t Bunga elektromagnit induksiya qonuni yoki Faradey – Maksvell qonuni deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 39,
+   "evidence": "А) Amper; B) Ersted; C) Faradey; D) Lens.",
+   "name": "Amper",
+   "statement": "А) Amper; B) Ersted; C) Faradey; D) Lens.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 39,
+   "evidence": "А) Amper; B) Ersted; C) Maksvel; D) Lens.",
+   "name": "Amper",
+   "statement": "А) Amper; B) Ersted; C) Maksvel; D) Lens.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 53,
+   "evidence": "Zanjirning bir qismi uchun Om qonunidan foydalanib, R qarshilikdan o‘tayotgan tok kuchining oniy qiymatini topamiz u U cost m i = = = I cosωt.",
+   "name": "Om",
+   "statement": "Zanjirning bir qismi uchun Om qonunidan foydalanib, R qarshilikdan o‘tayotgan tok kuchining oniy qiymatini topamiz u U cost m i = = = I cosωt.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 57,
+   "evidence": "Bu ifoda zanjirning bir qismi uchun Om qonuni bo‘lib, aktiv qarshilik o‘rnida X kattalik turibdi.",
+   "name": "Om",
+   "statement": "Bu ifoda zanjirning bir qismi uchun Om qonuni bo‘lib, aktiv qarshilik o‘rnida X kattalik turibdi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 57,
+   "evidence": "Sig‘im qarshilik ham Ω (Om) larda o‘lchanadi.",
+   "name": "Om",
+   "statement": "Sig‘im qarshilik ham Ω (Om) larda o‘lchanadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 59,
+   "evidence": "G‘altakdagi kuchlanishning amplituda qiymatini, zanjirning bir qismi uchun yoziladigan Om qonuni bilan solishtirilsa, ωL ko‘paytmaning qarshi- U m likni ifodalashi ma’lum bo‘ladi.",
+   "name": "Om",
+   "statement": "G‘altakdagi kuchlanishning amplituda qiymatini, zanjirning bir qismi uchun yoziladigan Om qonuni bilan solishtirilsa, ωL ko‘paytmaning qarshi- U m likni ifodalashi ma’lum bo‘ladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 59,
+   "evidence": "m X L Bu ifoda zanjirning bir qismi uchun Om qonuni bo‘lib, aktiv qarshilik o‘rnida X kattalik turibdi.",
+   "name": "Om",
+   "statement": "m X L Bu ifoda zanjirning bir qismi uchun Om qonuni bo‘lib, aktiv qarshilik o‘rnida X kattalik turibdi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 59,
+   "evidence": "Induktiv qarshilik ham Ω (Om) larda o‘lchanadi.",
+   "name": "Om",
+   "statement": "Induktiv qarshilik ham Ω (Om) larda o‘lchanadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 62,
+   "evidence": "(3–22) m R L C Om qonuniga ko‘ra U = I · R, U = I · X va U = I · X .",
+   "name": "Om",
+   "statement": "(3–22) m R L C Om qonuniga ko‘ra U = I · R, U = I · X va U = I · X .",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 62,
+   "evidence": "(3–23) max R2+(X −X )2 L C Bu ifoda o‘zgaruvchan tokning to‘liq zanjiri uchun Om qonuni hisoblanadi.",
+   "name": "Om",
+   "statement": "(3–23) max R2+(X −X )2 L C Bu ifoda o‘zgaruvchan tokning to‘liq zanjiri uchun Om qonuni hisoblanadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 76,
+   "evidence": "to‘liq zanjiri uchun Om m R2+(X −X )2 L C qonuni O‘zgaruvchan tok Z = R2+(X −X )2 .",
+   "name": "Om",
+   "statement": "to‘liq zanjiri uchun Om m R2+(X −X )2 L C qonuni O‘zgaruvchan tok Z = R2+(X −X )2 .",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 77,
+   "evidence": "Maksvell 1864-yilda vakuumda va dielektriklarda tarqala oladigan elektromagnit to‘lqinlarning mavjud bo‘lishi haqidagi gipotezani aytib o‘tadi.",
+   "name": "Maksvell",
+   "statement": "Maksvell 1864-yilda vakuumda va dielektriklarda tarqala oladigan elektromagnit to‘lqinlarning mavjud bo‘lishi haqidagi gipotezani aytib o‘tadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 77,
+   "evidence": "ELEKTROMAGNIT TO‘LQIN TEZLIGI 1831-yilda M.Faradey tomonidan kashf etilgan elektromagnit induksiya hodisasini chuqur o‘rgangan Maksvell quyidagi xulosaga keladi: magnit maydonining har qanday o‘zgarishi uning atrofidagi fazoda uyurmaviy elektr maydonni hosil qiladi.",
+   "name": "Faradey",
+   "statement": "ELEKTROMAGNIT TO‘LQIN TEZLIGI 1831-yilda M.Faradey tomonidan kashf etilgan elektromagnit induksiya hodisasini chuqur o‘rgangan Maksvell quyidagi xulosaga keladi: magnit maydonining har qanday o‘zgarishi uning atrofidagi fazoda uyurmaviy elektr maydonni hosil qiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 77,
+   "evidence": "Faradey tajribalaridagi berk o‘tkazgichda induksion EYuK hosil bo‘lishining sababchisi shu o‘zgaruvchi elektr maydon hisoblanadi.",
+   "name": "Faradey",
+   "statement": "Faradey tajribalaridagi berk o‘tkazgichda induksion EYuK hosil bo‘lishining sababchisi shu o‘zgaruvchi elektr maydon hisoblanadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 77,
+   "evidence": "Bu taxmin simmetriya nuqtayi nazaridan olganda Maksvell gipotezasining asosini tashkil qiladi.",
+   "name": "Maksvell",
+   "statement": "Bu taxmin simmetriya nuqtayi nazaridan olganda Maksvell gipotezasining asosini tashkil qiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 78,
+   "evidence": "Elektromagnit to‘lqinlarni faqat Maksvell o‘limidan 10 yil o‘tgach, eksperimental ravishda H.R.",
+   "name": "Maksvell",
+   "statement": "Elektromagnit to‘lqinlarni faqat Maksvell o‘limidan 10 yil o‘tgach, eksperimental ravishda H.R.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 79,
+   "evidence": "Maksvell elektromagnit maydoni mavjudligi nazariyasini yaratishda nimalarga tayangan?",
+   "name": "Maksvell",
+   "statement": "Maksvell elektromagnit maydoni mavjudligi nazariyasini yaratishda nimalarga tayangan?",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 94,
+   "evidence": "Nyuton halqalari.",
+   "name": "Nyuton",
+   "statement": "Nyuton halqalari.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 99,
+   "evidence": "kabi savollarga Nyuton zamoniga kelibgina javob topish mumkin bo‘ldi.",
+   "name": "Nyuton",
+   "statement": "kabi savollarga Nyuton zamoniga kelibgina javob topish mumkin bo‘ldi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 99,
+   "evidence": "Nyuton o‘zi o‘tkazgan tajribasi haqida quyidagilarni yozadi: “Men turli shakldagi optik shishalarga ishlov berish vaqtida rang to‘g‘risidagi ma’lum hodisalarni tekshirish uchun uchburchak shisha prizmani tayyorladim.",
+   "name": "Nyuton",
+   "statement": "Nyuton o‘zi o‘tkazgan tajribasi haqida quyidagilarni yozadi: “Men turli shakldagi optik shishalarga ishlov berish vaqtida rang to‘g‘risidagi ma’lum hodisalarni tekshirish uchun uchburchak shisha prizmani tayyorladim.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 99,
+   "evidence": "Yorug‘lik prizma orqali o‘tganda paydo bo‘lgan har xil ranglar to‘plamini Nyuton spektr (lotincha spektrum – ko‘rish) deb atadi (4.20-rasm).",
+   "name": "Nyuton",
+   "statement": "Yorug‘lik prizma orqali o‘tganda paydo bo‘lgan har xil ranglar to‘plamini Nyuton spektr (lotincha spektrum – ko‘rish) deb atadi (4.20-rasm).",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 99,
+   "evidence": "Nyuton tirqishni qizil rangli shisha bilan berkitganda devorda faqat qizil rangli dog‘ni, yashil rangli shisha bilan berkitganda faqat yashil dog‘ bo‘lishini kuzatadi.",
+   "name": "Nyuton",
+   "statement": "Nyuton tirqishni qizil rangli shisha bilan berkitganda devorda faqat qizil rangli dog‘ni, yashil rangli shisha bilan berkitganda faqat yashil dog‘ bo‘lishini kuzatadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 99,
+   "evidence": "Nyuton buning sababini bilmaydi.",
+   "name": "Nyuton",
+   "statement": "Nyuton buning sababini bilmaydi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 100,
+   "evidence": "1.Nyuton doira olib, uni sektor tarzida asosiy yettita rangga bo‘yab qo‘yadi.",
+   "name": "Nyuton",
+   "statement": "1.Nyuton doira olib, uni sektor tarzida asosiy yettita rangga bo‘yab qo‘yadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 100,
+   "evidence": "Shunday qilib, Nyuton Quyoshdan keluvchi oq nur barcha rangli nurlarning yig‘indisidan iborat ekanligini isbotlaydi.",
+   "name": "Nyuton",
+   "statement": "Shunday qilib, Nyuton Quyoshdan keluvchi oq nur barcha rangli nurlarning yig‘indisidan iborat ekanligini isbotlaydi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 100,
+   "evidence": "1873-yilda ingliz olimi J.Maksvell yorug‘likning c = 3 · 108 m/s tezlik bilan tarqaladigan elektromagnit to‘lqinlardan iborat ekanligini nazariy jihatdan isbotlaydi.",
+   "name": "Maksvell",
+   "statement": "1873-yilda ingliz olimi J.Maksvell yorug‘likning c = 3 · 108 m/s tezlik bilan tarqaladigan elektromagnit to‘lqinlardan iborat ekanligini nazariy jihatdan isbotlaydi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 104,
+   "evidence": "Uzoq vaqt davomida to‘lqinlar optikasining asoschilari Yung va Frenel yorug‘lik to‘lqinlarini bo‘ylama to‘lqinlar deb hisoblashgan.",
+   "name": "Frenel",
+   "statement": "Uzoq vaqt davomida to‘lqinlar optikasining asoschilari Yung va Frenel yorug‘lik to‘lqinlarini bo‘ylama to‘lqinlar deb hisoblashgan.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 110,
+   "evidence": "Bundan 8 yil avval 1887-yilda Nikola Tesla rentgen nurlarini qayd etgan bo‘lsa-da, bunga Teslaning o‘zi ham, uning atrofidagilari ham jiddiy e’tibor bermadilar.",
+   "name": "Tesla",
+   "statement": "Bundan 8 yil avval 1887-yilda Nikola Tesla rentgen nurlarini qayd etgan bo‘lsa-da, bunga Teslaning o‘zi ham, uning atrofidagilari ham jiddiy e’tibor bermadilar.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 119,
+   "evidence": "Nyuton halqalarini kuzatishda oq nur linzaning bosh optik o‘qiga parallel holda tushmoqda.",
+   "name": "Nyuton",
+   "statement": "Nyuton halqalarini kuzatishda oq nur linzaning bosh optik o‘qiga parallel holda tushmoqda.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 122,
+   "evidence": "IV bobda o‘rganilgan eng muhim tushuncha, qoida va qonunlar Maksvell Elektr maydonning har qanday o‘zgarishi uning atrofidagi qipotezasi fazoda uyurmaviy magnit maydonni hosil qiladi.",
+   "name": "Maksvell",
+   "statement": "IV bobda o‘rganilgan eng muhim tushuncha, qoida va qonunlar Maksvell Elektr maydonning har qanday o‘zgarishi uning atrofidagi qipotezasi fazoda uyurmaviy magnit maydonni hosil qiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 125,
+   "evidence": "Eynshteyn tomonidan yaratilgan bo‘lib, u fazo va vaqt to‘g‘risidagi eski klassik tasavvurlar o‘rniga kelgan yangi ta’limotdir.",
+   "name": "Eynshteyn",
+   "statement": "Eynshteyn tomonidan yaratilgan bo‘lib, u fazo va vaqt to‘g‘risidagi eski klassik tasavvurlar o‘rniga kelgan yangi ta’limotdir.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 125,
+   "evidence": "Ma’lumki, mexanika – Nyuton mexanikasi bo‘lib, jismlarning harakati kichik tezliklarda, ya’ni u << c (c ≈ 3 · 108 m/s) hollarda o‘rganiladi.",
+   "name": "Nyuton",
+   "statement": "Ma’lumki, mexanika – Nyuton mexanikasi bo‘lib, jismlarning harakati kichik tezliklarda, ya’ni u << c (c ≈ 3 · 108 m/s) hollarda o‘rganiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 125,
+   "evidence": "Galiley almashtirishlarining mohiyatini eslaylik.",
+   "name": "Galiley",
+   "statement": "Galiley almashtirishlarining mohiyatini eslaylik.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 125,
+   "evidence": "U holda qo‘zg‘almas sanoq sistemasi K ga nisbatan Galiley almashtirishlari quyidagi ko‘rinishda bo‘ladi: x = x' + ut, y = y', z = z', t = t'.",
+   "name": "Galiley",
+   "statement": "U holda qo‘zg‘almas sanoq sistemasi K ga nisbatan Galiley almashtirishlari quyidagi ko‘rinishda bo‘ladi: x = x' + ut, y = y', z = z', t = t'.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 125,
+   "evidence": "Galiley almashtirishlariga binoan bir sanoq sistemasidan ikkinchi sanoq sistemasiga o‘tgandagi tezliklar u = u'+ u, u = u', u = u'.",
+   "name": "Galiley",
+   "statement": "Galiley almashtirishlariga binoan bir sanoq sistemasidan ikkinchi sanoq sistemasiga o‘tgandagi tezliklar u = u'+ u, u = u', u = u'.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 126,
+   "evidence": "Maksvell nazariyasiga asosan elektro magnit to‘lqinlarning tarqalish tezligi barcha inersial sanoq sistemalarida bir xil bo‘lib, u yorug‘likning vakuumdagi tezligiga teng.",
+   "name": "Maksvell",
+   "statement": "Maksvell nazariyasiga asosan elektro magnit to‘lqinlarning tarqalish tezligi barcha inersial sanoq sistemalarida bir xil bo‘lib, u yorug‘likning vakuumdagi tezligiga teng.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 126,
+   "evidence": "Bundan kelib chiqadiki, elektromagnit to‘lqinlar (xususiy holda yorug‘lik) ning tarqalish tezligi Galiley almashtirishlariga nisbatan invariant bo‘ladi.",
+   "name": "Galiley",
+   "statement": "Bundan kelib chiqadiki, elektromagnit to‘lqinlar (xususiy holda yorug‘lik) ning tarqalish tezligi Galiley almashtirishlariga nisbatan invariant bo‘ladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 126,
+   "evidence": "Bunday qarama-qarshilikka A.Eynshteyn barham berdi.",
+   "name": "Eynshteyn",
+   "statement": "Bunday qarama-qarshilikka A.Eynshteyn barham berdi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 127,
+   "evidence": "Eynshteyn postulatlari va u asosida o‘tkazilgan matematik tahlillar Galiley almashtirishlarining relyativistik hollar uchun to‘g‘ri kelmasligini ko‘rsatdi.",
+   "name": "Galiley",
+   "statement": "Eynshteyn postulatlari va u asosida o‘tkazilgan matematik tahlillar Galiley almashtirishlarining relyativistik hollar uchun to‘g‘ri kelmasligini ko‘rsatdi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 127,
+   "evidence": "Bu almashtirishlar yorug‘lik tezligiga yaqin bo‘lgan bir inersial sanoq sistemasidan ikkinchi sanoq sistemasiga o‘tgandagi barcha relyativistik effektlarni tushuntirib beradi hamda kichik tezliklar (u << c) da Galiley almashtirishlari formulasiga o‘tadi.",
+   "name": "Galiley",
+   "statement": "Bu almashtirishlar yorug‘lik tezligiga yaqin bo‘lgan bir inersial sanoq sistemasidan ikkinchi sanoq sistemasiga o‘tgandagi barcha relyativistik effektlarni tushuntirib beradi hamda kichik tezliklar (u << c) da Galiley almashtirishlari formulasiga o‘tadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 127,
+   "evidence": "Shunday qilib, nisbiylik nazariyasi klassik Nyuton mexanikasini rad etmaydi, balki uning qo‘llanilish chegarasini aniqlab beradi.",
+   "name": "Nyuton",
+   "statement": "Shunday qilib, nisbiylik nazariyasi klassik Nyuton mexanikasini rad etmaydi, balki uning qo‘llanilish chegarasini aniqlab beradi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 129,
+   "evidence": "u = u + u 2 1 Agar u = c bo‘lsa, u holda Eynshteyn postulatlariga binoan u = c bo‘lishi 1 2 kerak.",
+   "name": "Eynshteyn",
+   "statement": "u = u + u 2 1 Agar u = c bo‘lsa, u holda Eynshteyn postulatlariga binoan u = c bo‘lishi 1 2 kerak.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 129,
+   "evidence": "Galiley almashtirishlarini tushuntiring.",
+   "name": "Galiley",
+   "statement": "Galiley almashtirishlarini tushuntiring.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 129,
+   "evidence": "Lekin, Nyuton mexanikasining tenglamalari Lorens almashtirishlariga invariant emas ekan.",
+   "name": "Nyuton",
+   "statement": "Lekin, Nyuton mexanikasining tenglamalari Lorens almashtirishlariga invariant emas ekan.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 130,
+   "evidence": "4m Shunday qilib, Nyuton tavsiflagan jism- 3m ning massasi tezlikka bog‘liq emas.",
+   "name": "Nyuton",
+   "statement": "4m Shunday qilib, Nyuton tavsiflagan jism- 3m ning massasi tezlikka bog‘liq emas.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 130,
+   "evidence": "Jismning umumiy energiyasi ifodasini nisbiylik nazariyasiga asosan Eynshteyn quyidagi ko‘rinishini keltirib chiqardi: m c2 E = mc2 = 0 .",
+   "name": "Eynshteyn",
+   "statement": "Jismning umumiy energiyasi ifodasini nisbiylik nazariyasiga asosan Eynshteyn quyidagi ko‘rinishini keltirib chiqardi: m c2 E = mc2 = 0 .",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 130,
+   "evidence": "Bu Eynshteyn formulasi bo‘lib, massa va energiyaning o‘zaro bog‘lanish qonuni deb ataladi.",
+   "name": "Eynshteyn",
+   "statement": "Bu Eynshteyn formulasi bo‘lib, massa va energiyaning o‘zaro bog‘lanish qonuni deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 133,
+   "evidence": "Zarraning relyativistik impulsi Nyuton (klassik) impulsdan 2 marta katta bo‘lsa, zarraning tezligini aniqlang.",
+   "name": "Nyuton",
+   "statement": "Zarraning relyativistik impulsi Nyuton (klassik) impulsdan 2 marta katta bo‘lsa, zarraning tezligini aniqlang.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 136,
+   "evidence": "Mavjud klassik nazariyalar, shu jumladan Maksvell nazariyasi ham bu ilmiy fizik muammolarni hal qila olmadi.",
+   "name": "Maksvell",
+   "statement": "Mavjud klassik nazariyalar, shu jumladan Maksvell nazariyasi ham bu ilmiy fizik muammolarni hal qila olmadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 137,
+   "evidence": "Plank yangi – klassik fizikasiga zid g‘oyani ilgari surdi.",
+   "name": "Plank",
+   "statement": "Plank yangi – klassik fizikasiga zid g‘oyani ilgari surdi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 137,
+   "evidence": "Plank nazariyasiga ko‘ra, kvant energiyasi yorug‘lik chastotasiga to‘g‘ri proporsional: E = hv, (6–2) bu yerda: h – Plank doimiysi bo‘lib, h = 6,626 · 10–34 J · s ga teng.",
+   "name": "Plank",
+   "statement": "Plank nazariyasiga ko‘ra, kvant energiyasi yorug‘lik chastotasiga to‘g‘ri proporsional: E = hv, (6–2) bu yerda: h – Plank doimiysi bo‘lib, h = 6,626 · 10–34 J · s ga teng.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 137,
+   "evidence": "Plank jismning nurlanishi va yorug‘likni yutishi uzlukli bo‘ladi deb, nurlanish energiyasini to‘lqin uzunligi bo‘yicha taqsimot qonunini yaratdi va yuqoridagi muammolarni tushuntirib berdi.",
+   "name": "Plank",
+   "statement": "Plank jismning nurlanishi va yorug‘likni yutishi uzlukli bo‘ladi deb, nurlanish energiyasini to‘lqin uzunligi bo‘yicha taqsimot qonunini yaratdi va yuqoridagi muammolarni tushuntirib berdi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 137,
+   "evidence": "M.Plank gipotezasining mohiyati nimadan iborat?",
+   "name": "Plank",
+   "statement": "M.Plank gipotezasining mohiyati nimadan iborat?",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 137,
+   "evidence": "Plank doimiysining ma’nosi nima?",
+   "name": "Plank",
+   "statement": "Plank doimiysining ma’nosi nima?",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 140,
+   "evidence": "Eynshteyn tomonidan asoslab berildi.",
+   "name": "Eynshteyn",
+   "statement": "Eynshteyn tomonidan asoslab berildi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 140,
+   "evidence": "Plank gipotezasidan foydalanib, elektromagnit to‘lqinlar ham alohida porsiyalar – kvantlardan iborat degan xulosaga keladi.",
+   "name": "Plank",
+   "statement": "Plank gipotezasidan foydalanib, elektromagnit to‘lqinlar ham alohida porsiyalar – kvantlardan iborat degan xulosaga keladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 140,
+   "evidence": "(6–4) Bu fotoeffekt uchun Eynshteyn tenglamasi deyiladi.",
+   "name": "Eynshteyn",
+   "statement": "(6–4) Bu fotoeffekt uchun Eynshteyn tenglamasi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 140,
+   "evidence": "Eynshteyn tenglamasiga asosan, 1 s da yuzadan chiqayotgan fotoelektronlar soni shu yuzaga tushuvchi fotonlar soniga proporsional bo‘ladi.",
+   "name": "Eynshteyn",
+   "statement": "Eynshteyn tenglamasiga asosan, 1 s da yuzadan chiqayotgan fotoelektronlar soni shu yuzaga tushuvchi fotonlar soniga proporsional bo‘ladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 141,
+   "evidence": "Eynshteyn tenglamasi asosida 6.3-rasmdagi U – yopuvchi potensialning yop chastotaga bog‘lanish grafigi qiyaligi tgα – Plank doimiysini elektron zaryadining nisbatiga teng, ya’ni h tgα = .",
+   "name": "Plank",
+   "statement": "Eynshteyn tenglamasi asosida 6.3-rasmdagi U – yopuvchi potensialning yop chastotaga bog‘lanish grafigi qiyaligi tgα – Plank doimiysini elektron zaryadining nisbatiga teng, ya’ni h tgα = .",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 141,
+   "evidence": "|e| (6–5) Bu nisbat Plank doimiysini tajribada aniqlashga imkon beradi.",
+   "name": "Plank",
+   "statement": "|e| (6–5) Bu nisbat Plank doimiysini tajribada aniqlashga imkon beradi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 141,
+   "evidence": "Milliken tomonidan o‘tkazilib, Plank doimiysi aniqlangan.",
+   "name": "Plank",
+   "statement": "Milliken tomonidan o‘tkazilib, Plank doimiysi aniqlangan.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 141,
+   "evidence": "Shuning uchun ham Plank doimiysining amalda eV larda ifodalangan qiymati qo‘llaniladi: h = 4,136 · 10–15 eV · s.",
+   "name": "Plank",
+   "statement": "Shuning uchun ham Plank doimiysining amalda eV larda ifodalangan qiymati qo‘llaniladi: h = 4,136 · 10–15 eV · s.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 142,
+   "evidence": "2π Yorug‘likni zarralar – fotonlar oqimidan iborat deb qarash korpuskulyar nazariya bo‘lib, bunda Nyuton mexanikasiga qaytish bo‘ldi, deyish mumkin emas.",
+   "name": "Nyuton",
+   "statement": "2π Yorug‘likni zarralar – fotonlar oqimidan iborat deb qarash korpuskulyar nazariya bo‘lib, bunda Nyuton mexanikasiga qaytish bo‘ldi, deyish mumkin emas.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 142,
+   "evidence": "Eynshteyn formulasini va uning fizik mohiyatini tushuntiring.",
+   "name": "Eynshteyn",
+   "statement": "Eynshteyn formulasini va uning fizik mohiyatini tushuntiring.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 143,
+   "evidence": "Lebedev tajribada o‘lchaydi.",
+   "name": "Lebedev",
+   "statement": "Lebedev tajribada o‘lchaydi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 151,
+   "evidence": "kmax 2 yop energiyasi Fotoeffekt uchun mυ2 Eynshteyn hv=A+ .",
+   "name": "Eynshteyn",
+   "statement": "kmax 2 yop energiyasi Fotoeffekt uchun mυ2 Eynshteyn hv=A+ .",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 152,
+   "evidence": "Mendeleyev 1869-yilda elementlar davriy sistemasini yaratib, barcha moddalarning atomlari bir-birlariga o‘xshash tuzilishga ega ekanligini ko‘rsatib berdi.",
+   "name": "Mendeleyev",
+   "statement": "Mendeleyev 1869-yilda elementlar davriy sistemasini yaratib, barcha moddalarning atomlari bir-birlariga o‘xshash tuzilishga ega ekanligini ko‘rsatib berdi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 152,
+   "evidence": "Rezerford o‘z tajribalariga asosan Tomson modelini inkor etib, atomning planetar modelini taklif qildi.",
+   "name": "Rezerford",
+   "statement": "Rezerford o‘z tajribalariga asosan Tomson modelini inkor etib, atomning planetar modelini taklif qildi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 153,
+   "evidence": "Rezerford 1911-yilda o‘z tajribalariga asosan Tomson modelini inkor etib, atomning yadroviy (planetar) modelini taklif qildi.",
+   "name": "Rezerford",
+   "statement": "Rezerford 1911-yilda o‘z tajribalariga asosan Tomson modelini inkor etib, atomning yadroviy (planetar) modelini taklif qildi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 153,
+   "evidence": "Bu Rezerford modeliga muvofiq, atom nostabil sistema bo‘lishini ko‘rsatadi.",
+   "name": "Rezerford",
+   "statement": "Bu Rezerford modeliga muvofiq, atom nostabil sistema bo‘lishini ko‘rsatadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 154,
+   "evidence": "Bor nazariyasining asosini quyidagi ikkita postulat tashkil qiladi.",
+   "name": "Bor",
+   "statement": "Bor nazariyasining asosini quyidagi ikkita postulat tashkil qiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 154,
+   "evidence": "Bu postulatlardan har biri yuqorida qayd etilgan Rezerford modelining ikkita kamchiligini bartaraf etishga qaratilgan.",
+   "name": "Rezerford",
+   "statement": "Bu postulatlardan har biri yuqorida qayd etilgan Rezerford modelining ikkita kamchiligini bartaraf etishga qaratilgan.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 154,
+   "evidence": "Statsionar otbitadagi elektronning harakat nuqdori momenti (impuls momenti) kvantlangan bo‘lib, quyidagi shart bilan aniqlanadi: m · u · r = n · ħ (7–2) e n n Bu yerda: m – elektronning massasi; r – n-orbitaning radiusi; u – e n n elektronning shu orbitadagi tezligi; m · u · r – elektronning shu orbitadagi e n n impuls momenti; n – nolga teng bo‘lmagan butun son, unga bosh kvant soni h deyiladi; = (ħ – Plank doimiysi).",
+   "name": "Plank",
+   "statement": "Statsionar otbitadagi elektronning harakat nuqdori momenti (impuls momenti) kvantlangan bo‘lib, quyidagi shart bilan aniqlanadi: m · u · r = n · ħ (7–2) e n n Bu yerda: m – elektronning massasi; r – n-orbitaning radiusi; u – e n n elektronning shu orbitadagi tezligi; m · u · r – elektronning shu orbitadagi e n n impuls momenti; n – nolga teng bo‘lmagan butun son, unga bosh kvant soni h deyiladi; = (ħ – Plank doimiysi).",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 154,
+   "evidence": "Shunday qilib, ushbu postulat Rezerford modelining birinchi kamchiligini bartaraf qiladi.",
+   "name": "Rezerford",
+   "statement": "Shunday qilib, ushbu postulat Rezerford modelining birinchi kamchiligini bartaraf qiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 155,
+   "evidence": "Demak, Borning ikkinchi postulati Rezerford modelining ikkinchi kamchiligini bartaraf qiladi.",
+   "name": "Rezerford",
+   "statement": "Demak, Borning ikkinchi postulati Rezerford modelining ikkinchi kamchiligini bartaraf qiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 155,
+   "evidence": "Bu radiusga birinchi Bor radiusi deyiladi va atom fizikasida uzunlik birligi sifatida foydalaniladi: r = 0,529 · 10–10 m.",
+   "name": "Bor",
+   "statement": "Bu radiusga birinchi Bor radiusi deyiladi va atom fizikasida uzunlik birligi sifatida foydalaniladi: r = 0,529 · 10–10 m.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 156,
+   "evidence": "Rezerford modelining kamchiliklari nimalardan iborat edi?",
+   "name": "Rezerford",
+   "statement": "Rezerford modelining kamchiliklari nimalardan iborat edi?",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 156,
+   "evidence": "Bor o‘z nazariyasini qanday g‘oyaga asoslanib yaratdi?",
+   "name": "Bor",
+   "statement": "Bor o‘z nazariyasini qanday g‘oyaga asoslanib yaratdi?",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 156,
+   "evidence": "Borning birinchi postulati Rezerford modelining qanday kamchiligini bartaraf qiladi?",
+   "name": "Rezerford",
+   "statement": "Borning birinchi postulati Rezerford modelining qanday kamchiligini bartaraf qiladi?",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 161,
+   "evidence": "Rezerford o‘z tajribalari natijasida atomning musbat zaryadlangan yadrosi (o‘zagi) bor degan xulosaga keladi.",
+   "name": "Rezerford",
+   "statement": "Rezerford o‘z tajribalari natijasida atomning musbat zaryadlangan yadrosi (o‘zagi) bor degan xulosaga keladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 162,
+   "evidence": "Proton (p) – vodorod atomining yadrosi, 1919-yilda Rezerford va uning xodimlari tomonidan kashf qilingan.",
+   "name": "Rezerford",
+   "statement": "Proton (p) – vodorod atomining yadrosi, 1919-yilda Rezerford va uning xodimlari tomonidan kashf qilingan.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 162,
+   "evidence": "Z – yadroning zaryad soni deyilib, u yadrodagi protonlar soniga teng va Mendeleyev elementlar davriy sistemasida kimyoviy elementning tartib raqami bilan mos keladi.",
+   "name": "Mendeleyev",
+   "statement": "Z – yadroning zaryad soni deyilib, u yadrodagi protonlar soniga teng va Mendeleyev elementlar davriy sistemasida kimyoviy elementning tartib raqami bilan mos keladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 168,
+   "evidence": "Rezerford tajribalar yordamida α – zarralar radioaktiv nurlar bir jinsli Radioaktiv emas, balki bir necha nurlardan nurlar γ – nurlar iborat ekanligini aniqladi.",
+   "name": "Rezerford",
+   "statement": "Rezerford tajribalar yordamida α – zarralar radioaktiv nurlar bir jinsli Radioaktiv emas, balki bir necha nurlardan nurlar γ – nurlar iborat ekanligini aniqladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 172,
+   "evidence": "Bor taklif qilgan nazariyaga muvofiq, yadro reaksiyasi ikki bosqichda ro‘y beradi.",
+   "name": "Bor",
+   "statement": "Bor taklif qilgan nazariyaga muvofiq, yadro reaksiyasi ikki bosqichda ro‘y beradi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 172,
+   "evidence": "Boshqacha aytganda, α-nurlanish natijasida kimyoviy elementning Mendeleyev elementlar davriy sistemasidagi o‘rni ikki katak chapga siljiydi.",
+   "name": "Mendeleyev",
+   "statement": "Boshqacha aytganda, α-nurlanish natijasida kimyoviy elementning Mendeleyev elementlar davriy sistemasidagi o‘rni ikki katak chapga siljiydi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 173,
+   "evidence": "(7–19) Z Z+1 –1 Ushbu ifodadan ko‘rinib turibdiki, β-nurlanish natijasida kimyoviy element Mendeleyev davriy sistemasida bir katakka o‘ngga siljiydi.",
+   "name": "Mendeleyev",
+   "statement": "(7–19) Z Z+1 –1 Ushbu ifodadan ko‘rinib turibdiki, β-nurlanish natijasida kimyoviy element Mendeleyev davriy sistemasida bir katakka o‘ngga siljiydi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 174,
+   "evidence": "1900-yilda M.Plank yorug‘likning foton deb ataluvchi zarralar oqimidan iborat ekanligini ko‘rsatdi.",
+   "name": "Plank",
+   "statement": "1900-yilda M.Plank yorug‘likning foton deb ataluvchi zarralar oqimidan iborat ekanligini ko‘rsatdi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 174,
+   "evidence": "Rezerford tajribalarida, azotning α-zarralar bilan bombardimon qilinishi natijasida, vodorod atomining yadrosi proton kashf qilingan.",
+   "name": "Rezerford",
+   "statement": "Rezerford tajribalarida, azotning α-zarralar bilan bombardimon qilinishi natijasida, vodorod atomining yadrosi proton kashf qilingan.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 178,
+   "evidence": "Bu grafikdan ko‘rinib turibdiki, og‘ir yadrolarning solishtirma bog‘lanish energiyasi Mendeleyev jadvalining o‘rta qismidagi elementlarning solishtirma bog‘lanish energiyasidan 1 MeV ga kichik.",
+   "name": "Mendeleyev",
+   "statement": "Bu grafikdan ko‘rinib turibdiki, og‘ir yadrolarning solishtirma bog‘lanish energiyasi Mendeleyev jadvalining o‘rta qismidagi elementlarning solishtirma bog‘lanish energiyasidan 1 MeV ga kichik.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 187,
+   "evidence": "Rezerford; C) 1896-yilda Fransuz fizigi A.",
+   "name": "Rezerford",
+   "statement": "Rezerford; C) 1896-yilda Fransuz fizigi A.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 188,
+   "evidence": "Bor postulatlari Statsionar (turg‘un) holatlar haqidagi postulat: atomda statsionar holatlar mavjud bo‘lib, bu holatlarga elektronlarning statsionar orbitalari mos keladi Chastotalar haqidagi postulat: elektron bir statsionar orbitadan ikkinchisiga o‘tgandagina energiyasi shu statsionar holatlardagi energiyalarning farqiga teng bo‘lgan bitta foton chiqaradi (yoki yutadi) hv = E – E , bu yerda: E va E – mos ravishda elektronn m n m ning n- va m-statsionar orbitalardagi energiyalari Atom yadrosining Atom yadrosi proton va neytrondan tashkil topgan.",
+   "name": "Bor",
+   "statement": "Bor postulatlari Statsionar (turg‘un) holatlar haqidagi postulat: atomda statsionar holatlar mavjud bo‘lib, bu holatlarga elektronlarning statsionar orbitalari mos keladi Chastotalar haqidagi postulat: elektron bir statsionar orbitadan ikkinchisiga o‘tgandagina energiyasi shu statsionar holatlardagi energiyalarning farqiga teng bo‘lgan bitta foton chiqaradi (yoki yutadi) hv = E – E , bu yerda: E va E – mos ravishda elektronn m n m ning n- va m-statsionar orbitalardagi energiyalari Atom yadrosining Atom yadrosi proton va neytrondan tashkil topgan.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 191,
+   "evidence": "Atomning Bor modeli.",
+   "name": "Bor",
+   "statement": "Atomning Bor modeli.",
+   "book": "11-sinf_Fizika"
+  }
+ ]
+}

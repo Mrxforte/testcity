@@ -1,0 +1,23 @@
+{
+ "book": "9-sinf_Fizika",
+ "kind": "device",
+ "count": 2,
+ "items": [
+  {
+   "kind": "device",
+   "page": 22,
+   "evidence": "Masalan, suvning temperaturasini o'lchaydigan termometrlar 0 °C dan 100 °C gacha, odam temperaturasini o'lchaydigan tibbiyot termometri 35 °C dan 42 °C gacha, havo temperaturasini o'lchaydigan termometr esa, odatda, 20 °C dan 50 °C gacha darajalangan bo'ladi.",
+   "name": "Termometr",
+   "usage": "Masalan, suvning temperaturasini o'lchaydigan termometrlar 0 °C dan 100 °C gacha, odam temperaturasini o'lchaydigan tibbiyot termometri 35 °C dan 42 °C gacha, havo temperaturasini o'lchaydigan termometr esa, odatda, 20 °C dan 50 °C gacha darajalangan bo'ladi.",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 121,
+   "evidence": "Birinchi termometr havo temperaturasini o'lchaydi.",
+   "name": "Termometr",
+   "usage": "Birinchi termometr havo temperaturasini o'lchaydi.",
+   "book": "9-sinf_Fizika"
+  }
+ ]
+}

@@ -1,0 +1,484 @@
+{
+ "book": "10-sinf_Fizika",
+ "kind": "formula",
+ "count": 53,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 10,
+   "evidence": "g = 10",
+   "lhs": "g",
+   "rhs": "10",
+   "expression": "g = 10",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "ω = ω + εΔt.",
+   "lhs": "ω",
+   "rhs": "ω + εΔt",
+   "expression": "ω = ω + εΔt",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "ω = ω + ε · t",
+   "lhs": "ω",
+   "rhs": "ω + ε · t",
+   "expression": "ω = ω + ε · t",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "ω = ε · t va",
+   "lhs": "ω",
+   "rhs": "ε · t va",
+   "expression": "ω = ε · t va",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 21,
+   "evidence": "α = 70° oy",
+   "lhs": "α",
+   "rhs": "70° oy",
+   "expression": "α = 70° oy",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 21,
+   "evidence": "α = 60° tenglamaga (1.29) tenglamadan",
+   "lhs": "α",
+   "rhs": "60° tenglamaga tenglamadan",
+   "expression": "α = 60° tenglamaga tenglamadan",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 22,
+   "evidence": "g = 9,81m/s2",
+   "lhs": "g",
+   "rhs": "9,81m/s2",
+   "expression": "g = 9,81m/s2",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "g = 10 m/ s2",
+   "lhs": "g",
+   "rhs": "10 m/ s2",
+   "expression": "g = 10 m/ s2",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "F = F – F",
+   "lhs": "F",
+   "rhs": "F – F",
+   "expression": "F = F – F",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 43,
+   "evidence": "a = g (sinα – μcosα) (2.12)",
+   "lhs": "a",
+   "rhs": "g (sinα – μcosα)",
+   "expression": "a = g (sinα – μcosα)",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "a = g.",
+   "lhs": "a",
+   "rhs": "g",
+   "expression": "a = g",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 52,
+   "evidence": "A = A + A (3.8)",
+   "lhs": "A",
+   "rhs": "A + A",
+   "expression": "A = A + A",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "A = F · s · cosα.",
+   "lhs": "A",
+   "rhs": "F · s · cosα",
+   "expression": "A = F · s · cosα",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "M = F · l,",
+   "lhs": "M",
+   "rhs": "F · l",
+   "expression": "M = F · l",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "G = 90 N 90 N",
+   "lhs": "G",
+   "rhs": "90 N 90 N",
+   "expression": "G = 90 N 90 N",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "F = F",
+   "lhs": "F",
+   "rhs": "F",
+   "expression": "F = F",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "g = 10 m/s2",
+   "lhs": "g",
+   "rhs": "10 m/s2",
+   "expression": "g = 10 m/s2",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "tgα = 1/3).",
+   "lhs": "tgα",
+   "rhs": "1/3)",
+   "expression": "tgα = 1/3)",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": "F = –kA (5.1)",
+   "lhs": "F",
+   "rhs": "–kA",
+   "expression": "F = –kA",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "x = Asin(ω t + φ ), (5.2)",
+   "lhs": "x",
+   "rhs": "Asin(ω t + φ )",
+   "expression": "x = Asin(ω t + φ )",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "x = Asin(ωt + φ), ;",
+   "lhs": "x",
+   "rhs": "Asin(ωt + φ)",
+   "expression": "x = Asin(ωt + φ)",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "ma = –kx (5.11)",
+   "lhs": "ma",
+   "rhs": "–kx",
+   "expression": "ma = –kx",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "l = l + l",
+   "lhs": "l",
+   "rhs": "l + l",
+   "expression": "l = l + l",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "l = (l + r) m.",
+   "lhs": "l",
+   "rhs": "(l + r) m",
+   "expression": "l = (l + r) m",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 98,
+   "evidence": "T = 2π .",
+   "lhs": "T",
+   "rhs": "2π",
+   "expression": "T = 2π",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "Q = ΔU + A (6.1)",
+   "lhs": "Q",
+   "rhs": "ΔU + A",
+   "expression": "Q = ΔU + A",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "ΔU = Q + A'. (6.2)",
+   "lhs": "ΔU",
+   "rhs": "Q + A'",
+   "expression": "ΔU = Q + A'",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "A = Q – Q",
+   "lhs": "A",
+   "rhs": "Q – Q",
+   "expression": "A = Q – Q",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 111,
+   "evidence": "T = const izotermik siqilishini ko‘rsatadi.",
+   "lhs": "T",
+   "rhs": "const izotermik siqilishini ko‘rsatadi",
+   "expression": "T = const izotermik siqilishini ko‘rsatadi",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 117,
+   "evidence": "F = F + F . (7.4)",
+   "lhs": "F",
+   "rhs": "F + F",
+   "expression": "F = F + F",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 117,
+   "evidence": "E = E + E . (7.5)",
+   "lhs": "E",
+   "rhs": "E + E",
+   "expression": "E = E + E",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 122,
+   "evidence": "φ = . (7–11)",
+   "lhs": "φ",
+   "rhs": "(7–11)",
+   "expression": "φ = (7–11)",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 122,
+   "evidence": "A = W – W yoki . (7.13)",
+   "lhs": "A",
+   "rhs": "W – W yoki",
+   "expression": "A = W – W yoki",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 122,
+   "evidence": "U = φ – φ . (7.14)",
+   "lhs": "U",
+   "rhs": "φ – φ",
+   "expression": "U = φ – φ",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 124,
+   "evidence": "A = qEh (7.16)",
+   "lhs": "A",
+   "rhs": "qEh",
+   "expression": "A = qEh",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 125,
+   "evidence": "A = qEΔx. (7.18)",
+   "lhs": "A",
+   "rhs": "qEΔx",
+   "expression": "A = qEΔx",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 125,
+   "evidence": "A = q(U – U ) (7.20)",
+   "lhs": "A",
+   "rhs": "q(U – U )",
+   "expression": "A = q(U – U )",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 126,
+   "evidence": "A = q · φ (7.21)",
+   "lhs": "A",
+   "rhs": "q · φ",
+   "expression": "A = q · φ",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 128,
+   "evidence": "V = Sd formula orqali hisoblash mumkin.",
+   "lhs": "V",
+   "rhs": "Sd formula orqali hisoblash mumkin",
+   "expression": "V = Sd formula orqali hisoblash mumkin",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 135,
+   "evidence": "Bunda = ρ– solishtirma",
+   "lhs": "Bunda",
+   "rhs": "ρ– solishtirma",
+   "expression": "Bunda = ρ– solishtirma",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 135,
+   "evidence": "I = γ · U. (8.5)",
+   "lhs": "I",
+   "rhs": "γ · U",
+   "expression": "I = γ · U",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 140,
+   "evidence": "A = E It. (8.10)",
+   "lhs": "A",
+   "rhs": "E It",
+   "expression": "A = E It",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "E = IR + Ir (8.14)",
+   "lhs": "E",
+   "rhs": "IR + Ir",
+   "expression": "E = IR + Ir",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "IR = U.",
+   "lhs": "IR",
+   "rhs": "U",
+   "expression": "IR = U",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "U = E.",
+   "lhs": "U",
+   "rhs": "E",
+   "expression": "U = E",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "A = I 2Rt",
+   "lhs": "A",
+   "rhs": "I 2Rt",
+   "expression": "A = I 2Rt",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 143,
+   "evidence": "nE = I R + nIr.",
+   "lhs": "nE",
+   "rhs": "I R + nIr",
+   "expression": "nE = I R + nIr",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "I = n · I ;",
+   "lhs": "I",
+   "rhs": "n · I",
+   "expression": "I = n · I",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "n = deb olamiz.",
+   "lhs": "n",
+   "rhs": "deb olamiz",
+   "expression": "n = deb olamiz",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "r = R(n – 1). (8.25)",
+   "lhs": "r",
+   "rhs": "R(n – 1)",
+   "expression": "r = R(n – 1)",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "I = kU 3/2",
+   "lhs": "I",
+   "rhs": "kU 3/2",
+   "expression": "I = kU 3/2",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "R = R (1 + αΔt) (9.2)",
+   "lhs": "R",
+   "rhs": "R (1 + αΔt)",
+   "expression": "R = R (1 + αΔt)",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "ρ = ρ (1 + αΔt). (9.4)",
+   "lhs": "ρ",
+   "rhs": "ρ (1 + αΔt)",
+   "expression": "ρ = ρ (1 + αΔt)",
+   "book": "10-sinf_Fizika"
+  }
+ ]
+}

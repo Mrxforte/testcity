@@ -1,0 +1,124 @@
+{
+ "book": "9-sinf_Fizika",
+ "kind": "constant",
+ "count": 13,
+ "items": [
+  {
+   "kind": "constant",
+   "page": 12,
+   "evidence": "Avogadro doimiysi fundamental fizik kattalik bo'lib, uning son qiymati Na= 6,022·1023 mol-' ga teng.",
+   "symbol": "Na",
+   "value": "6,022·1023",
+   "unit": "mol",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 14,
+   "evidence": "M =18 g /mol N= cm3 Na = 6,02·1023 mol-1 cm3 Javob: N =1,806·1024 ta.",
+   "symbol": "Na",
+   "value": "6,02·1023",
+   "unit": "mol",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 16,
+   "evidence": "Berilgan: Formulasi: Hisoblash: m=p.V=p.S.h, S= 20 cm²= 2·10-3 m² _10,5.103 .2.10-3 .1,5.10-6 h = 1,5 μm =1,5-10-6m N=v.N.",
+   "symbol": "h",
+   "value": "1,5",
+   "unit": "",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 28,
+   "evidence": "Hisoblash: Berilgan: Formulasi: T= 1500 K S = O.R, -△t; 280.16.10-² .14,8.10-2 m = 280 rad/s R, -r 1,12-10-2 At : s = 1,12·10-2 m 3RT 3.8,31.1500 m r = 1,2·10-2 m の.R, (R, -r) R, = 16·10-² m 108·10-3 R = 8,31J/(mol·K) Xulosa: tezlikni nazariy yo'l bilan hi- M=108 - 10-3kg/mol.",
+   "symbol": "R",
+   "value": "8,31",
+   "unit": "J/",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 47,
+   "evidence": "Avogadro doimiysi fundamental fizik kattalik bo'lib, uning son qiymati Na=6,022-10-23 mol-' ga teng.",
+   "symbol": "Na",
+   "value": "6,022",
+   "unit": "",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 48,
+   "evidence": "Uning son qiymati k = 1,38-10-23 J/K ga teng.",
+   "symbol": "k",
+   "value": "1,38",
+   "unit": "",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 100,
+   "evidence": "Javob: h =12,2 mm.",
+   "symbol": "h",
+   "value": "12,2",
+   "unit": "mm",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 100,
+   "evidence": "F= 2αl F = 2.73·10-3 .6·10-2 N = = 8, 76 10-3 N.",
+   "symbol": "F",
+   "value": "2.73·10-3",
+   "unit": "",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 100,
+   "evidence": "Javob: F = 8,76·10-3 N.",
+   "symbol": "F",
+   "value": "8,76·10-3",
+   "unit": "N",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 101,
+   "evidence": "g=9,81 m/s2 p.V.g Topish kerak: mo N=?",
+   "symbol": "g",
+   "value": "9,81",
+   "unit": "m/s2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 132,
+   "evidence": "Fizo g'ildirakning aylanish chastotasini v (v =12,67 s-'), g'ildirakdagi tishlar soni N (N= 720), g'ildirakdan ko'zgugacha bo'lgan masofani I (l = 8,6 km) bilgan holda yorug'lik tezligini c = 4 N I v ifodaga ko'ra aniqladi.",
+   "symbol": "v",
+   "value": "12,67",
+   "unit": "s",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 132,
+   "evidence": "Fizo g'ildirakning aylanish chastotasini v (v =12,67 s-'), g'ildirakdagi tishlar soni N (N= 720), g'ildirakdan ko'zgugacha bo'lgan masofani I (l = 8,6 km) bilgan holda yorug'lik tezligini c = 4 N I v ifodaga ko'ra aniqladi.",
+   "symbol": "l",
+   "value": "8,6",
+   "unit": "km",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 148,
+   "evidence": "Berilgan: Chizmasi: F= 7,5 cm d = 10 cm.",
+   "symbol": "F",
+   "value": "7,5",
+   "unit": "cm",
+   "book": "9-sinf_Fizika"
+  }
+ ]
+}

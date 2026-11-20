@@ -1,0 +1,231 @@
+{
+ "book": "11-sinf_Fizika",
+ "kind": "law",
+ "count": 28,
+ "items": [
+  {
+   "kind": "law",
+   "page": 10,
+   "evidence": "Uning ishlash prinsipi doimiy magnit maydonida tokli ramkaning aylanishiga asoslangan.",
+   "name": "ishlash prinsipi",
+   "statement": "Uning ishlash prinsipi doimiy magnit maydonida tokli ramkaning aylanishiga asoslangan.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 12,
+   "evidence": "Bio – Savar – Laplas qonuniga ko‘rа, cheksiz uzun to‘g‘ri tоkdаn d uzоqlikdаgi A nuqtаdа hоsil bo‘lgаn mаgnit mаydоn induksiyasi quyidаgi ifоdа yordаmidа аniqlаnаdi: B = μ I .",
+   "name": "Laplas qonuni",
+   "statement": "Bio – Savar – Laplas qonuniga ko‘rа, cheksiz uzun to‘g‘ri tоkdаn d uzоqlikdаgi A nuqtаdа hоsil bo‘lgаn mаgnit mаydоn induksiyasi quyidаgi ifоdа yordаmidа аniqlаnаdi: B = μ I .",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 13,
+   "evidence": "Mаgnit mаydоnning supеrpоzitsiya prinsipini izоhlаng.",
+   "name": "Mаgnit mаydоnning supеrpоzitsiya prinsipi",
+   "statement": "Mаgnit mаydоnning supеrpоzitsiya prinsipini izоhlаng.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 16,
+   "evidence": "Amper qonunidan foydalanib, vakuumdagi cheksiz uzun parallel tokli o‘tkazgichlar orasida hosil bo‘ladigan o‘zaro ta’sir kuchining yo‘nalishi va son qiymatining kattaligini aniqlaylik.",
+   "name": "Amper qonuni",
+   "statement": "Amper qonunidan foydalanib, vakuumdagi cheksiz uzun parallel tokli o‘tkazgichlar orasida hosil bo‘ladigan o‘zaro ta’sir kuchining yo‘nalishi va son qiymatining kattaligini aniqlaylik.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 28,
+   "evidence": "Elektromagnit induksiya qonuni, yopiq konturda hosil bo‘lgan EYuKni miqdoriy jihatdan belgilaydi.",
+   "name": "Elektromagnit induksiya qonuni",
+   "statement": "Elektromagnit induksiya qonuni, yopiq konturda hosil bo‘lgan EYuKni miqdoriy jihatdan belgilaydi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 28,
+   "evidence": "(2–1) i ∆t Bunga elektromagnit induksiya qonuni yoki Faradey – Maksvell qonuni deyiladi.",
+   "name": "Bunga elektromagnit induksiya qonuni",
+   "statement": "(2–1) i ∆t Bunga elektromagnit induksiya qonuni yoki Faradey – Maksvell qonuni deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 28,
+   "evidence": "(2–1) ifodadagi (–) ishora konturda vujudga kеladi gan induksiоn tоkning уo‘nalishi bilan bog‘liq bo‘lib, u Lens qoidasiga ko‘ra tushuntiriladi.",
+   "name": "Lens qoidasi",
+   "statement": "(2–1) ifodadagi (–) ishora konturda vujudga kеladi gan induksiоn tоkning уo‘nalishi bilan bog‘liq bo‘lib, u Lens qoidasiga ko‘ra tushuntiriladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 53,
+   "evidence": "Zanjirning bir qismi uchun Om qonunidan foydalanib, R qarshilikdan o‘tayotgan tok kuchining oniy qiymatini topamiz u U cost m i = = = I cosωt.",
+   "name": "Om qonuni",
+   "statement": "Zanjirning bir qismi uchun Om qonunidan foydalanib, R qarshilikdan o‘tayotgan tok kuchining oniy qiymatini topamiz u U cost m i = = = I cosωt.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 62,
+   "evidence": "(3–22) m R L C Om qonuniga ko‘ra U = I · R, U = I · X va U = I · X .",
+   "name": "L C Om qonuni",
+   "statement": "(3–22) m R L C Om qonuniga ko‘ra U = I · R, U = I · X va U = I · X .",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 67,
+   "evidence": "(3–29) Agar zanjir uchlariga qo‘yilgan kuchlanish u = U cosωt m qonuniyat bo‘yicha o‘zgarayotgan bo‘lsa, undagi tok kuchi ham garmonik qonuniyat bo‘yicha faza jihatidan farq qilgan holda o‘zgaradi: i = I cos(ωt +φ).",
+   "name": "cosωt m qonuni",
+   "statement": "(3–29) Agar zanjir uchlariga qo‘yilgan kuchlanish u = U cosωt m qonuniyat bo‘yicha o‘zgarayotgan bo‘lsa, undagi tok kuchi ham garmonik qonuniyat bo‘yicha faza jihatidan farq qilgan holda o‘zgaradi: i = I cos(ωt +φ).",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 76,
+   "evidence": "to‘liq zanjiri uchun Om m R2+(X −X )2 L C qonuni O‘zgaruvchan tok Z = R2+(X −X )2 .",
+   "name": "L C qonuni",
+   "statement": "to‘liq zanjiri uchun Om m R2+(X −X )2 L C qonuni O‘zgaruvchan tok Z = R2+(X −X )2 .",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 116,
+   "evidence": "Yoritilganlik qonunlarini o‘rganadigan qurilma, yorug‘lik manbayi, lyuksmetr, o‘lchov tasmasi yoki chizg‘ich.",
+   "name": "Yoritilganlik qonunlari",
+   "statement": "Yoritilganlik qonunlarini o‘rganadigan qurilma, yorug‘lik manbayi, lyuksmetr, o‘lchov tasmasi yoki chizg‘ich.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 126,
+   "evidence": "(5–3) K K' x x y y z z Demak, klassik mexanikadagi   x Nyu tonning ikkinchi qonuni F = ma 0 0' x' bir inersial sanoq sistema sidan ikkinchi sanoq sistemasiga o‘tganda o‘z z z' shaklini saqlaydi.",
+   "name": "Nyu tonning ikkinchi qonuni",
+   "statement": "(5–3) K K' x x y y z z Demak, klassik mexanikadagi   x Nyu tonning ikkinchi qonuni F = ma 0 0' x' bir inersial sanoq sistema sidan ikkinchi sanoq sistemasiga o‘tganda o‘z z z' shaklini saqlaydi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 127,
+   "evidence": "5.1-rasmda ko‘rilgan sanoq sistemalari uchun, Lorens almashtirishlari quyidagi ko‘rinishda yoziladi: K' → K K → K' x′+υt′ x−υt x = x' = 1−β2 1−β2 y = y' y' = y z = z' z' = z t′+υx′/c2 t−υx/c2 t = t' = 1−β2 1−β2 β = u/c Tezliklarni qo‘shishning relyativistik qonuni.",
+   "name": "Tezliklarni qo‘shishning relyativistik qonuni",
+   "statement": "5.1-rasmda ko‘rilgan sanoq sistemalari uchun, Lorens almashtirishlari quyidagi ko‘rinishda yoziladi: K' → K K → K' x′+υt′ x−υt x = x' = 1−β2 1−β2 y = y' y' = y z = z' z' = z t′+υx′/c2 t−υx/c2 t = t' = 1−β2 1−β2 β = u/c Tezliklarni qo‘shishning relyativistik qonuni.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 129,
+   "evidence": "Bu degani barcha tabiat qonunlarini ifodalovchi tenglamalar Lorens almashtirishlariga nisbatan invariant bo‘lishi kerak.",
+   "name": "degani barcha tabiat qonunlari",
+   "statement": "Bu degani barcha tabiat qonunlarini ifodalovchi tenglamalar Lorens almashtirishlariga nisbatan invariant bo‘lishi kerak.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 129,
+   "evidence": "   ∆υ Kichik tezliklarda Nyutonning ikkinchi qonuni ma= m = F ko‘rinishda ∆t  (cid:31)(cid:30)  (cid:31)(cid:30) yozilar edi.",
+   "name": "tezliklarda Nyutonning ikkinchi qonuni",
+   "statement": "   ∆υ Kichik tezliklarda Nyutonning ikkinchi qonuni ma= m = F ko‘rinishda ∆t  (cid:31)(cid:30)  (cid:31)(cid:30) yozilar edi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 135,
+   "evidence": "Barcha tabiat qonunlari va jarayonlari barcha inersial sanoq sistemalarida bir xilda ro‘y beradi.",
+   "name": "tabiat qonunlari",
+   "statement": "Barcha tabiat qonunlari va jarayonlari barcha inersial sanoq sistemalarida bir xilda ro‘y beradi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 136,
+   "evidence": "Bu bog‘lanishda maksimal nurlanish energiyasining maksimumi temperaturaga bog‘liq bo‘lib, Vin siljish qonuni bo‘yicha o‘zgaradi: λ T = b.",
+   "name": "Vin siljish qonuni",
+   "statement": "Bu bog‘lanishda maksimal nurlanish energiyasining maksimumi temperaturaga bog‘liq bo‘lib, Vin siljish qonuni bo‘yicha o‘zgaradi: λ T = b.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 136,
+   "evidence": "Bu esa Vin qonuniga asosan T = 6300 K larga to‘g‘ri keladi.",
+   "name": "esa Vin qonuni",
+   "statement": "Bu esa Vin qonuniga asosan T = 6300 K larga to‘g‘ri keladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 139,
+   "evidence": "Tajribalar asosida fotoeffekt qonunlari kashf qilindi: 1.",
+   "name": "Tajribalar asosida fotoeffekt qonunlari",
+   "statement": "Tajribalar asosida fotoeffekt qonunlari kashf qilindi: 1.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 140,
+   "evidence": "Energiyaning saqlanish qonuniga asosan, bu energiyaning bir qismi elektronning moddadan chiqishiga sarf bo‘ladi va qolgan qismi elektronning kinetik energiyasiga aylanadi: hv=A+ mυ2 .",
+   "name": "Energiyaning saqlanish qonuni",
+   "statement": "Energiyaning saqlanish qonuniga asosan, bu energiyaning bir qismi elektronning moddadan chiqishiga sarf bo‘ladi va qolgan qismi elektronning kinetik energiyasiga aylanadi: hv=A+ mυ2 .",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 142,
+   "evidence": "Uning harakat qonunlari kvant mexanikasining qonunlariga bo‘ysunadi.",
+   "name": "harakat qonunlari",
+   "statement": "Uning harakat qonunlari kvant mexanikasining qonunlariga bo‘ysunadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 142,
+   "evidence": "Fotoeffekt qonunini yorug‘likning kvant nazariyasi asosida tushuntiring.",
+   "name": "Fotoeffekt qonuni",
+   "statement": "Fotoeffekt qonunini yorug‘likning kvant nazariyasi asosida tushuntiring.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 154,
+   "evidence": "2π Demak, Borning birinchi postulatiga ko‘ra, atomdagi elektron istalgan orbita bo‘ylab emas, balki statsionar orbita deb ataluvchi ma’lum orbitalar bo‘ylab harakatlanishi mumkin.",
+   "name": "Borning birinchi postulati",
+   "statement": "2π Demak, Borning birinchi postulatiga ko‘ra, atomdagi elektron istalgan orbita bo‘ylab emas, balki statsionar orbita deb ataluvchi ma’lum orbitalar bo‘ylab harakatlanishi mumkin.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 155,
+   "evidence": "(7–4) h Borning ikkinchi postulatiga ko‘ra, elektron istalgan chastotali nurlanish chiqarmay, chastotasi (7–4) shartni qanoatlantiruvchi nurlanishnigina chiqarishi mumkin.",
+   "name": "Borning ikkinchi postulati",
+   "statement": "(7–4) h Borning ikkinchi postulatiga ko‘ra, elektron istalgan chastotali nurlanish chiqarmay, chastotasi (7–4) shartni qanoatlantiruvchi nurlanishnigina chiqarishi mumkin.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 157,
+   "evidence": "Bunday generatorlarning ish prinsipini tushunish uchun nurlanish jarayoni bilan batafsilroq tanishaylik.",
+   "name": "ish prinsipi",
+   "statement": "Bunday generatorlarning ish prinsipini tushunish uchun nurlanish jarayoni bilan batafsilroq tanishaylik.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 170,
+   "evidence": "Radioaktiv yemirilish qonuni quyidagicha ham ifodalanishi mumkin: t  N = N · 2 T , (7–14) bu yerda: T – yarim yemirilish davri.",
+   "name": "Radioaktiv yemirilish qonuni",
+   "statement": "Radioaktiv yemirilish qonuni quyidagicha ham ifodalanishi mumkin: t  N = N · 2 T , (7–14) bu yerda: T – yarim yemirilish davri.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "law",
+   "page": 173,
+   "evidence": "Siljish qoidasiga muvofiq, β-nurlanishda yadroning massa soni o‘zgarmaydi: AX → A Y + 0e.",
+   "name": "Siljish qoidasi",
+   "statement": "Siljish qoidasiga muvofiq, β-nurlanishda yadroning massa soni o‘zgarmaydi: AX → A Y + 0e.",
+   "book": "11-sinf_Fizika"
+  }
+ ]
+}

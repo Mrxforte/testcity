@@ -1,0 +1,115 @@
+{
+ "book": "7-sinf_Fizika",
+ "kind": "unit",
+ "count": 12,
+ "items": [
+  {
+   "kind": "unit",
+   "page": 2,
+   "evidence": "Platforma ustidagi sifatida Yer tanlab olinsa, odamning tezligi 11 m/s odam harakati nisbiydir bo‘ladi (10 m/s + 1 m/s = 11 m/s).",
+   "name": "m/s",
+   "symbol": "m/s",
+   "equivalence": "1 m/s = 11 m/s)",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 32,
+   "evidence": "Bunda: 1 m/s2 = 100 sm/s2.",
+   "name": "m/s2",
+   "symbol": "m/s2",
+   "equivalence": "1 m/s2 = 100 sm/s2",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 42,
+   "evidence": "Masalan, bu tezlanish qu tb d a g = 9,83 1 υ = 9,81 m/s2 bo‘lsa, ekvatorda g = 9,78 m/s2 ga teng.",
+   "name": "υ",
+   "symbol": "υ",
+   "equivalence": "1 υ = 9,81 m/s2 bo‘lsa, ekvatorda g",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 53,
+   "evidence": "(3) Δt Ipga bog‘langan jism 8 s da 20 marta aylansa, aylanish chastotasi quyidagicha topiladi: 20 1 1 v = — –= 2,5 – .",
+   "name": "v",
+   "symbol": "v",
+   "equivalence": "1 v = — –= 2,5 –",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 63,
+   "evidence": "Bunda: 1 N = 1000 mN; 1 kN = 1000 N.",
+   "name": "N",
+   "symbol": "N",
+   "equivalence": "1 N = 1000 mN",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 132,
+   "evidence": "2 1 1 1 2 1 υ = 8 km/soat; m υ υ = 0.",
+   "name": "υ",
+   "symbol": "υ",
+   "equivalence": "1 υ = 8 km/soat",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 141,
+   "evidence": "Ishning bu birliklari bilan asosiy birligi orasida quyidagi munosabat mavjud: 1 kJ = 103 J; 1 MJ = 106 J; 1 mJ = 10–3 J.",
+   "name": "kJ",
+   "symbol": "kJ",
+   "equivalence": "1 kJ = 103 J",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 147,
+   "evidence": "Berilgan: Formulasi: Yechilishi: m = 1 kg; h = 25 m; E = mgh ; E = 1 · 10 · 25 J = 250 J; 1 p1 1 p1 h = 15 m; g = 10 m/s2.",
+   "name": "h",
+   "symbol": "h",
+   "equivalence": "1 h = 15 m",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 150,
+   "evidence": "h = 45 m balandlikda jismning potensial va kinetik energiyalari quyidagicha bo‘ladi: E = mgh ; E = 1 · 10 · 45 J = 450 J; p1 1 p1 E = mυ 1 2 ; E = 1 · 02 J = 0.",
+   "name": "E",
+   "symbol": "E",
+   "equivalence": "1 E = mυ 1 2",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 151,
+   "evidence": "U holda h = 45 m balandlikdan tushayotgan jismning h = 40 m balandlikdagi potensial va kinetik 3 energiyalari quyid agicha bo‘ladi: h h 2 1 E = mgh ; E = 1 · 10 · 40 J = 400 J; p2 2 p2 mυ 2 1 · 102 E = 2 ; E = J = 50 J.",
+   "name": "E",
+   "symbol": "E",
+   "equivalence": "1 E = mgh",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 154,
+   "evidence": "Berilgan: Formulasi: Yechilishi: m = 200 g = 0,2 kg; υ = υ – at; υ = 15 m/s – 10 · 1 m/s = 5 m/s; 0,2 · 52 υ = 15 m/s; mυ2 E = J = 2,5 J; 0 E = ; k 2 k 2 10 · 12 g = 10 m/s2.",
+   "name": "m/s",
+   "symbol": "m/s",
+   "equivalence": "1 m/s = 5 m/s",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 157,
+   "evidence": "Quvvatning asosiy va boshqa birliklari orasidagi munosabatlar quyidagicha: 1 mW = 0,001 W = 10–3 W; 1 gW = 100 W = 102 W; 1 kW = 1 000 W = 103 W; 1 MW = 1 000 000 W = 106 W.",
+   "name": "mW",
+   "symbol": "mW",
+   "equivalence": "1 mW = 0,001 W = 10–3 W",
+   "book": "7-sinf_Fizika"
+  }
+ ]
+}

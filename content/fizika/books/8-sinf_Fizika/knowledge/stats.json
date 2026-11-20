@@ -1,0 +1,43 @@
+{
+ "book": "8-sinf_Fizika",
+ "subject": "fizika",
+ "grade": 8,
+ "quality": "ocr",
+ "topic_quality": "pages",
+ "topics": 22,
+ "pages": 169,
+ "entities": 302,
+ "entities_by_kind": {
+  "application": 30,
+  "concept": 1,
+  "constant": 26,
+  "device": 8,
+  "formula": 83,
+  "law": 17,
+  "phenomenon": 10,
+  "quantity": 29,
+  "scientist": 10,
+  "term": 57,
+  "topic": 22,
+  "unit": 9
+ },
+ "relations": 449,
+ "relations_by_type": {
+  "application_of": 9,
+  "device_measures": 6,
+  "formula_quantity": 162,
+  "in_topic": 258,
+  "law_scientist": 9,
+  "quantity_unit": 5
+ },
+ "seeds": 95,
+ "seeds_by_template": {
+  "book_mcq": 20,
+  "constant_value": 4,
+  "law_scientist": 7,
+  "quantity_unit": 22,
+  "term_definition": 42
+ },
+ "quiz_items": 215,
+ "topics_covered": 22
+}

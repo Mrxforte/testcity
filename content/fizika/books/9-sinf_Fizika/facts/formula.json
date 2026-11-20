@@ -1,0 +1,1105 @@
+{
+ "book": "9-sinf_Fizika",
+ "kind": "formula",
+ "count": 122,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 11,
+   "evidence": "p = 1000 kg / m3.",
+   "lhs": "p",
+   "rhs": "1000 kg / m3",
+   "expression": "p = 1000 kg / m3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "N=V.NA.",
+   "lhs": "N",
+   "rhs": "V.NA",
+   "expression": "N = V.NA",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "M=m.NA.",
+   "lhs": "M",
+   "rhs": "m.NA",
+   "expression": "M = m.NA",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "M = M, 10-3 kg/molyoki",
+   "lhs": "M",
+   "rhs": "M, 10-3 kg/molyoki",
+   "expression": "M = M, 10-3 kg/molyoki",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "M = Mn g/mol.",
+   "lhs": "M",
+   "rhs": "Mn g/mol",
+   "expression": "M = Mn g/mol",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "m= moN.",
+   "lhs": "m",
+   "rhs": "moN",
+   "expression": "m = moN",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "V= 54 cm3",
+   "lhs": "V",
+   "rhs": "54 cm3",
+   "expression": "V = 54 cm3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "m=pV;",
+   "lhs": "m",
+   "rhs": "pV",
+   "expression": "m = pV",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "p = 1 g/cm3",
+   "lhs": "p",
+   "rhs": "1 g/cm3",
+   "expression": "p = 1 g/cm3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "M =18 g /mol",
+   "lhs": "M",
+   "rhs": "18 g /mol",
+   "expression": "M = 18 g /mol",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "Na = 6,02·1023 mol-1",
+   "lhs": "Na",
+   "rhs": "6,02·1023 mol-1",
+   "expression": "Na = 6,02·1023 mol-1",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "m=v.M.",
+   "lhs": "m",
+   "rhs": "v.M",
+   "expression": "m = v.M",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "p = 13,6·103 kg/m3",
+   "lhs": "p",
+   "rhs": "13,6·103 kg/m3",
+   "expression": "p = 13,6·103 kg/m3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 16,
+   "evidence": "NA = 6·1023 mol-l.",
+   "lhs": "NA",
+   "rhs": "6·1023 mol-l",
+   "expression": "NA = 6·1023 mol-l",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 16,
+   "evidence": "N=v.N.",
+   "lhs": "N",
+   "rhs": "v.N",
+   "expression": "N = v.N",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 16,
+   "evidence": "p = 10,5.103 kg/m3",
+   "lhs": "p",
+   "rhs": "10,5.103 kg/m3",
+   "expression": "p = 10,5.103 kg/m3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 16,
+   "evidence": "NA = 6·1023 mo1-1.",
+   "lhs": "NA",
+   "rhs": "6·1023 mo1-1",
+   "expression": "NA = 6·1023 mo1-1",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "p = 1,5 kg/m3",
+   "lhs": "p",
+   "rhs": "1,5 kg/m3",
+   "expression": "p = 1,5 kg/m3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "n = 5·1026m-3.",
+   "lhs": "n",
+   "rhs": "5·1026m-3",
+   "expression": "n = 5·1026m-3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 22,
+   "evidence": "T= t + 273.",
+   "lhs": "T",
+   "rhs": "t + 273",
+   "expression": "T = t + 273",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 23,
+   "evidence": "kT=nkT",
+   "lhs": "kT",
+   "rhs": "nkT",
+   "expression": "kT = nkT",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 23,
+   "evidence": "p=nkT.",
+   "lhs": "p",
+   "rhs": "nkT",
+   "expression": "p = nkT",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "V= 4·10-3 m3",
+   "lhs": "V",
+   "rhs": "4·10-3 m3",
+   "expression": "V = 4·10-3 m3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "Etola = N.Ek;",
+   "lhs": "Etola",
+   "rhs": "N.Ek",
+   "expression": "Etola = N.Ek",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "R=k·Na.",
+   "lhs": "R",
+   "rhs": "k·Na",
+   "expression": "R = k·Na",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "S = Rt.",
+   "lhs": "S",
+   "rhs": "Rt",
+   "expression": "S = Rt",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "S = O.R, -△t;",
+   "lhs": "S",
+   "rhs": "O.R, -△t",
+   "expression": "S = O.R, -△t",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "R = 8,31J/(mol·K)",
+   "lhs": "R",
+   "rhs": "8,31J/(mol·K)",
+   "expression": "R = 8,31J/(mol·K)",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "Mi = 2-10-3 kg/ mol",
+   "lhs": "Mi",
+   "rhs": "2-10-3 kg/ mol",
+   "expression": "Mi = 2-10-3 kg/ mol",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "M2 = 4-10-3 kg/ mol",
+   "lhs": "M2",
+   "rhs": "4-10-3 kg/ mol",
+   "expression": "M2 = 4-10-3 kg/ mol",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "T2= Ti+△T",
+   "lhs": "T2",
+   "rhs": "Ti+△T",
+   "expression": "T2 = Ti+△T",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 31,
+   "evidence": "pV=RT",
+   "lhs": "pV",
+   "rhs": "RT",
+   "expression": "pV = RT",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 31,
+   "evidence": "PV= PV2",
+   "lhs": "PV",
+   "rhs": "PV2",
+   "expression": "PV = PV2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 31,
+   "evidence": "T=PVM",
+   "lhs": "T",
+   "rhs": "PVM",
+   "expression": "T = PVM",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "T= const",
+   "lhs": "T",
+   "rhs": "const",
+   "expression": "T = const",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "PlV = p2V2;",
+   "lhs": "PlV",
+   "rhs": "p2V2",
+   "expression": "PlV = p2V2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "AT = Ti - T2.",
+   "lhs": "AT",
+   "rhs": "Ti - T2",
+   "expression": "AT = Ti - T2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "p = const.",
+   "lhs": "p",
+   "rhs": "const",
+   "expression": "p = const",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "p = const ·T.",
+   "lhs": "p",
+   "rhs": "const ·T",
+   "expression": "p = const ·T",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "V= const",
+   "lhs": "V",
+   "rhs": "const",
+   "expression": "V = const",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "pi=p",
+   "lhs": "pi",
+   "rhs": "p",
+   "expression": "pi = p",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "P2= p + Ap",
+   "lhs": "P2",
+   "rhs": "p + Ap",
+   "expression": "P2 = p + Ap",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "plV = p2V2;",
+   "lhs": "plV",
+   "rhs": "p2V2",
+   "expression": "plV = p2V2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "pV =(pl +0,6patm)-V2;",
+   "lhs": "pV",
+   "rhs": "(pl +0,6patm)-V2",
+   "expression": "pV = (pl +0,6patm)-V2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "P2=p1 +0,6:patm",
+   "lhs": "P2",
+   "rhs": "p1 +0,6:patm",
+   "expression": "P2 = p1 +0,6:patm",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "Vi= 1,3 m3",
+   "lhs": "Vi",
+   "rhs": "1,3 m3",
+   "expression": "Vi = 1,3 m3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "P2 = 1,2 kg/m3.",
+   "lhs": "P2",
+   "rhs": "1,2 kg/m3",
+   "expression": "P2 = 1,2 kg/m3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "T2 = Ti+ △T",
+   "lhs": "T2",
+   "rhs": "Ti+ △T",
+   "expression": "T2 = Ti+ △T",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "Ti =75·△T ega bo'lamiz.",
+   "lhs": "Ti",
+   "rhs": "75·△T ega bo'lamiz",
+   "expression": "Ti = 75·△T ega bo'lamiz",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "V= Po +p:g·h_ 10'+103.10.30",
+   "lhs": "V",
+   "rhs": "Po +p:g·h_ 10'+103.10.30",
+   "expression": "V = Po +p:g·h_ 10'+103.10.30",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 43,
+   "evidence": "R=k NA",
+   "lhs": "R",
+   "rhs": "k NA",
+   "expression": "R = k NA",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 43,
+   "evidence": "m =const",
+   "lhs": "m",
+   "rhs": "const",
+   "expression": "m = const",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 43,
+   "evidence": "pV =const",
+   "lhs": "pV",
+   "rhs": "const",
+   "expression": "pV = const",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 48,
+   "evidence": "R=8,31",
+   "lhs": "R",
+   "rhs": "8,31",
+   "expression": "R = 8,31",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 49,
+   "evidence": "pV=\"RT.",
+   "lhs": "pV",
+   "rhs": "\"RT",
+   "expression": "pV = \"RT",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 49,
+   "evidence": "Pi = P2",
+   "lhs": "Pi",
+   "rhs": "P2",
+   "expression": "Pi = P2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 50,
+   "evidence": "U=Er +e,.",
+   "lhs": "U",
+   "rhs": "Er +e",
+   "expression": "U = Er +e",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 50,
+   "evidence": "U = Ek + Ek2 +...+ Ekn",
+   "lhs": "U",
+   "rhs": "Ek + Ek2 +...+ Ekn",
+   "expression": "U = Ek + Ek2 +...+ Ekn",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "AU = U2 - U.",
+   "lhs": "AU",
+   "rhs": "U2 - U",
+   "expression": "AU = U2 - U",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "A= F.Ah.",
+   "lhs": "A",
+   "rhs": "F.Ah",
+   "expression": "A = F.Ah",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "F=p·S",
+   "lhs": "F",
+   "rhs": "p·S",
+   "expression": "F = p·S",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 54,
+   "evidence": "A= R△T.",
+   "lhs": "A",
+   "rhs": "R△T",
+   "expression": "A = R△T",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "Q= mc(tz -t)",
+   "lhs": "Q",
+   "rhs": "mc(tz -t)",
+   "expression": "Q = mc(tz -t)",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "g = 9,81 m/s2",
+   "lhs": "g",
+   "rhs": "9,81 m/s2",
+   "expression": "g = 9,81 m/s2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "c = 4200 J/ (kg·K).",
+   "lhs": "c",
+   "rhs": "4200 J/ (kg·K)",
+   "expression": "c = 4200 J/ (kg·K)",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "A=125-103",
+   "lhs": "A",
+   "rhs": "125-103",
+   "expression": "A = 125-103",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "ti= 15 °℃",
+   "lhs": "ti",
+   "rhs": "15 °℃",
+   "expression": "ti = 15 °℃",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "t2= 100 °℃",
+   "lhs": "t2",
+   "rhs": "100 °℃",
+   "expression": "t2 = 100 °℃",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "c= 460 J/(kg·K) ga teng.",
+   "lhs": "c",
+   "rhs": "460 J/(kg·K) ga teng",
+   "expression": "c = 460 J/(kg·K) ga teng",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "n= 0,6",
+   "lhs": "n",
+   "rhs": "0,6",
+   "expression": "n = 0,6",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "Q= q·m.",
+   "lhs": "Q",
+   "rhs": "q·m",
+   "expression": "Q = q·m",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "Q=AU+A",
+   "lhs": "Q",
+   "rhs": "AU+A",
+   "expression": "Q = AU+A",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "Q = A.",
+   "lhs": "Q",
+   "rhs": "A",
+   "expression": "Q = A",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "Q=U+p-AV.",
+   "lhs": "Q",
+   "rhs": "U+p-AV",
+   "expression": "Q = U+p-AV",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "Q = △U.",
+   "lhs": "Q",
+   "rhs": "△U",
+   "expression": "Q = △U",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "A =- AU.",
+   "lhs": "A",
+   "rhs": "- AU",
+   "expression": "A = - AU",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "Q=0",
+   "lhs": "Q",
+   "rhs": "0",
+   "expression": "Q = 0",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "Q=△U+A",
+   "lhs": "Q",
+   "rhs": "△U+A",
+   "expression": "Q = △U+A",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "AU=U,-U.",
+   "lhs": "AU",
+   "rhs": "U,-U",
+   "expression": "AU = U,-U",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "A= Q1 - Q2",
+   "lhs": "A",
+   "rhs": "Q1 - Q2",
+   "expression": "A = Q1 - Q2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "t2 = 130 °℃C,",
+   "lhs": "t2",
+   "rhs": "130 °℃C",
+   "expression": "t2 = 130 °℃C",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "n= 0,3",
+   "lhs": "n",
+   "rhs": "0,3",
+   "expression": "n = 0,3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "c = 4200",
+   "lhs": "c",
+   "rhs": "4200",
+   "expression": "c = 4200",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 90,
+   "evidence": "Qi= mi'q ga teng.",
+   "lhs": "Qi",
+   "rhs": "mi'q ga teng",
+   "expression": "Qi = mi'q ga teng",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 90,
+   "evidence": "P=n.p.V.qv",
+   "lhs": "P",
+   "rhs": "n.p.V.qv",
+   "expression": "P = n.p.V.qv",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 95,
+   "evidence": "F=ol.",
+   "lhs": "F",
+   "rhs": "ol",
+   "expression": "F = ol",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 96,
+   "evidence": "mog=ol.",
+   "lhs": "mog",
+   "rhs": "ol",
+   "expression": "mog = ol",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "W= o s.",
+   "lhs": "W",
+   "rhs": "o s",
+   "expression": "W = o s",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "p = 800 kg/m3",
+   "lhs": "p",
+   "rhs": "800 kg/m3",
+   "expression": "p = 800 kg/m3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "F= 2αl",
+   "lhs": "F",
+   "rhs": "2αl",
+   "expression": "F = 2αl",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "p = 1000 kg/m3",
+   "lhs": "p",
+   "rhs": "1000 kg/m3",
+   "expression": "p = 1000 kg/m3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "W= 2.4.10-2.4.3,14.",
+   "lhs": "W",
+   "rhs": "2.4.10-2.4.3,14",
+   "expression": "W = 2.4.10-2.4.3,14",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "W= 2 o S;",
+   "lhs": "W",
+   "rhs": "2 o S",
+   "expression": "W = 2 o S",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "S = 4元 R2;",
+   "lhs": "S",
+   "rhs": "4元 R2",
+   "expression": "S = 4元 R2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "α= E·[e",
+   "lhs": "α",
+   "rhs": "E·[e",
+   "expression": "α = E·[e",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "F=E.",
+   "lhs": "F",
+   "rhs": "E",
+   "expression": "F = E",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "F=mg",
+   "lhs": "F",
+   "rhs": "mg",
+   "expression": "F = mg",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "O=E",
+   "lhs": "O",
+   "rhs": "E",
+   "expression": "O = E",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "α = 1,7:108 Pa",
+   "lhs": "α",
+   "rhs": "1,7:108 Pa",
+   "expression": "α = 1,7:108 Pa",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "p = 7800 kg/m3",
+   "lhs": "p",
+   "rhs": "7800 kg/m3",
+   "expression": "p = 7800 kg/m3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "g= 10 m/s2.",
+   "lhs": "g",
+   "rhs": "10 m/s2",
+   "expression": "g = 10 m/s2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 115,
+   "evidence": "ti = 20 °℃",
+   "lhs": "ti",
+   "rhs": "20 °℃",
+   "expression": "ti = 20 °℃",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 117,
+   "evidence": "Qb = r.m.",
+   "lhs": "Qb",
+   "rhs": "r.m",
+   "expression": "Qb = r.m",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 125,
+   "evidence": "t = 16 °℃",
+   "lhs": "t",
+   "rhs": "16 °℃",
+   "expression": "t = 16 °℃",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 125,
+   "evidence": "Φ = 70 %",
+   "lhs": "Φ",
+   "rhs": "70 %",
+   "expression": "Φ = 70 %",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 125,
+   "evidence": "Pt = 13,6 g/m3.",
+   "lhs": "Pt",
+   "rhs": "13,6 g/m3",
+   "expression": "Pt = 13,6 g/m3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 125,
+   "evidence": "t= 17°℃",
+   "lhs": "t",
+   "rhs": "17°℃",
+   "expression": "t = 17°℃",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 125,
+   "evidence": "ti = 20 ℃",
+   "lhs": "ti",
+   "rhs": "20 ℃",
+   "expression": "ti = 20 ℃",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 125,
+   "evidence": "t2=8℃",
+   "lhs": "t2",
+   "rhs": "8℃",
+   "expression": "t2 = 8℃",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 131,
+   "evidence": "c = D/t dan yorug'lik tezligini aniqladi.",
+   "lhs": "c",
+   "rhs": "D/t dan yorug'lik tezligini aniqladi",
+   "expression": "c = D/t dan yorug'lik tezligini aniqladi",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 133,
+   "evidence": "c = 3·10° m/s deb olamiz.",
+   "lhs": "c",
+   "rhs": "3·10° m/s deb olamiz",
+   "expression": "c = 3·10° m/s deb olamiz",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 137,
+   "evidence": "α= 00",
+   "lhs": "α",
+   "rhs": "00",
+   "expression": "α = 00",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 137,
+   "evidence": "β= 09",
+   "lhs": "β",
+   "rhs": "09",
+   "expression": "β = 09",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "n21 = V3.",
+   "lhs": "n21",
+   "rhs": "V3",
+   "expression": "n21 = V3",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "ni= 1",
+   "lhs": "ni",
+   "rhs": "1",
+   "expression": "ni = 1",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 139,
+   "evidence": "ni= ~2.",
+   "lhs": "ni",
+   "rhs": "~2",
+   "expression": "ni = ~2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "α= 370",
+   "lhs": "α",
+   "rhs": "370",
+   "expression": "α = 370",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "n2=1",
+   "lhs": "n2",
+   "rhs": "1",
+   "expression": "n2 = 1",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "d=80",
+   "lhs": "d",
+   "rhs": "80",
+   "expression": "d = 80",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "f=F",
+   "lhs": "f",
+   "rhs": "F",
+   "expression": "f = F",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 149,
+   "evidence": "K = 1/2.",
+   "lhs": "K",
+   "rhs": "1/2",
+   "expression": "K = 1/2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 149,
+   "evidence": "f=d.K",
+   "lhs": "f",
+   "rhs": "d.K",
+   "expression": "f = d.K",
+   "book": "9-sinf_Fizika"
+  }
+ ]
+}

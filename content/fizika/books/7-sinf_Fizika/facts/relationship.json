@@ -1,0 +1,23 @@
+{
+ "book": "7-sinf_Fizika",
+ "kind": "relationship",
+ "count": 2,
+ "items": [
+  {
+   "kind": "relationship",
+   "page": 73,
+   "evidence": "Aravacha 1 m yo‘lni t = 6,5 s da bosib o‘tganini, hisob-kitoblar esa tez- Nyutonning ikkinchi qonuni formulasi vektor ko‘rinishda quyidagicha ifodalanish a ≈ 0,05 m/s2 ekanligini ko‘rsatadi.",
+   "law": "Nyutonning ikkinchi qonuni",
+   "formula": "F = ma",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "relationship",
+   "page": 94,
+   "evidence": "Nyutonning ikkinchi qonuni formulasidagi a tezlanishni g erkin tushish tezlanishi bilan almashtirib, m massali jismning og‘irlik kuchini quyidagicha ifodalash mumkin: F = mg.",
+   "law": "Nyutonning ikkinchi qonuni",
+   "formula": "F = mg",
+   "book": "7-sinf_Fizika"
+  }
+ ]
+}

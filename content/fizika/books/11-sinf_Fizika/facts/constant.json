@@ -1,0 +1,142 @@
+{
+ "book": "11-sinf_Fizika",
+ "kind": "constant",
+ "count": 15,
+ "items": [
+  {
+   "kind": "constant",
+   "page": 20,
+   "evidence": "Berilgan: Formulasi: Yechilishi: B = 12 mT = 12·10–3 T F = euBsinα, 1,6⋅10−19⋅12⋅10−3⋅4⋅10−2 m L u = = e = 1,6 · 10–19 C mu2 9,1⋅10−31 s F = , R = 4 cm = 4·10–2 m mik R m F = F ; =8,4⋅107 .",
+   "symbol": "e",
+   "value": "1,6 · 10",
+   "unit": "",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 30,
+   "evidence": "∆Ф = 5 mWb = 5 · 10–3 Wb 0,25⋅0,2 E ∆Ф R = 0,25 Ω I = i = – Javobi: I = 0,1 A.",
+   "symbol": "R",
+   "value": "0,25",
+   "unit": "",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 96,
+   "evidence": "Agar n = k (k = 0,1,2...) 2k1 bo‘lsa, nurlar uchrashganda bir-birini kuchaytiradi.",
+   "symbol": "k",
+   "value": "0,1",
+   "unit": "",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 136,
+   "evidence": "b – Vin doimiysi bo‘lib, b = 2,898 · 10–3 m · K ga teng.",
+   "symbol": "b",
+   "value": "2,898 · 10",
+   "unit": "",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 137,
+   "evidence": "Plank nazariyasiga ko‘ra, kvant energiyasi yorug‘lik chastotasiga to‘g‘ri proporsional: E = hv, (6–2) bu yerda: h – Plank doimiysi bo‘lib, h = 6,626 · 10–34 J · s ga teng.",
+   "symbol": "h",
+   "value": "6,626 · 10",
+   "unit": "",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 141,
+   "evidence": "Shuning uchun ham Plank doimiysining amalda eV larda ifodalangan qiymati qo‘llaniladi: h = 4,136 · 10–15 eV · s.",
+   "symbol": "h",
+   "value": "4,136 · 10",
+   "unit": "",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 147,
+   "evidence": "λ= 7,6·10–19 J +0,45·10–19 J h = 6,6 · 10-34 J · s c c = 3 · 108 m/s hc =A+E Topish kerak: λ k Javobi: λ ≈ 2,46 · 10–7 m.",
+   "symbol": "h",
+   "value": "6,6 · 10-34",
+   "unit": "J",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 147,
+   "evidence": "h = 6,6 · 10–63 J · s.",
+   "symbol": "h",
+   "value": "6,6 · 10",
+   "unit": "",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 148,
+   "evidence": "h = 4,1 · 10–5 eV · s.",
+   "symbol": "h",
+   "value": "4,1 · 10",
+   "unit": "",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 149,
+   "evidence": "h = 6,63 · 10–34 J · s A) 10–26; B) 10–42; C) 10–34; D) 1,6 · 10–35.",
+   "symbol": "h",
+   "value": "6,63 · 10",
+   "unit": "",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 153,
+   "evidence": "(7–1) m2 n2 Bu yerda: R = 3,29 · 1015 Hz – Ridberg doimiysi, m va n doimiy sonlar, ular mos holda m = 1, 2, 3, 4, ...",
+   "symbol": "R",
+   "value": "3,29 · 1015",
+   "unit": "Hz",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 186,
+   "evidence": "A) R = 1,097·107 m–1; B) R = 3,1·107 m–1; C) R = 3,29·1015 m–1; D) R = 6,0·1012 m–1.",
+   "symbol": "R",
+   "value": "1,097·107",
+   "unit": "m",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 186,
+   "evidence": "A) R = 1,097·107 m–1; B) R = 3,1·107 m–1; C) R = 3,29·1015 m–1; D) R = 6,0·1012 m–1.",
+   "symbol": "R",
+   "value": "3,1·107",
+   "unit": "m",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 186,
+   "evidence": "A) R = 1,097·107 m–1; B) R = 3,1·107 m–1; C) R = 3,29·1015 m–1; D) R = 6,0·1012 m–1.",
+   "symbol": "R",
+   "value": "3,29·1015",
+   "unit": "m",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 186,
+   "evidence": "A) R = 1,097·107 m–1; B) R = 3,1·107 m–1; C) R = 3,29·1015 m–1; D) R = 6,0·1012 m–1.",
+   "symbol": "R",
+   "value": "6,0·1012",
+   "unit": "m",
+   "book": "11-sinf_Fizika"
+  }
+ ]
+}

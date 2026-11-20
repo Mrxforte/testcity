@@ -1,6 +1,6 @@
 """Import one textbook question bank (100 000 items) into this backend.
 
-Source: a bank archive (testcity/content/banks/<book>.ndjson.xz) or a plain
+Source: a bank archive (testcity/content/tarix/banks/<book>.ndjson.xz) or a plain
 .ndjson produced by the content pipeline; facts are validated against the
 textbook. Use `manage.py restore_content` to import every book at once.
 
@@ -23,7 +23,7 @@ from api.directions import (
     direction_for_combination, is_fact_question, is_war_question, refresh_counts,
 )
 
-CONTENT = Path(__file__).resolve().parents[3] / "content"
+CONTENT = Path(__file__).resolve().parents[3] / "content" / "tarix"
 DEFAULT_NDJSON = CONTENT / "banks" / "7-sinf_Jahon_tarixi.ndjson.xz"
 DEFAULT_TOPICS = CONTENT / "books" / "7-sinf_Jahon_tarixi" / "source" / "topics.json"
 

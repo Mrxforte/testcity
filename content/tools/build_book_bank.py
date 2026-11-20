@@ -4,7 +4,7 @@ Usage:
   python content/tools/build_book_bank.py 8-sinf_Jahon_tarixi --grade 8 --subject jahon \
       --prefix j8j --target 100000
 
-Book folder layout (content/books/<name>/):
+Book folder layout (content/tarix/books/<name>/):
   source/topics.json
   facts/*.json
   generated/questions.ndjson
@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BOOKS = ROOT / "books"
+BOOKS = ROOT / "tarix" / "books"
 TOOLS = ROOT / "tools"
 
 

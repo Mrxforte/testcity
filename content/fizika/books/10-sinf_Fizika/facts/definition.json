@@ -1,0 +1,935 @@
+{
+ "book": "10-sinf_Fizika",
+ "kind": "definition",
+ "count": 116,
+ "items": [
+  {
+   "kind": "definition",
+   "page": 4,
+   "evidence": "Bunday taxminlar ilmiy gipoteza deyiladi.",
+   "term": "ilmiy gipoteza",
+   "definition": "Bunday taxminlar ilmiy gipoteza deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 4,
+   "evidence": "Bu ideal vaziyat ilmiy ideallashtirish deyiladi.",
+   "term": "vaziyat ilmiy ideallashtirish",
+   "definition": "Bu ideal vaziyat ilmiy ideallashtirish deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 5,
+   "evidence": "Keng qamrovli hodisalarni tushuntiradigan qonunlar to‘plami ilmiy nazariya deyiladi.",
+   "term": "to‘plami ilmiy nazariya",
+   "definition": "Keng qamrovli hodisalarni tushuntiradigan qonunlar to‘plami ilmiy nazariya deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 7,
+   "evidence": "Bunga harakatlarning mustaqillik prinsipi deyiladi.",
+   "term": "mustaqillik prinsipi",
+   "definition": "Bunga harakatlarning mustaqillik prinsipi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 8,
+   "evidence": "Jismning bunday harakati pastga qarab vertikal harakat deyiladi.",
+   "term": "qarab vertikal harakat",
+   "definition": "Jismning bunday harakati pastga qarab vertikal harakat deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 11,
+   "evidence": "nuqtaning vaqt birligi ichida yoy bo‘ylab bosib o‘tgan yo‘liga son jihatdan teng bo‘lgan kattalikka chiziqli tezlik deyiladi va quyidagicha ifodalanadi.",
+   "term": "chiziqli tezlik",
+   "definition": "nuqtaning vaqt birligi ichida yoy bo‘ylab bosib o‘tgan yo‘liga son jihatdan teng bo‘lgan kattalikka chiziqli tezlik deyiladi va quyidagicha ifodalanadi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 11,
+   "evidence": "Aylana bo‘ylab tekis harakatda aylana radiusi burilish burchagining shu burilish uchun ketgan vaqtga nisbati burchak tezlik deyiladi: .",
+   "term": "nisbati burchak tezlik",
+   "definition": "Aylana bo‘ylab tekis harakatda aylana radiusi burilish burchagining shu burilish uchun ketgan vaqtga nisbati burchak tezlik deyiladi: .",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 12,
+   "evidence": "Aylana bo‘ylab harakatlanayotgan jismning burchak tezligi vaqt davomida o‘zgarib turadigan harakat o‘zgaruv chan aylanma harakat deyiladi.",
+   "term": "chan aylanma harakat",
+   "definition": "Aylana bo‘ylab harakatlanayotgan jismning burchak tezligi vaqt davomida o‘zgarib turadigan harakat o‘zgaruv chan aylanma harakat deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 12,
+   "evidence": "Burchak tezlik o‘zgarishining shu o‘zgarish uchun ketgan vaqtga nisbati bilan o‘lchanadigan kattalikka burchak tezlanish deyiladi.",
+   "term": "burchak tezlanish",
+   "definition": "Burchak tezlik o‘zgarishining shu o‘zgarish uchun ketgan vaqtga nisbati bilan o‘lchanadigan kattalikka burchak tezlanish deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 13,
+   "evidence": "Aylanma harakatning burchak tezligi aylanish jarayonida bir tekis kamayib borsa, bunday aylanma harakat tekis sekinlanuvchan deyiladi va ε < 0 bo‘ladi (1.4-b rasm).",
+   "term": "harakat tekis sekinlanuvchan",
+   "definition": "Aylanma harakatning burchak tezligi aylanish jarayonida bir tekis kamayib borsa, bunday aylanma harakat tekis sekinlanuvchan deyiladi va ε < 0 bo‘ladi (1.4-b rasm).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 16,
+   "evidence": "Harakat uzatuvchi shkiv (g‘ildirak)ni yetaklovchi va harakatni qabul qiluvchi shkiv (g‘ildirak) yetaklanuvchi shkiv deyiladi.",
+   "term": "yetaklanuvchi shkiv",
+   "definition": "Harakat uzatuvchi shkiv (g‘ildirak)ni yetaklovchi va harakatni qabul qiluvchi shkiv (g‘ildirak) yetaklanuvchi shkiv deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 16,
+   "evidence": "Har xil diametri ikkita tishli g‘ildirakning tishlarini bir-biriga kiygizish orqali aylanma harakatni uzatish usuli tishli uzatish deb ataladi (1.8-rasm).",
+   "term": "usuli tishli uzatish",
+   "definition": "Har xil diametri ikkita tishli g‘ildirakning tishlarini bir-biriga kiygizish orqali aylanma harakatni uzatish usuli tishli uzatish deb ataladi (1.8-rasm).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 29,
+   "evidence": "Jismlarning bir-biri bilan o‘zaro ta’sirlashish jarayoniga – o‘zaro ta’sir deyiladi.",
+   "term": "– o‘zaro ta’sir",
+   "definition": "Jismlarning bir-biri bilan o‘zaro ta’sirlashish jarayoniga – o‘zaro ta’sir deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 30,
+   "evidence": "Nuytonning ta’biricha, mexanikada, jismlarning bir-biriga ta’siri natijasida tezlanish olishiga sabab bo‘ladigan miqdoriy o‘lchamga kuch deyiladi.",
+   "term": "miqdoriy o‘lchamga kuch",
+   "definition": "Nuytonning ta’biricha, mexanikada, jismlarning bir-biriga ta’siri natijasida tezlanish olishiga sabab bo‘ladigan miqdoriy o‘lchamga kuch deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 31,
+   "evidence": "Jismga tegishli nisbat bilan o‘lchanadigan kattalikka inert massa deyiladi.",
+   "term": "inert massa",
+   "definition": "Jismga tegishli nisbat bilan o‘lchanadigan kattalikka inert massa deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 33,
+   "evidence": "T inch holatda turgan yoki nisbatan to‘g‘ri chiziqli tekis harakatlanayotgan sanoq sistemalari inersial sanoq sistemalari deyiladi.",
+   "term": "inersial sanoq sistemalari",
+   "definition": "T inch holatda turgan yoki nisbatan to‘g‘ri chiziqli tekis harakatlanayotgan sanoq sistemalari inersial sanoq sistemalari deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 34,
+   "evidence": "Bunga Galileyning tezliklarni qo‘shish qoidasi deyiladi.",
+   "term": "qo‘shish qoidasi",
+   "definition": "Bunga Galileyning tezliklarni qo‘shish qoidasi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 35,
+   "evidence": "Bunday sistemalar noinersial sanoq sistemalari deyiladi.",
+   "term": "noinersial sanoq sistemalari",
+   "definition": "Bunday sistemalar noinersial sanoq sistemalari deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 37,
+   "evidence": "Bu tezlik birinchi kosmik tezlik deyiladi.",
+   "term": "birinchi kosmik tezlik",
+   "definition": "Bu tezlik birinchi kosmik tezlik deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 38,
+   "evidence": "Yer Bunday orbita geostatsionar orbita deyiladi.",
+   "term": "orbita geostatsionar orbita",
+   "definition": "Yer Bunday orbita geostatsionar orbita deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 40,
+   "evidence": "Jismning tayanchga yoki osmaga ko‘rsatadigan kuchi nolga teng bo‘la digan, ya’ni og‘irligi yo‘qoladigan holatga vaznsizlik deyiladi.",
+   "term": "yo‘qoladigan holatga vaznsizlik",
+   "definition": "Jismning tayanchga yoki osmaga ko‘rsatadigan kuchi nolga teng bo‘la digan, ya’ni og‘irligi yo‘qoladigan holatga vaznsizlik deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 40,
+   "evidence": "Bu holatga ortiqcha yuklama deyiladi.",
+   "term": "ortiqcha yuklama",
+   "definition": "Bu holatga ortiqcha yuklama deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 48,
+   "evidence": "Kuchning shu kuch ta’siri yo‘nalishida ro‘y bergan ko‘chishga skalyar ko‘paytmasiga teng bo‘lgan kattalik mexanik ish deyiladi, ya’ni → A = (F · s→) = F ·s · cosα.",
+   "term": "kattalik mexanik ish",
+   "definition": "Kuchning shu kuch ta’siri yo‘nalishida ro‘y bergan ko‘chishga skalyar ko‘paytmasiga teng bo‘lgan kattalik mexanik ish deyiladi, ya’ni → A = (F · s→) = F ·s · cosα.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 50,
+   "evidence": "Bunday kuchlarga potensial yoki konservativ kuchlar deyiladi.",
+   "term": "yoki konservativ kuchlar",
+   "definition": "Bunday kuchlarga potensial yoki konservativ kuchlar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 50,
+   "evidence": "Bu kuchlarning maydoni esa potensial maydon deyiladi.",
+   "term": "esa potensial maydon",
+   "definition": "Bu kuchlarning maydoni esa potensial maydon deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 50,
+   "evidence": "(3.5) k P Bunda mexanik energiyaning saqlanish qonuni deyiladi.",
+   "term": "saqlanish qonuni",
+   "definition": "(3.5) k P Bunda mexanik energiyaning saqlanish qonuni deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 50,
+   "evidence": "Shuning uchun ham bu qonunga energiyaning saqlanish va aylanish qonuni ham deyiladi.",
+   "term": "aylanish qonuni ham",
+   "definition": "Shuning uchun ham bu qonunga energiyaning saqlanish va aylanish qonuni ham deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 51,
+   "evidence": "Foydali ishning to‘la ishga nisbati foydali ish koeffi tsiyenti (FIK) deb ataladi va η harfi bilan belgilanadi.",
+   "term": "deb",
+   "definition": "Foydali ishning to‘la ishga nisbati foydali ish koeffi tsiyenti (FIK) deb ataladi va η harfi bilan belgilanadi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 58,
+   "evidence": "Jismning boshlang‘ich va oxirgi holatiga bog‘liq bo‘ladigan kuchlarga … kuchlar deyiladi.",
+   "term": "kuchlarga … kuchlar",
+   "definition": "Jismning boshlang‘ich va oxirgi holatiga bog‘liq bo‘ladigan kuchlarga … kuchlar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 61,
+   "evidence": "Jismni muvozanat holatidan chetga chiqaril ganda, uni dastlabki vaziyatiga qaytaruvchi kuch hosil bo‘ladigan muvozanatga turg‘un muvozanat deyiladi (4.4-a rasm).",
+   "term": "turg‘un muvozanat",
+   "definition": "Jismni muvozanat holatidan chetga chiqaril ganda, uni dastlabki vaziyatiga qaytaruvchi kuch hosil bo‘ladigan muvozanatga turg‘un muvozanat deyiladi (4.4-a rasm).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 61,
+   "evidence": "Jismni muvozanat holatidan chetga chiqarilganda, uni dastlabki vaziyatidan uzoqlashtiruvchi kuch hosil bo‘ladigan muvozanatga turg‘unmas muvozanat deyiladi (4.4-b rasm).",
+   "term": "turg‘unmas muvozanat",
+   "definition": "Jismni muvozanat holatidan chetga chiqarilganda, uni dastlabki vaziyatidan uzoqlashtiruvchi kuch hosil bo‘ladigan muvozanatga turg‘unmas muvozanat deyiladi (4.4-b rasm).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 62,
+   "evidence": "Jismni muvozanat holatidan chetga chiqarilganda, uning holatini o‘zgartiradigan hech qanday kuch hosil bo‘lmasa farqsiz muvozanat deyiladi (4.4-d rasm).",
+   "term": "bo‘lmasa farqsiz muvozanat",
+   "definition": "Jismni muvozanat holatidan chetga chiqarilganda, uning holatini o‘zgartiradigan hech qanday kuch hosil bo‘lmasa farqsiz muvozanat deyiladi (4.4-d rasm).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 63,
+   "evidence": "Kuch qo‘yilgan nuqtadan, aylanish o‘qigacha bo‘lgan eng qisqa masofaga kuch yelkasi deb ataladi.",
+   "term": "kuch yelkasi",
+   "definition": "Kuch qo‘yilgan nuqtadan, aylanish o‘qigacha bo‘lgan eng qisqa masofaga kuch yelkasi deb ataladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 64,
+   "evidence": "Kuchning kuch yelkasiga ko‘paytmasiga kuch momenti deyiladi: M = F · l, Kuch momenti birligi [M] = 1 N · m.",
+   "term": "kuch momenti",
+   "definition": "Kuchning kuch yelkasiga ko‘paytmasiga kuch momenti deyiladi: M = F · l, Kuch momenti birligi [M] = 1 N · m.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 69,
+   "evidence": "Bunday oqim qatlamli yoki laminar oqim deyiladi.",
+   "term": "yoki laminar oqim",
+   "definition": "Bunday oqim qatlamli yoki laminar oqim deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 69,
+   "evidence": "Unga tashlangan mayda cho‘plar, barglar harakati kuzatilsa, ko‘pchilik joylarida girdob, ya’ni uyurma ko‘rinishidagi harakatlar hosil bo‘ladi (4.15-rasm.) Bunday oqimga turbulent oqim deyiladi.",
+   "term": "turbulent oqim",
+   "definition": "Unga tashlangan mayda cho‘plar, barglar harakati kuzatilsa, ko‘pchilik joylarida girdob, ya’ni uyurma ko‘rinishidagi harakatlar hosil bo‘ladi (4.15-rasm.) Bunday oqimga turbulent oqim deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 70,
+   "evidence": "Bunga siqilmas suyuqlik uchun oqim uzluksizligi tenglamasi deyiladi.",
+   "term": "oqim uzluksizligi tenglamasi",
+   "definition": "Bunga siqilmas suyuqlik uchun oqim uzluksizligi tenglamasi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 71,
+   "evidence": "(4.8) 1 1 2 2 2 2 Bu ideal suyuqlik yoki gaz oqimi uchun Bernulli tenglamasi deyiladi.",
+   "term": "uchun Bernulli tenglamasi",
+   "definition": "(4.8) 1 1 2 2 2 2 Bu ideal suyuqlik yoki gaz oqimi uchun Bernulli tenglamasi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 72,
+   "evidence": "Bu bosim dinamik bosimga bog‘liq deyiladi.",
+   "term": "dinamik bosimga bog‘liq",
+   "definition": "Bu bosim dinamik bosimga bog‘liq deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 73,
+   "evidence": "Bunga Magnus effekti deyiladi (4.21-rasm).",
+   "term": "Bunga Magnus effekti",
+   "definition": "Bunga Magnus effekti deyiladi (4.21-rasm).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 73,
+   "evidence": "(4.10) Bunga ideal suyuqlik uchun Torrichelli formulasi deyiladi.",
+   "term": "uchun Torrichelli formulasi",
+   "definition": "(4.10) Bunga ideal suyuqlik uchun Torrichelli formulasi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 79,
+   "evidence": "Bunday harakatlar davriy harakatlar deyiladi.",
+   "term": "davriy harakatlar",
+   "definition": "Bunday harakatlar davriy harakatlar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 79,
+   "evidence": "Jismning bunday harakati tebranma harakat yoki qisqacha tebranishlar deyiladi.",
+   "term": "yoki qisqacha tebranishlar",
+   "definition": "Jismning bunday harakati tebranma harakat yoki qisqacha tebranishlar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 79,
+   "evidence": "Muvozanat vaziyatidan chiqarilgan jismning o‘z-o‘zidan ichki kuchlar ta’sirida qiladigan tebranishlari xususiy (erkin) tebranishlar deyiladi.",
+   "term": "tebranishlar",
+   "definition": "Muvozanat vaziyatidan chiqarilgan jismning o‘z-o‘zidan ichki kuchlar ta’sirida qiladigan tebranishlari xususiy (erkin) tebranishlar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 80,
+   "evidence": "Vaqt davomida parametrlari sinus yoki kosinuslar qonuni bo‘yicha o‘zgaradigan tebranishlar garmonik tebranishlar deyiladi.",
+   "term": "garmonik tebranishlar",
+   "definition": "Vaqt davomida parametrlari sinus yoki kosinuslar qonuni bo‘yicha o‘zgaradigan tebranishlar garmonik tebranishlar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 80,
+   "evidence": "Bu shartlar tebranma harakatning ro‘y berish shartlari deyiladi.",
+   "term": "ro‘y berish shartlari",
+   "definition": "Bu shartlar tebranma harakatning ro‘y berish shartlari deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 82,
+   "evidence": "PRUJINALI VA MATEMATIK MAYATNIKLAR Davriy tebranma harakat qiladigan jism yoki jismlar sistemasi mayatnik deyiladi.",
+   "term": "sistemasi mayatnik",
+   "definition": "PRUJINALI VA MATEMATIK MAYATNIKLAR Davriy tebranma harakat qiladigan jism yoki jismlar sistemasi mayatnik deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 82,
+   "evidence": "yukdan iborat tizimga prujinali mayatnik deyiladi (5.3-rasm).",
+   "term": "prujinali mayatnik",
+   "definition": "yukdan iborat tizimga prujinali mayatnik deyiladi (5.3-rasm).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 83,
+   "evidence": "(5.12) prujinali mayatnikning siklik (davriy) chastotasini topish formulasi deyiladi.",
+   "term": "topish formulasi",
+   "definition": "(5.12) prujinali mayatnikning siklik (davriy) chastotasini topish formulasi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 84,
+   "evidence": "Cho‘zilmas va vaznsiz ipga osilgan hamda muvozanat vaziyati atrofi da davriy tebranma harakat qiluvchi moddiy nuqta matematik mayatnik deyiladi.",
+   "term": "nuqta matematik mayatnik",
+   "definition": "Cho‘zilmas va vaznsiz ipga osilgan hamda muvozanat vaziyati atrofi da davriy tebranma harakat qiluvchi moddiy nuqta matematik mayatnik deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 85,
+   "evidence": "(5.22) Matematik mayatnik tebranish davrini aniqlovchi bu formula Gyugens formulasi deb ataladi.",
+   "term": "formula Gyugens formulasi",
+   "definition": "(5.22) Matematik mayatnik tebranish davrini aniqlovchi bu formula Gyugens formulasi deb ataladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 88,
+   "evidence": "Tashqaridan davriy ravishda ta’sir etib turadigan kuch ta’sirida sodir bo‘ladigan tizimning tebranishlariga majburiy tebranishlar deyiladi.",
+   "term": "majburiy tebranishlar",
+   "definition": "Tashqaridan davriy ravishda ta’sir etib turadigan kuch ta’sirida sodir bo‘ladigan tizimning tebranishlariga majburiy tebranishlar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 88,
+   "evidence": "Bu majburiy tebranishlarni hosil qiluvchi davriy o‘zgaruvchi tashqi kuchga majburlovchi kuch deyiladi.",
+   "term": "majburlovchi kuch",
+   "definition": "Bu majburiy tebranishlarni hosil qiluvchi davriy o‘zgaruvchi tashqi kuchga majburlovchi kuch deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 89,
+   "evidence": "Tashqi majburlovchi kuch chastotasi, tebranuvchi sistemaning xususiy chastotasiga teng bo‘lganda, tebranishlar amplitudasining keskin ortib ketish hodisasiga rezonans deyiladi.",
+   "term": "ketish hodisasiga rezonans",
+   "definition": "Tashqi majburlovchi kuch chastotasi, tebranuvchi sistemaning xususiy chastotasiga teng bo‘lganda, tebranishlar amplitudasining keskin ortib ketish hodisasiga rezonans deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 90,
+   "evidence": "Energiya manbayidan ta’minlanishi tufayli so‘nmaydigan tebranishlar hosil qiladigan sistemalar avtotebranishli sistemalar deb ataladi.",
+   "term": "avtotebranishli sistemalar",
+   "definition": "Energiya manbayidan ta’minlanishi tufayli so‘nmaydigan tebranishlar hosil qiladigan sistemalar avtotebranishli sistemalar deb ataladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 90,
+   "evidence": "Sistemada tashqi davriy kuch ta’sirisiz ichki manba ta‘sirida bo‘la oladigan so‘nmas tebranishlar avtotebranishlar deb ataladi.",
+   "term": "so‘nmas tebranishlar avtotebranishlar",
+   "definition": "Sistemada tashqi davriy kuch ta’sirisiz ichki manba ta‘sirida bo‘la oladigan so‘nmas tebranishlar avtotebranishlar deb ataladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 90,
+   "evidence": "Qanday tebranishlarga majburiy tebranishlar deyiladi?",
+   "term": "majburiy tebranishlar",
+   "definition": "Qanday tebranishlarga majburiy tebranishlar deyiladi?",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 91,
+   "evidence": "To‘lqin tarqalayotgan muhitda zarralarning tebranish yo‘nalishi, to‘lqin tarqalish yo‘nalishi bilan bir o‘qda bo‘lsa, bunday to‘lqinga bo‘ylama to‘lqin deyiladi.",
+   "term": "bo‘ylama to‘lqin",
+   "definition": "To‘lqin tarqalayotgan muhitda zarralarning tebranish yo‘nalishi, to‘lqin tarqalish yo‘nalishi bilan bir o‘qda bo‘lsa, bunday to‘lqinga bo‘ylama to‘lqin deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 92,
+   "evidence": "To‘lqin tarqalayotgan muhitda zarralarning tebranish yo‘nalishi, to‘lqin tarqalish yo‘nalishiga perpendikulyar bo‘lsa, bunday to‘lqinga ko‘ndalang to‘lqin deyiladi.",
+   "term": "ko‘ndalang to‘lqin",
+   "definition": "To‘lqin tarqalayotgan muhitda zarralarning tebranish yo‘nalishi, to‘lqin tarqalish yo‘nalishiga perpendikulyar bo‘lsa, bunday to‘lqinga ko‘ndalang to‘lqin deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 93,
+   "evidence": "Ikkita bir-biriga eng yaqin oraliqda joylashgan va bir xil fazada tebranayotgan nuqtalar orasidagi masofaga to‘lqin uzunligi deyiladi.",
+   "term": "to‘lqin uzunligi",
+   "definition": "Ikkita bir-biriga eng yaqin oraliqda joylashgan va bir xil fazada tebranayotgan nuqtalar orasidagi masofaga to‘lqin uzunligi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 93,
+   "evidence": "Birinchi va o‘n uchinchi shar, ikkinchi va o‘n to‘rtinchi, uchinchi va o‘n beshinchi sharlar orasidagi masofa bitta to‘lqin uzunligiga teng deyiladi.",
+   "term": "to‘lqin uzunligiga teng",
+   "definition": "Birinchi va o‘n uchinchi shar, ikkinchi va o‘n to‘rtinchi, uchinchi va o‘n beshinchi sharlar orasidagi masofa bitta to‘lqin uzunligiga teng deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 94,
+   "evidence": "Bunday to‘lqinlar – tovush to‘lqinlari yoki tovush dеb ataladi.",
+   "term": "yoki tovush dеb",
+   "definition": "Bunday to‘lqinlar – tovush to‘lqinlari yoki tovush dеb ataladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 94,
+   "evidence": "Chastotasi 20 Hz dan kichik bo‘lgan to‘lqinlar infratovush dеb ataladi va buni inson sеzmaydi.",
+   "term": "infratovush dеb",
+   "definition": "Chastotasi 20 Hz dan kichik bo‘lgan to‘lqinlar infratovush dеb ataladi va buni inson sеzmaydi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 94,
+   "evidence": "Chastotasi 20 kHz dan yuqori bo‘l gan tovush to‘lqinlari ultrato vush lar deyiladi.",
+   "term": "ultrato vush lar",
+   "definition": "Chastotasi 20 kHz dan yuqori bo‘l gan tovush to‘lqinlari ultrato vush lar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 99,
+   "evidence": "Shu sababli mexanik energiyaning bir qismi hamma vaqt issiqlikka aylanadi va qaytmas bo‘lib atrof-muhitga sochilib ketadi, demak, atrofdagi jismlarda o‘zgarish sodir bo‘ladi, shuning uchun jarayon qaytmas deyiladi.",
+   "term": "uchun jarayon qaytmas",
+   "definition": "Shu sababli mexanik energiyaning bir qismi hamma vaqt issiqlikka aylanadi va qaytmas bo‘lib atrof-muhitga sochilib ketadi, demak, atrofdagi jismlarda o‘zgarish sodir bo‘ladi, shuning uchun jarayon qaytmas deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 103,
+   "evidence": "Atrof-muhit bilan issiqlik miqdori almashmasdan ro‘y beradigan jarayonga adiabatik jarayon deyiladi.",
+   "term": "adiabatik jarayon",
+   "definition": "Atrof-muhit bilan issiqlik miqdori almashmasdan ro‘y beradigan jarayonga adiabatik jarayon deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 104,
+   "evidence": "keyin kengayadi) ro‘y beradigan jarayon esa teskari sikl deyiladi.",
+   "term": "esa teskari sikl",
+   "definition": "keyin kengayadi) ro‘y beradigan jarayon esa teskari sikl deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 110,
+   "evidence": "Bevosita usul – bu turli tutunlar va gazlarni tozalab chiqarish; atmosferani kam ifl oslantiradigan yoqilg‘ilar – tabiiy gaz, oltingugurtsiz neft va boshqalardan foydalanish; benzinsiz yuradigan avtomobil dvigatellarini yaratish va hokazolar.",
+   "term": "Bevosita usul",
+   "definition": "turli tutunlar va gazlarni tozalab chiqarish",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 113,
+   "evidence": "jarayon deyiladi.",
+   "term": "jarayon",
+   "definition": "jarayon deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 116,
+   "evidence": "(7.1) 1 2 n Bu xulosa elektr zaryadining saqlanish qonuni deb ataladi.",
+   "term": "saqlanish qonuni",
+   "definition": "(7.1) 1 2 n Bu xulosa elektr zaryadining saqlanish qonuni deb ataladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 117,
+   "evidence": "(7.6) 1 2 3 n Bu elektr maydonning superpozitsiya prinsipi deyiladi.",
+   "term": "superpozitsiya prinsipi",
+   "definition": "(7.6) 1 2 3 n Bu elektr maydonning superpozitsiya prinsipi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 120,
+   "evidence": "Bu hodisaga ± – + – dielektrikning qutblanishi deyiladi.",
+   "term": "– dielektrikning qutblanishi",
+   "definition": "Bu hodisaga ± – + – dielektrikning qutblanishi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 120,
+   "evidence": "maydonning necha marta susayganligini ko‘rsatadigan kattalikka dielektrikning dielektrik singdiruvchanligi deyiladi: (7.7) U holda, dielektrik ichida joylashtirilgan nuqtaviy zaryaddan r masofada turgan nuqtadagi maydon kuchlanganligi ham ε marta kamayadi: .",
+   "term": "dielektrik singdiruvchanligi",
+   "definition": "maydonning necha marta susayganligini ko‘rsatadigan kattalikka dielektrikning dielektrik singdiruvchanligi deyiladi: (7.7) U holda, dielektrik ichida joylashtirilgan nuqtaviy zaryaddan r masofada turgan nuqtadagi maydon kuchlanganligi ham ε marta kamayadi: .",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 122,
+   "evidence": "(7.13) 1 2 Bu ifodadagi φ – φ ayirma nuqtalar orasidagi potensiallar farqidan iborat 1 2 bo‘lib, unga elektr kuchlanish deyiladi va quyidagi ko‘rinishda yoziladi: U = φ – φ .",
+   "term": "elektr kuchlanish",
+   "definition": "(7.13) 1 2 Bu ifodadagi φ – φ ayirma nuqtalar orasidagi potensiallar farqidan iborat 1 2 bo‘lib, unga elektr kuchlanish deyiladi va quyidagi ko‘rinishda yoziladi: U = φ – φ .",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 122,
+   "evidence": "Agar ushbu – nuqtalar birlashtirilib chiqilsa, hosil bo‘lgan sirt ekvipotensial sirt deyiladi.",
+   "term": "sirt ekvipotensial sirt",
+   "definition": "Agar ushbu – nuqtalar birlashtirilib chiqilsa, hosil bo‘lgan sirt ekvipotensial sirt deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 125,
+   "evidence": "Bir jinsli elektr maydonida zaryadni ko‘chirishda bajarilgan ish ko‘chish yo‘lining shakliga bog‘liq bo‘lmay, faqat zaryad ko‘chgan nuqtalarning boshlang‘ich va oxirgi vaziyatlari (ya’ni Δx) ga bog‘liq bo‘ladi, bunday maydon potensial maydon deyiladi.",
+   "term": "maydon potensial maydon",
+   "definition": "Bir jinsli elektr maydonida zaryadni ko‘chirishda bajarilgan ish ko‘chish yo‘lining shakliga bog‘liq bo‘lmay, faqat zaryad ko‘chgan nuqtalarning boshlang‘ich va oxirgi vaziyatlari (ya’ni Δx) ga bog‘liq bo‘ladi, bunday maydon potensial maydon deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 125,
+   "evidence": "Bajargan ishi zaryadning harakat trayektoriyasiga bog‘liq bo‘lmagan kuchga konservativ kuch deyiladi.",
+   "term": "konservativ kuch",
+   "definition": "Bajargan ishi zaryadning harakat trayektoriyasiga bog‘liq bo‘lmagan kuchga konservativ kuch deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 126,
+   "evidence": "Zaryadlangan jismning olgan energiyasi miqdor jihatdan (W – bu energiya el elektr maydon energiyasi deb ataladi) uni zaryadlashda bajarilgan ishning miqdoriga aynan teng bo‘ladi, ya’ni A = W .",
+   "term": "miqdor jihatdan (W",
+   "definition": "energiya el elektr maydon energiyasi deb ataladi) uni zaryadlashda bajarilgan ishning miqdoriga aynan teng bo‘ladi, ya’ni A = W",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 128,
+   "evidence": "Maydonning hajm birligiga to‘g‘ri kelgan energiyasi energiyaning hajmiy zichligi deyiladi.",
+   "term": "hajmiy zichligi",
+   "definition": "Maydonning hajm birligiga to‘g‘ri kelgan energiyasi energiyaning hajmiy zichligi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 133,
+   "evidence": "Elektr qarshiligiga teskari bo‘lgan kattalikka elektr o‘tkazuvchanlik deyiladi.",
+   "term": "elektr o‘tkazuvchanlik",
+   "definition": "Elektr qarshiligiga teskari bo‘lgan kattalikka elektr o‘tkazuvchanlik deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 135,
+   "evidence": "γ = – ifoda elektr o‘tka zuv chanlik deyiladi.",
+   "term": "zuv chanlik",
+   "definition": "γ = – ifoda elektr o‘tka zuv chanlik deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 135,
+   "evidence": "Δl Bunda = ρ– solishtirma S I S I qarshilik deyiladi.",
+   "term": "S I qarshilik",
+   "definition": "Δl Bunda = ρ– solishtirma S I S I qarshilik deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 136,
+   "evidence": "O‘tkazgichlar, asboblar va iste’mol chilardan o‘tuvchi tok kuchining kuchlanishga bog‘liqlik grafi gi volt-amper xarakteristikasi deyiladi (VAX).",
+   "term": "gi volt-amper xarakteristikasi",
+   "definition": "O‘tkazgichlar, asboblar va iste’mol chilardan o‘tuvchi tok kuchining kuchlanishga bog‘liqlik grafi gi volt-amper xarakteristikasi deyiladi (VAX).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 137,
+   "evidence": "ELEKTR TOKINING TA’SIRLARI Agar o‘tkazgichning ko‘ndalang kesim yuzasidan istalgan teng vaqtlar ichida teng miqdordagi zaryadlar oqib o‘tsa, o‘tkazgichdan o‘zgarmas tok o‘tmoqda deyiladi.",
+   "term": "o‘zgarmas tok o‘tmoqda",
+   "definition": "ELEKTR TOKINING TA’SIRLARI Agar o‘tkazgichning ko‘ndalang kesim yuzasidan istalgan teng vaqtlar ichida teng miqdordagi zaryadlar oqib o‘tsa, o‘tkazgichdan o‘zgarmas tok o‘tmoqda deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 137,
+   "evidence": "O‘tkazgichning ko‘ndalang kesim yuzasidan oqib o‘tgan zaryad miqdori (q) ning shu sarfl angan t vaqt oralig‘iga nisbati bilan o‘lchanadigan fi zik kattalikka tok kuchi deyiladi: I = .",
+   "term": "tok kuchi",
+   "definition": "O‘tkazgichning ko‘ndalang kesim yuzasidan oqib o‘tgan zaryad miqdori (q) ning shu sarfl angan t vaqt oralig‘iga nisbati bilan o‘lchanadigan fi zik kattalikka tok kuchi deyiladi: I = .",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 139,
+   "evidence": "Bu kuchlarni chet kuchlar deyiladi.",
+   "term": "chet kuchlar",
+   "definition": "Bu kuchlarni chet kuchlar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 140,
+   "evidence": "Bunda r – manbaning qarshiligi bo‘lib, u ichki qarshilik deb ataladi.",
+   "term": "ichki qarshilik",
+   "definition": "Bunda r – manbaning qarshiligi bo‘lib, u ichki qarshilik deb ataladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 141,
+   "evidence": "Bu ifoda butun zanjir uchun Om qonuni deyiladi.",
+   "term": "uchun Om qonuni",
+   "definition": "Bu ifoda butun zanjir uchun Om qonuni deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 141,
+   "evidence": "R + r ni zanjirning to‘la qarshiligi deyiladi.",
+   "term": "to‘la qarshiligi",
+   "definition": "R + r ni zanjirning to‘la qarshiligi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 141,
+   "evidence": "(8.15) qt Uni qisqa tutashuv toki deyiladi.",
+   "term": "tutashuv toki",
+   "definition": "(8.15) qt Uni qisqa tutashuv toki deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 141,
+   "evidence": "Tashqi zanjirda bajarilgan ish foydali ish deyiladi.",
+   "term": "ish foydali ish",
+   "definition": "Tashqi zanjirda bajarilgan ish foydali ish deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 141,
+   "evidence": "(8.16) Foizlarda ifodalangan bu nisbatni tok manbayining FIK deyiladi.",
+   "term": "tok manbayining FIK",
+   "definition": "(8.16) Foizlarda ifodalangan bu nisbatni tok manbayining FIK deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 142,
+   "evidence": "Tok o‘tkazuvchi simlardan kamida uchtasi uchrashadigan nuqta tugun deyiladi.",
+   "term": "uchrashadigan nuqta tugun",
+   "definition": "Tok o‘tkazuvchi simlardan kamida uchtasi uchrashadigan nuqta tugun deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 143,
+   "evidence": "Bunday berk yo‘llar kontur deb ataladi.",
+   "term": "berk yo‘llar kontur",
+   "definition": "Bunday berk yo‘llar kontur deb ataladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 146,
+   "evidence": "Galvanometrni ampermetr sifatida ishlatish uchun unga parallel ravishda shunt deb ataladigan, kattaligi juda kichik bo‘lgan qarshilik ulanadi (8.11- rasm).",
+   "term": "parallel ravishda shunt",
+   "definition": "Galvanometrni ampermetr sifatida ishlatish uchun unga parallel ravishda shunt deb ataladigan, kattaligi juda kichik bo‘lgan qarshilik ulanadi (8.11- rasm).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 148,
+   "evidence": "Elektr zanjirning qaysi qismini ichki, qaysi qismini tashqi zanjir deyiladi?",
+   "term": "tashqi zanjir",
+   "definition": "Elektr zanjirning qaysi qismini ichki, qaysi qismini tashqi zanjir deyiladi?",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 154,
+   "evidence": "Anod va katoddan iborat vakuumli lampaga ikki elektrodli elektron lampa – diod deyiladi.",
+   "term": "lampa – diod",
+   "definition": "Anod va katoddan iborat vakuumli lampaga ikki elektrodli elektron lampa – diod deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 154,
+   "evidence": "Bu paytdagi anod tokiga to‘yinish toki deyiladi.",
+   "term": "to‘yinish toki",
+   "definition": "Bu paytdagi anod tokiga to‘yinish toki deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 154,
+   "evidence": "Bu formulani Boguslavskiy-Lengmyur formulasi deyiladi.",
+   "term": "formulani Boguslavskiy-Lengmyur formulasi",
+   "definition": "Bu formulani Boguslavskiy-Lengmyur formulasi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 156,
+   "evidence": "Bunda: α – qarshilikning temperatura koeffi tsiyenti deyiladi.",
+   "term": "temperatura koeffi tsiyenti",
+   "definition": "Bunda: α – qarshilikning temperatura koeffi tsiyenti deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 159,
+   "evidence": "Bunday bog‘lanishni kovalent bog‘lanish deyiladi.",
+   "term": "kovalent bog‘lanish",
+   "definition": "Bunday bog‘lanishni kovalent bog‘lanish deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 160,
+   "evidence": "Aralashmalarsiz, sof yarimo‘tkazgichdagi o‘tkazuvchanlikni xususiy o‘tkazuvchanlik deyiladi.",
+   "term": "xususiy o‘tkazuvchanlik",
+   "definition": "Aralashmalarsiz, sof yarimo‘tkazgichdagi o‘tkazuvchanlikni xususiy o‘tkazuvchanlik deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 161,
+   "evidence": "Qo‘shilganda osongina elektronini beradigan aralashmalarni donorli aralashmalar deyiladi.",
+   "term": "donorli aralashmalar",
+   "definition": "Qo‘shilganda osongina elektronini beradigan aralashmalarni donorli aralashmalar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 161,
+   "evidence": "Donorli aralashmalarda asosiy tok tashuvchi zarralar elektronlar bo‘lganligi uchun, ularni n-turdagi yarimo‘tkazgichlar deyiladi.",
+   "term": "n-turdagi yarimo‘tkazgichlar",
+   "definition": "Donorli aralashmalarda asosiy tok tashuvchi zarralar elektronlar bo‘lganligi uchun, ularni n-turdagi yarimo‘tkazgichlar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 162,
+   "evidence": "Bunday turdagi aralashmani akseptorli aralashmalar deyiladi.",
+   "term": "akseptorli aralashmalar",
+   "definition": "Bunday turdagi aralashmani akseptorli aralashmalar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 162,
+   "evidence": "Asosiy tok tashuvchilari kovaklardan iborat bo‘lgan aralashmali yarimo‘tkazgichlarni p-turdagi yarimo‘tkazgichlar deyiladi.",
+   "term": "p-turdagi yarimo‘tkazgichlar",
+   "definition": "Asosiy tok tashuvchilari kovaklardan iborat bo‘lgan aralashmali yarimo‘tkazgichlarni p-turdagi yarimo‘tkazgichlar deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 163,
+   "evidence": "Shu sababli uni berkituvchi qatlam deyiladi.",
+   "term": "berkituvchi qatlam",
+   "definition": "Shu sababli uni berkituvchi qatlam deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 163,
+   "evidence": "Bunday holat teskari p–n o‘tish deb ataladi.",
+   "term": "teskari p–n o‘tish",
+   "definition": "Bunday holat teskari p–n o‘tish deb ataladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 163,
+   "evidence": "Bunday holatni to‘g‘ri p–n o‘tish deyiladi.",
+   "term": "to‘g‘ri p–n o‘tish",
+   "definition": "Bunday holatni to‘g‘ri p–n o‘tish deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 164,
+   "evidence": "Bitta p–n o‘tishga ega bo‘lgan yarimo‘tkazgichli asbobga yarimo‘tkazgichli diod deyiladi.",
+   "term": "yarimo‘tkazgichli diod",
+   "definition": "Bitta p–n o‘tishga ega bo‘lgan yarimo‘tkazgichli asbobga yarimo‘tkazgichli diod deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 164,
+   "evidence": "Mana shu qatlam tranzistor asosi, ya’ni bazasi deb ataladi (9.12 a-rasm).",
+   "term": "bazasi",
+   "definition": "Mana shu qatlam tranzistor asosi, ya’ni bazasi deb ataladi (9.12 a-rasm).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 164,
+   "evidence": "E K Uning kovakli o‘tkazuvchanlikka ega bo‘lgan ikkita tomonidan сhiqarilgan uchlari emitter va kollektor deyiladi.",
+   "term": "emitter va kollektor",
+   "definition": "E K Uning kovakli o‘tkazuvchanlikka ega bo‘lgan ikkita tomonidan сhiqarilgan uchlari emitter va kollektor deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 164,
+   "evidence": "Bunday B turdagi tranzistorni p–n–p strukturali b) tranzistor deyiladi (9.12 a-rasm).",
+   "term": "tranzistor",
+   "definition": "Bunday B turdagi tranzistorni p–n–p strukturali b) tranzistor deyiladi (9.12 a-rasm).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 165,
+   "evidence": "Bunday tranzistorni n–p–n strukturali tranzistor deyiladi.",
+   "term": "n–p–n strukturali tranzistor",
+   "definition": "Bunday tranzistorni n–p–n strukturali tranzistor deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 166,
+   "evidence": "Shunga ko‘ra bu sxemadagi qurilma bitta yarim davrli to‘g‘rilagich deyiladi.",
+   "term": "yarim davrli to‘g‘rilagich",
+   "definition": "Shunga ko‘ra bu sxemadagi qurilma bitta yarim davrli to‘g‘rilagich deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 171,
+   "evidence": "chanlik) Kovakli o‘tkazuvchanlik Kovalent bog‘lanishda elektron yetishmasligi tufayli (p – turdagi hosil bo‘lgan bo‘sh o‘ringa kovak deyiladi.",
+   "term": "bo‘sh o‘ringa kovak",
+   "definition": "chanlik) Kovakli o‘tkazuvchanlik Kovalent bog‘lanishda elektron yetishmasligi tufayli (p – turdagi hosil bo‘lgan bo‘sh o‘ringa kovak deyiladi.",
+   "book": "10-sinf_Fizika"
+  }
+ ]
+}

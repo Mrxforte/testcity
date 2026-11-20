@@ -1,0 +1,52 @@
+{
+ "book": "10-sinf_Fizika",
+ "kind": "constant",
+ "count": 5,
+ "items": [
+  {
+   "kind": "constant",
+   "page": 22,
+   "evidence": "g = 9,81m/s2 ________________ max Topish kerak Javobi: 1,27 m.",
+   "symbol": "g",
+   "value": "9,81",
+   "unit": "m/s2",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 37,
+   "evidence": "Yer (2.5) Uni hisoblash uchun R ≈ 6400 km, g = 9,8 m/s2 deb olinsa,  ning yer qiymati:   = 7,91 km/s ga teng bo‘ladi.",
+   "symbol": "g",
+   "value": "9,8",
+   "unit": "m/s2",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 38,
+   "evidence": "h = 6,6 R ya’ni taxminan 42000 km ga teng bo‘lishi kerak!",
+   "symbol": "h",
+   "value": "6,6",
+   "unit": "R",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 95,
+   "evidence": "Agar nuqtaga F = 0,2 N elastik kuch ta’sir etsa, nuqtaning kinetik, potensial va to‘la energiyasi topilsin.",
+   "symbol": "F",
+   "value": "0,2",
+   "unit": "N",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 147,
+   "evidence": "Beri lga n: Formulasi: Yechil ishi: r = 0,04 Ω 0,12Ω r = , n = +1 = 3 + 1 = 4; I = 5 A 0,04Ω A R = 0,12 Ω n = + 1 I = 4 · 5 A = 20 A.",
+   "symbol": "R",
+   "value": "0,12",
+   "unit": "Ω",
+   "book": "10-sinf_Fizika"
+  }
+ ]
+}

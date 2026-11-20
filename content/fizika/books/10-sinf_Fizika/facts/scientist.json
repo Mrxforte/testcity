@@ -1,0 +1,399 @@
+{
+ "book": "10-sinf_Fizika",
+ "kind": "scientist",
+ "count": 49,
+ "items": [
+  {
+   "kind": "scientist",
+   "page": 4,
+   "evidence": "Buyuk italyan fi zigi Galileo Galiley shunday deb yozgan edi: “Tabiat kitobi”ni tushunish uchun uning yozilgan tilini bilishing kerak.",
+   "name": "Galiley",
+   "statement": "Buyuk italyan fi zigi Galileo Galiley shunday deb yozgan edi: “Tabiat kitobi”ni tushunish uchun uning yozilgan tilini bilishing kerak.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 5,
+   "evidence": "Mexanikaning asosiy mazmunini buyuk ingliz olimi Isaak Nyuton tomonidan shakllantirilgan uchta qonun, butun olam tortishish qonuni, elastiklik va ishqalanish kuchlariga doir qonuniyatlar tashkil etadi.",
+   "name": "Nyuton",
+   "statement": "Mexanikaning asosiy mazmunini buyuk ingliz olimi Isaak Nyuton tomonidan shakllantirilgan uchta qonun, butun olam tortishish qonuni, elastiklik va ishqalanish kuchlariga doir qonuniyatlar tashkil etadi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 5,
+   "evidence": "Tinch holatda turgan zaryadlangan zarralar orasidagi o‘zaro ta’sir fransuz fi zigi Sharl Kulon tomonidan ochilgan qonunga bo‘ysunadi.",
+   "name": "Kulon",
+   "statement": "Tinch holatda turgan zaryadlangan zarralar orasidagi o‘zaro ta’sir fransuz fi zigi Sharl Kulon tomonidan ochilgan qonunga bo‘ysunadi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 5,
+   "evidence": "Masalan, Nyuton qonunlari mexanikaning klassik nazariyasini tashkil etadi.",
+   "name": "Nyuton",
+   "statement": "Masalan, Nyuton qonunlari mexanikaning klassik nazariyasini tashkil etadi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 5,
+   "evidence": "Ingliz fi zigi D.K.Maksvell tomonidan shakllantirilgan qonunlar elektromagnitizm uchun klassik nazariya mazmunini tashkil etadi.",
+   "name": "Maksvell",
+   "statement": "Ingliz fi zigi D.K.Maksvell tomonidan shakllantirilgan qonunlar elektromagnitizm uchun klassik nazariya mazmunini tashkil etadi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 8,
+   "evidence": "Jism vertikal harakatlanganda unga bitta yoki bir nechta kuchlar (og‘irlik kuchi, havoning qarshilik kuchi, Arximed kuchi) ta’sir qiladi.",
+   "name": "Arximed",
+   "statement": "Jism vertikal harakatlanganda unga bitta yoki bir nechta kuchlar (og‘irlik kuchi, havoning qarshilik kuchi, Arximed kuchi) ta’sir qiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 8,
+   "evidence": "Jismning yuqoriga tik (vertikal) harakatida masalani soddalashtirish maqsadida havoning qarshilik kuchini va Arximed kuchini hisobga olmaymiz.",
+   "name": "Arximed",
+   "statement": "Jismning yuqoriga tik (vertikal) harakatida masalani soddalashtirish maqsadida havoning qarshilik kuchini va Arximed kuchini hisobga olmaymiz.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 10,
+   "evidence": "Galiley tajribalar asosida o‘rgandi.",
+   "name": "Galiley",
+   "statement": "Galiley tajribalar asosida o‘rgandi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 29,
+   "evidence": "Jism harakatining o‘zgarish sabablarini XVI asr oxiri va XVII asr boshida ilk bor tajribalar vositasida batafsil o‘rgangan olim Galiley edi.",
+   "name": "Galiley",
+   "statement": "Jism harakatining o‘zgarish sabablarini XVI asr oxiri va XVII asr boshida ilk bor tajribalar vositasida batafsil o‘rgangan olim Galiley edi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 29,
+   "evidence": "Galiley jism harakatini o‘zgartish sababi haqida quyidagicha yozgan edi: Agar jismga boshqa hech qanday jismlar ta’sir etmasa, jism Yerga nis- batan o‘zining tinch holatini yoki to‘g‘ri chiziqli tekis harakatini saqlaydi.",
+   "name": "Galiley",
+   "statement": "Galiley jism harakatini o‘zgartish sababi haqida quyidagicha yozgan edi: Agar jismga boshqa hech qanday jismlar ta’sir etmasa, jism Yerga nis- batan o‘zining tinch holatini yoki to‘g‘ri chiziqli tekis harakatini saqlaydi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 29,
+   "evidence": "Galiley tomonidan o‘rnatilgan bu qonun mexanikaning asosiy qonunlarini tarkib toptirishda birinchi qadam bo‘ldi.",
+   "name": "Galiley",
+   "statement": "Galiley tomonidan o‘rnatilgan bu qonun mexanikaning asosiy qonunlarini tarkib toptirishda birinchi qadam bo‘ldi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 29,
+   "evidence": "Bu ibora Nyuton mexanikasining eng muhim xulosasi hisob lanadi.",
+   "name": "Nyuton",
+   "statement": "Bu ibora Nyuton mexanikasining eng muhim xulosasi hisob lanadi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 30,
+   "evidence": "Buyuk mutafakkir Aristotel jism harakatining o‘zgarishi sababini ochishga harakat qildi.",
+   "name": "Aristotel",
+   "statement": "Buyuk mutafakkir Aristotel jism harakatining o‘zgarishi sababini ochishga harakat qildi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 32,
+   "evidence": "Dinamika qonuni bo‘yicha Galiley aytgan fi krda qanday xatolik bor edi?",
+   "name": "Galiley",
+   "statement": "Dinamika qonuni bo‘yicha Galiley aytgan fi krda qanday xatolik bor edi?",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 33,
+   "evidence": "Bunga birinchi bo‘lib Galiley o‘z e’tiborini qaratgan edi.",
+   "name": "Galiley",
+   "statement": "Bunga birinchi bo‘lib Galiley o‘z e’tiborini qaratgan edi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 33,
+   "evidence": "Galiley ham siz faraz qilgandek, ulkan kema ichida kuzatilayotgan mexanik jarayonlar, agar kema to‘g‘ri chiziqli tekis harakatlanayotgan bo‘lsa, xuddi tinch turganda qanday kechsa, shunday borishini yozib qoldirgan.",
+   "name": "Galiley",
+   "statement": "Galiley ham siz faraz qilgandek, ulkan kema ichida kuzatilayotgan mexanik jarayonlar, agar kema to‘g‘ri chiziqli tekis harakatlanayotgan bo‘lsa, xuddi tinch turganda qanday kechsa, shunday borishini yozib qoldirgan.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 34,
+   "evidence": "Bundan Nyuton qonunlari barcha inersial sanoq sistemalarida o‘rinli bo‘lishi kelib chiqadi.",
+   "name": "Nyuton",
+   "statement": "Bundan Nyuton qonunlari barcha inersial sanoq sistemalarida o‘rinli bo‘lishi kelib chiqadi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 35,
+   "evidence": "Yuqorida ta’kidlanganidek, to‘g‘ri chiziqli tekis harakatlanayotgan sistemalarda Nyuton qonunlari o‘rinli bo‘ladi.",
+   "name": "Nyuton",
+   "statement": "Yuqorida ta’kidlanganidek, to‘g‘ri chiziqli tekis harakatlanayotgan sistemalarda Nyuton qonunlari o‘rinli bo‘ladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 35,
+   "evidence": "Qanday qilib noinersial sanoq sistemalarida Nyuton qonunlaridan foydalanish mumkin?",
+   "name": "Nyuton",
+   "statement": "Qanday qilib noinersial sanoq sistemalarida Nyuton qonunlaridan foydalanish mumkin?",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 36,
+   "evidence": "Unda uning ko‘rinishi Nyuton tomonidan chizilgan 2.3-rasmga o‘xshash bo‘ladi.",
+   "name": "Nyuton",
+   "statement": "Unda uning ko‘rinishi Nyuton tomonidan chizilgan 2.3-rasmga o‘xshash bo‘ladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 46,
+   "evidence": "II bobda o‘rganilgan eng muhim tushuncha, qoida va qonunlar Dinamikaning Agar jismga boshqa hech qanday jismlar ta’sir etmasa, birinchi qonuniga jism Yerga nisbatan o‘zining tinch holatini yoki to‘g‘ri Galiley bergan ta’rif chiziqli tekis harakatni saqlaydi.",
+   "name": "Galiley",
+   "statement": "II bobda o‘rganilgan eng muhim tushuncha, qoida va qonunlar Dinamikaning Agar jismga boshqa hech qanday jismlar ta’sir etmasa, birinchi qonuniga jism Yerga nisbatan o‘zining tinch holatini yoki to‘g‘ri Galiley bergan ta’rif chiziqli tekis harakatni saqlaydi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 49,
+   "evidence": "Ishning SI dagi birligi Joul (J): [A] = [F] · [s] = 1 N · 1 m = 1 N · m = 1 J.",
+   "name": "Joul",
+   "statement": "Ishning SI dagi birligi Joul (J): [A] = [F] · [s] = 1 N · 1 m = 1 N · m = 1 J.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 57,
+   "evidence": "A) Vatt; B) Joul; C) Kaloriya; D) N · m.",
+   "name": "Joul",
+   "statement": "A) Vatt; B) Joul; C) Kaloriya; D) N · m.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 65,
+   "evidence": "(4.2) 1 2 3 n Bu qoida Arximed tomonidan topilgan bo‘lib, momentlar qoidasi deb yuritiladi.",
+   "name": "Arximed",
+   "statement": "(4.2) 1 2 3 n Bu qoida Arximed tomonidan topilgan bo‘lib, momentlar qoidasi deb yuritiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 73,
+   "evidence": "(4.10) Bunga ideal suyuqlik uchun Torrichelli formulasi deyiladi.",
+   "name": "Torrichelli",
+   "statement": "(4.10) Bunga ideal suyuqlik uchun Torrichelli formulasi deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 76,
+   "evidence": "A) Nyuton metr (N · m); B) Joul (J); С) Vatt sekund (W · s); D) Joul/sekund (J/s).",
+   "name": "Nyuton",
+   "statement": "A) Nyuton metr (N · m); B) Joul (J); С) Vatt sekund (W · s); D) Joul/sekund (J/s).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 77,
+   "evidence": "A) Oqim uzluksizligi tenglamasi; B) Torrichelli tenglamasi; C) Bernulli tenglamasi; D) Magnus qoidasi.",
+   "name": "Torrichelli",
+   "statement": "A) Oqim uzluksizligi tenglamasi; B) Torrichelli tenglamasi; C) Bernulli tenglamasi; D) Magnus qoidasi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 77,
+   "evidence": "Torrichelli formulasini ko‘rsating.",
+   "name": "Torrichelli",
+   "statement": "Torrichelli formulasini ko‘rsating.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 78,
+   "evidence": "Torrichelli formulasi  = ; – suvning oqish tezligi; h – balandlik.",
+   "name": "Torrichelli",
+   "statement": "Torrichelli formulasi  = ; – suvning oqish tezligi; h – balandlik.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 102,
+   "evidence": "Bu savolga termodinamikaning ikkinchi qonunning Karno ta’rifi javob beradi: ideal issiqlik mashinasining foydali ish koeffi tsiyenti issiqlik beruvchi va issiqlik oluvchilarning temperaturalari farqi bilangina aniqlanadi.",
+   "name": "Karno",
+   "statement": "Bu savolga termodinamikaning ikkinchi qonunning Karno ta’rifi javob beradi: ideal issiqlik mashinasining foydali ish koeffi tsiyenti issiqlik beruvchi va issiqlik oluvchilarning temperaturalari farqi bilangina aniqlanadi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 104,
+   "evidence": "p Karno sikli – navbatma-navbat oʻzaro alma shinib turuvchi ikki izotermik va ikki 1(p VT) 1 1 1 adiabatik jarayondan iborat qaytar aylanma Q 1 issiqlik jarayonidir.",
+   "name": "Karno",
+   "statement": "p Karno sikli – navbatma-navbat oʻzaro alma shinib turuvchi ikki izotermik va ikki 1(p VT) 1 1 1 adiabatik jarayondan iborat qaytar aylanma Q 1 issiqlik jarayonidir.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 104,
+   "evidence": "2(p VT) 2 2 1 Karno sikli deb ataladigan ikkita izotermik 4(p VT) va ikkita adiabatik jarayonlardan iborat siklni 4 4 2 Q 3(p VT) 2 3 3 2 6.5-rasmda keltirilgan kolenchatli val va shatun o‘rna tilgan porshenli silindr misolida ko‘rib 0 V V V V V 1 4 2 3 chiqamiz.",
+   "name": "Karno",
+   "statement": "2(p VT) 2 2 1 Karno sikli deb ataladigan ikkita izotermik 4(p VT) va ikkita adiabatik jarayonlardan iborat siklni 4 4 2 Q 3(p VT) 2 3 3 2 6.5-rasmda keltirilgan kolenchatli val va shatun o‘rna tilgan porshenli silindr misolida ko‘rib 0 V V V V V 1 4 2 3 chiqamiz.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 105,
+   "evidence": "Issiqlik mashinasining yoki Karno siklining foydali ish koeffi tsiyenti (FIK) deb quyidagi kattalikka aytiladi: .",
+   "name": "Karno",
+   "statement": "Issiqlik mashinasining yoki Karno siklining foydali ish koeffi tsiyenti (FIK) deb quyidagi kattalikka aytiladi: .",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 106,
+   "evidence": "(6.5) Shuningdek, Karno siklining FIK ni isitkichning T va sovitkichning T 1 2 temperaturalari orqali ham ifodalash mumkin: .",
+   "name": "Karno",
+   "statement": "(6.5) Shuningdek, Karno siklining FIK ni isitkichning T va sovitkichning T 1 2 temperaturalari orqali ham ifodalash mumkin: .",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 106,
+   "evidence": "(6.6) ga muvofi q Karno FIK to‘g‘risida teoremasini yozgan.",
+   "name": "Karno",
+   "statement": "(6.6) ga muvofi q Karno FIK to‘g‘risida teoremasini yozgan.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 106,
+   "evidence": "Isitkichning va sovitkichning berilgan temperaturalarida istalgan dvigatelning FIK Karno siklining FIK dan katta bo‘lmaydi.",
+   "name": "Karno",
+   "statement": "Isitkichning va sovitkichning berilgan temperaturalarida istalgan dvigatelning FIK Karno siklining FIK dan katta bo‘lmaydi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 106,
+   "evidence": "Karno sikli deb nimaga aytiladi?",
+   "name": "Karno",
+   "statement": "Karno sikli deb nimaga aytiladi?",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 111,
+   "evidence": "Masala yechish namunasi Foydali ish koeffi tsiyenti 0,4 ga teng bo‘lgan Karno siklida gazning izotermik ravishda kengayishda bajarilgan ish 8 J bo‘lsa, gazning izotermik ravishda siqilishidagi ish aniqlansin.",
+   "name": "Karno",
+   "statement": "Masala yechish namunasi Foydali ish koeffi tsiyenti 0,4 ga teng bo‘lgan Karno siklida gazning izotermik ravishda kengayishda bajarilgan ish 8 J bo‘lsa, gazning izotermik ravishda siqilishidagi ish aniqlansin.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 111,
+   "evidence": "s Karno siklining FIK quyidagicha aniqlanadi: , bu yerda: Q – gazning isitkichdan olgan issiqlik miqdori, Q – gazning 1 2 sovitkichga bergan issiqlik miqdori.",
+   "name": "Karno",
+   "statement": "s Karno siklining FIK quyidagicha aniqlanadi: , bu yerda: Q – gazning isitkichdan olgan issiqlik miqdori, Q – gazning 1 2 sovitkichga bergan issiqlik miqdori.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 113,
+   "evidence": "Karno siklining foydali ish koeffi tsiyenti ...",
+   "name": "Karno",
+   "statement": "Karno siklining foydali ish koeffi tsiyenti ...",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 114,
+   "evidence": "Karno sikli Navbatma-navbat oʻzaro almashinib turuvchi ikki izotermik va ikki adiabatik jarayonlardan iborat qaytar aylanma issiqlik jarayoni.",
+   "name": "Karno",
+   "statement": "Karno sikli Navbatma-navbat oʻzaro almashinib turuvchi ikki izotermik va ikki adiabatik jarayonlardan iborat qaytar aylanma issiqlik jarayoni.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 116,
+   "evidence": "Faradey va Maksvell nazariyasiga ko‘ra zaryadlangan jismlar atrofi da elektr maydon hosil bo‘ladi.",
+   "name": "Faradey",
+   "statement": "Faradey va Maksvell nazariyasiga ko‘ra zaryadlangan jismlar atrofi da elektr maydon hosil bo‘ladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 134,
+   "evidence": "Lorenslar o‘tkazuvchanlikning elektron nazariyasidan foydalanib zanjirning bir qismi uchun Om qonunini nazariy ravishda keltirib chiqarishdi.",
+   "name": "Om",
+   "statement": "Lorenslar o‘tkazuvchanlikning elektron nazariyasidan foydalanib zanjirning bir qismi uchun Om qonunini nazariy ravishda keltirib chiqarishdi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 138,
+   "evidence": "O‘tkazgichlardan tok o‘tganda uning atrofi da magnit maydon bo‘lishini ilk bor daniyalik olim Xans Kristian Ersted 1820-yilda aniqlagan edi.",
+   "name": "Ersted",
+   "statement": "O‘tkazgichlardan tok o‘tganda uning atrofi da magnit maydon bo‘lishini ilk bor daniyalik olim Xans Kristian Ersted 1820-yilda aniqlagan edi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 138,
+   "evidence": "Shundan so‘ng ko‘p o‘tmay fransuz olimi Andre Mari Amper tokli o‘tkazgichlarning o‘zaro ta’sirlashishini ochadi.",
+   "name": "Amper",
+   "statement": "Shundan so‘ng ko‘p o‘tmay fransuz olimi Andre Mari Amper tokli o‘tkazgichlarning o‘zaro ta’sirlashishini ochadi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 141,
+   "evidence": "Bu ifoda butun zanjir uchun Om qonuni deyiladi.",
+   "name": "Om",
+   "statement": "Bu ifoda butun zanjir uchun Om qonuni deyiladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 141,
+   "evidence": "Butun zanjir uchun Om qonunini E = IR + Ir (8.14) ko‘rinishda yozib olamiz.",
+   "name": "Om",
+   "statement": "Butun zanjir uchun Om qonunini E = IR + Ir (8.14) ko‘rinishda yozib olamiz.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 151,
+   "evidence": "Om qonuni Qisqa tutashuv toki I = – tashqi qarshilik nolga teng bo‘lgandagi tok qt kuchi.",
+   "name": "Om",
+   "statement": "Om qonuni Qisqa tutashuv toki I = – tashqi qarshilik nolga teng bo‘lgandagi tok qt kuchi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 175,
+   "evidence": "Butun zanjir uchun Om qonuni.",
+   "name": "Om",
+   "statement": "Butun zanjir uchun Om qonuni.",
+   "book": "10-sinf_Fizika"
+  }
+ ]
+}

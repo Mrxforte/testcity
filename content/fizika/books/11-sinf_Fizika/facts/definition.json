@@ -1,0 +1,879 @@
+{
+ "book": "11-sinf_Fizika",
+ "kind": "definition",
+ "count": 109,
+ "items": [
+  {
+   "kind": "definition",
+   "page": 5,
+   "evidence": "Doimiy magnitning magnit ta’siri eng kuchli bo‘lgan joyi magnit qutbi deyiladi.",
+   "term": "joyi magnit qutbi",
+   "definition": "Doimiy magnitning magnit ta’siri eng kuchli bo‘lgan joyi magnit qutbi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 7,
+   "evidence": "Vеbеr shаrаfigа qo‘yilgаn bo‘lib, Vebеr (Wb) deb ataladi.",
+   "term": "deb",
+   "definition": "Vеbеr shаrаfigа qo‘yilgаn bo‘lib, Vebеr (Wb) deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 20,
+   "evidence": "Magnit va elektr maydon ta’sirida vakuumda harakatlanayotgan zaryadli zarralarni massalari bo‘yicha tarkibiy qismlarga ajratuvchi asbob massspektrometr deb ataladi.",
+   "term": "ajratuvchi asbob massspektrometr",
+   "definition": "Magnit va elektr maydon ta’sirida vakuumda harakatlanayotgan zaryadli zarralarni massalari bo‘yicha tarkibiy qismlarga ajratuvchi asbob massspektrometr deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 28,
+   "evidence": "Magnit maydonning oqimi o‘zgarishi tufayli berk konturda elektr tokining hosil bo‘lish hodisasini elektromagnit induksiya hodisasi, konturda yuzaga kelgan tok esa induksion tok deb ataladi.",
+   "term": "esa induksion tok",
+   "definition": "Magnit maydonning oqimi o‘zgarishi tufayli berk konturda elektr tokining hosil bo‘lish hodisasini elektromagnit induksiya hodisasi, konturda yuzaga kelgan tok esa induksion tok deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 28,
+   "evidence": "Induksion tokni hosil qiluvchi EYuK, induksiya elektr yurituvchi kuch deyiladi.",
+   "term": "elektr yurituvchi kuch",
+   "definition": "Induksion tokni hosil qiluvchi EYuK, induksiya elektr yurituvchi kuch deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 28,
+   "evidence": "(2–1) i ∆t Bunga elektromagnit induksiya qonuni yoki Faradey – Maksvell qonuni deyiladi.",
+   "term": "– Maksvell qonuni",
+   "definition": "(2–1) i ∆t Bunga elektromagnit induksiya qonuni yoki Faradey – Maksvell qonuni deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 29,
+   "evidence": "Qanday hodisaga elektromagnit induksiya hodisasi deyiladi?",
+   "term": "elektromagnit induksiya hodisasi",
+   "definition": "Qanday hodisaga elektromagnit induksiya hodisasi deyiladi?",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 30,
+   "evidence": "Bu hоdisа o‘zinduksiya hоdisаsi dеb ataladi.",
+   "term": "o‘zinduksiya hоdisаsi dеb",
+   "definition": "Bu hоdisа o‘zinduksiya hоdisаsi dеb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 32,
+   "evidence": "Qanday hodisaga o‘zinduksiya hodisasi deyiladi?",
+   "term": "o‘zinduksiya hodisasi",
+   "definition": "Qanday hodisaga o‘zinduksiya hodisasi deyiladi?",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 33,
+   "evidence": "Magnit maydon ta’sirida magnitlanib qoladigan bunday moddalarga magnetiklar deyiladi.",
+   "term": "bunday moddalarga magnetiklar",
+   "definition": "Magnit maydon ta’sirida magnitlanib qoladigan bunday moddalarga magnetiklar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 34,
+   "evidence": "μ = (2–7) B Bu tenglikdagi μ – muhitning magnit singdiruvchanligi deb ataladi.",
+   "term": "magnit singdiruvchanligi",
+   "definition": "μ = (2–7) B Bu tenglikdagi μ – muhitning magnit singdiruvchanligi deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 34,
+   "evidence": "Magnit singdiruvchanligi birdan kichik (μ < 1) bo‘lgan moddalarga diamagnetiklar deyiladi.",
+   "term": "bo‘lgan moddalarga diamagnetiklar",
+   "definition": "Magnit singdiruvchanligi birdan kichik (μ < 1) bo‘lgan moddalarga diamagnetiklar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 34,
+   "evidence": "Magnit singdiruvchanligi birdan biroz katta (μ > 1) bo‘lgan moddalarga paramagnetiklar deyiladi.",
+   "term": "bo‘lgan moddalarga paramagnetiklar",
+   "definition": "Magnit singdiruvchanligi birdan biroz katta (μ > 1) bo‘lgan moddalarga paramagnetiklar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 35,
+   "evidence": "Magnit singdiruvchanligi birdan juda katta (μ >> 1) bo‘lgan moddalar ferromagnetiklar deyiladi.",
+   "term": "bo‘lgan moddalar ferromagnetiklar",
+   "definition": "Magnit singdiruvchanligi birdan juda katta (μ >> 1) bo‘lgan moddalar ferromagnetiklar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 42,
+   "evidence": "So‘z, tovush, tasvir yoki boshqa axborotlarni uzoq masofalarga elektromagnit signallari ko‘rinishida uzatishga telekommunikatsiya deyiladi.",
+   "term": "uzatishga telekommunikatsiya",
+   "definition": "So‘z, tovush, tasvir yoki boshqa axborotlarni uzoq masofalarga elektromagnit signallari ko‘rinishida uzatishga telekommunikatsiya deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 44,
+   "evidence": "C L Uni elektromagnit tebranishlar deyiladi.",
+   "term": "Uni elektromagnit tebranishlar",
+   "definition": "C L Uni elektromagnit tebranishlar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 44,
+   "evidence": "iborat berk zanjir tebranish konturi deb ataladi (3.3-rasm).",
+   "term": "zanjir tebranish konturi",
+   "definition": "iborat berk zanjir tebranish konturi deb ataladi (3.3-rasm).",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 46,
+   "evidence": "Tashqi ta’sir bo‘lmagan holda paydo bo‘ladigan tebranishlar erkin tebranishlar deb ataladi.",
+   "term": "erkin tebranishlar",
+   "definition": "Tashqi ta’sir bo‘lmagan holda paydo bo‘ladigan tebranishlar erkin tebranishlar deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 47,
+   "evidence": "Fizik kattaliklarning vaqt o‘tishi bilan sinus yoki kosinus qonuni bo‘yicha davriy o‘zgarishi garmonik tebranishlar deyiladi.",
+   "term": "o‘zgarishi garmonik tebranishlar",
+   "definition": "Fizik kattaliklarning vaqt o‘tishi bilan sinus yoki kosinus qonuni bo‘yicha davriy o‘zgarishi garmonik tebranishlar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 47,
+   "evidence": "Tebranayotgan kattalikning eng katta qiymati moduli tebranish amplitudasi yoki amplitudaviy qiymat deb ataladi.",
+   "term": "yoki amplitudaviy qiymat",
+   "definition": "Tebranayotgan kattalikning eng katta qiymati moduli tebranish amplitudasi yoki amplitudaviy qiymat deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 48,
+   "evidence": "Bunday tebranishlarga so‘nuvchi q q tebranishlar deyiladi.",
+   "term": "q q tebranishlar",
+   "definition": "Bunday tebranishlarga so‘nuvchi q q tebranishlar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 51,
+   "evidence": "Tranzistorning baza – emitter zanjiri kirish zanjiri, kollek tor – emitter zanjiri chiqish zanjiri deb ataladi.",
+   "term": "zanjiri chiqish zanjiri",
+   "definition": "Tranzistorning baza – emitter zanjiri kirish zanjiri, kollek tor – emitter zanjiri chiqish zanjiri deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 51,
+   "evidence": "Bunday jarayonga teskari b bog‘lanish deyiladi.",
+   "term": "teskari b bog‘lanish",
+   "definition": "Bunday jarayonga teskari b bog‘lanish deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 62,
+   "evidence": "Bunda: X – X = ωL – qarshilik reaktiv qarshilik deb ataladi.",
+   "term": "qarshilik reaktiv qarshilik",
+   "definition": "Bunda: X – X = ωL – qarshilik reaktiv qarshilik deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 62,
+   "evidence": "L C C Z = R2+(X −X )2 (3–24) L C ifoda o‘zgaruvchan tok zanjirining to‘la qarshiligi deyiladi.",
+   "term": "to‘la qarshiligi",
+   "definition": "L C C Z = R2+(X −X )2 (3–24) L C ifoda o‘zgaruvchan tok zanjirining to‘la qarshiligi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 64,
+   "evidence": "Bu hodisaga elektr zanjiridagi rezonans deyiladi.",
+   "term": "elektr zanjiridagi rezonans",
+   "definition": "Bu hodisaga elektr zanjiridagi rezonans deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 64,
+   "evidence": "I ning chastotaga bog‘liq grafigi resonans m egri chizig‘i deyiladi.",
+   "term": "m egri chizig‘i",
+   "definition": "I ning chastotaga bog‘liq grafigi resonans m egri chizig‘i deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 64,
+   "evidence": "Kuzatilgan rezonans hodisasini kuchlanishlar rezonansi deyiladi.",
+   "term": "kuchlanishlar rezonansi",
+   "definition": "Kuzatilgan rezonans hodisasini kuchlanishlar rezonansi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 67,
+   "evidence": "(3–30) m m Vaqt birligi ichida bajarilgan ishga quvvat deyiladi.",
+   "term": "bajarilgan ishga quvvat",
+   "definition": "(3–30) m m Vaqt birligi ichida bajarilgan ishga quvvat deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 68,
+   "evidence": "2 2 Bu kattalik zanjirning bir qismidagi o‘zgaruvchan tokning quvvati deyiladi: P = U·I cosφ.",
+   "term": "o‘zgaruvchan tokning quvvati",
+   "definition": "2 2 Bu kattalik zanjirning bir qismidagi o‘zgaruvchan tokning quvvati deyiladi: P = U·I cosφ.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 68,
+   "evidence": "(3–32) formuladagi cosφ ko‘paytma quvvat koeffitsiyenti deb ataladi.",
+   "term": "ko‘paytma quvvat koeffitsiyenti",
+   "definition": "(3–32) formuladagi cosφ ko‘paytma quvvat koeffitsiyenti deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 78,
+   "evidence": "Bunday ko‘rinishdagi kontur ochiq tebranish kon turi deyiladi.",
+   "term": "tebranish kon turi",
+   "definition": "Bunday ko‘rinishdagi kontur ochiq tebranish kon turi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 79,
+   "evidence": "Elektromagnit to‘lqinlarning tarqalishi nurlanish deb ham ataladi.",
+   "term": "nurlanish deb ham",
+   "definition": "Elektromagnit to‘lqinlarning tarqalishi nurlanish deb ham ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 81,
+   "evidence": "Tebranishlar fazasi bir xil bo‘lgan, bir-biriga eng yaqin turgan ikki nuqta c orasidagi masofa elektromagnit to‘lqin uzunligi deyiladi: λ = .",
+   "term": "elektromagnit to‘lqin uzunligi",
+   "definition": "Tebranishlar fazasi bir xil bo‘lgan, bir-biriga eng yaqin turgan ikki nuqta c orasidagi masofa elektromagnit to‘lqin uzunligi deyiladi: λ = .",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 85,
+   "evidence": "Xabarlarning elektromagnit to‘lqinlar vositasida almashinishga radioaloqa deyiladi.",
+   "term": "almashinishga radioaloqa",
+   "definition": "Xabarlarning elektromagnit to‘lqinlar vositasida almashinishga radioaloqa deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 85,
+   "evidence": "Xabarni yuboruv chi qurilmani radiouzatkich, qabul qiluvchi qurilma radiopri- yomnik deyiladi.",
+   "term": "qurilma radiopri- yomnik",
+   "definition": "Xabarni yuboruv chi qurilmani radiouzatkich, qabul qiluvchi qurilma radiopri- yomnik deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 85,
+   "evidence": "Past chastotali elektr tebranishlarni yuqori chastotali elektr tebranishlarga qo‘shib yuborish modulyatsiya deyiladi.",
+   "term": "qo‘shib yuborish modulyatsiya",
+   "definition": "Past chastotali elektr tebranishlarni yuqori chastotali elektr tebranishlarga qo‘shib yuborish modulyatsiya deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 86,
+   "evidence": "Uni ko‘pincha detektorlash deyiladi.",
+   "term": "ko‘pincha detektorlash",
+   "definition": "Uni ko‘pincha detektorlash deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 87,
+   "evidence": "Keltirilgan eng sodda radiopriyom nikda diod detektor vazifasini bajarganligi va boshqa elektron asboblar ishlatilmaganligi sababli bu priyomnikni detektorli priyomnik deb ataladi.",
+   "term": "detektorli priyomnik",
+   "definition": "Keltirilgan eng sodda radiopriyom nikda diod detektor vazifasini bajarganligi va boshqa elektron asboblar ishlatilmaganligi sababli bu priyomnikni detektorli priyomnik deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 91,
+   "evidence": "Nima sababdan Toshkentni televideniye vatani deyiladi?",
+   "term": "Toshkentni televideniye vatani",
+   "definition": "Nima sababdan Toshkentni televideniye vatani deyiladi?",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 92,
+   "evidence": "Bunga to‘lqinlar tarqalishining superpozitsiya (mustaqillik) prinsipi deyiladi.",
+   "term": "prinsipi",
+   "definition": "Bunga to‘lqinlar tarqalishining superpozitsiya (mustaqillik) prinsipi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 92,
+   "evidence": "Bu hodisaga to‘lqinlar interferensiyasi deyiladi.",
+   "term": "to‘lqinlar interferensiyasi",
+   "definition": "Bu hodisaga to‘lqinlar interferensiyasi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 92,
+   "evidence": "Chastotalari teng va fazalar farqi o‘zgarmas bo‘lgan to‘lqinlar kogerent to‘lqinlar deyiladi.",
+   "term": "kogerent to‘lqinlar",
+   "definition": "Chastotalari teng va fazalar farqi o‘zgarmas bo‘lgan to‘lqinlar kogerent to‘lqinlar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 92,
+   "evidence": "De- mak, kogerent to‘lqinlarning uchrashganda bir-birini kuchaytirishi yoki susaytirishi hodisasiga to‘lqinlar interferensiyasi deyiladi.",
+   "term": "to‘lqinlar interferensiyasi",
+   "definition": "De- mak, kogerent to‘lqinlarning uchrashganda bir-birini kuchaytirishi yoki susaytirishi hodisasiga to‘lqinlar interferensiyasi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 92,
+   "evidence": "U holda d – d = ∆d – to‘lqinlarning yo‘l farqi deyiladi.",
+   "term": "yo‘l farqi",
+   "definition": "U holda d – d = ∆d – to‘lqinlarning yo‘l farqi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 93,
+   "evidence": "(4–6) munosabat interferensiyaning maksimum sharti deyiladi.",
+   "term": "maksimum sharti",
+   "definition": "(4–6) munosabat interferensiyaning maksimum sharti deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 95,
+   "evidence": "Shunday qilib, to‘lqinning o‘z yo‘lida uchragan to‘siqni aylanib o‘tishiga to‘lqinlar difraksiyasi deyiladi.",
+   "term": "to‘lqinlar difraksiyasi",
+   "definition": "Shunday qilib, to‘lqinning o‘z yo‘lida uchragan to‘siqni aylanib o‘tishiga to‘lqinlar difraksiyasi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 95,
+   "evidence": "U holda a+b = d panjaraning doimiysi yoki davri deyiladi.",
+   "term": "doimiysi yoki davri",
+   "definition": "U holda a+b = d panjaraning doimiysi yoki davri deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 101,
+   "evidence": "Nur sindirish ko‘rsatkichining yorug‘lik to‘lqin uzunligiga bog‘liqligiga dispersiya deyiladi.",
+   "term": "bog‘liqligiga dispersiya",
+   "definition": "Nur sindirish ko‘rsatkichining yorug‘lik to‘lqin uzunligiga bog‘liqligiga dispersiya deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 102,
+   "evidence": "Mana shu xususiyatga ko‘ra, moddaning kimyoviy tarkibini aniqlashga spektral analiz deyiladi.",
+   "term": "spektral analiz",
+   "definition": "Mana shu xususiyatga ko‘ra, moddaning kimyoviy tarkibini aniqlashga spektral analiz deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 106,
+   "evidence": "Bu yorug‘likni qutblangan yorug‘lik deyiladi.",
+   "term": "qutblangan yorug‘lik",
+   "definition": "Bu yorug‘likni qutblangan yorug‘lik deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 106,
+   "evidence": "Kuzatilgan hodisani yorug‘likning qutblanishi deb ataladi.",
+   "term": "yorug‘likning qutblanishi",
+   "definition": "Kuzatilgan hodisani yorug‘likning qutblanishi deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 107,
+   "evidence": "Tarixiy sabablarga ko‘ra, E elektr maydon kuchlanganlik  vektorining tebranishlari yotadigan tekislik tebranishlar tekisligi deb, H magnit maydon kuchlanganlik vektorining tebranishlari yotadigan tekislik qutblanish tekisligi deb ataladi.",
+   "term": "tekislik qutblanish tekisligi",
+   "definition": "Tarixiy sabablarga ko‘ra, E elektr maydon kuchlanganlik  vektorining tebranishlari yotadigan tekislik tebranishlar tekisligi deb, H magnit maydon kuchlanganlik vektorining tebranishlari yotadigan tekislik qutblanish tekisligi deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 107,
+   "evidence": "  Yorug‘lik vektori E va H tebranishlarning yo‘nalishi biror tarzda tartib-  langan yorug‘lik qutblangan yorug‘lik deb ataladi.",
+   "term": "yorug‘lik qutblangan yorug‘lik",
+   "definition": "  Yorug‘lik vektori E va H tebranishlarning yo‘nalishi biror tarzda tartib-  langan yorug‘lik qutblangan yorug‘lik deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 107,
+   "evidence": "Agar yorug‘lik vektori (E vektor)ning tebranishlari hamma vaqt va faqat birgina tekislikda sodir bo‘lsa, bunday yorug‘likni yassi (yoki to‘g‘ri chiziqli) qutblangan yorug‘lik deb ataladi.",
+   "term": "qutblangan yorug‘lik",
+   "definition": "Agar yorug‘lik vektori (E vektor)ning tebranishlari hamma vaqt va faqat birgina tekislikda sodir bo‘lsa, bunday yorug‘likni yassi (yoki to‘g‘ri chiziqli) qutblangan yorug‘lik deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 107,
+   "evidence": "Tabiiy yorug‘likni qutblab beruvchi asboblarni polyarizator (qutblagich) lar deb ataladi.",
+   "term": "lar",
+   "definition": "Tabiiy yorug‘likni qutblab beruvchi asboblarni polyarizator (qutblagich) lar deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 107,
+   "evidence": "Bu o‘rinda ularni analizatorlar deb ataladi.",
+   "term": "ularni analizatorlar",
+   "definition": "Bu o‘rinda ularni analizatorlar deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 110,
+   "evidence": "Ishlab chiqilgan turli narsalar (relslar, payvandlangan choklar va h.k.)dagi defektlarni aniqlash rentgen defektoskopiyasi deyiladi.",
+   "term": "aniqlash rentgen defektoskopiyasi",
+   "definition": "Ishlab chiqilgan turli narsalar (relslar, payvandlangan choklar va h.k.)dagi defektlarni aniqlash rentgen defektoskopiyasi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 111,
+   "evidence": "Mazkur masalalarni o‘rganadigan bo‘lim fotometriya deb ataladi.",
+   "term": "o‘rganadigan bo‘lim fotometriya",
+   "definition": "Mazkur masalalarni o‘rganadigan bo‘lim fotometriya deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 112,
+   "evidence": "Vaqt birligi ichida biror bir yuzaga tushayotgan energiya miqdoriga yorug‘lik energiyasi oqimi yoki nurlanish oqimi deyiladi.",
+   "term": "yoki nurlanish oqimi",
+   "definition": "Vaqt birligi ichida biror bir yuzaga tushayotgan energiya miqdoriga yorug‘lik energiyasi oqimi yoki nurlanish oqimi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 112,
+   "evidence": "Nurlanish oqimining shu oqim o‘tadigan yuzaga nisbati bilan o‘lchanadigan kattalikka nurlanish oqimining sirt zichligi deyiladi: ФΦ P W II == e = = .",
+   "term": "nurlanish oqimining sirt zichligi",
+   "definition": "Nurlanish oqimining shu oqim o‘tadigan yuzaga nisbati bilan o‘lchanadigan kattalikka nurlanish oqimining sirt zichligi deyiladi: ФΦ P W II == e = = .",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 112,
+   "evidence": "(4–10) SS S St Ko‘pincha, bu kattalik nurlanish intensivligi deb ataladi.",
+   "term": "nurlanish intensivligi",
+   "definition": "(4–10) SS S St Ko‘pincha, bu kattalik nurlanish intensivligi deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 113,
+   "evidence": "Istalgan yorug‘lik manbayining muhim xarakteristikasi – bu yorug‘lik kuchi I hisoblanadi.",
+   "term": "muhim xarakteristikasi",
+   "definition": "yorug‘lik kuchi I hisoblanadi",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 114,
+   "evidence": "Yuza birligiga tushgan yorug‘lik oqimiga yoritilganlik deyiladi: Ф E = .",
+   "term": "yorug‘lik oqimiga yoritilganlik",
+   "definition": "Yuza birligiga tushgan yorug‘lik oqimiga yoritilganlik deyiladi: Ф E = .",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 115,
+   "evidence": "Fotometrik kattaliklardan yana biri ravshanlik deb ataladi.",
+   "term": "yana biri ravshanlik",
+   "definition": "Fotometrik kattaliklardan yana biri ravshanlik deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 117,
+   "evidence": "Qanday yorug‘lik manbalari nuqtaviy yorug‘lik manbalari deyiladi?",
+   "term": "nuqtaviy yorug‘lik manbalari",
+   "definition": "Qanday yorug‘lik manbalari nuqtaviy yorug‘lik manbalari deyiladi?",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 128,
+   "evidence": "Bu relyativistik effekt Lorens uzunlik qisqarishi deb ataladi.",
+   "term": "Lorens uzunlik qisqarishi",
+   "definition": "Bu relyativistik effekt Lorens uzunlik qisqarishi deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 130,
+   "evidence": "Bu Eynshteyn formulasi bo‘lib, massa va energiyaning o‘zaro bog‘lanish qonuni deb ataladi.",
+   "term": "o‘zaro bog‘lanish qonuni",
+   "definition": "Bu Eynshteyn formulasi bo‘lib, massa va energiyaning o‘zaro bog‘lanish qonuni deb ataladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 131,
+   "evidence": "Bunday zarralar massasiz zarralar deyiladi.",
+   "term": "massasiz zarralar",
+   "definition": "Bunday zarralar massasiz zarralar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 136,
+   "evidence": "Ulardan biri – bu issiqlik nurlanishidir.",
+   "term": "Ulardan biri",
+   "definition": "issiqlik nurlanishidir",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 137,
+   "evidence": "Kvant – bu jismning yutish yoki nurlanish energiyasining minimal qismidir.",
+   "term": "Kvant",
+   "definition": "jismning yutish yoki nurlanish energiyasining minimal qismidir",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 138,
+   "evidence": "Tashqi fotoeffekt – bu moddadan yorug‘lik ta’sirida elektronlarning chiqarilishi.",
+   "term": "Tashqi fotoeffekt",
+   "definition": "moddadan yorug‘lik ta’sirida elektronlarning chiqarilishi",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 140,
+   "evidence": "Har bir modda uchun fotoeffekt ro‘y beradigan minimal chastota v min mavjud va bu fotoeffektning qizil chegarasi deyiladi.",
+   "term": "qizil chegarasi",
+   "definition": "Har bir modda uchun fotoeffekt ro‘y beradigan minimal chastota v min mavjud va bu fotoeffektning qizil chegarasi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 140,
+   "evidence": "(6–4) Bu fotoeffekt uchun Eynshteyn tenglamasi deyiladi.",
+   "term": "uchun Eynshteyn tenglamasi",
+   "definition": "(6–4) Bu fotoeffekt uchun Eynshteyn tenglamasi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 141,
+   "evidence": "Yarimo‘tkazgichlarga nur ta’sir etishi natijasida unda erkin zaryad tashuvchilarning hosil bo‘lishiga ichki fotoeffekt deyiladi.",
+   "term": "ichki fotoeffekt",
+   "definition": "Yarimo‘tkazgichlarga nur ta’sir etishi natijasida unda erkin zaryad tashuvchilarning hosil bo‘lishiga ichki fotoeffekt deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 141,
+   "evidence": "Nur ta’sir etish natijasida yarimo‘tkazgichlarda hosil qilingan qo‘shimcha elektr o‘tkazuvchanlik fotoo‘tkazuvchanlik deyiladi.",
+   "term": "elektr o‘tkazuvchanlik fotoo‘tkazuvchanlik",
+   "definition": "Nur ta’sir etish natijasida yarimo‘tkazgichlarda hosil qilingan qo‘shimcha elektr o‘tkazuvchanlik fotoo‘tkazuvchanlik deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 141,
+   "evidence": "Fotoqarshilik – bu o‘tkazuvchanligi yorug‘lik ta’sirida o‘zgaradigan qarshiliklar bo‘lib, uni radiotexnikada fotorezistorlar deb ataladi.",
+   "term": "Fotoqarshilik",
+   "definition": "o‘tkazuvchanligi yorug‘lik ta’sirida o‘zgaradigan qarshiliklar bo‘lib, uni radiotexnikada fotorezistorlar deb ataladi",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 142,
+   "evidence": "Yorug‘likning bu zarrasi fotonlar yoki yorug‘lik kvantlari deyiladi.",
+   "term": "yoki yorug‘lik kvantlari",
+   "definition": "Yorug‘likning bu zarrasi fotonlar yoki yorug‘lik kvantlari deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 144,
+   "evidence": "E = mc2 dan mc ekanligini hisobga olinsa, p = c · S · Δt c NE Bu yerda = I – yuza birligiga vaqt birligida tushuvchi yorug‘lik S · Δt (to‘lqin) energiyasi yorug‘lik (to‘lqin) intensivligi I deyiladi.",
+   "term": "intensivligi I",
+   "definition": "E = mc2 dan mc ekanligini hisobga olinsa, p = c · S · Δt c NE Bu yerda = I – yuza birligiga vaqt birligida tushuvchi yorug‘lik S · Δt (to‘lqin) energiyasi yorug‘lik (to‘lqin) intensivligi I deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 148,
+   "evidence": "Yorug‘likning jismlardan elektronni chiqarish hodisasi … deyiladi.",
+   "term": "chiqarish hodisasi …",
+   "definition": "Yorug‘likning jismlardan elektronni chiqarish hodisasi … deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 151,
+   "evidence": "Har bir modda uchun fotoeffekt ro‘y beradigan minimal chastota v mavjud va bu fotoeffektning qizil chegarasi min deyiladi.",
+   "term": "qizil chegarasi min",
+   "definition": "Har bir modda uchun fotoeffekt ro‘y beradigan minimal chastota v mavjud va bu fotoeffektning qizil chegarasi min deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 154,
+   "evidence": "Statsionar otbitadagi elektronning harakat nuqdori momenti (impuls momenti) kvantlangan bo‘lib, quyidagi shart bilan aniqlanadi: m · u · r = n · ħ (7–2) e n n Bu yerda: m – elektronning massasi; r – n-orbitaning radiusi; u – e n n elektronning shu orbitadagi tezligi; m · u · r – elektronning shu orbitadagi e n n impuls momenti; n – nolga teng bo‘lmagan butun son, unga bosh kvant soni h deyiladi; = (ħ – Plank doimiysi).",
+   "term": "kvant soni h",
+   "definition": "Statsionar otbitadagi elektronning harakat nuqdori momenti (impuls momenti) kvantlangan bo‘lib, quyidagi shart bilan aniqlanadi: m · u · r = n · ħ (7–2) e n n Bu yerda: m – elektronning massasi; r – n-orbitaning radiusi; u – e n n elektronning shu orbitadagi tezligi; m · u · r – elektronning shu orbitadagi e n n impuls momenti; n – nolga teng bo‘lmagan butun son, unga bosh kvant soni h deyiladi; = (ħ – Plank doimiysi).",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 155,
+   "evidence": "Bu radiusga birinchi Bor radiusi deyiladi va atom fizikasida uzunlik birligi sifatida foydalaniladi: r = 0,529 · 10–10 m.",
+   "term": "birinchi Bor radiusi",
+   "definition": "Bu radiusga birinchi Bor radiusi deyiladi va atom fizikasida uzunlik birligi sifatida foydalaniladi: r = 0,529 · 10–10 m.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 155,
+   "evidence": "Shuning uchun ham n = 1 holat eng turg‘un holat hisoblanib, bu holatda atom eng kam energiyaga ega bo‘ladi va u asosiy energetik holatda deyiladi.",
+   "term": "asosiy energetik holatda",
+   "definition": "Shuning uchun ham n = 1 holat eng turg‘un holat hisoblanib, bu holatda atom eng kam energiyaga ega bo‘ladi va u asosiy energetik holatda deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 157,
+   "evidence": "Bunday o‘tish o‘z-o‘zidan ro‘y bergani uchun chiqariladigan nurlanish spontan nurlanish deyiladi va chiqarilgan nurlar kogerent bo‘lmaydi.",
+   "term": "nurlanish spontan nurlanish",
+   "definition": "Bunday o‘tish o‘z-o‘zidan ro‘y bergani uchun chiqariladigan nurlanish spontan nurlanish deyiladi va chiqarilgan nurlar kogerent bo‘lmaydi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 158,
+   "evidence": "Bunday holatlar metastabil holatlar deyiladi.",
+   "term": "metastabil holatlar",
+   "definition": "Bunday holatlar metastabil holatlar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 162,
+   "evidence": "e Proton va neytronlar birgalikda nuklonlar deyiladi (lotincha nucleus – yadro so‘zidan olingan).",
+   "term": "birgalikda nuklonlar",
+   "definition": "e Proton va neytronlar birgalikda nuklonlar deyiladi (lotincha nucleus – yadro so‘zidan olingan).",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 162,
+   "evidence": "(Izotop – grekcha izos – teng, bir xil; topos – joy) Tartib raqami (Z) bir xil, lekin massa soni (A) turlicha bo‘lgan elementlar izotoplar deyiladi.",
+   "term": "bo‘lgan elementlar izotoplar",
+   "definition": "(Izotop – grekcha izos – teng, bir xil; topos – joy) Tartib raqami (Z) bir xil, lekin massa soni (A) turlicha bo‘lgan elementlar izotoplar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 162,
+   "evidence": "Massa soni (A) bir xil, lekin tartib raqami (Z) turlicha bo‘lgan elementlar izobarlar deyiladi.",
+   "term": "bo‘lgan elementlar izobarlar",
+   "definition": "Massa soni (A) bir xil, lekin tartib raqami (Z) turlicha bo‘lgan elementlar izobarlar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 163,
+   "evidence": "Yadroni kulon kuchi ta’sirida parchalanib ketishdan saqlab turadigan bunday tortishish kuchlari yadro kuchlari deyiladi.",
+   "term": "yadro kuchlari",
+   "definition": "Yadroni kulon kuchi ta’sirida parchalanib ketishdan saqlab turadigan bunday tortishish kuchlari yadro kuchlari deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 163,
+   "evidence": "Yadroni alohida nuklonlarga ajratish uchun zarur bo‘ladigan energiya yadroning bog‘lanish energiyasi deyiladi.",
+   "term": "bog‘lanish energiyasi",
+   "definition": "Yadroni alohida nuklonlarga ajratish uchun zarur bo‘ladigan energiya yadroning bog‘lanish energiyasi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 163,
+   "evidence": "Massaning yetishmagan bu qismi massa defekti deyiladi.",
+   "term": "qismi massa defekti",
+   "definition": "Massaning yetishmagan bu qismi massa defekti deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 169,
+   "evidence": "Yadroning radioaktiv nur chi qarish bilan boshqa yadroga aylanishi radioaktiv yemirilish yoki soddagina yemirilish deyiladi.",
+   "term": "yoki soddagina yemirilish",
+   "definition": "Yadroning radioaktiv nur chi qarish bilan boshqa yadroga aylanishi radioaktiv yemirilish yoki soddagina yemirilish deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 169,
+   "evidence": "Radioaktiv yemirilgan yadro ona yadro, hosil bo‘lgan yadro esa bola yadro deyiladi.",
+   "term": "esa bola yadro",
+   "definition": "Radioaktiv yemirilgan yadro ona yadro, hosil bo‘lgan yadro esa bola yadro deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 169,
+   "evidence": "U λ harfi bilan belgilanadi va radioaktiv yemirilish doimiysi deyiladi.",
+   "term": "radioaktiv yemirilish doimiysi",
+   "definition": "U λ harfi bilan belgilanadi va radioaktiv yemirilish doimiysi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 170,
+   "evidence": "(7–12) ifoda radioaktiv yemirilish qonuni deyiladi.",
+   "term": "radioaktiv yemirilish qonuni",
+   "definition": "(7–12) ifoda radioaktiv yemirilish qonuni deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 171,
+   "evidence": "Energiya ajralishi bilan ro‘y beradigan reaksiyalarga ekzotermik, energiya yutilishi bilan ro‘y beradigan reaksiyalarga esa endoter­ mik reaksiyalar deyiladi.",
+   "term": "endoter­ mik reaksiyalar",
+   "definition": "Energiya ajralishi bilan ro‘y beradigan reaksiyalarga ekzotermik, energiya yutilishi bilan ro‘y beradigan reaksiyalarga esa endoter­ mik reaksiyalar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 172,
+   "evidence": "Bu hol siljish qoidasi deyiladi.",
+   "term": "hol siljish qoidasi",
+   "definition": "Bu hol siljish qoidasi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 173,
+   "evidence": "Bunday reaksiyalarga radioaktiv aylanishlar deyiladi.",
+   "term": "radioaktiv aylanishlar",
+   "definition": "Bunday reaksiyalarga radioaktiv aylanishlar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 175,
+   "evidence": "Keyingi zarralar guruhi giperonlar deyiladi.",
+   "term": "guruhi giperonlar",
+   "definition": "Keyingi zarralar guruhi giperonlar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 175,
+   "evidence": "Bu hodisa annigilatsiya deyiladi: e– + e + → 2γ.",
+   "term": "hodisa annigilatsiya",
+   "definition": "Bu hodisa annigilatsiya deyiladi: e– + e + → 2γ.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 176,
+   "evidence": "Massasi nuklonning massasidan katta bo‘lgan barionlarga giperonlar deyiladi.",
+   "term": "bo‘lgan barionlarga giperonlar",
+   "definition": "Massasi nuklonning massasidan katta bo‘lgan barionlarga giperonlar deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 179,
+   "evidence": "Bu jarayon uzluksiz zanjir reaksiyasi deyiladi.",
+   "term": "uzluksiz zanjir reaksiyasi",
+   "definition": "Bu jarayon uzluksiz zanjir reaksiyasi deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 181,
+   "evidence": "Og‘ir yadrolarning bo‘linish zanjir reaksiyasini amalga oshirish va boshqarish imkoniyatini beradigan qurilma yadro reaktori deyiladi.",
+   "term": "qurilma yadro reaktori",
+   "definition": "Og‘ir yadrolarning bo‘linish zanjir reaksiyasini amalga oshirish va boshqarish imkoniyatini beradigan qurilma yadro reaktori deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 181,
+   "evidence": "Uran – 235 yadrosida zanjir reaksiyasini rivojlantirish issiq neytronlar vositasidagina amalga oshirilishi mumkin (energiyasi 0,005–0,5 eV oralig‘ida bo‘lgan neytronlar issiq neytronlar deyiladi).",
+   "term": "issiq neytronlar",
+   "definition": "Uran – 235 yadrosida zanjir reaksiyasini rivojlantirish issiq neytronlar vositasidagina amalga oshirilishi mumkin (energiyasi 0,005–0,5 eV oralig‘ida bo‘lgan neytronlar issiq neytronlar deyiladi).",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 182,
+   "evidence": "Faol zonaning zanjir reaksiyasini amalga oshirish mumkin bo‘lgan eng kichik hajmi kritik hajm deyiladi.",
+   "term": "hajmi kritik hajm",
+   "definition": "Faol zonaning zanjir reaksiyasini amalga oshirish mumkin bo‘lgan eng kichik hajmi kritik hajm deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 182,
+   "evidence": "Kritik hajmda joylashgan yonilg‘i massasi kritik massa deyiladi.",
+   "term": "massasi kritik massa",
+   "definition": "Kritik hajmda joylashgan yonilg‘i massasi kritik massa deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 182,
+   "evidence": "O‘z-o‘zidan bo‘ladigan zanjir reaksiyasi ro‘y berishi uchun zarur bo‘lgan uran massasining minimal qiymatiga kritik massa deyiladi.",
+   "term": "kritik massa",
+   "definition": "O‘z-o‘zidan bo‘ladigan zanjir reaksiyasi ro‘y berishi uchun zarur bo‘lgan uran massasining minimal qiymatiga kritik massa deyiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 187,
+   "evidence": "Qanday zarralarga antizarralar deyiladi?",
+   "term": "Qanday zarralarga antizarralar",
+   "definition": "Qanday zarralarga antizarralar deyiladi?",
+   "book": "11-sinf_Fizika"
+  }
+ ]
+}

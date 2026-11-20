@@ -1,0 +1,781 @@
+{
+ "book": "8-sinf_Fizika",
+ "kind": "formula",
+ "count": 86,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 11,
+   "evidence": "q=N.e",
+   "lhs": "q",
+   "rhs": "N.e",
+   "expression": "q = N.e",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "F = klaal",
+   "lhs": "F",
+   "rhs": "klaal",
+   "expression": "F = klaal",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "k=F",
+   "lhs": "k",
+   "rhs": "F",
+   "expression": "k = F",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "k=9.109 N-m",
+   "lhs": "k",
+   "rhs": "9.109 N-m",
+   "expression": "k = 9.109 N-m",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "F=k",
+   "lhs": "F",
+   "rhs": "k",
+   "expression": "F = k",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "F=9-1091",
+   "lhs": "F",
+   "rhs": "9-1091",
+   "expression": "F = 9-1091",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "k=9·109",
+   "lhs": "k",
+   "rhs": "9·109",
+   "expression": "k = 9·109",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "F =9.109",
+   "lhs": "F",
+   "rhs": "9.109",
+   "expression": "F = 9.109",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "F2 = 9.109",
+   "lhs": "F2",
+   "rhs": "9.109",
+   "expression": "F2 = 9.109",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 21,
+   "evidence": "qo=2·10 \"C",
+   "lhs": "qo",
+   "rhs": "2·10 \"C",
+   "expression": "qo = 2·10 \"C",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "e= 1,6 · 10-1' C.",
+   "lhs": "e",
+   "rhs": "1,6 · 10-1' C",
+   "expression": "e = 1,6 · 10-1' C",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "E=k",
+   "lhs": "E",
+   "rhs": "k",
+   "expression": "E = k",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "F=5·10° N/C",
+   "lhs": "F",
+   "rhs": "5·10° N/C",
+   "expression": "F = 5·10° N/C",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "U=4.",
+   "lhs": "U",
+   "rhs": "4",
+   "expression": "U = 4",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "A=q U.",
+   "lhs": "A",
+   "rhs": "q U",
+   "expression": "A = q U",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 43,
+   "evidence": "q=I t;",
+   "lhs": "q",
+   "rhs": "I t",
+   "expression": "q = I t",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "m=-N·mo",
+   "lhs": "m",
+   "rhs": "-N·mo",
+   "expression": "m = -N·mo",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "kg = kg .",
+   "lhs": "kg",
+   "rhs": "kg",
+   "expression": "kg = kg",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "R=P’",
+   "lhs": "R",
+   "rhs": "P’",
+   "expression": "R = P’",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "P=RS",
+   "lhs": "P",
+   "rhs": "RS",
+   "expression": "P = RS",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "R=1,1 - 10 6.",
+   "lhs": "R",
+   "rhs": "1,1 - 10 6",
+   "expression": "R = 1,1 - 10 6",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "p= 1,1 10-6 Q2 m.",
+   "lhs": "p",
+   "rhs": "1,1 10-6 Q2 m",
+   "expression": "p = 1,1 10-6 Q2 m",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 58,
+   "evidence": "U=I R.",
+   "lhs": "U",
+   "rhs": "I R",
+   "expression": "U = I R",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "I= 44 10 3.2-10 6",
+   "lhs": "I",
+   "rhs": "44 10 3.2-10 6",
+   "expression": "I = 44 10 3.2-10 6",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "p=0,055 - 10-6 Q-m.",
+   "lhs": "p",
+   "rhs": "0,055 - 10-6 Q-m",
+   "expression": "p = 0,055 - 10-6 Q-m",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "U=U, + U2 .",
+   "lhs": "U",
+   "rhs": "U, + U2",
+   "expression": "U = U, + U2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "U=U,+U2+Us+... +Un .",
+   "lhs": "U",
+   "rhs": "U,+U2+Us+... +Un",
+   "expression": "U = U,+U2+Us+... +Un",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "U=Ir.",
+   "lhs": "U",
+   "rhs": "Ir",
+   "expression": "U = Ir",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "R= R + R2.",
+   "lhs": "R",
+   "rhs": "R + R2",
+   "expression": "R = R + R2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "R=R1+R2+R3+...+ Rn",
+   "lhs": "R",
+   "rhs": "R1+R2+R3+...+ Rn",
+   "expression": "R = R1+R2+R3+...+ Rn",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "R=12",
+   "lhs": "R",
+   "rhs": "12",
+   "expression": "R = 12",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "R2=22",
+   "lhs": "R2",
+   "rhs": "22",
+   "expression": "R2 = 22",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "U2 = I R2;",
+   "lhs": "U2",
+   "rhs": "I R2",
+   "expression": "U2 = I R2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "R=32",
+   "lhs": "R",
+   "rhs": "32",
+   "expression": "R = 32",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "Us = I R3;",
+   "lhs": "Us",
+   "rhs": "I R3",
+   "expression": "Us = I R3",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "R=R +R2 +R3;",
+   "lhs": "R",
+   "rhs": "R +R2 +R3",
+   "expression": "R = R +R2 +R3",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "U=IR.",
+   "lhs": "U",
+   "rhs": "IR",
+   "expression": "U = IR",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "U =Li-U.",
+   "lhs": "U",
+   "rhs": "Li-U",
+   "expression": "U = Li-U",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "I= I + I2 .",
+   "lhs": "I",
+   "rhs": "I + I2",
+   "expression": "I = I + I2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "I=Ii + I2 - 13.",
+   "lhs": "I",
+   "rhs": "Ii + I2 - 13",
+   "expression": "I = Ii + I2 - 13",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "R=RI+R2;",
+   "lhs": "R",
+   "rhs": "RI+R2",
+   "expression": "R = RI+R2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "R=R+R2;",
+   "lhs": "R",
+   "rhs": "R+R2",
+   "expression": "R = R+R2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "R1=20 2",
+   "lhs": "R1",
+   "rhs": "20 2",
+   "expression": "R1 = 20 2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "R2=40 2",
+   "lhs": "R2",
+   "rhs": "40 2",
+   "expression": "R2 = 40 2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "Ri=2 2",
+   "lhs": "Ri",
+   "rhs": "2 2",
+   "expression": "Ri = 2 2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "R2=6",
+   "lhs": "R2",
+   "rhs": "6",
+   "expression": "R2 = 6",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "Tab = I5 ;",
+   "lhs": "Tab",
+   "rhs": "I5",
+   "expression": "Tab = I5",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": "uchun = 7.",
+   "lhs": "uchun",
+   "rhs": "7",
+   "expression": "uchun = 7",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "q=q+q2",
+   "lhs": "q",
+   "rhs": "q+q2",
+   "expression": "q = q+q2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "U=Ui + Us",
+   "lhs": "U",
+   "rhs": "Ui + Us",
+   "expression": "U = Ui + Us",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "Cum= C + C2;",
+   "lhs": "Cum",
+   "rhs": "C + C2",
+   "expression": "Cum = C + C2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "q1 = Ci- U;",
+   "lhs": "q1",
+   "rhs": "Ci- U",
+   "expression": "q1 = Ci- U",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "S=a;",
+   "lhs": "S",
+   "rhs": "a",
+   "expression": "S = a",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "CI =3 μF",
+   "lhs": "CI",
+   "rhs": "3 μF",
+   "expression": "CI = 3 μF",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "C2 = 6 μF",
+   "lhs": "C2",
+   "rhs": "6 μF",
+   "expression": "C2 = 6 μF",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "C3 = 5 μF.",
+   "lhs": "C3",
+   "rhs": "5 μF",
+   "expression": "C3 = 5 μF",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "Cum = Ci.2 I C3 .",
+   "lhs": "Cum",
+   "rhs": "Ci.2 I C3",
+   "expression": "Cum = Ci.2 I C3",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "R=R+R2+..+R. :",
+   "lhs": "R",
+   "rhs": "R+R2+..+R",
+   "expression": "R = R+R2+..+R",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "C=Ci I C2I C3 I...",
+   "lhs": "C",
+   "rhs": "Ci I C2I C3 I",
+   "expression": "C = Ci I C2I C3 I",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "A=Uq.",
+   "lhs": "A",
+   "rhs": "Uq",
+   "expression": "A = Uq",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "A=IUt.",
+   "lhs": "A",
+   "rhs": "IUt",
+   "expression": "A = IUt",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "W=lut.",
+   "lhs": "W",
+   "rhs": "lut",
+   "expression": "W = lut",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "A=P1.",
+   "lhs": "A",
+   "rhs": "P1",
+   "expression": "A = P1",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "Ri = 80 2",
+   "lhs": "Ri",
+   "rhs": "80 2",
+   "expression": "Ri = 80 2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "R2 = 60 2",
+   "lhs": "R2",
+   "rhs": "60 2",
+   "expression": "R2 = 60 2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 95,
+   "evidence": "R2 = 50 2",
+   "lhs": "R2",
+   "rhs": "50 2",
+   "expression": "R2 = 50 2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "Q=A",
+   "lhs": "Q",
+   "rhs": "A",
+   "expression": "Q = A",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "Q= I2 R t.",
+   "lhs": "Q",
+   "rhs": "I2 R t",
+   "expression": "Q = I2 R t",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 99,
+   "evidence": "Q=[2 R t;",
+   "lhs": "Q",
+   "rhs": "[2 R t",
+   "expression": "Q = [2 R t",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "W= 1200",
+   "lhs": "W",
+   "rhs": "1200",
+   "expression": "W = 1200",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "W2 = P2 t;",
+   "lhs": "W2",
+   "rhs": "P2 t",
+   "expression": "W2 = P2 t",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "Ri = 20 2",
+   "lhs": "Ri",
+   "rhs": "20 2",
+   "expression": "Ri = 20 2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 111,
+   "evidence": "U= 160 · 2,8 · 10-8",
+   "lhs": "U",
+   "rhs": "160 · 2,8 · 10-8",
+   "expression": "U = 160 · 2,8 · 10-8",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 111,
+   "evidence": "R=p",
+   "lhs": "R",
+   "rhs": "p",
+   "expression": "R = p",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 121,
+   "evidence": "m=kq",
+   "lhs": "m",
+   "rhs": "kq",
+   "expression": "m = kq",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 121,
+   "evidence": "k=㎡;",
+   "lhs": "k",
+   "rhs": "㎡",
+   "expression": "k = ㎡",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 125,
+   "evidence": "m= kq: q",
+   "lhs": "m",
+   "rhs": "kq: q",
+   "expression": "m = kq: q",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 125,
+   "evidence": "k= 1,118 - 10 ° kg/C",
+   "lhs": "k",
+   "rhs": "1,118 - 10 ° kg/C",
+   "expression": "k = 1,118 - 10 ° kg/C",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 126,
+   "evidence": "A=Pt;",
+   "lhs": "A",
+   "rhs": "Pt",
+   "expression": "A = Pt",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 126,
+   "evidence": "m=0,329.10 .",
+   "lhs": "m",
+   "rhs": "0,329.10",
+   "expression": "m = 0,329.10",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 130,
+   "evidence": "q=Ne;",
+   "lhs": "q",
+   "rhs": "Ne",
+   "expression": "q = Ne",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 150,
+   "evidence": "F=B I Al.",
+   "lhs": "F",
+   "rhs": "B I Al",
+   "expression": "F = B I Al",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 151,
+   "evidence": "F=BI1;",
+   "lhs": "F",
+   "rhs": "BI1",
+   "expression": "F = BI1",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "F=ev B;",
+   "lhs": "F",
+   "rhs": "ev B",
+   "expression": "F = ev B",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 165,
+   "evidence": "F=q B;",
+   "lhs": "F",
+   "rhs": "q B",
+   "expression": "F = q B",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "Fr=q U B.",
+   "lhs": "Fr",
+   "rhs": "q U B",
+   "expression": "Fr = q U B",
+   "book": "8-sinf_Fizika"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "book": "7-sinf_Fizika",
+ "subject": "fizika",
+ "grade": 7,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 35,
+ "pages": 159,
+ "entities": 285,
+ "entities_by_kind": {
+  "application": 9,
+  "constant": 20,
+  "device": 1,
+  "formula": 57,
+  "law": 33,
+  "quantity": 30,
+  "scientist": 6,
+  "term": 88,
+  "topic": 32,
+  "unit": 9
+ },
+ "relations": 369,
+ "relations_by_type": {
+  "formula_quantity": 110,
+  "in_topic": 237,
+  "law_scientist": 16,
+  "quantity_unit": 6
+ },
+ "seeds": 112,
+ "seeds_by_template": {
+  "book_mcq": 8,
+  "constant_value": 11,
+  "law_scientist": 15,
+  "quantity_unit": 17,
+  "term_definition": 61
+ },
+ "quiz_items": 85,
+ "topics_covered": 32
+}

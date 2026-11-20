@@ -1,0 +1,44 @@
+{
+ "book": "11-sinf_Fizika",
+ "subject": "fizika",
+ "grade": 11,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 45,
+ "pages": 183,
+ "entities": 378,
+ "entities_by_kind": {
+  "application": 14,
+  "concept": 2,
+  "constant": 14,
+  "device": 5,
+  "formula": 91,
+  "law": 28,
+  "phenomenon": 19,
+  "quantity": 31,
+  "scientist": 15,
+  "term": 107,
+  "topic": 42,
+  "unit": 10
+ },
+ "relations": 541,
+ "relations_by_type": {
+  "application_of": 7,
+  "device_measures": 2,
+  "formula_quantity": 196,
+  "in_topic": 311,
+  "law_scientist": 12,
+  "quantity_unit": 4,
+  "term_phenomenon": 9
+ },
+ "seeds": 175,
+ "seeds_by_template": {
+  "book_mcq": 58,
+  "constant_value": 5,
+  "law_scientist": 8,
+  "quantity_unit": 25,
+  "term_definition": 79
+ },
+ "quiz_items": 133,
+ "topics_covered": 42
+}

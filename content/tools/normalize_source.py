@@ -17,8 +17,9 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW = ROOT / "books" / "7-sinf_Jahon_tarixi" / "source" / "Jahon_tarixi.raw.txt"
-OUT = ROOT / "books" / "7-sinf_Jahon_tarixi" / "source" / "Jahon_tarixi.txt"
+BOOKS = ROOT / "tarix" / "books"
+RAW = BOOKS / "7-sinf_Jahon_tarixi" / "source" / "Jahon_tarixi.raw.txt"
+OUT = BOOKS / "7-sinf_Jahon_tarixi" / "source" / "Jahon_tarixi.txt"
 PAGE_RE = re.compile(
     r"={10,}\s*DARSLIK:\s*(?P<book>[^|]+?)\s*\|\s*BET:\s*(?P<page>\d+)\s*={10,}"
 )

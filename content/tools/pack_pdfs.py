@@ -2,7 +2,7 @@
 
 Scanned books (large PDFs) get their page images re-encoded at 150 dpi / JPEG q60;
 small or already compact PDFs are copied unchanged. Output goes to
-testcity/content/pdfs/ (tracked); `manage.py restore_content` copies them to media/pdfs/.
+testcity/content/tarix/pdfs/ (tracked); `manage.py restore_content` copies them to media/pdfs/.
 
 Usage (from testcity/):
   python content/tools/pack_pdfs.py --src media/books/pdfs
@@ -17,7 +17,7 @@ from pathlib import Path
 import pymupdf
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "pdfs"
+OUT = ROOT / "tarix" / "pdfs"
 OPTIMIZE_ABOVE = 10 * 1024 * 1024
 
 

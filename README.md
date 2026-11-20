@@ -91,6 +91,8 @@ testcity/
 │   ├── serializers.py # DRF serializers
 │   └── urls.py        # API routes
 ├── content/           # Content management
+│   ├── tarix/         # Subject: history (banks/, books/, pdfs/)
+│   └── tools/         # Extract / segment / generate scripts
 ├── media/             # User uploads
 │   ├── books/         # PDF books
 │   ├── tests/         # Test files

@@ -1,0 +1,124 @@
+{
+ "book": "6-sinf_Fizika",
+ "kind": "unit",
+ "count": 13,
+ "items": [
+  {
+   "kind": "unit",
+   "page": 16,
+   "evidence": "Demak, chizg‘ich shkalasining darajasi zz 2 cm1cm = 0,1 cm.",
+   "name": "cm",
+   "symbol": "cm",
+   "equivalence": "1 cm = 0,1 cm",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 44,
+   "evidence": "Masalan, 1 N = 1 kg ·∙ 1 m/s2.",
+   "name": "N",
+   "symbol": "N",
+   "equivalence": "1 N = 1 kg ·∙ 1 m/s2",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 45,
+   "evidence": "Taxminan o‘rtacha quyosh sutkasiuu ning 1/86400 qismiga teng (1 sutka = 24 soat = 86400 s).",
+   "name": "sutka",
+   "symbol": "sutka",
+   "equivalence": "1 sutka = 24 soat = 86400 s)",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 49,
+   "evidence": "1 km = 1000 m; 1 m = 10 dm; 1 dm = 10 cm; 1 cm = 10 mm.",
+   "name": "km",
+   "symbol": "km",
+   "equivalence": "1 km = 1000 m",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 49,
+   "evidence": "1 sutka = 24 soat; 1 soat = 60 minut; 1 min = 60 sekund, 1 millisekund = 0,001 sekund.",
+   "name": "sutka",
+   "symbol": "sutka",
+   "equivalence": "1 sutka = 24 soat",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 50,
+   "evidence": "Rossiyada: 1 vershok = 4,445 cm; 1 versta = 1066,8 m; 1 arshin = 71 cm; 1 milya = tt = 7 vers ta = 7467,6 m; 1 sajen = 3 arshin = 2,13 m.",
+   "name": "vershok",
+   "symbol": "vershok",
+   "equivalence": "1 vershok = 4,445 cm",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 64,
+   "evidence": "S = 10 cm ·pp 5 cm = 10 · 1 m · 5 · 1 m = 5 m2.",
+   "name": "m",
+   "symbol": "m",
+   "equivalence": "1 m = 5 m2",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 78,
+   "evidence": "Uning qiymati 1 atm = 101325 Pa ga teng.",
+   "name": "atm",
+   "symbol": "atm",
+   "equivalence": "1 atm = 101325 Pa ga teng",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 78,
+   "evidence": "1 Pa = 0,0075 mm.",
+   "name": "Pa",
+   "symbol": "Pa",
+   "equivalence": "1 Pa = 0,0075 mm",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 83,
+   "evidence": "Ish birligi [A ] = 1N · 1 mpp = 1 Joul.",
+   "name": "mpp",
+   "symbol": "mpp",
+   "equivalence": "1 mpp = 1 Joul",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 93,
+   "evidence": "Normal atmosfera bosimi 1 atm = 760 mm.",
+   "name": "atm",
+   "symbol": "atm",
+   "equivalence": "1 atm = 760 mm",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 94,
+   "evidence": "Ish birligi Joul (J).",
+   "name": "Joul",
+   "symbol": "J",
+   "equivalence": "Ish birligi Joul (J).",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 173,
+   "evidence": "Og‘riq sezish bo‘sag‘asini 130 dB deb qabul qilingan (1 detsi bel = 1dB = 0,1 B).",
+   "name": "dB",
+   "symbol": "dB",
+   "equivalence": "1 dB = 0,1 B)",
+   "book": "6-sinf_Fizika"
+  }
+ ]
+}

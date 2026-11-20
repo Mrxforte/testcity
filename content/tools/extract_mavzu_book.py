@@ -7,7 +7,7 @@ Those files use this layout:
     ...page text...
 and mark paragraphs as "N-mavzu: TITLE".
 
-Outputs (inside content/books/<book_slug>/source/):
+Outputs (inside content/tarix/books/<book_slug>/source/):
     <Name>.txt      text with <<<PAGE n>>> markers
     topics.json     [{number, title, book_page, chapter, text}]
 """
@@ -23,7 +23,7 @@ PAGE_RE = re.compile(
 )
 TOC_LINE = re.compile(r"(\d{1,2})\s*-\s*[Mm][Aa][Vv][Zz][Uu]\s*[.:]\s*(.+?)\s*\.{2,}\s*(\d{1,3})")
 HEADING = re.compile(
-    r"(?m)^[ \t]*(?:(\d{1,2})\s*[-\u2013\u2014]\s*(?:[Mm][Aa][Vv][Zz][Uu]\s*[.:]|[\u00a7Ss$085]\s*\.)|[\u00a7Ss$]\s*(\d{1,2})\s*\.)\s*(.*)$"
+    r"(?m)^[ \t]*(?:(\d{1,2})\s*[-\u2013\u2014]\s*(?:[Mm][Aa][Vv][Zz][Uu]\s*(?:[.:]|$)|[\u00a7Ss$085]\s*\.)|[\u00a7Ss$]\s*(\d{1,2})\s*\.)\s*(.*)$"
 )
 SECTION_TOC = re.compile(r"(\d{1,2})\s*-\s*\u00a7\.\s*(.+?)\s*\.{2,}\s*(\d{1,3})")
 DASH_S_TOC = re.compile(r"(\d{1,2})\s*-\s*S\s*\.\s*(.+?)\s*\.{2,}\s*(\d{1,3})")
@@ -44,7 +44,7 @@ def clean_text(text: str) -> str:
     text = text.translate(MOJIBAKE)
     lines = []
     for line in text.splitlines():
-        s = line.strip()
+        s = re.sub(r"[ \t]{2,}", " ", line.strip())  # layout extraction pads justified words
         if not s:
             lines.append("")
             continue
@@ -119,12 +119,32 @@ def chapter_titles(pages: list[tuple[int, str]]) -> list[tuple[int, str]]:
     return chapters
 
 
-def main() -> int:
+def extract_chapters(pages: list[tuple[int, str]]) -> list[tuple[str, int]]:
+    """[(chapter_label, page)] from "I bobni yakunlash ..." end-of-chapter markers."""
+    chapters: list[tuple[str, int]] = []
+    for page, body in pages:
+        for line in body.splitlines():
+            match = re.match(r"^\s*([IVX]{1,4}|\d{1,2})\s*[-\u2013]?\s*[Bb][Oo][Bb]\s*(?:ni)?\s+yakunlash", line)
+            if match:
+                label = match.group(1).upper()
+                if not chapters or chapters[-1][0] != label:
+                    chapters.append((label, page))
+    return chapters
+
+
+def chapter_for_page(page: int, chapters: list[tuple[str, int]]) -> str:
+    for label, end_page in chapters:
+        if page <= end_page:
+            return f"{label} BOB"
+    return ""
+
+
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--in", dest="src", required=True)
     parser.add_argument("--out-dir", required=True)
     parser.add_argument("--name", required=True)
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
 
     raw = Path(args.src).read_text(encoding="utf-8")
     pages = split_pages(raw)
@@ -147,6 +167,8 @@ def main() -> int:
     last_num = 0
     for m in HEADING.finditer(full):
         num = int(m.group(1) or m.group(2))
+        if "...." in m.group(0)[:200]:  # TOC line, not a heading
+            continue
         tail = full[m.end(): m.end() + 120]
         if "...." in tail[:80]:
             continue

@@ -14,7 +14,7 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_TOPICS = ROOT / "books" / "7-sinf_Jahon_tarixi" / "source" / "topics.json"
+DEFAULT_TOPICS = ROOT / "tarix" / "books" / "7-sinf_Jahon_tarixi" / "source" / "topics.json"
 
 
 def load_topic_text(path: Path) -> dict[int, str]:

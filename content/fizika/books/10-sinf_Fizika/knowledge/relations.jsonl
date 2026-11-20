@@ -1,0 +1,402 @@
+{"type": "device_measures", "from": "10-sinf-fizika:device:ampermetr", "to": "10-sinf-fizika:quantity:qarshilik", "book": "10-sinf_Fizika"}
+{"type": "device_measures", "from": "10-sinf-fizika:device:voltmetr", "to": "10-sinf-fizika:quantity:kuchlanish", "book": "10-sinf_Fizika"}
+{"type": "device_measures", "from": "10-sinf-fizika:device:voltmetr", "to": "10-sinf-fizika:quantity:qarshilik", "book": "10-sinf_Fizika"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:1-t", "to": "10-sinf-fizika:quantity:vaqt", "book": "10-sinf_Fizika", "symbol": "t"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:1-t", "to": "10-sinf-fizika:quantity:zichlik", "book": "10-sinf_Fizika", "symbol": "ρ"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:60-tenglamaga-tenglamadan", "to": "10-sinf-fizika:quantity:erkin-tushish-tezlanishi", "book": "10-sinf_Fizika", "symbol": "g"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:60-tenglamaga-tenglamadan", "to": "10-sinf-fizika:quantity:massa", "book": "10-sinf_Fizika", "symbol": "m"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:60-tenglamaga-tenglamadan", "to": "10-sinf-fizika:quantity:tezlanish", "book": "10-sinf_Fizika", "symbol": "a"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:60-tenglamaga-tenglamadan", "to": "10-sinf-fizika:quantity:uzunlik", "book": "10-sinf_Fizika", "symbol": "l"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:60-tenglamaga-tenglamadan", "to": "10-sinf-fizika:quantity:vaqt", "book": "10-sinf_Fizika", "symbol": "t"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:7-11", "to": "10-sinf-fizika:quantity:burchak", "book": "10-sinf_Fizika", "symbol": "φ"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-a-a", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-e-it", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-e-it", "to": "10-sinf-fizika:quantity:tok-kuchi", "book": "10-sinf_Fizika", "symbol": "I"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-e-it", "to": "10-sinf-fizika:quantity:vaqt", "book": "10-sinf_Fizika", "symbol": "t"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-f-s-cos", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-f-s-cos", "to": "10-sinf-fizika:quantity:kuch", "book": "10-sinf_Fizika", "symbol": "F"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-f-s-cos", "to": "10-sinf-fizika:quantity:solishtirma-issiqlik-sigimi", "book": "10-sinf_Fizika", "symbol": "c"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-f-s-cos", "to": "10-sinf-fizika:quantity:yol", "book": "10-sinf_Fizika", "symbol": "s"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-g", "to": "10-sinf-fizika:quantity:erkin-tushish-tezlanishi", "book": "10-sinf_Fizika", "symbol": "g"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-g", "to": "10-sinf-fizika:quantity:tezlanish", "book": "10-sinf_Fizika", "symbol": "a"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-g-sin-cos", "to": "10-sinf-fizika:quantity:erkin-tushish-tezlanishi", "book": "10-sinf_Fizika", "symbol": "g"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-g-sin-cos", "to": "10-sinf-fizika:quantity:solishtirma-issiqlik-sigimi", "book": "10-sinf_Fizika", "symbol": "c"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-g-sin-cos", "to": "10-sinf-fizika:quantity:tezlanish", "book": "10-sinf_Fizika", "symbol": "a"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-g-sin-cos", "to": "10-sinf-fizika:quantity:yol", "book": "10-sinf_Fizika", "symbol": "s"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-i-2rt", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-i-2rt", "to": "10-sinf-fizika:quantity:qarshilik", "book": "10-sinf_Fizika", "symbol": "R"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-i-2rt", "to": "10-sinf-fizika:quantity:tok-kuchi", "book": "10-sinf_Fizika", "symbol": "I"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-i-2rt", "to": "10-sinf-fizika:quantity:vaqt", "book": "10-sinf_Fizika", "symbol": "t"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-q", "to": "10-sinf-fizika:quantity:burchak", "book": "10-sinf_Fizika", "symbol": "φ"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-q", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-q", "to": "10-sinf-fizika:quantity:zaryad", "book": "10-sinf_Fizika", "symbol": "q"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-q-q", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-q-q", "to": "10-sinf-fizika:quantity:issiqlik-miqdori", "book": "10-sinf_Fizika", "symbol": "Q"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-q-u-u", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-q-u-u", "to": "10-sinf-fizika:quantity:kuchlanish", "book": "10-sinf_Fizika", "symbol": "U"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-q-u-u", "to": "10-sinf-fizika:quantity:zaryad", "book": "10-sinf_Fizika", "symbol": "q"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-qe-x", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-qe-x", "to": "10-sinf-fizika:quantity:zaryad", "book": "10-sinf_Fizika", "symbol": "q"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-qeh", "to": "10-sinf-fizika:quantity:balandlik", "book": "10-sinf_Fizika", "symbol": "h"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-qeh", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-qeh", "to": "10-sinf-fizika:quantity:zaryad", "book": "10-sinf_Fizika", "symbol": "q"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-w-w-yoki", "to": "10-sinf-fizika:quantity:bolsman-doimiysi", "book": "10-sinf_Fizika", "symbol": "k"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:a-w-w-yoki", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:bunda-solishtirma", "to": "10-sinf-fizika:quantity:balandlik", "book": "10-sinf_Fizika", "symbol": "h"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:bunda-solishtirma", "to": "10-sinf-fizika:quantity:magnit-induksiya", "book": "10-sinf_Fizika", "symbol": "B"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:bunda-solishtirma", "to": "10-sinf-fizika:quantity:massa", "book": "10-sinf_Fizika", "symbol": "m"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:bunda-solishtirma", "to": "10-sinf-fizika:quantity:tezlanish", "book": "10-sinf_Fizika", "symbol": "a"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:bunda-solishtirma", "to": "10-sinf-fizika:quantity:uzunlik", "book": "10-sinf_Fizika", "symbol": "l"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:bunda-solishtirma", "to": "10-sinf-fizika:quantity:vaqt", "book": "10-sinf_Fizika", "symbol": "t"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:bunda-solishtirma", "to": "10-sinf-fizika:quantity:yol", "book": "10-sinf_Fizika", "symbol": "s"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:bunda-solishtirma", "to": "10-sinf-fizika:quantity:zichlik", "book": "10-sinf_Fizika", "symbol": "ρ"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:e-ir-ir", "to": "10-sinf-fizika:quantity:qarshilik", "book": "10-sinf_Fizika", "symbol": "R"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:e-ir-ir", "to": "10-sinf-fizika:quantity:tok-kuchi", "book": "10-sinf_Fizika", "symbol": "I"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:f-f", "to": "10-sinf-fizika:quantity:kuch", "book": "10-sinf_Fizika", "symbol": "F"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:f-f-f", "to": "10-sinf-fizika:quantity:kuch", "book": "10-sinf_Fizika", "symbol": "F"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:f-ka", "to": "10-sinf-fizika:quantity:bolsman-doimiysi", "book": "10-sinf_Fizika", "symbol": "k"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:f-ka", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:f-ka", "to": "10-sinf-fizika:quantity:kuch", "book": "10-sinf_Fizika", "symbol": "F"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:g-10", "to": "10-sinf-fizika:quantity:erkin-tushish-tezlanishi", "book": "10-sinf_Fizika", "symbol": "g"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:g-10-m-s2", "to": "10-sinf-fizika:quantity:erkin-tushish-tezlanishi", "book": "10-sinf_Fizika", "symbol": "g"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:g-10-m-s2", "to": "10-sinf-fizika:quantity:massa", "book": "10-sinf_Fizika", "symbol": "m"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:g-10-m-s2", "to": "10-sinf-fizika:quantity:yol", "book": "10-sinf_Fizika", "symbol": "s"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:g-9-81m-s2", "to": "10-sinf-fizika:quantity:erkin-tushish-tezlanishi", "book": "10-sinf_Fizika", "symbol": "g"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:g-9-81m-s2", "to": "10-sinf-fizika:quantity:massa", "book": "10-sinf_Fizika", "symbol": "m"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:g-9-81m-s2", "to": "10-sinf-fizika:quantity:yol", "book": "10-sinf_Fizika", "symbol": "s"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:i-ku-3-2", "to": "10-sinf-fizika:quantity:bolsman-doimiysi", "book": "10-sinf_Fizika", "symbol": "k"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:i-ku-3-2", "to": "10-sinf-fizika:quantity:kuchlanish", "book": "10-sinf_Fizika", "symbol": "U"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:i-ku-3-2", "to": "10-sinf-fizika:quantity:tok-kuchi", "book": "10-sinf_Fizika", "symbol": "I"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:i-n-i", "to": "10-sinf-fizika:quantity:tok-kuchi", "book": "10-sinf_Fizika", "symbol": "I"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:i-u", "to": "10-sinf-fizika:quantity:kuchlanish", "book": "10-sinf_Fizika", "symbol": "U"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:i-u", "to": "10-sinf-fizika:quantity:tok-kuchi", "book": "10-sinf_Fizika", "symbol": "I"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:ir-u", "to": "10-sinf-fizika:quantity:kuchlanish", "book": "10-sinf_Fizika", "symbol": "U"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:ir-u", "to": "10-sinf-fizika:quantity:qarshilik", "book": "10-sinf_Fizika", "symbol": "R"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:ir-u", "to": "10-sinf-fizika:quantity:tok-kuchi", "book": "10-sinf_Fizika", "symbol": "I"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:l-l-l", "to": "10-sinf-fizika:quantity:uzunlik", "book": "10-sinf_Fizika", "symbol": "l"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:l-l-r-m", "to": "10-sinf-fizika:quantity:massa", "book": "10-sinf_Fizika", "symbol": "m"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:l-l-r-m", "to": "10-sinf-fizika:quantity:uzunlik", "book": "10-sinf_Fizika", "symbol": "l"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:m-f-l", "to": "10-sinf-fizika:quantity:kuch", "book": "10-sinf_Fizika", "symbol": "F"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:m-f-l", "to": "10-sinf-fizika:quantity:molyar-massa", "book": "10-sinf_Fizika", "symbol": "M"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:m-f-l", "to": "10-sinf-fizika:quantity:uzunlik", "book": "10-sinf_Fizika", "symbol": "l"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:ma-kx", "to": "10-sinf-fizika:quantity:bolsman-doimiysi", "book": "10-sinf_Fizika", "symbol": "k"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:ma-kx", "to": "10-sinf-fizika:quantity:massa", "book": "10-sinf_Fizika", "symbol": "m"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:ma-kx", "to": "10-sinf-fizika:quantity:tezlanish", "book": "10-sinf_Fizika", "symbol": "a"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:n-deb-olamiz", "to": "10-sinf-fizika:quantity:massa", "book": "10-sinf_Fizika", "symbol": "m"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:n-deb-olamiz", "to": "10-sinf-fizika:quantity:tezlanish", "book": "10-sinf_Fizika", "symbol": "a"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:n-deb-olamiz", "to": "10-sinf-fizika:quantity:uzunlik", "book": "10-sinf_Fizika", "symbol": "l"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:ne-i-r-nir", "to": "10-sinf-fizika:quantity:qarshilik", "book": "10-sinf_Fizika", "symbol": "R"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:ne-i-r-nir", "to": "10-sinf-fizika:quantity:tok-kuchi", "book": "10-sinf_Fizika", "symbol": "I"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:q-u-a", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:q-u-a", "to": "10-sinf-fizika:quantity:issiqlik-miqdori", "book": "10-sinf_Fizika", "symbol": "Q"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:q-u-a", "to": "10-sinf-fizika:quantity:kuchlanish", "book": "10-sinf_Fizika", "symbol": "U"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:r-r-1-t", "to": "10-sinf-fizika:quantity:qarshilik", "book": "10-sinf_Fizika", "symbol": "R"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:r-r-1-t", "to": "10-sinf-fizika:quantity:vaqt", "book": "10-sinf_Fizika", "symbol": "t"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:r-r-n-1", "to": "10-sinf-fizika:quantity:qarshilik", "book": "10-sinf_Fizika", "symbol": "R"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t", "to": "10-sinf-fizika:quantity:burchak-tezlanish", "book": "10-sinf_Fizika", "symbol": "ε"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t", "to": "10-sinf-fizika:quantity:burchak-tezlik", "book": "10-sinf_Fizika", "symbol": "ω"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t", "to": "10-sinf-fizika:quantity:vaqt", "book": "10-sinf_Fizika", "symbol": "t"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-const-izotermik-siqilishini-korsatadi", "to": "10-sinf-fizika:quantity:balandlik", "book": "10-sinf_Fizika", "symbol": "h"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-const-izotermik-siqilishini-korsatadi", "to": "10-sinf-fizika:quantity:bolsman-doimiysi", "book": "10-sinf_Fizika", "symbol": "k"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-const-izotermik-siqilishini-korsatadi", "to": "10-sinf-fizika:quantity:massa", "book": "10-sinf_Fizika", "symbol": "m"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-const-izotermik-siqilishini-korsatadi", "to": "10-sinf-fizika:quantity:solishtirma-issiqlik-sigimi", "book": "10-sinf_Fizika", "symbol": "c"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-const-izotermik-siqilishini-korsatadi", "to": "10-sinf-fizika:quantity:tezlanish", "book": "10-sinf_Fizika", "symbol": "a"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-const-izotermik-siqilishini-korsatadi", "to": "10-sinf-fizika:quantity:uzunlik", "book": "10-sinf_Fizika", "symbol": "l"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-const-izotermik-siqilishini-korsatadi", "to": "10-sinf-fizika:quantity:vaqt", "book": "10-sinf_Fizika", "symbol": "t"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-const-izotermik-siqilishini-korsatadi", "to": "10-sinf-fizika:quantity:yol", "book": "10-sinf_Fizika", "symbol": "s"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-const-izotermik-siqilishini-korsatadi", "to": "10-sinf-fizika:quantity:zaryad", "book": "10-sinf_Fizika", "symbol": "q"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-va", "to": "10-sinf-fizika:quantity:burchak-tezlanish", "book": "10-sinf_Fizika", "symbol": "ε"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-va", "to": "10-sinf-fizika:quantity:burchak-tezlik", "book": "10-sinf_Fizika", "symbol": "ω"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-va", "to": "10-sinf-fizika:quantity:tezlanish", "book": "10-sinf_Fizika", "symbol": "a"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-va", "to": "10-sinf-fizika:quantity:tezlik", "book": "10-sinf_Fizika", "symbol": "v"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:t-va", "to": "10-sinf-fizika:quantity:vaqt", "book": "10-sinf_Fizika", "symbol": "t"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:tg-1-3", "to": "10-sinf-fizika:quantity:erkin-tushish-tezlanishi", "book": "10-sinf_Fizika", "symbol": "g"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:tg-1-3", "to": "10-sinf-fizika:quantity:vaqt", "book": "10-sinf_Fizika", "symbol": "t"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:u", "to": "10-sinf-fizika:quantity:burchak", "book": "10-sinf_Fizika", "symbol": "φ"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:u", "to": "10-sinf-fizika:quantity:kuchlanish", "book": "10-sinf_Fizika", "symbol": "U"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:u-e", "to": "10-sinf-fizika:quantity:kuchlanish", "book": "10-sinf_Fizika", "symbol": "U"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:u-q-a", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:u-q-a", "to": "10-sinf-fizika:quantity:issiqlik-miqdori", "book": "10-sinf_Fizika", "symbol": "Q"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:u-q-a", "to": "10-sinf-fizika:quantity:kuchlanish", "book": "10-sinf_Fizika", "symbol": "U"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:v-sd-formula-orqali-hisoblash-mumkin", "to": "10-sinf-fizika:quantity:balandlik", "book": "10-sinf_Fizika", "symbol": "h"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:v-sd-formula-orqali-hisoblash-mumkin", "to": "10-sinf-fizika:quantity:bolsman-doimiysi", "book": "10-sinf_Fizika", "symbol": "k"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:v-sd-formula-orqali-hisoblash-mumkin", "to": "10-sinf-fizika:quantity:massa", "book": "10-sinf_Fizika", "symbol": "m"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:v-sd-formula-orqali-hisoblash-mumkin", "to": "10-sinf-fizika:quantity:tezlanish", "book": "10-sinf_Fizika", "symbol": "a"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:v-sd-formula-orqali-hisoblash-mumkin", "to": "10-sinf-fizika:quantity:uzunlik", "book": "10-sinf_Fizika", "symbol": "l"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:v-sd-formula-orqali-hisoblash-mumkin", "to": "10-sinf-fizika:quantity:yol", "book": "10-sinf_Fizika", "symbol": "s"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:v-sd-formula-orqali-hisoblash-mumkin", "to": "10-sinf-fizika:quantity:zaryad", "book": "10-sinf_Fizika", "symbol": "q"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:x-asin-t", "to": "10-sinf-fizika:quantity:burchak", "book": "10-sinf_Fizika", "symbol": "φ"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:x-asin-t", "to": "10-sinf-fizika:quantity:burchak-tezlik", "book": "10-sinf_Fizika", "symbol": "ω"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:x-asin-t", "to": "10-sinf-fizika:quantity:ish", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:x-asin-t", "to": "10-sinf-fizika:quantity:vaqt", "book": "10-sinf_Fizika", "symbol": "t"}
+{"type": "formula_quantity", "from": "10-sinf-fizika:formula:x-asin-t", "to": "10-sinf-fizika:quantity:yol", "book": "10-sinf_Fizika", "symbol": "s"}
+{"type": "in_topic", "from": "10-sinf-fizika:application:dizellar-statsionar-qurilmalarda-temir-yol-havo-", "to": "10-sinf-fizika:topic:29-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:application:mis-okazgichlar-maishiy-turmushda-va-ishlab-chiq", "to": "10-sinf-fizika:topic:35-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:application:ultratovushlar-quyidagi-sohalarda-keng-qollanila", "to": "10-sinf-fizika:topic:26-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:constant:f-0-2", "to": "10-sinf-fizika:topic:26-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:constant:g-9-8", "to": "10-sinf-fizika:topic:11-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:constant:g-9-81", "to": "10-sinf-fizika:topic:7-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:constant:h-6-6", "to": "10-sinf-fizika:topic:12-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:constant:r-0-12", "to": "10-sinf-fizika:topic:39-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:device:ampermetr", "to": "10-sinf-fizika:topic:39-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:device:voltmetr", "to": "10-sinf-fizika:topic:39-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:1-t", "to": "10-sinf-fizika:topic:42-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:60-tenglamaga-tenglamadan", "to": "10-sinf-fizika:topic:7-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:7-11", "to": "10-sinf-fizika:topic:32-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:70-oy", "to": "10-sinf-fizika:topic:7-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:a-a-a", "to": "10-sinf-fizika:topic:15-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:a-e-it", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:a-f-s-cos", "to": "10-sinf-fizika:topic:16-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:a-g", "to": "10-sinf-fizika:topic:13-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:a-g-sin-cos", "to": "10-sinf-fizika:topic:13-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:a-i-2rt", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:a-q", "to": "10-sinf-fizika:topic:34-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:a-q-q", "to": "10-sinf-fizika:topic:28-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:a-q-u-u", "to": "10-sinf-fizika:topic:33-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:a-qe-x", "to": "10-sinf-fizika:topic:33-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:a-qeh", "to": "10-sinf-fizika:topic:33-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:a-w-w-yoki", "to": "10-sinf-fizika:topic:32-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:bunda-solishtirma", "to": "10-sinf-fizika:topic:35-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:e-e-e", "to": "10-sinf-fizika:topic:30-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:e-ir-ir", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:f-f", "to": "10-sinf-fizika:topic:19-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:f-f-f", "to": "10-sinf-fizika:topic:13-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:f-ka", "to": "10-sinf-fizika:topic:22-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:g-10", "to": "10-sinf-fizika:topic:3-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:g-10-m-s2", "to": "10-sinf-fizika:topic:13-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:g-9-81m-s2", "to": "10-sinf-fizika:topic:7-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:g-90-n-90-n", "to": "10-sinf-fizika:topic:19-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:i-ku-3-2", "to": "10-sinf-fizika:topic:41-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:i-n-i", "to": "10-sinf-fizika:topic:39-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:i-u", "to": "10-sinf-fizika:topic:35-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:ir-u", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:l-l-l", "to": "10-sinf-fizika:topic:24-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:l-l-r-m", "to": "10-sinf-fizika:topic:24-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:m-f-l", "to": "10-sinf-fizika:topic:18-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:ma-kx", "to": "10-sinf-fizika:topic:23-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:n-deb-olamiz", "to": "10-sinf-fizika:topic:39-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:ne-i-r-nir", "to": "10-sinf-fizika:topic:38-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:q-u-a", "to": "10-sinf-fizika:topic:27-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:r-r-1-t", "to": "10-sinf-fizika:topic:42-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:r-r-n-1", "to": "10-sinf-fizika:topic:39-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:t", "to": "10-sinf-fizika:topic:4-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:t-2", "to": "10-sinf-fizika:topic:26-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:t-const-izotermik-siqilishini-korsatadi", "to": "10-sinf-fizika:topic:29-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:t-va", "to": "10-sinf-fizika:topic:4-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:tg-1-3", "to": "10-sinf-fizika:topic:21-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:u", "to": "10-sinf-fizika:topic:32-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:u-e", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:u-q-a", "to": "10-sinf-fizika:topic:27-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:v-sd-formula-orqali-hisoblash-mumkin", "to": "10-sinf-fizika:topic:34-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:formula:x-asin-t", "to": "10-sinf-fizika:topic:22-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:asosiy-qonunlari", "to": "10-sinf-fizika:topic:14-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:birinchi-qonuni", "to": "10-sinf-fizika:topic:27-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:bundan-nyuton-qonunlari", "to": "10-sinf-fizika:topic:10-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:bunga-harakatlarning-mustaqillik-prinsipi", "to": "10-sinf-fizika:topic:2-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:bunga-termodinamikaning-ikkinchi-qonuni", "to": "10-sinf-fizika:topic:27-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:elektr-maydonning-superpozitsiya-prinsipi", "to": "10-sinf-fizika:topic:30-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:energiyaning-saqlanish-qonuni", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:galileyning-nisbiylik-prinsipi", "to": "10-sinf-fizika:topic:10-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:galileyning-tezliklarni-qoshish-qoidasi", "to": "10-sinf-fizika:topic:10-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:harakati-nyutonning-ikkinchi-qonuni", "to": "10-sinf-fizika:topic:13-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:holda-nyutonning-ikkinchi-qonuni", "to": "10-sinf-fizika:topic:10-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:issiqlik-mashinasining-ish-prinsipi", "to": "10-sinf-fizika:topic:28-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:jismning-vertikal-harakat-qonuni", "to": "10-sinf-fizika:topic:3-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:karburatorli-dvigatelning-ish-prinsipi", "to": "10-sinf-fizika:topic:29-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:kirxgofning-ikkala-qonuni", "to": "10-sinf-fizika:topic:38-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:kirxgofning-ikkinchi-qoidasi", "to": "10-sinf-fizika:topic:38-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:kirxgofning-ikkinchi-qonuni", "to": "10-sinf-fizika:topic:38-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:kuchlarni-vektorlarni-qoshish-qoidasi", "to": "10-sinf-fizika:topic:17-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:magnus-qoidasi", "to": "10-sinf-fizika:topic:21-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:matematik-mayatnikning-quyidagi-qonunlari", "to": "10-sinf-fizika:topic:23-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:mexanik-energiyaning-saqlanish-qonuni", "to": "10-sinf-fizika:topic:14-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:mexanikaning-birinchi-qonuni", "to": "10-sinf-fizika:topic:9-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:mexanikaning-oltin-qoidasi", "to": "10-sinf-fizika:topic:14-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:momentlar-qoidasi", "to": "10-sinf-fizika:topic:18-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:moslik-prinsipi", "to": "10-sinf-fizika:topic:8-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:nyuton-qonunlari", "to": "10-sinf-fizika:topic:1-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:nyutonning-birinchi-qonuni", "to": "10-sinf-fizika:topic:16-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:nyutonning-ikkinchi-qonuni", "to": "10-sinf-fizika:topic:10-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:nyutonning-uchinchi-qonuni", "to": "10-sinf-fizika:topic:12-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:om-qonuni", "to": "10-sinf-fizika:topic:35-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:prinsipi-zaryadlarning-saqlanish-qonuni", "to": "10-sinf-fizika:topic:30-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:reaktiv-dvigatelning-ish-prinsipi", "to": "10-sinf-fizika:topic:29-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:sanoq-sistemalari-nisbiylik-prinsipi", "to": "10-sinf-fizika:topic:10-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:saqlanish-1-1-qonuni", "to": "10-sinf-fizika:topic:20-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:saqlanish-va-aylanish-qonuni", "to": "10-sinf-fizika:topic:27-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:son-uchinchi-qonuni", "to": "10-sinf-fizika:topic:13-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:superpozitsiya-prinsipi", "to": "10-sinf-fizika:topic:30-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:termodinamika-qonunlari", "to": "10-sinf-fizika:topic:27-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:termodinamikaning-birinchi-qonuni", "to": "10-sinf-fizika:topic:27-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:termodinamikaning-i-qonuni", "to": "10-sinf-fizika:topic:29-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:termodinamikaning-ikkinchi-qonuni", "to": "10-sinf-fizika:topic:27-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:turdagi-tranzistorlarning-ishlash-prinsipi", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:uchun-nyutonning-ikkinchi-qonuni", "to": "10-sinf-fizika:topic:13-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:zanjir-uchun-om-qonuni", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:law:zaryadlarning-saqlanish-qonuni", "to": "10-sinf-fizika:topic:30-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:phenomenon:aralashmaning-yonish", "to": "10-sinf-fizika:topic:29-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:phenomenon:diffuziya", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:phenomenon:elektron-uchib-chiqish", "to": "10-sinf-fizika:topic:45-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:phenomenon:issiqlik-miqdorining-uzatilish", "to": "10-sinf-fizika:topic:27-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:phenomenon:ota-otkazuvchanlik", "to": "10-sinf-fizika:topic:42-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:phenomenon:qaytar-aylanma-issiqlik", "to": "10-sinf-fizika:topic:29-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:phenomenon:rezonans", "to": "10-sinf-fizika:topic:25-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:phenomenon:tajriba-otkazish", "to": "10-sinf-fizika:topic:1-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:phenomenon:yoqilgining-yonish", "to": "10-sinf-fizika:topic:29-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:quantity:burchak-tezlanish", "to": "10-sinf-fizika:topic:4-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:quantity:chiziqli-tezlik", "to": "10-sinf-fizika:topic:4-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:quantity:dielektrik-singdiruvchanligi", "to": "10-sinf-fizika:topic:31-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:quantity:elektr-otkazuvchanlik", "to": "10-sinf-fizika:topic:35-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:quantity:inert-massa", "to": "10-sinf-fizika:topic:9-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:quantity:kattalik-mexanik-ish", "to": "10-sinf-fizika:topic:14-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:quantity:kuch-momenti", "to": "10-sinf-fizika:topic:18-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:quantity:tok-kuchi", "to": "10-sinf-fizika:topic:36-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:amper", "to": "10-sinf-fizika:topic:36-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:aristotel", "to": "10-sinf-fizika:topic:9-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:arximed", "to": "10-sinf-fizika:topic:3-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:ersted", "to": "10-sinf-fizika:topic:36-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:faradey", "to": "10-sinf-fizika:topic:30-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:galiley", "to": "10-sinf-fizika:topic:1-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:joul", "to": "10-sinf-fizika:topic:14-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:karno", "to": "10-sinf-fizika:topic:27-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:kulon", "to": "10-sinf-fizika:topic:1-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:maksvell", "to": "10-sinf-fizika:topic:1-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:nyuton", "to": "10-sinf-fizika:topic:1-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:om", "to": "10-sinf-fizika:topic:35-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:scientist:torrichelli", "to": "10-sinf-fizika:topic:21-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:adiabatik-jarayon", "to": "10-sinf-fizika:topic:28-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:akseptorli-aralashmalar", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:avtotebranishli-sistemalar", "to": "10-sinf-fizika:topic:25-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:aylanish-qonuni-ham", "to": "10-sinf-fizika:topic:14-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:bazasi", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:berk-yollar-kontur", "to": "10-sinf-fizika:topic:38-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:berkituvchi-qatlam", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:bevosita-usul", "to": "10-sinf-fizika:topic:29-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:birinchi-kosmik-tezlik", "to": "10-sinf-fizika:topic:11-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:bolmasa-farqsiz-muvozanat", "to": "10-sinf-fizika:topic:17-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:bosh-oringa-kovak", "to": "10-sinf-fizika:topic:45-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:boylama-tolqin", "to": "10-sinf-fizika:topic:26-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:bunga-magnus-effekti", "to": "10-sinf-fizika:topic:21-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:burchak-tezlanish", "to": "10-sinf-fizika:topic:4-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:chan-aylanma-harakat", "to": "10-sinf-fizika:topic:4-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:chet-kuchlar", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:chiziqli-tezlik", "to": "10-sinf-fizika:topic:4-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:davriy-harakatlar", "to": "10-sinf-fizika:topic:22-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:deb", "to": "10-sinf-fizika:topic:14-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:dielektrik-singdiruvchanligi", "to": "10-sinf-fizika:topic:31-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:dielektrikning-qutblanishi", "to": "10-sinf-fizika:topic:31-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:dinamik-bosimga-bogliq", "to": "10-sinf-fizika:topic:21-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:donorli-aralashmalar", "to": "10-sinf-fizika:topic:43-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:elektr-kuchlanish", "to": "10-sinf-fizika:topic:32-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:elektr-otkazuvchanlik", "to": "10-sinf-fizika:topic:35-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:emitter-va-kollektor", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:esa-potensial-maydon", "to": "10-sinf-fizika:topic:14-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:esa-teskari-sikl", "to": "10-sinf-fizika:topic:28-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:formula-gyugens-formulasi", "to": "10-sinf-fizika:topic:23-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:formulani-boguslavskiy-lengmyur-formulasi", "to": "10-sinf-fizika:topic:41-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:garmonik-tebranishlar", "to": "10-sinf-fizika:topic:22-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:gi-volt-amper-xarakteristikasi", "to": "10-sinf-fizika:topic:35-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:hajmiy-zichligi", "to": "10-sinf-fizika:topic:34-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:harakat-tekis-sekinlanuvchan", "to": "10-sinf-fizika:topic:4-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:ichki-qarshilik", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:ilmiy-gipoteza", "to": "10-sinf-fizika:topic:1-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:inersial-sanoq-sistemalari", "to": "10-sinf-fizika:topic:10-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:inert-massa", "to": "10-sinf-fizika:topic:9-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:infratovush-dеb", "to": "10-sinf-fizika:topic:26-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:ish-foydali-ish", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:jarayon", "to": "10-sinf-fizika:topic:29-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:kattalik-mexanik-ish", "to": "10-sinf-fizika:topic:14-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:ketish-hodisasiga-rezonans", "to": "10-sinf-fizika:topic:25-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:kondalang-tolqin", "to": "10-sinf-fizika:topic:26-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:konservativ-kuch", "to": "10-sinf-fizika:topic:33-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:kovalent-boglanish", "to": "10-sinf-fizika:topic:43-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:kuch-momenti", "to": "10-sinf-fizika:topic:18-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:kuch-yelkasi", "to": "10-sinf-fizika:topic:18-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:kuchlarga-kuchlar", "to": "10-sinf-fizika:topic:16-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:lampa-diod", "to": "10-sinf-fizika:topic:41-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:majburiy-tebranishlar", "to": "10-sinf-fizika:topic:25-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:majburlovchi-kuch", "to": "10-sinf-fizika:topic:25-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:maydon-potensial-maydon", "to": "10-sinf-fizika:topic:33-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:miqdor-jihatdan-w", "to": "10-sinf-fizika:topic:34-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:miqdoriy-olchamga-kuch", "to": "10-sinf-fizika:topic:9-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:mustaqillik-prinsipi", "to": "10-sinf-fizika:topic:2-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:n-p-n-strukturali-tranzistor", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:n-turdagi-yarimotkazgichlar", "to": "10-sinf-fizika:topic:43-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:nisbati-burchak-tezlik", "to": "10-sinf-fizika:topic:4-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:noinersial-sanoq-sistemalari", "to": "10-sinf-fizika:topic:10-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:nuqta-matematik-mayatnik", "to": "10-sinf-fizika:topic:23-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:oqim-uzluksizligi-tenglamasi", "to": "10-sinf-fizika:topic:20-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:orbita-geostatsionar-orbita", "to": "10-sinf-fizika:topic:12-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:ortiqcha-yuklama", "to": "10-sinf-fizika:topic:12-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:ozaro-tasir", "to": "10-sinf-fizika:topic:9-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:ozgarmas-tok-otmoqda", "to": "10-sinf-fizika:topic:36-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:p-turdagi-yarimotkazgichlar", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:parallel-ravishda-shunt", "to": "10-sinf-fizika:topic:39-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:prujinali-mayatnik", "to": "10-sinf-fizika:topic:23-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:qarab-vertikal-harakat", "to": "10-sinf-fizika:topic:3-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:qoshish-qoidasi", "to": "10-sinf-fizika:topic:10-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:roy-berish-shartlari", "to": "10-sinf-fizika:topic:22-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:s-i-qarshilik", "to": "10-sinf-fizika:topic:35-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:saqlanish-qonuni", "to": "10-sinf-fizika:topic:14-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:sirt-ekvipotensial-sirt", "to": "10-sinf-fizika:topic:32-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:sistemasi-mayatnik", "to": "10-sinf-fizika:topic:23-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:sonmas-tebranishlar-avtotebranishlar", "to": "10-sinf-fizika:topic:25-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:superpozitsiya-prinsipi", "to": "10-sinf-fizika:topic:30-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:tashqi-zanjir", "to": "10-sinf-fizika:topic:40-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:tebranishlar", "to": "10-sinf-fizika:topic:22-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:temperatura-koeffi-tsiyenti", "to": "10-sinf-fizika:topic:42-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:teskari-p-n-otish", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:togri-p-n-otish", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:tok-kuchi", "to": "10-sinf-fizika:topic:36-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:tok-manbayining-fik", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:tola-qarshiligi", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:tolqin-uzunligi", "to": "10-sinf-fizika:topic:26-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:tolqin-uzunligiga-teng", "to": "10-sinf-fizika:topic:26-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:topish-formulasi", "to": "10-sinf-fizika:topic:23-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:toplami-ilmiy-nazariya", "to": "10-sinf-fizika:topic:1-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:toyinish-toki", "to": "10-sinf-fizika:topic:41-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:tranzistor", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:turbulent-oqim", "to": "10-sinf-fizika:topic:20-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:turgun-muvozanat", "to": "10-sinf-fizika:topic:17-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:turgunmas-muvozanat", "to": "10-sinf-fizika:topic:17-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:tutashuv-toki", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:uchrashadigan-nuqta-tugun", "to": "10-sinf-fizika:topic:38-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:uchun-bernulli-tenglamasi", "to": "10-sinf-fizika:topic:20-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:uchun-jarayon-qaytmas", "to": "10-sinf-fizika:topic:27-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:uchun-om-qonuni", "to": "10-sinf-fizika:topic:37-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:uchun-torrichelli-formulasi", "to": "10-sinf-fizika:topic:21-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:ultrato-vush-lar", "to": "10-sinf-fizika:topic:26-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:usuli-tishli-uzatish", "to": "10-sinf-fizika:topic:5-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:vaziyat-ilmiy-ideallashtirish", "to": "10-sinf-fizika:topic:1-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:xususiy-otkazuvchanlik", "to": "10-sinf-fizika:topic:43-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:yarim-davrli-togrilagich", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:yarimotkazgichli-diod", "to": "10-sinf-fizika:topic:44-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:yetaklanuvchi-shkiv", "to": "10-sinf-fizika:topic:5-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:yoki-konservativ-kuchlar", "to": "10-sinf-fizika:topic:14-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:yoki-laminar-oqim", "to": "10-sinf-fizika:topic:20-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:yoki-qisqacha-tebranishlar", "to": "10-sinf-fizika:topic:22-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:yoki-tovush-dеb", "to": "10-sinf-fizika:topic:26-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:yoqoladigan-holatga-vaznsizlik", "to": "10-sinf-fizika:topic:12-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:term:zuv-chanlik", "to": "10-sinf-fizika:topic:35-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:unit:a", "to": "10-sinf-fizika:topic:33-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:unit:joul", "to": "10-sinf-fizika:topic:14-mavzu", "book": "10-sinf_Fizika"}
+{"type": "in_topic", "from": "10-sinf-fizika:unit:siemens", "to": "10-sinf-fizika:topic:35-mavzu", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:bundan-nyuton-qonunlari", "to": "10-sinf-fizika:scientist:nyuton", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:galileyning-nisbiylik-prinsipi", "to": "10-sinf-fizika:scientist:galiley", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:galileyning-tezliklarni-qoshish-qoidasi", "to": "10-sinf-fizika:scientist:galiley", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:harakati-nyutonning-ikkinchi-qonuni", "to": "10-sinf-fizika:scientist:nyuton", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:holda-nyutonning-ikkinchi-qonuni", "to": "10-sinf-fizika:scientist:nyuton", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:magnus-qoidasi", "to": "10-sinf-fizika:scientist:torrichelli", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:momentlar-qoidasi", "to": "10-sinf-fizika:scientist:om", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:nyuton-qonunlari", "to": "10-sinf-fizika:scientist:nyuton", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:nyutonning-birinchi-qonuni", "to": "10-sinf-fizika:scientist:nyuton", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:nyutonning-ikkinchi-qonuni", "to": "10-sinf-fizika:scientist:nyuton", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:nyutonning-uchinchi-qonuni", "to": "10-sinf-fizika:scientist:nyuton", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:om-qonuni", "to": "10-sinf-fizika:scientist:om", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:uchun-nyutonning-ikkinchi-qonuni", "to": "10-sinf-fizika:scientist:nyuton", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:zanjir-uchun-om-qonuni", "to": "10-sinf-fizika:scientist:om", "book": "10-sinf_Fizika"}
+{"type": "law_scientist", "from": "10-sinf-fizika:law:zaryadlarning-saqlanish-qonuni", "to": "10-sinf-fizika:scientist:om", "book": "10-sinf_Fizika"}
+{"type": "quantity_unit", "from": "10-sinf-fizika:quantity:ish", "to": "10-sinf-fizika:unit:joul", "book": "10-sinf_Fizika", "symbol": "J"}
+{"type": "quantity_unit", "from": "10-sinf-fizika:quantity:issiqlik-miqdori", "to": "10-sinf-fizika:unit:joul", "book": "10-sinf_Fizika", "symbol": "J"}
+{"type": "quantity_unit", "from": "10-sinf-fizika:quantity:tok-kuchi", "to": "10-sinf-fizika:unit:a", "book": "10-sinf_Fizika", "symbol": "A"}
+{"type": "term_phenomenon", "from": "10-sinf-fizika:term:ketish-hodisasiga-rezonans", "to": "10-sinf-fizika:phenomenon:rezonans", "book": "10-sinf_Fizika"}

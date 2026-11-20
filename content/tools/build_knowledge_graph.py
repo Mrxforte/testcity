@@ -1,0 +1,814 @@
+"""Turn the flat physics facts into a knowledge graph + ready question seeds.
+
+Input:  <book>/facts/*.json (from extract_physics_facts.py) and <book>/source/topics.json
+Output: <book>/knowledge/entities.jsonl   canonical objects with stable ids
+        <book>/knowledge/relations.jsonl  typed links between those objects
+        <book>/knowledge/quiz_items.jsonl the book's own questions/tasks/problems
+        <book>/knowledge/seeds.jsonl      4-option questions ready to render
+        <book>/knowledge/stats.json       coverage numbers
+
+Subject level (content/<subject>/knowledge/) merges every book, so the backend
+can serve one consistent graph across grades.
+
+Why a graph: test generation asks "what is X", "which unit measures X",
+"who discovered law Y" — those are entity lookups and typed edges, not text
+search. Each node keeps `page`/`evidence`/`topic`, so every generated question
+can cite the textbook.
+
+Usage (from testcity/):
+  python content/tools/build_knowledge_graph.py                # all books
+  python content/tools/build_knowledge_graph.py --book 10-sinf_Fizika
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+import unicodedata
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_SUBJECT = "fizika"
+OCR_BOOKS = ("8-sinf_Fizika", "9-sinf_Fizika")
+
+# Physical symbol -> quantity name. Only unambiguous symbols take part in
+# formula relations; `N`/`T`/`E` are kept for display but flagged ambiguous.
+SYMBOLS: dict[str, tuple[str, str]] = {
+    "v": ("tezlik", "m/s"),
+    "s": ("yo\u2018l", "m"),
+    "t": ("vaqt", "s"),
+    "a": ("tezlanish", "m/s\u00b2"),
+    "F": ("kuch", "N"),
+    "P": ("og\u2018irlik kuchi", "N"),
+    "m": ("massa", "kg"),
+    "\u03c1": ("zichlik", "kg/m\u00b3"),
+    "p": ("bosim", "Pa"),
+    "A": ("ish", "J"),
+    "Q": ("issiqlik miqdori", "J"),
+    "c": ("solishtirma issiqlik sig\u2018imi", "J/(kg\u00b7\u00b0C)"),
+    "q": ("zaryad", "C"),
+    "U": ("kuchlanish", "V"),
+    "I": ("tok kuchi", "A"),
+    "R": ("qarshilik", "\u03a9"),
+    "C": ("sig\u2018im", "F"),
+    "L": ("induktivlik", "H"),
+    "B": ("magnit induksiya", "T"),
+    "\u03bb": ("to\u2018lqin uzunligi", "m"),
+    "\u03bd": ("chastota", "Hz"),
+    "\u03c9": ("burchak tezlik", "rad/s"),
+    "\u03b5": ("burchak tezlanish", "rad/s\u00b2"),
+    "\u03c6": ("burchak", "rad"),
+    "\u03b7": ("foydali ish koeffitsiyenti", ""),
+    "\u00b5": ("ishqalanish koeffitsiyenti", ""),
+    "g": ("erkin tushish tezlanishi", "m/s\u00b2"),
+    "h": ("balandlik", "m"),
+    "l": ("uzunlik", "m"),
+    "M": ("molyar massa", "kg/mol"),
+    "k": ("Bolsman doimiysi", "J/K"),
+}
+AMBIGUOUS_SYMBOLS = {"N", "T", "E", "S", "V", "W", "D", "K"}
+
+# unit -> (SI unit, multiplier)
+UNIT_SI: dict[str, tuple[str, float]] = {
+    "km": ("m", 1e3), "cm": ("m", 1e-2), "mm": ("m", 1e-3),
+    "km/soat": ("m/s", 1 / 3.6), "m/s": ("m/s", 1.0), "km/h": ("m/s", 1 / 3.6),
+    "g": ("kg", 1e-3), "mg": ("kg", 1e-6), "t": ("kg", 1e3),
+    "kN": ("N", 1e3), "mN": ("N", 1e-3),
+    "kJ": ("J", 1e3), "MJ": ("J", 1e6),
+    "kW": ("W", 1e3), "MW": ("W", 1e6),
+    "mV": ("V", 1e-3), "kV": ("V", 1e3),
+    "mA": ("A", 1e-3), "kA": ("A", 1e3),
+    "ms": ("s", 1e-3), "min": ("s", 60.0), "h": ("s", 3600.0), "soat": ("s", 3600.0),
+    "l": ("m\u00b3", 1e-3), "L": ("m\u00b3", 1e-3),
+    "cm\u00b3": ("m\u00b3", 1e-6), "mm\u00b3": ("m\u00b3", 1e-9),
+    "g/cm\u00b3": ("kg/m\u00b3", 1e3), "kPa": ("Pa", 1e3), "MPa": ("Pa", 1e6),
+    "N/kg": ("m/s\u00b2", 1.0), "m/s\u00b2": ("m/s\u00b2", 1.0), "m/s2": ("m/s\u00b2", 1.0),
+    "rad/s\u00b2": ("rad/s\u00b2", 1.0), "rad/s": ("rad/s", 1.0),
+    "Hz": ("Hz", 1.0), "kHz": ("Hz", 1e3),
+    "MJ/kg": ("J/kg", 1e6), "kJ/kg": ("J/kg", 1e3),
+}
+
+SUPERSCRIPT = str.maketrans("\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079\u207b", "0123456789-")
+
+
+def clean(text: str) -> str:
+    return re.sub(r"\s+", " ", str(text)).strip()
+
+
+def slug(text: str, limit: int = 48) -> str:
+    text = unicodedata.normalize("NFKD", clean(text).lower())
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    text = re.sub(r"[^a-z0-9\u0400-\u04ff]+", "-", text.replace("\u2018", "").replace("\u2019", ""))
+    return text.strip("-")[:limit] or "x"
+
+
+def parse_number(text: str) -> dict:
+    """Parse "6,022\u00b710\u00b2\u00b3", "3,1 10-26", "9,8" into a float plus a method tag."""
+    raw = clean(text).replace("\u2212", "-").replace(",", ".")
+    raw = raw.translate(SUPERSCRIPT)
+    plain = re.fullmatch(r"-?\d+(?:\.\d+)?", raw)
+    if plain:
+        return {"value": float(raw), "method": "plain", "raw": clean(text)}
+    match = re.fullmatch(r"(?P<mant>-?\d+(?:\.\d+)?)\s*[\u00b7x\u00d7*]?\s*10\s*(?P<exp>-?\d+)?", raw)
+    if not match:
+        return {"value": None, "method": "unparsed", "raw": clean(text)}
+    exponent = int(match.group("exp") or 0)
+    return {
+        "value": float(match.group("mant")) * 10 ** exponent,
+        "method": "times-ten",
+        "raw": clean(text),
+        "confidence": "high" if "\u00b7" in raw else "medium",
+    }
+
+
+def to_si(value: float | None, unit: str) -> dict:
+    if value is None or not unit:
+        return {}
+    key = clean(unit)
+    if key in UNIT_SI:
+        si_unit, factor = UNIT_SI[key]
+        return {"si_unit": si_unit, "si_value": round(value * factor, 12)}
+    return {}
+
+
+def load_json(path: Path, default):
+    if not path.exists():
+        return default
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def load_book(book_dir: Path) -> tuple[list[dict], dict[str, list[dict]]]:
+    topics = load_json(book_dir / "source" / "topics.json", [])
+    facts: dict[str, list[dict]] = {}
+    facts_dir = book_dir / "facts"
+    if facts_dir.exists():
+        for path in sorted(facts_dir.glob("*.json")):
+            if path.name == "index.json":
+                continue
+            payload = load_json(path, {})
+            facts[payload.get("kind", path.stem)] = payload.get("items", [])
+    return topics, facts
+
+
+CHAPTER_END_RE = re.compile(
+    r"(?m)^[ \t]*(?P<label>[IVX]{1,4}|\d{1,2})\s*[-\u2013]?\s*[Bb][Oo][Bb]\s*(?:ni)?\s+yakunlash"
+)
+CHAPTER_JUNK = ("YAKUNLASH", "MASHQLAR", "KIRISH", "TEST SAVOLLARI")
+
+
+def derive_chapters(source_text: str) -> list[tuple[str, int]]:
+    """[(chapter label, last page)] from "I bobni yakunlash ..." markers.
+
+    Body chapter headings are often lost in scans, but every chapter ends with a
+    test section, which gives a reliable boundary.
+    """
+    marks = list(re.finditer(r"(?m)^<<<PAGE (\d+)>>>[ \t]*$", source_text))
+    chapters: list[tuple[str, int]] = []
+    for index, mark in enumerate(marks):
+        end = marks[index + 1].start() if index + 1 < len(marks) else len(source_text)
+        for match in CHAPTER_END_RE.finditer(source_text, mark.end(), end):
+            label = match.group("label").upper()
+            if not chapters or chapters[-1][0] != label:
+                chapters.append((label, int(mark.group(1))))
+    return chapters
+
+
+def chapter_label_for_page(page: int, chapters: list[tuple[str, int]]) -> str:
+    if not chapters:
+        return ""
+    for label, end_page in chapters:
+        if page <= end_page:
+            return label
+    return chapters[-1][0]
+
+
+def chapter_titles(topics: list[dict]) -> dict[str, str]:
+    """label -> best known title ("I BOB. KINEMATIKA"), skipping section headers."""
+    titles: dict[str, str] = {}
+    for topic in topics:
+        chapter = clean(topic.get("chapter", ""))
+        match = re.match(r"(?i)([IVX]{1,4}|\d{1,2})\s*[Bb][Oo][Bb]\.?\s*(?P<title>.+)$", chapter)
+        if not match:
+            continue
+        title = match.group("title").strip()
+        if len(title) < 5 or title.split()[0].upper() in {"GA", "NI", "DA", "BU"}:
+            continue
+        if any(junk in title.upper() for junk in CHAPTER_JUNK[1:]):
+            continue
+        label = match.group(1).upper()
+        candidate = f"{label} BOB. {title}"
+        if label not in titles or len(candidate) > len(titles[label]):
+            titles[label] = candidate
+    return titles
+
+
+def sanitize_chapter(chapter: str) -> str:
+    chapter = clean(chapter)
+    if not chapter:
+        return ""
+    upper = chapter.upper()
+    if any(junk in upper for junk in CHAPTER_JUNK[1:]):  # section header, not a chapter title
+        label = upper.split()[0]
+        return f"{label} BOB" if re.fullmatch(r"[IVX]{1,4}|\d{1,2}", label) else ""
+    return chapter
+
+
+def apply_chapters(topics: list[dict], source_text: str) -> None:
+    chapters = derive_chapters(source_text)
+    titles = chapter_titles(topics)
+    for topic in topics:
+        if chapters:
+            label = chapter_label_for_page(int(topic["book_page"]), chapters)
+            if label:
+                topic["chapter"] = titles.get(label, f"{label} BOB")
+                continue
+        topic["chapter"] = sanitize_chapter(topic.get("chapter", ""))
+
+
+def prepare_topics(topics: list[dict], source_text: str) -> tuple[list[dict], str]:
+    """Use headings when the segmentation is trustworthy, else fall back to page bands.
+
+    Scanned books occasionally lose their body headings (8-sinf), which leaves
+    topics.json with almost no text; page bands still give the graph a context.
+    """
+    distinct = {t["book_page"] for t in topics}
+    coverage = sum(len(t.get("text", "")) for t in topics) / max(1, len(source_text))
+    if topics and len(distinct) >= 5 and coverage >= 0.5:
+        return topics, "headings"
+
+    total_pages = max(source_text.count("<<<PAGE "), 1)
+    band = 8
+    bands: list[dict] = []
+    for start in range(1, total_pages + 1, band):
+        stop = min(start + band - 1, total_pages)
+        bands.append({
+            "number": len(bands) + 1,
+            "title": f"{start}\u2013{stop}-betlar",
+            "book_page": start,
+            "chapter": "",
+            "text": "",
+        })
+    return bands, "pages"
+
+
+def build_page_map(topics: list[dict]) -> list[tuple[int, dict]]:
+    """[(first page, topic)] sorted, so any page resolves to the topic covering it."""
+    ordered = sorted(topics, key=lambda t: t["book_page"])
+    return [(int(t["book_page"]), t) for t in ordered]
+
+
+def topic_for(page: int, page_map: list[tuple[int, dict]]) -> dict | None:
+    found = None
+    for start, topic in page_map:
+        if start <= page:
+            found = topic
+        else:
+            break
+    return found
+
+
+class Graph:
+    def __init__(self, book: str, grade: int, quality: str):
+        self.book = book
+        self.grade = grade
+        self.quality = quality
+        self.entities: dict[str, dict] = {}
+        self.relations: list[dict] = []
+        self._relation_keys: set[tuple] = set()
+
+    def entity_id(self, kind: str, name: str) -> str:
+        return f"{slug(self.book, 24)}:{kind}:{slug(name)}"
+
+    def add_entity(self, kind: str, name: str, page: int, evidence: str, topic: dict | None, **data) -> str:
+        node_id = self.entity_id(kind, name)
+        node = self.entities.get(node_id)
+        if node is None:
+            node = {
+                "id": node_id,
+                "kind": kind,
+                "name": clean(name),
+                "book": self.book,
+                "grade": self.grade,
+                "quality": self.quality,
+                "page": page,
+                "topic": topic["number"] if topic else None,
+                "topic_title": (topic["title"] if topic else ""),
+                "chapter": (topic["chapter"] if topic else ""),
+                "evidence": [clean(evidence)][:1],
+                "data": {k: v for k, v in data.items() if v not in ("", None, [], {})},
+                "mentions": 1,
+            }
+            self.entities[node_id] = node
+        else:
+            node["mentions"] += 1
+            if len(node["evidence"]) < 3 and clean(evidence) not in node["evidence"]:
+                node["evidence"].append(clean(evidence))
+            node["page"] = min(node["page"], page)
+            for key, value in data.items():
+                if value not in ("", None, [], {}) and key not in node["data"]:
+                    node["data"][key] = value
+        return node_id
+
+    def relate(self, kind: str, source: str, target: str, **extra) -> None:
+        if source == target or source not in self.entities or target not in self.entities:
+            return
+        key = (kind, source, target)
+        if key in self._relation_keys:
+            return
+        self._relation_keys.add(key)
+        relation = {"type": kind, "from": source, "to": target, "book": self.book}
+        relation.update({k: v for k, v in extra.items() if v not in ("", None)})
+        self.relations.append(relation)
+
+
+def build_entities(graph: Graph, facts: dict[str, list[dict]], page_map: list[tuple[int, dict]]) -> dict[str, list[str]]:
+    """Create one node per canonical object; return kind -> node ids."""
+    ids: dict[str, list[str]] = defaultdict(list)
+
+    for item in facts.get("definition", []):
+        topic = topic_for(item["page"], page_map)
+        ids["term"].append(graph.add_entity(
+            "term", item["term"], item["page"], item["evidence"], topic,
+            definition=item.get("definition", ""),
+        ))
+
+    for item in facts.get("quantity", []):
+        topic = topic_for(item["page"], page_map)
+        ids["quantity"].append(graph.add_entity(
+            "quantity", item["name"], item["page"], item["evidence"], topic,
+            description=item.get("description", ""), unit=item.get("unit", ""),
+        ))
+
+    for item in facts.get("law", []):
+        topic = topic_for(item["page"], page_map)
+        ids["law"].append(graph.add_entity(
+            "law", item["name"], item["page"], item["evidence"], topic,
+            statement=item.get("statement", ""),
+        ))
+
+    for item in facts.get("scientist", []):
+        topic = topic_for(item["page"], page_map)
+        ids["scientist"].append(graph.add_entity(
+            "scientist", item["name"], item["page"], item["evidence"], topic,
+            statement=item.get("statement", ""),
+        ))
+
+    for item in facts.get("device", []):
+        topic = topic_for(item["page"], page_map)
+        ids["device"].append(graph.add_entity(
+            "device", item["name"], item["page"], item["evidence"], topic,
+            usage=item.get("usage", ""),
+        ))
+
+    for item in facts.get("phenomenon", []):
+        topic = topic_for(item["page"], page_map)
+        ids["phenomenon"].append(graph.add_entity(
+            "phenomenon", item["name"], item["page"], item["evidence"], topic,
+            description=item.get("description", ""),
+        ))
+
+    for item in facts.get("unit", []):
+        topic = topic_for(item["page"], page_map)
+        ids["unit"].append(graph.add_entity(
+            "unit", item["name"], item["page"], item["evidence"], topic,
+            symbol=item.get("symbol", ""), equivalence=item.get("equivalence", ""),
+        ))
+
+    for item in facts.get("classification", []):
+        topic = topic_for(item["page"], page_map)
+        ids["concept"].append(graph.add_entity(
+            "concept", item["concept"], item["page"], item["evidence"], topic,
+            items=item.get("items", ""),
+        ))
+
+    for item in facts.get("constant", []):
+        topic = topic_for(item["page"], page_map)
+        number = parse_number(item.get("value", ""))
+        si = to_si(number.get("value"), item.get("unit", ""))
+        ids["constant"].append(graph.add_entity(
+            "constant", f"{item['symbol']} = {item['value']}", item["page"], item["evidence"], topic,
+            symbol=item.get("symbol", ""), value=number.get("value"), raw_value=item.get("value", ""),
+            unit=item.get("unit", ""), parsed=number.get("method", ""), **si,
+        ))
+
+    for item in facts.get("formula", []):
+        topic = topic_for(item["page"], page_map)
+        ids["formula"].append(graph.add_entity(
+            "formula", item["expression"], item["page"], item["evidence"], topic,
+            lhs=item.get("lhs", ""), rhs=item.get("rhs", ""),
+        ))
+
+    return ids
+
+
+def link_quantities(graph: Graph, facts: dict) -> None:
+    """Attach a unit to a quantity and merge quantity descriptions into terms."""
+    units_by_symbol = {}
+    for item in facts.get("unit", []):
+        symbol = item.get("symbol", "").strip()
+        if symbol:
+            units_by_symbol.setdefault(slug(symbol), item)
+
+    for node_id, node in graph.entities.items():
+        if node["kind"] != "quantity":
+            continue
+        unit_text = node["data"].get("unit", "")
+        symbol = ""
+        match = re.search(r"\(([^)]{1,8})\)", unit_text)
+        if match:
+            symbol = match.group(1)
+        elif unit_text:
+            symbol = unit_text
+        unit_item = units_by_symbol.get(slug(symbol)) if symbol else None
+        if unit_item:
+            unit_id = graph.entity_id("unit", unit_item["name"])
+            graph.relate("quantity_unit", node_id, unit_id, symbol=symbol)
+
+
+def build_relations(graph: Graph, facts: dict[str, list[dict]], ids: dict[str, list[str]],
+                    page_map: list[tuple[int, dict]]) -> None:
+    # topic edges
+    for node_id, node in list(graph.entities.items()):
+        if node["topic"] is not None:
+            topic_id = graph.add_entity(
+                "topic", f"{node['topic']}-mavzu", node["page"], node["evidence"][0], None,
+                number=node["topic"], title=node["topic_title"], chapter=node["chapter"],
+            )
+            graph.relate("in_topic", node_id, topic_id)
+
+    # formula -> quantity through known symbols
+    for item in facts.get("formula", []):
+        formula_id = graph.entity_id("formula", item["expression"])
+        operators = set(re.findall(r"[A-Za-z\u0391-\u03c9\u0394]", item["expression"]))
+        for symbol in sorted(operators):
+            entry = SYMBOLS.get(symbol)
+            if not entry:
+                continue
+            name, unit = entry
+            quantity_id = graph.add_entity(
+                "quantity", name, item["page"], item["evidence"], topic_for(item["page"], page_map),
+                unit=unit, derived_from="formula",
+            )
+            graph.relate("formula_quantity", formula_id, quantity_id, symbol=symbol)
+
+    # law -> scientist (statement mentions the scientist)
+    scientists = {node["name"].lower(): node_id for node_id, node in graph.entities.items() if node["kind"] == "scientist"}
+    for item in facts.get("law", []):
+        law_id = graph.entity_id("law", item["name"])
+        statement = item.get("statement", "").lower()
+        for name, scientist_id in scientists.items():
+            if name in statement:
+                graph.relate("law_scientist", law_id, scientist_id)
+
+    # device -> quantity (usage names a known quantity)
+    grade_quantities = [
+        (node["name"].lower(), node_id)
+        for node_id, node in graph.entities.items()
+        if node["kind"] == "quantity"
+    ]
+    for item in facts.get("device", []):
+        device_id = graph.entity_id("device", item["name"])
+        usage = item.get("usage", "").lower()
+        for quantity_name, quantity_id in grade_quantities:
+            if len(quantity_name) > 4 and quantity_name in usage:
+                graph.relate("device_measures", device_id, quantity_id)
+
+    # term -> phenomenon when a definition names a phenomenon
+    for item in facts.get("phenomenon", []):
+        phenomenon_id = graph.entity_id("phenomenon", item["name"])
+        name = item["name"].lower()
+        for node_id, node in graph.entities.items():
+            if node["kind"] == "term" and name and name in node["name"].lower():
+                graph.relate("term_phenomenon", node_id, phenomenon_id)
+
+    # application -> device/phenomenon mentioned in the sentence
+    for item in facts.get("application", []):
+        application_id = graph.entity_id("application", item["statement"][:60])
+        sentence = item["statement"].lower()
+        for node_id, node in graph.entities.items():
+            if node["kind"] in ("device", "phenomenon") and node["name"].lower() in sentence:
+                graph.relate("application_of", application_id, node_id)
+
+
+def add_application_nodes(graph: Graph, facts: dict[str, list[dict]], page_map) -> None:
+    for item in facts.get("application", []):
+        graph.add_entity("application", item["statement"][:60], item["page"], item["evidence"],
+                         topic_for(item["page"], page_map), statement=item["statement"])
+
+
+def build_seeds(graph: Graph, facts: dict[str, list[dict]], quiz_items: list[dict]) -> list[dict]:
+    seeds: list[dict] = []
+
+    def pool(kind: str) -> list[dict]:
+        return [n for n in graph.entities.values() if n["kind"] == kind]
+
+    def distractors(kind: str, answer: str, topic: int | None, count: int = 3) -> list[str]:
+        same_topic = [n["name"] for n in pool(kind) if n["topic"] == topic and n["name"] != answer]
+        other = [n["name"] for n in pool(kind) if n["name"] != answer and n["topic"] != topic]
+        picked: list[str] = []
+        for candidate in same_topic + other:
+            if candidate not in picked and candidate != answer:
+                picked.append(candidate)
+            if len(picked) == count:
+                break
+        return picked
+
+    def emit(template: str, question: str, answer: str, options: list[str], node: dict,
+             explanation: str, difficulty: str) -> None:
+        if len(options) < 4:
+            return
+        seeds.append({
+            "id": f"{template}:{node['id']}",
+            "template": template,
+            "question": clean(question),
+            "options": [clean(o) for o in options],
+            "answer": clean(answer),
+            "answer_index": [clean(o) for o in options].index(clean(answer)),
+            "explanation": clean(explanation),
+            "evidence": node["evidence"][0],
+            "page": node["page"],
+            "topic": node["topic"],
+            "topic_title": node["topic_title"],
+            "chapter": node["chapter"],
+            "book": node["book"],
+            "grade": node["grade"],
+            "quality": node["quality"],
+            "difficulty": difficulty,
+            "entity": node["id"],
+        })
+
+    # 1) term -> definition
+    for node in pool("term"):
+        definition = node["data"].get("definition", "")
+        if not clear_definition(definition) or not good_name(node["name"]):
+            continue
+        others = [
+            n["data"].get("definition", "") for n in pool("term")
+            if n["name"] != node["name"] and clear_definition(n["data"].get("definition", ""))
+        ]
+        same_topic = [
+            n["data"]["definition"] for n in pool("term")
+            if n["topic"] == node["topic"] and n["name"] != node["name"]
+            and clear_definition(n["data"].get("definition", ""))
+        ]
+        options = [definition] + (same_topic + [o for o in others if o not in same_topic])[:3]
+        emit("term_definition", f"«{node['name']}» nima?", definition, options, node,
+             f"Manba: {node['book']}, {node['page']}-bet.", "MEDIUM")
+
+    # 2) quantity -> unit
+    for node in pool("quantity"):
+        unit = node["data"].get("unit", "")
+        if not accepted_unit(unit):
+            continue
+        others = [n["data"].get("unit", "") for n in pool("quantity") if accepted_unit(n["data"].get("unit", ""))]
+        options = [unit] + [u for u in dict.fromkeys(others) if u.lower() != unit.lower()][:3]
+        emit("quantity_unit", f"«{node['name']}» qanday birlikda o\u2018lchanadi?", unit, options, node,
+             f"Manba: {node['book']}, {node['page']}-bet.", "EASY")
+
+    # 3) constant -> value
+    for node in pool("constant"):
+        value = node["data"].get("value")
+        if value is None:
+            continue
+        unit = node["data"].get("unit", "")
+        variants = [value, value * 2, value / 2, value * 10]
+        options = [f"{v:g} {unit}".strip() for v in variants]
+        answer = options[0]
+        emit("constant_value", f"{node['data'].get('symbol', '')} doimiysining qiymati qancha?",
+             answer, options, node,
+             f"Manba: {node['book']}, {node['page']}-bet.", "HARD")
+
+    # 4) law -> scientist
+    scientist_links = defaultdict(list)
+    for relation in graph.relations:
+        if relation["type"] == "law_scientist":
+            scientist_links[relation["from"]].append(relation["to"])
+    for law_id, scientist_ids in scientist_links.items():
+        law = graph.entities.get(law_id)
+        scientist = graph.entities.get(scientist_ids[0])
+        if not law or not scientist:
+            continue
+        others = distractors("scientist", scientist["name"], law["topic"])
+        options = [scientist["name"]] + others
+        emit("law_scientist", f"«{law['name']}» kimning nomi bilan bog\u2018liq?",
+             scientist["name"], options, law,
+             f"Manba: {law['book']}, {law['page']}-bet.", "MEDIUM")
+
+    # 5) the book's own questions, passed through untouched
+    for item in quiz_items:
+        if item["kind"] != "mcq":
+            continue
+        seeds.append({
+            "id": f"mcq:{slug(item['book'], 20)}:{item['page']}:{item['number']}",
+            "template": "book_mcq",
+            "question": clean(item["question"]),
+            "options": [clean(o) for o in item["options"]],
+            "answer": "",
+            "answer_index": None,
+            "explanation": "Darslikning o\u2018z test savoli (javob kitobda berilmagan).",
+            "evidence": item["evidence"],
+            "page": item["page"],
+            "topic": None,
+            "topic_title": "",
+            "chapter": "",
+            "book": item["book"],
+            "grade": item.get("grade", 0),
+            "quality": "ocr" if item["book"] in OCR_BOOKS else "text",
+            "difficulty": "MEDIUM",
+            "entity": "",
+        })
+    return seeds
+
+
+def build_quiz_items(facts: dict[str, list[dict]], book: str, grade: int) -> list[dict]:
+    items: list[dict] = []
+    for kind in ("mcq", "problem", "task", "lab_work", "table", "figure"):
+        for item in facts.get(kind, []):
+            record = dict(item)
+            record["book"] = book
+            record["grade"] = grade
+            record["answer"] = record.get("answer", "")
+            items.append(record)
+    return items
+
+
+def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], list[dict], dict]:
+    book = book_dir.name
+    grade = int(re.match(r"(\d+)", book).group(1)) if re.match(r"(\d+)", book) else 0
+    quality = "ocr" if book in OCR_BOOKS else "text"
+
+    topics, facts = load_book(book_dir)
+    source_path = book_dir / "source" / "Fizika.txt"
+    source_text = source_path.read_text(encoding="utf-8") if source_path.exists() else ""
+    topics, topic_quality = prepare_topics(topics, source_text)
+    apply_chapters(topics, source_text)
+    page_map = build_page_map(topics)
+    graph = Graph(book, grade, quality)
+
+    ids = build_entities(graph, facts, page_map)
+    add_application_nodes(graph, facts, page_map)
+    build_relations(graph, facts, ids, page_map)
+    link_quantities(graph, facts)
+
+    quiz_items = build_quiz_items(facts, book, grade)
+    seeds = filter_seeds(build_seeds(graph, facts, quiz_items))
+
+    out_dir = book_dir / "knowledge"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    entities = [graph.entities[key] for key in sorted(graph.entities)]
+    relations = sorted(graph.relations, key=lambda r: (r["type"], r["from"], r["to"]))
+    write_jsonl(out_dir / "entities.jsonl", entities)
+    write_jsonl(out_dir / "relations.jsonl", relations)
+    write_jsonl(out_dir / "quiz_items.jsonl", quiz_items)
+    write_jsonl(out_dir / "seeds.jsonl", seeds)
+
+    stats = {
+        "book": book,
+        "subject": subject,
+        "grade": grade,
+        "quality": quality,
+        "topic_quality": topic_quality,
+        "topics": len(topics),
+        "pages": max((t["book_page"] for t in topics), default=0),
+        "entities": len(entities),
+        "entities_by_kind": dict(sorted(Counter(n["kind"] for n in entities).items())),
+        "relations": len(relations),
+        "relations_by_type": dict(sorted(Counter(r["type"] for r in relations).items())),
+        "seeds": len(seeds),
+        "seeds_by_template": dict(sorted(Counter(s["template"] for s in seeds).items())),
+        "quiz_items": len(quiz_items),
+        "topics_covered": len({n["topic"] for n in entities if n["topic"] is not None}),
+    }
+    (out_dir / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
+    return entities, relations, seeds, stats
+
+
+PLAUSIBLE_UNIT = re.compile(r"^[A-Za-z\u00b0\u03a9\u00b5][A-Za-z0-9\u00b0\u03a9\u00b5/\u00b2\u00b3\u00b7\u00b7\-]{0,9}$")
+ACCEPTED_UNITS = set(UNIT_SI) | {
+    "m", "s", "kg", "g", "N", "J", "W", "Pa", "C", "V", "A", "\u03a9", "F", "H", "T",
+    "Hz", "K", "mol", "cd", "m/s", "m/s\u00b2", "m/s2", "rad/s", "rad/s\u00b2",
+    "rad/s2", "rad", "kg/m\u00b3", "kg/m3", "J/K", "J/(kg\u00b7\u00b0C)", "kg/mol",
+    "N/kg", "m\u00b3", "m3", "\u00b0C", "J/kg", "W/m\u00b2", "Pa\u00b7s", "N\u00b7m",
+}
+VAGUE_START = ("bunday", "bu", "shu", "shunday", "masalan", "demak", "lekin", "endi")
+CONSTANT_SEED_SYMBOLS = {"g", "G", "c", "h", "k", "R", "NA", "Na", "e", "me", "mp"}
+BAD_NAME_START = ("bundan", "uchun", "shuning", "bunga", "bu", "lekin", "natijada", "endi", "yana")
+
+
+def usable_unit(text: str) -> bool:
+    unit = clean(text).split()[0] if clean(text) else ""
+    return bool(PLAUSIBLE_UNIT.match(unit)) and len(unit) <= 10
+
+
+def accepted_unit(text: str) -> bool:
+    return clean(text) in ACCEPTED_UNITS
+
+
+def clear_definition(text: str) -> bool:
+    """A definition good enough to be an answer: not "Bunday ... deyiladi"."""
+    body = clean(text)
+    if not 20 <= len(body) <= 160:
+        return False
+    return body.split()[0].lower().strip(",.;:") not in VAGUE_START
+
+
+def good_name(name: str) -> bool:
+    words = clean(name).split()
+    if not 1 <= len(words) <= 4:
+        return False
+    return words[0].lower().strip(",.;:") not in BAD_NAME_START
+
+
+def filter_seeds(seeds: list[dict]) -> list[dict]:
+    """Drop seeds whose distractors are not comparable (units that are not units, ...)."""
+    kept: list[dict] = []
+    for seed in seeds:
+        if seed["template"] == "quantity_unit" and not all(accepted_unit(o) for o in seed["options"]):
+            continue
+        if seed["template"] == "constant_value":
+            symbol = seed["question"].split()[0]
+            parts = seed["options"][0].split(maxsplit=1)
+            if symbol not in CONSTANT_SEED_SYMBOLS or len(parts) != 2 or not accepted_unit(parts[1]):
+                continue
+        if seed["template"] == "law_scientist" and not good_name(seed["question"].strip("\u00ab\u00bb").split("\u00bb")[0]):
+            continue
+        kept.append(seed)
+    return kept
+
+
+def write_jsonl(path: Path, rows: list[dict]) -> None:
+    with path.open("w", encoding="utf-8") as handle:
+        for row in rows:
+            handle.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Build the physics knowledge graph and question seeds")
+    parser.add_argument("--subject", default=DEFAULT_SUBJECT)
+    parser.add_argument("--book", default="", help="one book folder; default: every book")
+    parser.add_argument("--quiet", action="store_true")
+    args = parser.parse_args(argv)
+
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+
+    subject_dir = ROOT / args.subject
+    books_root = subject_dir / "books"
+    if not books_root.exists():
+        print(f"ERROR: no books in {books_root}", file=sys.stderr)
+        return 1
+
+    book_dirs = sorted(p for p in books_root.iterdir() if p.is_dir())
+    if args.book:
+        book_dirs = [p for p in book_dirs if p.name == args.book]
+        if not book_dirs:
+            print(f"ERROR: book not found: {args.book}", file=sys.stderr)
+            return 1
+
+    all_entities: list[dict] = []
+    all_relations: list[dict] = []
+    all_seeds: list[dict] = []
+    per_book: dict[str, dict] = {}
+
+    for book_dir in book_dirs:
+        entities, relations, seeds, stats = process_book(book_dir, args.subject)
+        all_entities += entities
+        all_relations += relations
+        all_seeds += seeds
+        per_book[book_dir.name] = stats
+        if not args.quiet:
+            kinds = ", ".join(f"{k}:{v}" for k, v in stats["entities_by_kind"].items())
+            print(f"  {book_dir.name:16s} entities={stats['entities']:4d} "
+                  f"relations={stats['relations']:4d} seeds={stats['seeds']:4d}  [{kinds}]")
+
+    knowledge_dir = subject_dir / "knowledge"
+    knowledge_dir.mkdir(parents=True, exist_ok=True)
+    write_jsonl(knowledge_dir / "entities.jsonl", sorted(all_entities, key=lambda n: n["id"]))
+    write_jsonl(knowledge_dir / "relations.jsonl", sorted(all_relations, key=lambda r: (r["type"], r["from"], r["to"])))
+    write_jsonl(knowledge_dir / "seeds.jsonl", sorted(all_seeds, key=lambda s: s["id"]))
+    subject_stats = {
+        "subject": args.subject,
+        "books": per_book,
+        "totals": {
+            "books": len(per_book),
+            "entities": len(all_entities),
+            "relations": len(all_relations),
+            "seeds": len(all_seeds),
+            "entities_by_kind": dict(sorted(Counter(n["kind"] for n in all_entities).items())),
+            "relations_by_type": dict(sorted(Counter(r["type"] for r in all_relations).items())),
+            "seeds_by_template": dict(sorted(Counter(s["template"] for s in all_seeds).items())),
+        },
+    }
+    (knowledge_dir / "stats.json").write_text(json.dumps(subject_stats, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    if not args.quiet:
+        totals = subject_stats["totals"]
+        print(f"{args.subject}: {totals['entities']} entities, {totals['relations']} relations, "
+              f"{totals['seeds']} seeds -> {knowledge_dir}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

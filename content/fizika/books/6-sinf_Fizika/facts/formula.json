@@ -1,0 +1,241 @@
+{
+ "book": "6-sinf_Fizika",
+ "kind": "formula",
+ "count": 26,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 17,
+   "evidence": "A = a ± ∆a,",
+   "lhs": "A",
+   "rhs": "a ± ∆a",
+   "expression": "A = a ± ∆a",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "V = 2 cm3",
+   "lhs": "V",
+   "rhs": "2 cm3",
+   "expression": "V = 2 cm3",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "F = m · g",
+   "lhs": "F",
+   "rhs": "m · g",
+   "expression": "F = m · g",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "S = 300 cm2",
+   "lhs": "S",
+   "rhs": "300 cm2",
+   "expression": "S = 300 cm2",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "F = 10 N F",
+   "lhs": "F",
+   "rhs": "10 N F",
+   "expression": "F = 10 N F",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "ttl = 20 cm S",
+   "lhs": "ttl",
+   "rhs": "20 cm S",
+   "expression": "ttl = 20 cm S",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "ttl = 10 cm 20 cm",
+   "lhs": "ttl",
+   "rhs": "10 cm 20 cm",
+   "expression": "ttl = 10 cm 20 cm",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "hhl = 5 cm 10 cm",
+   "lhs": "hhl",
+   "rhs": "5 cm 10 cm",
+   "expression": "hhl = 5 cm 10 cm",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "S = l · l ga teng.",
+   "lhs": "S",
+   "rhs": "l · l ga teng",
+   "expression": "S = l · l ga teng",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "S = 0,06 m2",
+   "lhs": "S",
+   "rhs": "0,06 m2",
+   "expression": "S = 0,06 m2",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "F = mg 600 N",
+   "lhs": "F",
+   "rhs": "mg 600 N",
+   "expression": "F = mg 600 N",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "S = 0,6 m2",
+   "lhs": "S",
+   "rhs": "0,6 m2",
+   "expression": "S = 0,6 m2",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "p = ρgh.",
+   "lhs": "p",
+   "rhs": "ρgh",
+   "expression": "p = ρgh",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "p = p .",
+   "lhs": "p",
+   "rhs": "p",
+   "expression": "p = p",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "ρ = ρ .",
+   "lhs": "ρ",
+   "rhs": "ρ",
+   "expression": "ρ = ρ",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 81,
+   "evidence": "F = ρ · V · g",
+   "lhs": "F",
+   "rhs": "ρ · V · g",
+   "expression": "F = ρ · V · g",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "E = mgh.",
+   "lhs": "E",
+   "rhs": "mgh",
+   "expression": "E = mgh",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 99,
+   "evidence": "M = F · l.",
+   "lhs": "M",
+   "rhs": "F · l",
+   "expression": "M = F · l",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "M = M",
+   "lhs": "M",
+   "rhs": "M",
+   "expression": "M = M",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 102,
+   "evidence": "F = mg .",
+   "lhs": "F",
+   "rhs": "mg",
+   "expression": "F = mg",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 103,
+   "evidence": "F = ⋅mg.",
+   "lhs": "F",
+   "rhs": "⋅mg",
+   "expression": "F = ⋅mg",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "n = 1 ⋅ 2",
+   "lhs": "n",
+   "rhs": "1 ⋅ 2",
+   "expression": "n = 1 ⋅ 2",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "F = 245 N F",
+   "lhs": "F",
+   "rhs": "245 N F",
+   "expression": "F = 245 N F",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "g = 9,81",
+   "lhs": "g",
+   "rhs": "9,81",
+   "expression": "g = 9,81",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "η = f",
+   "lhs": "η",
+   "rhs": "f",
+   "expression": "η = f",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "η = f · 100%.",
+   "lhs": "η",
+   "rhs": "f · 100%",
+   "expression": "η = f · 100%",
+   "book": "6-sinf_Fizika"
+  }
+ ]
+}

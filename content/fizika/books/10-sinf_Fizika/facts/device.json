@@ -1,0 +1,87 @@
+{
+ "book": "10-sinf_Fizika",
+ "kind": "device",
+ "count": 10,
+ "items": [
+  {
+   "kind": "device",
+   "page": 146,
+   "evidence": "AMPERMETR VA VOLTMETRNING O‘LCHASH CHEGARASINI OSHIRISH Elektr zanjirlarida ishlatiladigan elektr o‘lchov asboblari ma’lum chegarada ishlay oladi.",
+   "name": "Ampermetr",
+   "usage": "AMPERMETR VA VOLTMETRNING O‘LCHASH CHEGARASINI OSHIRISH Elektr zanjirlarida ishlatiladigan elektr o‘lchov asboblari ma’lum chegarada ishlay oladi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 146,
+   "evidence": "Galvanometrni ampermetr sifatida ishlatish uchun unga parallel ravishda shunt deb ataladigan, kattaligi juda kichik bo‘lgan qarshilik ulanadi (8.11- rasm).",
+   "name": "Ampermetr",
+   "usage": "Galvanometrni ampermetr sifatida ishlatish uchun unga parallel ravishda shunt deb ataladigan, kattaligi juda kichik bo‘lgan qarshilik ulanadi (8.11- rasm).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 147,
+   "evidence": "Galvanometrni voltmetr sifatida ishlatish uchun unga ketma-ket ravishda qo‘shimcha qarshilik ulanadi (8.11-rasm).",
+   "name": "Voltmetr",
+   "usage": "Galvanometrni voltmetr sifatida ishlatish uchun unga ketma-ket ravishda qo‘shimcha qarshilik ulanadi (8.11-rasm).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 147,
+   "evidence": "Odatda, katta qiymatli kuchlanishlarni o‘lchaydigan voltmetrlar shu tamoyilda ishlaydi.",
+   "name": "Voltmetr",
+   "usage": "Odatda, katta qiymatli kuchlanishlarni o‘lchaydigan voltmetrlar shu tamoyilda ishlaydi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 148,
+   "evidence": "Voltmetrga ulanadigan qo‘shimcha qarshilik qanday tanlanadi?",
+   "name": "Voltmetr",
+   "usage": "Voltmetrga ulanadigan qo‘shimcha qarshilik qanday tanlanadi?",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 148,
+   "evidence": "Uzib-ulagich ulanadi va ampermetr ko‘rsatishi I yozib olinadi.",
+   "name": "Ampermetr",
+   "usage": "Uzib-ulagich ulanadi va ampermetr ko‘rsatishi I yozib olinadi.",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 149,
+   "evidence": "Agar voltmetrning ichki qarshiligi 1000 Ω bo‘lsa, unga ulanadigan qo‘shimcha qarshiliklar R , R , R va R larni 1 2 3 4 toping (Javobi: 9,49,249 va 499 kΩ).",
+   "name": "Voltmetr",
+   "usage": "Agar voltmetrning ichki qarshiligi 1000 Ω bo‘lsa, unga ulanadigan qo‘shimcha qarshiliklar R , R , R va R larni 1 2 3 4 toping (Javobi: 9,49,249 va 499 kΩ).",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 150,
+   "evidence": "Ampermetrga ulanadigan shunt qanday tanlanadi va ulanadi?",
+   "name": "Ampermetr",
+   "usage": "Ampermetrga ulanadigan shunt qanday tanlanadi va ulanadi?",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 152,
+   "evidence": "Shunt Ampermetr o‘lchash chegarasini oshirish uchun asbobga parallel ulanadigan kichik qiymatli qarshilik r = .",
+   "name": "Ampermetr",
+   "usage": "Shunt Ampermetr o‘lchash chegarasini oshirish uchun asbobga parallel ulanadigan kichik qiymatli qarshilik r = .",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 152,
+   "evidence": "Qo‘shimcha qarshilik Voltmetr o‘lchash chegarasini oshirish uchun asbobga ketma-ket ulanadigan katta qiymatli qarshilik (shunt qarshilik), r = R(n–1) ga teng.",
+   "name": "Voltmetr",
+   "usage": "Qo‘shimcha qarshilik Voltmetr o‘lchash chegarasini oshirish uchun asbobga ketma-ket ulanadigan katta qiymatli qarshilik (shunt qarshilik), r = R(n–1) ga teng.",
+   "book": "10-sinf_Fizika"
+  }
+ ]
+}

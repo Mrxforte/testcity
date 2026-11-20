@@ -1,0 +1,759 @@
+{
+ "book": "7-sinf_Fizika",
+ "kind": "definition",
+ "count": 94,
+ "items": [
+  {
+   "kind": "definition",
+   "page": 2,
+   "evidence": "Jismning harakati yoki tinch holati qaysi jismga nisbatan kuz atilayot gan bo‘lsa, o‘sha jism sanoq jism deb ataladi.",
+   "term": "jism sanoq jism",
+   "definition": "Jismning harakati yoki tinch holati qaysi jismga nisbatan kuz atilayot gan bo‘lsa, o‘sha jism sanoq jism deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 7,
+   "evidence": "KINEMATIKANING ASOSIY TUSHUNCHALARI Mexanikaning jism harakatini uning massasi va uni harakatga keltiruvchi sabablar hisobga olinmagan holda o‘rganadigan bo‘limiga kinematika deb ataladi.",
+   "term": "o‘rganadigan bo‘limiga kinematika",
+   "definition": "KINEMATIKANING ASOSIY TUSHUNCHALARI Mexanikaning jism harakatini uning massasi va uni harakatga keltiruvchi sabablar hisobga olinmagan holda o‘rganadigan bo‘limiga kinematika deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 7,
+   "evidence": "Muayyan sharoitda o‘lchami va shakli hisobga olinmasa ham bo‘ladigan jism moddiy nuqta deb ataladi.",
+   "term": "jism moddiy nuqta",
+   "definition": "Muayyan sharoitda o‘lchami va shakli hisobga olinmasa ham bo‘ladigan jism moddiy nuqta deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 8,
+   "evidence": "Moddiy nuqtaning o‘z harakati davomida bosib o‘tgan nuqtalarini birlashtiruvchi chiziq harakat trayektoriyasi deb ataladi.",
+   "term": "chiziq harakat trayektoriyasi",
+   "definition": "Moddiy nuqtaning o‘z harakati davomida bosib o‘tgan nuqtalarini birlashtiruvchi chiziq harakat trayektoriyasi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 9,
+   "evidence": "Jismning harakat trayektoriyasi bo‘ylab bosib o‘tgan masofasi, trayektoriya uzunligi yo‘l deb ataladi va s harfi bilan belgilanadi.",
+   "term": "trayektoriya uzunligi yo‘l",
+   "definition": "Jismning harakat trayektoriyasi bo‘ylab bosib o‘tgan masofasi, trayektoriya uzunligi yo‘l deb ataladi va s harfi bilan belgilanadi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 9,
+   "evidence": "Jism harakatidagi boshlang‘ich va oxirgi vaziyatini tutashtiruvchi yo‘nalishli kesma ko‘chish deb ataladi.",
+   "term": "yo‘nalishli kesma ko‘chish",
+   "definition": "Jism harakatidagi boshlang‘ich va oxirgi vaziyatini tutashtiruvchi yo‘nalishli kesma ko‘chish deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 10,
+   "evidence": "Harakat davomida jismning hamma nuqtalari bir xil ko‘chsa, bunday harakatga ilgarilanma harakat deyiladi.",
+   "term": "ilgarilanma harakat",
+   "definition": "Harakat davomida jismning hamma nuqtalari bir xil ko‘chsa, bunday harakatga ilgarilanma harakat deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 11,
+   "evidence": "Yo‘nalishining ahamiyati bo‘lmagan, faqat son qiymati bilan aniqlanadigan kattaliklar skalyar kattaliklar deb ataladi.",
+   "term": "skalyar kattaliklar",
+   "definition": "Yo‘nalishining ahamiyati bo‘lmagan, faqat son qiymati bilan aniqlanadigan kattaliklar skalyar kattaliklar deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 12,
+   "evidence": "Son qiymatlari va yo‘nalishlari bilan aniqlanadigan kattaliklar vektor kattaliklar deb ataladi.",
+   "term": "vektor kattaliklar",
+   "definition": "Son qiymatlari va yo‘nalishlari bilan aniqlanadigan kattaliklar vektor kattaliklar deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 13,
+   "evidence": "(1) 1 2 Bu usulda qo‘shish uchburchak usulda qo‘shish qoidasi deb ataladi.",
+   "term": "qo‘shish qoidasi",
+   "definition": "(1) 1 2 Bu usulda qo‘shish uchburchak usulda qo‘shish qoidasi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 14,
+   "evidence": "Yo‘nalishi va son qiymati bir-xil bo‘lgan vektorlar teng vektorlar deyiladi.",
+   "term": "teng vektorlar",
+   "definition": "Yo‘nalishi va son qiymati bir-xil bo‘lgan vektorlar teng vektorlar deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 19,
+   "evidence": "Eng oddiy mexanik harakat – bu to‘g‘ri chiziqli tekis harakatdir.",
+   "term": "oddiy mexanik harakat",
+   "definition": "to‘g‘ri chiziqli tekis harakatdir",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 20,
+   "evidence": "To‘g‘ri chiziqli harakat Agar jism ixtiyoriy teng vaqtlar oralig‘ida bir xil yo‘lni bosib o‘tsa, uning bunday harakati tekis harakat deb ataladi.",
+   "term": "harakati tekis harakat",
+   "definition": "To‘g‘ri chiziqli harakat Agar jism ixtiyoriy teng vaqtlar oralig‘ida bir xil yo‘lni bosib o‘tsa, uning bunday harakati tekis harakat deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 20,
+   "evidence": "To‘g‘ri chiziqli harakat Jismning harakat trayektoriyasi to‘g‘ri chiziqdan iborat bo‘lsa, uning bunday harakati to‘g‘ri chiziqli harakat deyiladi.",
+   "term": "to‘g‘ri chiziqli harakat",
+   "definition": "To‘g‘ri chiziqli harakat Jismning harakat trayektoriyasi to‘g‘ri chiziqdan iborat bo‘lsa, uning bunday harakati to‘g‘ri chiziqli harakat deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 21,
+   "evidence": "Kinematika asoslari Agar to‘g‘ri chiziqli harakatlanayotgan jism ixtiyoriy teng vaqtlar oralig‘ida bir xil masofalarni bosib o‘tsa, uning bunday harakati to‘g‘ri chiziqli tekis harakat deyiladi.",
+   "term": "chiziqli tekis harakat",
+   "definition": "Kinematika asoslari Agar to‘g‘ri chiziqli harakatlanayotgan jism ixtiyoriy teng vaqtlar oralig‘ida bir xil masofalarni bosib o‘tsa, uning bunday harakati to‘g‘ri chiziqli tekis harakat deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 22,
+   "evidence": "Tezlikka quyidagicha ta’rif berish mumkin: Jismni vaqt birligida bosib o‘tilgan yo‘liga son jihatdan teng bo‘lgan kattalikka tezlik deb ataladi.",
+   "term": "tezlik",
+   "definition": "Tezlikka quyidagicha ta’rif berish mumkin: Jismni vaqt birligida bosib o‘tilgan yo‘liga son jihatdan teng bo‘lgan kattalikka tezlik deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 28,
+   "evidence": "Harakat davomida jism tezligining son qiymati o‘zgaruvchan bo‘lsa, bunday harakatga notekis harakat deyiladi.",
+   "term": "notekis harakat",
+   "definition": "Harakat davomida jism tezligining son qiymati o‘zgaruvchan bo‘lsa, bunday harakatga notekis harakat deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 29,
+   "evidence": "Jismning muayyan bir paytdagi yoki trayektoriyaning ma’lum bir nuqtasidagi tezligi oniy tezlik deb ataladi.",
+   "term": "tezligi oniy tezlik",
+   "definition": "Jismning muayyan bir paytdagi yoki trayektoriyaning ma’lum bir nuqtasidagi tezligi oniy tezlik deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 30,
+   "evidence": "TEKIS O‘ZGARUVCHAN HARAKATDA TEZLANISH Tekis o‘zgaruvchan harakat haqida tushuncha Notekis harakatning eng oddiy ko‘rinishi – bu tekis o‘zgaruvchan harakatdir.",
+   "term": "eng oddiy ko‘rinishi",
+   "definition": "tekis o‘zgaruvchan harakatdir",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 31,
+   "evidence": "Kinematika asoslari Ixtiyoriy teng vaqtlar oraligida tezligining son qiymati bir xil kattalikka o‘zgarib boradigan jismning harakatiga tekis o‘zgaruvchan harakat deb ataladi.",
+   "term": "tekis o‘zgaruvchan harakat",
+   "definition": "Kinematika asoslari Ixtiyoriy teng vaqtlar oraligida tezligining son qiymati bir xil kattalikka o‘zgarib boradigan jismning harakatiga tekis o‘zgaruvchan harakat deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 31,
+   "evidence": "Tezlanishni quyidagicha ta’riflash ham mumkin: Vaqt birligida jism tezligining o‘zgarishiga son jihatdan teng keladigan kattalik tezlanish deb ataladi Tezlanish formulasidan foydalanib, uning birligini topish mumkin.",
+   "term": "keladigan kattalik tezlanish",
+   "definition": "Tezlanishni quyidagicha ta’riflash ham mumkin: Vaqt birligida jism tezligining o‘zgarishiga son jihatdan teng keladigan kattalik tezlanish deb ataladi Tezlanish formulasidan foydalanib, uning birligini topish mumkin.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 38,
+   "evidence": "Bu chiziq yo‘l - ning vaqtga bog‘liqlik grafigi, yoki qis qacha, yo‘l grafigi deyiladi.",
+   "term": "yo‘l grafigi",
+   "definition": "Bu chiziq yo‘l - ning vaqtga bog‘liqlik grafigi, yoki qis qacha, yo‘l grafigi deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 39,
+   "evidence": "Kinematika asoslari Bunday ko‘rinishga ega bo‘lgan egri chiziq parabola deb ataladi.",
+   "term": "egri chiziq parabola",
+   "definition": "Kinematika asoslari Bunday ko‘rinishga ega bo‘lgan egri chiziq parabola deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 41,
+   "evidence": "Siyraklashgan deb ataladi.",
+   "term": "Siyraklashgan",
+   "definition": "Siyraklashgan deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 42,
+   "evidence": "Erkin tushayotgan jismning tezlanishi o‘z garmas bo‘lib, bu kat talik erkin tushish tezlanishi deb ataladi va g harfi bilan belgilanadi.",
+   "term": "erkin tushish tezlanishi",
+   "definition": "Erkin tushayotgan jismning tezlanishi o‘z garmas bo‘lib, bu kat talik erkin tushish tezlanishi deb ataladi va g harfi bilan belgilanadi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 49,
+   "evidence": "Agar moddiy nuqta aylana bo‘ylab ixtiyoriy teng vaqtlar orasida teng uzunlikdagi yoylarni bosib o‘tsa, bunday harakat tekis aylanma harakat deyiladi.",
+   "term": "tekis aylanma harakat",
+   "definition": "Agar moddiy nuqta aylana bo‘ylab ixtiyoriy teng vaqtlar orasida teng uzunlikdagi yoylarni bosib o‘tsa, bunday harakat tekis aylanma harakat deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 50,
+   "evidence": "(1) bosib otgan yo‘li Aylanma harakat qilayotgan moddiy nuqtaning vaqt birligi ichida yoy bo‘ylab bosib o‘tgan yo‘liga son jihatdan teng bo‘lgan kattalikka chiziqli tezlik deyiladi.",
+   "term": "chiziqli tezlik",
+   "definition": "(1) bosib otgan yo‘li Aylanma harakat qilayotgan moddiy nuqtaning vaqt birligi ichida yoy bo‘ylab bosib o‘tgan yo‘liga son jihatdan teng bo‘lgan kattalikka chiziqli tezlik deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 50,
+   "evidence": "Bu burchak burilish burchagi O deyiladi.",
+   "term": "burilish burchagi O",
+   "definition": "Bu burchak burilish burchagi O deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 51,
+   "evidence": "(3) Δt Aylana bo‘ylab harakatda aylana radiusi burilish burchagining shu burilish uchun ketgan vaqtga nisbati burchak tezlik deyiladi.",
+   "term": "nisbati burchak tezlik",
+   "definition": "(3) Δt Aylana bo‘ylab harakatda aylana radiusi burilish burchagining shu burilish uchun ketgan vaqtga nisbati burchak tezlik deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 53,
+   "evidence": "Kinematika asoslari Jismning bir marta aylanishiga ketgan vaqt aylanish davri deb ataladi.",
+   "term": "vaqt aylanish davri",
+   "definition": "Kinematika asoslari Jismning bir marta aylanishiga ketgan vaqt aylanish davri deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 53,
+   "evidence": "Jismning vaqt birligidagi aylanishlar soni aylanish chastotasi deb ataladi.",
+   "term": "aylanish chastotasi",
+   "definition": "Jismning vaqt birligidagi aylanishlar soni aylanish chastotasi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 57,
+   "evidence": "Shuning uchun ham aylanma tekis harakat qilayotgan jismning tez lanishi markazga intilma tezlanish deb A → υ ataladi.",
+   "term": "A → υ",
+   "definition": "Shuning uchun ham aylanma tekis harakat qilayotgan jismning tez lanishi markazga intilma tezlanish deb A → υ ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 57,
+   "evidence": "Nima uchun aylanma tekis harakatda namoyon bo‘ladigan tezlanish markazga intilma tezlanish deb ataladi?",
+   "term": "intilma tezlanish",
+   "definition": "Nima uchun aylanma tekis harakatda namoyon bo‘ladigan tezlanish markazga intilma tezlanish deb ataladi?",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 58,
+   "evidence": "Tezlanish vektori → a aylana markazi R tomonga yo‘nalgani uchun markazga intilma tezlanish deb ataladi.",
+   "term": "intilma tezlanish",
+   "definition": "Tezlanish vektori → a aylana markazi R tomonga yo‘nalgani uchun markazga intilma tezlanish deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 62,
+   "evidence": "Bu qonunlar uning sharafiga Nyuton qonunlari deb ataladi.",
+   "term": "sharafiga Nyuton qonunlari",
+   "definition": "Bu qonunlar uning sharafiga Nyuton qonunlari deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 63,
+   "evidence": "Fizikada ko‘pincha tahlil qilinayotgan jismga qaysi jism va qanday ta’sir qilayotgani ko‘rsatilmay, faqat qisqagina qilib jismga kuch ta’sir etmoqda deyiladi.",
+   "term": "kuch ta’sir etmoqda",
+   "definition": "Fizikada ko‘pincha tahlil qilinayotgan jismga qaysi jism va qanday ta’sir qilayotgani ko‘rsatilmay, faqat qisqagina qilib jismga kuch ta’sir etmoqda deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 63,
+   "evidence": "Bir jismning boshqa jismga ta’sirini tavsiflovchi hamda jismning tezlanish olishiga sabab bo‘luvchi fizik kattalik kuch deb ataladi.",
+   "term": "fizik kattalik kuch",
+   "definition": "Bir jismning boshqa jismga ta’sirini tavsiflovchi hamda jismning tezlanish olishiga sabab bo‘luvchi fizik kattalik kuch deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 66,
+   "evidence": "Bu holda, katta shar kichigidan inert liroq deyiladi.",
+   "term": "inert liroq",
+   "definition": "Bu holda, katta shar kichigidan inert liroq deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 67,
+   "evidence": "Dinamika asoslari Jismning boshqa jismlar ta’siri bo‘lmaganida o‘zining tinch yoki to‘g‘ri chiziqli tekis harakatini saqlash xossasi inersiya deyiladi.",
+   "term": "saqlash xossasi inersiya",
+   "definition": "Dinamika asoslari Jismning boshqa jismlar ta’siri bo‘lmaganida o‘zining tinch yoki to‘g‘ri chiziqli tekis harakatini saqlash xossasi inersiya deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 67,
+   "evidence": "Transport vositasining to‘xtashi davomida bosib o‘tgan yo‘li tormozla­ nish masofasi deb ataladi.",
+   "term": "tormozla­ nish masofasi",
+   "definition": "Transport vositasining to‘xtashi davomida bosib o‘tgan yo‘li tormozla­ nish masofasi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 67,
+   "evidence": "Bu qonun Nyutonning birinchi qonuni deb ataladi.",
+   "term": "Nyutonning birinchi qonuni",
+   "definition": "Bu qonun Nyutonning birinchi qonuni deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 69,
+   "evidence": "Jismga boshqa jism ta’sir etmaganda uning tinch yoki to‘g‘ri chiziq­ li tekis harakat holatini saqlash xossasiga inertlik deyiladi.",
+   "term": "saqlash xossasiga inertlik",
+   "definition": "Jismga boshqa jism ta’sir etmaganda uning tinch yoki to‘g‘ri chiziq­ li tekis harakat holatini saqlash xossasiga inertlik deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 70,
+   "evidence": "Jismning inertlik xossasini tavsiflaydigan fizik kattalik massa deb ataladi va m harfi bilan belgilanadi.",
+   "term": "fizik kattalik massa",
+   "definition": "Jismning inertlik xossasini tavsiflaydigan fizik kattalik massa deb ataladi va m harfi bilan belgilanadi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 76,
+   "evidence": "Bu qonun Nyutonning uchinchi qonuni deb ataladi.",
+   "term": "Nyutonning uchinchi qonuni",
+   "definition": "Bu qonun Nyutonning uchinchi qonuni deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 76,
+   "evidence": "O‘zaro ta’sirlashuvchi ikki kuchdan biri ta’sir kuchi, ikkinchisi esa aks ta’sir kuchi deyiladi.",
+   "term": "aks ta’sir kuchi",
+   "definition": "O‘zaro ta’sirlashuvchi ikki kuchdan biri ta’sir kuchi, ikkinchisi esa aks ta’sir kuchi deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 80,
+   "evidence": "Jismni aylanma harakat qild iruvchi kuch markazga intilma kuch deb ataladi va uni F bilan belgilaymiz.",
+   "term": "intilma kuch",
+   "definition": "Jismni aylanma harakat qild iruvchi kuch markazga intilma kuch deb ataladi va uni F bilan belgilaymiz.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 80,
+   "evidence": "Bu kuch markaz­ dan qochma kuch deb ataladi.",
+   "term": "qochma kuch",
+   "definition": "Bu kuch markaz­ dan qochma kuch deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 82,
+   "evidence": "Bunday jismlar elastik jismlar deyiladi.",
+   "term": "elastik jismlar",
+   "definition": "Bunday jismlar elastik jismlar deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 82,
+   "evidence": "Bunday jismlar plastik jismlar deyiladi.",
+   "term": "plastik jismlar",
+   "definition": "Bunday jismlar plastik jismlar deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 83,
+   "evidence": "Taxtaning Deformatsiyalangan jismda vujudga ke­ egilishi lib, tashqi kuch ga qarshilik ko‘rsatadi­ gan va unga qa r a ma­qarshi yo‘nalgan → → kuch elastiklik kuchi deb ataladi.",
+   "term": "kuch elastiklik kuchi",
+   "definition": "Taxtaning Deformatsiyalangan jismda vujudga ke­ egilishi lib, tashqi kuch ga qarshilik ko‘rsatadi­ gan va unga qa r a ma­qarshi yo‘nalgan → → kuch elastiklik kuchi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 83,
+   "evidence": "0 o l Bunga prujinaning absolyut uzayishi yoki absolyut deformatsiya deyiladi.",
+   "term": "yoki absolyut deformatsiya",
+   "definition": "0 o l Bunga prujinaning absolyut uzayishi yoki absolyut deformatsiya deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 83,
+   "evidence": "(2) el el Bunda k – elastiklik kuchi va absolyut uzayishini bog‘lovchi koeffisiyenti bo‘lib, deformatsiyalanayotgan prujinaning bikirligi deb ataladi.",
+   "term": "deformatsiyalanayotgan prujinaning bikirligi",
+   "definition": "(2) el el Bunda k – elastiklik kuchi va absolyut uzayishini bog‘lovchi koeffisiyenti bo‘lib, deformatsiyalanayotgan prujinaning bikirligi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 84,
+   "evidence": "Deformatsiyan ing Deformatsiyalangan jismda vujudga ke­ ta’sir etuvchi kuchga lib, tashqi kuchg a qarshilik ko‘rsatadi­ Elastiklik kuchi tashqi kuch ta’siridagi bog‘liqligi gan va unga qa r a ma­qarshi yo‘nalgan deformatsiya kattaligiga to‘g‘ri propor­ kuch elastiklik kuchi deb ataladi.",
+   "term": "kuch elastiklik kuchi",
+   "definition": "Deformatsiyan ing Deformatsiyalangan jismda vujudga ke­ ta’sir etuvchi kuchga lib, tashqi kuchg a qarshilik ko‘rsatadi­ Elastiklik kuchi tashqi kuch ta’siridagi bog‘liqligi gan va unga qa r a ma­qarshi yo‘nalgan deformatsiya kattaligiga to‘g‘ri propor­ kuch elastiklik kuchi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 84,
+   "evidence": "l o Bunga prujinaning absolyut uzayishi yoki ab- Bunda E – sterjen yasalgan moddaning elastiklik modu- mg solyut deformatsiya deyiladi.",
+   "term": "mg solyut deformatsiya",
+   "definition": "l o Bunga prujinaning absolyut uzayishi yoki ab- Bunda E – sterjen yasalgan moddaning elastiklik modu- mg solyut deformatsiya deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 84,
+   "evidence": "F elastiklik kuel li (Yung mod uli) deb ataladi, u turli moddalar uchun 83­rasm.",
+   "term": "deb",
+   "definition": "F elastiklik kuel li (Yung mod uli) deb ataladi, u turli moddalar uchun 83­rasm.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 84,
+   "evidence": "Elastik de formatsiyaning tash qi kuchga el bo‘lib, deformatsiyalanayotgan prujinaning bikirligi deb ataladi.",
+   "term": "deformatsiyalanayotgan prujinaning bikirligi",
+   "definition": "Elastik de formatsiyaning tash qi kuchga el bo‘lib, deformatsiyalanayotgan prujinaning bikirligi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 85,
+   "evidence": "Dinamika asoslari Guk qonuni to‘g‘ri bajariladigan tashqi kuchning chegarasi elas­ tiklik chegarasi deb ataladi.",
+   "term": "elas­ tiklik chegarasi",
+   "definition": "Dinamika asoslari Guk qonuni to‘g‘ri bajariladigan tashqi kuchning chegarasi elas­ tiklik chegarasi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 91,
+   "evidence": "Uning xulosasiga asosan, olamdagi jismlarning o‘zaro tortishish kuchi quyidagicha aniqlanadi: m m , (4) F = G 1 2 r2 bunda m , m – ta’sirlashishayotgan jismlar massa- 1 2 → F lari, r – ular orasidagi masofa (massalar markam 2 → 2 F zidan o‘lchanadi), G – proporsionallik koeffitsiyenti m bo‘lib, u gravitatsiya doimiylik deb ataladi.",
+   "term": "gravitatsiya doimiylik",
+   "definition": "Uning xulosasiga asosan, olamdagi jismlarning o‘zaro tortishish kuchi quyidagicha aniqlanadi: m m , (4) F = G 1 2 r2 bunda m , m – ta’sirlashishayotgan jismlar massa- 1 2 → F lari, r – ular orasidagi masofa (massalar markam 2 → 2 F zidan o‘lchanadi), G – proporsionallik koeffitsiyenti m bo‘lib, u gravitatsiya doimiylik deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 91,
+   "evidence": "ning o‘zaro to‘rtishishi Bu qonun olamdagi barcha jismlar o‘rtasidagi o‘zaro torti shish kuchini ifodalagani uchun, u Butun olam tortishish qonuni deb ataladi.",
+   "term": "olam tortishish qonuni",
+   "definition": "ning o‘zaro to‘rtishishi Bu qonun olamdagi barcha jismlar o‘rtasidagi o‘zaro torti shish kuchini ifodalagani uchun, u Butun olam tortishish qonuni deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 94,
+   "evidence": "(3) og‘ Jismning Yerga tortilish kuchi og‘irlik kuchi deb ataladi.",
+   "term": "kuchi og‘irlik kuchi",
+   "definition": "(3) og‘ Jismning Yerga tortilish kuchi og‘irlik kuchi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 96,
+   "evidence": "tayanchga ta’siri Yerga tortilishi tufayli jismning tayanchga yoki osmaga ta’sir etadigan kuchi jismning og‘irligi deb ataladi va P harfi bilan belgilanadi.",
+   "term": "kuchi jismning og‘irligi",
+   "definition": "tayanchga ta’siri Yerga tortilishi tufayli jismning tayanchga yoki osmaga ta’sir etadigan kuchi jismning og‘irligi deb ataladi va P harfi bilan belgilanadi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 96,
+   "evidence": "Birinchidan, og‘irlik kuchi – bu jismning Yerga tortilish kuchi, og‘irlik → esa jismning tayanchga (92-rasm) yoki osmaga (90-rasm) F og‘ ko‘rsatayotgan ta’sir kuchi.",
+   "term": "Birinchidan, og‘irlik kuchi",
+   "definition": "jismning Yerga tortilish kuchi, og‘irlik → esa jismning tayanchga (92-rasm) yoki osmaga (90-rasm) F og‘ ko‘rsatayotgan ta’sir kuchi",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 98,
+   "evidence": "Bu yuklama deb ataladi.",
+   "term": "yuklama",
+   "definition": "Bu yuklama deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 103,
+   "evidence": "Bunday jism Yerning suniy yo‘ldoshi deb ataladi.",
+   "term": "Yerning suniy yo‘ldoshi",
+   "definition": "Bunday jism Yerning suniy yo‘ldoshi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 104,
+   "evidence": "Tezlikning bu qiymati birinchi kosmik tezlik deb ataladi.",
+   "term": "birinchi kosmik tezlik",
+   "definition": "Tezlikning bu qiymati birinchi kosmik tezlik deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 105,
+   "evidence": "Inson tomonidan fazoga uchirilgan va sun’iy ravishda Yerning yo‘ldoshiga aylantirilgan raketa, kosmik kemalar Yerning sun’iy yo‘ldoshi deb ataladi.",
+   "term": "Yerning sun’iy yo‘ldoshi",
+   "definition": "Inson tomonidan fazoga uchirilgan va sun’iy ravishda Yerning yo‘ldoshiga aylantirilgan raketa, kosmik kemalar Yerning sun’iy yo‘ldoshi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 107,
+   "evidence": "Bu I υ II tezlik chegarasi ikkinchi kos- υ mik tezlik deb ataladi.",
+   "term": "υ mik tezlik",
+   "definition": "Bu I υ II tezlik chegarasi ikkinchi kos- υ mik tezlik deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 107,
+   "evidence": "Bu tezlik chegarasi uchinchi kosmik tezlik deb ataladi.",
+   "term": "uchinchi kosmik tezlik",
+   "definition": "Bu tezlik chegarasi uchinchi kosmik tezlik deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 109,
+   "evidence": "Dinamika asoslari Jismning boshqa jism yuzasi bo‘ylab harakatlanishida paydo bo‘ladigan va harakatga qarshi yo‘nalgan kuch ishqalanish kuchi deb ataladi.",
+   "term": "kuch ishqalanish kuchi",
+   "definition": "Dinamika asoslari Jismning boshqa jism yuzasi bo‘ylab harakatlanishida paydo bo‘ladigan va harakatga qarshi yo‘nalgan kuch ishqalanish kuchi deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 109,
+   "evidence": "Lekin nima uchun u kuch deb ataladi, degan savol tug‘iladi.",
+   "term": "uchun u kuch",
+   "definition": "Lekin nima uchun u kuch deb ataladi, degan savol tug‘iladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 111,
+   "evidence": "i(t) Jismning tinch holatidan harakatga kelish paytidagi ishqalanish kuchi tinchlikdagi ishqalanish kuchi deyiladi.",
+   "term": "tinchlikdagi ishqalanish kuchi",
+   "definition": "i(t) Jismning tinch holatidan harakatga kelish paytidagi ishqalanish kuchi tinchlikdagi ishqalanish kuchi deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 111,
+   "evidence": "DUMALANISH ISHQALANISH Sirpanish ishqalanish Sirpanish ishqalanish – bu bir jism yuzasi bo‘ylab boshqa jism sirpanib harakatlanganida vujudga keladigan ishqalanishdir.",
+   "term": "ishqalanish Sirpanish ishqalanish",
+   "definition": "bir jism yuzasi bo‘ylab boshqa jism sirpanib harakatlanganida vujudga keladigan ishqalanishdir",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 112,
+   "evidence": "Aks ta’sir kuchi tayanchning reaksiya kuchi – N deyiladi.",
+   "term": "kuchi – N",
+   "definition": "Aks ta’sir kuchi tayanchning reaksiya kuchi – N deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 113,
+   "evidence": "Dinamika asoslari Dumalanish ishqalanish Bir jism ikkinchi jism yuzasi bo‘ylab sirpanmasdan dumalasa, bunda hosil bo‘lgan ishqalanish dumalanish ishqalanish deyiladi.",
+   "term": "ishqalanish dumalanish ishqalanish",
+   "definition": "Dinamika asoslari Dumalanish ishqalanish Bir jism ikkinchi jism yuzasi bo‘ylab sirpanmasdan dumalasa, bunda hosil bo‘lgan ishqalanish dumalanish ishqalanish deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 117,
+   "evidence": "Bunday podshiрniklar sirpanish podshiрniklari deyiladi.",
+   "term": "sirpanish podshiрniklari",
+   "definition": "Bunday podshiрniklar sirpanish podshiрniklari deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 124,
+   "evidence": "1 N·s li impuls – bu 1 s davomida ta’sir etuvchi 1 N kuch impulsidir.",
+   "term": "N·s li impuls",
+   "definition": "1 s davomida ta’sir etuvchi 1 N kuch impulsidir",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 125,
+   "evidence": "Jism massasi bilan uning tezligi ko‘paytmasiga teng kattalik jism impulsi (yoki harakat miqdori) deb ataladi.",
+   "term": "deb",
+   "definition": "Jism massasi bilan uning tezligi ko‘paytmasiga teng kattalik jism impulsi (yoki harakat miqdori) deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 128,
+   "evidence": "IMPULSNING SAQLANISH QONUNI Yopiq sistema Fizikada tahlil qilinayotgan jismlar guruhiga jismlar sistemasi deyiladi.",
+   "term": "jismlar sistemasi",
+   "definition": "IMPULSNING SAQLANISH QONUNI Yopiq sistema Fizikada tahlil qilinayotgan jismlar guruhiga jismlar sistemasi deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 128,
+   "evidence": "Sistemaga kiruvchi jismlar orasidagi o‘zaro ta’sir kuchlariga ichki kuchlar, sistemadagi jismlarning sistemadan tashqaridagi jismlar bilan o‘zaro ta’sir­ lashishi natijasida vujudga keluvchi kuchlarga esa tashqi kuchlar deyiladi.",
+   "term": "esa tashqi kuchlar",
+   "definition": "Sistemaga kiruvchi jismlar orasidagi o‘zaro ta’sir kuchlariga ichki kuchlar, sistemadagi jismlarning sistemadan tashqaridagi jismlar bilan o‘zaro ta’sir­ lashishi natijasida vujudga keluvchi kuchlarga esa tashqi kuchlar deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 128,
+   "evidence": "Sistemadagi jismlar faqat bir­biri bilan o‘zaro ta’sirlashishsa va sistemaga ta’sir etayotgan tashqi kuchlar ta’siri o‘zaro mu­ vozanatda bo‘lsa, bunday jismlar sistemasi yopiq sistema deb ataladi.",
+   "term": "sistemasi yopiq sistema",
+   "definition": "Sistemadagi jismlar faqat bir­biri bilan o‘zaro ta’sirlashishsa va sistemaga ta’sir etayotgan tashqi kuchlar ta’siri o‘zaro mu­ vozanatda bo‘lsa, bunday jismlar sistemasi yopiq sistema deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 131,
+   "evidence": "To‘qnashayot­ lish – bu ularning to‘qnashganidan keyingi gan zarrachalar impulsi harakatlarini qanday bo‘lishini bilishdir.",
+   "term": "To‘qnashayot­ lish",
+   "definition": "ularning to‘qnashganidan keyingi gan zarrachalar impulsi harakatlarini qanday bo‘lishini bilishdir",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 133,
+   "evidence": "Vujudga kelgan bunday harakat reaktiv harakat deyiladi.",
+   "term": "harakat reaktiv harakat",
+   "definition": "Vujudga kelgan bunday harakat reaktiv harakat deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 134,
+   "evidence": "Bu sistema Segner parraklari deyiladi.",
+   "term": "sistema Segner parraklari",
+   "definition": "Bu sistema Segner parraklari deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 134,
+   "evidence": "Reaktiv kuch ta’sirida harakatlanadigan kosmik uchish sistema­ lari raketa deb ataladi.",
+   "term": "sistema­ lari raketa",
+   "definition": "Reaktiv kuch ta’sirida harakatlanadigan kosmik uchish sistema­ lari raketa deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 146,
+   "evidence": "Jismning o‘z vaziyatini o‘zgartirishi natijasida bajara olishi mumkin bo‘lgan ishi energiya deb ataladi.",
+   "term": "bo‘lgan ishi energiya",
+   "definition": "Jismning o‘z vaziyatini o‘zgartirishi natijasida bajara olishi mumkin bo‘lgan ishi energiya deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 146,
+   "evidence": "O‘zaro ta’sir qiluvchi jismlarning yoki jism qismlarining bir-biriga nisbatan vaziyatiga bog‘liq bo‘lgan energiya potensial energiya deb ataladi.",
+   "term": "energiya potensial energiya",
+   "definition": "O‘zaro ta’sir qiluvchi jismlarning yoki jism qismlarining bir-biriga nisbatan vaziyatiga bog‘liq bo‘lgan energiya potensial energiya deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 149,
+   "evidence": "(7) k 2 Jism yoki sistemaning o‘z harakati tufayli ega bo‘ladigan energiyasi kinetik energiya deyiladi.",
+   "term": "energiyasi kinetik energiya",
+   "definition": "(7) k 2 Jism yoki sistemaning o‘z harakati tufayli ega bo‘ladigan energiyasi kinetik energiya deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 156,
+   "evidence": "Mashina, dvigatel va turli xil mexanizmlarning ish bajara olish imkoniyatini taqqoslash uchun quvvat deb ataladigan fizik kattalik kiritilgan.",
+   "term": "taqqoslash uchun quvvat",
+   "definition": "Mashina, dvigatel va turli xil mexanizmlarning ish bajara olish imkoniyatini taqqoslash uchun quvvat deb ataladigan fizik kattalik kiritilgan.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 156,
+   "evidence": "t Bajarilgan ishning shu ishni bajarish uchun sarflangan vaqtga nisbati quvvat deb ataladi.",
+   "term": "nisbati quvvat",
+   "definition": "t Bajarilgan ishning shu ishni bajarish uchun sarflangan vaqtga nisbati quvvat deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 157,
+   "evidence": "Bu birlik vatt-sekund (W · s) deb ataladi.",
+   "term": "deb",
+   "definition": "Bu birlik vatt-sekund (W · s) deb ataladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 159,
+   "evidence": "Foydali ishning sarflangan ishga nisbati bilan o‘lchanadigan kattalik foydali ish koeffitsiyenti deb ataladi va η harfi bilan belgi­ lanadi.",
+   "term": "foydali ish koeffitsiyenti",
+   "definition": "Foydali ishning sarflangan ishga nisbati bilan o‘lchanadigan kattalik foydali ish koeffitsiyenti deb ataladi va η harfi bilan belgi­ lanadi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 163,
+   "evidence": "Fizik kattalikni bunday aniqlash bilvosita o‘lchash deyiladi.",
+   "term": "aniqlash bilvosita o‘lchash",
+   "definition": "Fizik kattalikni bunday aniqlash bilvosita o‘lchash deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 163,
+   "evidence": "O‘lchash vaqtida topilgan qiymatlar bir-biridan farq qilib, ularning o‘rtacha qiymatdan farqi ayrim o‘lchashlarning absolyut xatoligi deyiladi.",
+   "term": "absolyut xatoligi",
+   "definition": "O‘lchash vaqtida topilgan qiymatlar bir-biridan farq qilib, ularning o‘rtacha qiymatdan farqi ayrim o‘lchashlarning absolyut xatoligi deyiladi.",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "definition",
+   "page": 163,
+   "evidence": "Shuningdek, absolyut xatolik o‘rtacha o‘rt o‘rt qiymatining o‘lchanayotgan kattalikning o‘rtacha qiymatiga nisbati nisbiy xatolik deb ataladi va u foiz hisobida olinadi, ya’ni ɛ = (Δa / a ) .",
+   "term": "nisbati nisbiy xatolik",
+   "definition": "Shuningdek, absolyut xatolik o‘rtacha o‘rt o‘rt qiymatining o‘lchanayotgan kattalikning o‘rtacha qiymatiga nisbati nisbiy xatolik deb ataladi va u foiz hisobida olinadi, ya’ni ɛ = (Δa / a ) .",
+   "book": "7-sinf_Fizika"
+  }
+ ]
+}

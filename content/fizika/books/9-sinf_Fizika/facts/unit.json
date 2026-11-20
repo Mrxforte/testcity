@@ -1,0 +1,97 @@
+{
+ "book": "9-sinf_Fizika",
+ "kind": "unit",
+ "count": 10,
+ "items": [
+  {
+   "kind": "unit",
+   "page": 8,
+   "evidence": "moyi molekulasining diametri quyidagiga teng bo'ladi: 10°m3 →V=1 mm3=1 10-m3 1mm3 ~1, 7.10-°m.",
+   "name": "mm3",
+   "symbol": "mm3",
+   "equivalence": "1 mm3 = 1 10-m3 1mm3 ~1, 7",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 14,
+   "evidence": "Berilgan: Formulasi: Hisoblash: V= 54 cm3 m = 54·1g = 54 g.",
+   "name": "g",
+   "symbol": "g",
+   "equivalence": "1 g = 54 g",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 16,
+   "evidence": "mo mo Topish kerak: kg [N] 2=1 N=?",
+   "name": "N",
+   "symbol": "N",
+   "equivalence": "1 N = ?",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 27,
+   "evidence": "2E 2.2,5·10-21 Ek = 2,5.10-21 J.",
+   "name": "Ek",
+   "symbol": "Ek",
+   "equivalence": "1 Ek = 2,5",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 56,
+   "evidence": "Kaloriya bilan birgalikda kilokaloriya ham qo'llaniladi (1 kkal = 1000 kal).",
+   "name": "kkal",
+   "symbol": "kkal",
+   "equivalence": "1 kkal = 1000 kal)",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 66,
+   "evidence": "U holdami'qi= m2'q2 bundan mi= 20 kg q1 = 29·106 J/kg 20kg- 29.10% q2 = 10-106 J/kg m, *91 kg = 58kg.",
+   "name": "kg",
+   "symbol": "kg",
+   "equivalence": "1 kg = 58kg",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 101,
+   "evidence": "Formulasi: Hisoblash: Berilgan: d = 3 mm = 3.10-3 m 103 .73.10-6 .9,81 V= 73 cm3 = 73.10-6 m3 mo N: 73.10-3 .3,14.3.10-3 o = 73.10-3 N/m p = 1000 kg/m3 m=pV; = 1040 ta.",
+   "name": "V",
+   "symbol": "V",
+   "equivalence": "1 V = 73 cm3 = 73",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 139,
+   "evidence": "Berilgan: Chizmasi: α= 45° β= 30° n1 ni= ~2.",
+   "name": "ni",
+   "symbol": "ni",
+   "equivalence": "1 ni = ~2",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 145,
+   "evidence": "Fokus masofasi 1 m bo'lgan linzaning optik kuchi 1 dptr ga teng bo'ladi: 1 dptr = 1/m.",
+   "name": "dptr",
+   "symbol": "dptr",
+   "equivalence": "1 dptr = 1/m",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 149,
+   "evidence": "Formulasi: Hisoblash: 0,5-1 dptr = -2 dptr.",
+   "name": "dptr",
+   "symbol": "dptr",
+   "equivalence": "1 dptr = -2 dptr",
+   "book": "9-sinf_Fizika"
+  }
+ ]
+}

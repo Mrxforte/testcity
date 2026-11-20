@@ -1,0 +1,826 @@
+{
+ "book": "11-sinf_Fizika",
+ "kind": "formula",
+ "count": 91,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "α = (B n)",
+   "lhs": "α",
+   "rhs": "(B n)",
+   "expression": "α = (B n)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "S = a · b",
+   "lhs": "S",
+   "rhs": "a · b",
+   "expression": "S = a · b",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 10,
+   "evidence": "N = 100 M 100⋅2⋅2⋅10−3",
+   "lhs": "N",
+   "rhs": "100 M 100⋅2⋅2⋅10−3",
+   "expression": "N = 100 M 100⋅2⋅2⋅10−3",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 10,
+   "evidence": "B= max",
+   "lhs": "B",
+   "rhs": "max",
+   "expression": "B = max",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "B = μ I . (1–10)",
+   "lhs": "B",
+   "rhs": "μ I . (1–10)",
+   "expression": "B = μ I . (1–10)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "B = μ (1–11)",
+   "lhs": "B",
+   "rhs": "μ (1–11)",
+   "expression": "B = μ (1–11)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "B = μ (1–12).",
+   "lhs": "B",
+   "rhs": "μ (1–12)",
+   "expression": "B = μ (1–12)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "A = I · ∆Ф (1–14)",
+   "lhs": "A",
+   "rhs": "I · ∆Ф (1–14)",
+   "expression": "A = I · ∆Ф (1–14)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "I = 2 A N 2",
+   "lhs": "I",
+   "rhs": "2 A N 2",
+   "expression": "I = 2 A N 2",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 17,
+   "evidence": "F = µ",
+   "lhs": "F",
+   "rhs": "µ",
+   "expression": "F = µ",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 18,
+   "evidence": "F = euBsinα; (1–19)",
+   "lhs": "F",
+   "rhs": "euBsinα; (1–19)",
+   "expression": "F = euBsinα; (1–19)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "R = . (1–21)",
+   "lhs": "R",
+   "rhs": "(1–21)",
+   "expression": "R = (1–21)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "T = . (1–22)",
+   "lhs": "T",
+   "rhs": "(1–22)",
+   "expression": "T = (1–22)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "T = 2π (1–23)",
+   "lhs": "T",
+   "rhs": "2π (1–23)",
+   "expression": "T = 2π (1–23)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "α = 90° L mik s",
+   "lhs": "α",
+   "rhs": "90° L mik s",
+   "expression": "α = 90° L mik s",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "E = – . (2–1)",
+   "lhs": "E",
+   "rhs": "– . (2–1)",
+   "expression": "E = – . (2–1)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "E = –N . (2–2)",
+   "lhs": "E",
+   "rhs": "–N . (2–2)",
+   "expression": "E = –N . (2–2)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "L = 0 . (2–5)",
+   "lhs": "L",
+   "rhs": "0 . (2–5)",
+   "expression": "L = 0 . (2–5)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "B = μ · B . (2–6)",
+   "lhs": "B",
+   "rhs": "μ · B . (2–6)",
+   "expression": "B = μ · B . (2–6)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "μ = (2–7)",
+   "lhs": "μ",
+   "rhs": "(2–7)",
+   "expression": "μ = (2–7)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "W = A.",
+   "lhs": "W",
+   "rhs": "A",
+   "expression": "W = A",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "A = . (2–8).",
+   "lhs": "A",
+   "rhs": "(2–8)",
+   "expression": "A = (2–8)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 46,
+   "evidence": "C = 10–5 F",
+   "lhs": "C",
+   "rhs": "10–5 F",
+   "expression": "C = 10–5 F",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 46,
+   "evidence": "q = q cos2πvt. (3–3)",
+   "lhs": "q",
+   "rhs": "q cos2πvt. (3–3)",
+   "expression": "q = q cos2πvt. (3–3)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 46,
+   "evidence": "U = U cos2πvt (3–4)",
+   "lhs": "U",
+   "rhs": "U cos2πvt (3–4)",
+   "expression": "U = U cos2πvt (3–4)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "u = U cosωt (3–6)",
+   "lhs": "u",
+   "rhs": "U cosωt (3–6)",
+   "expression": "u = U cosωt (3–6)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "i = I cosωt (3–7)",
+   "lhs": "i",
+   "rhs": "I cosωt (3–7)",
+   "expression": "i = I cosωt (3–7)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 54,
+   "evidence": "I = m . (3–9)",
+   "lhs": "I",
+   "rhs": "m . (3–9)",
+   "expression": "I = m . (3–9)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 55,
+   "evidence": "I = 2 A 2 2",
+   "lhs": "I",
+   "rhs": "2 A 2 2",
+   "expression": "I = 2 A 2 2",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "u = U cosωt (3–11)",
+   "lhs": "u",
+   "rhs": "U cosωt (3–11)",
+   "expression": "u = U cosωt (3–11)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "i = I cos(ωt + ). (3–12)",
+   "lhs": "i",
+   "rhs": "I cos(ωt + ). (3–12)",
+   "expression": "i = I cos(ωt + ). (3–12)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "X = . (3–13)",
+   "lhs": "X",
+   "rhs": "(3–13)",
+   "expression": "X = (3–13)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "I = m .",
+   "lhs": "I",
+   "rhs": "m",
+   "expression": "I = m",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": "I = ωCU",
+   "lhs": "I",
+   "rhs": "ωCU",
+   "expression": "I = ωCU",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 58,
+   "evidence": "i = I cosωt (3–14)",
+   "lhs": "i",
+   "rhs": "I cosωt (3–14)",
+   "expression": "i = I cosωt (3–14)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 58,
+   "evidence": "E = –L i´ (3–15)",
+   "lhs": "E",
+   "rhs": "–L i´ (3–15)",
+   "expression": "E = –L i´ (3–15)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 58,
+   "evidence": "E = – I ωL sinωt",
+   "lhs": "E",
+   "rhs": "– I ωL sinωt",
+   "expression": "E = – I ωL sinωt",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 58,
+   "evidence": "iR = E + u (3 –16)",
+   "lhs": "iR",
+   "rhs": "E + u (3 –16)",
+   "expression": "iR = E + u (3 –16)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "U = U cos(ωt+ ). (3–18)",
+   "lhs": "U",
+   "rhs": "U cos(ωt+ ). (3–18)",
+   "expression": "U = U cos(ωt+ ). (3–18)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "i = I cosωt (3–20)",
+   "lhs": "i",
+   "rhs": "I cosωt (3–20)",
+   "expression": "i = I cosωt (3–20)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 62,
+   "evidence": "U = U2+(U −U )2 . (3–22)",
+   "lhs": "U",
+   "rhs": "U2+(U −U )2 . (3–22)",
+   "expression": "U = U2+(U −U )2 . (3–22)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 62,
+   "evidence": "I = m . (3–23)",
+   "lhs": "I",
+   "rhs": "m . (3–23)",
+   "expression": "I = m . (3–23)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 62,
+   "evidence": "Z = R2+(X −X )2 (3–24)",
+   "lhs": "Z",
+   "rhs": "R2+(X −X )2 (3–24)",
+   "expression": "Z = R2+(X −X )2 (3–24)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "R = 200 Ω U 120",
+   "lhs": "R",
+   "rhs": "200 Ω U 120",
+   "expression": "R = 200 Ω U 120",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "ω = 2πv",
+   "lhs": "ω",
+   "rhs": "2πv",
+   "expression": "ω = 2πv",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "Z = R2+(X −X )2",
+   "lhs": "Z",
+   "rhs": "R2+(X −X )2",
+   "expression": "Z = R2+(X −X )2",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "u = U cosωt",
+   "lhs": "u",
+   "rhs": "U cosωt",
+   "expression": "u = U cosωt",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "p= m m cosφ. bo‘ladi.",
+   "lhs": "p",
+   "rhs": "m m cosφ. bo‘ladi",
+   "expression": "p = m m cosφ. bo‘ladi",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "P = U·I cosφ. (3–32)",
+   "lhs": "P",
+   "rhs": "U·I cosφ. (3–32)",
+   "expression": "P = U·I cosφ. (3–32)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "L = 0,5 H U2",
+   "lhs": "L",
+   "rhs": "0,5 H U2",
+   "expression": "L = 0,5 H U2",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "U = 300 sin200πt R R",
+   "lhs": "U",
+   "rhs": "300 sin200πt R R",
+   "expression": "U = 300 sin200πt R R",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "I = . (4–2)",
+   "lhs": "I",
+   "rhs": "(4–2)",
+   "expression": "I = (4–2)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "I = wc. (4–4)",
+   "lhs": "I",
+   "rhs": "wc. (4–4)",
+   "expression": "I = wc. (4–4)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "m = 0, 1, 2, 3 ...",
+   "lhs": "m",
+   "rhs": "0, 1, 2, 3",
+   "expression": "m = 0, 1, 2, 3",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 96,
+   "evidence": "dsinφ = nλ; (4 –8)",
+   "lhs": "dsinφ",
+   "rhs": "nλ; (4 –8)",
+   "expression": "dsinφ = nλ; (4 –8)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 96,
+   "evidence": "n = 2",
+   "lhs": "n",
+   "rhs": "2",
+   "expression": "n = 2",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 96,
+   "evidence": "φ = 30° nλ",
+   "lhs": "φ",
+   "rhs": "30° nλ",
+   "expression": "φ = 30° nλ",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "u = λv.",
+   "lhs": "u",
+   "rhs": "λv",
+   "expression": "u = λv",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "n = 1,5",
+   "lhs": "n",
+   "rhs": "1,5",
+   "expression": "n = 1,5",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "R = 1 m R 1",
+   "lhs": "R",
+   "rhs": "1 m R 1",
+   "expression": "R = 1 m R 1",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "I = I cos2α. (4–9)",
+   "lhs": "I",
+   "rhs": "I cos2α. (4–9)",
+   "expression": "I = I cos2α. (4–9)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 114,
+   "evidence": "E = . (4–14)",
+   "lhs": "E",
+   "rhs": "(4–14)",
+   "expression": "E = (4–14)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 114,
+   "evidence": "E = (4–15)",
+   "lhs": "E",
+   "rhs": "(4–15)",
+   "expression": "E = (4–15)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 115,
+   "evidence": "E = cosφ (4–16)",
+   "lhs": "E",
+   "rhs": "cosφ (4–16)",
+   "expression": "E = cosφ (4–16)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 115,
+   "evidence": "B = . (4–17)",
+   "lhs": "B",
+   "rhs": "(4–17)",
+   "expression": "B = (4–17)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 117,
+   "evidence": "r = const.",
+   "lhs": "r",
+   "rhs": "const",
+   "expression": "r = const",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 124,
+   "evidence": "E = cosφ – yoritilganlik qonuni.",
+   "lhs": "E",
+   "rhs": "cosφ – yoritilganlik qonuni",
+   "expression": "E = cosφ – yoritilganlik qonuni",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 127,
+   "evidence": "β = u/c",
+   "lhs": "β",
+   "rhs": "u/c",
+   "expression": "β = u/c",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 128,
+   "evidence": "τ = 0 , (5–4)",
+   "lhs": "τ",
+   "rhs": "0 , (5–4)",
+   "expression": "τ = 0 , (5–4)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 128,
+   "evidence": "υ = 1 .",
+   "lhs": "υ",
+   "rhs": "1",
+   "expression": "υ = 1",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 129,
+   "evidence": "u = u + u",
+   "lhs": "u",
+   "rhs": "u + u",
+   "expression": "u = u + u",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 135,
+   "evidence": "F= ∆ p .",
+   "lhs": "F",
+   "rhs": "∆ p",
+   "expression": "F = ∆ p",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 135,
+   "evidence": "m = , m – tinchlikdagi massa.",
+   "lhs": "m",
+   "rhs": "m – tinchlikdagi massa",
+   "expression": "m = m – tinchlikdagi massa",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 137,
+   "evidence": "E = hv, (6–2)",
+   "lhs": "E",
+   "rhs": "hv, (6–2)",
+   "expression": "E = hv, (6–2)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 140,
+   "evidence": "hv =A + eU .",
+   "lhs": "hv",
+   "rhs": "A + eU",
+   "expression": "hv = A + eU",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "λ= 7,6·10–19 J +0,45·10–19 J",
+   "lhs": "λ",
+   "rhs": "7,6·10–19 J +0,45·10–19 J",
+   "expression": "λ = 7,6·10–19 J +0,45·10–19 J",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "c = 3 · 108 m/s hc",
+   "lhs": "c",
+   "rhs": "3 · 108 m/s hc",
+   "expression": "c = 3 · 108 m/s hc",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 149,
+   "evidence": "A = 5,3 eV (m).",
+   "lhs": "A",
+   "rhs": "5,3 eV (m)",
+   "expression": "A = 5,3 eV (m)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "hv = E – E , (7–3)",
+   "lhs": "hv",
+   "rhs": "E – E , (7–3)",
+   "expression": "hv = E – E , (7–3)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "v = n m . (7–4)",
+   "lhs": "v",
+   "rhs": "n m . (7–4)",
+   "expression": "v = n m . (7–4)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "r = n2 0 , (7 –5)",
+   "lhs": "r",
+   "rhs": "n2 0 , (7 –5)",
+   "expression": "r = n2 0 , (7 –5)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "r = 0,529 · 10–10 m.",
+   "lhs": "r",
+   "rhs": "0,529 · 10–10 m",
+   "expression": "r = 0,529 · 10–10 m",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "E = – e ⋅ . (7–6)",
+   "lhs": "E",
+   "rhs": "– e ⋅ . (7–6)",
+   "expression": "E = – e ⋅ . (7–6)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 157,
+   "evidence": "n = 1,",
+   "lhs": "n",
+   "rhs": "1",
+   "expression": "n = 1",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 162,
+   "evidence": "R = R A3 (7–9)",
+   "lhs": "R",
+   "rhs": "R A3 (7–9)",
+   "expression": "R = R A3 (7–9)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 163,
+   "evidence": "E = bog‘ , (7–12)",
+   "lhs": "E",
+   "rhs": "bog‘ , (7–12)",
+   "expression": "E = bog‘ , (7–12)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "F = F (1) V",
+   "lhs": "F",
+   "rhs": "F V",
+   "expression": "F = F V",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 170,
+   "evidence": "N = N e–λt (7 –12)",
+   "lhs": "N",
+   "rhs": "N e–λt (7 –12)",
+   "expression": "N = N e–λt (7 –12)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 170,
+   "evidence": "A = (7–15)",
+   "lhs": "A",
+   "rhs": "(7–15)",
+   "expression": "A = (7–15)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 178,
+   "evidence": "m = 264,3 m 264,3m c2",
+   "lhs": "m",
+   "rhs": "264,3 m 264,3m c2",
+   "expression": "m = 264,3 m 264,3m c2",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "formula",
+   "page": 180,
+   "evidence": "k = , (7–23)",
+   "lhs": "k",
+   "rhs": "(7–23)",
+   "expression": "k = (7–23)",
+   "book": "11-sinf_Fizika"
+  }
+ ]
+}

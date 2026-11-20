@@ -1,0 +1,15 @@
+{
+ "book": "11-sinf_Fizika",
+ "kind": "relationship",
+ "count": 1,
+ "items": [
+  {
+   "kind": "relationship",
+   "page": 129,
+   "evidence": "Bu degani barcha tabiat qonunlarini ifodalovchi tenglamalar Lorens almashtirishlariga nisbatan invariant bo‘lishi kerak.",
+   "law": "degani barcha tabiat qonunlari",
+   "formula": "u = u + u",
+   "book": "11-sinf_Fizika"
+  }
+ ]
+}

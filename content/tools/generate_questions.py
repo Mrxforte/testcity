@@ -20,9 +20,10 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-FACTS_DIR = ROOT / "books" / "7-sinf_Jahon_tarixi" / "facts"
-OUT_DIR = ROOT / "books" / "7-sinf_Jahon_tarixi" / "generated"
-TOPICS_FILE = ROOT / "books" / "7-sinf_Jahon_tarixi" / "source" / "topics.json"
+BOOKS = ROOT / "tarix" / "books"
+FACTS_DIR = BOOKS / "7-sinf_Jahon_tarixi" / "facts"
+OUT_DIR = BOOKS / "7-sinf_Jahon_tarixi" / "generated"
+TOPICS_FILE = BOOKS / "7-sinf_Jahon_tarixi" / "source" / "topics.json"
 
 GRADE = 7
 SUBJECT = "jahon"

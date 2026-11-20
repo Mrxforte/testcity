@@ -1,0 +1,106 @@
+{
+ "book": "11-sinf_Fizika",
+ "kind": "unit",
+ "count": 11,
+ "items": [
+  {
+   "kind": "unit",
+   "page": 7,
+   "evidence": "1 Wb = 1T · 1 m2.",
+   "name": "Wb",
+   "symbol": "Wb",
+   "equivalence": "1 Wb = 1T · 1 m2",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 25,
+   "evidence": "Mаgnit оqimi Mаgnit mаydоn induksiyasi 1 T gа tеng bo‘lgаn mаgnit birligi mаydоnning induksiya chiziqlаrigа tik qo‘yilgаn 1 m2 yuzаni kеsib o‘tаyotgаn mаgnit оqimi 1 Wb gа tеng 1 Wb = 1 T · m2.",
+   "name": "Wb",
+   "symbol": "Wb",
+   "equivalence": "1 Wb = 1 T · m2",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 64,
+   "evidence": "Rezonans kuzatilishi uchun 1 1 ωL = yoki ω = shart qanoatlantirilishi kerak.",
+   "name": "ωL",
+   "symbol": "ωL",
+   "equivalence": "1 ωL = yoki ω = shart qanoatlantirili",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 83,
+   "evidence": "Shunga ko‘ra, manbaning atrofida uni o‘rab turgan sohani sfera deb qarab, (4–2) formulani quyidagicha yozamiz: W W 1 I = = · ; (4–5) S · ∆t 4π · ∆t R2 bunda: S = 4πR2 sfera sirtining yuzi.",
+   "name": "I",
+   "symbol": "I",
+   "equivalence": "1 I = = ·",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 141,
+   "evidence": "Katodlar uchun chiqish ishi eV larda o‘lchanadi (1 eV = 1,6 · 10–19J).",
+   "name": "eV",
+   "symbol": "eV",
+   "equivalence": "1 eV = 1,6 · 10–19J)",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 155,
+   "evidence": "B Atomning istalgan energetik sathdagi energiyasi E quyidagicha n aniqlanadi: m e4 1 E = – e ⋅ .",
+   "name": "E",
+   "symbol": "E",
+   "equivalence": "1 E = – e ⋅",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 157,
+   "evidence": "λ 21 = ( n2−n2) R ; 1 2 2 1 n = 1, n2n2c 3 2 .",
+   "name": "n",
+   "symbol": "n",
+   "equivalence": "1 n = 1, n2n2c 3 2",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 170,
+   "evidence": "1 Bk = 1 parch./1 s = 1 s–1.",
+   "name": "Bk",
+   "symbol": "Bk",
+   "equivalence": "1 Bk = 1 parch",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 170,
+   "evidence": "Hozirgacha yadro fizikasida sistemaga kirmaydigan nuklid aktivligining birligi – kyuri (Cu) qo‘llaniladi: 1 Cu = 3,7 · 1010 Bk.",
+   "name": "Cu",
+   "symbol": "Cu",
+   "equivalence": "1 Cu = 3,7 · 1010 Bk",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 172,
+   "evidence": "Masalan, 7Li + 1H = 4He + 4He.",
+   "name": "H",
+   "symbol": "H",
+   "equivalence": "1 H = 4He + 4He",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 178,
+   "evidence": "e 264,3⋅0,511⋅106eV 264,3⋅0,511 v= = ⋅1021HHz= 2⋅4,136⋅10−15eV⋅s 8,272 = 16,33 · 1021 Hz.",
+   "name": "v",
+   "symbol": "v",
+   "equivalence": "1 v = = ⋅1021HHz= 2⋅4,136⋅10−15eV⋅s",
+   "book": "11-sinf_Fizika"
+  }
+ ]
+}

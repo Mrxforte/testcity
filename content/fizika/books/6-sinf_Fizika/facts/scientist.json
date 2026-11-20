@@ -1,0 +1,607 @@
+{
+ "book": "6-sinf_Fizika",
+ "kind": "scientist",
+ "count": 75,
+ "items": [
+  {
+   "kind": "scientist",
+   "page": 7,
+   "evidence": "Fizika haqidagi ma’lu motlarni birinchi bor kitob shaklida qadimgi yunon mutafakkiri Aristotel (Arastu) (mil.",
+   "name": "Aristotel",
+   "statement": "Fizika haqidagi ma’lu motlarni birinchi bor kitob shaklida qadimgi yunon mutafakkiri Aristotel (Arastu) (mil.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 7,
+   "evidence": "ll Arximed (milod.",
+   "name": "Arximed",
+   "statement": "ll Arximed (milod.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 7,
+   "evidence": "pp Fizika qonunlarini harbiy texnikada keng ko‘lamda qo‘llagan uu olimlardan biri Arximed edi.",
+   "name": "Arximed",
+   "statement": "pp Fizika qonunlarini harbiy texnikada keng ko‘lamda qo‘llagan uu olimlardan biri Arximed edi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 7,
+   "evidence": "Arximed miloddan avvalgi 287-yilda Sit siliya orolidagi Sirakuza shahrida tug‘iladi.",
+   "name": "Arximed",
+   "statement": "Arximed miloddan avvalgi 287-yilda Sit siliya orolidagi Sirakuza shahrida tug‘iladi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 7,
+   "evidence": "Arximed o‘z mashinalarini ishga ttsoldi.",
+   "name": "Arximed",
+   "statement": "Arximed o‘z mashinalarini ishga ttsoldi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 7,
+   "evidence": "Bu jangda Arximed ham halok bo‘ladi.",
+   "name": "Arximed",
+   "statement": "Bu jangda Arximed ham halok bo‘ladi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 8,
+   "evidence": "Arximed urush uchun xizmat qilgan hamda shu urush qurboni bo‘lgan birinchi olim sifatida tarixga kirdi.",
+   "name": "Arximed",
+   "statement": "Arximed urush uchun xizmat qilgan hamda shu urush qurboni bo‘lgan birinchi olim sifatida tarixga kirdi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 8,
+   "evidence": "Kopernik birinchi bo‘lib Quyosh sistemasining hh tuzilishini to‘g‘ri talqin qilib berdi.",
+   "name": "Kopernik",
+   "statement": "Kopernik birinchi bo‘lib Quyosh sistemasining hh tuzilishini to‘g‘ri talqin qilib berdi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 8,
+   "evidence": "Galiley va nemis olimi I.",
+   "name": "Galiley",
+   "statement": "Galiley va nemis olimi I.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 8,
+   "evidence": "Kepler o‘z tajribalariga hamda hisoblashlariga asoslanib ta’limotni tasdiqlaydilar.",
+   "name": "Kepler",
+   "statement": "Kepler o‘z tajribalariga hamda hisoblashlariga asoslanib ta’limotni tasdiqlaydilar.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 8,
+   "evidence": "Birinchi bo‘lib osmon jismlarini teles kopda kuzatgan olim ham Galiley edi.",
+   "name": "Galiley",
+   "statement": "Birinchi bo‘lib osmon jismlarini teles kopda kuzatgan olim ham Galiley edi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 9,
+   "evidence": "Nyuton fizikaning rivoj lanishiga beqiyos hissa qo‘shgan.",
+   "name": "Nyuton",
+   "statement": "Nyuton fizikaning rivoj lanishiga beqiyos hissa qo‘shgan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 11,
+   "evidence": "Bu savolga qadimgi grek olimi Aristotel javob hh topishga harakat qilgan.",
+   "name": "Aristotel",
+   "statement": "Bu savolga qadimgi grek olimi Aristotel javob hh topishga harakat qilgan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 11,
+   "evidence": "Aristotel, jismlar qancha og‘ir bo‘lsa, shunchalik tez tushadi, degan g‘oyani bergan.",
+   "name": "Aristotel",
+   "statement": "Aristotel, jismlar qancha og‘ir bo‘lsa, shunchalik tez tushadi, degan g‘oyani bergan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 11,
+   "evidence": "Italyan fizigi Galileo Galiley o‘z zamonasida mazkur g‘oyani tekshirish uchun tajriba o‘tkazadi.",
+   "name": "Galiley",
+   "statement": "Italyan fizigi Galileo Galiley o‘z zamonasida mazkur g‘oyani tekshirish uchun tajriba o‘tkazadi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 12,
+   "evidence": "Shunday qilib, Galiley tajriba vositasida Aristotel g‘oyasining noto‘g‘ri ekanligini isbotlagan.",
+   "name": "Aristotel",
+   "statement": "Shunday qilib, Galiley tajriba vositasida Aristotel g‘oyasining noto‘g‘ri ekanligini isbotlagan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 12,
+   "evidence": "rr Galileo Galiley (15.02.1564 – 8.01.1642) – buyuk italoo yan fizigi.",
+   "name": "Galiley",
+   "statement": "rr Galileo Galiley (15.02.1564 – 8.01.1642) – buyuk italoo yan fizigi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 44,
+   "evidence": "Unda asosiy 7 birlik qabul hh lar sistemasi qilingan: uzunlik (metr), massa (kilogramm), vaqt (XBS) (sekund), tok kuchi (Amper), temperatura (Kelvin), yorug‘lik kuchi (kandela), modda miqdori (mol).",
+   "name": "Amper",
+   "statement": "Unda asosiy 7 birlik qabul hh lar sistemasi qilingan: uzunlik (metr), massa (kilogramm), vaqt (XBS) (sekund), tok kuchi (Amper), temperatura (Kelvin), yorug‘lik kuchi (kandela), modda miqdori (mol).",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 45,
+   "evidence": "Nyuton (1687) kiritgan.",
+   "name": "Nyuton",
+   "statement": "Nyuton (1687) kiritgan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 46,
+   "evidence": "MEXANIK HODISALAR HAQIDA DASTLABKI MA’LUMOTLAR Bu bo‘limda Siz: zz – jismlarning mexanik harakati; – tekis va notekis harakat haqida tushuncha; – yo‘l, vaqt va tezlik kattalik lari hamda ularni amalda aniqlash; uu – suyuqlik va gazlarda bosim; – Paskal va Arximed qonunlari; ..",
+   "name": "Arximed",
+   "statement": "MEXANIK HODISALAR HAQIDA DASTLABKI MA’LUMOTLAR Bu bo‘limda Siz: zz – jismlarning mexanik harakati; – tekis va notekis harakat haqida tushuncha; – yo‘l, vaqt va tezlik kattalik lari hamda ularni amalda aniqlash; uu – suyuqlik va gazlarda bosim; – Paskal va Arximed qonunlari; ..",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 57,
+   "evidence": "Kuch birligi sifatida 1 Nyuton (N) qabul qilingan.",
+   "name": "Nyuton",
+   "statement": "Kuch birligi sifatida 1 Nyuton (N) qabul qilingan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 57,
+   "evidence": "Bu birlik pp mash hur ingliz olimi Isaak Nyuton sharafiga qo‘yilgan.",
+   "name": "Nyuton",
+   "statement": "Bu birlik pp mash hur ingliz olimi Isaak Nyuton sharafiga qo‘yilgan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 62,
+   "evidence": "1N Bosim [p]= =1 Paskal bilan o‘lchanadi.",
+   "name": "Paskal",
+   "statement": "1N Bosim [p]= =1 Paskal bilan o‘lchanadi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 62,
+   "evidence": "Paskal (1623–1662) sharafiga qo‘yilgan.",
+   "name": "Paskal",
+   "statement": "Paskal (1623–1662) sharafiga qo‘yilgan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 71,
+   "evidence": "Bu qonuniyatni 1653- yilda fransuz olimi Blez Paskal o‘rgangan.",
+   "name": "Paskal",
+   "statement": "Bu qonuniyatni 1653- yilda fransuz olimi Blez Paskal o‘rgangan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 71,
+   "evidence": "Paskal qonuni quyidagicha ta’riflanadi.",
+   "name": "Paskal",
+   "statement": "Paskal qonuni quyidagicha ta’riflanadi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 71,
+   "evidence": "Paskal qonunidan texnikada keng foydalaniladi.",
+   "name": "Paskal",
+   "statement": "Paskal qonunidan texnikada keng foydalaniladi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 71,
+   "evidence": "Paskal qonuniga ko‘ra bu bosim o‘zgarishsiz holda har tomonga uzatiladi.",
+   "name": "Paskal",
+   "statement": "Paskal qonuniga ko‘ra bu bosim o‘zgarishsiz holda har tomonga uzatiladi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 72,
+   "evidence": "Paskal qonunini sellofan xaltaga suv solib, tajribada tekshirib ll ko‘ring.",
+   "name": "Paskal",
+   "statement": "Paskal qonunini sellofan xaltaga suv solib, tajribada tekshirib ll ko‘ring.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 72,
+   "evidence": "Paskal qonuni qo‘llaniladigan yana qanday qurilmalarni bilasiz?",
+   "name": "Paskal",
+   "statement": "Paskal qonuni qo‘llaniladigan yana qanday qurilmalarni bilasiz?",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 73,
+   "evidence": "Bu Paskal qonuniga zid emasmi?",
+   "name": "Paskal",
+   "statement": "Bu Paskal qonuniga zid emasmi?",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 78,
+   "evidence": "Torrichelli (1608–1647-y.) o‘lchagan.",
+   "name": "Torrichelli",
+   "statement": "Torrichelli (1608–1647-y.) o‘lchagan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 80,
+   "evidence": "Bu qonuniyatni birinchi bo‘lib tajriba asosida qadimgi grek olimi, fizik va matematik Arximed (mil.",
+   "name": "Arximed",
+   "statement": "Bu qonuniyatni birinchi bo‘lib tajriba asosida qadimgi grek olimi, fizik va matematik Arximed (mil.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 80,
+   "evidence": "Shuning uchun yuqoriga itaruvchi kuchga Arximed kuchi deyiladi.",
+   "name": "Arximed",
+   "statement": "Shuning uchun yuqoriga itaruvchi kuchga Arximed kuchi deyiladi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 81,
+   "evidence": "Bunga ko‘ra Arximed kuchi quyidagiga teng bo‘ladi: zz F = ρ · V · g A s jism uu N ρ – suyuqlik yoki gaz zichligi, V – jism hajmi, g = 9,81 .",
+   "name": "Arximed",
+   "statement": "Bunga ko‘ra Arximed kuchi quyidagiga teng bo‘ladi: zz F = ρ · V · g A s jism uu N ρ – suyuqlik yoki gaz zichligi, V – jism hajmi, g = 9,81 .",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 81,
+   "evidence": "s jism ..kg Arximed kuchining paydo bo‘lish sababini gidrostatik bosim orqali ll tushun tirish mumkin.",
+   "name": "Arximed",
+   "statement": "s jism ..kg Arximed kuchining paydo bo‘lish sababini gidrostatik bosim orqali ll tushun tirish mumkin.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 81,
+   "evidence": "Agar Arximed kuchi jism og‘irligidan katta bo‘lsa, jism uu suyuqlikda qisman botgan holda suzib yuradi.",
+   "name": "Arximed",
+   "statement": "Agar Arximed kuchi jism og‘irligidan katta bo‘lsa, jism uu suyuqlikda qisman botgan holda suzib yuradi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 81,
+   "evidence": "Agar Arximed kuchi jism og‘irligiga teng bo‘lsa, jism suyuqlik dd ichidagi istalgan joyda muallaq holda qo ladi.",
+   "name": "Arximed",
+   "statement": "Agar Arximed kuchi jism og‘irligiga teng bo‘lsa, jism suyuqlik dd ichidagi istalgan joyda muallaq holda qo ladi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 81,
+   "evidence": "Agar Arximed kuchi jism og‘irligidan kichik bo‘lsa, jism ee suyuqlikda cho‘kadi.",
+   "name": "Arximed",
+   "statement": "Agar Arximed kuchi jism og‘irligidan kichik bo‘lsa, jism ee suyuqlikda cho‘kadi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 81,
+   "evidence": "Arximed kuchi gazlarda, ya’ni havoda ham namoyon bo‘ladi.",
+   "name": "Arximed",
+   "statement": "Arximed kuchi gazlarda, ya’ni havoda ham namoyon bo‘ladi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 81,
+   "evidence": "Bunda Arximed kuchi formulasidagi  o‘rniga  qo‘yiladi.",
+   "name": "Arximed",
+   "statement": "Bunda Arximed kuchi formulasidagi  o‘rniga  qo‘yiladi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 81,
+   "evidence": "Havo s havo sharlari, aerostat, diri jabl deb ataluvchi uchuvchi jismlar Arximed kuchi tufayli havoga ko‘tariladi (52-rasm).",
+   "name": "Arximed",
+   "statement": "Havo s havo sharlari, aerostat, diri jabl deb ataluvchi uchuvchi jismlar Arximed kuchi tufayli havoga ko‘tariladi (52-rasm).",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 82,
+   "evidence": "Dengiz va okeanlardagi ulkan kemuualar ham Arximed kuchi tufayli suzadi.",
+   "name": "Arximed",
+   "statement": "Dengiz va okeanlardagi ulkan kemuualar ham Arximed kuchi tufayli suzadi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 82,
+   "evidence": "O‘ylay-o‘ylay charchagan Arximed hammomga boradi va suvli hovuzchaga tushib, suv toshib ketganini ko‘radi va «Evrika!», ya’ni «Topdim!» deb xitob qilib, shu holatda laboratoriyasiga yugurib ketadi.",
+   "name": "Arximed",
+   "statement": "O‘ylay-o‘ylay charchagan Arximed hammomga boradi va suvli hovuzchaga tushib, suv toshib ketganini ko‘radi va «Evrika!», ya’ni «Topdim!» deb xitob qilib, shu holatda laboratoriyasiga yugurib ketadi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 83,
+   "evidence": "Ish birligi [A ] = 1N · 1 mpp = 1 Joul.",
+   "name": "Joul",
+   "statement": "Ish birligi [A ] = 1N · 1 mpp = 1 Joul.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 83,
+   "evidence": "Joul (1818–1889-y.) sharafiga qo‘yilgan.",
+   "name": "Joul",
+   "statement": "Joul (1818–1889-y.) sharafiga qo‘yilgan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 91,
+   "evidence": "tt A) Paskal qonuni.",
+   "name": "Paskal",
+   "statement": "tt A) Paskal qonuni.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 91,
+   "evidence": "B) Nyuton qonuni.",
+   "name": "Nyuton",
+   "statement": "B) Nyuton qonuni.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 91,
+   "evidence": "tt C) Arximed qonuni.",
+   "name": "Arximed",
+   "statement": "tt C) Arximed qonuni.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 91,
+   "evidence": "Arximed kuchi formulasini ko‘r sating.",
+   "name": "Arximed",
+   "statement": "Arximed kuchi formulasini ko‘r sating.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 94,
+   "evidence": "Paskal qo- Suyuqlik yoki gazga berilgan tashqi bosim har tomonga nuni o‘zgarishsiz uzatiladi.",
+   "name": "Paskal",
+   "statement": "Paskal qo- Suyuqlik yoki gazga berilgan tashqi bosim har tomonga nuni o‘zgarishsiz uzatiladi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 94,
+   "evidence": "Paskal qonuni asosida gidravlik S presslar ishlaydi.",
+   "name": "Paskal",
+   "statement": "Paskal qonuni asosida gidravlik S presslar ishlaydi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 94,
+   "evidence": "uu Arximed Suyuqlik yoki gazga botirilgan jismni suyuqlik yoki kuchi gaz tomonidan yuqoriga itaruvchi kuch.",
+   "name": "Arximed",
+   "statement": "uu Arximed Suyuqlik yoki gazga botirilgan jismni suyuqlik yoki kuchi gaz tomonidan yuqoriga itaruvchi kuch.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 94,
+   "evidence": "F =V g; dd A s j F – Arximed kuchi;  – suyuqlik zichligi; V – jismning A s j N suvgeea botgan qismining hajmi; g = 9,81 .",
+   "name": "Arximed",
+   "statement": "F =V g; dd A s j F – Arximed kuchi;  – suyuqlik zichligi; V – jismning A s j N suvgeea botgan qismining hajmi; g = 9,81 .",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 94,
+   "evidence": "Ish birligi Joul (J).",
+   "name": "Joul",
+   "statement": "Ish birligi Joul (J).",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 94,
+   "evidence": "Energiya birligi tt Joul (J).",
+   "name": "Joul",
+   "statement": "Energiya birligi tt Joul (J).",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 100,
+   "evidence": "rr 2 2 Richagning muvozanatda bo‘lish sharti Arximed tomonidan oo topilgan.",
+   "name": "Arximed",
+   "statement": "rr 2 2 Richagning muvozanatda bo‘lish sharti Arximed tomonidan oo topilgan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 105,
+   "evidence": "Lekin richagning kichik yelkali uchi Yerni 1 cm ga ko‘ targanda, katta yelkali uchi tt kosmosda shunday katta aylana yoyini bosishi kerakki, buning uchun tt Arximed 1 m/s tezlik bilan yursa, million yil kerak bo‘lar edi!",
+   "name": "Arximed",
+   "statement": "Lekin richagning kichik yelkali uchi Yerni 1 cm ga ko‘ targanda, katta yelkali uchi tt kosmosda shunday katta aylana yoyini bosishi kerakki, buning uchun tt Arximed 1 m/s tezlik bilan yursa, million yil kerak bo‘lar edi!",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 118,
+   "evidence": "Arximed kuchi ta’sirida u yuqoriga ko‘tariladi.",
+   "name": "Arximed",
+   "statement": "Arximed kuchi ta’sirida u yuqoriga ko‘tariladi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 124,
+   "evidence": ":: Albatta, hozirgi termometr Galiley ixtiro qilgan termo metr (termoskop) pp dan farq qiladi.",
+   "name": "Galiley",
+   "statement": ":: Albatta, hozirgi termometr Galiley ixtiro qilgan termo metr (termoskop) pp dan farq qiladi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 124,
+   "evidence": "Galiley termometrida havoning kengayishidattn foydalanilgan edi (90-rasm).",
+   "name": "Galiley",
+   "statement": "Galiley termometrida havoning kengayishidattn foydalanilgan edi (90-rasm).",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 134,
+   "evidence": "Volta mis va rux plastinalari orasiga kislota shimdirilgan mato qo‘yilsa, misuu plastina musbat isho rada, rux plastina manfiy ishorada zaryadlanib qolishini aniqlaydi.",
+   "name": "Volta",
+   "statement": "Volta mis va rux plastinalari orasiga kislota shimdirilgan mato qo‘yilsa, misuu plastina musbat isho rada, rux plastina manfiy ishorada zaryadlanib qolishini aniqlaydi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 134,
+   "evidence": "Volta manba tokining kuchini oshirish uchun mis va rux plastinalarini doira shaklida qirqib, orasiga ttkislota shimdirilgan matoni qo‘yadi va ularni ustuncha shaklirrda taxlaydi.",
+   "name": "Volta",
+   "statement": "Volta manba tokining kuchini oshirish uchun mis va rux plastinalarini doira shaklida qirqib, orasiga ttkislota shimdirilgan matoni qo‘yadi va ularni ustuncha shaklirrda taxlaydi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 134,
+   "evidence": "Bu manba «Volta ustuni» deb ataldi hamda elooektr va magnit hodisalarini o‘rganishda katta rol o‘ynadi (100-rasm).",
+   "name": "Volta",
+   "statement": "Bu manba «Volta ustuni» deb ataldi hamda elooektr va magnit hodisalarini o‘rganishda katta rol o‘ynadi (100-rasm).",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 134,
+   "evidence": "Volta ustunida zaryadlarninppg ajralishi kimyoviy reaksiyalar natijasida bo‘ladi (batafsil yuqori sinflarda o‘rganiladi).",
+   "name": "Volta",
+   "statement": "Volta ustunida zaryadlarninppg ajralishi kimyoviy reaksiyalar natijasida bo‘ladi (batafsil yuqori sinflarda o‘rganiladi).",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 135,
+   "evidence": "Volta ustunida zaryadlarning ajralishi qanday hodisa tufayli rr ro‘y beradi?",
+   "name": "Volta",
+   "statement": "Volta ustunida zaryadlarning ajralishi qanday hodisa tufayli rr ro‘y beradi?",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 143,
+   "evidence": "Nyuton pp yorug‘likni juda mayda zarralar oqimi deb qarashni taklif qildi.",
+   "name": "Nyuton",
+   "statement": "Nyuton pp yorug‘likni juda mayda zarralar oqimi deb qarashni taklif qildi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 149,
+   "evidence": "YORUG‘LIKNING QAYTISHI VA SINISHI Aristotel, yorug‘lik nuri bir nuqtadan ikkinchi nuqtaga bir zz zumda boradi, deb hisoblagan edi.",
+   "name": "Aristotel",
+   "statement": "YORUG‘LIKNING QAYTISHI VA SINISHI Aristotel, yorug‘lik nuri bir nuqtadan ikkinchi nuqtaga bir zz zumda boradi, deb hisoblagan edi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 149,
+   "evidence": "Yorug‘lik tezligini tajribada aniqlashga Galiley uringan.",
+   "name": "Galiley",
+   "statement": "Yorug‘lik tezligini tajribada aniqlashga Galiley uringan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 159,
+   "evidence": "Yorug‘likning rangini o‘rganishni birinchi bor ilmiy ravishda 1666-yilda Nyuton boshlab beradi.",
+   "name": "Nyuton",
+   "statement": "Yorug‘likning rangini o‘rganishni birinchi bor ilmiy ravishda 1666-yilda Nyuton boshlab beradi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 159,
+   "evidence": "Bu haqda Nyuton quyidagicha yozadi.",
+   "name": "Nyuton",
+   "statement": "Bu haqda Nyuton quyidagicha yozadi.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 160,
+   "evidence": "rr Aristotel kamalak uchta rangdan ooiborat deb hisoblagan: qizil, yashil, binafsha.",
+   "name": "Aristotel",
+   "statement": "rr Aristotel kamalak uchta rangdan ooiborat deb hisoblagan: qizil, yashil, binafsha.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 160,
+   "evidence": "Nyuton esa dastlab kamalakda beshta rangni ajratgan: qizil, sariq, yashil, kppo‘k, binafsha.",
+   "name": "Nyuton",
+   "statement": "Nyuton esa dastlab kamalakda beshta rangni ajratgan: qizil, sariq, yashil, kppo‘k, binafsha.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 171,
+   "evidence": "tt 62-MAVZU rr TOVUSHNING TURLI MUHITLARDA TARQALISHI oo Tovushning tarqalishini o‘rganish uchun 1660-yilda Robert Boyl shunday tajriba pp o‘tkazgan.",
+   "name": "Boyl",
+   "statement": "tt 62-MAVZU rr TOVUSHNING TURLI MUHITLARDA TARQALISHI oo Tovushning tarqalishini o‘rganish uchun 1660-yilda Robert Boyl shunday tajriba pp o‘tkazgan.",
+   "book": "6-sinf_Fizika"
+  },
+  {
+   "kind": "scientist",
+   "page": 190,
+   "evidence": "Arximed qonuni va uning qo‘llanilishi.",
+   "name": "Arximed",
+   "statement": "Arximed qonuni va uning qo‘llanilishi.",
+   "book": "6-sinf_Fizika"
+  }
+ ]
+}

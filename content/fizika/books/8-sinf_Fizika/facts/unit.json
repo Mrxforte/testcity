@@ -1,0 +1,115 @@
+{
+ "book": "8-sinf_Fizika",
+ "kind": "unit",
+ "count": 12,
+ "items": [
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "Amalda kuchlanishning millivolt (mV) va kilovolt (kV) kabi birliklari ham qo'llaniladi: 1 mV = 0,001 V= 10-3 V; 1 kV = 1000 V = 103 V.",
+   "name": "mV",
+   "symbol": "mV",
+   "equivalence": "1 mV = 0,001 V= 10-3 V",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 43,
+   "evidence": "[el 120C htti Topish kerak: [g]=1 A · 1 s = 1 C.",
+   "name": "s",
+   "symbol": "s",
+   "equivalence": "1 s = 1 C",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 48,
+   "evidence": "Bunda: 1 mQ = 0,001Q = 10 3 2; 1 kΩ = 1000 0 = 103 2; 1 M2 = 1000000 2 = 10 GEORG SIMON OM (1787-1854) Taniqli nemis fizigi.",
+   "name": "mQ",
+   "symbol": "mQ",
+   "equivalence": "1 mQ = 0,001Q = 10 3 2",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 58,
+   "evidence": "(4) R= (5) (5) formuladan elektr qarshilik birligining ta'rifi kelib chiqadi: 1 om (1 ) dcb shunday o'ikazgichning qarshiligi qabul qilinganki, uning uchlaridagi kuchlanish 1 V bo'lganda undan 1 A tok kuchi o'tadi: 1Q=1V 1A 1.",
+   "name": "Q",
+   "symbol": "Q",
+   "equivalence": "1 Q = 1V 1A 1",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 66,
+   "evidence": "Berilgan: Formulasi: Hisoblash: R=12 U=I R; U =1A-1Q=1V; R2=22 U2 = I R2; U2=1A-22=2V; R=32 Us = I R3; U,=1A·3Q=3V; R=R +R2 +R3; R=1Q+2Q+3Q=62; Topish kerak: U=IR.",
+   "name": "Q",
+   "symbol": "Q",
+   "equivalence": "1 Q = 1V",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 69,
+   "evidence": "/=0,5 A+0,4 A+1 A=1,9 A.",
+   "name": "A",
+   "symbol": "A",
+   "equivalence": "1 A = 1,9 A",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 79,
+   "evidence": "Bunda: 1 μF=0,000001 F=10 F; 1nF=0,000000001 F= 10- F; 1 pF-0,000000000001 F-10-12 F.",
+   "name": "μF",
+   "symbol": "μF",
+   "equivalence": "1 μF = 0,000001 F=10 F",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 91,
+   "evidence": "Bunda 1 MW=1 000 000 W=10 W.",
+   "name": "MW",
+   "symbol": "MW",
+   "equivalence": "1 MW = 1 000 000 W=10 W",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 92,
+   "evidence": "Quvvatni vattlarda, vaqtni sekund bilan ifodalasak, ishning birligi joul quyidagicha ifodalanadi: 1 J= 1 W·l s.",
+   "name": "J",
+   "symbol": "J",
+   "equivalence": "1 J = 1 W·l s",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 94,
+   "evidence": "I=+I:R I=0,45 A+0,91 A=1,36 A; Topish kerak.: 220 V 220 V 489 ; Rz =?=?",
+   "name": "A",
+   "symbol": "A",
+   "equivalence": "1 A = 1,36 A",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 151,
+   "evidence": "htt Berilgan: Formulasi: Hisoblash: B=0,5 T F=BI1; 0,03 [=20 cm=0,2 m B1 A=0,3A.",
+   "name": "A",
+   "symbol": "A",
+   "equivalence": "1 A = 0,3A",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "unit",
+   "page": 152,
+   "evidence": "60 C=720C B=25 mT=25·10-3 T Ft 25·10-3 .0,4 F-120 mN-120·10 3 N =b t= 1 minut=60 s.",
+   "name": "minut",
+   "symbol": "minut",
+   "equivalence": "1 minut = 60 s",
+   "book": "8-sinf_Fizika"
+  }
+ ]
+}

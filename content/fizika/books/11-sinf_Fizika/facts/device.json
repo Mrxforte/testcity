@@ -1,0 +1,87 @@
+{
+ "book": "11-sinf_Fizika",
+ "kind": "device",
+ "count": 10,
+ "items": [
+  {
+   "kind": "device",
+   "page": 10,
+   "evidence": "Bu holda asbob ampermetr sifatida ishlatiladi.",
+   "name": "Ampermetr",
+   "usage": "Bu holda asbob ampermetr sifatida ishlatiladi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 43,
+   "evidence": "e 2C So‘ngra uzib-ulagichni o‘ng tomonga ulaymiz, bu holda zaryadlangan kondensator L g‘altak bilan ulanadi.",
+   "name": "Kondensator",
+   "usage": "e 2C So‘ngra uzib-ulagichni o‘ng tomonga ulaymiz, bu holda zaryadlangan kondensator L g‘altak bilan ulanadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 51,
+   "evidence": "ravishda, musbat qutbga ulangan kondensator qoplamasi musbat zaryadlangan vaqtdagina ulanadigan bo‘lsa, kondensator uzluksiz zaryadlanib turadi.",
+   "name": "Kondensator",
+   "usage": "ravishda, musbat qutbga ulangan kondensator qoplamasi musbat zaryadlangan vaqtdagina ulanadigan bo‘lsa, kondensator uzluksiz zaryadlanib turadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 66,
+   "evidence": "Multimetrlarni o‘zgaruvchan kuchlanishni o‘lchaydigan va o‘lchash diapazoni 20 V bo‘lgan holatga o‘tkaziladi va ularni parallel holda kondensatorga va g‘altakka ulanadi.",
+   "name": "Kondensator",
+   "usage": "Multimetrlarni o‘zgaruvchan kuchlanishni o‘lchaydigan va o‘lchash diapazoni 20 V bo‘lgan holatga o‘tkaziladi va ularni parallel holda kondensatorga va g‘altakka ulanadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 70,
+   "evidence": "Uni oshirish uchun korxonalarning tarmoqlariga maxsus kompensatsiya qiluvchi kondensatorlar ulanadi.",
+   "name": "Kondensator",
+   "usage": "Uni oshirish uchun korxonalarning tarmoqlariga maxsus kompensatsiya qiluvchi kondensatorlar ulanadi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 79,
+   "evidence": "Vibratorda hosil bo‘layotgan xususiy elektromagnit tebranishlar chastotasini hisoblab, elektromagnit to‘lqinlarning tarqalish tezligini u = λ·v formula yordamida aniqlaydi.",
+   "name": "Elektromagnit",
+   "usage": "Vibratorda hosil bo‘layotgan xususiy elektromagnit tebranishlar chastotasini hisoblab, elektromagnit to‘lqinlarning tarqalish tezligini u = λ·v formula yordamida aniqlaydi.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 81,
+   "evidence": "Elektromagnit to‘lqinlarning qaytishidan radioaloqa va radiolokatsiyada keng qo‘llaniladi (4.6-rasm).",
+   "name": "Elektromagnit",
+   "usage": "Elektromagnit to‘lqinlarning qaytishidan radioaloqa va radiolokatsiyada keng qo‘llaniladi (4.6-rasm).",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 146,
+   "evidence": "Ichki fotoeffektga asoslangan va eng ko‘p qo‘llaniladigan asboblardan biri yorug‘lik diodlari (yarimo‘tkazgichli lazerlar)dir.",
+   "name": "Diod",
+   "usage": "Ichki fotoeffektga asoslangan va eng ko‘p qo‘llaniladigan asboblardan biri yorug‘lik diodlari (yarimo‘tkazgichli lazerlar)dir.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 160,
+   "evidence": "Lazer juda keng qo‘llaniladigan sohalardan yana biri – materiallarni kesish va payvandlashdir.",
+   "name": "Lazer",
+   "usage": "Lazer juda keng qo‘llaniladigan sohalardan yana biri – materiallarni kesish va payvandlashdir.",
+   "book": "11-sinf_Fizika"
+  },
+  {
+   "kind": "device",
+   "page": 160,
+   "evidence": "Lazer o‘lchov ishlarida ham juda keng qo‘llaniladi.",
+   "name": "Lazer",
+   "usage": "Lazer o‘lchov ishlarida ham juda keng qo‘llaniladi.",
+   "book": "11-sinf_Fizika"
+  }
+ ]
+}

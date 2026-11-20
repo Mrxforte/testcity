@@ -1,0 +1,79 @@
+{
+ "book": "10-sinf_Fizika",
+ "kind": "quantity",
+ "count": 8,
+ "items": [
+  {
+   "kind": "quantity",
+   "page": 11,
+   "evidence": "nuqtaning vaqt birligi ichida yoy bo‘ylab bosib o‘tgan yo‘liga son jihatdan teng bo‘lgan kattalikka chiziqli tezlik deyiladi va quyidagicha ifodalanadi.",
+   "name": "chiziqli tezlik",
+   "description": "nuqtaning vaqt birligi ichida yoy bo‘ylab bosib o‘tgan yo‘liga son jihatdan teng bo‘lgan kattalikka chiziqli tezlik deyiladi va quyidagicha ifodalanadi.",
+   "unit": "",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "quantity",
+   "page": 12,
+   "evidence": "Burchak tezlik o‘zgarishining shu o‘zgarish uchun ketgan vaqtga nisbati bilan o‘lchanadigan kattalikka burchak tezlanish deyiladi.",
+   "name": "burchak tezlanish",
+   "description": "Burchak tezlik o‘zgarishining shu o‘zgarish uchun ketgan vaqtga nisbati bilan o‘lchanadigan kattalikka burchak tezlanish deyiladi.",
+   "unit": "",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "quantity",
+   "page": 31,
+   "evidence": "Jismga tegishli nisbat bilan o‘lchanadigan kattalikka inert massa deyiladi.",
+   "name": "inert massa",
+   "description": "Jismga tegishli nisbat bilan o‘lchanadigan kattalikka inert massa deyiladi.",
+   "unit": "",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "quantity",
+   "page": 48,
+   "evidence": "Kuchning shu kuch ta’siri yo‘nalishida ro‘y bergan ko‘chishga skalyar ko‘paytmasiga teng bo‘lgan kattalik mexanik ish deyiladi, ya’ni → A = (F · s→) = F ·s · cosα.",
+   "name": "kattalik mexanik ish",
+   "description": "Kuchning shu kuch ta’siri yo‘nalishida ro‘y bergan ko‘chishga skalyar ko‘paytmasiga teng bo‘lgan kattalik mexanik ish deyiladi, ya’ni → A = (F · s→) = F ·s · cosα.",
+   "unit": "",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "quantity",
+   "page": 64,
+   "evidence": "Kuchning kuch yelkasiga ko‘paytmasiga kuch momenti deyiladi: M = F · l, Kuch momenti birligi [M] = 1 N · m.",
+   "name": "kuch momenti",
+   "description": "Kuchning kuch yelkasiga ko‘paytmasiga kuch momenti deyiladi: M = F · l, Kuch momenti birligi [M] = 1 N · m.",
+   "unit": "M",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "quantity",
+   "page": 120,
+   "evidence": "maydonning necha marta susayganligini ko‘rsatadigan kattalikka dielektrikning dielektrik singdiruvchanligi deyiladi: (7.7) U holda, dielektrik ichida joylashtirilgan nuqtaviy zaryaddan r masofada turgan nuqtadagi maydon kuchlanganligi ham ε marta kamayadi: .",
+   "name": "dielektrik singdiruvchanligi",
+   "description": "maydonning necha marta susayganligini ko‘rsatadigan kattalikka dielektrikning dielektrik singdiruvchanligi deyiladi: (7.7) U holda, dielektrik ichida joylashtirilgan nuqtaviy zaryaddan r masofada turgan nuqtadagi maydon kuchlanganligi ham ε marta kamayadi: .",
+   "unit": "",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "quantity",
+   "page": 133,
+   "evidence": "Elektr qarshiligiga teskari bo‘lgan kattalikka elektr o‘tkazuvchanlik deyiladi.",
+   "name": "elektr o‘tkazuvchanlik",
+   "description": "Elektr qarshiligiga teskari bo‘lgan kattalikka elektr o‘tkazuvchanlik deyiladi.",
+   "unit": "",
+   "book": "10-sinf_Fizika"
+  },
+  {
+   "kind": "quantity",
+   "page": 137,
+   "evidence": "O‘tkazgichning ko‘ndalang kesim yuzasidan oqib o‘tgan zaryad miqdori (q) ning shu sarfl angan t vaqt oralig‘iga nisbati bilan o‘lchanadigan fi zik kattalikka tok kuchi deyiladi: I = .",
+   "name": "tok kuchi",
+   "description": "O‘tkazgichning ko‘ndalang kesim yuzasidan oqib o‘tgan zaryad miqdori (q) ning shu sarfl angan t vaqt oralig‘iga nisbati bilan o‘lchanadigan fi zik kattalikka tok kuchi deyiladi: I = .",
+   "unit": "",
+   "book": "10-sinf_Fizika"
+  }
+ ]
+}

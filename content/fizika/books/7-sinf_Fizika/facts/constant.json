@@ -1,0 +1,196 @@
+{
+ "book": "7-sinf_Fizika",
+ "kind": "constant",
+ "count": 21,
+ "items": [
+  {
+   "kind": "constant",
+   "page": 42,
+   "evidence": "Bunda: g = 9,81 m/s2.",
+   "symbol": "g",
+   "value": "9,81",
+   "unit": "m/s2",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 42,
+   "evidence": "Masalan, bu tezlanish qu tb d a g = 9,83 1 υ = 9,81 m/s2 bo‘lsa, ekvatorda g = 9,78 m/s2 ga teng.",
+   "symbol": "g",
+   "value": "9,83",
+   "unit": "",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 42,
+   "evidence": "Masalan, bu tezlanish qu tb d a g = 9,83 1 υ = 9,81 m/s2 bo‘lsa, ekvatorda g = 9,78 m/s2 ga teng.",
+   "symbol": "g",
+   "value": "9,78",
+   "unit": "m/s2",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 51,
+   "evidence": "Berilgan: Formulasi: Yechilishi: R = 1,5 m; Δφ = 2π; Δφ = 2 · 3,14 rad = 6,28 rad ; Δﬞs Δt = 24 s.",
+   "symbol": "R",
+   "value": "1,5",
+   "unit": "m",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 72,
+   "evidence": "Pallachaga shunday yuk qo‘yaylikki, aravacha ushlab turilganda dinamometrning ko‘rsatishi, deylik, F = 0,1 N bo‘lsin.",
+   "symbol": "F",
+   "value": "0,1",
+   "unit": "N",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 72,
+   "evidence": "Pallachadagi yuk massasini oshirib, aravachaga ta’sir etayotgan kuchni F = 0,2 N qilib → 2 F olaylik.",
+   "symbol": "F",
+   "value": "0,2",
+   "unit": "N",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 72,
+   "evidence": "Kuch F = 0,3 N deb olinganda, aravacha → F 1 m yo‘lni t = 2,5 s da bosib o‘tadi.",
+   "symbol": "F",
+   "value": "0,3",
+   "unit": "N",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 85,
+   "evidence": "Berilgan: Formulasi: Yechilishi: F = 300 N; F = k · ∆l; 300 N N t t k = 0,0005 m = 600 000 m = Δl = 0,5 mm = 0,0005 m.",
+   "symbol": "k",
+   "value": "0,0005",
+   "unit": "m",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 91,
+   "evidence": "1798-yilda ingliz olimi Genri Kavendish uning son qiymati quyidagiga tengligini aniqladi: N.m2 G = 6,67 · 10–11 .",
+   "symbol": "G",
+   "value": "6,67 · 10",
+   "unit": "",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 92,
+   "evidence": "1 6·1024·2·1030 m = 2 · 1030 kg; F = 1 ,5·1010 (1,5·1011)2 N ≈ R = 1,5 · 1011 m; ≈ 3,6 · 1022 N.",
+   "symbol": "R",
+   "value": "1,5 · 1011",
+   "unit": "m",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 95,
+   "evidence": "F = 10 000 kg ∙ 9,8 = og‘ og‘ kg g = 9,8 m/s2.",
+   "symbol": "g",
+   "value": "9,8",
+   "unit": "m/s2",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 104,
+   "evidence": "Quyidagilar uchun erkin tushish tezlanishini hisoblang: Yer (R = 6400 km, g = 9,8 m/s2), Mars (R = 3400 km, g = 3,6 m/s2), Venera (R = 6000 km, 0 0 g = 8,4 m/s2), Oy (R = 1760 km, g = 1,7 m/s2).",
+   "symbol": "g",
+   "value": "3,6",
+   "unit": "m/s2",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 104,
+   "evidence": "Quyidagilar uchun erkin tushish tezlanishini hisoblang: Yer (R = 6400 km, g = 9,8 m/s2), Mars (R = 3400 km, g = 3,6 m/s2), Venera (R = 6000 km, 0 0 g = 8,4 m/s2), Oy (R = 1760 km, g = 1,7 m/s2).",
+   "symbol": "g",
+   "value": "8,4",
+   "unit": "m/s2",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 104,
+   "evidence": "Quyidagilar uchun erkin tushish tezlanishini hisoblang: Yer (R = 6400 km, g = 9,8 m/s2), Mars (R = 3400 km, g = 3,6 m/s2), Venera (R = 6000 km, 0 0 g = 8,4 m/s2), Oy (R = 1760 km, g = 1,7 m/s2).",
+   "symbol": "g",
+   "value": "1,7",
+   "unit": "m/s2",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 105,
+   "evidence": "Yer sirtidan 300 km balandlikda erkin tushish tezlanishi g = 9,0 m/s2 bo‘ladi.",
+   "symbol": "g",
+   "value": "9,0",
+   "unit": "m/s2",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 114,
+   "evidence": "F = 0,002 m· = 80 N.",
+   "symbol": "F",
+   "value": "0,002",
+   "unit": "m",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 120,
+   "evidence": "Yerning Quyosh atrofida aylanish tezligini υ = 30 km/s, Yer orbitasining radiusini R = 1,5·1011 m deb olib, Quyoshning massasini hisoblab toping.",
+   "symbol": "R",
+   "value": "1,5·1011",
+   "unit": "m",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 164,
+   "evidence": "F = 8,17 · 10–8 N.",
+   "symbol": "F",
+   "value": "8,17 · 10",
+   "unit": "",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 164,
+   "evidence": "F = 3,84 ·10-6 N.",
+   "symbol": "F",
+   "value": "3,84 ·10-6",
+   "unit": "N",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 164,
+   "evidence": "E = p1 p2 k = 12,5 J; 2.",
+   "symbol": "k",
+   "value": "12,5",
+   "unit": "J",
+   "book": "7-sinf_Fizika"
+  },
+  {
+   "kind": "constant",
+   "page": 165,
+   "evidence": "F = 6,67·10-3 N.",
+   "symbol": "F",
+   "value": "6,67·10-3",
+   "unit": "N",
+   "book": "7-sinf_Fizika"
+  }
+ ]
+}

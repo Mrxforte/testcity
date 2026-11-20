@@ -1,8 +1,8 @@
 """Rebuild the question database and textbook PDFs from the tracked archives.
 
 The 1.1 million questions are stored in git as compressed per-book banks
-(testcity/content/banks/*.ndjson.xz + manifest.json) and the PDFs as optimized
-files (testcity/content/pdfs/). This command turns them back into a working
+(testcity/content/tarix/banks/*.ndjson.xz + manifest.json) and the PDFs as optimized
+files (testcity/content/tarix/pdfs/). This command turns them back into a working
 database, one book at a time (idempotent: up-to-date books are skipped).
 
 Usage (after `python manage.py migrate`):
@@ -24,7 +24,7 @@ from django.db import transaction
 
 from api.models import PdfBook, Question
 
-CONTENT = Path(__file__).resolve().parents[3] / "content"
+CONTENT = Path(__file__).resolve().parents[3] / "content" / "tarix"
 
 
 class Command(BaseCommand):
@@ -84,7 +84,7 @@ class Command(BaseCommand):
     def _restore_pdf(self, entry: dict) -> None:
         src = CONTENT / "pdfs" / f"{entry['folder']}.pdf"
         if not src.exists():
-            self.stdout.write(self.style.WARNING(f"{entry['folder']}: no PDF in content/pdfs"))
+            self.stdout.write(self.style.WARNING(f"{entry['folder']}: no PDF in content/tarix/pdfs"))
             return
         dest_dir = Path(settings.MEDIA_ROOT) / "pdfs"
         dest_dir.mkdir(parents=True, exist_ok=True)

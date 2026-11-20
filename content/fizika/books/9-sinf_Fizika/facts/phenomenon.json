@@ -1,0 +1,119 @@
+{
+ "book": "9-sinf_Fizika",
+ "kind": "phenomenon",
+ "count": 14,
+ "items": [
+  {
+   "kind": "phenomenon",
+   "page": 21,
+   "evidence": "Ikki jismning temperaturasi bir xil bo'lganda ular orasida issiqlik almashinuv jarayoni bo'lmaydi.",
+   "name": "issiqlik almashinuv",
+   "description": "Ikki jismning temperaturasi bir xil bo'lganda ular orasida issiqlik almashinuv jarayoni bo'lmaydi.",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 57,
+   "evidence": "Issiqlik almashinish jarayoni hech qanday ish bajarilmasdan sodir bo'lganda ichki energiyaning o'zgarishi ayrim jismlarning isishi, boshqa jismlarning sovishi hisobiga amalga oshadi.",
+   "name": "Issiqlik almashinish",
+   "description": "Issiqlik almashinish jarayoni hech qanday ish bajarilmasdan sodir bo'lganda ichki energiyaning o'zgarishi ayrim jismlarning isishi, boshqa jismlarning sovishi hisobiga amalga oshadi.",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 72,
+   "evidence": "Lekin bunga teskari jarayon, ya'ni sovuq jismdan issiq jismga issiqlik uzatish jarayoni hech qachon yuz bermaydi.",
+   "name": "issiqlik uzatish",
+   "description": "Lekin bunga teskari jarayon, ya'ni sovuq jismdan issiq jismga issiqlik uzatish jarayoni hech qachon yuz bermaydi.",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 94,
+   "evidence": "Sirt taranglik hodisasi Biror idishga suyuqlik solaylik, masalan, piyolaga suv.",
+   "name": "Sirt taranglik",
+   "description": "Sirt taranglik hodisasi Biror idishga suyuqlik solaylik, masalan, piyolaga suv.",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 98,
+   "evidence": "Ho'llash hodisasi amaliy ahamiyatga ega.",
+   "name": "Ho'llash",
+   "description": "Ho'llash hodisasi amaliy ahamiyatga ega.",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 111,
+   "evidence": "Moddaning qattiq holatdan suyuq holatga o'tish jarayoni erish deb ataladi.",
+   "name": "suyuq holatga o'tish",
+   "description": "Moddaning qattiq holatdan suyuq holatga o'tish jarayoni erish deb ataladi.",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 116,
+   "evidence": "Kuzatilgan bu fizik hodisaga bug'lanish hodisasi sababdir.",
+   "name": "fizik hodisaga bug'lanish",
+   "description": "Kuzatilgan bu fizik hodisaga bug'lanish hodisasi sababdir.",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 116,
+   "evidence": "Moddaning suyuq yoki qattiq agregat holatidan gaz holatga o'tish jarayoni bug'lanish deyiladi.",
+   "name": "gaz holatga o'tish",
+   "description": "Moddaning suyuq yoki qattiq agregat holatidan gaz holatga o'tish jarayoni bug'lanish deyiladi.",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 117,
+   "evidence": "Bug'ning suyuqlik holatiga o'tish jarayoni kondensatsiya deb ataladi.",
+   "name": "suyuqlik holatiga o'tish",
+   "description": "Bug'ning suyuqlik holatiga o'tish jarayoni kondensatsiya deb ataladi.",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 117,
+   "evidence": "Bug'lanish jarayoni ustunroq bo'lsa, suyuqlik bug'lanadi deyiladi (55-a, rasm).",
+   "name": "Bug'lanish",
+   "description": "Bug'lanish jarayoni ustunroq bo'lsa, suyuqlik bug'lanadi deyiladi (55-a, rasm).",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 117,
+   "evidence": "Kondensatsiya jarayoni ustunroq bo'lganda esa, kondensatsiyalanadi deyiladi (55-b, rasm).",
+   "name": "Kondensatsiya",
+   "description": "Kondensatsiya jarayoni ustunroq bo'lganda esa, kondensatsiyalanadi deyiladi (55-b, rasm).",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 129,
+   "evidence": "Kondensatsiya Bug'ning suyuqlikka yoki qattiq holatga aylanish jarayoni kondensatsiya deb ataladi.",
+   "name": "qattiq holatga aylanish",
+   "description": "Kondensatsiya Bug'ning suyuqlikka yoki qattiq holatga aylanish jarayoni kondensatsiya deb ataladi.",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 129,
+   "evidence": "Qaynash Suyuqlikning butun hajmi bo'ylab bug' hosil bo'lish jarayoni qaynash deb ataladi.",
+   "name": "bug' hosil bo'lish",
+   "description": "Qaynash Suyuqlikning butun hajmi bo'ylab bug' hosil bo'lish jarayoni qaynash deb ataladi.",
+   "book": "9-sinf_Fizika"
+  },
+  {
+   "kind": "phenomenon",
+   "page": 140,
+   "evidence": "1.5 Tushish burchagi ao dan har qanday katta qiymatlarga teng bo'lgan hollarda singan nur ikki muhit chegarasidan shu muhit ichiga to'la qaytadi, ya'ni to'la ichki qaytish hodisasi yuz beradi.",
+   "name": "to'la ichki qaytish",
+   "description": "1.5 Tushish burchagi ao dan har qanday katta qiymatlarga teng bo'lgan hollarda singan nur ikki muhit chegarasidan shu muhit ichiga to'la qaytadi, ya'ni to'la ichki qaytish hodisasi yuz beradi.",
+   "book": "9-sinf_Fizika"
+  }
+ ]
+}

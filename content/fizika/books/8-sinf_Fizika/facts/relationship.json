@@ -1,0 +1,31 @@
+{
+ "book": "8-sinf_Fizika",
+ "kind": "relationship",
+ "count": 3,
+ "items": [
+  {
+   "kind": "relationship",
+   "page": 58,
+   "evidence": "Om qonuni formulasidan kuchlanish va qarshilik quyidagicha ifodalanadi: U=I R.",
+   "law": "Om qonuni",
+   "formula": "U = I R",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "relationship",
+   "page": 93,
+   "evidence": "Om qonuni formulasi va (2) formuladan foydalanib, tok quvvatining kuchlanish va qarshilik orqali ifodasini hamda tok quvvatining tok kuchi va qarshilik orqali ifodasini keltirib chiqaring.",
+   "law": "Om qonuni",
+   "formula": "A = P1",
+   "book": "8-sinf_Fizika"
+  },
+  {
+   "kind": "relationship",
+   "page": 99,
+   "evidence": "Joul-Lens qonuni formulasi qanday ifodalanadi?",
+   "law": "Joul-Lens qonuni",
+   "formula": "Q = [2 R t",
+   "book": "8-sinf_Fizika"
+  }
+ ]
+}
