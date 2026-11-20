@@ -257,6 +257,10 @@ python manage.py test
 # Run specific app tests
 python manage.py test api
 
+# Content contract (content/RULES.md): 0 xato bo'lishi shart
+python content/tools/validate_structure.py
+python content/tools/validate_structure.py --strict   # faqat status: active uchun
+
 # With coverage
 pip install coverage
 coverage run --source='.' manage.py test

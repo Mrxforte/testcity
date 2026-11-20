@@ -1,0 +1,20 @@
+{
+ "source": "Umumiy o'rta ta'lim adabiyot darsliklari (she'r va nazm bo'limi)",
+ "note": "Ma'lumotnoma. content/RULES.md R1 qoidasi bo'yicha faqat darsliklarda uchragan atamalar bo'yicha savol beriladi.",
+ "items": [
+  {"name": "vazn", "group": "nazm", "definition": "She'rdagi bo'g'inlar va urg'ularning ma'lum tartibga solingan o'lchovi."},
+  {"name": "aruz", "group": "nazm", "definition": "Mumtoz she'riyatdagi bo'g'inlar soni va cho'ziq-qiyshiq bo'g'inlar almashinuviga asoslangan vazn tizimi."},
+  {"name": "barmoq", "group": "nazm", "definition": "Xalq she'riyatiga xos, misradagi bo'g'inlar soni tengligiga asoslangan vazn tizimi."},
+  {"name": "bahr", "group": "nazm", "definition": "Aruz vaznining tarkibiy bo'lagi, turoqlar yig'indisidan tashkil topgan o'lchov birligi."},
+  {"name": "turoq", "group": "nazm", "definition": "Aruz vaznida misrani tashkil etuvchi bo'g'in guruhlari."},
+  {"name": "qofiya", "group": "nazm", "definition": "She'r misralari oxiridagi tovushlar mosligi, ohangdosh so'zlarning takrorlanishi."},
+  {"name": "radif", "group": "nazm", "definition": "Qofiyadan keyin takrorlanib keladigan so'z yoki so'z birikmasi."},
+  {"name": "bayt", "group": "nazm", "definition": "Ikki misradan tashkil topgan she'riy band."},
+  {"name": "misra", "group": "nazm", "definition": "She'rning bir satri, bir qator she'riy matn."},
+  {"name": "band", "group": "nazm", "definition": "She'rning bir necha misradan tuzilgan, mazmunan tugal qismi."},
+  {"name": "ritm", "group": "nazm", "definition": "She'rdagi tovush va bo'g'inlarning muntazam takrorlanib borishi."},
+  {"name": "ohang", "group": "nazm", "definition": "She'r o'qilganda hosil bo'ladigan musiqiy-tovushiy uyg'unlik."},
+  {"name": "tajnis", "group": "nazm", "definition": "Shakli va talaffuzi o'xshash, ammo ma'nosi boshqa so'zlarni bir she'rda qo'llash san'ati."},
+  {"name": "tavye", "group": "nazm", "definition": "She'rda bir misra yoki baytni boshqa misra mazmuniga bog'lab, ma'no ko'chirish usuli."}
+ ]
+}

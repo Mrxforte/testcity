@@ -1,0 +1,359 @@
+{
+  "code": "kimyo",
+  "name": "Kimyo",
+  "version": "1.1.0",
+  "updated": "2026-11-21",
+  "status": "questions",
+  "category": "natural",
+  "catalog_subject": "kimyo",
+  "archetype": "fact_extraction",
+  "evidence_policy": "textbook",
+  "grades": [
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "facts_layout": "kind_files",
+  "books": [
+    "10-sinf_Kimyo",
+    "11-sinf_Kimyo",
+    "7-sinf_Kimyo",
+    "8-sinf_Kimyo",
+    "9-sinf_Kimyo"
+  ],
+  "source_requirements": {
+    "text": true,
+    "topics": true,
+    "note": ""
+  },
+  "record_contract": {
+    "required": [
+      "kind",
+      "page",
+      "evidence",
+      "book"
+    ],
+    "evidence_min_chars": 12,
+    "blocked_quality": [
+      "ocr"
+    ]
+  },
+  "fact_kinds": {
+    "apparatus": {
+      "required": [
+        "name",
+        "usage"
+      ],
+      "questionable": true
+    },
+    "application": {
+      "required": [
+        "statement"
+      ],
+      "questionable": true
+    },
+    "compound_class": {
+      "required": [
+        "concept",
+        "items"
+      ],
+      "questionable": true
+    },
+    "constant": {
+      "required": [
+        "symbol",
+        "value",
+        "unit"
+      ],
+      "questionable": true
+    },
+    "definition": {
+      "required": [
+        "term",
+        "definition"
+      ],
+      "questionable": true
+    },
+    "element_mention": {
+      "required": [
+        "symbol",
+        "name",
+        "z",
+        "count"
+      ],
+      "questionable": false
+    },
+    "equation": {
+      "required": [
+        "equation",
+        "reactants",
+        "products",
+        "partial"
+      ],
+      "questionable": true
+    },
+    "experiment": {
+      "required": [
+        "description"
+      ],
+      "questionable": true
+    },
+    "history": {
+      "required": [
+        "year",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "ion": {
+      "required": [
+        "formula",
+        "charge",
+        "name"
+      ],
+      "questionable": true
+    },
+    "lab_work": {
+      "required": [
+        "title"
+      ],
+      "questionable": true
+    },
+    "law": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "property": {
+      "required": [
+        "substance",
+        "property"
+      ],
+      "questionable": true
+    },
+    "scientist": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "substance": {
+      "required": [
+        "name",
+        "formula"
+      ],
+      "questionable": true
+    },
+    "mcq": {
+      "required": [
+        "number",
+        "question",
+        "options"
+      ],
+      "questionable": true
+    },
+    "problem": {
+      "required": [
+        "number",
+        "statement",
+        "answer"
+      ],
+      "questionable": true
+    },
+    "task": {
+      "required": [
+        "task"
+      ],
+      "questionable": true
+    },
+    "unit": {
+      "required": [
+        "name",
+        "symbol",
+        "equivalence"
+      ],
+      "questionable": true
+    },
+    "element": {
+      "required": [
+        "symbol",
+        "name",
+        "z"
+      ],
+      "questionable": true
+    },
+    "figure": {
+      "required": [
+        "number",
+        "caption"
+      ],
+      "questionable": true
+    },
+    "table": {
+      "required": [
+        "number",
+        "caption"
+      ],
+      "questionable": true
+    },
+    "valency": {
+      "required": [
+        "element",
+        "value"
+      ],
+      "questionable": true
+    },
+    "key_term": {
+      "required": [
+        "term",
+        "topic_terms"
+      ],
+      "questionable": true
+    }
+  },
+  "directions": [
+    {
+      "code": "SUBSTANCE",
+      "name": "Moddalar va formulalar",
+      "source_kinds": [
+        "substance",
+        "compound_class",
+        "valency"
+      ]
+    },
+    {
+      "code": "REACTION",
+      "name": "Reaksiyalar",
+      "source_kinds": [
+        "equation",
+        "ion"
+      ]
+    },
+    {
+      "code": "ELEMENT",
+      "name": "Elementlar va davriy jadval",
+      "source_kinds": [
+        "element",
+        "element_mention"
+      ]
+    },
+    {
+      "code": "PROPERTY",
+      "name": "Xossalar",
+      "source_kinds": [
+        "property",
+        "substance"
+      ]
+    },
+    {
+      "code": "LAB",
+      "name": "Tajriba va asboblar",
+      "source_kinds": [
+        "apparatus",
+        "experiment",
+        "lab_work"
+      ]
+    },
+    {
+      "code": "TERM",
+      "name": "Tushuncha, qonun va olimlar",
+      "source_kinds": [
+        "definition",
+        "law",
+        "scientist",
+        "key_term"
+      ]
+    },
+    {
+      "code": "CALCULATION",
+      "name": "Hisoblash va testlar",
+      "source_kinds": [
+        "problem",
+        "constant",
+        "unit",
+        "mcq"
+      ]
+    },
+    {
+      "code": "HISTORY",
+      "name": "Fan tarixi",
+      "source_kinds": [
+        "history",
+        "scientist"
+      ]
+    }
+  ],
+  "generators": [
+    "seed_templates"
+  ],
+  "knowledge": {
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "reference.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": [
+      "element_name",
+      "element_number",
+      "element_symbol",
+      "book_mcq",
+      "reaction_products",
+      "substance_formula",
+      "substance_from_name",
+      "term_definition"
+    ]
+  },
+  "references": [
+    {
+      "path": "reference/periodic_table.json",
+      "rule": "R1"
+    }
+  ],
+  "certificates": [],
+  "sources": {
+    "extractor": "content/tools/extract_chemistry_facts.py",
+    "graph": "content/tools/build_knowledge_graph.py",
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject kimyo --book <kitob> --name Kimyo --engine pymupdf",
+      "python content/tools/extract_chemistry_facts.py --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject kimyo"
+    ]
+  },
+  "quality": {
+    "ocr_books": [
+      "10-sinf_Kimyo",
+      "11-sinf_Kimyo"
+    ],
+    "notes": [
+      "OCR kitoblarda faktlar va graf quriladi, savol generatsiyasi OCR sifatiga bog'liq (R2).",
+      "Formulalar PyMuPDF bilan saqlanadi; indekslar aralashsa `partial: true` va savolga aylanmaydi (R4)."
+    ]
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-21",
+      "change": "Amaliyotdan avtomatik olindi"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-21",
+      "change": "Arxetip `fact_extraction` va generatorlar registrga bog'landi (RULES.md 3.5-3.6)."
+    }
+  ]
+}

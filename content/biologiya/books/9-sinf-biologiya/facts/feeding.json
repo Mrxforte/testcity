@@ -1,0 +1,34 @@
+{
+ "book": "9-sinf-biologiya",
+ "kind": "feeding",
+ "count": 3,
+ "items": [
+  {
+   "kind": "feeding",
+   "page": 27,
+   "evidence": "Ko‘pchilik sodda hayvonlar organik moddalar bilan oziqlanadi.",
+   "prey": "hayvonlar organik moddalar",
+   "statement": "Ko‘pchilik sodda hayvonlar organik moddalar bilan oziqlanadi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "feeding",
+   "page": 37,
+   "evidence": "Misol uchun, amyoba fagositoz yo‘li bilan oziqlanadi.",
+   "prey": "amyoba fagositoz yo‘li",
+   "statement": "Misol uchun, amyoba fagositoz yo‘li bilan oziqlanadi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "feeding",
+   "page": 84,
+   "evidence": "Mikroorganizmlarning ma’lum bir guruhi ham avtotrof yo‘l bilan oziqlanadi.",
+   "prey": "avtotrof yo‘l",
+   "statement": "Mikroorganizmlarning ma’lum bir guruhi ham avtotrof yo‘l bilan oziqlanadi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  }
+ ]
+}

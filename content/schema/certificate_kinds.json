@@ -1,0 +1,88 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-11-21",
+  "note": "Sertifikat oilalari va turlari registri (RULES.md 3.4). Yangi imtihon qo'shilsa shu yerga yozuv qo'shiladi — validator va app kodi o'zgarmaydi.",
+  "families": {
+    "national": {
+      "name": "Milliy sertifikatlar",
+      "subject_required": true,
+      "content_policies": [
+        "textbook",
+        "spec"
+      ],
+      "score_modes": [
+        "sum"
+      ],
+      "sections": "free",
+      "summary": "Fan bo'yicha milliy sertifikat, attestatsiya va kelajakdagi DTM / olimpiada turlari."
+    },
+    "international": {
+      "name": "Xalqaro sertifikatlar",
+      "subject_required": false,
+      "content_policies": [
+        "original",
+        "spec"
+      ],
+      "score_modes": [
+        "sum",
+        "overall_band"
+      ],
+      "sections": "fixed_by_kind",
+      "summary": "SAT, IELTS, TOEFL, CEFR va kelajakdagi xalqaro imtihonlar."
+    }
+  },
+  "kinds": {
+    "national_certificate": {
+      "family": "national",
+      "name": "Milliy sertifikat",
+      "score_mode": "sum"
+    },
+    "attestation": {
+      "family": "national",
+      "name": "Attestatsiya",
+      "score_mode": "sum"
+    },
+    "sat": {
+      "family": "international",
+      "name": "SAT",
+      "score_mode": "sum"
+    },
+    "ielts": {
+      "family": "international",
+      "name": "IELTS",
+      "score_mode": "overall_band",
+      "band_step": 0.5
+    },
+    "toefl": {
+      "family": "international",
+      "name": "TOEFL",
+      "score_mode": "sum"
+    },
+    "cefr": {
+      "family": "international",
+      "name": "CEFR",
+      "score_mode": "sum"
+    }
+  },
+  "extension_examples": {
+    "national": [
+      "dtm",
+      "olimpiada",
+      "kasbiy-sertifikat"
+    ],
+    "international": [
+      "duolingo",
+      "gre",
+      "gmat",
+      "delf",
+      "goethe"
+    ]
+  },
+  "extension_steps": [
+    "1. `kinds` ga yangi yozuv qo'shing: {family, name, score_mode}.",
+    "2. `application/seeds.py` dagi ExamProgram ni xuddi shu kod bilan to'ldiring.",
+    "3. content/certificates/<kod>.json profilini --new-certificate bilan yarating.",
+    "4. Fan profilining `certificates` ro'yxatiga kodni qo'shing (milliy turlar uchun).",
+    "5. validate_structure.py + manage.py test catalog yashil bo'lsin."
+  ]
+}

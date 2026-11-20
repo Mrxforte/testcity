@@ -1,0 +1,67 @@
+{
+  "code": "ona-tili",
+  "name": "Ona tili",
+  "version": "0.1.0",
+  "updated": "2026-11-21",
+  "status": "planned",
+  "category": "language",
+  "catalog_subject": "ona-tili",
+  "archetype": "skill_language",
+  "evidence_policy": "spec",
+  "grades": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "facts_layout": "kind_files",
+  "books": [],
+  "source_requirements": {
+    "text": true,
+    "topics": true,
+    "note": "Kontent hali yo'q — G0 (PDF -> matn) bosqichi kutilmoqda."
+  },
+  "record_contract": {
+    "required": [
+      "kind",
+      "evidence",
+      "spec_ref"
+    ],
+    "evidence_min_chars": 12,
+    "blocked_quality": [
+      "ocr"
+    ]
+  },
+  "fact_kinds": {},
+  "directions": [],
+  "generators": [
+    "passage_comprehension",
+    "skill_task"
+  ],
+  "knowledge": {
+    "layout": "none"
+  },
+  "references": [],
+  "certificates": [],
+  "sources": {
+    "extractor": "",
+    "graph": "content/tools/build_knowledge_graph.py",
+    "commands": []
+  },
+  "quality": {
+    "ocr_books": [],
+    "notes": [
+      "Arxetip `skill_language`: Tinglash/o'qish/yozish/gapirish. Darslik o'rniga CEFR deskriptori va grammatika sillabusi (spec)."
+    ]
+  },
+  "change_log": [
+    {
+      "version": "0.1.0",
+      "date": "2026-11-21",
+      "change": "Skelet yaratildi (arxetip: skill_language)."
+    }
+  ]
+}

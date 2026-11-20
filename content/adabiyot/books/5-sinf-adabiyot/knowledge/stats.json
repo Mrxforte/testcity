@@ -1,0 +1,47 @@
+{
+ "book": "5-sinf-adabiyot",
+ "subject": "adabiyot",
+ "grade": 5,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 58,
+ "pages": 267,
+ "entities": 376,
+ "entities_by_kind": {
+  "author": 9,
+  "event": 77,
+  "exercise": 16,
+  "genre": 2,
+  "memorize": 1,
+  "poem": 88,
+  "prosody_term": 2,
+  "section": 58,
+  "topic": 44,
+  "translation": 1,
+  "work": 78
+ },
+ "relations": 422,
+ "relations_by_type": {
+  "authored_poem": 49,
+  "in_topic": 332,
+  "wrote": 41
+ },
+ "seeds": 99,
+ "seeds_by_template": {
+  "author_born": 9,
+  "poem_author": 49,
+  "work_author": 41
+ },
+ "quiz_items": 17,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 44,
+ "mentioned_genres": [
+  "drama",
+  "ertak"
+ ],
+ "mentioned_prosody": [
+  "band",
+  "misra"
+ ]
+}

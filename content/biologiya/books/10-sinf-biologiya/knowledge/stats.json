@@ -1,0 +1,56 @@
+{
+ "book": "10-sinf-biologiya",
+ "subject": "biologiya",
+ "grade": 10,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 61,
+ "pages": 238,
+ "entities": 670,
+ "entities_by_kind": {
+  "application": 39,
+  "biomolecule": 15,
+  "disease": 7,
+  "enzyme": 8,
+  "event": 35,
+  "experiment": 46,
+  "feeding": 3,
+  "figure": 81,
+  "hormone": 1,
+  "key_term": 253,
+  "law": 8,
+  "organelle": 18,
+  "process": 25,
+  "role": 12,
+  "scientist": 7,
+  "term": 52,
+  "topic": 56,
+  "vitamin": 4
+ },
+ "relations": 639,
+ "relations_by_type": {
+  "application_of": 5,
+  "defined_in": 13,
+  "in_topic": 613,
+  "proved_by": 1,
+  "used_in": 7
+ },
+ "seeds": 200,
+ "seeds_by_template": {
+  "book_genetics_problem": 17,
+  "figure_caption": 81,
+  "law_scientist": 1,
+  "section_title": 61,
+  "term_definition": 40
+ },
+ "quiz_items": 378,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 56,
+ "mentioned_vitamins": [
+  "a",
+  "b12",
+  "d",
+  "k"
+ ]
+}

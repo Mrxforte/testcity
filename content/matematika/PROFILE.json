@@ -1,0 +1,81 @@
+{
+  "code": "matematika",
+  "name": "Matematika",
+  "version": "1.1.0",
+  "updated": "2026-11-21",
+  "status": "planned",
+  "category": "exact",
+  "catalog_subject": "matematika",
+  "archetype": "problem_solving",
+  "evidence_policy": "textbook",
+  "grades": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "facts_layout": "kind_files",
+  "books": [],
+  "source_requirements": {
+    "text": true,
+    "topics": true,
+    "note": "Darslik PDF hali berilmagan — G0 bosqichi kutilmoqda."
+  },
+  "record_contract": {
+    "required": [
+      "kind",
+      "page",
+      "evidence",
+      "book"
+    ],
+    "evidence_min_chars": 12,
+    "blocked_quality": [
+      "ocr"
+    ]
+  },
+  "fact_kinds": {},
+  "directions": [],
+  "generators": [
+    "numeric_variants",
+    "seed_templates"
+  ],
+  "knowledge": {
+    "layout": "none"
+  },
+  "references": [],
+  "certificates": [
+    "milliy-sertifikat-matematika"
+  ],
+  "sources": {
+    "extractor": "",
+    "graph": "content/tools/build_knowledge_graph.py",
+    "commands": []
+  },
+  "quality": {
+    "ocr_books": [],
+    "notes": [
+      "Reja profili: `milliy-sertifikat-matematika` uchun kontent kutilmoqda.",
+      "PDF kelganda RULES.md 5-bo'lim checklist bo'yicha `fact_kinds`, `directions` va `knowledge` to'ldiriladi."
+    ]
+  },
+  "change_log": [
+    {
+      "version": "0.1.0",
+      "date": "2026-11-21",
+      "change": "Reja profili ochildi: sertifikat mavjud, fan kontenti hali yo'q."
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-21",
+      "change": "Arxetip `problem_solving` va generatorlar registrga bog'landi (RULES.md 3.5-3.6)."
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-21",
+      "change": "`archetype` va `generators` maydonlari qo'shildi (RULES.md 3.5?3.6)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+ "book": "5-sinf-biologiya",
+ "kind": "disease",
+ "count": 4,
+ "items": [
+  {
+   "kind": "disease",
+   "page": 33,
+   "evidence": "Vilt kasalligini Vertitsillium zamburug‘i keltirib chiqaradi.",
+   "name": "Vilt",
+   "statement": "Vilt kasalligini Vertitsillium zamburug‘i keltirib chiqaradi.",
+   "book": "5-sinf-biologiya",
+   "grade": 5
+  },
+  {
+   "kind": "disease",
+   "page": 33,
+   "evidence": "Parazit zamburug‘lar: a – bug‘doydagi qorakuya kasalligi; b – atirguldagi zang kasalligi.",
+   "name": "qorakuya",
+   "statement": "Parazit zamburug‘lar: a – bug‘doydagi qorakuya kasalligi; b – atirguldagi zang kasalligi.",
+   "book": "5-sinf-biologiya",
+   "grade": 5
+  },
+  {
+   "kind": "disease",
+   "page": 33,
+   "evidence": "Parazit zamburug‘lar: a – bug‘doydagi qorakuya kasalligi; b – atirguldagi zang kasalligi.",
+   "name": "zang",
+   "statement": "Parazit zamburug‘lar: a – bug‘doydagi qorakuya kasalligi; b – atirguldagi zang kasalligi.",
+   "book": "5-sinf-biologiya",
+   "grade": 5
+  },
+  {
+   "kind": "disease",
+   "page": 55,
+   "evidence": "O‘simlikning qaynatmasi bilan yuz yuvilganda ko‘z kasalligi – kataraktani tuzalishiga yordam beradi.",
+   "name": "ko‘z",
+   "statement": "O‘simlikning qaynatmasi bilan yuz yuvilganda ko‘z kasalligi – kataraktani tuzalishiga yordam beradi.",
+   "book": "5-sinf-biologiya",
+   "grade": 5
+  }
+ ]
+}

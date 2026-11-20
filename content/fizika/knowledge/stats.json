@@ -209,14 +209,8 @@
     "law_scientist": 9,
     "quantity_unit": 5
    },
-   "seeds": 95,
-   "seeds_by_template": {
-    "book_mcq": 20,
-    "constant_value": 4,
-    "law_scientist": 7,
-    "quantity_unit": 22,
-    "term_definition": 42
-   },
+   "seeds": 0,
+   "seeds_by_template": {},
    "quiz_items": 215,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
@@ -253,14 +247,8 @@
     "quantity_unit": 4,
     "term_phenomenon": 10
    },
-   "seeds": 146,
-   "seeds_by_template": {
-    "book_mcq": 39,
-    "constant_value": 4,
-    "law_scientist": 6,
-    "quantity_unit": 20,
-    "term_definition": 77
-   },
+   "seeds": 0,
+   "seeds_by_template": {},
    "quiz_items": 158,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
@@ -271,7 +259,7 @@
   "books": 6,
   "entities": 1907,
   "relations": 2724,
-  "seeds": 752,
+  "seeds": 511,
   "entities_by_kind": {
    "application": 73,
    "concept": 4,
@@ -296,11 +284,11 @@
    "term_phenomenon": 20
   },
   "seeds_by_template": {
-   "book_mcq": 153,
-   "constant_value": 28,
-   "law_scientist": 53,
-   "quantity_unit": 119,
-   "term_definition": 399
+   "book_mcq": 94,
+   "constant_value": 20,
+   "law_scientist": 40,
+   "quantity_unit": 77,
+   "term_definition": 280
   },
   "reference_elements": 0,
   "reference_seeds": 0

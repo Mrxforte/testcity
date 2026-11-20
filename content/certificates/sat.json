@@ -1,0 +1,70 @@
+{
+  "code": "sat",
+  "name": "SAT",
+  "status": "planned",
+  "family": "international",
+  "kind": "sat",
+  "subject": null,
+  "grades": [
+    9,
+    10,
+    11
+  ],
+  "duration_minutes": 134,
+  "sections": [
+    {
+      "code": "reading_writing",
+      "name": "Reading & Writing",
+      "max_score": 800,
+      "question_count": 44,
+      "time_limit_minutes": 64,
+      "source": {
+        "external": true,
+        "kinds": [],
+        "directions": []
+      }
+    },
+    {
+      "code": "math",
+      "name": "Math",
+      "max_score": 800,
+      "question_count": 44,
+      "time_limit_minutes": 70,
+      "source": {
+        "external": true,
+        "kinds": [],
+        "directions": []
+      }
+    }
+  ],
+  "score_mode": "sum",
+  "total_score": 1600,
+  "content": {
+    "status": "planned",
+    "policy": "original",
+    "required_artifacts": [
+      "content/certificates/sat/reading_writing/*.json",
+      "content/certificates/sat/math/*.json"
+    ],
+    "note": "SAT savollari darslikdan olinmaydi: spetsifikatsiyaga mos ORIGINAL savollar yoziladi (U7)."
+  },
+  "gates": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-11-21",
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-21",
+      "change": "Sertifikat profili app'dagi ExamProgram va domain baholash qoidalaridan olindi."
+    }
+  ]
+}

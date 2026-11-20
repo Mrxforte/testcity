@@ -1,0 +1,30 @@
+{
+ "source": "Umumiy o'rta ta'lim adabiyot darsliklari (adabiy turlar va janrlar bo'limi)",
+ "note": "Ma'lumotnoma. content/RULES.md R1 qoidasi bo'yicha faqat darsliklarda uchragan janrlar bo'yicha savol beriladi.",
+ "items": [
+  {"name": "doston", "type": "epik", "definition": "Xalq og'zaki ijodida yoki yozma adabiyotda yaratilgan, katta hajmli, tarixiy yoki qahramonlik voqealarini keng tasvirlovchi epik asar."},
+  {"name": "ertak", "type": "epik", "definition": "Xalq og'zaki ijodining sehrli-fantastik voqealarga qurilgan, yaxshilik yovuzlik ustidan g'alaba qozonishini tasvirlovchi janri."},
+  {"name": "qissa", "type": "epik", "definition": "Hajmi hikoyadan katta, romandan kichik, bir yoki bir necha voqeani batafsil tasvirlovchi epik asar."},
+  {"name": "hikoya", "type": "epik", "definition": "Kichik hajmli, bitta voqea yoki holatni tasvirlashga qurilgan epik janr."},
+  {"name": "roman", "type": "epik", "definition": "Katta hajmli, ko'p qatlamli voqealar, obrazlar va davrni keng qamrab oluvchi epik asar."},
+  {"name": "she'r", "type": "lirik", "definition": "Ritmik nutqqa, vazn va qofiyaga asoslangan, tuyg'u va kechinmalarni ifodalovchi lirik asar."},
+  {"name": "g'azal", "type": "lirik", "definition": "Mumtoz she'riyatning lirik janri bo'lib, ishq-muhabbat, tasavvufiy kechinmalarni ifodalovchi, ma'lum vazn va qofiyaga ega asar."},
+  {"name": "ruboiy", "type": "lirik", "definition": "To'rt misradan iborat, ma'lum vaznda yoziladigan, falsafiy fikr ifodalovchi lirik janr."},
+  {"name": "masnaviy", "type": "epik", "definition": "Har bandi ikki misradan tuzilgan, yirik hajmli, ko'pincha didaktik mazmunga ega she'riy asar."},
+  {"name": "qasida", "type": "lirik", "definition": "Bir mavzuga bag'ishlangan, ma'lum tuzilishga ega katta hajmli she'riy janr."},
+  {"name": "hikmat", "type": "lirik", "definition": "Chuqur ma'noli, pand-nasihat mazmunidagi qisqa she'riy asar."},
+  {"name": "maqol", "type": "folklor", "definition": "Xalq hayotiy tajribasidan kelib chiqqan, qisqa va hikmatli, tugal fikrni ifodalovchi janr."},
+  {"name": "topishmoq", "type": "folklor", "definition": "Narsa yoki hodisani o'z nomini aytmasdan, belgilari orqali topishga qaratilgan xalq og'zaki ijodi janri."},
+  {"name": "afsona", "type": "epik", "definition": "Qadimgi tasavvurlar asosida yaratilgan, tarixiy va fantastik unsurlarni qorishtirgan og'zaki hikoya."},
+  {"name": "rivoyat", "type": "epik", "definition": "Tarixiy shaxs yoki voqea haqidagi og'zaki hikoya, ko'pincha nasr shaklida."},
+  {"name": "latifa", "type": "folklor", "definition": "Kulgili, qisqa va lo'nda yakunlanadigan, tanqidiy-tabassum mazmunidagi xalq og'zaki ijodi janri."},
+  {"name": "drama", "type": "dramatik", "definition": "Sahna uchun yozilgan, qahramonlar harakati va dialoglari orqali voqeani ochib beruvchi adabiy tur."},
+  {"name": "komediya", "type": "dramatik", "definition": "Kulgi, yumor va tanqid orqali hayotiy kamchiliklarni fosh etuvchi dramatik asar."},
+  {"name": "tragediya", "type": "dramatik", "definition": "Qahramonning halokatli to'qnashuvi, kuchli kechinmalar bilan yakunlanuvchi dramatik asar."},
+  {"name": "ocherk", "type": "epik", "definition": "Hujjatli asosga tayangan, hayotning real voqea va shaxslarini tasvirlovchi kichik nasriy janr."},
+  {"name": "povest", "type": "epik", "definition": "Qissa va roman o'rtasidagi hajmga ega, bir necha voqeani izchil tasvirlovchi nasriy janr."},
+  {"name": "ballada", "type": "lirik", "definition": "Tarixiy yoki afsonaviy voqeaga qurilgan, dramatik ruhdagi she'riy asar."},
+  {"name": "sonet", "type": "lirik", "definition": "Qat'iy tuzilishga (14 misra) ega bo'lgan she'riy janr."},
+  {"name": "epos", "type": "epik", "definition": "Xalq hayotining yirik tarixiy voqealarini qamrab oluvchi keng qamrovli epik asar."}
+ ]
+}

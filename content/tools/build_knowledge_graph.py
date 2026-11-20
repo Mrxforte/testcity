@@ -32,7 +32,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SUBJECT = "fizika"
 DEFAULT_CHEM_SUBJECT = "kimyo"
-OCR_BOOKS = ("8-sinf_Fizika", "9-sinf_Fizika", "10-sinf_Kimyo", "11-sinf_Kimyo")
+DEFAULT_BIO_SUBJECT = "biologiya"
+DEFAULT_LIT_SUBJECT = "adabiyot"
+OCR_BOOKS = (
+    "8-sinf_Fizika", "9-sinf_Fizika", "10-sinf_Kimyo", "11-sinf_Kimyo",
+    "8-sinf-adabiyot", "6-sinf-botanika", "8-sinf-odam-va-uning-salomatligi",
+)
+SOURCE_NAMES = {
+    "fizika": "Fizika.txt",
+    "kimyo": "Kimyo.txt",
+    "biologiya": "Biologiya.txt",
+    "adabiyot": "Adabiyot.txt",
+}
 INCLUDE_OCR_SEEDS = False
 
 # Physical symbol -> quantity name. Only unambiguous symbols take part in
@@ -253,6 +264,30 @@ def prepare_topics(topics: list[dict], source_text: str) -> tuple[list[dict], st
             "text": "",
         })
     return bands, "pages"
+
+
+def topics_from_facts(facts: dict[str, list[dict]], book: str) -> list[dict]:
+    """Section headings are the topical spine of biology/literature books."""
+    sections = facts.get("section") or facts.get("mavzu") or []
+    seen: set[tuple[int, str]] = set()
+    topics: list[dict] = []
+    for item in sorted(sections, key=lambda i: (i["page"], i.get("number", ""))):
+        title = clean(item.get("title", ""))
+        if len(title) < 3:
+            continue
+        key = (int(item["page"]), title.lower())
+        if key in seen:
+            continue
+        seen.add(key)
+        topics.append({
+            "number": len(topics) + 1,
+            "title": title,
+            "book_page": int(item["page"]),
+            "chapter": "",
+            "text": "",
+            "heading_number": clean(item.get("number", "")),
+        })
+    return topics
 
 
 def build_page_map(topics: list[dict]) -> list[tuple[int, dict]]:
@@ -624,9 +659,15 @@ def build_seeds(graph: Graph, facts: dict[str, list[dict]], quiz_items: list[dic
     return seeds
 
 
+QUIZ_ITEM_KINDS = (
+    "mcq", "problem", "task", "lab_work", "table", "figure",
+    "genetics_problem", "exercise", "memorize",
+)
+
+
 def build_quiz_items(facts: dict[str, list[dict]], book: str, grade: int) -> list[dict]:
     items: list[dict] = []
-    for kind in ("mcq", "problem", "task", "lab_work", "table", "figure"):
+    for kind in QUIZ_ITEM_KINDS:
         for item in facts.get(kind, []):
             record = dict(item)
             record["book"] = book
@@ -966,17 +1007,725 @@ def build_chem_seeds(graph: Graph, quiz_items: list[dict]) -> list[dict]:
     return seeds
 
 
+# ---------------------------------------------------------------------------
+# Biologiya
+# ---------------------------------------------------------------------------
+
+BIO_ENTITY_SPECS = (
+    # (fact kind, entity kind, name field, data fields)
+    ("definition", "term", "term", ("definition",)),
+    ("disease", "disease", "name", ("statement",)),
+    ("enzyme", "enzyme", "name", ("statement",)),
+    ("hormone", "hormone", "name", ("statement",)),
+    ("biomolecule", "biomolecule", "name", ("statement",)),
+    ("process", "process", "name", ("statement",)),
+    ("organelle", "organelle", "name", ("statement",)),
+    ("law", "law", "name", ("statement",)),
+    ("scientist", "scientist", "name", ("statement",)),
+    ("classification", "taxon", "name", ("group",)),
+    ("function", "function", "subject", ("value",)),
+    ("role", "role", "subject", ("value",)),
+    ("feeding", "feeding", "prey", ("statement",)),
+    ("habitat", "habitat", "place", ("statement",)),
+    ("key_term", "key_term", "term", ("topic_terms",)),
+    ("figure", "figure", "caption", ("number",)),
+    ("table", "table", "caption", ("number",)),
+    ("lab_work", "lab_work", "title", ()),
+)
+
+BIO_VITAMINS = ROOT / DEFAULT_BIO_SUBJECT / "reference" / "vitamins.json"
+
+
+def build_biology_entities(graph: Graph, facts: dict[str, list[dict]],
+                           page_map: list[tuple[int, dict]]) -> dict[str, list[str]]:
+    ids: dict[str, list[str]] = defaultdict(list)
+    for fact_kind, entity_kind, name_field, data_fields in BIO_ENTITY_SPECS:
+        for item in facts.get(fact_kind, []):
+            name = item.get(name_field, "")
+            if not name:
+                continue
+            topic = topic_for(item["page"], page_map)
+            data = {field: item.get(field, "") for field in data_fields}
+            ids[entity_kind].append(graph.add_entity(
+                entity_kind, name, item["page"], item["evidence"], topic,
+                source_kind=fact_kind, **data,
+            ))
+
+    for item in facts.get("vitamin", []):
+        letter = item.get("letter", "")
+        if not letter:
+            continue
+        topic = topic_for(item["page"], page_map)
+        ids["vitamin"].append(graph.add_entity(
+            "vitamin", f"{letter} vitamini", item["page"], item["evidence"], topic,
+            letter=letter, statement=item.get("statement", ""), source_kind="vitamin",
+        ))
+
+    for item in facts.get("experiment", []):
+        topic = topic_for(item["page"], page_map)
+        graph.add_entity("experiment", item["description"][:60], item["page"], item["evidence"],
+                         topic, description=item.get("description", ""))
+    for item in facts.get("application", []):
+        topic = topic_for(item["page"], page_map)
+        graph.add_entity("application", item["statement"][:60], item["page"], item["evidence"],
+                         topic, statement=item.get("statement", ""))
+    for item in facts.get("history", []):
+        topic = topic_for(item["page"], page_map)
+        graph.add_entity("event", item["statement"][:60], item["page"], item["evidence"], topic,
+                         year=item.get("year", ""), statement=item.get("statement", ""))
+    return ids
+
+
+def _name_index(graph: Graph) -> dict[str, list[str]]:
+    index: dict[str, list[str]] = defaultdict(list)
+    for node_id, node in graph.entities.items():
+        index[node["name"].lower()].append(node_id)
+    return index
+
+
+def build_biology_relations(graph: Graph, facts: dict[str, list[dict]]) -> None:
+    index = _name_index(graph)
+
+    # "X vazifasi - Y": link the function to the entity X when the book defines X
+    for node_id, node in graph.entities.items():
+        if node["kind"] not in ("function", "role"):
+            continue
+        subject = (node["data"].get("subject") or "").lower()
+        for target in index.get(subject, []):
+            if target != node_id and graph.entities[target]["kind"] in (
+                "term", "organelle", "process", "biomolecule", "taxon", "disease",
+            ):
+                graph.relate("performs", target, node_id)
+
+    # classification -> group node
+    for node_id, node in graph.entities.items():
+        if node["kind"] == "taxon":
+            group = node["data"].get("group", "")
+            if not group:
+                continue
+            group_id = graph.add_entity("taxon_group", group, node["page"],
+                                        node["evidence"][0], None)
+            graph.relate("is_a", node_id, group_id)
+
+    processes = [(n["name"].lower(), i) for i, n in graph.entities.items()
+                 if n["kind"] == "process"]
+    for node_id, node in graph.entities.items():
+        statement = (node["data"].get("statement") or node["data"].get("value") or "").lower()
+        if node["kind"] in ("enzyme", "hormone", "biomolecule", "organelle") and statement:
+            for name, process_id in processes:
+                if name in statement and process_id != node_id:
+                    graph.relate("used_in", node_id, process_id)
+        elif node["kind"] == "application":
+            for other_id, other in graph.entities.items():
+                if other["kind"] in ("process", "organelle", "enzyme") and \
+                        other["name"].lower() in statement:
+                    graph.relate("application_of", node_id, other_id)
+
+    # law -> scientist named in the same statement
+    scientists = [(n["name"].lower(), i) for i, n in graph.entities.items()
+                  if n["kind"] == "scientist"]
+    for node_id, node in graph.entities.items():
+        if node["kind"] != "law":
+            continue
+        statement = node["data"].get("statement", "")
+        for name, scientist_id in scientists:
+            if name and re.search(rf"\b{re.escape(name)}\b", statement, re.IGNORECASE):
+                graph.relate("proved_by", node_id, scientist_id)
+
+    # key_term -> term with the same name
+    for node_id, node in graph.entities.items():
+        if node["kind"] != "key_term":
+            continue
+        for target in index.get(node["name"].lower(), []):
+            if graph.entities[target]["kind"] == "term" and target != node_id:
+                graph.relate("defined_in", target, node_id)
+
+
+def build_biology_seeds(graph: Graph, facts: dict[str, list[dict]],
+                        quiz_items: list[dict]) -> list[dict]:
+    seeds: list[dict] = []
+
+    def pool(kind: str) -> list[dict]:
+        return [n for n in graph.entities.values() if n["kind"] == kind]
+
+    def emit(template: str, question: str, answer: str, options: list[str], node: dict,
+             difficulty: str = "MEDIUM") -> None:
+        options = [clean(o) for o in options]
+        if len(options) < 4 or answer not in options:
+            return
+        seeds.append({
+            "id": f"{template}:{node['id']}",
+            "template": template,
+            "question": clean(question),
+            "options": options,
+            "answer": clean(answer),
+            "answer_index": options.index(clean(answer)),
+            "explanation": f"Manba: {node['book']}, {node['page']}-bet.",
+            "evidence": node["evidence"][0],
+            "page": node["page"],
+            "topic": node["topic"],
+            "topic_title": node["topic_title"],
+            "chapter": node["chapter"],
+            "book": node["book"],
+            "grade": node["grade"],
+            "quality": node["quality"],
+            "difficulty": difficulty,
+            "entity": node["id"],
+        })
+
+    def distract(others: list[str], answer: str, topic: int | None) -> list[str]:
+        same = [o for o in others if o and o != answer]
+        picked: list[str] = []
+        for candidate in same:
+            if candidate not in picked:
+                picked.append(candidate)
+            if len(picked) == 3:
+                break
+        return picked
+
+    # 1) atama -> ta'rif
+    for node in pool("term"):
+        definition = node["data"].get("definition", "")
+        if not clear_definition(definition) or not good_name(node["name"]):
+            continue
+        others = [n["data"].get("definition", "") for n in pool("term")
+                  if n["name"] != node["name"] and clear_definition(n["data"].get("definition", ""))]
+        emit("term_definition", f"\u00ab{node['name']}\u00bb nima?", definition,
+             [definition] + distract(others, definition, node["topic"]), node)
+
+    # 2) "X vazifasi - Y" — only when the book actually defines X
+    for relation in graph.relations:
+        if relation["type"] != "performs":
+            continue
+        node = graph.entities.get(relation["to"])
+        subject = graph.entities.get(relation["from"])
+        if not node or not subject:
+            continue
+        value = node["data"].get("value", "")
+        if not clear_definition(value):
+            continue
+        others = [n["data"].get("value", "") for n in pool("function")
+                  if n["id"] != node["id"] and clear_definition(n["data"].get("value", ""))]
+        emit("function_value", f"\u00ab{subject['name']}\u00bb ning vazifasi nima?", value,
+             [value] + distract(others, value, node["topic"]), node)
+
+    # 3) N-§ -> mavzu nomi (bo'limlar topic tugunlari, savol faktlardan quriladi)
+    sections = [item for item in facts.get("section", []) if item.get("number") and item.get("title")]
+    for item in sections:
+        number, title = item["number"], item["title"]
+        others = [other["title"] for other in sections if other["title"] != title]
+        node = {
+            "id": f"section:{slug(item['book'], 20)}:{number}",
+            "kind": "section",
+            "name": title,
+            "book": item["book"],
+            "grade": item.get("grade", 0),
+            "quality": "ocr" if item["book"] in OCR_BOOKS else "text",
+            "page": item["page"],
+            "topic": None,
+            "topic_title": "",
+            "chapter": "",
+            "evidence": [item["evidence"]],
+        }
+        emit("section_title", f"{number}-§ qanday mavzuga bag\u2018ishlangan?", title,
+             [title] + distract(others, title, None), node, "EASY")
+
+    # 4) N-rasm -> izoh
+    for node in pool("figure"):
+        number = node["data"].get("number", "")
+        caption = node["name"]
+        if not number or len(caption) < 8:
+            continue
+        others = [n["name"] for n in pool("figure")
+                  if n["id"] != node["id"] and len(n["name"]) >= 8]
+        emit("figure_caption", f"{number}-rasmda nima tasvirlangan?", caption,
+             [caption] + distract(others, caption, node["topic"]), node, "EASY")
+
+    # 5) sistematik guruh
+    for node in pool("taxon"):
+        group = node["data"].get("group", "")
+        if not group:
+            continue
+        others = [n["data"].get("group", "") for n in pool("taxon")
+                  if n["data"].get("group") and n["data"].get("group") != group]
+        emit("taxon_group", f"\u00ab{node['name']}\u00bb qaysi guruhga kiradi?", group,
+             [group] + distract(others, group, node["topic"]), node, "HARD")
+
+    # 6) qonun -> olim
+    for relation in graph.relations:
+        if relation["type"] != "proved_by":
+            continue
+        law = graph.entities.get(relation["from"])
+        scientist = graph.entities.get(relation["to"])
+        if not law or not scientist:
+            continue
+        others = [n["name"] for n in pool("scientist") if n["name"] != scientist["name"]]
+        emit("law_scientist", f"\u00ab{law['name']}\u00bb kimning nomi bilan bog\u2018liq?",
+             scientist["name"], [scientist["name"]] + distract(others, scientist["name"], None),
+             law)
+
+    # 7) darslikning o'z savollari
+    for item in quiz_items:
+        if item["kind"] not in ("mcq", "genetics_problem"):
+            continue
+        seeds.append({
+            "id": f"{item['kind']}:{slug(item['book'], 20)}:{item['page']}:{item.get('number') or slug(item['evidence'], 12)}",
+            "template": "book_" + item["kind"],
+            "question": clean(item.get("question") or item.get("statement", "")),
+            "options": [clean(o) for o in item.get("options", [])],
+            "answer": clean(item.get("answer", "")),
+            "answer_index": None,
+            "explanation": "Darslikning o\u2018z savoli." if item["kind"] != "genetics_problem"
+                           else "Darslikdagi genetika masalasi.",
+            "evidence": item["evidence"],
+            "page": item["page"],
+            "topic": None,
+            "topic_title": "",
+            "chapter": "",
+            "book": item["book"],
+            "grade": item.get("grade", 0),
+            "quality": "ocr" if item["book"] in OCR_BOOKS else "text",
+            "difficulty": "HARD" if item["kind"] == "genetics_problem" else "MEDIUM",
+            "entity": "",
+        })
+    return seeds
+
+
+# ---------------------------------------------------------------------------
+# Adabiyot
+# ---------------------------------------------------------------------------
+
+LIT_ENTITY_SPECS = (
+    ("definition", "term", "term", ("definition",)),
+    ("author", "author", "name", ("born", "died")),
+    ("work", "work", "title", ("mentions",)),
+    ("work_genre", "work_ref", "title", ("genre",)),
+    ("genre", "genre", "name", ("statement",)),
+    ("prosody", "prosody_term", "name", ("statement",)),
+    ("movement", "movement", "name", ("statement",)),
+    ("hero", "hero", "name", ("statement",)),
+    ("scholar", "scholar", "name", ("statement",)),
+    ("history", "event", "statement", ("year",)),
+)
+
+LIT_GENRES = ROOT / DEFAULT_LIT_SUBJECT / "reference" / "genres.json"
+LIT_PROSODY = ROOT / DEFAULT_LIT_SUBJECT / "reference" / "prosody.json"
+
+
+def build_literature_entities(graph: Graph, facts: dict[str, list[dict]],
+                              page_map: list[tuple[int, dict]]) -> dict[str, list[str]]:
+    ids: dict[str, list[str]] = defaultdict(list)
+    for fact_kind, entity_kind, name_field, data_fields in LIT_ENTITY_SPECS:
+        for item in facts.get(fact_kind, []):
+            name = item.get(name_field, "")
+            if not name:
+                continue
+            topic = topic_for(item["page"], page_map)
+            data = {field: item.get(field, "") for field in data_fields}
+            ids[entity_kind].append(graph.add_entity(
+                entity_kind, name, item["page"], item["evidence"], topic,
+                source_kind=fact_kind, **data,
+            ))
+
+    for item in facts.get("section", []):
+        topic = topic_for(item["page"], page_map)
+        graph.add_entity("section", item["title"], item["page"], item["evidence"], topic,
+                         source_kind="section")
+    for item in facts.get("poem", []):
+        first_line = item.get("lines", [""])[0][:60]
+        if len(first_line) < 8:
+            continue
+        topic = topic_for(item["page"], page_map)
+        graph.add_entity("poem", first_line, item["page"], item["evidence"], topic,
+                         line_count=item.get("line_count", 0), text=item.get("text", ""))
+    for item in facts.get("exercise", []):
+        topic = topic_for(item["page"], page_map)
+        graph.add_entity("exercise", item["task"][:60], item["page"], item["evidence"], topic,
+                         task=item.get("task", ""), number=item.get("number", ""))
+    for item in facts.get("memorize", []):
+        topic = topic_for(item["page"], page_map)
+        graph.add_entity("memorize", item["task"][:60], item["page"], item["evidence"], topic,
+                         task=item.get("task", ""))
+    for item in facts.get("translation", []):
+        topic = topic_for(item["page"], page_map)
+        graph.add_entity("translation", item["statement"][:60], item["page"], item["evidence"],
+                         topic, statement=item.get("statement", ""))
+    return ids
+
+
+def build_literature_relations(graph: Graph, facts: dict[str, list[dict]]) -> None:
+    index = _name_index(graph)
+    authors = [(i, n) for i, n in graph.entities.items() if n["kind"] == "author"]
+    works = [(i, n) for i, n in graph.entities.items() if n["kind"] == "work"]
+    movements = [(i, n) for i, n in graph.entities.items() if n["kind"] == "movement"]
+
+    # muallif -> asar: eng yaqin muallif (bir bo'lim yoki bir sahifa)
+    for work_id, work in works:
+        candidates = [
+            (abs(work["page"] - author["page"]), author["page"] > work["page"], author_id)
+            for author_id, author in authors
+            if (work["topic"] is not None and work["topic"] == author["topic"])
+            or work["page"] == author["page"]
+        ]
+        if not candidates:
+            continue
+        candidates.sort()
+        best = candidates[0][0]
+        for distance, _after, author_id in candidates:
+            if distance == best:
+                graph.relate("wrote", author_id, work_id)
+
+    # she'r -> shoir (eng yaqin muallif, bir bo'limda)
+    poems = [(i, n) for i, n in graph.entities.items() if n["kind"] == "poem"]
+    for poem_id, poem in poems:
+        candidates = [
+            (abs(poem["page"] - author["page"]), author["page"] > poem["page"], author_id)
+            for author_id, author in authors
+            if (poem["topic"] is not None and poem["topic"] == author["topic"])
+            or poem["page"] == author["page"]
+        ]
+        if not candidates:
+            continue
+        candidates.sort()
+        best = candidates[0][0]
+        for distance, _after, author_id in candidates:
+            if distance == best:
+                graph.relate("authored_poem", author_id, poem_id)
+
+    # asar -> janr (work_genre)
+    for node_id, node in list(graph.entities.items()):
+        if node["kind"] != "work_ref":
+            continue
+        genre = node["data"].get("genre", "")
+        if not genre:
+            continue
+        genre_id = graph.add_entity("genre", genre, node["page"], node["evidence"][0], None)
+        graph.relate("in_genre", node_id, genre_id)
+
+    # muallif -> adabiy oqim
+    for movement_id, movement in movements:
+        for author_id, author in authors:
+            if movement["topic"] is not None and movement["topic"] == author["topic"]:
+                graph.relate("in_movement", author_id, movement_id)
+
+    # atama -> ta'rif bog'lanishi (keyingi savollar uchun)
+    for node_id, node in graph.entities.items():
+        if node["kind"] == "hero":
+            statement = node["data"].get("statement", "")
+            for work_id, work in works:
+                if work["name"].lower() in statement.lower():
+                    graph.relate("appears_in", node_id, work_id)
+
+
+def build_literature_seeds(graph: Graph, quiz_items: list[dict]) -> list[dict]:
+    seeds: list[dict] = []
+
+    def pool(kind: str) -> list[dict]:
+        return [n for n in graph.entities.values() if n["kind"] == kind]
+
+    def emit(template: str, question: str, answer: str, options: list[str], node: dict,
+             difficulty: str = "MEDIUM") -> None:
+        options = [clean(o) for o in options]
+        if len(options) < 4 or answer not in options:
+            return
+        seeds.append({
+            "id": f"{template}:{node['id']}",
+            "template": template,
+            "question": clean(question),
+            "options": options,
+            "answer": clean(answer),
+            "answer_index": options.index(clean(answer)),
+            "explanation": f"Manba: {node['book']}, {node['page']}-bet.",
+            "evidence": node["evidence"][0],
+            "page": node["page"],
+            "topic": node["topic"],
+            "topic_title": node["topic_title"],
+            "chapter": node["chapter"],
+            "book": node["book"],
+            "grade": node["grade"],
+            "quality": node["quality"],
+            "difficulty": difficulty,
+            "entity": node["id"],
+        })
+
+    def others(values: list[str], answer: str) -> list[str]:
+        picked: list[str] = []
+        for value in values:
+            if value and value != answer and value not in picked:
+                picked.append(value)
+            if len(picked) == 3:
+                break
+        return picked
+
+    # 1) atama -> ta'rif
+    for node in pool("term"):
+        definition = node["data"].get("definition", "")
+        if not clear_definition(definition) or not good_name(node["name"]):
+            continue
+        values = [n["data"].get("definition", "") for n in pool("term")
+                  if n["name"] != node["name"] and clear_definition(n["data"].get("definition", ""))]
+        emit("term_definition", f"\u00ab{node['name']}\u00bb nima?", definition,
+             [definition] + others(values, definition), node)
+
+    # 2) muallif -> tug'ilgan yili
+    for node in pool("author"):
+        born = node["data"].get("born", "")
+        if not born.isdigit():
+            continue
+        years = [n["data"].get("born", "") for n in pool("author") if n["id"] != node["id"]]
+        emit("author_born", f"{node['name']} qachon tug\u2018ilgan?", born,
+             [born] + others(years, born), node, "HARD")
+
+    # 3) asar -> muallif
+    for relation in graph.relations:
+        if relation["type"] != "wrote":
+            continue
+        author = graph.entities.get(relation["from"])
+        work = graph.entities.get(relation["to"])
+        if not author or not work:
+            continue
+        names = [n["name"] for n in pool("author") if n["name"] != author["name"]]
+        emit("work_author", f"\u00ab{work['name']}\u00bb asari qaysi muallif qalamiga mansub?",
+             author["name"], [author["name"]] + others(names, author["name"]), work)
+
+    # 4) she'r -> shoir
+    for relation in graph.relations:
+        if relation["type"] != "authored_poem":
+            continue
+        author = graph.entities.get(relation["from"])
+        poem = graph.entities.get(relation["to"])
+        if not author or not poem:
+            continue
+        first_line = poem["name"]
+        if len(first_line) < 12:
+            continue
+        names = [n["name"] for n in pool("author") if n["name"] != author["name"]]
+        emit("poem_author",
+             f"\u00ab{first_line}\u00bb misralari qaysi ijodkor qalamiga mansub?",
+             author["name"], [author["name"]] + others(names, author["name"]), poem, "HARD")
+
+    # 4) asar -> janr
+    for node in pool("work_ref"):
+        genre = node["data"].get("genre", "")
+        if not genre:
+            continue
+        genres = [n["name"] for n in pool("genre") if n["name"] != genre]
+        emit("work_genre", f"\u00ab{node['name']}\u00bb qaysi janrda yozilgan?", genre,
+             [genre] + others(genres, genre), node)
+
+    # 5) she'riy atama bo'yicha savollar ma'lumotnoma faylidan olinadi
+    #    (build_definition_seeds), shu yerda faqat darslik savollari qoladi.
+
+    # 5) darslikning o'z savollari
+    for item in quiz_items:
+        if item["kind"] != "mcq":
+            continue
+        seeds.append({
+            "id": f"mcq:{slug(item['book'], 20)}:{item['page']}:{item['number']}",
+            "template": "book_mcq",
+            "question": clean(item["question"]),
+            "options": [clean(o) for o in item["options"]],
+            "answer": "",
+            "answer_index": None,
+            "explanation": "Darslikning o\u2018z test savoli.",
+            "evidence": item["evidence"],
+            "page": item["page"],
+            "topic": None,
+            "topic_title": "",
+            "chapter": "",
+            "book": item["book"],
+            "grade": item.get("grade", 0),
+            "quality": "ocr" if item["book"] in OCR_BOOKS else "text",
+            "difficulty": "MEDIUM",
+            "entity": "",
+        })
+    return seeds
+
+
+# ---------------------------------------------------------------------------
+# Ma'lumotnoma (reference) fayllar
+# ---------------------------------------------------------------------------
+
+def load_reference_items(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    return json.loads(path.read_text(encoding="utf-8")).get("items", [])
+
+
+def reference_node(kind: str, name: str, evidence: str, **data) -> dict:
+    return {
+        "id": f"reference:{kind}:{slug(name)}",
+        "kind": kind,
+        "name": name,
+        "book": "reference",
+        "grade": 0,
+        "quality": "reference",
+        "page": 0,
+        "topic": None,
+        "topic_title": "",
+        "chapter": "",
+        "evidence": [evidence],
+        "data": {k: v for k, v in data.items() if v not in ("", None, [], {})},
+        "mentions": 0,
+    }
+
+
+def build_vitamin_entities() -> list[dict]:
+    return [
+        reference_node("vitamin", f"{item['letter']} vitamini",
+                       "Biologiya darsliklari (vitaminlar bo\u2018limi)",
+                       letter=item["letter"], name_uz=item.get("name_uz", ""),
+                       type=item.get("type", ""), sources=item.get("sources", ""),
+                       function=item.get("function", ""), deficiency=item.get("deficiency", ""),
+                       source="reference")
+        for item in load_reference_items(BIO_VITAMINS)
+        if item.get("letter")
+    ]
+
+
+def build_genre_entities() -> list[dict]:
+    return [
+        reference_node("genre", item["name"], "Adabiyot darsliklari (janrlar bo\u2018limi)",
+                       type=item.get("type", ""), definition=item.get("definition", ""),
+                       source="reference")
+        for item in load_reference_items(LIT_GENRES)
+        if item.get("name")
+    ]
+
+
+def build_prosody_entities() -> list[dict]:
+    return [
+        reference_node("prosody_term", item["name"], "Adabiyot darsliklari (nazm bo\u2018limi)",
+                       group=item.get("group", ""), definition=item.get("definition", ""),
+                       source="reference")
+        for item in load_reference_items(LIT_PROSODY)
+        if item.get("name")
+    ]
+
+
+def build_vitamin_seeds(nodes: list[dict], allowed: set[str] | None) -> list[dict]:
+    """Every question comes from the reference table, gated by R1 (mentioned only)."""
+    targets = [n for n in nodes if allowed is None or n["data"]["letter"].lower() in allowed]
+    seeds: list[dict] = []
+    names = [n["data"].get("name_uz", "") for n in nodes]
+    deficiencies = [n["data"].get("deficiency", "") for n in nodes]
+
+    def emit(template: str, question: str, answer: str, options: list[str], node: dict,
+             difficulty: str) -> None:
+        if len(options) < 4 or answer not in options:
+            return
+        seeds.append({
+            "id": f"{template}:{node['id']}",
+            "template": template,
+            "question": question,
+            "options": options,
+            "answer": answer,
+            "answer_index": options.index(answer),
+            "explanation": f"Ma'lumotnoma: {node['name']} \u2014 {node['data'].get('name_uz', '')}.",
+            "evidence": node["evidence"][0],
+            "page": 0,
+            "topic": None,
+            "topic_title": "",
+            "chapter": "",
+            "book": "reference",
+            "grade": 0,
+            "quality": "reference",
+            "difficulty": difficulty,
+            "entity": node["id"],
+        })
+
+    def pick(values: list[str], answer: str) -> list[str]:
+        picked: list[str] = []
+        for value in values:
+            if value and value != answer and value not in picked:
+                picked.append(value)
+            if len(picked) == 3:
+                break
+        return picked
+
+    for node in targets:
+        name = node["data"].get("name_uz", "")
+        deficiency = node["data"].get("deficiency", "")
+        if name:
+            emit("vitamin_name", f"{node['name']} qanday nomlanadi?", name,
+                 [name] + pick(names, name), node, "MEDIUM")
+        if deficiency:
+            emit("vitamin_deficiency",
+                 f"{node['name']} yetishmasa qanday kasallik kelib chiqadi?", deficiency,
+                 [deficiency] + pick(deficiencies, deficiency), node, "MEDIUM")
+    return seeds
+
+
+def build_definition_seeds(nodes: list[dict], allowed: set[str] | None, label: str,
+                           template: str) -> list[dict]:
+    targets = [n for n in nodes if allowed is None or n["name"].lower() in allowed]
+    seeds: list[dict] = []
+    definitions = [n["data"].get("definition", "") for n in nodes]
+    names = [n["name"] for n in nodes]
+
+    def emit(question: str, answer: str, options: list[str], node: dict, difficulty: str) -> None:
+        if len(options) < 4 or answer not in options:
+            return
+        seeds.append({
+            "id": f"{template}:{node['id']}",
+            "template": template,
+            "question": question,
+            "options": options,
+            "answer": answer,
+            "answer_index": options.index(answer),
+            "explanation": f"Ma'lumotnoma: {label}.",
+            "evidence": node["evidence"][0],
+            "page": 0,
+            "topic": None,
+            "topic_title": "",
+            "chapter": "",
+            "book": "reference",
+            "grade": 0,
+            "quality": "reference",
+            "difficulty": difficulty,
+            "entity": node["id"],
+        })
+
+    def pick(values: list[str], answer: str) -> list[str]:
+        picked: list[str] = []
+        for value in values:
+            if value and value != answer and value not in picked:
+                picked.append(value)
+            if len(picked) == 3:
+                break
+        return picked
+
+    for node in targets:
+        definition = node["data"].get("definition", "")
+        if not clear_definition(definition):
+            continue
+        emit(f"\u00ab{node['name']}\u00bb nima?", definition,
+             [definition] + pick(definitions, definition), node, "MEDIUM")
+        emit(f"Quyidagi ta'rif qaysi atamaga tegishli: \u00ab{definition}\u00bb", node["name"],
+             [node["name"]] + pick(names, node["name"]), node, "HARD")
+    return seeds
+
+
 def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], list[dict], dict]:
     book = book_dir.name
-    grade = int(re.match(r"(\d+)", book).group(1)) if re.match(r"(\d+)", book) else 0
+    grade = int(re.search(r"(\d{1,2})-sinf", book).group(1)) if re.search(r"(\d{1,2})-sinf", book) \
+        else (int(re.match(r"(\d{1,2})", book).group(1)) if re.match(r"(\d{1,2})", book) else 0)
     quality = "ocr" if book in OCR_BOOKS else "text"
-    source_name = CHEM_SOURCE if subject == DEFAULT_CHEM_SUBJECT else PHYS_SOURCE
 
     topics, facts = load_book(book_dir)
-    source_path = book_dir / "source" / source_name
+    source_path = book_dir / "source" / SOURCE_NAMES.get(subject, "Fizika.txt")
+    if not source_path.exists():
+        candidates = sorted((book_dir / "source").glob("*.txt"))
+        source_path = candidates[0] if candidates else source_path
     source_text = source_path.read_text(encoding="utf-8") if source_path.exists() else ""
-    topics, topic_quality = prepare_topics(topics, source_text)
-    apply_chapters(topics, source_text)
+
+    if subject in (DEFAULT_BIO_SUBJECT, DEFAULT_LIT_SUBJECT):
+        topics, topic_quality = topics_from_facts(facts, book), "sections"
+        if not topics:  # scanned book without headings: fall back to page bands
+            topics, topic_quality = prepare_topics([], source_text)
+    else:
+        topics, topic_quality = prepare_topics(topics, source_text)
+        apply_chapters(topics, source_text)
     page_map = build_page_map(topics)
     graph = Graph(book, grade, quality)
 
@@ -984,6 +1733,12 @@ def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], 
         build_chem_entities(graph, facts, page_map)
         build_chem_relations(graph, facts)
         link_quantities(graph, facts)
+    elif subject == DEFAULT_BIO_SUBJECT:
+        build_biology_entities(graph, facts, page_map)
+        build_biology_relations(graph, facts)
+    elif subject == DEFAULT_LIT_SUBJECT:
+        build_literature_entities(graph, facts, page_map)
+        build_literature_relations(graph, facts)
     else:
         ids = build_entities(graph, facts, page_map)
         add_application_nodes(graph, facts, page_map)
@@ -1000,12 +1755,16 @@ def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], 
             graph.relate("in_topic", node_id, topic_id)
 
     quiz_items = build_quiz_items(facts, book, grade)
-    if subject != DEFAULT_CHEM_SUBJECT:
-        seeds = build_seeds(graph, facts, quiz_items)
-    elif quality == "ocr" and not INCLUDE_OCR_SEEDS:
-        seeds = []  # OCR text mangles formulas; keep facts, skip generated questions
-    else:
+    if quality == "ocr" and not INCLUDE_OCR_SEEDS:
+        seeds = []  # OCR text mangles formulas and names; keep facts, skip questions
+    elif subject == DEFAULT_BIO_SUBJECT:
+        seeds = build_biology_seeds(graph, facts, quiz_items)
+    elif subject == DEFAULT_LIT_SUBJECT:
+        seeds = build_literature_seeds(graph, quiz_items)
+    elif subject == DEFAULT_CHEM_SUBJECT:
         seeds = build_chem_seeds(graph, quiz_items)
+    else:
+        seeds = build_seeds(graph, facts, quiz_items)
     seeds = filter_seeds(seeds)
 
     out_dir = book_dir / "knowledge"
@@ -1036,6 +1795,16 @@ def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], 
         "mentioned_symbols": sorted(item["symbol"] for item in facts.get("element_mention", [])),
         "topics_covered": len({n["topic"] for n in entities if n["topic"] is not None}),
     }
+    if subject == DEFAULT_BIO_SUBJECT:
+        stats["mentioned_vitamins"] = sorted({item["letter"].lower()
+                                              for item in facts.get("vitamin", [])})
+    if subject == DEFAULT_LIT_SUBJECT:
+        stats["mentioned_genres"] = sorted(
+            {item["name"].lower() for item in facts.get("genre", [])}
+            | {item["genre"].lower() for item in facts.get("work_genre", [])}
+        )
+        stats["mentioned_prosody"] = sorted({item["name"].lower()
+                                             for item in facts.get("prosody", [])})
     (out_dir / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
     return entities, relations, seeds, stats
 
@@ -1114,6 +1883,8 @@ def main(argv: list[str] | None = None) -> int:
                         help="also generate questions from scanned (OCR) books")
     parser.add_argument("--include-unmentioned-elements", action="store_true",
                         help="also generate element questions for elements no textbook mentions")
+    parser.add_argument("--include-unmentioned-reference", action="store_true",
+                        help="also generate reference questions for vitamins/genres no book mentions")
     parser.add_argument("--quiet", action="store_true")
     args = parser.parse_args(argv)
 
@@ -1168,6 +1939,37 @@ def main(argv: list[str] | None = None) -> int:
         if not args.quiet:
             scope = "all 118" if allowed is None else f"{len(mentioned)} mentioned in books"
             print(f"  reference elements: {scope}")
+    elif args.subject == DEFAULT_BIO_SUBJECT:
+        reference_entities = build_vitamin_entities()
+        mentioned = set()
+        for stats in per_book.values():
+            mentioned.update(stats.get("mentioned_vitamins", []))
+        allowed = None if args.include_unmentioned_reference else mentioned
+        reference_seeds = build_vitamin_seeds(reference_entities, allowed)
+        write_jsonl(knowledge_dir / "reference.jsonl", reference_entities)
+        if not args.quiet:
+            scope = "all vitamins" if allowed is None else f"{len(mentioned)} mentioned in books"
+            print(f"  reference vitamins: {scope}")
+    elif args.subject == DEFAULT_LIT_SUBJECT:
+        genre_nodes = build_genre_entities()
+        prosody_nodes = build_prosody_entities()
+        reference_entities = genre_nodes + prosody_nodes
+        mentioned_genres: set[str] = set()
+        mentioned_prosody: set[str] = set()
+        for stats in per_book.values():
+            mentioned_genres.update(stats.get("mentioned_genres", []))
+            mentioned_prosody.update(stats.get("mentioned_prosody", []))
+        genre_scope = None if args.include_unmentioned_reference else mentioned_genres
+        prosody_scope = None if args.include_unmentioned_reference else mentioned_prosody
+        reference_seeds = (
+            build_definition_seeds(genre_nodes, genre_scope, "janrlar", "genre_definition")
+            + build_definition_seeds(prosody_nodes, prosody_scope, "nazm atamalari",
+                                     "prosody_reference")
+        )
+        write_jsonl(knowledge_dir / "reference.jsonl", reference_entities)
+        if not args.quiet:
+            print(f"  reference: {len(genre_nodes)} janr ({len(mentioned_genres)} uchragan), "
+                  f"{len(prosody_nodes)} nazm atamasi ({len(mentioned_prosody)} uchragan)")
 
     write_jsonl(knowledge_dir / "entities.jsonl", sorted(all_entities, key=lambda n: n["id"]))
     write_jsonl(knowledge_dir / "relations.jsonl", sorted(all_relations, key=lambda r: (r["type"], r["from"], r["to"])))

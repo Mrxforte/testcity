@@ -1,0 +1,442 @@
+{
+ "subject": "adabiyot",
+ "books": {
+  "10-sinf-adabiyot-2-qism": {
+   "book": "10-sinf-adabiyot-2-qism",
+   "subject": "adabiyot",
+   "grade": 10,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 23,
+   "pages": 179,
+   "entities": 213,
+   "entities_by_kind": {
+    "author": 8,
+    "event": 29,
+    "exercise": 86,
+    "memorize": 1,
+    "movement": 1,
+    "poem": 7,
+    "prosody_term": 6,
+    "scholar": 1,
+    "section": 23,
+    "topic": 21,
+    "translation": 2,
+    "work": 28
+   },
+   "relations": 203,
+   "relations_by_type": {
+    "in_topic": 190,
+    "wrote": 13
+   },
+   "seeds": 21,
+   "seeds_by_template": {
+    "author_born": 8,
+    "work_author": 13
+   },
+   "quiz_items": 87,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 21,
+   "mentioned_genres": [],
+   "mentioned_prosody": [
+    "aruz",
+    "bahr",
+    "band",
+    "bayt",
+    "misra",
+    "vazn"
+   ]
+  },
+  "5-sinf-adabiyot": {
+   "book": "5-sinf-adabiyot",
+   "subject": "adabiyot",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 58,
+   "pages": 267,
+   "entities": 376,
+   "entities_by_kind": {
+    "author": 9,
+    "event": 77,
+    "exercise": 16,
+    "genre": 2,
+    "memorize": 1,
+    "poem": 88,
+    "prosody_term": 2,
+    "section": 58,
+    "topic": 44,
+    "translation": 1,
+    "work": 78
+   },
+   "relations": 422,
+   "relations_by_type": {
+    "authored_poem": 49,
+    "in_topic": 332,
+    "wrote": 41
+   },
+   "seeds": 99,
+   "seeds_by_template": {
+    "author_born": 9,
+    "poem_author": 49,
+    "work_author": 41
+   },
+   "quiz_items": 17,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 44,
+   "mentioned_genres": [
+    "drama",
+    "ertak"
+   ],
+   "mentioned_prosody": [
+    "band",
+    "misra"
+   ]
+  },
+  "6-sinf-adabiyot-1-qism": {
+   "book": "6-sinf-adabiyot-1-qism",
+   "subject": "adabiyot",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 16,
+   "pages": 148,
+   "entities": 179,
+   "entities_by_kind": {
+    "author": 8,
+    "event": 54,
+    "exercise": 10,
+    "genre": 5,
+    "movement": 1,
+    "poem": 28,
+    "prosody_term": 1,
+    "section": 16,
+    "topic": 15,
+    "translation": 1,
+    "work": 37,
+    "work_ref": 3
+   },
+   "relations": 229,
+   "relations_by_type": {
+    "authored_poem": 28,
+    "in_genre": 3,
+    "in_movement": 2,
+    "in_topic": 164,
+    "wrote": 32
+   },
+   "seeds": 71,
+   "seeds_by_template": {
+    "author_born": 8,
+    "poem_author": 28,
+    "work_author": 32,
+    "work_genre": 3
+   },
+   "quiz_items": 10,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 15,
+   "mentioned_genres": [
+    "doston",
+    "ertak",
+    "hikoya",
+    "qissa",
+    "roman"
+   ],
+   "mentioned_prosody": [
+    "misra"
+   ]
+  },
+  "6-sinf-adabiyot-2-qism": {
+   "book": "6-sinf-adabiyot-2-qism",
+   "subject": "adabiyot",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 29,
+   "pages": 158,
+   "entities": 187,
+   "entities_by_kind": {
+    "author": 6,
+    "event": 56,
+    "exercise": 6,
+    "genre": 5,
+    "movement": 1,
+    "poem": 12,
+    "prosody_term": 3,
+    "section": 29,
+    "topic": 24,
+    "translation": 4,
+    "work": 40,
+    "work_ref": 1
+   },
+   "relations": 194,
+   "relations_by_type": {
+    "authored_poem": 2,
+    "in_genre": 1,
+    "in_movement": 1,
+    "in_topic": 163,
+    "wrote": 27
+   },
+   "seeds": 36,
+   "seeds_by_template": {
+    "author_born": 6,
+    "poem_author": 2,
+    "work_author": 27,
+    "work_genre": 1
+   },
+   "quiz_items": 6,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 24,
+   "mentioned_genres": [
+    "hikoya",
+    "masnaviy",
+    "qissa",
+    "roman",
+    "ruboiy"
+   ],
+   "mentioned_prosody": [
+    "bayt",
+    "misra",
+    "vazn"
+   ]
+  },
+  "7-sinf-adabiyot": {
+   "book": "7-sinf-adabiyot",
+   "subject": "adabiyot",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 48,
+   "pages": 366,
+   "entities": 362,
+   "entities_by_kind": {
+    "author": 14,
+    "event": 114,
+    "genre": 6,
+    "movement": 2,
+    "poem": 69,
+    "prosody_term": 8,
+    "section": 48,
+    "term": 4,
+    "topic": 47,
+    "translation": 1,
+    "work": 49
+   },
+   "relations": 374,
+   "relations_by_type": {
+    "authored_poem": 32,
+    "in_movement": 1,
+    "in_topic": 315,
+    "wrote": 26
+   },
+   "seeds": 72,
+   "seeds_by_template": {
+    "author_born": 14,
+    "poem_author": 32,
+    "work_author": 26
+   },
+   "quiz_items": 0,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 47,
+   "mentioned_genres": [
+    "ballada",
+    "doston",
+    "hikoya",
+    "qissa",
+    "roman",
+    "topishmoq"
+   ],
+   "mentioned_prosody": [
+    "aruz",
+    "band",
+    "barmoq",
+    "bayt",
+    "misra",
+    "radif",
+    "turoq",
+    "vazn"
+   ]
+  },
+  "8-sinf-adabiyot": {
+   "book": "8-sinf-adabiyot",
+   "subject": "adabiyot",
+   "grade": 8,
+   "quality": "ocr",
+   "topic_quality": "pages",
+   "topics": 44,
+   "pages": 345,
+   "entities": 0,
+   "entities_by_kind": {},
+   "relations": 0,
+   "relations_by_type": {},
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 0,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 0,
+   "mentioned_genres": [],
+   "mentioned_prosody": []
+  },
+  "9-sinf-adabiyot": {
+   "book": "9-sinf-adabiyot",
+   "subject": "adabiyot",
+   "grade": 9,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 37,
+   "pages": 363,
+   "entities": 693,
+   "entities_by_kind": {
+    "author": 7,
+    "event": 100,
+    "exercise": 312,
+    "genre": 11,
+    "memorize": 3,
+    "movement": 2,
+    "poem": 122,
+    "prosody_term": 10,
+    "section": 37,
+    "topic": 36,
+    "translation": 8,
+    "work": 45
+   },
+   "relations": 661,
+   "relations_by_type": {
+    "in_topic": 644,
+    "wrote": 17
+   },
+   "seeds": 24,
+   "seeds_by_template": {
+    "author_born": 7,
+    "work_author": 17
+   },
+   "quiz_items": 315,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 36,
+   "mentioned_genres": [
+    "doston",
+    "drama",
+    "ertak",
+    "hikmat",
+    "hikoya",
+    "masnaviy",
+    "qissa",
+    "rivoyat",
+    "roman",
+    "ruboiy",
+    "topishmoq"
+   ],
+   "mentioned_prosody": [
+    "aruz",
+    "band",
+    "barmoq",
+    "bayt",
+    "misra",
+    "ohang",
+    "qofiya",
+    "radif",
+    "tajnis",
+    "vazn"
+   ]
+  },
+  "adabiyot-11-sinf-2-qism": {
+   "book": "adabiyot-11-sinf-2-qism",
+   "subject": "adabiyot",
+   "grade": 11,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 6,
+   "pages": 196,
+   "entities": 224,
+   "entities_by_kind": {
+    "author": 4,
+    "event": 23,
+    "exercise": 85,
+    "genre": 3,
+    "hero": 1,
+    "memorize": 2,
+    "movement": 1,
+    "poem": 67,
+    "prosody_term": 3,
+    "section": 6,
+    "topic": 5,
+    "translation": 2,
+    "work": 22
+   },
+   "relations": 303,
+   "relations_by_type": {
+    "authored_poem": 64,
+    "in_movement": 2,
+    "in_topic": 218,
+    "wrote": 19
+   },
+   "seeds": 87,
+   "seeds_by_template": {
+    "author_born": 4,
+    "poem_author": 64,
+    "work_author": 19
+   },
+   "quiz_items": 88,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 5,
+   "mentioned_genres": [
+    "drama",
+    "komediya",
+    "roman"
+   ],
+   "mentioned_prosody": [
+    "bayt",
+    "misra",
+    "tavze"
+   ]
+  }
+ },
+ "totals": {
+  "books": 8,
+  "entities": 2272,
+  "relations": 2386,
+  "seeds": 460,
+  "entities_by_kind": {
+   "author": 56,
+   "event": 453,
+   "exercise": 515,
+   "genre": 56,
+   "hero": 1,
+   "memorize": 7,
+   "movement": 8,
+   "poem": 393,
+   "prosody_term": 47,
+   "scholar": 1,
+   "section": 217,
+   "term": 4,
+   "topic": 192,
+   "translation": 19,
+   "work": 299,
+   "work_ref": 4
+  },
+  "relations_by_type": {
+   "authored_poem": 175,
+   "in_genre": 4,
+   "in_movement": 6,
+   "in_topic": 2026,
+   "wrote": 175
+  },
+  "seeds_by_template": {
+   "author_born": 56,
+   "genre_definition": 26,
+   "poem_author": 175,
+   "prosody_reference": 24,
+   "work_author": 175,
+   "work_genre": 4
+  },
+  "reference_elements": 38,
+  "reference_seeds": 50
+ }
+}

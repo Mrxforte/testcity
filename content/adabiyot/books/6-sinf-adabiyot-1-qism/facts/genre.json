@@ -1,0 +1,52 @@
+{
+ "book": "6-sinf-adabiyot-1-qism",
+ "kind": "genre",
+ "count": 5,
+ "items": [
+  {
+   "kind": "genre",
+   "page": 42,
+   "evidence": "Bu kitobni shuning uchun ham o‘ziga xos deyapmizki, unda bir necha nasriy janrlarda yaratilgan katta-kichik hikoyalar yagona syujet ipiga mohirlik bilan tizilgan.",
+   "name": "hikoya",
+   "statement": "Bu kitobni shuning uchun ham o‘ziga xos deyapmizki, unda bir necha nasriy janrlarda yaratilgan katta-kichik hikoyalar yagona syujet ipiga mohirlik bilan tizilgan.",
+   "book": "6-sinf-adabiyot-1-qism",
+   "grade": 6
+  },
+  {
+   "kind": "genre",
+   "page": 47,
+   "evidence": "Agar aksariyat yozuvchilar nasrdagi ijodini kichik janrlardan, masalan, hikoyalar yozish bilan boshlagan bo‘lsa, Turob To‘la birdaniga yirik qissaga qo‘l uradi.",
+   "name": "qissa",
+   "statement": "Agar aksariyat yozuvchilar nasrdagi ijodini kichik janrlardan, masalan, hikoyalar yozish bilan boshlagan bo‘lsa, Turob To‘la birdaniga yirik qissaga qo‘l uradi.",
+   "book": "6-sinf-adabiyot-1-qism",
+   "grade": 6
+  },
+  {
+   "kind": "genre",
+   "page": 93,
+   "evidence": "Deyarli barcha ertaklardagi umumiy jihat shundaki, ushbu janrga mansub asar qahramonlari og‘ir vaziyatga tushib qolganlarida, chigal muammoga duch kelganlarida, ularga qayerdandir madad yetib keladi.",
+   "name": "ertak",
+   "statement": "Deyarli barcha ertaklardagi umumiy jihat shundaki, ushbu janrga mansub asar qahramonlari og‘ir vaziyatga tushib qolganlarida, chigal muammoga duch kelganlarida, ularga qayerdandir madad yetib keladi.",
+   "book": "6-sinf-adabiyot-1-qism",
+   "grade": 6
+  },
+  {
+   "kind": "genre",
+   "page": 119,
+   "evidence": "Odil Yoqubov o‘zbek adabiyotida roman janrini rivojlantirishga ulkan hissa qo‘shgan adibdir.",
+   "name": "roman",
+   "statement": "Odil Yoqubov o‘zbek adabiyotida roman janrini rivojlantirishga ulkan hissa qo‘shgan adibdir.",
+   "book": "6-sinf-adabiyot-1-qism",
+   "grade": 6
+  },
+  {
+   "kind": "genre",
+   "page": 137,
+   "evidence": "Vohidov faqat she’r va dostonlar yozibgina qolmay, boshqa janrlarda ham barakali ijod qildi.",
+   "name": "doston",
+   "statement": "Vohidov faqat she’r va dostonlar yozibgina qolmay, boshqa janrlarda ham barakali ijod qildi.",
+   "book": "6-sinf-adabiyot-1-qism",
+   "grade": 6
+  }
+ ]
+}

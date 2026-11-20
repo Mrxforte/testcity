@@ -1,0 +1,55 @@
+{
+ "book": "6-sinf-adabiyot-2-qism",
+ "subject": "adabiyot",
+ "grade": 6,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 29,
+ "pages": 158,
+ "entities": 187,
+ "entities_by_kind": {
+  "author": 6,
+  "event": 56,
+  "exercise": 6,
+  "genre": 5,
+  "movement": 1,
+  "poem": 12,
+  "prosody_term": 3,
+  "section": 29,
+  "topic": 24,
+  "translation": 4,
+  "work": 40,
+  "work_ref": 1
+ },
+ "relations": 194,
+ "relations_by_type": {
+  "authored_poem": 2,
+  "in_genre": 1,
+  "in_movement": 1,
+  "in_topic": 163,
+  "wrote": 27
+ },
+ "seeds": 36,
+ "seeds_by_template": {
+  "author_born": 6,
+  "poem_author": 2,
+  "work_author": 27,
+  "work_genre": 1
+ },
+ "quiz_items": 6,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 24,
+ "mentioned_genres": [
+  "hikoya",
+  "masnaviy",
+  "qissa",
+  "roman",
+  "ruboiy"
+ ],
+ "mentioned_prosody": [
+  "bayt",
+  "misra",
+  "vazn"
+ ]
+}

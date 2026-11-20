@@ -1,23 +1,58 @@
-# Kontent papkalari (fanlar bo‘yicha)
+# Kontent papkalari (fanlar va sertifikatlar bo'yicha)
 
-> **Qoidalar:** [RULES.md](./RULES.md) — savol/test generatsiyasi uchun majburiy
-> qoidalar (darslikda uchramagan narsa bo‘yicha savol berilmaydi va h.k.).
+> **Qoidalar:** [RULES.md](./RULES.md) — global majburiy shartnoma (U1–U8, R1–R5,
+> profil sxemasi, status sikli, o'zgartirish protokoli).
+> **Tekshiruv:** `python content/tools/validate_structure.py` (0 xato — majburiy;
+> `--strict` faqat `status: active` uchun)
 
-Har bir fan alohida papkada turadi, fan ichida esa har bir kitob o‘z papkasida —
-matn, faktlar va testlar bir-biriga aralashmaydi.
+Har bir fan alohida papkada turadi va **o'z profili** bilan yoziladi — matn,
+faktlar, bilim grafi va savollar bir-biriga aralashmaydi. Sertifikatlar ham
+alohida profil bilan app'dagi `ExamProgram` ga bog'lanadi.
 
 ```
 content/
-  tarix/
-    books/<sinf>-sinf_<Fan_nomi>/{source,facts,generated}
-    banks/            (ixtiyoriy) siqilgan savol banklari
-    pdfs/             (ixtiyoriy) darslik PDF nusxalari
-  fizika/             mavjud fan — bilim grafi: fizika/README.md
-  kimyo/              mavjud fan — 21 fakt turi, reaksiya/modda grafi: kimyo/README.md
-  kimyo/              yangi fan — xuddi shu tuzilma
-  informatika/        yangi fan — xuddi shu tuzilma
-  tools/              umumiy skriptlar (pdf_to_text, extract_mavzu_book, ...)
+  RULES.md                 global qoida (yagona manba)
+  <fan>/
+    PROFILE.json           fan shartnomasi: fakt turlari, yo'nalishlar, manbalar, sifat
+    README.md              inson uchun izoh (nima bor, nima yo'q)
+    books/<sinf>_<Nomi>/
+      source/              matn (<<<PAGE n>>>) + topics.json
+      facts/               strukturali faktlar (kind_files yoki chapter_files)
+      knowledge/           entities/relations/seeds/quiz_items + stats.json
+    knowledge/             fan darajasidagi birlashma
+    banks/                 siqilgan savol banklari + manifest.json
+    reference/             ma'lumotnoma (masalan, periodic_table.json)
+  certificates/<kod>.json  milliy sertifikat / attestatsiya / SAT / IELTS / TOEFL / CEFR
+  tools/                   pdf_to_text, extract_*_facts, build_knowledge_graph, validate_structure
 ```
+
+## Amaldagi fanlar
+
+| Fan | `facts_layout` | Savol manbasi | `status` |
+|---|---|---|---|
+| `tarix` | `chapter_files` | `banks/*.ndjson.xz` + `manifest.json` | `active` |
+| `kimyo` | `kind_files` | `knowledge/seeds.jsonl` (graf) | `questions` |
+| `fizika` | `kind_files` | `knowledge/seeds.jsonl` (graf) | `questions` |
+| `biologiya` | `kind_files` | `knowledge/seeds.jsonl` (graf) | `questions` |
+| `adabiyot` | `kind_files` | `knowledge/seeds.jsonl` (graf) | `questions` |
+| `matematika` | `kind_files` | hali yo'q (reja) | `planned` |
+
+`status` faqat haqiqiy holatni ko'rsatadi: `active` bo'lish uchun barcha sifat
+qarzlari (gate-ogohlantirishlar) yopilgan bo'lishi shart.
+
+## Profil bilan ishlash
+
+```bash
+# shartnomani tekshirish (xato bo'lsa exit code 1)
+python content/tools/validate_structure.py
+python content/tools/validate_structure.py --strict --subject kimyo
+
+# yangi fan uchun PROFILE.json skeletini yaratish (mavjud fayllarga tegmaydi)
+python content/tools/validate_structure.py --subject informatika --write-profiles
+```
+
+Yangi fan qo'shish tartibi — [RULES.md](./RULES.md) 5-bo'lim; yangi sertifikat
+yoki yo'nalish — 6-bo'lim. PDF kelganda avval profil yangilanadi (7-bo'lim).
 
 ## PDF → matn
 
@@ -39,7 +74,8 @@ Qoidalar:
 
 - `--subject` berilmasa va `--out` ham berilmasa — matn ekranga chiqadi.
 - Natija `<<<PAGE n>>>` belgilari bilan yoziladi: keyingi qadam
-  `content/tools/extract_mavzu_book.py` (mavzularga bo‘lish).
+  `content/tools/extract_mavzu_book.py` (mavzularga bo'lish).
+- Kimyo/fizika formulalari uchun `--engine pymupdf` (indekslar saqlanadi).
 - Skan (matn qatlamisiz) PDF uchun `content/tools/ocr_pdf_book.py` ishlatiladi —
-  `pdf_to_text` bunday sahifalar sonini ogohlantirib ko‘rsatadi.
-- **PDF faylning o‘zi `content/` ichiga ko‘chirilmaydi** — repoda faqat matn saqlanadi.
+  `pdf_to_text` bunday sahifalar sonini ogohlantirib ko'rsatadi.
+- **PDF faylning o'zi `content/` ichiga ko'chirilmaydi** — repoda faqat matn saqlanadi (U6).

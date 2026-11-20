@@ -31,7 +31,7 @@ TOPICS = [
 
 
 def fact(kind: str, **fields) -> dict:
-    record = {"kind": kind, "page": 1, "evidence": "iqtibos matni darslikdan", "book": "9-sinf_Fizika"}
+    record = {"kind": kind, "page": 1, "evidence": "iqtibos matni darslikdan", "book": "10-sinf_Fizika"}
     record.update(fields)
     return record
 
@@ -89,7 +89,8 @@ class GraphTests(SimpleTestCase):
         cls.kg = load_tool()
         cls.tmp = TemporaryDirectory()
         root = Path(cls.tmp.name)
-        cls.book = root / "9-sinf_Fizika"
+        # 10-sinf — matn qatlami bor kitob: OCR kitoblarda savol chiqmaydi (RULES.md R2)
+        cls.book = root / "10-sinf_Fizika"
         (cls.book / "source").mkdir(parents=True)
         (cls.book / "facts").mkdir()
         (cls.book / "source" / "Fizika.txt").write_text(SOURCE, encoding="utf-8")
@@ -110,7 +111,7 @@ class GraphTests(SimpleTestCase):
     def test_entities_have_ids_topic_and_evidence(self):
         quantity = self.entities_of("quantity")[0]
 
-        self.assertTrue(quantity["id"].startswith("9-sinf-fizika:quantity:"))
+        self.assertTrue(quantity["id"].startswith("10-sinf-fizika:quantity:"))
         self.assertEqual(quantity["topic"], 1)
         self.assertTrue(quantity["evidence"])
 

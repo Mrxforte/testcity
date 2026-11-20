@@ -1,0 +1,318 @@
+{
+  "code": "fizika",
+  "name": "Fizika",
+  "version": "1.1.0",
+  "updated": "2026-11-21",
+  "status": "questions",
+  "category": "natural",
+  "catalog_subject": "fizika",
+  "archetype": "fact_extraction",
+  "evidence_policy": "textbook",
+  "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "facts_layout": "kind_files",
+  "books": [
+    "10-sinf_Fizika",
+    "11-sinf_Fizika",
+    "6-sinf_Fizika",
+    "7-sinf_Fizika",
+    "8-sinf_Fizika",
+    "9-sinf_Fizika"
+  ],
+  "source_requirements": {
+    "text": true,
+    "topics": true,
+    "note": ""
+  },
+  "record_contract": {
+    "required": [
+      "kind",
+      "page",
+      "evidence",
+      "book"
+    ],
+    "evidence_min_chars": 12,
+    "blocked_quality": [
+      "ocr"
+    ]
+  },
+  "fact_kinds": {
+    "application": {
+      "required": [
+        "statement"
+      ],
+      "questionable": true
+    },
+    "constant": {
+      "required": [
+        "symbol",
+        "value",
+        "unit"
+      ],
+      "questionable": true
+    },
+    "definition": {
+      "required": [
+        "term",
+        "definition"
+      ],
+      "questionable": true
+    },
+    "device": {
+      "required": [
+        "name",
+        "usage"
+      ],
+      "questionable": true
+    },
+    "experiment": {
+      "required": [
+        "description"
+      ],
+      "questionable": true
+    },
+    "figure": {
+      "required": [
+        "number",
+        "caption"
+      ],
+      "questionable": true
+    },
+    "formula": {
+      "required": [
+        "lhs",
+        "rhs",
+        "expression"
+      ],
+      "questionable": true
+    },
+    "history": {
+      "required": [
+        "year",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "lab_work": {
+      "required": [
+        "title"
+      ],
+      "questionable": true
+    },
+    "law": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "mcq": {
+      "required": [
+        "number",
+        "question",
+        "options"
+      ],
+      "questionable": true
+    },
+    "phenomenon": {
+      "required": [
+        "name",
+        "description"
+      ],
+      "questionable": true
+    },
+    "problem": {
+      "required": [
+        "number",
+        "statement",
+        "answer"
+      ],
+      "questionable": true
+    },
+    "quantity": {
+      "required": [
+        "name",
+        "description",
+        "unit"
+      ],
+      "questionable": true
+    },
+    "relationship": {
+      "required": [
+        "law",
+        "formula"
+      ],
+      "questionable": true
+    },
+    "scientist": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "table": {
+      "required": [
+        "number",
+        "caption"
+      ],
+      "questionable": true
+    },
+    "unit": {
+      "required": [
+        "name",
+        "symbol",
+        "equivalence"
+      ],
+      "questionable": true
+    },
+    "classification": {
+      "required": [
+        "concept",
+        "items"
+      ],
+      "questionable": true
+    },
+    "task": {
+      "required": [
+        "task"
+      ],
+      "questionable": true
+    }
+  },
+  "directions": [
+    {
+      "code": "FORMULA",
+      "name": "Formulalar",
+      "source_kinds": [
+        "formula",
+        "relationship"
+      ]
+    },
+    {
+      "code": "QUANTITY",
+      "name": "Kattalik va birliklar",
+      "source_kinds": [
+        "quantity",
+        "unit",
+        "constant"
+      ]
+    },
+    {
+      "code": "LAW",
+      "name": "Qonunlar",
+      "source_kinds": [
+        "law",
+        "relationship"
+      ]
+    },
+    {
+      "code": "DEVICE",
+      "name": "Asboblar va tajribalar",
+      "source_kinds": [
+        "device",
+        "experiment",
+        "lab_work"
+      ]
+    },
+    {
+      "code": "PHENOMENON",
+      "name": "Hodisalar",
+      "source_kinds": [
+        "phenomenon"
+      ]
+    },
+    {
+      "code": "TERM",
+      "name": "Tushunchalar",
+      "source_kinds": [
+        "definition",
+        "classification",
+        "scientist"
+      ]
+    },
+    {
+      "code": "CALCULATION",
+      "name": "Masala va testlar",
+      "source_kinds": [
+        "problem",
+        "mcq",
+        "task",
+        "formula"
+      ]
+    },
+    {
+      "code": "HISTORY",
+      "name": "Kashfiyotlar tarixi",
+      "source_kinds": [
+        "history",
+        "scientist"
+      ]
+    }
+  ],
+  "generators": [
+    "seed_templates"
+  ],
+  "knowledge": {
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": [
+      "constant_value",
+      "law_scientist",
+      "book_mcq",
+      "quantity_unit",
+      "term_definition"
+    ]
+  },
+  "references": [],
+  "certificates": [],
+  "sources": {
+    "extractor": "content/tools/extract_physics_facts.py",
+    "graph": "content/tools/build_knowledge_graph.py",
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject fizika --book <kitob>",
+      "python content/tools/extract_physics_facts.py --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject fizika"
+    ]
+  },
+  "quality": {
+    "ocr_books": [
+      "8-sinf_Fizika",
+      "9-sinf_Fizika"
+    ],
+    "notes": [
+      "OCR kitoblarda `problem` javoblari va `constant` qiymatlari ishonchsizroq.",
+      "Sonli savollar `constant.value`/`si_value` normallashtirilgan qiymatlarga tayanadi."
+    ]
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-21",
+      "change": "Amaliyotdan avtomatik olindi"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-21",
+      "change": "Arxetip `fact_extraction` va generatorlar registrga bog'landi (RULES.md 3.5-3.6)."
+    }
+  ]
+}

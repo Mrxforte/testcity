@@ -1,0 +1,116 @@
+{
+  "code": "milliy-sertifikat-tarix",
+  "name": "Milliy sertifikat — Tarix",
+  "status": "active",
+  "family": "national",
+  "kind": "national_certificate",
+  "subject": "tarix",
+  "grades": [
+    11
+  ],
+  "duration_minutes": 120,
+  "sections": [
+    {
+      "code": "test",
+      "name": "Test savollari",
+      "max_score": 70,
+      "question_count": 35,
+      "time_limit_minutes": 70,
+      "source": {
+        "kinds": [
+          "date_event",
+          "person",
+          "term",
+          "place",
+          "cause",
+          "number"
+        ],
+        "directions": [
+          "EVENT",
+          "PERSON",
+          "YEAR",
+          "CITY",
+          "WAR",
+          "FACT",
+          "LOGICAL"
+        ]
+      }
+    },
+    {
+      "code": "amaliy",
+      "name": "Amaliy topshiriqlar",
+      "max_score": 30,
+      "question_count": 3,
+      "time_limit_minutes": 50,
+      "source": {
+        "kinds": [
+          "term",
+          "cause",
+          "date_event"
+        ],
+        "directions": [
+          "EVENT",
+          "LOGICAL"
+        ]
+      }
+    }
+  ],
+  "score_mode": "sum",
+  "total_score": 100,
+  "passing_score": 60,
+  "bands": [
+    {
+      "label": "A toifa",
+      "min_score": 80,
+      "max_score": 100
+    },
+    {
+      "label": "B toifa",
+      "min_score": 70,
+      "max_score": 79.99
+    },
+    {
+      "label": "C toifa",
+      "min_score": 60,
+      "max_score": 69.99
+    },
+    {
+      "label": "Sertifikatsiz",
+      "min_score": 0,
+      "max_score": 59.99
+    }
+  ],
+  "content": {
+    "status": "ready",
+    "policy": "textbook",
+    "required_artifacts": [
+      "tarix/banks/manifest.json",
+      "tarix/books/*/facts",
+      "tarix/books/*/source/topics.json"
+    ],
+    "note": "Savollar faqat darslik faktlaridan (evidence+page) tuziladi; R1–R4 amal qiladi."
+  },
+  "gates": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-11-21",
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-21",
+      "change": "Sertifikat profili app'dagi ExamProgram va domain baholash qoidalaridan olindi."
+    }
+  ]
+}

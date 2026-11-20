@@ -1,0 +1,46 @@
+{
+ "book": "5-sinf-biologiya",
+ "subject": "biologiya",
+ "grade": 5,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 17,
+ "pages": 94,
+ "entities": 159,
+ "entities_by_kind": {
+  "application": 34,
+  "biomolecule": 4,
+  "disease": 4,
+  "event": 4,
+  "experiment": 14,
+  "feeding": 7,
+  "figure": 50,
+  "hormone": 1,
+  "organelle": 9,
+  "process": 4,
+  "role": 4,
+  "scientist": 1,
+  "term": 5,
+  "topic": 16,
+  "vitamin": 2
+ },
+ "relations": 147,
+ "relations_by_type": {
+  "in_topic": 143,
+  "used_in": 4
+ },
+ "seeds": 71,
+ "seeds_by_template": {
+  "figure_caption": 50,
+  "section_title": 17,
+  "term_definition": 4
+ },
+ "quiz_items": 50,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 16,
+ "mentioned_vitamins": [
+  "a",
+  "c"
+ ]
+}

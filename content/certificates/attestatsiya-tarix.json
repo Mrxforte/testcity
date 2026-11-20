@@ -1,0 +1,109 @@
+{
+  "code": "attestatsiya-tarix",
+  "name": "Attestatsiya — Tarix",
+  "status": "active",
+  "family": "national",
+  "kind": "attestation",
+  "subject": "tarix",
+  "grades": [
+    11
+  ],
+  "duration_minutes": 90,
+  "sections": [
+    {
+      "code": "test",
+      "name": "Test savollari",
+      "max_score": 80,
+      "question_count": 40,
+      "time_limit_minutes": 60,
+      "source": {
+        "kinds": [
+          "date_event",
+          "person",
+          "term",
+          "place",
+          "cause",
+          "number"
+        ],
+        "directions": [
+          "EVENT",
+          "PERSON",
+          "YEAR",
+          "CITY",
+          "WAR",
+          "FACT",
+          "LOGICAL"
+        ]
+      }
+    },
+    {
+      "code": "amaliy",
+      "name": "Amaliy topshiriq",
+      "max_score": 20,
+      "question_count": 2,
+      "time_limit_minutes": 30,
+      "source": {
+        "kinds": [
+          "term",
+          "cause",
+          "date_event"
+        ],
+        "directions": [
+          "EVENT",
+          "LOGICAL"
+        ]
+      }
+    }
+  ],
+  "score_mode": "sum",
+  "total_score": 100,
+  "passing_score": 60,
+  "bands": [
+    {
+      "label": "Yuqori",
+      "min_score": 86,
+      "max_score": 100
+    },
+    {
+      "label": "O'rta",
+      "min_score": 66,
+      "max_score": 85.99
+    },
+    {
+      "label": "Past",
+      "min_score": 0,
+      "max_score": 65.99
+    }
+  ],
+  "content": {
+    "status": "ready",
+    "policy": "textbook",
+    "required_artifacts": [
+      "tarix/banks/manifest.json"
+    ],
+    "note": "Attestatsiya milliy sertifikat bazasidan foydalanadi, bo'lim nisbatlari boshqacha."
+  },
+  "gates": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-11-21",
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-21",
+      "change": "Sertifikat profili app'dagi ExamProgram va domain baholash qoidalaridan olindi."
+    }
+  ]
+}

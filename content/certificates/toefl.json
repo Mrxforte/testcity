@@ -1,0 +1,92 @@
+{
+  "code": "toefl",
+  "name": "TOEFL iBT",
+  "status": "planned",
+  "family": "international",
+  "kind": "toefl",
+  "subject": null,
+  "grades": [
+    10,
+    11
+  ],
+  "duration_minutes": 180,
+  "sections": [
+    {
+      "code": "reading",
+      "name": "Reading",
+      "max_score": 30,
+      "question_count": 30,
+      "time_limit_minutes": 54,
+      "source": {
+        "external": true,
+        "kinds": [],
+        "directions": []
+      }
+    },
+    {
+      "code": "listening",
+      "name": "Listening",
+      "max_score": 30,
+      "question_count": 28,
+      "time_limit_minutes": 41,
+      "source": {
+        "external": true,
+        "kinds": [],
+        "directions": []
+      }
+    },
+    {
+      "code": "speaking",
+      "name": "Speaking",
+      "max_score": 30,
+      "question_count": 4,
+      "time_limit_minutes": 17,
+      "source": {
+        "external": true,
+        "kinds": [],
+        "directions": []
+      }
+    },
+    {
+      "code": "writing",
+      "name": "Writing",
+      "max_score": 30,
+      "question_count": 2,
+      "time_limit_minutes": 50,
+      "source": {
+        "external": true,
+        "kinds": [],
+        "directions": []
+      }
+    }
+  ],
+  "score_mode": "sum",
+  "total_score": 120,
+  "content": {
+    "status": "planned",
+    "policy": "original",
+    "required_artifacts": [
+      "content/certificates/toefl/<section>/*.json"
+    ],
+    "note": "Bo'limlar yig'indisi 120 ball; CEFR xaritasi domain'da."
+  },
+  "gates": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-11-21",
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-21",
+      "change": "Sertifikat profili app'dagi ExamProgram va domain baholash qoidalaridan olindi."
+    }
+  ]
+}

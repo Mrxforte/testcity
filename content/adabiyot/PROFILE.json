@@ -1,0 +1,281 @@
+{
+  "code": "adabiyot",
+  "name": "Adabiyot",
+  "version": "1.1.0",
+  "updated": "2026-11-21",
+  "status": "questions",
+  "category": "humanities",
+  "catalog_subject": "adabiyot",
+  "archetype": "fact_extraction",
+  "evidence_policy": "textbook",
+  "grades": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "facts_layout": "kind_files",
+  "books": [
+    "10-sinf-adabiyot-2-qism",
+    "5-sinf-adabiyot",
+    "6-sinf-adabiyot-1-qism",
+    "6-sinf-adabiyot-2-qism",
+    "7-sinf-adabiyot",
+    "8-sinf-adabiyot",
+    "9-sinf-adabiyot",
+    "adabiyot-11-sinf-2-qism"
+  ],
+  "source_requirements": {
+    "text": true,
+    "topics": false,
+    "note": "topics.json yo'q: 10-sinf-adabiyot-2-qism, 5-sinf-adabiyot, 6-sinf-adabiyot-1-qism, 6-sinf-adabiyot-2-qism, 7-sinf-adabiyot, 8-sinf-adabiyot, 9-sinf-adabiyot, adabiyot-11-sinf-2-qism"
+  },
+  "record_contract": {
+    "required": [
+      "kind",
+      "page",
+      "evidence",
+      "book"
+    ],
+    "evidence_min_chars": 12,
+    "blocked_quality": [
+      "ocr"
+    ]
+  },
+  "fact_kinds": {
+    "author": {
+      "required": [
+        "name",
+        "born",
+        "died"
+      ],
+      "questionable": true
+    },
+    "definition": {
+      "required": [
+        "term",
+        "definition"
+      ],
+      "questionable": true
+    },
+    "exercise": {
+      "required": [
+        "task",
+        "number"
+      ],
+      "questionable": true
+    },
+    "history": {
+      "required": [
+        "year",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "memorize": {
+      "required": [
+        "task"
+      ],
+      "questionable": true
+    },
+    "movement": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "poem": {
+      "required": [
+        "lines",
+        "text"
+      ],
+      "questionable": true
+    },
+    "prosody": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "scholar": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "section": {
+      "required": [
+        "title"
+      ],
+      "questionable": false
+    },
+    "translation": {
+      "required": [
+        "statement"
+      ],
+      "questionable": true
+    },
+    "work": {
+      "required": [
+        "title"
+      ],
+      "questionable": true
+    },
+    "genre": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "work_genre": {
+      "required": [
+        "title",
+        "genre"
+      ],
+      "questionable": true
+    },
+    "hero": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    }
+  },
+  "directions": [
+    {
+      "code": "AUTHOR",
+      "name": "Mualliflar",
+      "source_kinds": [
+        "author"
+      ]
+    },
+    {
+      "code": "WORK",
+      "name": "Asarlar",
+      "source_kinds": [
+        "work",
+        "work_genre"
+      ]
+    },
+    {
+      "code": "GENRE",
+      "name": "Janrlar",
+      "source_kinds": [
+        "genre",
+        "work_genre"
+      ]
+    },
+    {
+      "code": "POETRY",
+      "name": "She'riyat",
+      "source_kinds": [
+        "poem",
+        "prosody"
+      ]
+    },
+    {
+      "code": "TERM",
+      "name": "Adabiy tushunchalar",
+      "source_kinds": [
+        "definition",
+        "movement",
+        "scholar"
+      ]
+    },
+    {
+      "code": "HISTORY",
+      "name": "Adabiy jarayon va tarjima",
+      "source_kinds": [
+        "history",
+        "translation"
+      ]
+    },
+    {
+      "code": "PRACTICE",
+      "name": "Savol va topshiriqlar",
+      "source_kinds": [
+        "exercise",
+        "memorize",
+        "hero"
+      ]
+    }
+  ],
+  "generators": [
+    "seed_templates"
+  ],
+  "knowledge": {
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "reference.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": [
+      "author_born",
+      "genre_definition",
+      "poem_author",
+      "prosody_reference",
+      "work_author",
+      "work_genre"
+    ]
+  },
+  "references": [
+    {
+      "path": "reference/genres.json",
+      "rule": "R1"
+    },
+    {
+      "path": "reference/prosody.json",
+      "rule": "R1"
+    }
+  ],
+  "certificates": [],
+  "sources": {
+    "extractor": "content/tools/extract_literature_facts.py",
+    "graph": "content/tools/build_knowledge_graph.py",
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject adabiyot --book <kitob>",
+      "python content/tools/extract_literature_facts.py --book <kitob>"
+    ]
+  },
+  "quality": {
+    "ocr_books": [],
+    "notes": [
+      "Graf va seeds qurilgan; `active` uchun sifat qarzlari yopilishi kerak.",
+      "Ba'zi kitoblarda `source/topics.json` yo'q (matn bo'linmagan) — profil `source_requirements.topics=false`."
+    ]
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-21",
+      "change": "Amaliyotdan avtomatik olindi"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-21",
+      "change": "`poem_author` savol shabloni qo'shildi"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-21",
+      "change": "Arxetip `fact_extraction` va generatorlar registrga bog'landi (RULES.md 3.5-3.6)."
+    }
+  ]
+}

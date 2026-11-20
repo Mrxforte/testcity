@@ -1,0 +1,52 @@
+{
+ "book": "adabiyot-11-sinf-2-qism",
+ "subject": "adabiyot",
+ "grade": 11,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 6,
+ "pages": 196,
+ "entities": 224,
+ "entities_by_kind": {
+  "author": 4,
+  "event": 23,
+  "exercise": 85,
+  "genre": 3,
+  "hero": 1,
+  "memorize": 2,
+  "movement": 1,
+  "poem": 67,
+  "prosody_term": 3,
+  "section": 6,
+  "topic": 5,
+  "translation": 2,
+  "work": 22
+ },
+ "relations": 303,
+ "relations_by_type": {
+  "authored_poem": 64,
+  "in_movement": 2,
+  "in_topic": 218,
+  "wrote": 19
+ },
+ "seeds": 87,
+ "seeds_by_template": {
+  "author_born": 4,
+  "poem_author": 64,
+  "work_author": 19
+ },
+ "quiz_items": 88,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 5,
+ "mentioned_genres": [
+  "drama",
+  "komediya",
+  "roman"
+ ],
+ "mentioned_prosody": [
+  "bayt",
+  "misra",
+  "tavze"
+ ]
+}

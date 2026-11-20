@@ -1,0 +1,47 @@
+{
+ "book": "10-sinf-adabiyot-2-qism",
+ "subject": "adabiyot",
+ "grade": 10,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 23,
+ "pages": 179,
+ "entities": 213,
+ "entities_by_kind": {
+  "author": 8,
+  "event": 29,
+  "exercise": 86,
+  "memorize": 1,
+  "movement": 1,
+  "poem": 7,
+  "prosody_term": 6,
+  "scholar": 1,
+  "section": 23,
+  "topic": 21,
+  "translation": 2,
+  "work": 28
+ },
+ "relations": 203,
+ "relations_by_type": {
+  "in_topic": 190,
+  "wrote": 13
+ },
+ "seeds": 21,
+ "seeds_by_template": {
+  "author_born": 8,
+  "work_author": 13
+ },
+ "quiz_items": 87,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 21,
+ "mentioned_genres": [],
+ "mentioned_prosody": [
+  "aruz",
+  "bahr",
+  "band",
+  "bayt",
+  "misra",
+  "vazn"
+ ]
+}

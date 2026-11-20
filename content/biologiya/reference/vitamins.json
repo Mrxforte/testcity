@@ -1,0 +1,19 @@
+{
+ "source": "Umumiy o'rta ta'lim biologiya darsliklari (vitaminlar bo'limi)",
+ "note": "Ma'lumotnoma. content/RULES.md R1 qoidasi bo'yicha faqat darsliklarda uchragan vitaminlar bo'yicha savol beriladi.",
+ "items": [
+  {"letter": "A", "name_uz": "retinol", "name_en": "retinol", "type": "yog'da eriydigan", "sources": "sabzi, jigar, sariyog', tuxum sarig'i, baliq yog'i", "function": "ko'rish pigmenti rodopsin hosil bo'lishi, teri va shilliq pardalarning tiklanishi", "deficiency": "kechqurun ko'rlik (tovuq ko'rligi)"},
+  {"letter": "B1", "name_uz": "tiamin", "name_en": "thiamine", "type": "suvda eriydigan", "sources": "g'alla donalari, guruch kepagi, dukkaklilar", "function": "uglevodlar almashinuvi, nerv sistemasining normal faoliyati", "deficiency": "beri-beri, polinevrit"},
+  {"letter": "B2", "name_uz": "riboflavin", "name_en": "riboflavin", "type": "suvda eriydigan", "sources": "sut, tuxum, jigar, yashil sabzavotlar", "function": "oksidlanish-qaytarilish reaksiyalarida koferment sifatida qatnashadi", "deficiency": "teri va shilliq pardalarning yallig'lanishi, stomatit"},
+  {"letter": "B3", "name_uz": "nikotin kislotasi (PP)", "name_en": "niacin", "type": "suvda eriydigan", "sources": "go'sht, jigar, bug'doy, dukkaklilar", "function": "nafas olish fermentlari tarkibida NAD va NADF kofermenti", "deficiency": "pellagra"},
+  {"letter": "B5", "name_uz": "pantoten kislota", "name_en": "pantothenic acid", "type": "suvda eriydigan", "sources": "jigar, tuxum, dukkaklilar, don mahsulotlari", "function": "koenzim A tarkibiga kiradi, moddalar almashinuvida qatnashadi", "deficiency": "dermatit, umumiy holsizlik"},
+  {"letter": "B6", "name_uz": "piridoksin", "name_en": "pyridoxine", "type": "suvda eriydigan", "sources": "go'sht, baliq, don mahsulotlari, banan", "function": "aminokislotalar almashinuvi va gemoglobin sintezi", "deficiency": "dermatit, kamqonlik"},
+  {"letter": "B9", "name_uz": "foliy kislotasi", "name_en": "folic acid", "type": "suvda eriydigan", "sources": "yashil bargli sabzavotlar, jigar, dukkaklilar", "function": "DNK sintezi va hujayralarning bo'linishi", "deficiency": "kamqonlik, homila rivojlanishining buzilishi"},
+  {"letter": "B12", "name_uz": "kobalamin", "name_en": "cobalamin", "type": "suvda eriydigan", "sources": "jigar, go'sht, baliq, sut mahsulotlari", "function": "eritrotsitlarning yetilishi va nerv sistemasining faoliyati", "deficiency": "zararli kamqonlik"},
+  {"letter": "C", "name_uz": "askorbin kislota", "name_en": "ascorbic acid", "type": "suvda eriydigan", "sources": "limon, qora smorodina, itburun, karam, kartoshka", "function": "kollagen sintezi, antioksidant himoya, immunitetni oshirish", "deficiency": "iskorbut (tsinga)"},
+  {"letter": "D", "name_uz": "kalsiferol", "name_en": "calciferol", "type": "yog'da eriydigan", "sources": "baliq yog'i, tuxum sarig'i, quyosh nuri ta'sirida terida hosil bo'ladi", "function": "kaltsiy va fosfor almashinuvini boshqaradi, suyaklarning shakllanishini ta'minlaydi", "deficiency": "raxit (bolalarda), osteoporoz (kattalarda)"},
+  {"letter": "E", "name_uz": "tokoferol", "name_en": "tocopherol", "type": "yog'da eriydigan", "sources": "o'simlik yog'lari, yong'oq, unib chiqqan don urug'lari", "function": "antioksidant, jinsiy funksiyaning saqlanishi", "deficiency": "mushak distrofiyasi, jinsiy funksiyaning buzilishi"},
+  {"letter": "H", "name_uz": "biotin", "name_en": "biotin", "type": "suvda eriydigan", "sources": "jigar, tuxum sarig'i, yong'oq, sabzavotlar", "function": "karboksillash reaksiyalarida koferment bo'lib qatnashadi", "deficiency": "dermatit, soch to'kilishi"},
+  {"letter": "K", "name_uz": "filoxinon", "name_en": "phylloquinone", "type": "yog'da eriydigan", "sources": "yashil bargli sabzavotlar, jigar, ichak mikroflorasi", "function": "qon ivish omillarining sintezida qatnashadi", "deficiency": "qon ivishining buzilishi"}
+ ]
+}

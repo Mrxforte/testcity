@@ -1,0 +1,52 @@
+{
+ "book": "11-sinf-biologiya",
+ "kind": "scientist",
+ "count": 5,
+ "items": [
+  {
+   "kind": "scientist",
+   "page": 7,
+   "evidence": "«Ekologiya» (yunoncha «oikos» – uy, boshpana, «logos» – fan, ta’lim berish) atamasi birinchi marta fanga 1866-yilda nemis olimi Ernest Gekkel tomonidan kiritilgan.",
+   "name": "Gekkel",
+   "statement": "«Ekologiya» (yunoncha «oikos» – uy, boshpana, «logos» – fan, ta’lim berish) atamasi birinchi marta fanga 1866-yilda nemis olimi Ernest Gekkel tomonidan kiritilgan.",
+   "book": "11-sinf-biologiya",
+   "grade": 11
+  },
+  {
+   "kind": "scientist",
+   "page": 24,
+   "evidence": "«Organizm – muhit» tizimidagi asosiy qonuniyatlar V.I.Vernadskiy tomo nidan kashf etilgan bo‘lib, organizm va uning yashash muhiti birligi qonuni deb ataladi.",
+   "name": "Vernadskiy",
+   "statement": "«Organizm – muhit» tizimidagi asosiy qonuniyatlar V.I.Vernadskiy tomo nidan kashf etilgan bo‘lib, organizm va uning yashash muhiti birligi qonuni deb ataladi.",
+   "book": "11-sinf-biologiya",
+   "grade": 11
+  },
+  {
+   "kind": "scientist",
+   "page": 103,
+   "evidence": "Elton aniqlagan va ekologik piramida qoidasi deb atagan.",
+   "name": "Elton",
+   "statement": "Elton aniqlagan va ekologik piramida qoidasi deb atagan.",
+   "book": "11-sinf-biologiya",
+   "grade": 11
+  },
+  {
+   "kind": "scientist",
+   "page": 133,
+   "evidence": "Akademik V.I.Vernadskiy biosfera haqidagi ta’limotni yaratgan (36-rasm).",
+   "name": "Vernadskiy",
+   "statement": "Akademik V.I.Vernadskiy biosfera haqidagi ta’limotni yaratgan (36-rasm).",
+   "book": "11-sinf-biologiya",
+   "grade": 11
+  },
+  {
+   "kind": "scientist",
+   "page": 140,
+   "evidence": "V.I.Vernadskiy biosferani tashkil etuvchi komponentlarni kelib chiqishiga ko‘ra guruhlarga ajratishni taklif etdi va yettita bir-biridan farqli, lekin o‘zaro bog‘liq guruhlarni aniqladi.",
+   "name": "Vernadskiy",
+   "statement": "V.I.Vernadskiy biosferani tashkil etuvchi komponentlarni kelib chiqishiga ko‘ra guruhlarga ajratishni taklif etdi va yettita bir-biridan farqli, lekin o‘zaro bog‘liq guruhlarni aniqladi.",
+   "book": "11-sinf-biologiya",
+   "grade": 11
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+  "code": "tarix",
+  "name": "Tarix",
+  "version": "1.2.0",
+  "updated": "2026-11-21",
+  "status": "active",
+  "category": "humanities",
+  "catalog_subject": "tarix",
+  "archetype": "fact_extraction",
+  "evidence_policy": "textbook",
+  "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "facts_layout": "chapter_files",
+  "books": [
+    "10-sinf_Jahon_tarixi",
+    "10-sinf_Ozbekiston_tarixi",
+    "11-sinf_Jahon_tarixi",
+    "11-sinf_Ozbekiston_tarixi",
+    "6-sinf_Qadimgi_dunyo_tarixi",
+    "7-sinf_Jahon_tarixi",
+    "7-sinf_Ozbekiston_tarixi",
+    "8-sinf_Jahon_tarixi",
+    "8-sinf_Ozbekiston_tarixi",
+    "9-sinf_Jahon_tarixi",
+    "9-sinf_Ozbekiston_tarixi"
+  ],
+  "source_requirements": {
+    "text": true,
+    "topics": true,
+    "note": ""
+  },
+  "deviations": [
+    {
+      "code": "facts_layout",
+      "value": "chapter_files",
+      "reason": "Tarix faktlari bob fayllarida (chA.json...) saqlanadi, har mavzuning o'z sahifasi bor."
+    },
+    {
+      "code": "generator",
+      "value": "seed_templates",
+      "reason": "Tarix graf seed o'rniga to'liq 100 000 talik bank quradi (book_bank)."
+    }
+  ],
+  "record_contract": {
+    "required": [
+      "kind",
+      "evidence"
+    ],
+    "evidence_min_chars": 12,
+    "blocked_quality": [
+      "ocr"
+    ],
+    "topic_required": [
+      "number",
+      "title",
+      "page",
+      "items"
+    ]
+  },
+  "fact_kinds": {
+    "date_event": {
+      "required": [
+        "date",
+        "date_label",
+        "event"
+      ],
+      "questionable": true
+    },
+    "person": {
+      "required": [
+        "person",
+        "role",
+        "activity"
+      ],
+      "questionable": true
+    },
+    "term": {
+      "required": [
+        "term",
+        "definition"
+      ],
+      "questionable": true
+    },
+    "place": {
+      "required": [
+        "place",
+        "event"
+      ],
+      "questionable": true
+    },
+    "cause": {
+      "required": [
+        "cause",
+        "effect"
+      ],
+      "questionable": true
+    },
+    "number": {
+      "required": [
+        "number",
+        "unit",
+        "meaning"
+      ],
+      "questionable": true
+    }
+  },
+  "directions": [
+    {
+      "code": "EVENT",
+      "name": "Tarixiy voqealar",
+      "source_kinds": [
+        "date_event",
+        "cause",
+        "term"
+      ],
+      "combinations": [
+        "CAUSE_TO_EFFECT",
+        "EFFECT_TO_CAUSE",
+        "SOURCE_BASED",
+        "MAIN_CAUSE",
+        "TERM_TO_DEFINITION",
+        "DEFINITION_TO_TERM"
+      ]
+    },
+    {
+      "code": "PERSON",
+      "name": "Tarixiy shaxslar",
+      "source_kinds": [
+        "person"
+      ],
+      "combinations": [
+        "PERSON_TO_ACTIVITY",
+        "ACTIVITY_TO_PERSON",
+        "WHO_WAS_FIRST"
+      ]
+    },
+    {
+      "code": "WAR",
+      "name": "Urushlar va janglar",
+      "source_kinds": [
+        "date_event",
+        "place"
+      ],
+      "match": "keyword",
+      "note": "domain/assessment/directions.py WAR_KEYWORDS"
+    },
+    {
+      "code": "YEAR",
+      "name": "Yillar va sanalar",
+      "source_kinds": [
+        "date_event",
+        "number"
+      ],
+      "combinations": [
+        "DATE_TO_EVENT",
+        "EVENT_TO_DATE",
+        "NUMBER_TO_MEANING",
+        "CHRONOLOGY"
+      ]
+    },
+    {
+      "code": "CITY",
+      "name": "Shahar va hududlar",
+      "source_kinds": [
+        "place"
+      ],
+      "combinations": [
+        "MAP_BASED",
+        "PLACE_TO_EVENT"
+      ]
+    },
+    {
+      "code": "FACT",
+      "name": "Tarixiy obidalar va faktlar",
+      "source_kinds": [
+        "term",
+        "place"
+      ],
+      "match": "keyword",
+      "note": "domain/assessment/directions.py FACT_KEYWORDS"
+    },
+    {
+      "code": "LOGICAL",
+      "name": "Mantiqiy va DTM",
+      "source_kinds": [
+        "date_event",
+        "person",
+        "term",
+        "place",
+        "cause",
+        "number"
+      ],
+      "combinations": [
+        "TRUE_FALSE",
+        "ODD_ONE_OUT",
+        "MATCHING",
+        "COMPARE_SIMILAR",
+        "COMPARE_DIFFERENT"
+      ]
+    }
+  ],
+  "generators": [
+    "book_bank"
+  ],
+  "knowledge": {
+    "layout": "banks",
+    "artifacts": [
+      "banks/manifest.json"
+    ],
+    "manifest": "banks/manifest.json",
+    "question_types": [
+      "DATE_TO_EVENT",
+      "EVENT_TO_DATE",
+      "PERSON_TO_ACTIVITY",
+      "ACTIVITY_TO_PERSON",
+      "TERM_TO_DEFINITION",
+      "DEFINITION_TO_TERM",
+      "MATCHING",
+      "CHRONOLOGY",
+      "TRUE_FALSE",
+      "CAUSE_TO_EFFECT",
+      "EFFECT_TO_CAUSE",
+      "COMPARE_SIMILAR",
+      "COMPARE_DIFFERENT",
+      "SOURCE_BASED",
+      "MAP_BASED",
+      "ODD_ONE_OUT",
+      "WHO_WAS_FIRST",
+      "MAIN_CAUSE",
+      "NUMBER_TO_MEANING",
+      "PLACE_TO_EVENT"
+    ]
+  },
+  "references": [],
+  "certificates": [
+    "milliy-sertifikat-tarix",
+    "attestatsiya-tarix"
+  ],
+  "sources": {
+    "extractor": "content/tools/generate_questions.py",
+    "graph": "content/tools/build_book_bank.py",
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject tarix --book <kitob>",
+      "python content/tools/extract_mavzu_book.py --in <txt> --out-dir content/tarix/books/<kitob>/source --name <Nomi>",
+      "python content/tools/validate_facts.py content/tarix/books/<kitob>/facts/*.json --topics content/tarix/books/<kitob>/source/topics.json",
+      "python content/tools/build_book_bank.py <kitob> --grade <sinf> --subject <fan> --prefix <prefiks> --target 100000"
+    ]
+  },
+  "quality": {
+    "ocr_books": [
+      "8-sinf_Ozbekiston_tarixi",
+      "9-sinf_Jahon_tarixi"
+    ],
+    "notes": [
+      "OCR kitoblarda faktlar tekshiriladi, lekin savol sifati pastroq — bankni alohida tekshirish kerak.",
+      "Har bir kitob uchun 20 kombinatsiya (generate_questions.py TYPE_LABELS) ishlatiladi."
+    ]
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-21",
+      "change": "Amaliyotdan avtomatik olindi"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-21",
+      "change": "Arxetip `fact_extraction` va generatorlar registrga bog'landi (RULES.md 3.5-3.6)."
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-21",
+      "change": "Arxetip standartidan chetlashishlar `deviations` ga sabab bilan yozildi (RULES.md 7.2)."
+    }
+  ]
+}

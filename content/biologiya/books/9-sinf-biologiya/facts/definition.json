@@ -1,0 +1,619 @@
+{
+ "book": "9-sinf-biologiya",
+ "kind": "definition",
+ "count": 68,
+ "items": [
+  {
+   "kind": "definition",
+   "page": 9,
+   "evidence": "Bir tur arealida uzoq muddatdan beri yashab kelayotgan, boshqa populyatsiyalardan nisbatan alohidalashgan, erkin chatishib, serpusht nasl beradigan individlar yig‘indisiga — populyatsiya deyiladi.",
+   "term": "populyatsiya",
+   "definition": "Bir tur arealida uzoq muddatdan beri yashab kelayotgan, boshqa populyatsiyalardan nisbatan alohidalashgan, erkin chatishib, serpusht nasl beradigan individlar yig‘indisiga — populyatsiya deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 33,
+   "evidence": "Eukariot hujayralar Hujayrasi tarkibida haqiqiy yadroga ega bo‘lgan organizmlarni eukariotlar deyiladi.",
+   "term": "eukariotlar",
+   "definition": "Eukariot hujayralar Hujayrasi tarkibida haqiqiy yadroga ega bo‘lgan organizmlarni eukariotlar deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 35,
+   "evidence": "Bu qobiq hujayraning tashqi membranasi deb ataladi (lotincha “membrana” – qobiq, parda).",
+   "term": "tashqi membranasi",
+   "definition": "Bu qobiq hujayraning tashqi membranasi deb ataladi (lotincha “membrana” – qobiq, parda).",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 43,
+   "evidence": "Hujayra markazi (sentriola), ikkita silindr shakldagi kichik tanachalardan tashkil topgan bo‘lib, bir biriga nisbatan perpendikulyar bo‘lib joylashgan tuzilmalardan tashkil topgan va ular sentriola deb ataladi.",
+   "term": "sentriola",
+   "definition": "Hujayra markazi (sentriola), ikkita silindr shakldagi kichik tanachalardan tashkil topgan bo‘lib, bir biriga nisbatan perpendikulyar bo‘lib joylashgan tuzilmalardan tashkil topgan va ular sentriola deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 46,
+   "evidence": "Bir xil shakl, o‘lchamga ega bo‘lgan xromosomalar gomologik xromosomalar deb ataladi.",
+   "term": "gomologik xromosomalar",
+   "definition": "Bir xil shakl, o‘lchamga ega bo‘lgan xromosomalar gomologik xromosomalar deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 47,
+   "evidence": "Shunday qilib, hozirgi davrda hujayralar yirik guruh: prokariot va eukariotlar deb ataladi.",
+   "term": "eukariotlar",
+   "definition": "Shunday qilib, hozirgi davrda hujayralar yirik guruh: prokariot va eukariotlar deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 50,
+   "evidence": "Masalan, mitoxondriyalar aerob prokariotlardan kelib chiqqan deyiladi.",
+   "term": "kelib chiqqan",
+   "definition": "Masalan, mitoxondriyalar aerob prokariotlardan kelib chiqqan deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 58,
+   "evidence": "Ular makromolekula yoki polimerlar deb ataladi.",
+   "term": "polimerlar",
+   "definition": "Ular makromolekula yoki polimerlar deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 60,
+   "evidence": "Oddiy uglevodlar mono saxaridlar, murakkab uglevodlar esa polisaxaridlar deb ataladi.",
+   "term": "polisaxaridlar",
+   "definition": "Oddiy uglevodlar mono saxaridlar, murakkab uglevodlar esa polisaxaridlar deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 61,
+   "evidence": "Hayvonlarning neytral yog‘lari — yog‘lar, o‘simlik yog‘lari esa — moylar deb ataladi.",
+   "term": "moylar",
+   "definition": "Hayvonlarning neytral yog‘lari — yog‘lar, o‘simlik yog‘lari esa — moylar deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 65,
+   "evidence": "Hosil bo‘lgan aminokislotalar birikmasi peptid deb ataladi.",
+   "term": "peptid",
+   "definition": "Hosil bo‘lgan aminokislotalar birikmasi peptid deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 65,
+   "evidence": "Ikkita aminokislotadan hosil bo‘lgan peptid dipeptid, uchta aminokislotadan hosil bo‘lgani tripeptid, ko‘p aminokislotalardan hosil bo‘lgani polipeptid deb ataladi.",
+   "term": "polipeptid",
+   "definition": "Ikkita aminokislotadan hosil bo‘lgan peptid dipeptid, uchta aminokislotadan hosil bo‘lgani tripeptid, ko‘p aminokislotalardan hosil bo‘lgani polipeptid deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 65,
+   "evidence": "Polipeptid tarkibida aminokislotalar 50 tadan kam bo‘lsa, polipeptid deb ataladi.",
+   "term": "polipeptid",
+   "definition": "Polipeptid tarkibida aminokislotalar 50 tadan kam bo‘lsa, polipeptid deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 65,
+   "evidence": "Agar polipeptid tarkibida aminokislotalar soni 50 dan ortiq bo‘lsa shartli ravishda oqsillar deb ataladi.",
+   "term": "oqsillar",
+   "definition": "Agar polipeptid tarkibida aminokislotalar soni 50 dan ortiq bo‘lsa shartli ravishda oqsillar deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 67,
+   "evidence": "Bu tuzilish oqsilning birlamchi tuzilishi deb ataladi.",
+   "term": "tuzilishi",
+   "definition": "Bu tuzilish oqsilning birlamchi tuzilishi deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 67,
+   "evidence": "Natijada uchlamchi tuzilishi deb ataladigan shakl vujudga keladi.",
+   "term": "tuzilishi",
+   "definition": "Natijada uchlamchi tuzilishi deb ataladigan shakl vujudga keladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 69,
+   "evidence": "Oqsil holatining bunday o‘zgarishiga denaturatsiya deyiladi.",
+   "term": "denaturatsiya",
+   "definition": "Oqsil holatining bunday o‘zgarishiga denaturatsiya deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 71,
+   "evidence": "Hujayra katalizatorlari odatda fermentlar deb ataladi.",
+   "term": "fermentlar",
+   "definition": "Hujayra katalizatorlari odatda fermentlar deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 73,
+   "evidence": "Shunga ko‘ra ularni: adeninli azotli asos adenin (A) nukleotid, guaninli (G), timinli (T) nukleotid va sitozinli (C) nukleotid deb ataladi.",
+   "term": "nukleotid",
+   "definition": "Shunga ko‘ra ularni: adeninli azotli asos adenin (A) nukleotid, guaninli (G), timinli (T) nukleotid va sitozinli (C) nukleotid deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 75,
+   "evidence": "Shuning uchun uni makroergik birikma deb ataladi.",
+   "term": "birikma",
+   "definition": "Shuning uchun uni makroergik birikma deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 77,
+   "evidence": "Bu jarayon moddalar almashinuvi yoki metabolizm deb ataladi.",
+   "term": "metabolizm",
+   "definition": "Bu jarayon moddalar almashinuvi yoki metabolizm deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 78,
+   "evidence": "Hujayrada boradigan moddalarning sintezlanish jarayoni biologik sintez yoki qisqacha aytganda biosintez deb ataladi.",
+   "term": "biosintez",
+   "definition": "Hujayrada boradigan moddalarning sintezlanish jarayoni biologik sintez yoki qisqacha aytganda biosintez deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 78,
+   "evidence": "Biosintez reaksiyalarining yig‘indisi plastik almashinuv yoki assimilyatsiya deb ataladi.",
+   "term": "assimilyatsiya",
+   "definition": "Biosintez reaksiyalarining yig‘indisi plastik almashinuv yoki assimilyatsiya deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 79,
+   "evidence": "almashinuvi yoki dissimilyatsiya deyiladi.",
+   "term": "dissimilyatsiya",
+   "definition": "almashinuvi yoki dissimilyatsiya deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 81,
+   "evidence": "Glikolizning umumiy yig‘indi tenglamasini quyidagicha tasavvur etish mumkin: Glikoliz jarayonida kislorod ishtirok etmasligi reaksiya tenglamasidan ham ko‘rinib turibdi (shuning uchun ham kislorodsiz bosqich deb ataladi).",
+   "term": "bosqich",
+   "definition": "Glikolizning umumiy yig‘indi tenglamasini quyidagicha tasavvur etish mumkin: Glikoliz jarayonida kislorod ishtirok etmasligi reaksiya tenglamasidan ham ko‘rinib turibdi (shuning uchun ham kislorodsiz bosqich deb ataladi).",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 84,
+   "evidence": "Quyosh nuri ta’sirida o‘simliklarning yashil barg larida karbonat angidrid bilan suvdan murakkab organik birikmalar hosil bo‘lishi fotosintez deb ataladi.",
+   "term": "fotosintez",
+   "definition": "Quyosh nuri ta’sirida o‘simliklarning yashil barg larida karbonat angidrid bilan suvdan murakkab organik birikmalar hosil bo‘lishi fotosintez deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 85,
+   "evidence": "Bu jarayon yorug‘da ham, qorong‘uda ham amalga oshganligi uchun uni qorong‘ulik bosqichi deyiladi.",
+   "term": "qorong‘ulik bosqichi",
+   "definition": "Bu jarayon yorug‘da ham, qorong‘uda ham amalga oshganligi uchun uni qorong‘ulik bosqichi deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 88,
+   "evidence": "Hujayrada plastik almashinuv deb ataladi.",
+   "term": "plastik almashinuv",
+   "definition": "Hujayrada plastik almashinuv deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 89,
+   "evidence": "RNKlar sintezi, asosan yadroda, DNK molekulasidagi nukleo tidlar tartibi shaklida yozilgan axborotni i-RNKga ko‘chirib olgandek o‘tishiga – transkripsiya deb ataladi.",
+   "term": "transkripsiya",
+   "definition": "RNKlar sintezi, asosan yadroda, DNK molekulasidagi nukleo tidlar tartibi shaklida yozilgan axborotni i-RNKga ko‘chirib olgandek o‘tishiga – transkripsiya deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 89,
+   "evidence": "20 xil amino kislotaning DNK molekulasidagi 4 xil nukleotidlar yordamida ifodala nishi genetik kod deb ataladi.",
+   "term": "genetik kod",
+   "definition": "20 xil amino kislotaning DNK molekulasidagi 4 xil nukleotidlar yordamida ifodala nishi genetik kod deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 91,
+   "evidence": "Oqsilning birlamchi strukturasi to‘g‘risidagi i-RNK da nukleotidlar ketma-ketligi ko‘rinishida yozilgan axborotni aminokislotalar ketma-ketligi ko‘rinishida namoyon bo‘lishiga translyatsiya deyiladi.",
+   "term": "translyatsiya",
+   "definition": "Oqsilning birlamchi strukturasi to‘g‘risidagi i-RNK da nukleotidlar ketma-ketligi ko‘rinishida yozilgan axborotni aminokislotalar ketma-ketligi ko‘rinishida namoyon bo‘lishiga translyatsiya deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 101,
+   "evidence": "Birinchi meyoz bilan ikkinchi meyoz o‘rtasidagi qisqa vaqt interkinez deyiladi.",
+   "term": "vaqt interkinez",
+   "definition": "Birinchi meyoz bilan ikkinchi meyoz o‘rtasidagi qisqa vaqt interkinez deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 108,
+   "evidence": "Spermatozoidlar ning rivojlanishi – spermatogenez, tuxum hujayraning rivojlanishi – ovogenez deyiladi (37- rasm).",
+   "term": "ovogenez",
+   "definition": "Spermatozoidlar ning rivojlanishi – spermatogenez, tuxum hujayraning rivojlanishi – ovogenez deyiladi (37- rasm).",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 111,
+   "evidence": "Urug‘langan tuxum hujayra zigota deb ataladi.",
+   "term": "zigota",
+   "definition": "Urug‘langan tuxum hujayra zigota deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 112,
+   "evidence": "Ana shu hujayralarning yirigi vegetativ hujayra, maydasi esa generativ hujayra deyiladi.",
+   "term": "generativ hujayra",
+   "definition": "Ana shu hujayralarning yirigi vegetativ hujayra, maydasi esa generativ hujayra deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 113,
+   "evidence": "Urug‘lanmagan tuxum hujayradan murtakning rivojlanishiga partenogenez deyiladi.",
+   "term": "partenogenez",
+   "definition": "Urug‘lanmagan tuxum hujayradan murtakning rivojlanishiga partenogenez deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 114,
+   "evidence": "Embrional rivojlanish davri Organizmlarning individual (shaxsiy) rivojlanish taraqqiyotiga – ontogenez deyiladi.",
+   "term": "ontogenez",
+   "definition": "Embrional rivojlanish davri Organizmlarning individual (shaxsiy) rivojlanish taraqqiyotiga – ontogenez deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 115,
+   "evidence": "Blastula ichi suyuqlik bilan to‘lgan bo‘ladi, bu bo‘shliq birlamchi tana bo‘shlig‘i – blastosel deb ataladi.",
+   "term": "blastosel",
+   "definition": "Blastula ichi suyuqlik bilan to‘lgan bo‘ladi, bu bo‘shliq birlamchi tana bo‘shlig‘i – blastosel deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 115,
+   "evidence": "Murtakning tashqi qavati ektoderma, ichki qavati entoderma deyiladi.",
+   "term": "entoderma",
+   "definition": "Murtakning tashqi qavati ektoderma, ichki qavati entoderma deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 118,
+   "evidence": "Bunday ta’sirni embrional induksiya deb ataladi.",
+   "term": "embrional induksiya",
+   "definition": "Bunday ta’sirni embrional induksiya deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 126,
+   "evidence": "Har bir individ o‘zining individual rivojlanishida (ontogenez) o‘z turining rivojlanish tarixini (filogenez) qisqacha takrorlaydi, ya’ni ontogenezda filogenezning qisqa takroriga biogenetik qonun deyiladi.",
+   "term": "biogenetik qonun",
+   "definition": "Har bir individ o‘zining individual rivojlanishida (ontogenez) o‘z turining rivojlanish tarixini (filogenez) qisqacha takrorlaydi, ya’ni ontogenezda filogenezning qisqa takroriga biogenetik qonun deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 128,
+   "evidence": "Ma’lum bir organizmlarning barcha genlarining yig‘indisi genotip deb ataladi.",
+   "term": "genotip",
+   "definition": "Ma’lum bir organizmlarning barcha genlarining yig‘indisi genotip deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 128,
+   "evidence": "Organizmning barcha belgi va xususiyatlarning yig‘indisi fenotip deb ataladi.",
+   "term": "fenotip",
+   "definition": "Organizmning barcha belgi va xususiyatlarning yig‘indisi fenotip deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 129,
+   "evidence": "Birinchi avlod (F1) duragaylarni tirish qayta – tahliliy chatishtirish yoki bekkross deb ataladi.",
+   "term": "bekkross",
+   "definition": "Birinchi avlod (F1) duragaylarni tirish qayta – tahliliy chatishtirish yoki bekkross deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 131,
+   "evidence": "Mendel qo‘llagan usul – duragaylash yoki chatishtirish usuli deb ataladi.",
+   "term": "usuli",
+   "definition": "Mendel qo‘llagan usul – duragaylash yoki chatishtirish usuli deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 132,
+   "evidence": "Belgining ustun turishi dominantlik, ustun turadigan belgi dominant belgi deb ataladi.",
+   "term": "dominant belgi",
+   "definition": "Belgining ustun turishi dominantlik, ustun turadigan belgi dominant belgi deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 132,
+   "evidence": "Mendelning birinchi qonuni – domi ataladi.",
+   "term": "domi",
+   "definition": "Mendelning birinchi qonuni – domi ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 132,
+   "evidence": "Qarama-qarshi, F1 da namoyon bo‘lmaydigan belgi retsessiv belgi deb ataladi.",
+   "term": "retsessiv belgi",
+   "definition": "Qarama-qarshi, F1 da namoyon bo‘lmaydigan belgi retsessiv belgi deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 132,
+   "evidence": "Agar organizm genotipida ikkita bir xil genlar bo‘lsa, bunday organizm gomozigota organizm deyiladi.",
+   "term": "gomozigota organizm",
+   "definition": "Agar organizm genotipida ikkita bir xil genlar bo‘lsa, bunday organizm gomozigota organizm deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 132,
+   "evidence": "Agar genlar bir-biridan farq qilsa, ya’ni biri dominant, ikkinchisi retsessiv (Aa yoki Bb) bo‘lsa, bunday genotipli organizm geterozigota organizm deyiladi.",
+   "term": "organizm",
+   "definition": "Agar genlar bir-biridan farq qilsa, ya’ni biri dominant, ikkinchisi retsessiv (Aa yoki Bb) bo‘lsa, bunday genotipli organizm geterozigota organizm deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 144,
+   "evidence": "ning komplementar, ya’ni to‘ldiruvchi ta’siri deb ataladi.",
+   "term": "ta’siri",
+   "definition": "ning komplementar, ya’ni to‘ldiruvchi ta’siri deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 144,
+   "evidence": "Ota-ona o‘simliklarning genotipi – AAbb va aaBB bo‘lib, ularning har biri bittadan dominant (A yoki B) genga ega.",
+   "term": "genotipi",
+   "definition": "AAbb va aaBB bo‘lib, ularning har biri bittadan dominant (A yoki B) genga ega.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 144,
+   "evidence": "Fenotipda bir dominant epistaz deb ataladi.",
+   "term": "dominant epistaz",
+   "definition": "Fenotipda bir dominant epistaz deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 145,
+   "evidence": "Allel bo‘lmagan bir nechta genning bitta belgining rivojlanishiga o‘xshash ta’sir ko‘rsatishi genlarning polimer ta’siri deyiladi.",
+   "term": "polimer ta’siri",
+   "definition": "Allel bo‘lmagan bir nechta genning bitta belgining rivojlanishiga o‘xshash ta’sir ko‘rsatishi genlarning polimer ta’siri deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 150,
+   "evidence": "Bunday genlar bir-biri bilan birikkan genlar deyiladi.",
+   "term": "birikkan genlar",
+   "definition": "Bunday genlar bir-biri bilan birikkan genlar deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 152,
+   "evidence": "Bunday irsiyla nishni genlarning to‘liqsiz birikkan holdagi irsiylanishi deb ataladi.",
+   "term": "irsiylanishi",
+   "definition": "Bunday irsiyla nishni genlarning to‘liqsiz birikkan holdagi irsiylanishi deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 154,
+   "evidence": "Erkaklari bilan urg‘ochilarida farq qilmaydigan, bir xildagi xromosomalar autosomalar deb ataladi.",
+   "term": "xromosomalar autosomalar",
+   "definition": "Erkaklari bilan urg‘ochilarida farq qilmaydigan, bir xildagi xromosomalar autosomalar deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 154,
+   "evidence": "Erkaklari bilan urg‘ochilarida bir-biridan farq qiladigan xromosomalar esa jinsiy xromosomalar deyiladi.",
+   "term": "jinsiy xromosomalar",
+   "definition": "Erkaklari bilan urg‘ochilarida bir-biridan farq qiladigan xromosomalar esa jinsiy xromosomalar deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 154,
+   "evidence": "Urg‘ochi pash shada qo‘shaloq holda (XX), erkak pashshada esa (XY) yakka holda bo‘ladigan tayoqchasimon jinsiy xromosoma X-xromosoma, ikkinchi jinsiy xromosoma (urg‘ochi pashshada bo‘lmaydigan, erkak pashshada ikki yelkali bo‘ladigan xromosoma) Y-xromosoma deyiladi.",
+   "term": "Y-xromosoma",
+   "definition": "Urg‘ochi pash shada qo‘shaloq holda (XX), erkak pashshada esa (XY) yakka holda bo‘ladigan tayoqchasimon jinsiy xromosoma X-xromosoma, ikkinchi jinsiy xromosoma (urg‘ochi pashshada bo‘lmaydigan, erkak pashshada ikki yelkali bo‘ladigan xromosoma) Y-xromosoma deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 155,
+   "evidence": "Shunga ko‘ra, erkaklarda ikki xil spermatozoidlar – X va Y-xromosomali spermatozoidlar hosil bo‘ladi (53- rasm).",
+   "term": "xil spermatozoidlar",
+   "definition": "X va Y-xromosomali spermatozoidlar hosil bo‘ladi (53- rasm).",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 158,
+   "evidence": "O‘zgaruvchanlik yoki bir turga mansub organizmlarning bir-biridan farq qilish xossasiga o‘zgaruvchanlik deb ataladi.",
+   "term": "o‘zgaruvchanlik",
+   "definition": "O‘zgaruvchanlik yoki bir turga mansub organizmlarning bir-biridan farq qilish xossasiga o‘zgaruvchanlik deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 160,
+   "evidence": "Belgilarning tashqi muhit omillari ning ta’sirida muayyan doirada, organizmning genotipiga bog‘liq holda o‘zgarish darajasi yoki o‘zgaruvchanlik chegaralariga reaksiya normasi deb ataladi.",
+   "term": "reaksiya normasi",
+   "definition": "Belgilarning tashqi muhit omillari ning ta’sirida muayyan doirada, organizmning genotipiga bog‘liq holda o‘zgarish darajasi yoki o‘zgaruvchanlik chegaralariga reaksiya normasi deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 163,
+   "evidence": "Mutatsion (genotipik) o‘zgaruvchanlik ta avlodlarda saqlanadigan o‘zgaruvchanlik irsiy (mutatsion) o‘zgaruvchanlik deyiladi.",
+   "term": "mutatsion o‘zgaruvchanlik",
+   "definition": "Mutatsion (genotipik) o‘zgaruvchanlik ta avlodlarda saqlanadigan o‘zgaruvchanlik irsiy (mutatsion) o‘zgaruvchanlik deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 163,
+   "evidence": "Genetik materialning irsiy o‘zgarishiga mutatsiyalar deyiladi.",
+   "term": "mutatsiyalar",
+   "definition": "Genetik materialning irsiy o‘zgarishiga mutatsiyalar deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 165,
+   "evidence": "Xromosomalar to‘plamining bunday o‘zgarishi poliploidiya deb ataladi.",
+   "term": "poliploidiya",
+   "definition": "Xromosomalar to‘plamining bunday o‘zgarishi poliploidiya deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 181,
+   "evidence": "Bu hodisa duragay kuchi yoki geterozis deyiladi.",
+   "term": "geterozis",
+   "definition": "Bu hodisa duragay kuchi yoki geterozis deyiladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 183,
+   "evidence": "Inson uchun zarur bo‘lgan mahsulotlarni tirik hujayralardan yoki ular yordamida olish texnologiyasi biotexnologiya deb ataladi.",
+   "term": "biotexnologiya",
+   "definition": "Inson uchun zarur bo‘lgan mahsulotlarni tirik hujayralardan yoki ular yordamida olish texnologiyasi biotexnologiya deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  },
+  {
+   "kind": "definition",
+   "page": 183,
+   "evidence": "Bu usullar gen muhandisligi deb ataladi.",
+   "term": "gen muhandisligi",
+   "definition": "Bu usullar gen muhandisligi deb ataladi.",
+   "book": "9-sinf-biologiya",
+   "grade": 9
+  }
+ ]
+}

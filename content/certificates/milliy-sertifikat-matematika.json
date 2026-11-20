@@ -1,0 +1,72 @@
+{
+  "code": "milliy-sertifikat-matematika",
+  "name": "Milliy sertifikat — Matematika",
+  "status": "planned",
+  "family": "national",
+  "kind": "national_certificate",
+  "subject": "matematika",
+  "grades": [
+    11
+  ],
+  "duration_minutes": 120,
+  "sections": [
+    {
+      "code": "test",
+      "name": "Test savollari",
+      "max_score": 70,
+      "question_count": 35,
+      "time_limit_minutes": 70,
+      "source": {
+        "kinds": [],
+        "directions": []
+      }
+    },
+    {
+      "code": "amaliy",
+      "name": "Amaliy topshiriqlar",
+      "max_score": 30,
+      "question_count": 3,
+      "time_limit_minutes": 50,
+      "source": {
+        "kinds": [],
+        "directions": []
+      }
+    }
+  ],
+  "score_mode": "sum",
+  "total_score": 100,
+  "passing_score": 60,
+  "content": {
+    "status": "planned",
+    "policy": "textbook",
+    "required_artifacts": [
+      "content/matematika/PROFILE.json",
+      "content/matematika/books/<kitob>/facts",
+      "content/matematika/books/<kitob>/source/topics.json"
+    ],
+    "note": "Fan kontenti hali yo'q: profil + faktlar tayyor bo'lgach R5.1 checklist bo'yicha ochiladi."
+  },
+  "gates": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-11-21",
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-21",
+      "change": "Sertifikat profili app'dagi ExamProgram va domain baholash qoidalaridan olindi."
+    }
+  ]
+}

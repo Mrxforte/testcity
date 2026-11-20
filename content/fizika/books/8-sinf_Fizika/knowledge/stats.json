@@ -30,14 +30,8 @@
   "law_scientist": 9,
   "quantity_unit": 5
  },
- "seeds": 95,
- "seeds_by_template": {
-  "book_mcq": 20,
-  "constant_value": 4,
-  "law_scientist": 7,
-  "quantity_unit": 22,
-  "term_definition": 42
- },
+ "seeds": 0,
+ "seeds_by_template": {},
  "quiz_items": 215,
  "elements_mentioned": 0,
  "mentioned_symbols": [],

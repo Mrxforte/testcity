@@ -1,0 +1,335 @@
+{
+  "code": "biologiya",
+  "name": "Biologiya",
+  "version": "1.1.0",
+  "updated": "2026-11-21",
+  "status": "questions",
+  "category": "natural",
+  "catalog_subject": "biologiya",
+  "archetype": "fact_extraction",
+  "evidence_policy": "textbook",
+  "grades": [
+    5,
+    6,
+    8,
+    9,
+    10,
+    11
+  ],
+  "facts_layout": "kind_files",
+  "books": [
+    "10-sinf-biologiya",
+    "11-sinf-biologiya",
+    "5-sinf-biologiya",
+    "6-sinf-botanika",
+    "8-sinf-odam-va-uning-salomatligi",
+    "9-sinf-biologiya",
+    "biologiya-7-sinf"
+  ],
+  "source_requirements": {
+    "text": true,
+    "topics": false,
+    "note": "topics.json yo'q: 10-sinf-biologiya, 11-sinf-biologiya, 5-sinf-biologiya, 6-sinf-botanika, 8-sinf-odam-va-uning-salomatligi, 9-sinf-biologiya, biologiya-7-sinf"
+  },
+  "record_contract": {
+    "required": [
+      "kind",
+      "page",
+      "evidence",
+      "book"
+    ],
+    "evidence_min_chars": 12,
+    "blocked_quality": [
+      "ocr"
+    ]
+  },
+  "fact_kinds": {
+    "application": {
+      "required": [
+        "statement"
+      ],
+      "questionable": true
+    },
+    "biomolecule": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "definition": {
+      "required": [
+        "term",
+        "definition"
+      ],
+      "questionable": true
+    },
+    "disease": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "enzyme": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "experiment": {
+      "required": [
+        "description"
+      ],
+      "questionable": true
+    },
+    "feeding": {
+      "required": [
+        "prey",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "figure": {
+      "required": [
+        "number",
+        "caption"
+      ],
+      "questionable": true
+    },
+    "function": {
+      "required": [
+        "subject",
+        "value"
+      ],
+      "questionable": true
+    },
+    "genetics_problem": {
+      "required": [
+        "number",
+        "statement",
+        "cross",
+        "left",
+        "right",
+        "answer"
+      ],
+      "questionable": true
+    },
+    "history": {
+      "required": [
+        "year",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "hormone": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "key_term": {
+      "required": [
+        "term",
+        "topic_terms"
+      ],
+      "questionable": true
+    },
+    "law": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "organelle": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "process": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "role": {
+      "required": [
+        "subject",
+        "value"
+      ],
+      "questionable": true
+    },
+    "scientist": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "section": {
+      "required": [
+        "number",
+        "title"
+      ],
+      "questionable": false
+    },
+    "task": {
+      "required": [
+        "task",
+        "number"
+      ],
+      "questionable": true
+    },
+    "vitamin": {
+      "required": [
+        "letter",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "table": {
+      "required": [
+        "number",
+        "caption"
+      ],
+      "questionable": true
+    }
+  },
+  "directions": [
+    {
+      "code": "ORGANISM",
+      "name": "Organizm va tuzilmalar",
+      "source_kinds": [
+        "organelle",
+        "function",
+        "role"
+      ]
+    },
+    {
+      "code": "PROCESS",
+      "name": "Jarayonlar",
+      "source_kinds": [
+        "process",
+        "function",
+        "enzyme",
+        "hormone"
+      ]
+    },
+    {
+      "code": "GENETICS",
+      "name": "Genetika",
+      "source_kinds": [
+        "genetics_problem",
+        "law"
+      ]
+    },
+    {
+      "code": "HEALTH",
+      "name": "Salomatlik",
+      "source_kinds": [
+        "disease",
+        "vitamin",
+        "application"
+      ]
+    },
+    {
+      "code": "TERM",
+      "name": "Tushunchalar",
+      "source_kinds": [
+        "definition",
+        "key_term",
+        "biomolecule"
+      ]
+    },
+    {
+      "code": "ECOLOGY",
+      "name": "Oziqlanish va yashash muhiti",
+      "source_kinds": [
+        "feeding"
+      ]
+    },
+    {
+      "code": "HISTORY",
+      "name": "Fan tarixi",
+      "source_kinds": [
+        "history",
+        "scientist"
+      ]
+    }
+  ],
+  "generators": [
+    "seed_templates"
+  ],
+  "knowledge": {
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "reference.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": [
+      "book_genetics_problem",
+      "figure_caption",
+      "law_scientist",
+      "section_title",
+      "term_definition",
+      "vitamin_deficiency",
+      "vitamin_name"
+    ]
+  },
+  "references": [
+    {
+      "path": "reference/vitamins.json",
+      "rule": "R1"
+    }
+  ],
+  "certificates": [],
+  "sources": {
+    "extractor": "content/tools/extract_biology_facts.py",
+    "graph": "content/tools/build_knowledge_graph.py",
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject biologiya --book <kitob>",
+      "python content/tools/extract_biology_facts.py --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject biologiya"
+    ]
+  },
+  "quality": {
+    "ocr_books": [],
+    "notes": [
+      "`genetics_problem` va `vitamin` yozuvlari reference bilan solishtiriladi.",
+      "Ba'zi `book_mcq` yozuvlarida javob kaliti yo'q — ular `quiz_items` manbasi, seed emas (R3)."
+    ]
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-21",
+      "change": "Amaliyotdan avtomatik olindi"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-21",
+      "change": "`section_title` savol shabloni qo'shildi"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-21",
+      "change": "Arxetip `fact_extraction` va generatorlar registrga bog'landi (RULES.md 3.5-3.6)."
+    }
+  ]
+}

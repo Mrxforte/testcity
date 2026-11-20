@@ -1,0 +1,197 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-11-21",
+  "note": "Fan arxetiplari registri (RULES.md 3.5). Yangi fan turi qo'shilsa shu faylga yozuv qo'shiladi; profil `archetype` maydoni shu kodlardan birini tanlaydi. Kod o'zgarmaydi.",
+  "evidence_policies": {
+    "textbook": {
+      "name": "Darslik matni",
+      "rule": "R1",
+      "fact_fields": [
+        "evidence",
+        "page"
+      ],
+      "seed_fields": [
+        "evidence",
+        "page"
+      ],
+      "min_chars": 12,
+      "summary": "Har bir fakt va savol darslik sahifasidan olingan iqtibos bilan tasdiqlanadi."
+    },
+    "spec": {
+      "name": "Rasmiy spetsifikatsiya / sillabus",
+      "rule": "R1",
+      "fact_fields": [
+        "evidence",
+        "spec_ref"
+      ],
+      "seed_fields": [
+        "evidence",
+        "spec_ref"
+      ],
+      "min_chars": 12,
+      "summary": "Darslik o'rniga rasmiy hujjat ko'rsatiladi: CEFR deskriptori, DTS bandi, sillabus bo'limi (spec_ref)."
+    },
+    "original": {
+      "name": "Original savol",
+      "rule": "U7",
+      "fact_fields": [
+        "rationale",
+        "skill"
+      ],
+      "seed_fields": [
+        "rationale",
+        "skill"
+      ],
+      "min_chars": 0,
+      "summary": "Xalqaro imtihon savolini spetsifikatsiyaga mos holda o'zimiz yozamiz: asos (rationale) va ko'nikma (skill) majburiy, birovning savoli ko'chirilmaydi."
+    }
+  },
+  "checks": {
+    "answer_in_options": "answer == options[answer_index] (U3)",
+    "unique_options": "variantlar takrorlanmaydi (U3)",
+    "distractor_homogeneous": "chalg'ituvchilar bir turdagi: birlik-birlik, modda-modda, shaxs-shaxs (U4)",
+    "evidence_present": "manba iqtibosi mavjud (U1)",
+    "numeric_tolerance": "sonli javob tolerantlik bilan solishtiriladi",
+    "unit_consistency": "birlik va kattalik bir-biriga mos",
+    "option_length_balance": "variantlar uzunligi bir maromda (javob uzunlikdan topilmasin)",
+    "skill_coverage": "har bir ko'nikma (listening/reading/writing/speaking) qamrab olingan"
+  },
+  "archetypes": {
+    "fact_extraction": {
+      "name": "Darslik faktlaridan savol",
+      "summary": "Matn -> strukturali fakt -> savol. Hozirgi quvur: tarix, kimyo, fizika, biologiya, adabiyot.",
+      "evidence_policy": "textbook",
+      "default_category": "natural",
+      "default_facts_layout": "kind_files",
+      "generators": [
+        "seed_templates",
+        "book_bank"
+      ],
+      "checks": [
+        "answer_in_options",
+        "unique_options",
+        "distractor_homogeneous",
+        "evidence_present"
+      ],
+      "fact_kinds_hint": [
+        "definition",
+        "law",
+        "scientist",
+        "history",
+        "application",
+        "figure",
+        "table",
+        "task",
+        "mcq",
+        "problem",
+        "experiment",
+        "section"
+      ],
+      "subjects": [
+        "tarix",
+        "kimyo",
+        "fizika",
+        "biologiya",
+        "adabiyot"
+      ]
+    },
+    "problem_solving": {
+      "name": "Masala va hisoblash",
+      "summary": "Formula/qoida -> parametrli masala. Matematika, informatika, fizika hisob qismi.",
+      "evidence_policy": "textbook",
+      "default_category": "exact",
+      "default_facts_layout": "kind_files",
+      "generators": [
+        "numeric_variants",
+        "seed_templates"
+      ],
+      "checks": [
+        "answer_in_options",
+        "unique_options",
+        "distractor_homogeneous",
+        "numeric_tolerance",
+        "unit_consistency"
+      ],
+      "fact_kinds_hint": [
+        "definition",
+        "formula",
+        "theorem",
+        "rule",
+        "problem",
+        "example",
+        "constant",
+        "unit",
+        "property",
+        "algorithm",
+        "task"
+      ],
+      "subjects": [
+        "matematika",
+        "informatika"
+      ]
+    },
+    "skill_language": {
+      "name": "Til ko'nikmalari",
+      "summary": "Tinglash/o'qish/yozish/gapirish. Darslik o'rniga CEFR deskriptori va grammatika sillabusi (spec).",
+      "evidence_policy": "spec",
+      "default_category": "language",
+      "default_facts_layout": "kind_files",
+      "generators": [
+        "passage_comprehension",
+        "skill_task"
+      ],
+      "checks": [
+        "answer_in_options",
+        "unique_options",
+        "option_length_balance",
+        "skill_coverage"
+      ],
+      "fact_kinds_hint": [
+        "grammar_rule",
+        "lexis",
+        "passage",
+        "dialogue",
+        "descriptor",
+        "task",
+        "pronunciation"
+      ],
+      "subjects": [
+        "ingliz-tili",
+        "rus-tili",
+        "ona-tili"
+      ]
+    },
+    "data_interpretation": {
+      "name": "Xarita, jadval va statistika",
+      "summary": "Geografiya: xarita/jadval/diagramma -> hukm chiqarish savoli.",
+      "evidence_policy": "textbook",
+      "default_category": "natural",
+      "default_facts_layout": "kind_files",
+      "generators": [
+        "map_table",
+        "seed_templates"
+      ],
+      "checks": [
+        "answer_in_options",
+        "unique_options",
+        "unit_consistency",
+        "evidence_present"
+      ],
+      "fact_kinds_hint": [
+        "definition",
+        "map",
+        "table",
+        "figure",
+        "statistic",
+        "climate",
+        "region",
+        "process",
+        "history",
+        "application"
+      ],
+      "subjects": [
+        "geografiya"
+      ]
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-11-21",
+  "note": "Savol generatorlari registri (RULES.md 3.6). Profil `generators` maydoni shu kodlardan tanlaydi; har generator qaysi `knowledge.layout` ni talab qilishi va qaysi artefaktni yozishi shu yerda e'lon qilinadi.",
+  "generators": {
+    "book_bank": {
+      "name": "Darslik banki",
+      "layout": "banks",
+      "artifact": "banks/manifest.json",
+      "produces": "question_bank",
+      "tool": "content/tools/build_book_bank.py",
+      "inputs": [
+        "facts/chapter_files",
+        "source/topics.json"
+      ],
+      "modes": [
+        "mcq"
+      ],
+      "summary": "Har kitob uchun katta hajmli deterministik bank (tarix: 100 000 savol)."
+    },
+    "seed_templates": {
+      "name": "Graf seed shablonlari",
+      "layout": "graph",
+      "artifact": "knowledge/seeds.jsonl",
+      "produces": "seeds",
+      "tool": "content/tools/build_knowledge_graph.py",
+      "inputs": [
+        "facts",
+        "knowledge/entities"
+      ],
+      "modes": [
+        "mcq"
+      ],
+      "summary": "Bilim grafi obyektlaridan tayyor 4 variantli savollar (evidence + page bilan)."
+    },
+    "numeric_variants": {
+      "name": "Parametrli hisoblash",
+      "layout": "graph",
+      "artifact": "knowledge/seeds.jsonl",
+      "produces": "seeds",
+      "tool": "",
+      "inputs": [
+        "formula",
+        "constant",
+        "unit"
+      ],
+      "modes": [
+        "mcq",
+        "numeric"
+      ],
+      "summary": "Formula va doimiylardan sonlarni almashtirib yangi masala yasash (matematika, fizika)."
+    },
+    "passage_comprehension": {
+      "name": "Matn bo'yicha tushunish",
+      "layout": "graph",
+      "artifact": "knowledge/seeds.jsonl",
+      "produces": "seeds",
+      "tool": "",
+      "inputs": [
+        "passage",
+        "lexis"
+      ],
+      "modes": [
+        "mcq"
+      ],
+      "summary": "Berilgan matn/dialog bo'yicha savol; javob matn ichidagi jumla bilan tasdiqlanadi."
+    },
+    "skill_task": {
+      "name": "Ko'nikma topshirig'i",
+      "layout": "graph",
+      "artifact": "knowledge/seeds.jsonl",
+      "produces": "seeds",
+      "tool": "",
+      "inputs": [
+        "descriptor",
+        "task"
+      ],
+      "modes": [
+        "writing",
+        "speaking"
+      ],
+      "summary": "Yozish/gapirish topshirig'i: band deskriptori va baholash mezonlari bilan."
+    },
+    "map_table": {
+      "name": "Xarita va jadval",
+      "layout": "graph",
+      "artifact": "knowledge/seeds.jsonl",
+      "produces": "seeds",
+      "tool": "",
+      "inputs": [
+        "map",
+        "table",
+        "statistic"
+      ],
+      "modes": [
+        "mcq"
+      ],
+      "summary": "Xarita/jadval asosidagi savol; javob jadvaldagi qiymatdan tekshiriladi."
+    }
+  }
+}

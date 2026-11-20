@@ -1,0 +1,330 @@
+{
+ "subject": "biologiya",
+ "books": {
+  "10-sinf-biologiya": {
+   "book": "10-sinf-biologiya",
+   "subject": "biologiya",
+   "grade": 10,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 61,
+   "pages": 238,
+   "entities": 670,
+   "entities_by_kind": {
+    "application": 39,
+    "biomolecule": 15,
+    "disease": 7,
+    "enzyme": 8,
+    "event": 35,
+    "experiment": 46,
+    "feeding": 3,
+    "figure": 81,
+    "hormone": 1,
+    "key_term": 253,
+    "law": 8,
+    "organelle": 18,
+    "process": 25,
+    "role": 12,
+    "scientist": 7,
+    "term": 52,
+    "topic": 56,
+    "vitamin": 4
+   },
+   "relations": 639,
+   "relations_by_type": {
+    "application_of": 5,
+    "defined_in": 13,
+    "in_topic": 613,
+    "proved_by": 1,
+    "used_in": 7
+   },
+   "seeds": 200,
+   "seeds_by_template": {
+    "book_genetics_problem": 17,
+    "figure_caption": 81,
+    "law_scientist": 1,
+    "section_title": 61,
+    "term_definition": 40
+   },
+   "quiz_items": 378,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 56,
+   "mentioned_vitamins": [
+    "a",
+    "b12",
+    "d",
+    "k"
+   ]
+  },
+  "11-sinf-biologiya": {
+   "book": "11-sinf-biologiya",
+   "subject": "biologiya",
+   "grade": 11,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 46,
+   "pages": 238,
+   "entities": 241,
+   "entities_by_kind": {
+    "application": 16,
+    "biomolecule": 10,
+    "event": 15,
+    "experiment": 9,
+    "feeding": 15,
+    "figure": 48,
+    "law": 3,
+    "organelle": 6,
+    "process": 16,
+    "role": 19,
+    "scientist": 3,
+    "table": 1,
+    "term": 34,
+    "topic": 44,
+    "vitamin": 2
+   },
+   "relations": 199,
+   "relations_by_type": {
+    "application_of": 2,
+    "in_topic": 197
+   },
+   "seeds": 123,
+   "seeds_by_template": {
+    "figure_caption": 48,
+    "section_title": 46,
+    "term_definition": 29
+   },
+   "quiz_items": 50,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 44,
+   "mentioned_vitamins": [
+    "a",
+    "d"
+   ]
+  },
+  "5-sinf-biologiya": {
+   "book": "5-sinf-biologiya",
+   "subject": "biologiya",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 17,
+   "pages": 94,
+   "entities": 159,
+   "entities_by_kind": {
+    "application": 34,
+    "biomolecule": 4,
+    "disease": 4,
+    "event": 4,
+    "experiment": 14,
+    "feeding": 7,
+    "figure": 50,
+    "hormone": 1,
+    "organelle": 9,
+    "process": 4,
+    "role": 4,
+    "scientist": 1,
+    "term": 5,
+    "topic": 16,
+    "vitamin": 2
+   },
+   "relations": 147,
+   "relations_by_type": {
+    "in_topic": 143,
+    "used_in": 4
+   },
+   "seeds": 71,
+   "seeds_by_template": {
+    "figure_caption": 50,
+    "section_title": 17,
+    "term_definition": 4
+   },
+   "quiz_items": 50,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 16,
+   "mentioned_vitamins": [
+    "a",
+    "c"
+   ]
+  },
+  "6-sinf-botanika": {
+   "book": "6-sinf-botanika",
+   "subject": "biologiya",
+   "grade": 6,
+   "quality": "ocr",
+   "topic_quality": "pages",
+   "topics": 18,
+   "pages": 137,
+   "entities": 0,
+   "entities_by_kind": {},
+   "relations": 0,
+   "relations_by_type": {},
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 0,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 0,
+   "mentioned_vitamins": []
+  },
+  "8-sinf-odam-va-uning-salomatligi": {
+   "book": "8-sinf-odam-va-uning-salomatligi",
+   "subject": "biologiya",
+   "grade": 8,
+   "quality": "ocr",
+   "topic_quality": "pages",
+   "topics": 24,
+   "pages": 185,
+   "entities": 0,
+   "entities_by_kind": {},
+   "relations": 0,
+   "relations_by_type": {},
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 0,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 0,
+   "mentioned_vitamins": []
+  },
+  "9-sinf-biologiya": {
+   "book": "9-sinf-biologiya",
+   "subject": "biologiya",
+   "grade": 9,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 83,
+   "pages": 190,
+   "entities": 306,
+   "entities_by_kind": {
+    "application": 30,
+    "biomolecule": 15,
+    "disease": 12,
+    "enzyme": 2,
+    "event": 16,
+    "experiment": 20,
+    "feeding": 3,
+    "figure": 16,
+    "function": 7,
+    "hormone": 2,
+    "law": 8,
+    "organelle": 16,
+    "process": 20,
+    "role": 4,
+    "scientist": 9,
+    "term": 65,
+    "topic": 59,
+    "vitamin": 2
+   },
+   "relations": 248,
+   "relations_by_type": {
+    "in_topic": 243,
+    "proved_by": 4,
+    "used_in": 1
+   },
+   "seeds": 149,
+   "seeds_by_template": {
+    "figure_caption": 16,
+    "law_scientist": 4,
+    "section_title": 83,
+    "term_definition": 46
+   },
+   "quiz_items": 17,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 59,
+   "mentioned_vitamins": [
+    "a",
+    "b12"
+   ]
+  },
+  "biologiya-7-sinf": {
+   "book": "biologiya-7-sinf",
+   "subject": "biologiya",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 93,
+   "pages": 206,
+   "entities": 269,
+   "entities_by_kind": {
+    "application": 12,
+    "biomolecule": 2,
+    "disease": 4,
+    "experiment": 2,
+    "feeding": 54,
+    "figure": 74,
+    "function": 1,
+    "organelle": 7,
+    "process": 2,
+    "role": 19,
+    "scientist": 3,
+    "term": 26,
+    "topic": 63
+   },
+   "relations": 206,
+   "relations_by_type": {
+    "in_topic": 206
+   },
+   "seeds": 191,
+   "seeds_by_template": {
+    "figure_caption": 74,
+    "section_title": 93,
+    "term_definition": 24
+   },
+   "quiz_items": 74,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 63,
+   "mentioned_vitamins": []
+  }
+ },
+ "totals": {
+  "books": 7,
+  "entities": 1658,
+  "relations": 1439,
+  "seeds": 744,
+  "entities_by_kind": {
+   "application": 131,
+   "biomolecule": 46,
+   "disease": 27,
+   "enzyme": 10,
+   "event": 70,
+   "experiment": 91,
+   "feeding": 82,
+   "figure": 269,
+   "function": 8,
+   "hormone": 4,
+   "key_term": 253,
+   "law": 19,
+   "organelle": 56,
+   "process": 67,
+   "role": 58,
+   "scientist": 23,
+   "table": 1,
+   "term": 182,
+   "topic": 238,
+   "vitamin": 23
+  },
+  "relations_by_type": {
+   "application_of": 7,
+   "defined_in": 13,
+   "in_topic": 1402,
+   "proved_by": 5,
+   "used_in": 12
+  },
+  "seeds_by_template": {
+   "book_genetics_problem": 17,
+   "figure_caption": 269,
+   "law_scientist": 5,
+   "section_title": 300,
+   "term_definition": 143,
+   "vitamin_deficiency": 5,
+   "vitamin_name": 5
+  },
+  "reference_elements": 13,
+  "reference_seeds": 10
+ }
+}

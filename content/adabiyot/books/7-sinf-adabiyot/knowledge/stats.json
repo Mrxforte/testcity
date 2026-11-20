@@ -1,0 +1,58 @@
+{
+ "book": "7-sinf-adabiyot",
+ "subject": "adabiyot",
+ "grade": 7,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 48,
+ "pages": 366,
+ "entities": 362,
+ "entities_by_kind": {
+  "author": 14,
+  "event": 114,
+  "genre": 6,
+  "movement": 2,
+  "poem": 69,
+  "prosody_term": 8,
+  "section": 48,
+  "term": 4,
+  "topic": 47,
+  "translation": 1,
+  "work": 49
+ },
+ "relations": 374,
+ "relations_by_type": {
+  "authored_poem": 32,
+  "in_movement": 1,
+  "in_topic": 315,
+  "wrote": 26
+ },
+ "seeds": 72,
+ "seeds_by_template": {
+  "author_born": 14,
+  "poem_author": 32,
+  "work_author": 26
+ },
+ "quiz_items": 0,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 47,
+ "mentioned_genres": [
+  "ballada",
+  "doston",
+  "hikoya",
+  "qissa",
+  "roman",
+  "topishmoq"
+ ],
+ "mentioned_prosody": [
+  "aruz",
+  "band",
+  "barmoq",
+  "bayt",
+  "misra",
+  "radif",
+  "turoq",
+  "vazn"
+ ]
+}
