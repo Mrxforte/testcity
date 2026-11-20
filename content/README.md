@@ -1,5 +1,8 @@
 # Kontent papkalari (fanlar bo‘yicha)
 
+> **Qoidalar:** [RULES.md](./RULES.md) — savol/test generatsiyasi uchun majburiy
+> qoidalar (darslikda uchramagan narsa bo‘yicha savol berilmaydi va h.k.).
+
 Har bir fan alohida papkada turadi, fan ichida esa har bir kitob o‘z papkasida —
 matn, faktlar va testlar bir-biriga aralashmaydi.
 
@@ -9,7 +12,8 @@ content/
     books/<sinf>-sinf_<Fan_nomi>/{source,facts,generated}
     banks/            (ixtiyoriy) siqilgan savol banklari
     pdfs/             (ixtiyoriy) darslik PDF nusxalari
-  fizika/             mavjud fan — tuzilma va strukturali ma’lumot: fizika/README.md
+  fizika/             mavjud fan — bilim grafi: fizika/README.md
+  kimyo/              mavjud fan — 21 fakt turi, reaksiya/modda grafi: kimyo/README.md
   kimyo/              yangi fan — xuddi shu tuzilma
   informatika/        yangi fan — xuddi shu tuzilma
   tools/              umumiy skriptlar (pdf_to_text, extract_mavzu_book, ...)

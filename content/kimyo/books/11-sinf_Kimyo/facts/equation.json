@@ -1,0 +1,1173 @@
+{
+ "book": "11-sinf_Kimyo",
+ "kind": "equation",
+ "count": 71,
+ "items": [
+  {
+   "kind": "equation",
+   "page": 20,
+   "evidence": "7 AI + He =19 Si + H",
+   "equation": "He = H",
+   "reactants": [
+    "He"
+   ],
+   "products": [
+    "H"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 26,
+   "evidence": "NaOH → Na",
+   "equation": "NaOH = Na",
+   "reactants": [
+    "NaOH"
+   ],
+   "products": [
+    "Na"
+   ],
+   "partial": "True",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 26,
+   "evidence": "SO4 →2Na",
+   "equation": "SO4 = Na",
+   "reactants": [
+    "SO4"
+   ],
+   "products": [
+    "Na"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 32,
+   "evidence": "Fe + S = FeS",
+   "equation": "Fe + S = FeS",
+   "reactants": [
+    "Fe",
+    "S"
+   ],
+   "products": [
+    "FeS"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 36,
+   "evidence": "O2 = 2H20",
+   "equation": "O2 = H20",
+   "reactants": [
+    "O2"
+   ],
+   "products": [
+    "H20"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 39,
+   "evidence": "O=O",
+   "equation": "O = O",
+   "reactants": [
+    "O"
+   ],
+   "products": [
+    "O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 40,
+   "evidence": "N=N",
+   "equation": "N = N",
+   "reactants": [
+    "N"
+   ],
+   "products": [
+    "N"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 56,
+   "evidence": "CaCl2→Ca2",
+   "equation": "CaCl2 = Ca2",
+   "reactants": [
+    "CaCl2"
+   ],
+   "products": [
+    "Ca2"
+   ],
+   "partial": "True",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 57,
+   "evidence": "HNO2→H",
+   "equation": "HNO2 = H",
+   "reactants": [
+    "HNO2"
+   ],
+   "products": [
+    "H"
+   ],
+   "partial": "True",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 58,
+   "evidence": "NH4C1 + HOH→NH4OH + HC1",
+   "equation": "NH4C1 + HOH = NH4OH + HC1",
+   "reactants": [
+    "NH4C1",
+    "HOH"
+   ],
+   "products": [
+    "NH4OH",
+    "HC1"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 58,
+   "evidence": "HOH→NH4OH + H",
+   "equation": "HOH = NH4OH + H",
+   "reactants": [
+    "HOH"
+   ],
+   "products": [
+    "NH4OH",
+    "H"
+   ],
+   "partial": "True",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 58,
+   "evidence": "2HOH→Mg(OH)2 + 2H",
+   "equation": "HOH = Mg(OH)2 + H",
+   "reactants": [
+    "HOH"
+   ],
+   "products": [
+    "Mg(OH)2",
+    "H"
+   ],
+   "partial": "True",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 59,
+   "evidence": "CH3COONa + HOH→CH3COOH + NaOH",
+   "equation": "CH3COONa + HOH = CH3COOH + NaOH",
+   "reactants": [
+    "CH3COONa",
+    "HOH"
+   ],
+   "products": [
+    "CH3COOH",
+    "NaOH"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 59,
+   "evidence": "HOH→CH3COOH + OH",
+   "equation": "HOH = CH3COOH + OH",
+   "reactants": [
+    "HOH"
+   ],
+   "products": [
+    "CH3COOH",
+    "OH"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 59,
+   "evidence": "HOH→CH3COOH + NH4OH",
+   "equation": "HOH = CH3COOH + NH4OH",
+   "reactants": [
+    "HOH"
+   ],
+   "products": [
+    "CH3COOH",
+    "NH4OH"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 78,
+   "evidence": "31 Na20 + H20 →2Na0H",
+   "equation": "H20 = Na0H",
+   "reactants": [
+    "H20"
+   ],
+   "products": [
+    "Na0H"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 78,
+   "evidence": "SO2 + H2O →H2SO3",
+   "equation": "SO2 + H2O = H2SO3",
+   "reactants": [
+    "SO2",
+    "H2O"
+   ],
+   "products": [
+    "H2SO3"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 82,
+   "evidence": "8 BaCl2 + Na2SO4 →BaSO4+ 2NaC1",
+   "equation": "Na2SO4 = BaSO4 + NaC1",
+   "reactants": [
+    "Na2SO4"
+   ],
+   "products": [
+    "BaSO4",
+    "NaC1"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 99,
+   "evidence": "2K + 2H20 = 2KOH + H2",
+   "equation": "K + H20 = KOH + H2",
+   "reactants": [
+    "K",
+    "H20"
+   ],
+   "products": [
+    "KOH",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 99,
+   "evidence": "2Li + 2H20 = 2LiOH + H2",
+   "equation": "Li + H20 = LiOH + H2",
+   "reactants": [
+    "Li",
+    "H20"
+   ],
+   "products": [
+    "LiOH",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 100,
+   "evidence": "Na2S2O3 + H2SO4 → Na2SO4 + SI + SO2↑ +H2O",
+   "equation": "Na2S2O3 + H2SO4 = Na2SO4 + SI + SO2 + H2O",
+   "reactants": [
+    "Na2S2O3",
+    "H2SO4"
+   ],
+   "products": [
+    "Na2SO4",
+    "SI",
+    "SO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 103,
+   "evidence": "C=C",
+   "equation": "C = C",
+   "reactants": [
+    "C"
+   ],
+   "products": [
+    "C"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 103,
+   "evidence": "HCl +NaOH→ NaCl+H2O",
+   "equation": "HCl + NaOH = NaCl + H2O",
+   "reactants": [
+    "HCl",
+    "NaOH"
+   ],
+   "products": [
+    "NaCl",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 105,
+   "evidence": "U2=U1",
+   "equation": "U2 = U1",
+   "reactants": [
+    "U2"
+   ],
+   "products": [
+    "U1"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 108,
+   "evidence": "O2 → N2 + H2O",
+   "equation": "O2 = N2 + H2O",
+   "reactants": [
+    "O2"
+   ],
+   "products": [
+    "N2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 108,
+   "evidence": "CsH + O2 → CO2 + H2O",
+   "equation": "CsH + O2 = CO2 + H2O",
+   "reactants": [
+    "CsH",
+    "O2"
+   ],
+   "products": [
+    "CO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 111,
+   "evidence": "CH4+O2→CO2+H2O",
+   "equation": "CH4 + O2 = CO2 + H2O",
+   "reactants": [
+    "CH4",
+    "O2"
+   ],
+   "products": [
+    "CO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 112,
+   "evidence": "Cu + 4HNO3 →Cu(NO3)2 + 2NO2T + 2H20",
+   "equation": "Cu + HNO3 = Cu(NO3)2 + H20",
+   "reactants": [
+    "Cu",
+    "HNO3"
+   ],
+   "products": [
+    "Cu(NO3)2",
+    "H20"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 114,
+   "evidence": "A+2B=C+D",
+   "equation": "B = C",
+   "reactants": [
+    "B"
+   ],
+   "products": [
+    "C"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 118,
+   "evidence": "3H2+N2→2NH3",
+   "equation": "H2 + N2 = NH3",
+   "reactants": [
+    "H2",
+    "N2"
+   ],
+   "products": [
+    "NH3"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 118,
+   "evidence": "Cl2+ H2 →2HCl",
+   "equation": "Cl2 + H2 = HCl",
+   "reactants": [
+    "Cl2",
+    "H2"
+   ],
+   "products": [
+    "HCl"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 119,
+   "evidence": "CH3COOH+CH3OH = CH3COOCH3 +H2O",
+   "equation": "CH3COOH + CH3OH = CH3COOCH3 + H2O",
+   "reactants": [
+    "CH3COOH",
+    "CH3OH"
+   ],
+   "products": [
+    "CH3COOCH3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 119,
+   "evidence": "2NO24 → N204",
+   "equation": "NO24 = N204",
+   "reactants": [
+    "NO24"
+   ],
+   "products": [
+    "N204"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 120,
+   "evidence": "2SO3→2S02",
+   "equation": "SO3 = S02",
+   "reactants": [
+    "SO3"
+   ],
+   "products": [
+    "S02"
+   ],
+   "partial": "True",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 120,
+   "evidence": "COCl2→CO + Cl2",
+   "equation": "COCl2 = CO + Cl2",
+   "reactants": [
+    "COCl2"
+   ],
+   "products": [
+    "CO",
+    "Cl2"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 120,
+   "evidence": "NH3→N2 + H2",
+   "equation": "NH3 = N2 + H2",
+   "reactants": [
+    "NH3"
+   ],
+   "products": [
+    "N2",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 122,
+   "evidence": "HCI + O2 = Cl2 + H2O",
+   "equation": "HCI + O2 = Cl2 + H2O",
+   "reactants": [
+    "HCI",
+    "O2"
+   ],
+   "products": [
+    "Cl2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 122,
+   "evidence": "SO2 + NO2 = SO3 + NO",
+   "equation": "SO2 + NO2 = SO3 + NO",
+   "reactants": [
+    "SO2",
+    "NO2"
+   ],
+   "products": [
+    "SO3",
+    "NO"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 123,
+   "evidence": "HCl + O2 → Cl2 + H2O",
+   "equation": "HCl + O2 = Cl2 + H2O",
+   "reactants": [
+    "HCl",
+    "O2"
+   ],
+   "products": [
+    "Cl2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 123,
+   "evidence": "4HCl + O2 → 2Cl2 + 2H20",
+   "equation": "HCl + O2 = Cl2 + H20",
+   "reactants": [
+    "HCl",
+    "O2"
+   ],
+   "products": [
+    "Cl2",
+    "H20"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 124,
+   "evidence": "CO + H2 → CH4 + HO",
+   "equation": "CO + H2 = CH4 + HO",
+   "reactants": [
+    "CO",
+    "H2"
+   ],
+   "products": [
+    "CH4",
+    "HO"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 124,
+   "evidence": "CO + 3H2 → CH4 + H20",
+   "equation": "CO + H2 = CH4 + H20",
+   "reactants": [
+    "CO",
+    "H2"
+   ],
+   "products": [
+    "CH4",
+    "H20"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "2 CO + 3H2 → CH4 + H20",
+   "equation": "H2 = CH4 + H20",
+   "reactants": [
+    "H2"
+   ],
+   "products": [
+    "CH4",
+    "H20"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "2 CO + 3H2 → CH4 + H2O",
+   "equation": "H2 = CH4 + H2O",
+   "reactants": [
+    "H2"
+   ],
+   "products": [
+    "CH4",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "O2=H2O+N2",
+   "equation": "O2 = H2O + N2",
+   "reactants": [
+    "O2"
+   ],
+   "products": [
+    "H2O",
+    "N2"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 126,
+   "evidence": "CO2 + H2 → CO + HO",
+   "equation": "CO2 + H2 = CO + HO",
+   "reactants": [
+    "CO2",
+    "H2"
+   ],
+   "products": [
+    "CO",
+    "HO"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 126,
+   "evidence": "N2 + H2 → NH3",
+   "equation": "N2 + H2 = NH3",
+   "reactants": [
+    "N2",
+    "H2"
+   ],
+   "products": [
+    "NH3"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 127,
+   "evidence": "As2S3 +HNO3 +H2O→HAsO4 + H2SO4 + NO",
+   "equation": "As2S3 + HNO3 + H2O = HAsO4 + H2SO4 + NO",
+   "reactants": [
+    "As2S3",
+    "HNO3",
+    "H2O"
+   ],
+   "products": [
+    "HAsO4",
+    "H2SO4",
+    "NO"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 128,
+   "evidence": "As2S3 → 2As04",
+   "equation": "As2S3 = As04",
+   "reactants": [
+    "As2S3"
+   ],
+   "products": [
+    "As04"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 129,
+   "evidence": "Mn3O4 +KC1O3 + KOH→K2MnO4 + KCl +H2O",
+   "equation": "Mn3O4 + KC1O3 + KOH = K2MnO4 + KCl + H2O",
+   "reactants": [
+    "Mn3O4",
+    "KC1O3",
+    "KOH"
+   ],
+   "products": [
+    "K2MnO4",
+    "KCl",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 130,
+   "evidence": "0H →3Mn042",
+   "equation": "H = Mn042",
+   "reactants": [
+    "H"
+   ],
+   "products": [
+    "Mn042"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 131,
+   "evidence": "NO2 + O2 + NaOH= NaNO3 + H2O",
+   "equation": "NO2 + O2 + NaOH = NaNO3 + H2O",
+   "reactants": [
+    "NO2",
+    "O2",
+    "NaOH"
+   ],
+   "products": [
+    "NaNO3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 131,
+   "evidence": "NO2 + H2O = HNO3 + NO",
+   "equation": "NO2 + H2O = HNO3 + NO",
+   "reactants": [
+    "NO2",
+    "H2O"
+   ],
+   "products": [
+    "HNO3",
+    "NO"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 131,
+   "evidence": "NO2 + NaOH= NaNO3+ NaNO2 + H20",
+   "equation": "NO2 + NaOH = NaNO3 + NaNO2 + H20",
+   "reactants": [
+    "NO2",
+    "NaOH"
+   ],
+   "products": [
+    "NaNO3",
+    "NaNO2",
+    "H20"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 131,
+   "evidence": "NO2 + HI= NO + J2 + H2O",
+   "equation": "NO2 + HI = NO + H2O",
+   "reactants": [
+    "NO2",
+    "HI"
+   ],
+   "products": [
+    "NO",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 131,
+   "evidence": "NO2 = NO + O2",
+   "equation": "NO2 = NO + O2",
+   "reactants": [
+    "NO2"
+   ],
+   "products": [
+    "NO",
+    "O2"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 131,
+   "evidence": "NO2 + O2 + H2O = HNO3",
+   "equation": "NO2 + O2 + H2O = HNO3",
+   "reactants": [
+    "NO2",
+    "O2",
+    "H2O"
+   ],
+   "products": [
+    "HNO3"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 131,
+   "evidence": "NO2 = NO",
+   "equation": "NO2 = NO",
+   "reactants": [
+    "NO2"
+   ],
+   "products": [
+    "NO"
+   ],
+   "partial": "True",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 131,
+   "evidence": "H2O = HNO3",
+   "equation": "H2O = HNO3",
+   "reactants": [
+    "H2O"
+   ],
+   "products": [
+    "HNO3"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 132,
+   "evidence": "NO2 + NaOH= NaNO3 + NaNO2 +H2O",
+   "equation": "NO2 + NaOH = NaNO3 + NaNO2 + H2O",
+   "reactants": [
+    "NO2",
+    "NaOH"
+   ],
+   "products": [
+    "NaNO3",
+    "NaNO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 132,
+   "evidence": "NO2 + H2O + SO2 =H2SO4 + NO",
+   "equation": "NO2 + H2O + SO2 = H2SO4 + NO",
+   "reactants": [
+    "NO2",
+    "H2O",
+    "SO2"
+   ],
+   "products": [
+    "H2SO4",
+    "NO"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 132,
+   "evidence": "H2O2 + CrCl3 + K0H→K2CrO4 + KCl+ H20",
+   "equation": "H2O2 + CrCl3 + K0H = K2CrO4 + KCl + H20",
+   "reactants": [
+    "H2O2",
+    "CrCl3",
+    "K0H"
+   ],
+   "products": [
+    "K2CrO4",
+    "KCl",
+    "H20"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 133,
+   "evidence": "2MnO4 + H20 + 3NO2 →2MnO2 + 20H + 3NO3",
+   "equation": "MnO4 + H20 + NO2 = MnO2 + H + NO3",
+   "reactants": [
+    "MnO4",
+    "H20",
+    "NO2"
+   ],
+   "products": [
+    "MnO2",
+    "H",
+    "NO3"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 134,
+   "evidence": "KMnO4 + NaNO2 + KOH →K2MnO4 + NaNO3 + H2O",
+   "equation": "KMnO4 + NaNO2 + KOH = K2MnO4 + NaNO3 + H2O",
+   "reactants": [
+    "KMnO4",
+    "NaNO2",
+    "KOH"
+   ],
+   "products": [
+    "K2MnO4",
+    "NaNO3",
+    "H2O"
+   ],
+   "partial": "True",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 134,
+   "evidence": "Mn04 →Mn04",
+   "equation": "Mn04 = Mn04",
+   "reactants": [
+    "Mn04"
+   ],
+   "products": [
+    "Mn04"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 138,
+   "evidence": "FeS2 + HNO3 →Fe(NO3)3 + H2SO4 + NO2 +H2O",
+   "equation": "FeS2 + HNO3 = Fe(NO3)3 + H2SO4 + NO2 + H2O",
+   "reactants": [
+    "FeS2",
+    "HNO3"
+   ],
+   "products": [
+    "Fe(NO3)3",
+    "H2SO4",
+    "NO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 142,
+   "evidence": "K2CO3 + 2H20 →K2CO3 + 2H2T",
+   "equation": "K2CO3 + H20 = K2CO3",
+   "reactants": [
+    "K2CO3",
+    "H20"
+   ],
+   "products": [
+    "K2CO3"
+   ],
+   "partial": "True",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 142,
+   "evidence": "MnS04 + 2H20 →Mn +H2T+ 02 T +H2SO4",
+   "equation": "MnS04 + H20 = Mn + H2SO4",
+   "reactants": [
+    "MnS04",
+    "H20"
+   ],
+   "products": [
+    "Mn",
+    "H2SO4"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 143,
+   "evidence": "MeS04 + 2H20→ MeS04+2H",
+   "equation": "H20 = H",
+   "reactants": [
+    "H20"
+   ],
+   "products": [
+    "H"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 143,
+   "evidence": "MeC1+2H0→ Me0H+H2+C12",
+   "equation": "H0 = H2 + C12",
+   "reactants": [
+    "H0"
+   ],
+   "products": [
+    "H2",
+    "C12"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "equation",
+   "page": 146,
+   "evidence": "K2CO3 + 2H20 →K2CO3 + 2H21+ 021 Da",
+   "equation": "K2CO3 + H20 = K2CO3 + H21",
+   "reactants": [
+    "K2CO3",
+    "H20"
+   ],
+   "products": [
+    "K2CO3",
+    "H21"
+   ],
+   "partial": "False",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "book": "10-sinf_Kimyo",
+ "kind": "law",
+ "count": 3,
+ "items": [
+  {
+   "kind": "law",
+   "page": 51,
+   "evidence": "Bunda reaksiya Markovnikov qoidasiga asosan boradi.",
+   "name": "reaksiya Markovnikov qoidasi",
+   "statement": "Bunda reaksiya Markovnikov qoidasiga asosan boradi.",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "law",
+   "page": 52,
+   "evidence": "Quyidagi moddalar orasidan Markovnikov qoidasi asosida reaksiyaga kirishuvchilarini belgilang.",
+   "name": "moddalar orasidan Markovnikov qoidasi",
+   "statement": "Quyidagi moddalar orasidan Markovnikov qoidasi asosida reaksiyaga kirishuvchilarini belgilang.",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "law",
+   "page": 80,
+   "evidence": "Alkenlarga suv Markovnikov qoidasiga muvofiq birikadi.",
+   "name": "Alkenlarga suv Markovnikov qoidasi",
+   "statement": "Alkenlarga suv Markovnikov qoidasiga muvofiq birikadi.",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  }
+ ]
+}

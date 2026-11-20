@@ -53,9 +53,12 @@ def parse_pages(spec: str, total: int) -> tuple[int, int]:
 
 
 def extract_pages(
-    pdf_path: str | Path, pages: str = "", layout: bool = True
+    pdf_path: str | Path, pages: str = "", layout: bool = True, engine: str = "pdfplumber"
 ) -> Iterator[tuple[int, str]]:
     """Yield (page number, cleaned text) for every requested page."""
+    if engine == "pymupdf":
+        yield from _extract_pymupdf(pdf_path, pages)
+        return
     with pdfplumber.open(pdf_path) as pdf:
         total = len(pdf.pages)
         first, last = parse_pages(pages, total)
@@ -68,19 +71,39 @@ def extract_pages(
             yield number, clean_page(text)
 
 
+def _extract_pymupdf(pdf_path: str | Path, pages: str) -> Iterator[tuple[int, str]]:
+    """PyMuPDF keeps subscripts inline ("H2SO4"), which chemistry needs."""
+    try:
+        import pymupdf
+    except ImportError:  # pragma: no cover - dependency is in requirements.txt
+        raise SystemExit("PyMuPDF is missing: pip install -r requirements.txt")
+    doc = pymupdf.open(str(pdf_path))
+    total = len(doc)
+    first, last = parse_pages(pages, total)
+    for number in range(first, last + 1):
+        try:
+            text = doc[number - 1].get_text("text") or ""
+        except Exception as exc:
+            print(f"page {number}: {exc}", file=sys.stderr)
+            text = ""
+        yield number, clean_page(text)
+    doc.close()
+
+
 def page_blocks(
-    pdf_path: str | Path, pages: str = "", layout: bool = True
+    pdf_path: str | Path, pages: str = "", layout: bool = True, engine: str = "pdfplumber"
 ) -> list[tuple[int, str]]:
-    return list(extract_pages(pdf_path, pages, layout))
+    return list(extract_pages(pdf_path, pages, layout, engine))
 
 
 def render_blocks(blocks: list[tuple[int, str]]) -> str:
     return "\n".join(f"<<<PAGE {number}>>>\n{text}" for number, text in blocks) + "\n"
 
 
-def extract_text(pdf_path: str | Path, pages: str = "", layout: bool = True) -> str:
+def extract_text(pdf_path: str | Path, pages: str = "", layout: bool = True,
+                 engine: str = "pdfplumber") -> str:
     """Whole (or partial) PDF as pipeline-ready text with page markers."""
-    return render_blocks(page_blocks(pdf_path, pages, layout))
+    return render_blocks(page_blocks(pdf_path, pages, layout, engine))
 
 
 def resolve_out(
@@ -108,13 +131,15 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--name", default="", help="source file name (default: PDF name)")
     parser.add_argument("--pages", default="", help="page range, e.g. 1-160 or 12")
     parser.add_argument("--no-layout", action="store_true", help="plain text without indentation")
+    parser.add_argument("--engine", default="pdfplumber", choices=("pdfplumber", "pymupdf"),
+                        help="pymupdf keeps subscripts inline (use it for chemistry)")
     args = parser.parse_args(argv)
 
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
 
     try:
-        blocks = page_blocks(args.pdf, args.pages, not args.no_layout)
+        blocks = page_blocks(args.pdf, args.pages, not args.no_layout, args.engine)
     except FileNotFoundError:
         print(f"ERROR: PDF not found -> {args.pdf}", file=sys.stderr)
         return 1

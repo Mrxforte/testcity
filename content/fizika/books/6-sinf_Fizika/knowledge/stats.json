@@ -21,12 +21,12 @@
   "topic": 46,
   "unit": 11
  },
- "relations": 243,
+ "relations": 255,
  "relations_by_type": {
   "application_of": 1,
   "device_measures": 3,
   "formula_quantity": 54,
-  "in_topic": 175,
+  "in_topic": 187,
   "law_scientist": 5,
   "quantity_unit": 5
  },
@@ -39,5 +39,7 @@
   "term_definition": 70
  },
  "quiz_items": 123,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
  "topics_covered": 46
 }

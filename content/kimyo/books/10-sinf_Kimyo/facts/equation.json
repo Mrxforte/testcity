@@ -1,0 +1,927 @@
+{
+ "book": "10-sinf_Kimyo",
+ "kind": "equation",
+ "count": 59,
+ "items": [
+  {
+   "kind": "equation",
+   "page": 10,
+   "evidence": "O=C",
+   "equation": "O = C",
+   "reactants": [
+    "O"
+   ],
+   "products": [
+    "C"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 12,
+   "evidence": "CH2=CH",
+   "equation": "CH2 = CH",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "CH"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 12,
+   "evidence": "CH=CH",
+   "equation": "CH = CH",
+   "reactants": [
+    "CH"
+   ],
+   "products": [
+    "CH"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 13,
+   "evidence": "CH=C",
+   "equation": "CH = C",
+   "reactants": [
+    "CH"
+   ],
+   "products": [
+    "C"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 14,
+   "evidence": "CH2=C",
+   "equation": "CH2 = C",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "C"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 14,
+   "evidence": "C=CH",
+   "equation": "C = CH",
+   "reactants": [
+    "C"
+   ],
+   "products": [
+    "CH"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 16,
+   "evidence": "CH=CH2",
+   "equation": "CH = CH2",
+   "reactants": [
+    "CH"
+   ],
+   "products": [
+    "CH2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 16,
+   "evidence": "C=C",
+   "equation": "C = C",
+   "reactants": [
+    "C"
+   ],
+   "products": [
+    "C"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 18,
+   "evidence": "C6H6 + Cl2 →C6HsC1 + HC1",
+   "equation": "C6H6 + Cl2 = C6HsC1 + HC1",
+   "reactants": [
+    "C6H6",
+    "Cl2"
+   ],
+   "products": [
+    "C6HsC1",
+    "HC1"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 19,
+   "evidence": "CH2=CH2 + HOH",
+   "equation": "CH2 = CH2 + HOH",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "CH2",
+    "HOH"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 19,
+   "evidence": "CH2=CH2 + Br2",
+   "equation": "CH2 = CH2 + Br2",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "CH2",
+    "Br2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 19,
+   "evidence": "CH2=CH2 + H2",
+   "equation": "CH2 = CH2 + H2",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "CH2",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 19,
+   "evidence": "CH2=CH2 + HBr",
+   "equation": "CH2 = CH2 + HBr",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "CH2",
+    "HBr"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 31,
+   "evidence": "CH3 + 2NaJ →CH3",
+   "equation": "CH3 = CH3",
+   "reactants": [
+    "CH3"
+   ],
+   "products": [
+    "CH3"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 32,
+   "evidence": "Al4C3 + 12H20→4Al(OH)3 + 3CH4",
+   "equation": "Al4C3 + H20 = Al(OH)3 + CH4",
+   "reactants": [
+    "Al4C3",
+    "H20"
+   ],
+   "products": [
+    "Al(OH)3",
+    "CH4"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 33,
+   "evidence": "2CH4 →C2H2 + 3H2",
+   "equation": "CH4 = C2H2 + H2",
+   "reactants": [
+    "CH4"
+   ],
+   "products": [
+    "C2H2",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 34,
+   "evidence": "CH3 + CH2=CH2",
+   "equation": "CH3 + CH2 = CH2",
+   "reactants": [
+    "CH3",
+    "CH2"
+   ],
+   "products": [
+    "CH2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 35,
+   "evidence": "C12 +Cl2 →CC4",
+   "equation": "C12 + Cl2 = CC4",
+   "reactants": [
+    "C12",
+    "Cl2"
+   ],
+   "products": [
+    "CC4"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 35,
+   "evidence": "CH3 →CH2",
+   "equation": "CH3 = CH2",
+   "reactants": [
+    "CH3"
+   ],
+   "products": [
+    "CH2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 43,
+   "evidence": "C=CH2",
+   "equation": "C = CH2",
+   "reactants": [
+    "C"
+   ],
+   "products": [
+    "CH2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 44,
+   "evidence": "CH2=CCH3",
+   "equation": "CH2 = CCH3",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "CCH3"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 45,
+   "evidence": "CH2=CHCH2",
+   "equation": "CH2 = CHCH2",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "CHCH2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 48,
+   "evidence": "C2HsOH → C2H4 + H20",
+   "equation": "C2HsOH = C2H4 + H20",
+   "reactants": [
+    "C2HsOH"
+   ],
+   "products": [
+    "C2H4",
+    "H20"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 49,
+   "evidence": "10H→CnH2",
+   "equation": "H = CnH2",
+   "reactants": [
+    "H"
+   ],
+   "products": [
+    "CnH2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 52,
+   "evidence": "CH2=CH2",
+   "equation": "CH2 = CH2",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "CH2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 54,
+   "evidence": "H2C=CH",
+   "equation": "H2C = CH",
+   "reactants": [
+    "H2C"
+   ],
+   "products": [
+    "CH"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 54,
+   "evidence": "H2C=C",
+   "equation": "H2C = C",
+   "reactants": [
+    "H2C"
+   ],
+   "products": [
+    "C"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 54,
+   "evidence": "HC=C",
+   "equation": "HC = C",
+   "reactants": [
+    "HC"
+   ],
+   "products": [
+    "C"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 54,
+   "evidence": "CH=CH2 + H2 + 2H20",
+   "equation": "CH = CH2 + H2 + H20",
+   "reactants": [
+    "CH"
+   ],
+   "products": [
+    "CH2",
+    "H2",
+    "H20"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 55,
+   "evidence": "CH=CH2 + 2H2",
+   "equation": "CH = CH2 + H2",
+   "reactants": [
+    "CH"
+   ],
+   "products": [
+    "CH2",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 55,
+   "evidence": "CH=CH2 + Br",
+   "equation": "CH = CH2 + Br",
+   "reactants": [
+    "CH"
+   ],
+   "products": [
+    "CH2",
+    "Br"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 55,
+   "evidence": "CH=CH2 + 2Br2",
+   "equation": "CH = CH2 + Br2",
+   "reactants": [
+    "CH"
+   ],
+   "products": [
+    "CH2",
+    "Br2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 61,
+   "evidence": "CH2=CHC1",
+   "equation": "CH2 = CHC1",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "CHC1"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 64,
+   "evidence": "C6H6 + Br2 →C6HsBr + HBr",
+   "equation": "C6H6 + Br2 = C6HsBr + HBr",
+   "reactants": [
+    "C6H6",
+    "Br2"
+   ],
+   "products": [
+    "C6HsBr",
+    "HBr"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 72,
+   "evidence": "CH2=CH2 + CH3",
+   "equation": "CH2 = CH2 + CH3",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "CH2",
+    "CH3"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 74,
+   "evidence": "CH4 + H2O→ CO + 3H2",
+   "equation": "CH4 + H2O = CO + H2",
+   "reactants": [
+    "CH4",
+    "H2O"
+   ],
+   "products": [
+    "CO",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 79,
+   "evidence": "C=O",
+   "equation": "C = O",
+   "reactants": [
+    "C"
+   ],
+   "products": [
+    "O"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 80,
+   "evidence": "CH2=CH2 + H20",
+   "equation": "CH2 = CH2 + H20",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "CH2",
+    "H20"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 80,
+   "evidence": "CH=CH2 + HOH",
+   "equation": "CH = CH2 + HOH",
+   "reactants": [
+    "CH"
+   ],
+   "products": [
+    "CH2",
+    "HOH"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 80,
+   "evidence": "C=CH2+HOH",
+   "equation": "C = CH2 + HOH",
+   "reactants": [
+    "C"
+   ],
+   "products": [
+    "CH2",
+    "HOH"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 82,
+   "evidence": "C2HsONa + H2O→C2HsOH + NaOH",
+   "equation": "C2HsONa + H2O = C2HsOH + NaOH",
+   "reactants": [
+    "C2HsONa",
+    "H2O"
+   ],
+   "products": [
+    "C2HsOH",
+    "NaOH"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 83,
+   "evidence": "OH →CH3",
+   "equation": "OH = CH3",
+   "reactants": [
+    "OH"
+   ],
+   "products": [
+    "CH3"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 84,
+   "evidence": "C1 →CH3",
+   "equation": "C1 = CH3",
+   "reactants": [
+    "C1"
+   ],
+   "products": [
+    "CH3"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 84,
+   "evidence": "CaCO3 →CaC2",
+   "equation": "CaCO3 = CaC2",
+   "reactants": [
+    "CaCO3"
+   ],
+   "products": [
+    "CaC2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 84,
+   "evidence": "Cl→ CH2",
+   "equation": "Cl = CH2",
+   "reactants": [
+    "Cl"
+   ],
+   "products": [
+    "CH2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 88,
+   "evidence": "CH27 →HC",
+   "equation": "CH27 = HC",
+   "reactants": [
+    "CH27"
+   ],
+   "products": [
+    "HC"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 88,
+   "evidence": "CH2 →CH3",
+   "equation": "CH2 = CH3",
+   "reactants": [
+    "CH2"
+   ],
+   "products": [
+    "CH3"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 90,
+   "evidence": "C6HsCl+ NaOH→C6HsOH + NaCl",
+   "equation": "C6HsCl + NaOH = C6HsOH + NaCl",
+   "reactants": [
+    "C6HsCl",
+    "NaOH"
+   ],
+   "products": [
+    "C6HsOH",
+    "NaCl"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 98,
+   "evidence": "CH3OH + CuO → HCHO + Cu+ H2O",
+   "equation": "CH3OH + CuO = Cu + H2O",
+   "reactants": [
+    "CH3OH",
+    "CuO"
+   ],
+   "products": [
+    "Cu",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 100,
+   "evidence": "CH3 + H2O → CH3",
+   "equation": "CH3 + H2O = CH3",
+   "reactants": [
+    "CH3",
+    "H2O"
+   ],
+   "products": [
+    "CH3"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 108,
+   "evidence": "2C2HsOH →C2H5",
+   "equation": "C2HsOH = C2H5",
+   "reactants": [
+    "C2HsOH"
+   ],
+   "products": [
+    "C2H5"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 108,
+   "evidence": "CH3 + HI →CH3",
+   "equation": "CH3 + HI = CH3",
+   "reactants": [
+    "CH3",
+    "HI"
+   ],
+   "products": [
+    "CH3"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 114,
+   "evidence": "CH2OH → CH3",
+   "equation": "CH2OH = CH3",
+   "reactants": [
+    "CH2OH"
+   ],
+   "products": [
+    "CH3"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 122,
+   "evidence": "CC=O",
+   "equation": "CC = O",
+   "reactants": [
+    "CC"
+   ],
+   "products": [
+    "O"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 123,
+   "evidence": "CHO + Ag2O → CH2OH",
+   "equation": "CHO + Ag2O = CH2OH",
+   "reactants": [
+    "CHO",
+    "Ag2O"
+   ],
+   "products": [
+    "CH2OH"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 149,
+   "evidence": "CH=CH2 + CH2",
+   "equation": "CH = CH2 + CH2",
+   "reactants": [
+    "CH"
+   ],
+   "products": [
+    "CH2",
+    "CH2"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 149,
+   "evidence": "CH=CH2",
+   "equation": "CH = CH2",
+   "reactants": [
+    "CH"
+   ],
+   "products": [
+    "CH2"
+   ],
+   "partial": "True",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 149,
+   "evidence": "HO = HO",
+   "equation": "HO = HO",
+   "reactants": [
+    "HO"
+   ],
+   "products": [
+    "HO"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  },
+  {
+   "kind": "equation",
+   "page": 154,
+   "evidence": "2H20 →HC",
+   "equation": "H20 = HC",
+   "reactants": [
+    "H20"
+   ],
+   "products": [
+    "HC"
+   ],
+   "partial": "False",
+   "book": "10-sinf_Kimyo",
+   "grade": 10
+  }
+ ]
+}

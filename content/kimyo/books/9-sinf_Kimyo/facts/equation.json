@@ -1,0 +1,6053 @@
+{
+ "book": "9-sinf_Kimyo",
+ "kind": "equation",
+ "count": 368,
+ "items": [
+  {
+   "kind": "equation",
+   "page": 5,
+   "evidence": "CH4 + 2O2 → CO2 + 2H2O",
+   "equation": "CH4 + O2 = CO2 + H2O",
+   "reactants": [
+    "CH4",
+    "O2"
+   ],
+   "products": [
+    "CO2",
+    "H2O"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 8,
+   "evidence": "N = Ar",
+   "equation": "N = Ar",
+   "reactants": [
+    "N"
+   ],
+   "products": [
+    "Ar"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 29,
+   "evidence": "HCl + KOH = KCl + H2O",
+   "equation": "HCl + KOH = KCl + H2O",
+   "reactants": [
+    "HCl",
+    "KOH"
+   ],
+   "products": [
+    "KCl",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 30,
+   "evidence": "BaCl2 + Na2SO4 = 2NaCl + BaSO4↓",
+   "equation": "BaCl2 + Na2SO4 = NaCl + BaSO4",
+   "reactants": [
+    "BaCl2",
+    "Na2SO4"
+   ],
+   "products": [
+    "NaCl",
+    "BaSO4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 30,
+   "evidence": "Na2S + 2HCl = 2NaCl + H2S↑",
+   "equation": "Na2S + HCl = NaCl + H2S",
+   "reactants": [
+    "Na2S",
+    "HCl"
+   ],
+   "products": [
+    "NaCl",
+    "H2S"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 32,
+   "evidence": "Pb(NO3)2 + NaCl → B",
+   "equation": "Pb(NO3)2 + NaCl = B",
+   "reactants": [
+    "Pb(NO3)2",
+    "NaCl"
+   ],
+   "products": [
+    "B"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 32,
+   "evidence": "CuSO4 + NaOH → F",
+   "equation": "CuSO4 + NaOH = F",
+   "reactants": [
+    "CuSO4",
+    "NaOH"
+   ],
+   "products": [
+    "F"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 32,
+   "evidence": "H2O = H",
+   "equation": "H2O = H",
+   "reactants": [
+    "H2O"
+   ],
+   "products": [
+    "H"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 34,
+   "evidence": "H2CO3 → H2O + CO2",
+   "equation": "H2CO3 = H2O + CO2",
+   "reactants": [
+    "H2CO3"
+   ],
+   "products": [
+    "H2O",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 35,
+   "evidence": "Al2S3 + 6H2O → 2Al(OH)3",
+   "equation": "Al2S3 + H2O = Al(OH)3",
+   "reactants": [
+    "Al2S3",
+    "H2O"
+   ],
+   "products": [
+    "Al(OH)3"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 37,
+   "evidence": "BaCl2 + Na2SO4 = BaSO4↓ + 2NaCl",
+   "equation": "BaCl2 + Na2SO4 = BaSO4 + NaCl",
+   "reactants": [
+    "BaCl2",
+    "Na2SO4"
+   ],
+   "products": [
+    "BaSO4",
+    "NaCl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 37,
+   "evidence": "Cu(NO3)2 + 2KOH = Cu(OH)2↓ + 2KNO3",
+   "equation": "Cu(NO3)2 + KOH = Cu(OH)2 + KNO3",
+   "reactants": [
+    "Cu(NO3)2",
+    "KOH"
+   ],
+   "products": [
+    "Cu(OH)2",
+    "KNO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 38,
+   "evidence": "Fe2(CO3)3 + 3H2O = 2Fe(OH)3 + 3CO2",
+   "equation": "Fe2(CO3)3 + H2O = Fe(OH)3 + CO2",
+   "reactants": [
+    "Fe2(CO3)3",
+    "H2O"
+   ],
+   "products": [
+    "Fe(OH)3",
+    "CO2"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 38,
+   "evidence": "2FeCl3 + 3K2CO3 + H2O = 2Fe(OH)3↓ + 3CO2",
+   "equation": "FeCl3 + K2CO3 + H2O = Fe(OH)3 + CO2",
+   "reactants": [
+    "FeCl3",
+    "K2CO3",
+    "H2O"
+   ],
+   "products": [
+    "Fe(OH)3",
+    "CO2"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 38,
+   "evidence": "6H2O = 2Fe(OH)3 + 3CO2 + 6Cl",
+   "equation": "H2O = Fe(OH)3 + CO2 + Cl",
+   "reactants": [
+    "H2O"
+   ],
+   "products": [
+    "Fe(OH)3",
+    "CO2",
+    "Cl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 38,
+   "evidence": "3Na2CO3 + Al2(SO4)3 + 3H2O = 2Al(OH)3 + 3CO2 + 3Na2SO4",
+   "equation": "Na2CO3 + Al2(SO4)3 + H2O = Al(OH)3 + CO2 + Na2SO4",
+   "reactants": [
+    "Na2CO3",
+    "Al2(SO4)3",
+    "H2O"
+   ],
+   "products": [
+    "Al(OH)3",
+    "CO2",
+    "Na2SO4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 39,
+   "evidence": "NaOH → Na2CO3",
+   "equation": "NaOH = Na2CO3",
+   "reactants": [
+    "NaOH"
+   ],
+   "products": [
+    "Na2CO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 39,
+   "evidence": "Al(OH)3 → Al2(SO4)3",
+   "equation": "Al(OH)3 = Al2(SO4)3",
+   "reactants": [
+    "Al(OH)3"
+   ],
+   "products": [
+    "Al2(SO4)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 40,
+   "evidence": "CuCl2 + NaOH = H3PO4 + Ca(OH)2",
+   "equation": "CuCl2 + NaOH = H3PO4 + Ca(OH)2",
+   "reactants": [
+    "CuCl2",
+    "NaOH"
+   ],
+   "products": [
+    "H3PO4",
+    "Ca(OH)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 40,
+   "evidence": "Al(NO3)3 + KOH = AgNO3 + AlCl3",
+   "equation": "Al(NO3)3 + KOH = AgNO3 + AlCl3",
+   "reactants": [
+    "Al(NO3)3",
+    "KOH"
+   ],
+   "products": [
+    "AgNO3",
+    "AlCl3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 41,
+   "evidence": "BaCl2 + K2SO4 = B",
+   "equation": "BaCl2 + K2SO4 = B",
+   "reactants": [
+    "BaCl2",
+    "K2SO4"
+   ],
+   "products": [
+    "B"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 41,
+   "evidence": "KCl + HNO3 = C",
+   "equation": "KCl + HNO3 = C",
+   "reactants": [
+    "KCl",
+    "HNO3"
+   ],
+   "products": [
+    "C"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 46,
+   "evidence": "C=C",
+   "equation": "C = C",
+   "reactants": [
+    "C"
+   ],
+   "products": [
+    "C"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 47,
+   "evidence": "6CO2 + 6H2O = C6H12O6 + 6O2",
+   "equation": "CO2 + H2O = C6H12O6 + O2",
+   "reactants": [
+    "CO2",
+    "H2O"
+   ],
+   "products": [
+    "C6H12O6",
+    "O2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 49,
+   "evidence": "2F2 + C = CF4",
+   "equation": "F2 + C = CF4",
+   "reactants": [
+    "F2",
+    "C"
+   ],
+   "products": [
+    "CF4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 49,
+   "evidence": "C + O2 = CO2",
+   "equation": "C + O2 = CO2",
+   "reactants": [
+    "C",
+    "O2"
+   ],
+   "products": [
+    "CO2"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 49,
+   "evidence": "CO2 + C = 2CO",
+   "equation": "CO2 + C = CO",
+   "reactants": [
+    "CO2",
+    "C"
+   ],
+   "products": [
+    "CO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 49,
+   "evidence": "C + 2S = CS2",
+   "equation": "C + S = CS2",
+   "reactants": [
+    "C",
+    "S"
+   ],
+   "products": [
+    "CS2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 49,
+   "evidence": "Ca + 2C = CaC2",
+   "equation": "Ca + C = CaC2",
+   "reactants": [
+    "Ca",
+    "C"
+   ],
+   "products": [
+    "CaC2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 49,
+   "evidence": "2Al2O3 + 9C = Al4C3 + 6CO",
+   "equation": "Al2O3 + C = Al4C3 + CO",
+   "reactants": [
+    "Al2O3",
+    "C"
+   ],
+   "products": [
+    "Al4C3",
+    "CO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 49,
+   "evidence": "CaO + 3C = CaC2 + CO",
+   "equation": "CaO + C = CaC2 + CO",
+   "reactants": [
+    "CaO",
+    "C"
+   ],
+   "products": [
+    "CaC2",
+    "CO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 49,
+   "evidence": "CaC2 + 2H2O = Ca(OH)2 + C2H2",
+   "equation": "CaC2 + H2O = Ca(OH)2 + C2H2",
+   "reactants": [
+    "CaC2",
+    "H2O"
+   ],
+   "products": [
+    "Ca(OH)2",
+    "C2H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 49,
+   "evidence": "Al4C3 + 12HCl = 4AlCl3 + 3CH4",
+   "equation": "Al4C3 + HCl = AlCl3 + CH4",
+   "reactants": [
+    "Al4C3",
+    "HCl"
+   ],
+   "products": [
+    "AlCl3",
+    "CH4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 49,
+   "evidence": "C + 2H2SO4 = CO2 + 2SO2 + 2H2O",
+   "equation": "C + H2SO4 = CO2 + SO2 + H2O",
+   "reactants": [
+    "C",
+    "H2SO4"
+   ],
+   "products": [
+    "CO2",
+    "SO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 50,
+   "evidence": "SiO2 + 3C = SiC + 2CO",
+   "equation": "SiO2 + C = SiC + CO",
+   "reactants": [
+    "SiO2",
+    "C"
+   ],
+   "products": [
+    "SiC",
+    "CO"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 50,
+   "evidence": "FeO + C = Fe↓ + CO",
+   "equation": "FeO + C = Fe + CO",
+   "reactants": [
+    "FeO",
+    "C"
+   ],
+   "products": [
+    "Fe",
+    "CO"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 50,
+   "evidence": "CuO + C = Cu↓ + CO",
+   "equation": "CuO + C = Cu + CO",
+   "reactants": [
+    "CuO",
+    "C"
+   ],
+   "products": [
+    "Cu",
+    "CO"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 51,
+   "evidence": "C=O",
+   "equation": "C = O",
+   "reactants": [
+    "C"
+   ],
+   "products": [
+    "O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 51,
+   "evidence": "O=C",
+   "equation": "O = C",
+   "reactants": [
+    "O"
+   ],
+   "products": [
+    "C"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 51,
+   "evidence": "2CO +O2 = 2CO2",
+   "equation": "CO + O2 = CO2",
+   "reactants": [
+    "CO",
+    "O2"
+   ],
+   "products": [
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 51,
+   "evidence": "FeO + CO = Fe↓ + CO2",
+   "equation": "FeO + CO = Fe + CO2",
+   "reactants": [
+    "FeO",
+    "CO"
+   ],
+   "products": [
+    "Fe",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 51,
+   "evidence": "2CO + SnO2 = 2CO2",
+   "equation": "CO + SnO2 = CO2",
+   "reactants": [
+    "CO",
+    "SnO2"
+   ],
+   "products": [
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 51,
+   "evidence": "CO + Cl2 = COCl2",
+   "equation": "CO + Cl2 = COCl2",
+   "reactants": [
+    "CO",
+    "Cl2"
+   ],
+   "products": [
+    "COCl2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 52,
+   "evidence": "CaCO3 + 2HCl → CaCl2 + CO2",
+   "equation": "CaCO3 + HCl = CaCl2 + CO2",
+   "reactants": [
+    "CaCO3",
+    "HCl"
+   ],
+   "products": [
+    "CaCl2",
+    "CO2"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 52,
+   "evidence": "CaCO3 → CaO + CO2",
+   "equation": "CaCO3 = CaO + CO2",
+   "reactants": [
+    "CaCO3"
+   ],
+   "products": [
+    "CaO",
+    "CO2"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 52,
+   "evidence": "CO2 + H2O = H2CO3",
+   "equation": "CO2 + H2O = H2CO3",
+   "reactants": [
+    "CO2",
+    "H2O"
+   ],
+   "products": [
+    "H2CO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 52,
+   "evidence": "2NaOH + CO2 = Na2CO3 + H2O",
+   "equation": "NaOH + CO2 = Na2CO3 + H2O",
+   "reactants": [
+    "NaOH",
+    "CO2"
+   ],
+   "products": [
+    "Na2CO3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 52,
+   "evidence": "NaOH + CO2 = NaHCO3",
+   "equation": "NaOH + CO2 = NaHCO3",
+   "reactants": [
+    "NaOH",
+    "CO2"
+   ],
+   "products": [
+    "NaHCO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 52,
+   "evidence": "CaO + CO2 = CaCO3",
+   "equation": "CaO + CO2 = CaCO3",
+   "reactants": [
+    "CaO",
+    "CO2"
+   ],
+   "products": [
+    "CaCO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 52,
+   "evidence": "Ca(OH)2 + CO2 = CaCO3",
+   "equation": "Ca(OH)2 + CO2 = CaCO3",
+   "reactants": [
+    "Ca(OH)2",
+    "CO2"
+   ],
+   "products": [
+    "CaCO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 52,
+   "evidence": "2Mg + CO2 = 2MgO + C",
+   "equation": "Mg + CO2 = MgO + C",
+   "reactants": [
+    "Mg",
+    "CO2"
+   ],
+   "products": [
+    "MgO",
+    "C"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 53,
+   "evidence": "H2O + CO2 = H2CO3",
+   "equation": "H2O + CO2 = H2CO3",
+   "reactants": [
+    "H2O",
+    "CO2"
+   ],
+   "products": [
+    "H2CO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 54,
+   "evidence": "H2CO3 = H + H",
+   "equation": "H2CO3 = H + H",
+   "reactants": [
+    "H2CO3"
+   ],
+   "products": [
+    "H",
+    "H"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 54,
+   "evidence": "H = H",
+   "equation": "H = H",
+   "reactants": [
+    "H"
+   ],
+   "products": [
+    "H"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 54,
+   "evidence": "H2CO3 + CaO = CaCO3",
+   "equation": "H2CO3 + CaO = CaCO3",
+   "reactants": [
+    "H2CO3",
+    "CaO"
+   ],
+   "products": [
+    "CaCO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 54,
+   "evidence": "H2CO3 + 2NaOH = Na2CO3 + 2H2O",
+   "equation": "H2CO3 + NaOH = Na2CO3 + H2O",
+   "reactants": [
+    "H2CO3",
+    "NaOH"
+   ],
+   "products": [
+    "Na2CO3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 54,
+   "evidence": "H2CO3 + NaOH = NaHCO3 + H2O",
+   "equation": "H2CO3 + NaOH = NaHCO3 + H2O",
+   "reactants": [
+    "H2CO3",
+    "NaOH"
+   ],
+   "products": [
+    "NaHCO3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 54,
+   "evidence": "Na2CO3 + 2HCl → 2NaCl + CO2",
+   "equation": "Na2CO3 + HCl = NaCl + CO2",
+   "reactants": [
+    "Na2CO3",
+    "HCl"
+   ],
+   "products": [
+    "NaCl",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 54,
+   "evidence": "Ca(HCO3)2 + 2HCl → CaCl2 + 2CO2",
+   "equation": "Ca(HCO3)2 + HCl = CaCl2 + CO2",
+   "reactants": [
+    "Ca(HCO3)2",
+    "HCl"
+   ],
+   "products": [
+    "CaCl2",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 55,
+   "evidence": "2KHCO3 → K2CO3 + CO2",
+   "equation": "KHCO3 = K2CO3 + CO2",
+   "reactants": [
+    "KHCO3"
+   ],
+   "products": [
+    "K2CO3",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 55,
+   "evidence": "Na2CO3 + CO2 + H2O → 2NaHCO3",
+   "equation": "Na2CO3 + CO2 + H2O = NaHCO3",
+   "reactants": [
+    "Na2CO3",
+    "CO2",
+    "H2O"
+   ],
+   "products": [
+    "NaHCO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 55,
+   "evidence": "CaCO3 + CO2 + H2O = Ca(HCO3)2",
+   "equation": "CaCO3 + CO2 + H2O = Ca(HCO3)2",
+   "reactants": [
+    "CaCO3",
+    "CO2",
+    "H2O"
+   ],
+   "products": [
+    "Ca(HCO3)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 55,
+   "evidence": "Ca(HCO3)2 → CaCO3 + CO2",
+   "equation": "Ca(HCO3)2 = CaCO3 + CO2",
+   "reactants": [
+    "Ca(HCO3)2"
+   ],
+   "products": [
+    "CaCO3",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 56,
+   "evidence": "CaCO3 → CO2",
+   "equation": "CaCO3 = CO2",
+   "reactants": [
+    "CaCO3"
+   ],
+   "products": [
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 56,
+   "evidence": "Na2CO3 → NaHCO3",
+   "equation": "Na2CO3 = NaHCO3",
+   "reactants": [
+    "Na2CO3"
+   ],
+   "products": [
+    "NaHCO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 57,
+   "evidence": "2Pb(NO3)2 → 2PbO + 4NO2 + O2",
+   "equation": "Pb(NO3)2 = PbO + NO2 + O2",
+   "reactants": [
+    "Pb(NO3)2"
+   ],
+   "products": [
+    "PbO",
+    "NO2",
+    "O2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 57,
+   "evidence": "PbO + CO = Pb + CO2",
+   "equation": "PbO + CO = Pb + CO2",
+   "reactants": [
+    "PbO",
+    "CO"
+   ],
+   "products": [
+    "Pb",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 57,
+   "evidence": "Ca(OH)2 + CO2 = CaCO3↓ + H2O",
+   "equation": "Ca(OH)2 + CO2 = CaCO3 + H2O",
+   "reactants": [
+    "Ca(OH)2",
+    "CO2"
+   ],
+   "products": [
+    "CaCO3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 58,
+   "evidence": "05 CaCO3 + CO2 + H2O = Ca(HCO3)2",
+   "equation": "CO2 + H2O = Ca(HCO3)2",
+   "reactants": [
+    "CO2",
+    "H2O"
+   ],
+   "products": [
+    "Ca(HCO3)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 60,
+   "evidence": "2 C + O2 = CO2",
+   "equation": "O2 = CO2",
+   "reactants": [
+    "O2"
+   ],
+   "products": [
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 62,
+   "evidence": "SiO2 + 2Mg = 2MgO + Si",
+   "equation": "SiO2 + Mg = MgO + Si",
+   "reactants": [
+    "SiO2",
+    "Mg"
+   ],
+   "products": [
+    "MgO",
+    "Si"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 63,
+   "evidence": "Si + O2 = SiO2",
+   "equation": "Si + O2 = SiO2",
+   "reactants": [
+    "Si",
+    "O2"
+   ],
+   "products": [
+    "SiO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 63,
+   "evidence": "Si + 2Cl2 = SiCl4",
+   "equation": "Si + Cl2 = SiCl4",
+   "reactants": [
+    "Si",
+    "Cl2"
+   ],
+   "products": [
+    "SiCl4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 63,
+   "evidence": "Si + 2Br2 = SiBr4",
+   "equation": "Si + Br2 = SiBr4",
+   "reactants": [
+    "Si",
+    "Br2"
+   ],
+   "products": [
+    "SiBr4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 63,
+   "evidence": "Si + 2S = SiS2",
+   "equation": "Si + S = SiS2",
+   "reactants": [
+    "Si",
+    "S"
+   ],
+   "products": [
+    "SiS2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 63,
+   "evidence": "SiCl4 + 2H2O = SiO2 + 4HCl",
+   "equation": "SiCl4 + H2O = SiO2 + HCl",
+   "reactants": [
+    "SiCl4",
+    "H2O"
+   ],
+   "products": [
+    "SiO2",
+    "HCl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 63,
+   "evidence": "SiS2 + 2H2O = SiO2 + 2H2S",
+   "equation": "SiS2 + H2O = SiO2 + H2S",
+   "reactants": [
+    "SiS2",
+    "H2O"
+   ],
+   "products": [
+    "SiO2",
+    "H2S"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 63,
+   "evidence": "Si + C = SiC",
+   "equation": "Si + C = SiC",
+   "reactants": [
+    "Si",
+    "C"
+   ],
+   "products": [
+    "SiC"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 63,
+   "evidence": "Si + 2Mg = Mg2Si",
+   "equation": "Si + Mg = Mg2Si",
+   "reactants": [
+    "Si",
+    "Mg"
+   ],
+   "products": [
+    "Mg2Si"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 63,
+   "evidence": "Mg2Si + 4HCl = 2MgCl2 + SiH4",
+   "equation": "Mg2Si + HCl = MgCl2 + SiH4",
+   "reactants": [
+    "Mg2Si",
+    "HCl"
+   ],
+   "products": [
+    "MgCl2",
+    "SiH4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 64,
+   "evidence": "SiH4 + 2O2 = SiO2 + 2H2O",
+   "equation": "SiH4 + O2 = SiO2 + H2O",
+   "reactants": [
+    "SiH4",
+    "O2"
+   ],
+   "products": [
+    "SiO2",
+    "H2O"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 64,
+   "evidence": "Si + 2NaOH + H2O = Na2SiO3 + 2H2",
+   "equation": "Si + NaOH + H2O = Na2SiO3 + H2",
+   "reactants": [
+    "Si",
+    "NaOH",
+    "H2O"
+   ],
+   "products": [
+    "Na2SiO3",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 64,
+   "evidence": "H2O = SiCO3",
+   "equation": "H2O = SiCO3",
+   "reactants": [
+    "H2O"
+   ],
+   "products": [
+    "SiCO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 64,
+   "evidence": "SiO2+ 2NaOH = H2O + Na2SiO3",
+   "equation": "SiO2 + NaOH = H2O + Na2SiO3",
+   "reactants": [
+    "SiO2",
+    "NaOH"
+   ],
+   "products": [
+    "H2O",
+    "Na2SiO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 64,
+   "evidence": "SiO2+ Na2CO3= CO2 + Na2SiO3",
+   "equation": "SiO2 + Na2CO3 = CO2 + Na2SiO3",
+   "reactants": [
+    "SiO2",
+    "Na2CO3"
+   ],
+   "products": [
+    "CO2",
+    "Na2SiO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 64,
+   "evidence": "SiO2 + CaO = CaSiO3",
+   "equation": "SiO2 + CaO = CaSiO3",
+   "reactants": [
+    "SiO2",
+    "CaO"
+   ],
+   "products": [
+    "CaSiO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 64,
+   "evidence": "SiO2 + 4HF = 2H2O + SiF4",
+   "equation": "SiO2 + HF = H2O + SiF4",
+   "reactants": [
+    "SiO2",
+    "HF"
+   ],
+   "products": [
+    "H2O",
+    "SiF4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 65,
+   "evidence": "Na2SiO3 + H2O + CO2 = Na2CO3 + H2SiO",
+   "equation": "Na2SiO3 + H2O + CO2 = Na2CO3 + H2SiO",
+   "reactants": [
+    "Na2SiO3",
+    "H2O",
+    "CO2"
+   ],
+   "products": [
+    "Na2CO3",
+    "H2SiO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 65,
+   "evidence": "2NaOH + H2SiO3 = Na2SiO3+2H2O",
+   "equation": "NaOH + H2SiO3 = Na2SiO3 + H2O",
+   "reactants": [
+    "NaOH",
+    "H2SiO3"
+   ],
+   "products": [
+    "Na2SiO3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 65,
+   "evidence": "H2SiO3 = SiO2 + H2O",
+   "equation": "H2SiO3 = SiO2 + H2O",
+   "reactants": [
+    "H2SiO3"
+   ],
+   "products": [
+    "SiO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 65,
+   "evidence": "Si → Mg2Si",
+   "equation": "Si = Mg2Si",
+   "reactants": [
+    "Si"
+   ],
+   "products": [
+    "Mg2Si"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 65,
+   "evidence": "SiH4 → SiO2",
+   "equation": "SiH4 = SiO2",
+   "reactants": [
+    "SiH4"
+   ],
+   "products": [
+    "SiO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 65,
+   "evidence": "2SiO3 → H2SiO3",
+   "equation": "SiO3 = H2SiO3",
+   "reactants": [
+    "SiO3"
+   ],
+   "products": [
+    "H2SiO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 66,
+   "evidence": "CaCO3 + SiO2 = CaSiO3 + CO2",
+   "equation": "CaCO3 + SiO2 = CaSiO3 + CO2",
+   "reactants": [
+    "CaCO3",
+    "SiO2"
+   ],
+   "products": [
+    "CaSiO3",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 66,
+   "evidence": "Na2CO3 + SiO2 = Na2SiO3 + CO2",
+   "equation": "Na2CO3 + SiO2 = Na2SiO3 + CO2",
+   "reactants": [
+    "Na2CO3",
+    "SiO2"
+   ],
+   "products": [
+    "Na2SiO3",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 69,
+   "evidence": "CaCO3 → CaO + CO2",
+   "equation": "CaCO3 = CaO + CO2",
+   "reactants": [
+    "CaCO3"
+   ],
+   "products": [
+    "CaO",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 72,
+   "evidence": "ZnO + C → CO",
+   "equation": "ZnO + C = CO",
+   "reactants": [
+    "ZnO",
+    "C"
+   ],
+   "products": [
+    "CO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 72,
+   "evidence": "Cr2O3 + 2Al → Al2O3 + 2Cr",
+   "equation": "Cr2O3 + Al = Al2O3 + Cr",
+   "reactants": [
+    "Cr2O3",
+    "Al"
+   ],
+   "products": [
+    "Al2O3",
+    "Cr"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 72,
+   "evidence": "Fe3O4 + 4CO → 3Fe + 4CO2",
+   "equation": "Fe3O4 + CO = Fe + CO2",
+   "reactants": [
+    "Fe3O4",
+    "CO"
+   ],
+   "products": [
+    "Fe",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 72,
+   "evidence": "WO3 + 3H2 → W + 3H2O",
+   "equation": "WO3 + H2 = W + H2O",
+   "reactants": [
+    "WO3",
+    "H2"
+   ],
+   "products": [
+    "W",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 72,
+   "evidence": "2HgO → 2Hg",
+   "equation": "HgO = Hg",
+   "reactants": [
+    "HgO"
+   ],
+   "products": [
+    "Hg"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 73,
+   "evidence": "CuO + H2SO4 → CuSO4 + H2O",
+   "equation": "CuO + H2SO4 = CuSO4 + H2O",
+   "reactants": [
+    "CuO",
+    "H2SO4"
+   ],
+   "products": [
+    "CuSO4",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 73,
+   "evidence": "CuSO4 + Fe → FeSO4 + Cu↓",
+   "equation": "CuSO4 + Fe = FeSO4 + Cu",
+   "reactants": [
+    "CuSO4",
+    "Fe"
+   ],
+   "products": [
+    "FeSO4",
+    "Cu"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 79,
+   "evidence": "Zn + Pb(NO3)2 → Pb↓ + Zn(NO3)2",
+   "equation": "Zn + Pb(NO3)2 = Pb + Zn(NO3)2",
+   "reactants": [
+    "Zn",
+    "Pb(NO3)2"
+   ],
+   "products": [
+    "Pb",
+    "Zn(NO3)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 81,
+   "evidence": "2H2O + O2 → 2Fe(OH)2",
+   "equation": "H2O + O2 = Fe(OH)2",
+   "reactants": [
+    "H2O",
+    "O2"
+   ],
+   "products": [
+    "Fe(OH)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 81,
+   "evidence": "4Fe(OH)2 + 2H2O + O2 → 4Fe(OH)3",
+   "equation": "Fe(OH)2 + H2O + O2 = Fe(OH)3",
+   "reactants": [
+    "Fe(OH)2",
+    "H2O",
+    "O2"
+   ],
+   "products": [
+    "Fe(OH)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 81,
+   "evidence": "H2O + 3O2 = 2Fe2O3",
+   "equation": "H2O + O2 = Fe2O3",
+   "reactants": [
+    "H2O",
+    "O2"
+   ],
+   "products": [
+    "Fe2O3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 81,
+   "evidence": "4Fe + 6H2O + 3O2 = 4Fe(OH)3",
+   "equation": "Fe + H2O + O2 = Fe(OH)3",
+   "reactants": [
+    "Fe",
+    "H2O",
+    "O2"
+   ],
+   "products": [
+    "Fe(OH)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 83,
+   "evidence": "2H3PO4 + Fe = Fe(H2PO4)2 + H2",
+   "equation": "H3PO4 + Fe = Fe(H2PO4)2 + H2",
+   "reactants": [
+    "H3PO4",
+    "Fe"
+   ],
+   "products": [
+    "Fe(H2PO4)2",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 83,
+   "evidence": "Fe(H2PO4)2 + Fe = 2FeHPO4 + H2",
+   "equation": "Fe(H2PO4)2 + Fe = FeHPO4 + H2",
+   "reactants": [
+    "Fe(H2PO4)2",
+    "Fe"
+   ],
+   "products": [
+    "FeHPO4",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 83,
+   "evidence": "2FeHPO4 + Fe = Fe3(PO4)2 + H2",
+   "equation": "FeHPO4 + Fe = Fe3(PO4)2 + H2",
+   "reactants": [
+    "FeHPO4",
+    "Fe"
+   ],
+   "products": [
+    "Fe3(PO4)2",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 85,
+   "evidence": "Fe → FeO",
+   "equation": "Fe = FeO",
+   "reactants": [
+    "Fe"
+   ],
+   "products": [
+    "FeO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 85,
+   "evidence": "FeSO4 → Fe2(SO4)3",
+   "equation": "FeSO4 = Fe2(SO4)3",
+   "reactants": [
+    "FeSO4"
+   ],
+   "products": [
+    "Fe2(SO4)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 85,
+   "evidence": "Fe(OH)3 → Fe2O3",
+   "equation": "Fe(OH)3 = Fe2O3",
+   "reactants": [
+    "Fe(OH)3"
+   ],
+   "products": [
+    "Fe2O3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 87,
+   "evidence": "Na2SO4 + H2O → 2Na",
+   "equation": "Na2SO4 + H2O = Na",
+   "reactants": [
+    "Na2SO4",
+    "H2O"
+   ],
+   "products": [
+    "Na"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 88,
+   "evidence": "H2 → F",
+   "equation": "H2 = F",
+   "reactants": [
+    "H2"
+   ],
+   "products": [
+    "F"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 88,
+   "evidence": "H2 → 2H",
+   "equation": "H2 = H",
+   "reactants": [
+    "H2"
+   ],
+   "products": [
+    "H"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 88,
+   "evidence": "Cl2 → Ca2+ Ca2",
+   "equation": "Cl2 = Ca2 + Ca2",
+   "reactants": [
+    "Cl2"
+   ],
+   "products": [
+    "Ca2",
+    "Ca2"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 89,
+   "evidence": "Cl2 → 2H+ 2H",
+   "equation": "Cl2 = H + H",
+   "reactants": [
+    "Cl2"
+   ],
+   "products": [
+    "H",
+    "H"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 89,
+   "evidence": "CuSO4 + H2O = Cu2",
+   "equation": "CuSO4 + H2O = Cu2",
+   "reactants": [
+    "CuSO4",
+    "H2O"
+   ],
+   "products": [
+    "Cu2"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 91,
+   "evidence": "NaI = Na",
+   "equation": "NaI = Na",
+   "reactants": [
+    "NaI"
+   ],
+   "products": [
+    "Na"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 91,
+   "evidence": "CuSO4 = Cu2",
+   "equation": "CuSO4 = Cu2",
+   "reactants": [
+    "CuSO4"
+   ],
+   "products": [
+    "Cu2"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 92,
+   "evidence": "NaOH = Na",
+   "equation": "NaOH = Na",
+   "reactants": [
+    "NaOH"
+   ],
+   "products": [
+    "Na"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 92,
+   "evidence": "H2O = 2H2",
+   "equation": "H2O = H2",
+   "reactants": [
+    "H2O"
+   ],
+   "products": [
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 94,
+   "evidence": "2AgNO3 + H2O → 2Ag",
+   "equation": "AgNO3 + H2O = Ag",
+   "reactants": [
+    "AgNO3",
+    "H2O"
+   ],
+   "products": [
+    "Ag"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 94,
+   "evidence": "Cu(NO3)2 + H2O → Cu",
+   "equation": "Cu(NO3)2 + H2O = Cu",
+   "reactants": [
+    "Cu(NO3)2",
+    "H2O"
+   ],
+   "products": [
+    "Cu"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 95,
+   "evidence": "Na2SO4 + 2H2O → 2H2 + O2",
+   "equation": "Na2SO4 + H2O = H2 + O2",
+   "reactants": [
+    "Na2SO4",
+    "H2O"
+   ],
+   "products": [
+    "H2",
+    "O2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 102,
+   "evidence": "NaCl = Na",
+   "equation": "NaCl = Na",
+   "reactants": [
+    "NaCl"
+   ],
+   "products": [
+    "Na"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 102,
+   "evidence": "2Na + O2 → Na2O2",
+   "equation": "Na + O2 = Na2O2",
+   "reactants": [
+    "Na",
+    "O2"
+   ],
+   "products": [
+    "Na2O2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 102,
+   "evidence": "4Na + O2 → 2Na2O",
+   "equation": "Na + O2 = Na2O",
+   "reactants": [
+    "Na",
+    "O2"
+   ],
+   "products": [
+    "Na2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 103,
+   "evidence": "4Li + O2 = 2Li2O",
+   "equation": "Li + O2 = Li2O",
+   "reactants": [
+    "Li",
+    "O2"
+   ],
+   "products": [
+    "Li2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 103,
+   "evidence": "Na2O2 + 2Na = 2Na2O",
+   "equation": "Na2O2 + Na = Na2O",
+   "reactants": [
+    "Na2O2",
+    "Na"
+   ],
+   "products": [
+    "Na2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 103,
+   "evidence": "2Na + Cl2 → 2NaCl",
+   "equation": "Na + Cl2 = NaCl",
+   "reactants": [
+    "Na",
+    "Cl2"
+   ],
+   "products": [
+    "NaCl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 103,
+   "evidence": "2K + Cl2 → 2KCl",
+   "equation": "K + Cl2 = KCl",
+   "reactants": [
+    "K",
+    "Cl2"
+   ],
+   "products": [
+    "KCl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 103,
+   "evidence": "2K + H2 → 2KH",
+   "equation": "K + H2 = KH",
+   "reactants": [
+    "K",
+    "H2"
+   ],
+   "products": [
+    "KH"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 103,
+   "evidence": "2Na + S → Na2S",
+   "equation": "Na + S = Na2S",
+   "reactants": [
+    "Na",
+    "S"
+   ],
+   "products": [
+    "Na2S"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 103,
+   "evidence": "2K + S → K2S",
+   "equation": "K + S = K2S",
+   "reactants": [
+    "K",
+    "S"
+   ],
+   "products": [
+    "K2S"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 103,
+   "evidence": "2Na + 2H2O→ 2NaOH + H2",
+   "equation": "Na + H2O = NaOH + H2",
+   "reactants": [
+    "Na",
+    "H2O"
+   ],
+   "products": [
+    "NaOH",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 103,
+   "evidence": "2K + 2H2O → 2KOH + H2",
+   "equation": "K + H2O = KOH + H2",
+   "reactants": [
+    "K",
+    "H2O"
+   ],
+   "products": [
+    "KOH",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 103,
+   "evidence": "2K + 2HCl → 2KCl + H2",
+   "equation": "K + HCl = KCl + H2",
+   "reactants": [
+    "K",
+    "HCl"
+   ],
+   "products": [
+    "KCl",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 104,
+   "evidence": "Na2O + H2O = 2NaOH",
+   "equation": "Na2O + H2O = NaOH",
+   "reactants": [
+    "Na2O",
+    "H2O"
+   ],
+   "products": [
+    "NaOH"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 104,
+   "evidence": "2Na2O2 + 2CO2 → 2Na2CO3 + O2",
+   "equation": "Na2O2 + CO2 = Na2CO3 + O2",
+   "reactants": [
+    "Na2O2",
+    "CO2"
+   ],
+   "products": [
+    "Na2CO3",
+    "O2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 104,
+   "evidence": "Na2O2 + H2SO4 = Na2SO4 + H2O2",
+   "equation": "Na2O2 + H2SO4 = Na2SO4 + H2O2",
+   "reactants": [
+    "Na2O2",
+    "H2SO4"
+   ],
+   "products": [
+    "Na2SO4",
+    "H2O2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 105,
+   "evidence": "NaCl → NaOH",
+   "equation": "NaCl = NaOH",
+   "reactants": [
+    "NaCl"
+   ],
+   "products": [
+    "NaOH"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 106,
+   "evidence": "NaCl → Na2SO4",
+   "equation": "NaCl = Na2SO4",
+   "reactants": [
+    "NaCl"
+   ],
+   "products": [
+    "Na2SO4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 106,
+   "evidence": "Na2S → Na2CO3",
+   "equation": "Na2S = Na2CO3",
+   "reactants": [
+    "Na2S"
+   ],
+   "products": [
+    "Na2CO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 106,
+   "evidence": "2NaCl + H2SO4 → Na2SO4 + 2HCl",
+   "equation": "NaCl + H2SO4 = Na2SO4 + HCl",
+   "reactants": [
+    "NaCl",
+    "H2SO4"
+   ],
+   "products": [
+    "Na2SO4",
+    "HCl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 106,
+   "evidence": "Na2SO4 + 2C → Na2S + 2CO2",
+   "equation": "Na2SO4 + C = Na2S + CO2",
+   "reactants": [
+    "Na2SO4",
+    "C"
+   ],
+   "products": [
+    "Na2S",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 106,
+   "evidence": "Na2S + CaCO3 → Na2CO3 + CaS",
+   "equation": "Na2S + CaCO3 = Na2CO3 + CaS",
+   "reactants": [
+    "Na2S",
+    "CaCO3"
+   ],
+   "products": [
+    "Na2CO3",
+    "CaS"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 107,
+   "evidence": "2NH4Cl + Ca(OH)2 → 2NH3 + CaCl2 + 2H2O",
+   "equation": "NH4Cl + Ca(OH)2 = NH3 + CaCl2 + H2O",
+   "reactants": [
+    "NH4Cl",
+    "Ca(OH)2"
+   ],
+   "products": [
+    "NH3",
+    "CaCl2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 107,
+   "evidence": "NH3 + CO2 + H2O → NH4HCO3",
+   "equation": "NH3 + CO2 + H2O = NH4HCO3",
+   "reactants": [
+    "NH3",
+    "CO2",
+    "H2O"
+   ],
+   "products": [
+    "NH4HCO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 107,
+   "evidence": "NH4HCO3 + NaCl → NaHCO3 + NH4Cl",
+   "equation": "NH4HCO3 + NaCl = NaHCO3 + NH4Cl",
+   "reactants": [
+    "NH4HCO3",
+    "NaCl"
+   ],
+   "products": [
+    "NaHCO3",
+    "NH4Cl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 107,
+   "evidence": "2NaHCO3 → Na2CO3 + CO2 + H2O",
+   "equation": "NaHCO3 = Na2CO3 + CO2 + H2O",
+   "reactants": [
+    "NaHCO3"
+   ],
+   "products": [
+    "Na2CO3",
+    "CO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 109,
+   "evidence": "LiOH → LiCl",
+   "equation": "LiOH = LiCl",
+   "reactants": [
+    "LiOH"
+   ],
+   "products": [
+    "LiCl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 109,
+   "evidence": "Na →Na2O2",
+   "equation": "Na = Na2O2",
+   "reactants": [
+    "Na"
+   ],
+   "products": [
+    "Na2O2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 109,
+   "evidence": "Na2O → NaOH",
+   "equation": "Na2O = NaOH",
+   "reactants": [
+    "Na2O"
+   ],
+   "products": [
+    "NaOH"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 114,
+   "evidence": "CaO + H2O = Ca(OH)2 + Q",
+   "equation": "CaO + H2O = Ca(OH)2",
+   "reactants": [
+    "CaO",
+    "H2O"
+   ],
+   "products": [
+    "Ca(OH)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 115,
+   "evidence": "2Ca(OH)2 + 2Cl2 = Ca(OCl)2 + CaCl2 + 2H2O",
+   "equation": "Ca(OH)2 + Cl2 = Ca(OCl)2 + CaCl2 + H2O",
+   "reactants": [
+    "Ca(OH)2",
+    "Cl2"
+   ],
+   "products": [
+    "Ca(OCl)2",
+    "CaCl2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 116,
+   "evidence": "Ca →CaH2",
+   "equation": "Ca = CaH2",
+   "reactants": [
+    "Ca"
+   ],
+   "products": [
+    "CaH2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 116,
+   "evidence": "Ca(OH)2→CaCO3",
+   "equation": "Ca(OH)2 = CaCO3",
+   "reactants": [
+    "Ca(OH)2"
+   ],
+   "products": [
+    "CaCO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 116,
+   "evidence": "CaO→CaCl2",
+   "equation": "CaO = CaCl2",
+   "reactants": [
+    "CaO"
+   ],
+   "products": [
+    "CaCl2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 123,
+   "evidence": "O2 + 2C → CO",
+   "equation": "O2 + C = CO",
+   "reactants": [
+    "O2",
+    "C"
+   ],
+   "products": [
+    "CO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "4Al + 3O2 → 2Al2O3",
+   "equation": "Al + O2 = Al2O3",
+   "reactants": [
+    "Al",
+    "O2"
+   ],
+   "products": [
+    "Al2O3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "2Al + 6H2O → 2Al(OH)3 + 3H2",
+   "equation": "Al + H2O = Al(OH)3 + H2",
+   "reactants": [
+    "Al",
+    "H2O"
+   ],
+   "products": [
+    "Al(OH)3",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "2Al + 6HCl → 2AlCl3 + 3H2",
+   "equation": "Al + HCl = AlCl3 + H2",
+   "reactants": [
+    "Al",
+    "HCl"
+   ],
+   "products": [
+    "AlCl3",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "Al + 4HNO3 = Al(NO3)3 + NO + 2H2O",
+   "equation": "Al + HNO3 = Al(NO3)3 + NO + H2O",
+   "reactants": [
+    "Al",
+    "HNO3"
+   ],
+   "products": [
+    "Al(NO3)3",
+    "NO",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "8Al + 30HNO3 = 8Al(NO3)3 + 3NH4NO3 + 9H2O",
+   "equation": "Al + HNO3 = Al(NO3)3 + NH4NO3 + H2O",
+   "reactants": [
+    "Al",
+    "HNO3"
+   ],
+   "products": [
+    "Al(NO3)3",
+    "NH4NO3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "2Al + 2NaOH + 6H2O → 2Na",
+   "equation": "Al + NaOH + H2O = Na",
+   "reactants": [
+    "Al",
+    "NaOH",
+    "H2O"
+   ],
+   "products": [
+    "Na"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "2Al + N2 → 2AlN",
+   "equation": "Al + N2 = AlN",
+   "reactants": [
+    "Al",
+    "N2"
+   ],
+   "products": [
+    "AlN"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "Al + P → AlP",
+   "equation": "Al + P = AlP",
+   "reactants": [
+    "Al",
+    "P"
+   ],
+   "products": [
+    "AlP"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "2Al + 3S → Al2S3",
+   "equation": "Al + S = Al2S3",
+   "reactants": [
+    "Al",
+    "S"
+   ],
+   "products": [
+    "Al2S3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "4Al + 3C → Al4C3",
+   "equation": "Al + C = Al4C3",
+   "reactants": [
+    "Al",
+    "C"
+   ],
+   "products": [
+    "Al4C3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 125,
+   "evidence": "2Al + 3Cl2 → 2AlCl3",
+   "equation": "Al + Cl2 = AlCl3",
+   "reactants": [
+    "Al",
+    "Cl2"
+   ],
+   "products": [
+    "AlCl3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 126,
+   "evidence": "8Al + 3Fe3O4 → 4Al2O3 + 9Fe",
+   "equation": "Al + Fe3O4 = Al2O3 + Fe",
+   "reactants": [
+    "Al",
+    "Fe3O4"
+   ],
+   "products": [
+    "Al2O3",
+    "Fe"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 126,
+   "evidence": "AlCl3 + 3K → 3KCl + Al",
+   "equation": "AlCl3 + K = KCl + Al",
+   "reactants": [
+    "AlCl3",
+    "K"
+   ],
+   "products": [
+    "KCl",
+    "Al"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 126,
+   "evidence": "Al → Al2O3",
+   "equation": "Al = Al2O3",
+   "reactants": [
+    "Al"
+   ],
+   "products": [
+    "Al2O3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 126,
+   "evidence": "AlCl3 → Al(OH)3",
+   "equation": "AlCl3 = Al(OH)3",
+   "reactants": [
+    "AlCl3"
+   ],
+   "products": [
+    "Al(OH)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 127,
+   "evidence": "4HCl = NaCl + AlCl3+ 4H2O",
+   "equation": "HCl = NaCl + AlCl3 + H2O",
+   "reactants": [
+    "HCl"
+   ],
+   "products": [
+    "NaCl",
+    "AlCl3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 127,
+   "evidence": "AlCl3 + 3NaOH= Al(OH)3 + 3NaCl",
+   "equation": "AlCl3 + NaOH = Al(OH)3 + NaCl",
+   "reactants": [
+    "AlCl3",
+    "NaOH"
+   ],
+   "products": [
+    "Al(OH)3",
+    "NaCl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 127,
+   "evidence": "2Al(OH)3 → Al2O3 + 3H2O",
+   "equation": "Al(OH)3 = Al2O3 + H2O",
+   "reactants": [
+    "Al(OH)3"
+   ],
+   "products": [
+    "Al2O3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 127,
+   "evidence": "Al2O3 + 2NaOH = 2NaAlO2 + H2O",
+   "equation": "Al2O3 + NaOH = NaAlO2 + H2O",
+   "reactants": [
+    "Al2O3",
+    "NaOH"
+   ],
+   "products": [
+    "NaAlO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 127,
+   "evidence": "2NaAlO2 + 4H2SO4 = Na2SO4 + Al2(SO4)3 + 4H2O",
+   "equation": "NaAlO2 + H2SO4 = Na2SO4 + Al2(SO4)3 + H2O",
+   "reactants": [
+    "NaAlO2",
+    "H2SO4"
+   ],
+   "products": [
+    "Na2SO4",
+    "Al2(SO4)3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 128,
+   "evidence": "2Al + 2NaOH + 2H2O = 2NaAlO2 + 3H2",
+   "equation": "Al + NaOH + H2O = NaAlO2 + H2",
+   "reactants": [
+    "Al",
+    "NaOH",
+    "H2O"
+   ],
+   "products": [
+    "NaAlO2",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 129,
+   "evidence": "Al→AlCl3",
+   "equation": "Al = AlCl3",
+   "reactants": [
+    "Al"
+   ],
+   "products": [
+    "AlCl3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 129,
+   "evidence": "Al(OH)3→Al2O3",
+   "equation": "Al(OH)3 = Al2O3",
+   "reactants": [
+    "Al(OH)3"
+   ],
+   "products": [
+    "Al2O3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 129,
+   "evidence": "NaAlO2→Al2(SO4)3",
+   "equation": "NaAlO2 = Al2(SO4)3",
+   "reactants": [
+    "NaAlO2"
+   ],
+   "products": [
+    "Al2(SO4)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 129,
+   "evidence": "Al(OH)3→ AlCl3",
+   "equation": "Al(OH)3 = AlCl3",
+   "reactants": [
+    "Al(OH)3"
+   ],
+   "products": [
+    "AlCl3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 129,
+   "evidence": "Al2O3 + 6HCl = 2AlCl3 + 3H2O",
+   "equation": "Al2O3 + HCl = AlCl3 + H2O",
+   "reactants": [
+    "Al2O3",
+    "HCl"
+   ],
+   "products": [
+    "AlCl3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 129,
+   "evidence": "Al2O3 + 2NaOH + 3H2O = 2Na",
+   "equation": "Al2O3 + NaOH + H2O = Na",
+   "reactants": [
+    "Al2O3",
+    "NaOH",
+    "H2O"
+   ],
+   "products": [
+    "Na"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 130,
+   "evidence": "AlCl3 + 3NaOH = Al(OH)3",
+   "equation": "AlCl3 + NaOH = Al(OH)3",
+   "reactants": [
+    "AlCl3",
+    "NaOH"
+   ],
+   "products": [
+    "Al(OH)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 130,
+   "evidence": "2Al(OH)3 + 3H2SO4 = Al2(SO4)3 + 6H2O",
+   "equation": "Al(OH)3 + H2SO4 = Al2(SO4)3 + H2O",
+   "reactants": [
+    "Al(OH)3",
+    "H2SO4"
+   ],
+   "products": [
+    "Al2(SO4)3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 130,
+   "evidence": "Al(OH)3 + 2KOH = KAlO2 + 2H2O",
+   "equation": "Al(OH)3 + KOH = KAlO2 + H2O",
+   "reactants": [
+    "Al(OH)3",
+    "KOH"
+   ],
+   "products": [
+    "KAlO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 131,
+   "evidence": "Al2O3 → Al",
+   "equation": "Al2O3 = Al",
+   "reactants": [
+    "Al2O3"
+   ],
+   "products": [
+    "Al"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 133,
+   "evidence": "2Cu2S + 3O2 → 2Cu2O + 2SO2",
+   "equation": "Cu2S + O2 = Cu2O + SO2",
+   "reactants": [
+    "Cu2S",
+    "O2"
+   ],
+   "products": [
+    "Cu2O",
+    "SO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 133,
+   "evidence": "2Cu2O + Cu2S → 6Cu + SO2",
+   "equation": "Cu2O + Cu2S = Cu + SO2",
+   "reactants": [
+    "Cu2O",
+    "Cu2S"
+   ],
+   "products": [
+    "Cu",
+    "SO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 134,
+   "evidence": "Cu + Cl2 → CuCl2",
+   "equation": "Cu + Cl2 = CuCl2",
+   "reactants": [
+    "Cu",
+    "Cl2"
+   ],
+   "products": [
+    "CuCl2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 134,
+   "evidence": "2Cu + O2 → 2CuO",
+   "equation": "Cu + O2 = CuO",
+   "reactants": [
+    "Cu",
+    "O2"
+   ],
+   "products": [
+    "CuO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 134,
+   "evidence": "Cu + S → CuS",
+   "equation": "Cu + S = CuS",
+   "reactants": [
+    "Cu",
+    "S"
+   ],
+   "products": [
+    "CuS"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 134,
+   "evidence": "2Cu + O2 + H2O + CO2 = CuCO3",
+   "equation": "Cu + O2 + H2O + CO2 = CuCO3",
+   "reactants": [
+    "Cu",
+    "O2",
+    "H2O",
+    "CO2"
+   ],
+   "products": [
+    "CuCO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 134,
+   "evidence": "Cu + 2H2SO4 → CuSO4 + SO2 + 2H2O",
+   "equation": "Cu + H2SO4 = CuSO4 + SO2 + H2O",
+   "reactants": [
+    "Cu",
+    "H2SO4"
+   ],
+   "products": [
+    "CuSO4",
+    "SO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 134,
+   "evidence": "Cu + 4HNO3 → Cu(NO3)2 + 2NO2",
+   "equation": "Cu + HNO3 = Cu(NO3)2 + NO2",
+   "reactants": [
+    "Cu",
+    "HNO3"
+   ],
+   "products": [
+    "Cu(NO3)2",
+    "NO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 134,
+   "evidence": "3Cu + 8HNO3 → 3Cu(NO3)2 + 2NO",
+   "equation": "Cu + HNO3 = Cu(NO3)2 + NO",
+   "reactants": [
+    "Cu",
+    "HNO3"
+   ],
+   "products": [
+    "Cu(NO3)2",
+    "NO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 135,
+   "evidence": "2CO3 → 2CuO + CO2",
+   "equation": "CO3 = CuO + CO2",
+   "reactants": [
+    "CO3"
+   ],
+   "products": [
+    "CuO",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 135,
+   "evidence": "CuO + H2 = Cu + H2O",
+   "equation": "CuO + H2 = Cu + H2O",
+   "reactants": [
+    "CuO",
+    "H2"
+   ],
+   "products": [
+    "Cu",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 135,
+   "evidence": "CuO + CO = Cu + CO2",
+   "equation": "CuO + CO = Cu + CO2",
+   "reactants": [
+    "CuO",
+    "CO"
+   ],
+   "products": [
+    "Cu",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 135,
+   "evidence": "CuO + 2HCl = CuCl2 + H2O",
+   "equation": "CuO + HCl = CuCl2 + H2O",
+   "reactants": [
+    "CuO",
+    "HCl"
+   ],
+   "products": [
+    "CuCl2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 135,
+   "evidence": "Cu(OH)2 + H2SO4 = CuSO4 + 2H2O",
+   "equation": "Cu(OH)2 + H2SO4 = CuSO4 + H2O",
+   "reactants": [
+    "Cu(OH)2",
+    "H2SO4"
+   ],
+   "products": [
+    "CuSO4",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 135,
+   "evidence": "CuSO4 + 2NaOH = Cu(OH)2",
+   "equation": "CuSO4 + NaOH = Cu(OH)2",
+   "reactants": [
+    "CuSO4",
+    "NaOH"
+   ],
+   "products": [
+    "Cu(OH)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 135,
+   "evidence": "Cu(OH)2 → CuO + H2O",
+   "equation": "Cu(OH)2 = CuO + H2O",
+   "reactants": [
+    "Cu(OH)2"
+   ],
+   "products": [
+    "CuO",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 136,
+   "evidence": "Cu→CuSO4",
+   "equation": "Cu = CuSO4",
+   "reactants": [
+    "Cu"
+   ],
+   "products": [
+    "CuSO4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 136,
+   "evidence": "Cu(OH)2→CuO",
+   "equation": "Cu(OH)2 = CuO",
+   "reactants": [
+    "Cu(OH)2"
+   ],
+   "products": [
+    "CuO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 136,
+   "evidence": "2CO3→CuO",
+   "equation": "CO3 = CuO",
+   "reactants": [
+    "CO3"
+   ],
+   "products": [
+    "CuO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 136,
+   "evidence": "Cu(NO3)2→Cu(OH)2",
+   "equation": "Cu(NO3)2 = Cu(OH)2",
+   "reactants": [
+    "Cu(NO3)2"
+   ],
+   "products": [
+    "Cu(OH)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 136,
+   "evidence": "CuO→Cu",
+   "equation": "CuO = Cu",
+   "reactants": [
+    "CuO"
+   ],
+   "products": [
+    "Cu"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 137,
+   "evidence": "Ag + 2HNO3 = AgNO3 + NO2",
+   "equation": "Ag + HNO3 = AgNO3 + NO2",
+   "reactants": [
+    "Ag",
+    "HNO3"
+   ],
+   "products": [
+    "AgNO3",
+    "NO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 138,
+   "evidence": "4Au + 8KCN + O2 + 2H2O = 4K",
+   "equation": "Au + KCN + O2 + H2O = K",
+   "reactants": [
+    "Au",
+    "KCN",
+    "O2",
+    "H2O"
+   ],
+   "products": [
+    "K"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 138,
+   "evidence": "Zn = K2",
+   "equation": "Zn = K2",
+   "reactants": [
+    "Zn"
+   ],
+   "products": [
+    "K2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 138,
+   "evidence": "Au + HNO3 + 3HCl = AuCl3 + NO",
+   "equation": "Au + HNO3 + HCl = AuCl3 + NO",
+   "reactants": [
+    "Au",
+    "HNO3",
+    "HCl"
+   ],
+   "products": [
+    "AuCl3",
+    "NO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 138,
+   "evidence": "AuCl3 + HCl = H",
+   "equation": "AuCl3 + HCl = H",
+   "reactants": [
+    "AuCl3",
+    "HCl"
+   ],
+   "products": [
+    "H"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 139,
+   "evidence": "Au + HNO3 + 4HCl = H",
+   "equation": "Au + HNO3 + HCl = H",
+   "reactants": [
+    "Au",
+    "HNO3",
+    "HCl"
+   ],
+   "products": [
+    "H"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 139,
+   "evidence": "2Au + 3Cl2 = 2AuCl3",
+   "equation": "Au + Cl2 = AuCl3",
+   "reactants": [
+    "Au",
+    "Cl2"
+   ],
+   "products": [
+    "AuCl3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 141,
+   "evidence": "2ZnS + 3O2 → 2ZnO + 2SO2",
+   "equation": "ZnS + O2 = ZnO + SO2",
+   "reactants": [
+    "ZnS",
+    "O2"
+   ],
+   "products": [
+    "ZnO",
+    "SO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 141,
+   "evidence": "ZnO + C → Zn + CO",
+   "equation": "ZnO + C = Zn + CO",
+   "reactants": [
+    "ZnO",
+    "C"
+   ],
+   "products": [
+    "Zn",
+    "CO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 141,
+   "evidence": "ZnO + CO → Zn + CO2",
+   "equation": "ZnO + CO = Zn + CO2",
+   "reactants": [
+    "ZnO",
+    "CO"
+   ],
+   "products": [
+    "Zn",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 141,
+   "evidence": "2Zn + O2 → 2ZnO",
+   "equation": "Zn + O2 = ZnO",
+   "reactants": [
+    "Zn",
+    "O2"
+   ],
+   "products": [
+    "ZnO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 141,
+   "evidence": "Zn + Cl2 → ZnCl2",
+   "equation": "Zn + Cl2 = ZnCl2",
+   "reactants": [
+    "Zn",
+    "Cl2"
+   ],
+   "products": [
+    "ZnCl2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 141,
+   "evidence": "Zn + S → ZnS",
+   "equation": "Zn + S = ZnS",
+   "reactants": [
+    "Zn",
+    "S"
+   ],
+   "products": [
+    "ZnS"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 141,
+   "evidence": "Zn + 2HCl → ZnCl2 + H2",
+   "equation": "Zn + HCl = ZnCl2 + H2",
+   "reactants": [
+    "Zn",
+    "HCl"
+   ],
+   "products": [
+    "ZnCl2",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 141,
+   "evidence": "Zn + H2SO4 → ZnSO4 + H2",
+   "equation": "Zn + H2SO4 = ZnSO4 + H2",
+   "reactants": [
+    "Zn",
+    "H2SO4"
+   ],
+   "products": [
+    "ZnSO4",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 141,
+   "evidence": "Zn + 2H2SO4 → ZnSO4 + SO2",
+   "equation": "Zn + H2SO4 = ZnSO4 + SO2",
+   "reactants": [
+    "Zn",
+    "H2SO4"
+   ],
+   "products": [
+    "ZnSO4",
+    "SO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 141,
+   "evidence": "3Zn + 8HNO3 → 3Zn(NO3)2 + 2NO",
+   "equation": "Zn + HNO3 = Zn(NO3)2 + NO",
+   "reactants": [
+    "Zn",
+    "HNO3"
+   ],
+   "products": [
+    "Zn(NO3)2",
+    "NO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 141,
+   "evidence": "4Zn + 10HNO3 → 4Zn(NO3)2 + N2O",
+   "equation": "Zn + HNO3 = Zn(NO3)2 + N2O",
+   "reactants": [
+    "Zn",
+    "HNO3"
+   ],
+   "products": [
+    "Zn(NO3)2",
+    "N2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 142,
+   "evidence": "4Zn + 10HNO3 → 4Zn(NO3)2 + NH4NO3 + 3H2O",
+   "equation": "Zn + HNO3 = Zn(NO3)2 + NH4NO3 + H2O",
+   "reactants": [
+    "Zn",
+    "HNO3"
+   ],
+   "products": [
+    "Zn(NO3)2",
+    "NH4NO3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 142,
+   "evidence": "Zn + 2NaOH + 2H2O = Na2",
+   "equation": "Zn + NaOH + H2O = Na2",
+   "reactants": [
+    "Zn",
+    "NaOH",
+    "H2O"
+   ],
+   "products": [
+    "Na2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 142,
+   "evidence": "ZnCO3 = ZnO + CO2",
+   "equation": "ZnCO3 = ZnO + CO2",
+   "reactants": [
+    "ZnCO3"
+   ],
+   "products": [
+    "ZnO",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 142,
+   "evidence": "2Zn(NO3)2 = 2ZnO + 4NO2 + O2",
+   "equation": "Zn(NO3)2 = ZnO + NO2 + O2",
+   "reactants": [
+    "Zn(NO3)2"
+   ],
+   "products": [
+    "ZnO",
+    "NO2",
+    "O2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 142,
+   "evidence": "Zn(OH)2 = ZnO + H2O",
+   "equation": "Zn(OH)2 = ZnO + H2O",
+   "reactants": [
+    "Zn(OH)2"
+   ],
+   "products": [
+    "ZnO",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 142,
+   "evidence": "ZnO + H2SO4 = ZnSO4 + H2O",
+   "equation": "ZnO + H2SO4 = ZnSO4 + H2O",
+   "reactants": [
+    "ZnO",
+    "H2SO4"
+   ],
+   "products": [
+    "ZnSO4",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 142,
+   "evidence": "ZnO + 2KOH + H2O = K2",
+   "equation": "ZnO + KOH + H2O = K2",
+   "reactants": [
+    "ZnO",
+    "KOH",
+    "H2O"
+   ],
+   "products": [
+    "K2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 142,
+   "evidence": "ZnSO4 + 2NaOH = Zn(OH)2",
+   "equation": "ZnSO4 + NaOH = Zn(OH)2",
+   "reactants": [
+    "ZnSO4",
+    "NaOH"
+   ],
+   "products": [
+    "Zn(OH)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 142,
+   "evidence": "CdSO4 + 2NaOH = Cd(OH)2",
+   "equation": "CdSO4 + NaOH = Cd(OH)2",
+   "reactants": [
+    "CdSO4",
+    "NaOH"
+   ],
+   "products": [
+    "Cd(OH)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 142,
+   "evidence": "Zn(OH)2 + H2SO4 = ZnSO4 + 2H2O",
+   "equation": "Zn(OH)2 + H2SO4 = ZnSO4 + H2O",
+   "reactants": [
+    "Zn(OH)2",
+    "H2SO4"
+   ],
+   "products": [
+    "ZnSO4",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 143,
+   "evidence": "Zn(OH)2 + 2NaOH = Na2",
+   "equation": "Zn(OH)2 + NaOH = Na2",
+   "reactants": [
+    "Zn(OH)2",
+    "NaOH"
+   ],
+   "products": [
+    "Na2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 143,
+   "evidence": "2Hg + O2 = 2HgO",
+   "equation": "Hg + O2 = HgO",
+   "reactants": [
+    "Hg",
+    "O2"
+   ],
+   "products": [
+    "HgO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 143,
+   "evidence": "Hg(NO3)2 = Hg + 2NO2",
+   "equation": "Hg(NO3)2 = Hg + NO2",
+   "reactants": [
+    "Hg(NO3)2"
+   ],
+   "products": [
+    "Hg",
+    "NO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 143,
+   "evidence": "Hg(NO3)2 + 2NaOH = HgO + 2NaNO3 + H2O",
+   "equation": "Hg(NO3)2 + NaOH = HgO + NaNO3 + H2O",
+   "reactants": [
+    "Hg(NO3)2",
+    "NaOH"
+   ],
+   "products": [
+    "HgO",
+    "NaNO3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 143,
+   "evidence": "Hg + 4HNO3 = Hg(NO3)2 + 2NO2",
+   "equation": "Hg + HNO3 = Hg(NO3)2 + NO2",
+   "reactants": [
+    "Hg",
+    "HNO3"
+   ],
+   "products": [
+    "Hg(NO3)2",
+    "NO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 144,
+   "evidence": "ZnCO3 → ZnO",
+   "equation": "ZnCO3 = ZnO",
+   "reactants": [
+    "ZnCO3"
+   ],
+   "products": [
+    "ZnO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 144,
+   "evidence": "Zn → ZnSO4",
+   "equation": "Zn = ZnSO4",
+   "reactants": [
+    "Zn"
+   ],
+   "products": [
+    "ZnSO4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 144,
+   "evidence": "Zn(OH)2 → ZnO",
+   "equation": "Zn(OH)2 = ZnO",
+   "reactants": [
+    "Zn(OH)2"
+   ],
+   "products": [
+    "ZnO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 145,
+   "evidence": "Cr2O3 + 4C → 2Cr + Fe + 4CO",
+   "equation": "Cr2O3 + C = Cr + Fe + CO",
+   "reactants": [
+    "Cr2O3",
+    "C"
+   ],
+   "products": [
+    "Cr",
+    "Fe",
+    "CO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 146,
+   "evidence": "2Cr + 3H2SO4 → Cr2(SO4)3 + 3H2",
+   "equation": "Cr + H2SO4 = Cr2(SO4)3 + H2",
+   "reactants": [
+    "Cr",
+    "H2SO4"
+   ],
+   "products": [
+    "Cr2(SO4)3",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 146,
+   "evidence": "Cr + 2HCl → CrCl2 + H2",
+   "equation": "Cr + HCl = CrCl2 + H2",
+   "reactants": [
+    "Cr",
+    "HCl"
+   ],
+   "products": [
+    "CrCl2",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 146,
+   "evidence": "4Cr + 3O2 → 2Cr2O3",
+   "equation": "Cr + O2 = Cr2O3",
+   "reactants": [
+    "Cr",
+    "O2"
+   ],
+   "products": [
+    "Cr2O3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 146,
+   "evidence": "2Cr + N2 = 2CrN",
+   "equation": "Cr + N2 = CrN",
+   "reactants": [
+    "Cr",
+    "N2"
+   ],
+   "products": [
+    "CrN"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 146,
+   "evidence": "2Cr + 3S = Cr2S3",
+   "equation": "Cr + S = Cr2S3",
+   "reactants": [
+    "Cr",
+    "S"
+   ],
+   "products": [
+    "Cr2S3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 146,
+   "evidence": "2Cr + 3Cl2 = 2CrCl3",
+   "equation": "Cr + Cl2 = CrCl3",
+   "reactants": [
+    "Cr",
+    "Cl2"
+   ],
+   "products": [
+    "CrCl3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 146,
+   "evidence": "2Cr + 3H2O = Cr2O3 + 3H2",
+   "equation": "Cr + H2O = Cr2O3 + H2",
+   "reactants": [
+    "Cr",
+    "H2O"
+   ],
+   "products": [
+    "Cr2O3",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 147,
+   "evidence": "2Cr + O2 = 2CrO",
+   "equation": "Cr + O2 = CrO",
+   "reactants": [
+    "Cr",
+    "O2"
+   ],
+   "products": [
+    "CrO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 147,
+   "evidence": "Cr → CrCl2",
+   "equation": "Cr = CrCl2",
+   "reactants": [
+    "Cr"
+   ],
+   "products": [
+    "CrCl2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 147,
+   "evidence": "Cr(OH)2 → CrO",
+   "equation": "Cr(OH)2 = CrO",
+   "reactants": [
+    "Cr(OH)2"
+   ],
+   "products": [
+    "CrO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 147,
+   "evidence": "4CrO + O2 = 2Cr2O3",
+   "equation": "CrO + O2 = Cr2O3",
+   "reactants": [
+    "CrO",
+    "O2"
+   ],
+   "products": [
+    "Cr2O3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 147,
+   "evidence": "CrO + 2HCl = CrCl2 + H2O",
+   "equation": "CrO + HCl = CrCl2 + H2O",
+   "reactants": [
+    "CrO",
+    "HCl"
+   ],
+   "products": [
+    "CrCl2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 147,
+   "evidence": "Cr(OH)2 + 2HCl = CrCl2 + 2H2O",
+   "equation": "Cr(OH)2 + HCl = CrCl2 + H2O",
+   "reactants": [
+    "Cr(OH)2",
+    "HCl"
+   ],
+   "products": [
+    "CrCl2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 147,
+   "evidence": "CrCl2 + 2NaOH = Cr(OH)2",
+   "equation": "CrCl2 + NaOH = Cr(OH)2",
+   "reactants": [
+    "CrCl2",
+    "NaOH"
+   ],
+   "products": [
+    "Cr(OH)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 147,
+   "evidence": "4Cr(OH)2 + O2 + 2H2O = 4Cr(OH)3",
+   "equation": "Cr(OH)2 + O2 + H2O = Cr(OH)3",
+   "reactants": [
+    "Cr(OH)2",
+    "O2",
+    "H2O"
+   ],
+   "products": [
+    "Cr(OH)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 148,
+   "evidence": "4Cr(OH)2 + O2 = 2Cr2O3 + 4H2O",
+   "equation": "Cr(OH)2 + O2 = Cr2O3 + H2O",
+   "reactants": [
+    "Cr(OH)2",
+    "O2"
+   ],
+   "products": [
+    "Cr2O3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 148,
+   "evidence": "2CrCl2 + 2HCl = 2CrCl3 + H2",
+   "equation": "CrCl2 + HCl = CrCl3 + H2",
+   "reactants": [
+    "CrCl2",
+    "HCl"
+   ],
+   "products": [
+    "CrCl3",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 148,
+   "evidence": "Cr2O3 + 6HNO3 = 2Cr(NO3)3 + 3H2O",
+   "equation": "Cr2O3 + HNO3 = Cr(NO3)3 + H2O",
+   "reactants": [
+    "Cr2O3",
+    "HNO3"
+   ],
+   "products": [
+    "Cr(NO3)3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 148,
+   "evidence": "Cr2O3 + 2NaOH = 2NaCrO2 + H2O",
+   "equation": "Cr2O3 + NaOH = NaCrO2 + H2O",
+   "reactants": [
+    "Cr2O3",
+    "NaOH"
+   ],
+   "products": [
+    "NaCrO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 148,
+   "evidence": "2Cr2O7 → Cr2O3 + N2",
+   "equation": "Cr2O7 = Cr2O3 + N2",
+   "reactants": [
+    "Cr2O7"
+   ],
+   "products": [
+    "Cr2O3",
+    "N2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 148,
+   "evidence": "CrCl3 + 3NaOH = Cr(OH)3 + 3NaCl",
+   "equation": "CrCl3 + NaOH = Cr(OH)3 + NaCl",
+   "reactants": [
+    "CrCl3",
+    "NaOH"
+   ],
+   "products": [
+    "Cr(OH)3",
+    "NaCl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 148,
+   "evidence": "Cr(OH)3 + 3HCl = CrCl3 + 3H2O",
+   "equation": "Cr(OH)3 + HCl = CrCl3 + H2O",
+   "reactants": [
+    "Cr(OH)3",
+    "HCl"
+   ],
+   "products": [
+    "CrCl3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 148,
+   "evidence": "Cr(OH)3 + 3NaOH = Na3",
+   "equation": "Cr(OH)3 + NaOH = Na3",
+   "reactants": [
+    "Cr(OH)3",
+    "NaOH"
+   ],
+   "products": [
+    "Na3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 148,
+   "evidence": "CrO3 + 2NaOH = Na2CrO4 + H2O",
+   "equation": "CrO3 + NaOH = Na2CrO4 + H2O",
+   "reactants": [
+    "CrO3",
+    "NaOH"
+   ],
+   "products": [
+    "Na2CrO4",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 148,
+   "evidence": "3S + 4CrO3 = 3SO2 + 2Cr2O3",
+   "equation": "S + CrO3 = SO2 + Cr2O3",
+   "reactants": [
+    "S",
+    "CrO3"
+   ],
+   "products": [
+    "SO2",
+    "Cr2O3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 149,
+   "evidence": "4CrO3 = 2Cr2O3 + 3O2",
+   "equation": "CrO3 = Cr2O3 + O2",
+   "reactants": [
+    "CrO3"
+   ],
+   "products": [
+    "Cr2O3",
+    "O2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 149,
+   "evidence": "K2Cr2O7 + H2SO4 → 2CrO3 + K2SO4 + H2O",
+   "equation": "K2Cr2O7 + H2SO4 = CrO3 + K2SO4 + H2O",
+   "reactants": [
+    "K2Cr2O7",
+    "H2SO4"
+   ],
+   "products": [
+    "CrO3",
+    "K2SO4",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 149,
+   "evidence": "CrO3 + H2O = H2CrO4",
+   "equation": "CrO3 + H2O = H2CrO4",
+   "reactants": [
+    "CrO3",
+    "H2O"
+   ],
+   "products": [
+    "H2CrO4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 149,
+   "evidence": "2CrO3 + H2O = H2Cr2O7",
+   "equation": "CrO3 + H2O = H2Cr2O7",
+   "reactants": [
+    "CrO3",
+    "H2O"
+   ],
+   "products": [
+    "H2Cr2O7"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 150,
+   "evidence": "CrO → Cr(OH)2",
+   "equation": "CrO = Cr(OH)2",
+   "reactants": [
+    "CrO"
+   ],
+   "products": [
+    "Cr(OH)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 150,
+   "evidence": "Cr2O3 → Cr(OH)3",
+   "equation": "Cr2O3 = Cr(OH)3",
+   "reactants": [
+    "Cr2O3"
+   ],
+   "products": [
+    "Cr(OH)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 150,
+   "evidence": "H2CrO4 → K2CrO4",
+   "equation": "H2CrO4 = K2CrO4",
+   "reactants": [
+    "H2CrO4"
+   ],
+   "products": [
+    "K2CrO4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 150,
+   "evidence": "6FeSO4+K2Cr2O7 + 7H2SO4 = 3Fe2(SO4)3 + Cr2(SO4)3",
+   "equation": "FeSO4 + K2Cr2O7 + H2SO4 = Fe2(SO4)3 + Cr2(SO4)3",
+   "reactants": [
+    "FeSO4",
+    "K2Cr2O7",
+    "H2SO4"
+   ],
+   "products": [
+    "Fe2(SO4)3",
+    "Cr2(SO4)3"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 151,
+   "evidence": "K2Cr2O7 + KI + H2SO4 → K2SO4 + Cr2(SO4)3 + I2 + H2O",
+   "equation": "K2Cr2O7 + KI + H2SO4 = K2SO4 + Cr2(SO4)3 + I2 + H2O",
+   "reactants": [
+    "K2Cr2O7",
+    "KI",
+    "H2SO4"
+   ],
+   "products": [
+    "K2SO4",
+    "Cr2(SO4)3",
+    "I2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 151,
+   "evidence": "0 K2Cr2O7 + KI + H2SO4 → K2SO4 + Cr2(SO4)3 + I2 + H2O",
+   "equation": "KI + H2SO4 = K2SO4 + Cr2(SO4)3 + I2 + H2O",
+   "reactants": [
+    "KI",
+    "H2SO4"
+   ],
+   "products": [
+    "K2SO4",
+    "Cr2(SO4)3",
+    "I2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 152,
+   "evidence": "Cr → CrO",
+   "equation": "Cr = CrO",
+   "reactants": [
+    "Cr"
+   ],
+   "products": [
+    "CrO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 152,
+   "evidence": "Cr2O3 → Cr(NO3)3",
+   "equation": "Cr2O3 = Cr(NO3)3",
+   "reactants": [
+    "Cr2O3"
+   ],
+   "products": [
+    "Cr(NO3)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 152,
+   "evidence": "2Cr2O7 → Cr2O3",
+   "equation": "Cr2O7 = Cr2O3",
+   "reactants": [
+    "Cr2O7"
+   ],
+   "products": [
+    "Cr2O3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 152,
+   "evidence": "CrCl3 → Cr(OH)3",
+   "equation": "CrCl3 = Cr(OH)3",
+   "reactants": [
+    "CrCl3"
+   ],
+   "products": [
+    "Cr(OH)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 152,
+   "evidence": "K2Cr2O7 + H2S + H2SO4 = Cr2(SO4)3 + S + K2SO4 + H2O",
+   "equation": "K2Cr2O7 + H2S + H2SO4 = Cr2(SO4)3 + S + K2SO4 + H2O",
+   "reactants": [
+    "K2Cr2O7",
+    "H2S",
+    "H2SO4"
+   ],
+   "products": [
+    "Cr2(SO4)3",
+    "S",
+    "K2SO4",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 153,
+   "evidence": "Mn3O4+ 2Si → 3Mn + 2SiO2",
+   "equation": "Mn3O4 + Si = Mn + SiO2",
+   "reactants": [
+    "Mn3O4",
+    "Si"
+   ],
+   "products": [
+    "Mn",
+    "SiO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 153,
+   "evidence": "3Mn3O4+ 8Al → 9Mn + 4Al2O3",
+   "equation": "Mn3O4 + Al = Mn + Al2O3",
+   "reactants": [
+    "Mn3O4",
+    "Al"
+   ],
+   "products": [
+    "Mn",
+    "Al2O3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 153,
+   "evidence": "4Mn + 3O2 = 2Mn2O3",
+   "equation": "Mn + O2 = Mn2O3",
+   "reactants": [
+    "Mn",
+    "O2"
+   ],
+   "products": [
+    "Mn2O3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 153,
+   "evidence": "Mn + 2H2O = Mn(OH)2 + H2",
+   "equation": "Mn + H2O = Mn(OH)2 + H2",
+   "reactants": [
+    "Mn",
+    "H2O"
+   ],
+   "products": [
+    "Mn(OH)2",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 153,
+   "evidence": "Mn + Cl2 = MnCl2",
+   "equation": "Mn + Cl2 = MnCl2",
+   "reactants": [
+    "Mn",
+    "Cl2"
+   ],
+   "products": [
+    "MnCl2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 153,
+   "evidence": "Mn + S = MnS",
+   "equation": "Mn + S = MnS",
+   "reactants": [
+    "Mn",
+    "S"
+   ],
+   "products": [
+    "MnS"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 153,
+   "evidence": "3Mn + N2 = Mn3N2",
+   "equation": "Mn + N2 = Mn3N2",
+   "reactants": [
+    "Mn",
+    "N2"
+   ],
+   "products": [
+    "Mn3N2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 153,
+   "evidence": "Mn + 2HCl = MnCl2 + H2",
+   "equation": "Mn + HCl = MnCl2 + H2",
+   "reactants": [
+    "Mn",
+    "HCl"
+   ],
+   "products": [
+    "MnCl2",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 153,
+   "evidence": "Mn + H2SO4 = MnSO4 + H2",
+   "equation": "Mn + H2SO4 = MnSO4 + H2",
+   "reactants": [
+    "Mn",
+    "H2SO4"
+   ],
+   "products": [
+    "MnSO4",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 154,
+   "evidence": "Mn + 2H2SO4 = MnSO4 + SO2",
+   "equation": "Mn + H2SO4 = MnSO4 + SO2",
+   "reactants": [
+    "Mn",
+    "H2SO4"
+   ],
+   "products": [
+    "MnSO4",
+    "SO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 154,
+   "evidence": "Mn + 4HNO3 = Mn(NO3)2 + 2NO2",
+   "equation": "Mn + HNO3 = Mn(NO3)2 + NO2",
+   "reactants": [
+    "Mn",
+    "HNO3"
+   ],
+   "products": [
+    "Mn(NO3)2",
+    "NO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 154,
+   "evidence": "2KMnO4 + H2SO4 = Mn2O7 + K2SO4 + H2O",
+   "equation": "KMnO4 + H2SO4 = Mn2O7 + K2SO4 + H2O",
+   "reactants": [
+    "KMnO4",
+    "H2SO4"
+   ],
+   "products": [
+    "Mn2O7",
+    "K2SO4",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 155,
+   "evidence": "2Mn2O7 = 4MnO2 + 3O2",
+   "equation": "Mn2O7 = MnO2 + O2",
+   "reactants": [
+    "Mn2O7"
+   ],
+   "products": [
+    "MnO2",
+    "O2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 155,
+   "evidence": "2KMnO4 + 10KCl + 8H2SO4 = 6K2SO4 + 2MnSO4",
+   "equation": "KMnO4 + KCl + H2SO4 = K2SO4 + MnSO4",
+   "reactants": [
+    "KMnO4",
+    "KCl",
+    "H2SO4"
+   ],
+   "products": [
+    "K2SO4",
+    "MnSO4"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 155,
+   "evidence": "2KMnO4 + K2SO3 + 2KOH = K2SO4 + 2K2MnO4 + H2O",
+   "equation": "KMnO4 + K2SO3 + KOH = K2SO4 + K2MnO4 + H2O",
+   "reactants": [
+    "KMnO4",
+    "K2SO3",
+    "KOH"
+   ],
+   "products": [
+    "K2SO4",
+    "K2MnO4",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 155,
+   "evidence": "2KMnO4 + 3K2SO3 + H2O = 2MnO2 + 3K2SO4 + 2KOH",
+   "equation": "KMnO4 + K2SO3 + H2O = MnO2 + K2SO4 + KOH",
+   "reactants": [
+    "KMnO4",
+    "K2SO3",
+    "H2O"
+   ],
+   "products": [
+    "MnO2",
+    "K2SO4",
+    "KOH"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 155,
+   "evidence": "2KMnO4 = K2MnO4 + MnO2 + O2",
+   "equation": "KMnO4 = K2MnO4 + MnO2 + O2",
+   "reactants": [
+    "KMnO4"
+   ],
+   "products": [
+    "K2MnO4",
+    "MnO2",
+    "O2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 156,
+   "evidence": "MnO2 + KOH + KNO3 = K2MnO4 + KNO2 + H2O",
+   "equation": "MnO2 + KOH + KNO3 = K2MnO4 + KNO2 + H2O",
+   "reactants": [
+    "MnO2",
+    "KOH",
+    "KNO3"
+   ],
+   "products": [
+    "K2MnO4",
+    "KNO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 156,
+   "evidence": "3 MnO2 + KOH + KNO3 = K2MnO4 + KNO2 + H2O",
+   "equation": "KOH + KNO3 = K2MnO4 + KNO2 + H2O",
+   "reactants": [
+    "KOH",
+    "KNO3"
+   ],
+   "products": [
+    "K2MnO4",
+    "KNO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 157,
+   "evidence": "0 KMnO4 + HCl → KCl + MnCl2 + Cl2 + H2O",
+   "equation": "HCl = KCl + MnCl2 + Cl2 + H2O",
+   "reactants": [
+    "HCl"
+   ],
+   "products": [
+    "KCl",
+    "MnCl2",
+    "Cl2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 157,
+   "evidence": "2KMnO4 + 16HCl = 2KCl + 2MnCl2 + 5Cl2 + 8H2O",
+   "equation": "KMnO4 + HCl = KCl + MnCl2 + Cl2 + H2O",
+   "reactants": [
+    "KMnO4",
+    "HCl"
+   ],
+   "products": [
+    "KCl",
+    "MnCl2",
+    "Cl2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 158,
+   "evidence": "H2O2 + KMnO4 + H2SO4 →K2SO4 + MnSO4 + O2 + H2O",
+   "equation": "H2O2 + KMnO4 + H2SO4 = K2SO4 + MnSO4 + O2 + H2O",
+   "reactants": [
+    "H2O2",
+    "KMnO4",
+    "H2SO4"
+   ],
+   "products": [
+    "K2SO4",
+    "MnSO4",
+    "O2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 158,
+   "evidence": "H2S + KMnO4 + H2SO4 →S + MnSO4 + K2SO4 + H2O",
+   "equation": "H2S + KMnO4 + H2SO4 = S + MnSO4 + K2SO4 + H2O",
+   "reactants": [
+    "H2S",
+    "KMnO4",
+    "H2SO4"
+   ],
+   "products": [
+    "S",
+    "MnSO4",
+    "K2SO4",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 158,
+   "evidence": "MnO2 + HCl = MnCl2 + Cl2 + H2O",
+   "equation": "MnO2 + HCl = MnCl2 + Cl2 + H2O",
+   "reactants": [
+    "MnO2",
+    "HCl"
+   ],
+   "products": [
+    "MnCl2",
+    "Cl2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 158,
+   "evidence": "MnO2 + KClO3 + KOH → H2MnO4 + KCl + H2O",
+   "equation": "MnO2 + KClO3 + KOH = H2MnO4 + KCl + H2O",
+   "reactants": [
+    "MnO2",
+    "KClO3",
+    "KOH"
+   ],
+   "products": [
+    "H2MnO4",
+    "KCl",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 158,
+   "evidence": "K2MnO4+ H2O → KMnO4 + MnO2 + KOH",
+   "equation": "K2MnO4 + H2O = KMnO4 + MnO2 + KOH",
+   "reactants": [
+    "K2MnO4",
+    "H2O"
+   ],
+   "products": [
+    "KMnO4",
+    "MnO2",
+    "KOH"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 158,
+   "evidence": "FeSO4 + KMnO4 + H2SO4 → Fe2(SO4)3 + K2SO4",
+   "equation": "FeSO4 + KMnO4 + H2SO4 = Fe2(SO4)3 + K2SO4",
+   "reactants": [
+    "FeSO4",
+    "KMnO4",
+    "H2SO4"
+   ],
+   "products": [
+    "Fe2(SO4)3",
+    "K2SO4"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 160,
+   "evidence": "FeO + H2 = Fe",
+   "equation": "FeO + H2 = Fe",
+   "reactants": [
+    "FeO",
+    "H2"
+   ],
+   "products": [
+    "Fe"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 160,
+   "evidence": "Fe2O3 + 3CO = 2Fe + 3CO2",
+   "equation": "Fe2O3 + CO = Fe + CO2",
+   "reactants": [
+    "Fe2O3",
+    "CO"
+   ],
+   "products": [
+    "Fe",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 160,
+   "evidence": "3Fe3O4 + 8Al = 9Fe",
+   "equation": "Fe3O4 + Al = Fe",
+   "reactants": [
+    "Fe3O4",
+    "Al"
+   ],
+   "products": [
+    "Fe"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 160,
+   "evidence": "3Fe + 2O2 → Fe3O4",
+   "equation": "Fe + O2 = Fe3O4",
+   "reactants": [
+    "Fe",
+    "O2"
+   ],
+   "products": [
+    "Fe3O4"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 160,
+   "evidence": "2Fe + N2→ 2FeN",
+   "equation": "Fe + N2 = FeN",
+   "reactants": [
+    "Fe",
+    "N2"
+   ],
+   "products": [
+    "FeN"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 160,
+   "evidence": "Fe + S → FeS",
+   "equation": "Fe + S = FeS",
+   "reactants": [
+    "Fe",
+    "S"
+   ],
+   "products": [
+    "FeS"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 160,
+   "evidence": "3Fe + C → Fe3C",
+   "equation": "Fe + C = Fe3C",
+   "reactants": [
+    "Fe",
+    "C"
+   ],
+   "products": [
+    "Fe3C"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 160,
+   "evidence": "2Fe + 3Cl2 → 2FeCl3",
+   "equation": "Fe + Cl2 = FeCl3",
+   "reactants": [
+    "Fe",
+    "Cl2"
+   ],
+   "products": [
+    "FeCl3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 160,
+   "evidence": "3Fe + 4H2O = Fe3O4 + 4H2",
+   "equation": "Fe + H2O = Fe3O4 + H2",
+   "reactants": [
+    "Fe",
+    "H2O"
+   ],
+   "products": [
+    "Fe3O4",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 161,
+   "evidence": "Fe + H2SO4 → FeSO4 + H2",
+   "equation": "Fe + H2SO4 = FeSO4 + H2",
+   "reactants": [
+    "Fe",
+    "H2SO4"
+   ],
+   "products": [
+    "FeSO4",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 161,
+   "evidence": "Fe + 4HNO3 = Fe(NO3)3 + NO",
+   "equation": "Fe + HNO3 = Fe(NO3)3 + NO",
+   "reactants": [
+    "Fe",
+    "HNO3"
+   ],
+   "products": [
+    "Fe(NO3)3",
+    "NO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 161,
+   "evidence": "5Fe + 12HNO3 = 5Fe(NO3)2 + N2",
+   "equation": "Fe + HNO3 = Fe(NO3)2 + N2",
+   "reactants": [
+    "Fe",
+    "HNO3"
+   ],
+   "products": [
+    "Fe(NO3)2",
+    "N2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 161,
+   "evidence": "Fe + CuSO4 = FeSO4 + Cu",
+   "equation": "Fe + CuSO4 = FeSO4 + Cu",
+   "reactants": [
+    "Fe",
+    "CuSO4"
+   ],
+   "products": [
+    "FeSO4",
+    "Cu"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 162,
+   "evidence": "Fe + 2HCl = FeCl2 + H2",
+   "equation": "Fe + HCl = FeCl2 + H2",
+   "reactants": [
+    "Fe",
+    "HCl"
+   ],
+   "products": [
+    "FeCl2",
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 162,
+   "evidence": "FeCl2 + 2NaOH = Fe(OH)2 + 2NaCl",
+   "equation": "FeCl2 + NaOH = Fe(OH)2 + NaCl",
+   "reactants": [
+    "FeCl2",
+    "NaOH"
+   ],
+   "products": [
+    "Fe(OH)2",
+    "NaCl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 162,
+   "evidence": "Fe(OH)2 → FeO + H2O",
+   "equation": "Fe(OH)2 = FeO + H2O",
+   "reactants": [
+    "Fe(OH)2"
+   ],
+   "products": [
+    "FeO",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 162,
+   "evidence": "2FeCl3 + Fe = 3FeCl2",
+   "equation": "FeCl3 + Fe = FeCl2",
+   "reactants": [
+    "FeCl3",
+    "Fe"
+   ],
+   "products": [
+    "FeCl2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 162,
+   "evidence": "2Fe + 6H2SO4 = Fe2(SO4)3 + 3SO2",
+   "equation": "Fe + H2SO4 = Fe2(SO4)3 + SO2",
+   "reactants": [
+    "Fe",
+    "H2SO4"
+   ],
+   "products": [
+    "Fe2(SO4)3",
+    "SO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 163,
+   "evidence": "FeCl3 + 3NaOH = Fe(OH)3 + 3NaCl",
+   "equation": "FeCl3 + NaOH = Fe(OH)3 + NaCl",
+   "reactants": [
+    "FeCl3",
+    "NaOH"
+   ],
+   "products": [
+    "Fe(OH)3",
+    "NaCl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 163,
+   "evidence": "2Fe(OH)3 → Fe2O3 + 3H2O",
+   "equation": "Fe(OH)3 = Fe2O3 + H2O",
+   "reactants": [
+    "Fe(OH)3"
+   ],
+   "products": [
+    "Fe2O3",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 163,
+   "evidence": "FeCl3 + 3KNCS = Fe(NCS)3 + 3KCl",
+   "equation": "FeCl3 = Fe(NCS)3 + KCl",
+   "reactants": [
+    "FeCl3"
+   ],
+   "products": [
+    "Fe(NCS)3",
+    "KCl"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 165,
+   "evidence": "Fe → Fe(OH)3",
+   "equation": "Fe = Fe(OH)3",
+   "reactants": [
+    "Fe"
+   ],
+   "products": [
+    "Fe(OH)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 165,
+   "evidence": "Fe2O3 → Fe",
+   "equation": "Fe2O3 = Fe",
+   "reactants": [
+    "Fe2O3"
+   ],
+   "products": [
+    "Fe"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 165,
+   "evidence": "Fe → FeCl2",
+   "equation": "Fe = FeCl2",
+   "reactants": [
+    "Fe"
+   ],
+   "products": [
+    "FeCl2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 165,
+   "evidence": "Fe(OH)2 → FeO",
+   "equation": "Fe(OH)2 = FeO",
+   "reactants": [
+    "Fe(OH)2"
+   ],
+   "products": [
+    "FeO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 165,
+   "evidence": "Fe(OH)3 → Fe2(SO4)3",
+   "equation": "Fe(OH)3 = Fe2(SO4)3",
+   "reactants": [
+    "Fe(OH)3"
+   ],
+   "products": [
+    "Fe2(SO4)3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 165,
+   "evidence": "FeO → Fe",
+   "equation": "FeO = Fe",
+   "reactants": [
+    "FeO"
+   ],
+   "products": [
+    "Fe"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 165,
+   "evidence": "FeSO4 → Fe(OH)2",
+   "equation": "FeSO4 = Fe(OH)2",
+   "reactants": [
+    "FeSO4"
+   ],
+   "products": [
+    "Fe(OH)2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 166,
+   "evidence": "C + O2 → CO2",
+   "equation": "C + O2 = CO2",
+   "reactants": [
+    "C",
+    "O2"
+   ],
+   "products": [
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 166,
+   "evidence": "H2O → Fe2O3",
+   "equation": "H2O = Fe2O3",
+   "reactants": [
+    "H2O"
+   ],
+   "products": [
+    "Fe2O3"
+   ],
+   "partial": "True",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 166,
+   "evidence": "3Fe2O3 + CO → 2Fe3O4 + CO2",
+   "equation": "Fe2O3 + CO = Fe3O4 + CO2",
+   "reactants": [
+    "Fe2O3",
+    "CO"
+   ],
+   "products": [
+    "Fe3O4",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 166,
+   "evidence": "Fe3O4 + CO → 3FeO + CO2",
+   "equation": "Fe3O4 + CO = FeO + CO2",
+   "reactants": [
+    "Fe3O4",
+    "CO"
+   ],
+   "products": [
+    "FeO",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 166,
+   "evidence": "CaO + SiO2 → CaSiO3",
+   "equation": "CaO + SiO2 = CaSiO3",
+   "reactants": [
+    "CaO",
+    "SiO2"
+   ],
+   "products": [
+    "CaSiO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 167,
+   "evidence": "CH4 + 2O2 → CO2",
+   "equation": "CH4 + O2 = CO2",
+   "reactants": [
+    "CH4",
+    "O2"
+   ],
+   "products": [
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 167,
+   "evidence": "H2O + C → H2",
+   "equation": "H2O + C = H2",
+   "reactants": [
+    "H2O",
+    "C"
+   ],
+   "products": [
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 169,
+   "evidence": "2Fe + O2 → 2FeO + Q",
+   "equation": "Fe + O2 = FeO",
+   "reactants": [
+    "Fe",
+    "O2"
+   ],
+   "products": [
+    "FeO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 169,
+   "evidence": "5FeO + 2P → 5Fe + P2O5 + Q",
+   "equation": "FeO + P = Fe + P2O5",
+   "reactants": [
+    "FeO",
+    "P"
+   ],
+   "products": [
+    "Fe",
+    "P2O5"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 169,
+   "evidence": "2FeO + Si → 2Fe + SiO2 + Q",
+   "equation": "FeO + Si = Fe + SiO2",
+   "reactants": [
+    "FeO",
+    "Si"
+   ],
+   "products": [
+    "Fe",
+    "SiO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 169,
+   "evidence": "FeO + Mn → Fe + MnO + Q",
+   "equation": "FeO + Mn = Fe + MnO",
+   "reactants": [
+    "FeO",
+    "Mn"
+   ],
+   "products": [
+    "Fe",
+    "MnO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 169,
+   "evidence": "FeO + C → Fe + CO",
+   "equation": "FeO + C = Fe + CO",
+   "reactants": [
+    "FeO",
+    "C"
+   ],
+   "products": [
+    "Fe",
+    "CO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 169,
+   "evidence": "FeS + CaO = CaS + FeO",
+   "equation": "FeS + CaO = CaS + FeO",
+   "reactants": [
+    "FeS",
+    "CaO"
+   ],
+   "products": [
+    "CaS",
+    "FeO"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 169,
+   "evidence": "3CaO + P2O5 = Ca3",
+   "equation": "CaO + P2O5 = Ca3",
+   "reactants": [
+    "CaO",
+    "P2O5"
+   ],
+   "products": [
+    "Ca3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 173,
+   "evidence": "65 MeO + 2HCl = MeCl2 + H2",
+   "equation": "HCl = H2",
+   "reactants": [
+    "HCl"
+   ],
+   "products": [
+    "H2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 175,
+   "evidence": "Na2CO3 → Na2CO3",
+   "equation": "Na2CO3 = Na2CO3",
+   "reactants": [
+    "Na2CO3"
+   ],
+   "products": [
+    "Na2CO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 175,
+   "evidence": "2NaHCO3 → Na2CO3 + CO2",
+   "equation": "NaHCO3 = Na2CO3 + CO2",
+   "reactants": [
+    "NaHCO3"
+   ],
+   "products": [
+    "Na2CO3",
+    "CO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 191,
+   "evidence": "H2 + F2 = 2HF",
+   "equation": "H2 + F2 = HF",
+   "reactants": [
+    "H2",
+    "F2"
+   ],
+   "products": [
+    "HF"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 191,
+   "evidence": "2NO + O2 = 2NO2",
+   "equation": "NO + O2 = NO2",
+   "reactants": [
+    "NO",
+    "O2"
+   ],
+   "products": [
+    "NO2"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 191,
+   "evidence": "C2H4 + 3O2 = 2CO2 + 2H2O",
+   "equation": "C2H4 + O2 = CO2 + H2O",
+   "reactants": [
+    "C2H4",
+    "O2"
+   ],
+   "products": [
+    "CO2",
+    "H2O"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 193,
+   "evidence": "Ca(HCO3)2 → CaCO3",
+   "equation": "Ca(HCO3)2 = CaCO3",
+   "reactants": [
+    "Ca(HCO3)2"
+   ],
+   "products": [
+    "CaCO3"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  },
+  {
+   "kind": "equation",
+   "page": 201,
+   "evidence": "ZnSO4→ NaOH",
+   "equation": "ZnSO4 = NaOH",
+   "reactants": [
+    "ZnSO4"
+   ],
+   "products": [
+    "NaOH"
+   ],
+   "partial": "False",
+   "book": "9-sinf_Kimyo",
+   "grade": 9
+  }
+ ]
+}

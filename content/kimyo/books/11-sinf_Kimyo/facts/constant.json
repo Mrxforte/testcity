@@ -1,0 +1,87 @@
+{
+ "book": "11-sinf_Kimyo",
+ "kind": "constant",
+ "count": 8,
+ "items": [
+  {
+   "kind": "constant",
+   "page": 18,
+   "evidence": "Izotoplar o'rtacha atom massasini hisoblash formulasini quyidagi ko'rinishda yozishimiz mumkin: A o'rtacha atom massa = W, Ar + 0, Ar + 0, Ar, Masalan, tabiy xlorning 77,5% massa soni 35 bo'lgan izotopdan va 22,5% massa soni 37 bo'lgan izotopdan iborat; xlor atomining o'rtacha atom massasini topamiz: ACI= 0,775 · 35 + 0,225 · 37= 35,45 Tabiiy elementlar orasida massa sonlari o'zaro teng, lekin yadro zaryadlari har xil bo'lgan elementlar - izobarlar deb ataladi.",
+   "symbol": "ACI",
+   "value": "0,775",
+   "unit": "·",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "constant",
+   "page": 34,
+   "evidence": "Bu Avogadro soni deyilib, Na = 6,02- 1023 holida yoziladi.",
+   "symbol": "Na",
+   "value": "6,02",
+   "unit": "-",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "constant",
+   "page": 34,
+   "evidence": "Undagi xlor atomlari soni esa 2 marta ko'p - 12,04.",
+   "symbol": "lari soni esa 2 marta ko'p",
+   "value": "12,04",
+   "unit": "",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "constant",
+   "page": 46,
+   "evidence": "PV= nRT P-bosim (KPa) V-hajm () n -modda miqdori (mol) R- gazlarning universal doimiysi = 8,31 T-harorat (K) Bu formulada temperatura Kelvin shkalasi bo'yicha hisoblanadi.",
+   "symbol": "R- gazlarning universal",
+   "value": "8,31",
+   "unit": "T-harorat",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "constant",
+   "page": 49,
+   "evidence": "Masalaning yechimi: Mendeleyev-Klapeyron tenglamasidan modda miqdorini (n) topish formulasini keltirib chiqaramiz: PV PV= nRT RT Endi masala shartida berilgan qiymatlarni formulaga qo'yib modda miqdorini topib olamiz: T= 273 + 27℃C = 300°K PV 150 : 4,155 = 0,25 mol RT 8,31 · 300 Azotning modda miqdori ma'lum bo'ldi, endi uning molekulalari sonini topamiz: N = n.NA N= 0,25·6,02-1023 = 1,505-1023 Javob: 1,505 -1023 7-masala: 124,65 kPa bosim, temperatura 77 °C ga teng bo'lganda, 7 I metan tarkibidagi atomlar sonini toping.",
+   "symbol": "K PV 150",
+   "value": "4,155",
+   "unit": "",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "constant",
+   "page": 57,
+   "evidence": "(α =0,5%) Masalaning yechimi: Dastlab eritma hajmi hamda molyar konsentratsiyasidan foydalanib erigan moddaning (nitrit kislotaning) miqdorini topib olamiz: n erigan modda= CM ·V eritma n = 0,4 ·3 = 1,2 mol HNO2 Demak eritmada 1,2 mol HNO2 molekulalari 100 % ni tashkil etsa, ionlarga ajralgan O,5% molekulalar sonini proporsiya orqali topib olamiz: 100% 1,2 mol- 0,5% 1,2 .",
+   "symbol": "V eritma n",
+   "value": "0,4",
+   "unit": "·",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "constant",
+   "page": 57,
+   "evidence": "0,5 0,006 mol HNO2 ionlarga ajralgan Endi HNO2 ning molekulasi dissotsiatsiyalanishini yozib olamiz: HNO2→H+ + NO2 Demak 1 ta HNO2 molekulasi dissotsiatsiyalanganda 1 ta NO2- ioni hosil bo'lsa, 0,006 mol HNO2 dan 0,006 mol NO2- ioni hosil bo'ladi: 0,006- x=0,006 HNO2 →H* + NO2 NO2- ionlarining miqdori ma'lum bo'ldi, endi uning sonini topamiz: N(NO2) = 0,006 .",
+   "symbol": "ol NO2- ioni hosil bo'ladi",
+   "value": "0,006",
+   "unit": "-",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "constant",
+   "page": 90,
+   "evidence": "Masalaning yechimi: Dastlab, Ba(OH)2 ning ekvivalent massasini topib olamiz: M asos E asos - asos ekvivalent massasi M asos - asos molyar massasi (gr) (g) asos n (OH) n - OH guruh soni M(Ba(OH)2) E(Ba(OH)2)= 85,5 n(OH) Endi erigan moddaning ekvivalent miqdorini topib olamiz: 68,4 n ekv = 0,8 g/ekv Ba(OH)2 85,5 5000 g suvda 68,4 g Ba(0H)2 eritilganda 5068,4 g (5000+68,4=5068,4) eritma hosil bo'ladi.",
+   "symbol": "ent miqdorini topib olamiz",
+   "value": "68,4",
+   "unit": "n",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  }
+ ]
+}

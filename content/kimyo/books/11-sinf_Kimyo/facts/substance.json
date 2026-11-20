@@ -1,0 +1,133 @@
+{
+ "book": "11-sinf_Kimyo",
+ "kind": "substance",
+ "count": 14,
+ "items": [
+  {
+   "kind": "substance",
+   "page": 9,
+   "evidence": "Natijalardan ko'rinib turibdiki, bu element titan (Ti) ekan.",
+   "name": "element titan",
+   "formula": "Ti",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 60,
+   "evidence": "Ushbu tuzni gidrolizini sekinlatish uchun esa eritmaga 1-2 tomchi ishqor (NaOH) eritmasi yoki ishqoriy muhit hosil qiluvchi tuz eritmasi (Na2COs) dan qo'shish kerak.",
+   "name": "tuz eritmasi",
+   "formula": "Na2COs",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 75,
+   "evidence": "Masalaning yechimi: 25 % li eritma tayyorlash uchun, massa jihatidan 25 g erigan modda va 75 g erituvchi (ya'ni suv) kerak bo'lishi ma'lum bo'lsa, 150 g H20 da necha gramm NaNOsni eritishimiz kerakligini topamiz: 100 g eritma 75 g erituvchi (H20) 25 g erigan modda (NaNO3) 150g erituvchi (H20) 150.25 = 50 g NaNO3 Javob: 50 g 4- masala: 30% li KBr eritmasidan 500 g tayyorlash uchun necha gramm tuz va necha gramm suv kerak bo'ladi?",
+   "name": "erigan modda",
+   "formula": "NaNO3",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 81,
+   "evidence": "Ushbu holatda erigan moddalar orasida kimyoviy reaksiya boradi, hamda cho'kma hosil bo'ladi: BaCl2 + Na2SO4- →BaS04+ 2NaCl Reaksiya tugagandan so'ng eritmada NaCl erigan holatda bo'lib, foiz Dastlab 'BaCl2 eritmasida erigan moddaning massasini hamda uning modda miqdorini topib olamiz: 100 g eritma 416g 80 g erituvchi (H20) 20 g erigan modda (BaCl2) 20 ·416 = 83,2 g BaCl2 83,2 n: 0,4 mol BaCl2 6 - Umumiy kimyo, 11-sinf",
+   "name": "erigan modda",
+   "formula": "BaCl2",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 98,
+   "evidence": "Ci - reaksiya boshlanishidan oldingi moddaning konsentratsiyasi (mol/l) C1 - C2 t1 - t2 C2 - reaksiya tugagandan keyingi moddaning konsentratsiyasi (mol/) ti - reaksiya boshlanishidan oldingi vaqt ti - reaksiya tugagandan keyingi vaqt U - reaksiyaning o'rtacha tezligi yoki C - biror-bir moddaning konsentratsiyalarini (ma'lum vaqt oralig'idagi) orasidagi tafovut (mol/l) △t △ t - reaksiyani amalga oshirish uchun sarflangan vaqt (minut, sekund, soat) U - reaksiyaning o'rtacha tezligi (mol/l.sekund, mol/l.minut, mol/l.soat) Modda miqdorining hajmga bo'1gan nisbati molyar konsentratsiyani ifodalaydi.",
+   "name": "keyingi modda",
+   "formula": "C2",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 112,
+   "evidence": "Cu + 4HNO3 →Cu(NO3)2 + 2NO2T + 2H20 Cu(NO3)2 + 2NO2 + 2H20- Shuningdek temir va oltingugurtni reaksiyaga kirishtirib olingan temir (Il) sulfid shu haroratda yana temir metali va oltingugurtga parchalanmaydi.",
+   "name": "va oltingugurt",
+   "formula": "2H20",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 129,
+   "evidence": "C103' - → CI eritmada bor bo'lgan suv molekulalari va gidroksid (OH) ionlaridan foydalanamiz.",
+   "name": "va gidroksid",
+   "formula": "OH",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 130,
+   "evidence": "Chap tomonda kislorod atomi 8 taga kam bo'lgani uchun, shu tomonga keragidan ikki marta ko'proq, ya'ni 16 ta kislorod atomi bor bo'lgan 16 ta OH-ionini qo'shamiz: Mn304 + 16 0H →3Mn042- Endi tenglamada vodorod atomlar sonini tenglashtirish uchun o'ng tomonga 8 ta suv molekulasini qo'shamiz: Mn304 + 16 0H 3Mn042- + 8H20 Chap tomondagi ionlar zaryadlarining arifmetik yig'indisi -l6 ga teng.",
+   "name": "vodorod atomlar",
+   "formula": "3Mn042",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 136,
+   "evidence": "Demak, bir mol oksidlovchi (KMnO4) 5 ta elektron qabul qilib oldi.",
+   "name": "mol oksidlovchi",
+   "formula": "KMnO4",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 136,
+   "evidence": "M(KMnO4) E(KMnO4) = 31,6 ne' Qaytaruvchi tarkibidagi 2 mol Fe2+ ioni 2 ta elektron berib, Fe3+ holatiga o'tdi Demak, 2 mol qaytaruvchi (FeSO4) 2 ta elektron bergan.",
+   "name": "mol qaytaruvchi",
+   "formula": "FeSO4",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 142,
+   "evidence": "Masalan, xlorid ionidan (C1-) xlor molekulasi (Cl2); bromid ionidan (Br) brom molekulasi (Br2); yodid ionidan (I-) yod molekulasi (I2); sulfid ionidan (S2-) oltingugurt molekulasi (S).",
+   "name": "xlor molekulasi",
+   "formula": "Cl2",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 142,
+   "evidence": "Masalan, xlorid ionidan (C1-) xlor molekulasi (Cl2); bromid ionidan (Br) brom molekulasi (Br2); yodid ionidan (I-) yod molekulasi (I2); sulfid ionidan (S2-) oltingugurt molekulasi (S).",
+   "name": "brom molekulasi",
+   "formula": "Br2",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 142,
+   "evidence": "Masalan, xlorid ionidan (C1-) xlor molekulasi (Cl2); bromid ionidan (Br) brom molekulasi (Br2); yodid ionidan (I-) yod molekulasi (I2); sulfid ionidan (S2-) oltingugurt molekulasi (S).",
+   "name": "yod molekulasi",
+   "formula": "I2",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  },
+  {
+   "kind": "substance",
+   "page": 142,
+   "evidence": "Masalan, xlorid ionidan (C1-) xlor molekulasi (Cl2); bromid ionidan (Br) brom molekulasi (Br2); yodid ionidan (I-) yod molekulasi (I2); sulfid ionidan (S2-) oltingugurt molekulasi (S).",
+   "name": "oltingugurt molekulasi",
+   "formula": "S",
+   "book": "11-sinf_Kimyo",
+   "grade": 11
+  }
+ ]
+}

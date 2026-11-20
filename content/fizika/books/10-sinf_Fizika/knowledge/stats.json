@@ -20,11 +20,11 @@
   "topic": 44,
   "unit": 3
  },
- "relations": 402,
+ "relations": 423,
  "relations_by_type": {
   "device_measures": 3,
   "formula_quantity": 129,
-  "in_topic": 251,
+  "in_topic": 272,
   "law_scientist": 15,
   "quantity_unit": 3,
   "term_phenomenon": 1
@@ -38,5 +38,7 @@
   "term_definition": 70
  },
  "quiz_items": 114,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
  "topics_covered": 44
 }

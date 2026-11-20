@@ -19,10 +19,10 @@
   "topic": 32,
   "unit": 9
  },
- "relations": 369,
+ "relations": 385,
  "relations_by_type": {
   "formula_quantity": 110,
-  "in_topic": 237,
+  "in_topic": 253,
   "law_scientist": 16,
   "quantity_unit": 6
  },
@@ -35,5 +35,7 @@
   "term_definition": 61
  },
  "quiz_items": 85,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
  "topics_covered": 32
 }

@@ -1,0 +1,933 @@
+{"type": "application_of", "from": "8-sinf-kimyo:application:2nacl-h2so4-2hcl-na2so4-bu-reaksiya-uchun-osh-tu", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo"}
+{"type": "application_of", "from": "8-sinf-kimyo:application:bromdan-turli-dorivor-vositalar-bazi-boyoqlar-ku", "to": "8-sinf-kimyo:substance:kumush", "book": "8-sinf_Kimyo"}
+{"type": "application_of", "from": "8-sinf-kimyo:application:masalan-ozkimyosanoat-dakga-qarashli-maksam-chir", "to": "8-sinf-kimyo:substance:azot", "book": "8-sinf_Kimyo"}
+{"type": "application_of", "from": "8-sinf-kimyo:application:masalan-ozkimyosanoat-dakga-qarashli-maksam-chir", "to": "8-sinf-kimyo:substance:kaliy", "book": "8-sinf_Kimyo"}
+{"type": "application_of", "from": "8-sinf-kimyo:application:oltingugurt-rudalarini-bekorchi-jins-lardan-toza", "to": "8-sinf-kimyo:substance:oltin", "book": "8-sinf_Kimyo"}
+{"type": "application_of", "from": "8-sinf-kimyo:application:oltingugurt-vi-oksid-asosan-sulfat-kislota-ishla", "to": "8-sinf-kimyo:substance:oltin", "book": "8-sinf_Kimyo"}
+{"type": "application_of", "from": "8-sinf-kimyo:application:oltingugurt-vi-oksid-asosan-sulfat-kislota-ishla", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo"}
+{"type": "application_of", "from": "8-sinf-kimyo:application:oltingugurt-vi-oksidning-olinishi-kata-litik-jar", "to": "8-sinf-kimyo:substance:oltin", "book": "8-sinf_Kimyo"}
+{"type": "application_of", "from": "8-sinf-kimyo:application:oltingugurt-xalq-xojaligida-juda-kop-maqsad-lard", "to": "8-sinf-kimyo:substance:oltin", "book": "8-sinf_Kimyo"}
+{"type": "application_of", "from": "8-sinf-kimyo:application:shuning-uchun-kaliyning-kcl-kno3-kabi-birikmalar", "to": "8-sinf-kimyo:substance:kaliy", "book": "8-sinf_Kimyo"}
+{"type": "application_of", "from": "8-sinf-kimyo:application:sulfat-kislota-ishlab-chiqarishda-qanday-kataliz", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo"}
+{"type": "application_of", "from": "8-sinf-kimyo:application:xlorid-kislota-va-xloridlarni-aniqlash-uchun-agn", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:2nacl-h2so4-2hcl-na2so4-bu-reaksiya-uchun-osh-tu", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:3-nano3-tuzi-tabiiy-holatda-janubiy-amerikada-an", "to": "8-sinf-kimyo:topic:40-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:5-li-yodning-spirtdagi-eritmasi-antiseptik-va-qo", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:bertole-tuzi-kclo3-barqaror-modda-bolib-oksidlov", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:bolib-amalda-nisbiy-elektromanfiylik-qiymatlarid", "to": "8-sinf-kimyo:topic:14-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:bromdan-turli-dorivor-vositalar-bazi-boyoqlar-ku", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:buning-uchun-kcl-va-nacl-ning-eruvchanligi-turli", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:buning-uchun-konsentrlangan-h2so4-dan-foydalanil", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:fosfor-xalq-xojaligida-qanday-maqsadlarda-ishlat", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:fosforli-mineral-ogitlar-ichida-eng-kop-ishlatil", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:ftor-yuqori-haroratga-chidamli-surkov-vositalari", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:ftorid-ionidan-ftor-olish-uchun-faqat-elektroliz", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:gips-tibbiyotda-turli-xildagi-gipsli-bog-lamlar-", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:hayvon-suyaklarini-qayta-ishlab-mayda-langan-hol", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:hosil-olish-uchun-mineral-ogit-sifatida-foydalan", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:hozirgi-kunda-katalizator-sifatida-vanadiy-v-oks", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:laboratoriya-sha-roitida-xlor-olish-uchun-mno2-h", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:laboratoriyada-kislorod-olish-uchun-foydalanilad", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:masalan-ozkimyosanoat-dakga-qarashli-maksam-chir", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:metallar-sirtini-mis-qoplami-bilan-qoplashda-osi", "to": "8-sinf-kimyo:topic:33-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:oltingugurt-rudalarini-bekorchi-jins-lardan-toza", "to": "8-sinf-kimyo:topic:29-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:oltingugurt-vi-oksid-asosan-sulfat-kislota-ishla", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:oltingugurt-vi-oksidning-olinishi-kata-litik-jar", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:oltingugurt-xalq-xojaligida-juda-kop-maqsad-lard", "to": "8-sinf-kimyo:topic:29-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:osh-tuzini-yodlash-uchun-kio3-tuzidan-foydalanil", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:oshiruvchi-va-qonni-toxtatuvchi-dori-vositasi-si", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:sanoatda-h2so4-ishlab-chiqarish-uchun-piritdan-f", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:shuning-uchun-kaliyning-kcl-kno3-kabi-birikmalar", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:shuningdek-xalq-xojaligida-eng-kop-ishlatiladiga", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:sulfat-kislota-ishlab-chiqarishda-qanday-kataliz", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:suvsiz-natriy-sulfat-shisha-va-soda-ishlab-chiqa", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:suyuq-so2-neftni-toza-lashda-ishlatiladi", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:tabobatda-kalsiy-xlorid-kalsiy-glukonat-asosida-", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:toq-yashil-rangli-kristall-osimlik-zararkunandal", "to": "8-sinf-kimyo:topic:33-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:xlorid-kislota-va-xloridlarni-aniqlash-uchun-agn", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:application:yoritish-chiroqlarida-ishlatiladigan-argon-izoto", "to": "8-sinf-kimyo:topic:8-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:concept:kislotalar", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:concept:oksidlar", "to": "8-sinf-kimyo:topic:1-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:concept:tuzlar", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:device:filtr", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:device:indikator", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:device:probirka", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:device:shisha-tayoqcha", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:element:azot", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:element:kaliy", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:element:kumush", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:element:magniy", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:element:oltin", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:element:platina", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:element:selen", "to": "8-sinf-kimyo:topic:13-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:element:uglerod", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:element:vanadiy", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:1-davr", "to": "8-sinf-kimyo:topic:11-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:2-davr-va-3-davr-element", "to": "8-sinf-kimyo:topic:11-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:akseptor-atom", "to": "8-sinf-kimyo:topic:16-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:amfoter-elementlar", "to": "8-sinf-kimyo:topic:3-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:ammiak", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:ammiakli-se", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:ammiakning-tuzilishi-va-elektron", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:apatit", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:atom", "to": "8-sinf-kimyo:topic:8-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:atomli", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:azot", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:azot-ii-oksid", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:azot-iv", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:azot-oksidlari", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:bosh", "to": "8-sinf-kimyo:topic:6-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:d-elektron", "to": "8-sinf-kimyo:topic:10-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:davr", "to": "8-sinf-kimyo:topic:6-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:deyteriy", "to": "8-sinf-kimyo:topic:8-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:donor-akseptor", "to": "8-sinf-kimyo:topic:16-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:donor-atom", "to": "8-sinf-kimyo:topic:16-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:elektromanfiylik", "to": "8-sinf-kimyo:topic:15-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:elektronlarning-yadro-atrofida-harakatla", "to": "8-sinf-kimyo:topic:9-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:elementlar-atom-massasiga-kora-ularning", "to": "8-sinf-kimyo:topic:6-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:elementlarni-davriy-sistemadagi-orniga", "to": "8-sinf-kimyo:topic:13-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:fosfor", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:fosforit", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:ftora", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:galogen", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:guruh", "to": "8-sinf-kimyo:topic:6-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:hclni-laboratoriyada-va-sa", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:hno3-molekulasining-tuzilishi", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:ion", "to": "8-sinf-kimyo:topic:16-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:ionlar", "to": "8-sinf-kimyo:topic:16-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:ionli-kristall-panjara", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:ishqoriy", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:izobar", "to": "8-sinf-kimyo:topic:8-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:izoton", "to": "8-sinf-kimyo:topic:8-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:izotop", "to": "8-sinf-kimyo:topic:8-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:kaliyli-selitra", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:katta-davr", "to": "8-sinf-kimyo:topic:6-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:katta-davr-elementlari-atomlarining-elektron", "to": "8-sinf-kimyo:topic:13-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:kichik-davr", "to": "8-sinf-kimyo:topic:6-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:kimyo", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:kimyoviy-reaksiya-tezligi", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:konsentratsiya", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:konsentrlangan-sulfat-kislota-eritmasini", "to": "8-sinf-kimyo:topic:33-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:kovalent-boglanish", "to": "8-sinf-kimyo:topic:15-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:kristall-panjara", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:makroelementlar", "to": "8-sinf-kimyo:topic:42-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:manfiy-ionlar", "to": "8-sinf-kimyo:topic:16-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:metafosfat-kislota", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:metallar", "to": "8-sinf-kimyo:topic:3-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:metallmaslar", "to": "8-sinf-kimyo:topic:3-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:mikroelementlar", "to": "8-sinf-kimyo:topic:42-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:mineral", "to": "8-sinf-kimyo:topic:42-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:mishyak", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:musbat-ionlar", "to": "8-sinf-kimyo:topic:16-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:natriyli-selitra", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:nisbiy-elektromanfiylik", "to": "8-sinf-kimyo:topic:15-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:nitratlar", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:oksid", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:oksidlanish-darajasi", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:oksidlanish-qaytarilish-reaksiyalari", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:oksidlanish-qaytarilish-reaksiyalarini-farq", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:olinishi", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:oltingugurt-iv-oksid", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:oltingugurt-vi", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:oltingugurtning-oksidlanish-darajalari", "to": "8-sinf-kimyo:topic:29-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:oq-fosfor", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:ortofosfat-kislota", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:oxshash-elementlar-guruhlari", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:p-elektron", "to": "8-sinf-kimyo:topic:10-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:piritni-kuydirish", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:protiy", "to": "8-sinf-kimyo:topic:8-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:qaynovchi-qat", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:qaytar", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:qizil-fosfor", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:qutbsiz-kovalent", "to": "8-sinf-kimyo:topic:15-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:s-elektron", "to": "8-sinf-kimyo:topic:10-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:sublimatlanish", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:sulfid-ioni", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:sulfid-kislota", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:surma", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:togri-va-teskari-reaksiya", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:tutovchi-xlo", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:ularning-davriy-sistema", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:vismut", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:vodorod-sulfid", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:vodorod-xlorid", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:xlor", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:xlorid-kislota", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:xlorning-tabiiy-birikmalari", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:key_term:xomashyo", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:law:avogadro-qonuni", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:law:ekvivalentlar-qoidasi", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:law:ekvivalentlar-qonuni", "to": "8-sinf-kimyo:topic:26-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:law:j-l-prust-tarkibning-doimiylik-qonuni", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:law:kimyoviy-elementlarning-davriy-qonuni", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:law:le-shatelye-qonuni", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:law:m-v-lomonosov-massaning-saqlanish-qonuni", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:law:qarshi-oqim-prinsipi", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:law:tarkibning-doimiylik-qonuni", "to": "8-sinf-kimyo:topic:26-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:law:vant-goff-qoidasi", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:0-2-mol-azot-1-5-mol-kislorod-va-0-3-mol-vodorod", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:1-gazlar-aralashmasining-ortacha-molyar-massasin", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:1-hajm-suvda-0-0154-hajm-azot-eriydi", "to": "8-sinf-kimyo:topic:36-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:1-hajm-suvda-0-c-da-0-7-hajm-no-eriydi", "to": "8-sinf-kimyo:topic:38-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:1-hajm-suvda-700-hajm-ammiak-eriydi", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:1-l-suvda-3-85-g-yoki-2-536-l-h2s-eriydi-1-hajm-", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:1-l-suvdagi-modda-miqdorini-va-molekulalar-sonin", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:1-mol-gaz-22-4-l-hajmni-egallasa-0-5-mol-karbona", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:112-8-c-da-suyuqlanadi-444-5-c-da-qaynaydi", "to": "8-sinf-kimyo:topic:29-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:2-340-g-natriy-nitrat-tuzi-qizdirilganda-qancha-", "to": "8-sinf-kimyo:topic:40-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:2-al0-3e-al-3-3-qaytaruvchi-oksidlanadi", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:2-azot-iv-oksidining-havoga-nisbatan-zichligi-ha", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:2-metanning-vodorodga-nisbatan-zichligini-topish", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:2-vodorodga-nisbatan-zichligini-hisoblash", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:20-c-da-1-hajm-suvda-2-hajm-xlor-eriydi-natijada", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:20-c-dagi-90-g-suv-gaz-bug-holatga-otkazilganda-", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:21-3-c-da-qaynaydi-9-3-c-da-rangsiz-kristall-hol", "to": "8-sinf-kimyo:topic:38-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:2na-0-cl2-0-2na-1cl-1-1e-1-na-na-cl-2cl-e-qaytar", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:2nacl-h2so4-2hcl-na2so4-bu-reaksiya-uchun-osh-tu", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:3-2h-2e-h-0-2-2-oksidlovchi-qaytariladi", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:3-2n-5-8e-2n-1-8-oksidlovchi-qaytariladi", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:32-1-43-22-4-g-mol-g-l-l-mol-bir-gazni-ikkinchi-", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:34-kg-suyuq-ammiak-gaz-holatiga-otkazilganda-n-s", "to": "8-sinf-kimyo:topic:40-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:340-g-shunday-tuz-qizdiril-ganda-n-sh-da-olchang", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:4-va-5-davrlardagi-elementlar-soni-18-tadan-boli", "to": "8-sinf-kimyo:topic:12-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:41-c-da-kristallanadi", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:42-3-c-da-suyuqlanadi", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:5-6-l-ammiak-katalizator-ishtirokida-oksidlanish", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:5-gazlar-aralashmasining-umumiy-massasi-4-kg-2-8", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:7000-mol-nh3-bilan-esa-7000-mol-nitrat-kislota-r", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:82-30-c-da-suyuqla-nadi-60-28-c-da-qaynaydi", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:96-li-konsentrlangan-sulfat-kislotaning-zichligi", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:a-hech-qanday-hodisa-sodir-bolmaydi-b-eritma-ran", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:a-indikator-rangini-ozgartiradi-binafsha-rangli-", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:a-modda-bilan-b-modda-bir-biri-bilan-ekvivalentl", "to": "8-sinf-kimyo:topic:26-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:a-osh-tuzi-b-grafit-d-olmos-kristall-panjarasini", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:agar-gazning-massasi-berilgan-bolsa-v-m-vm-m-for", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:agcl-pbcl2-cucl-hgcl2-lar-esa-erimaydi", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ajralib-chiqayotgan-gaz-ammiak-ni-23-rasmda-kors", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ajralib-chiqayotgan-gazni-probirkalarga-yigib-ol", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:alohida-molekulalar-joylashgan-tuzilmalar-moleku", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ammoniy-tuzlarining-barchasi-suvda-yaxshi-eriydi", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ammoniy-xlorid-kristallari-bilan-sondirilmagan-o", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ammoniy-xlorid-va-sondirilgan-ohakning-1-5-1-ogi", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:argon-inert-gaz", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:atom-kristall-panjaralar", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:atomli-kristall-panjaralarni-hosil-qiladigan-mod", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:avogadro-qonuni-gazlar-uchun-xos-bolib-qattiq-va", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:azot-ii-oksid-rangsiz-hidsiz-gaz-bolib-suvda-jud", "to": "8-sinf-kimyo:topic:38-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:azot-iv-oksid-qizgish-qongir-rangli-otkir-hidli-", "to": "8-sinf-kimyo:topic:38-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:azot-iv-oksidining-havoga-nisbatan-zichligini-hi", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:azot-iv-oksidning-vodorodga-va-havoga-nisbatan-z", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:azot-rangsiz-hidsiz-mazasiz-gaz-bolib-suvda-juda", "to": "8-sinf-kimyo:topic:36-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:azotning-suyuqlanish-harorati-210-c-qaynash-haro", "to": "8-sinf-kimyo:topic:36-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:azotning-vodorodga-va-havoga-nisbatan-zichligini", "to": "8-sinf-kimyo:topic:40-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:azotning-zichligini-va-uning-vodorodga-nisbatan-", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:b-oksidlovchilar-bilan-reaksiyaga-kirishib-xlor-", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:barcha-metallar-simobdan-tash-qari-qattiq-metall", "to": "8-sinf-kimyo:topic:3-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:barcha-nitratlar-suvda-yaxshi-eriydi", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:bazi-gazlarning-molyar-massasi-va-zichligi-molya", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:bir-xil-bosim-va-bir-xil-haroratda-turli-gazlard", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:bir-xil-sharoitda-bir-xil-temperatura-va-bir-xil", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:br2-va-i2-ning-kimyoviy-faolligi-nisbatan-sust-b", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:brom-bugining-vodorod-va-havoga-nisbatan-zichlig", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:brom-va-yod-suvda-juda-oz-miq-dorda-organik-erit", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:bu-chokma-suvda-ham-kislotada-ham-erimaydi-agno3", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:bu-esa-ozozidan-yuqori-suyuqlanish-va-qaynash-ha", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:bu-ionlarda-tashqi-energetik-qavat-sakkizta-elek", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:bu-mineral-ogit-suvda-eriydi-shuning-uchun-ham-h", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:bu-qaysi-gaz-ekanini-aniqlang", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:bu-reaksiyada-kislorod-qaytariladi", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:bu-reaksiyada-xlor-elektron-olib-qaytariladi", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:buning-sababi-azotning-qaynash-harorati-196-c-ki", "to": "8-sinf-kimyo:topic:36-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:buning-uchun-havo-qattiq-sovitiladi", "to": "8-sinf-kimyo:topic:36-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:buning-uchun-teng-hajmda-ammoniy-xlorid-nh4cl-kr", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ca-oh-2-suvda-eriydigan-asos-yani-ishqor", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ca3-po4-2-suvda-juda-oz-eriydi", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:chunki-ammiak-suvda-juda-yaxshi-eriydi", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:chunki-kichik-bosimlarda-gazlarda-molekulalar-or", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:davrlarning-oxirida-joylashgan-oltita-element-in", "to": "8-sinf-kimyo:topic:10-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:demak-kislorod-vodoroddan-16-marta-ogir-yani-kis", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:demak-nh3-suvda-juda-yaxshi-eriydi-24-rasm", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:demak-qattiq-modda-fazoda-malum-bir-shaklni-hosi", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:digidrofosfatlar-suvda-eriydi-qolgan-fosfatlar-e", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ekvivalent-hajm-moddaning-1-ekvivalenti-egallayd", "to": "8-sinf-kimyo:topic:26-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:element-nomi-nisbiy-atom-massasi-ar-oddiy-modda-", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:elementning-oksidlanish-darajasi-3-dan-5-ga-otsa", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:elementning-oksidlanish-darajasi-4-dan-2-ga-otsa", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:eo2-ning-zichligi-4-7-g-cm3-4-703-g-cm3-ecl4-nin", "to": "8-sinf-kimyo:topic:13-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:erituvchilarda-galogenlar-yaxshi-eriydi-organik-", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:eruvchanligi-0-c-da-35-6-g", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:fosfor-v-oksidi-oq-rangli-gigroskopik-suvni-shim", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ftor-och-sariq-rangli-gaz-xlor-sargish-yashil-ra", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ftor-xona-haro-ratida-ishqoriy-metallar-qorgoshi", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ftor-yuqori-haroratga-chidamli-surkov-vositalari", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:galogenlarning-barchasi-otkir-hidga-ega-zaharli", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gaz-bilan-tolgan-probirka-yoki-silindr-ning-ogzi", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gaz-formulasi-m-kg-mol-r-g-ml-vm-ml-vodorodga-d-", "to": "8-sinf-kimyo:topic:26-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gaz-otkazgich-nay-ornatilgan-tiqinni-probirka-og", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gaz-otkazgich-naydan-chiqayotgan-gaz-ammiak-ga-e", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gaz-otkazgich-naydan-chiqayotgan-gazga-fenolftal", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gaz-otkazgich-naydan-chiqayotgan-gazga-xlorid-ki", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gaz-otkazgich-nayning-ikkinchi-uchini-kislorodli", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gaz-otkazgich-nayning-uchi-kislota-eritmasi-sirt", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gaz-otkazgich-nayning-uchini-nitrat-xlorid-va-su", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gazlarning-hajmini-aniqlash", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gazlarning-nisbiy-zichligini-hisoblab-topish", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gazlarning-zichligini-hisoblab-topish", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gazning-hajmi-molekulalar-soni-va-molekulalararo", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gazning-molyar-hajmi-m3-mol-yoki-l-mol-da-ifodal", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:geliyning-zichligi-n-sh-da-0-178-g-l", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:gigroskopik-modda-fosforli-ogitlar-ozuqa-element", "to": "8-sinf-kimyo:topic:42-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:harorat-har-10-c-ga-oshirilganda-reaksiya-tezlig", "to": "8-sinf-kimyo:topic:33-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:harorat-kotarilgan-sari-mahsulot-kamayib-boradi-", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:hatto-kislorod-ham-ftor-tasirida-oksidlanadi", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:havo-suyuq-holatga-otkaziladi", "to": "8-sinf-kimyo:topic:36-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:inert-gaz-kriptonda-esa-tashqi-qavat-ham-8-ta-el", "to": "8-sinf-kimyo:topic:12-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:inert-gazlar-atomlari-boshqa-metallmaslar-atomla", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:inert-gazlar-geliy-he-neon-ne-argon-ar-kripton-k", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:inert-gazlar-quyidagi-xossalari-bilan-bir-biriga", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:inert-gazlarning-ayrimlari-kislorodli-ftorli-bir", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:inert-gazlarning-molekulalari-1-atomli-bolishi-s", "to": "8-sinf-kimyo:topic:15-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ionli-kristall-panjaralar", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ionli-kristall-panjaralar-hosil-qiladigan-moddal", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ionli-kristall-panjarali-moddalarning-fizik-xoss", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ishqoriy-metallar-bilan-boshlanib-inert-gazlar-b", "to": "8-sinf-kimyo:topic:6-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ishqoriy-metallarning-gidroksidlari-ishqorlardir", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:javob-22-g-co2-gazi-11-2-l-hajmni-egallaydi", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:javob-gazlar-aralashmasining-umumiy-massasi-6-8-", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:javob-karbonat-angidridning-zichligi-1-96-g-l", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:javob-zichligi-2-86-g-l-bolgan-gazning-molyar-ma", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kaliy-va-xlor-ionlarining-koordinatsion-soni-olt", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kalsiy-fosfat-suvda-erimaydi-ammo-kuchli-kislota", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kam-zaharli-defoliantlar-ishlab-chiqarish-ustida", "to": "8-sinf-kimyo:topic:42-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:karbonat-angidrid-gazining-zichligini-hisoblab-t", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kcl-tuzlarini-hosil-qiladi-1-1-t-0-c-cl-2koh-kcl", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kislorod-bilan-hosil-qilgan-yuqori-valentli-oksi", "to": "8-sinf-kimyo:topic:12-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kislorod-gaz-oltingugurt-qattiq-modda-bolishi-sa", "to": "8-sinf-kimyo:topic:29-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kislorod-guruhchasi-metallmaslari-xalkogenlar-ft", "to": "8-sinf-kimyo:topic:21-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kislorodning-vodorodli-birikmasi-h2o-esa-vodorod", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kislotaning-konsentratsiyasi-va-metallning-faoll", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kok-shisha-orqali-qaralganda-binafsha-rangni-pay", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kons-qaytaruvchi-oksidlanadi-oksidlovchi-qaytari", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:konsentrlangan-xlorid-kislota-rangsiz-otkir-hidl", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:konsentrlangan-xlorid-kislotaning-zichligi-taxmi", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kristall-modda-bolib-suvda-erimaydi", "to": "8-sinf-kimyo:topic:29-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kristall-panjara-molekular-kristall-panjara-meta", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kristall-panjara-tugunchalarida-alo-bolgan-tuzil", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kristall-panjara-tugunlarida-alohi-deyiladi", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kristall-panjara-tugunlarida-musbat-va-manfiy-io", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kristall-panjara-turlari-1", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kristall-panjaralar", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kristall-panjaralar-qanday-zarrachalardan-hosil-", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kristall-panjaralarning-qanday-turlarini-bilasiz", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kristallarda-shu-kristallni-hosil-qiluvchi-zarra", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:kuchsiz-va-uchuvchan-kislotalarning-tuzlari-bila", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:l-hajm-suvda-2-hajm-xlor-eriydi", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:laboratoriya-sharoitida-toza-azot-qizdirilgan-mi", "to": "8-sinf-kimyo:topic:36-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:lari-bolib-ular-suvda-yaxshi-eriydi", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:li-na-k-rb-cs-nisbiy-atom-massasi-ar-6-9-39-1-85", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:m-29-g-mol-g-mol-javob-azot-iv-oksidining-havoga", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:m-h-2-g-mol-g-mol-javob-gazlar-aralashmasining-h", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:m-h-2-g-mol-g-mol-javob-metanning-vodorodga-nisb", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:m-nacl-58-5-g-mol-1-mol-gaz-n-sh-da-22-4-l-hajmn", "to": "8-sinf-kimyo:topic:24-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:m-vm-ro-zichlik-m-gazning-molyar-massasi-vm-moly", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ma-salan-shakar-tez-va-oson-suyuqlanadi-yod-esa-", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:malum-miqdordagi-gazning-hajmi-doimiy-kattalik-e", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:masa-lan-suyuq-holatdagi-suvning-6-02-1023-ta-mo", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:masalan-1-hajm-suvda-odatdagi-sharoitda-2-hajm-c", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:masalan-kislorodni-vodorodga-nisbatan-zichligini", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:masalan-kislorodning-zichligini-topish-uchun-uni", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:masalan-molekular-kristall-panjara-tugunlarida-k", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:masalan-reaksiya-tezligining-harorat-koeffitsiye", "to": "8-sinf-kimyo:topic:33-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:masalan-s-o-s-o-reaksiyada-oltingugurt-kislorodg", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:metall-kristall-panjaralar", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:metallar-galogenlar-inert-gazlar", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:metallarning-gidridlari-qattiq-moddalardir", "to": "8-sinf-kimyo:topic:3-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:metallmaslar-nozik-tuzilmali-bolib-kopchiligi-or", "to": "8-sinf-kimyo:topic:21-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:metallmaslik-xossasi-asta-sekin-ortib-borib-iner", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:metanning-vodorodga-nisbatan-zichligini-hisoblan", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:mis-kuporosidagi-kristallizatsiya-suvining-massa", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:mis-sulfat-eritmasidan-vodorod-sulfid-gazi-otkaz", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:moddalarning-tavsifi-fosforning-xossalari-oq-fos", "to": "8-sinf-kimyo:topic:40-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:moddalarning-zichligi-haqidagi-bilimlarni-6-sinf", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:moddaning-ekvivalenti-deganda-uning-ayni-reaksiy", "to": "8-sinf-kimyo:topic:26-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:molekulalar-ora-sida-vujudga-keladigan-ozaro-tor", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:molekular-kristall-panjaralar", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:molekular-kristall-panjaralarda-esa-kristallarni", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:molekular-kristall-panjarali-moddalarning-xossal", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:n-sh-da-olchangan-0-448-l-gaz-0-88-g-keladi", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:n-sh-da-olchangan-56-m3-xlor-gazini-olish-uchun-", "to": "8-sinf-kimyo:topic:24-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:n2-o2-2000-c-2no", "to": "8-sinf-kimyo:topic:38-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:nano3-natriyli-selitra-kno3-kaliyli-selitra-ca-n", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:natijada-gaz-suvda-erib-xlorid-kislota-hosil-qil", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:natijada-ozi-qaytariladi-va-s-ni-hosil-qiladi-2h", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:neon-inert-gaz-bolib-neondan-keyingi-element-nat", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:nh3-rangsiz-otkir-hidli-havodan-1-7-marta-yengil", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:nitrat-kislota-metallar-bilan-kislotaning-konsen", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:noatda-olinishi-zichligi-nisbiy-zichligi-suvda-e", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:nomalum-gazning-1-5-1022-ta-molekulasi-0-05-g-ma", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:normal-sharoitda-bazi-metallmaslar-gazsimon-vodo", "to": "8-sinf-kimyo:topic:21-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:normal-sharoitda-suyuq-va-qattiq-moddalarning-6-", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:o-galogen-agregat-holati-n-sh-da-rangi-hidi-ts-0", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:odatdagi-sharoitda-100-g-suvda-3-6-g-brom-eriydi", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:odatdagi-sharoitda-suyuq-yoki-gaz-holatida-bolad", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:oddiy-moddalar-orasida-boradigan-quyidagi-reaksi", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:oddiy-sharoitdagi-agregat-holati-va-rangi-quyuql", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ogitning-nomi-tashqi-korinishi-suvda-erishi-sulf", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:oksidlovchi-ayni-kimyoviy-jarayonda-elektron-oli", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:olingan-gaz-va-eritma-qanday-moddalar-ekanligini", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:olingan-gazni-ammiak-ekanligini-isbotlang", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:oltin-gugurt-uglerod-iv-sulfid-cs2-va-organik-er", "to": "8-sinf-kimyo:topic:29-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:oltingugurt-iv-oksid-organik-boyoqlarni-rangsizl", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:oltingugurt-iv-oksidi-zaharli-gaz-bolib-uning-ha", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:oltingugurt-iv-oksidini-oltingugurt-vi-oksidga-a", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:oq-fosfor-bugining-geliyga-nisbatan-zichligi-31-", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:oqibatda-ionli-birikmalar-juda-qattiq-qiyin-suyu", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ortofosfat-kislota-rangsiz-kristall-modda-bolib-", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:osh-tuzi-molekulasida-xlor-va-natriy-bolsa-da-u-", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:osh-tuzining-qaynash-harorati-1413-c-suyuqlanish", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ota-quyi-harorat-yoki-yuqori-bosimda-gazlar-suyu", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ozonga-qanday-gaz-aralashganligini-aniqlang", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:passiv-metallar-konsentrlangan-nitrat-kislota-bi", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:piramida-shaklidagi-tetraedr-kristallarni-hosil-", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:pretsipitat-ham-konsentrlangan-mineral-ogit-boli", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:probirkada-ammiak-gazi-tolganligiga-ishonch-hosi", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:probirkada-hosil-bolgan-ikkita-qatlam-suvli-va-b", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:probirkaga-yod-kristallaridan-3-4-bolak-solib-us", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:qattiq-kristall-holda-tosh-tuzi-shaklida-ham-uch", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:qattiq-moddalar-uchun-reaksiya-tezligi-reaksiyag", "to": "8-sinf-kimyo:topic:33-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:qattiq-moddalarda-shu-moddani-hosil-qiluvchi-zar", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:qattiq-moddalarni-tashkil-qiluvchi-molekulalar-g", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:qattiq-moddalarning-suyuq-holatga-otmasdan-gaz-h", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:qattiq-moddalarning-tashqi-korinishi-va-fizik-xo", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:qattiq-qizdirilganda-parchalanadi-25-rasm", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:qizdirilganda-barcha-metallar-oltin-va-platina-b", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:qizdirilganda-magniy-bilan-reaksiyaga-kirishadi-", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:qizil-fosfor-oq-fosfordan-farqli-ravishda-zaharl", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:qora-yashil-rangli-plastilin-va-gugurt-choplarid", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:reaksiya-ekzotermik-reaksiya-bolib-400-c-da-99-2", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:reaksiya-natijasida-ajralib-chiqayotgan-gaz-hcl-", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:reaksiya-natijasida-qongir-gaz-no2-hosil-bolishi", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:reaksiya-natijasida-suvda-ham-nitrat-kislotada-h", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:reaksiya-tezligi-necha-marta-50-c-dan-70-c-ga-ot", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:sakkizinchi-guruh-bosh-guruhchasi-elementlari-ge", "to": "8-sinf-kimyo:topic:21-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:sanoatda-no-ni-olish-uchun-ammiak-katalitik-oksi", "to": "8-sinf-kimyo:topic:38-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:sanoatda-vodorod-xlorid-olish-uchun-xomashyo-sif", "to": "8-sinf-kimyo:topic:24-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:sanoatda-xlorid-kislota-olish-uchun-vodorod-gazi", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:shunday-qilib-bir-xil-sharoitda-turli-gazlarning", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:shuning-dek-vodorod-odatdagi-sharoitda-gaz-bolga", "to": "8-sinf-kimyo:topic:21-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:shuning-uchun-inert-gazlar-atom-holida-uchraydi-", "to": "8-sinf-kimyo:topic:21-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:shuning-uchun-inert-gazlarning-molekulalari-bir-", "to": "8-sinf-kimyo:topic:13-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:shuningdek-kimyoviy-reaksiyalarning-tezligi-reak", "to": "8-sinf-kimyo:topic:33-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:simob-oksidlanadi", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:so2-qutbli-kovalent-bogli-gaz-bolib-laboratoriya", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:so2-rangsiz-otkir-hidli-gaz-bolib-10-c-da-suyuq-", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:so3-ning-hosil-bolish-unumini-oshirish-uchun-rea", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:so3-ning-ozi-ham-konsentrlangan-sulfat-kislotada", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:so3-oltingugurtning-yuqori-oksidi-bolib-45-c-da-", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:sulfat-kislota-metallar-bilan-reaksiyaga-kirishg", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:sulfat-kislota-rangsiz-hidsiz-ogir-moysimon-suyu", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:sulfid-kislotaning-tuzlariga-yani-sulfidlarga-xl", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suv-bilan-mis-kuporosi-kristall-gidratini-cuso4-", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suvda-erimaydigan-asoslar-cu-oh-2-fe-oh-2-cr-oh-", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suvda-eriydigan-asoslar-naoh-ca-oh-2-koh-ba-oh-2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suvda-juda-yaxshi-eriydi-yani-1-hajm-suvda-500-h", "to": "8-sinf-kimyo:topic:24-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suvda-yaxshi-eriydi", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suvda-yaxshi-eriydi-ammoniy-nitrat-ammiakli-seli", "to": "8-sinf-kimyo:topic:42-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suvda-yaxshi-eriydi-ca3-po4-2-4h3po4-3ca-h2po4-2", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suvda-yaxshi-eriydi-kaliy-nitrat-kaliyli-selitra", "to": "8-sinf-kimyo:topic:42-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suvning-zichligi-1-g-cm3-ekanligini-bilasiz", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suyak-tolqonining-tarkibi-ca3-po4-2-suvda-erimay", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suyuq-havo-sekin-asta-buglatiladi", "to": "8-sinf-kimyo:topic:36-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suyuq-havo-tarkibidan-azot-chiqib-bolgandan-song", "to": "8-sinf-kimyo:topic:36-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suyuq-so2-neftni-toza-lashda-ishlatiladi", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suyuq-va-qattiq-holatdagi-moddalar-gaz-holatga-o", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suyuq-va-qattiq-moddalarning-hajmi-molekulalarar", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suyuq-yodning-qattiq-holda-bolishiga-olib-keladi", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:suyuqlanish-harorati-163-6-c-qaynash-harorati-15", "to": "8-sinf-kimyo:topic:38-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:t-50-c-5-1-3cl-6koh-kcl-o-5kcl-3h-o-1-2-cl-cl-e-", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:t-t-bunda-kimyoviy-reaksiya-tezligi-1024-t1-dast", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:tabiatda-vulqon-gazlarida-va-ta-biiy-komirning-y", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:tabiiy-gips-150-170-c-da-qizdirilganda-3-4-qism-", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:tarkibida-25-ozon-va-qandaydir-nomalum-gazdan-ib", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:tarkibida-50-oltingugurt-va-50-kislorod-bolgan-b", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:tarkibida-hajm-jihatdan-40-is-gazi-va-60-karbona", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:temir-ii-sulfat-tuzi-kaliy-permanganat-bilan-kis", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:temperatura-30-c-dan-80-c-ga-kotarilganda-reaksi", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:toq-yashil-rangli-kristall-osimlik-zararkunandal", "to": "8-sinf-kimyo:topic:33-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:toza-nitrat-kislota-rangsiz-otkir-hidli-suyuq-li", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:u-suvda-yaxshi-eriydi", "to": "8-sinf-kimyo:topic:38-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:u-suyak-mustahkamligini-va-qattiqligini-taminlay", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:uglerodning-ikki-birikmasi-is-gazi-co-va-karbona", "to": "8-sinf-kimyo:topic:26-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ular-har-xil-agregat-holatda-qattiq-suyuq-yoki-g", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:unda-inert-gazlar-qatoriga-ishqoriy-metall-ishqo", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:uning-tajribalaridan-birida-idish-tubida-ozidan-", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:ushbu-kimyoviy-jarayonda-aluminiy-uchta-elektron", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:vo-dorod-elektron-berib-oksidlanadi", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:vodorod-bilan-reaksiyaga-kirishadi-n2-3h2-2nh3-q", "to": "8-sinf-kimyo:topic:36-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:vodorod-elektron-berib-oksidlanadi", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:vodorod-sulfid-rangsiz-otkir-palagda-bol-gan-tux", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:vodorod-sulfid-sulfid-kislota-va-suvda-eriydigan", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:vodorod-sulfid-yonuvchi-gazdir", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:vodorod-sulfid-zaharli-gaz", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:vodorod-sulfidning-vodorod-va-havoga-nisbatan-zi", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:vodorod-xlorid-rangsiz-otkir-hidli-boguv-chi-gaz", "to": "8-sinf-kimyo:topic:24-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:vodorod-xloridni-sanoatda-olish-uchun-vo-dorod-b", "to": "8-sinf-kimyo:topic:24-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:vodorod-xloridning-vodorodga-va-geliyga-nisbatan", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:vodorod-yod-brom-oltingugurt-fosfor-mishyak-surm", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:xlor-elektron-olib-qaytariladi", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:xlor-sar-gish-yashil-rangli-otkir-hidli-boguvchi", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:xlor-shuningdek-surma-mis-va-bir-qator-oddiy-mod", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:xlor-zaharli-gaz-natriy-oyuvchi-metall", "to": "8-sinf-kimyo:topic:23-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:xlorning-vodorodga-va-geliyga-nisbatan-zichligin", "to": "8-sinf-kimyo:topic:24-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:yod-sublimatlanish-xossasiga-ega-yani-u-qizdiril", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:zichligi-2-86-g-l-bolgan-gazning-molyar-massasin", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:property:zichligi-2-g-cm3-bolishiga-qaramasdan-oltingugur", "to": "8-sinf-kimyo:topic:29-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:agno3-h3po4-ag3po4-hno3", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:agno3-hcl-agcl-hno3", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:agno3-nabr-agbr-nano3", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:agno3-nacl-agcl-nano3", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:agno3-nai-agi-nano3", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:al-h2so4-al2-so4-3-h2", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:al-hcl-alcl3-h2", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:al-hno3-al", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:al-hno3-al-no3-3-n2o-h2o", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:al-o2-al2o3", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:alcl3-naoh-al-oh-3-nacl", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ar-n", "to": "8-sinf-kimyo:topic:7-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:au-hno3-hcl-aucl3-no-h2o", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:b-c", "to": "8-sinf-kimyo:topic:33-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ba-no3-2-baso4-hno3", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:c-co2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ca-cl2-cacl2", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ca-h2o-ca-oh-2-h2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ca-oh-2-ca-hco3-2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ca-oh-2-cl2-ca-ocl-2-cacl2-h2o", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ca-oh-2-h3po4-cahpo4", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ca-oh-2-hcl-cacl2-h2o", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ca3-po4-2-c-sio2-p-co-casio3", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ca3-po4-2-h2so4-ca-h2po4-2-caso4", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ca3-po4-2-h3po4-ca-h2po4-2", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ca3-po4-2-hno3-ca-h2po4-2-ca-no3-2", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ca3-po4-2-p4", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:caco3-ca-hco3-2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:caco3-cao", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:caco3-co2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:caco3-h3po4-cahpo4-h2o-co2", "to": "8-sinf-kimyo:topic:43-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:caco3-hcl-cacl2-co2-h2o", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cao-h2o-ca-oh-2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cao-h2s-cas-h2o", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cao-h3po4-ca3-po4-2-h2o", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cao-hcl-cacl2-h2o", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cao-so2-caso3", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cl2-h2-hcl", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cl2-i2", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cl2-koh-kcl-kclo-h2o", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:co3-cuo", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:co3-nh3", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:co3-nh3-h2o-co2", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cu-cuso4-so2-h2o", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cu-hno3-cu-no3-2-no-h2o", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cu-hno3-cu-no3-2-no2-h2o", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cu-oh-2-hcl-cucl2-h2o", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cu2s-o2-cuo-so2", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cucl2-cu-oh-2", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cucl2-h2s-cus-hcl", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cuo-cu", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cuo-h2so4-cuso4-h2o", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cuo-hno3-cu-no3-2-h2o", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cuo-nh3-cu-h2o-n2", "to": "8-sinf-kimyo:topic:36-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cuso4-cu-oh-2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:cuso4-hno3-cu-hcl", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:fe-cl2-fecl3", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:fe-fecl2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:fe-fecl3", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:fe-feso4", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:fe-hcl-fecl2-h2", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:fe-no3-2-fe-oh-2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:fe-oh-3-fe2o3", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:fe-oh-3-hno3-fe-no3-3-h2o", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:fe-s-fes", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:feo-co-fe-co2", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:feo-fe", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:fes-hcl-fecl2-h2s", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:fes2-o2-fe2o3-so2", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:fes2-so2", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:feso4-kmno4-h2so4-fe2-so4-3-k2so4-mnso4-h2o", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h-al-h2", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2-cl2-hcl", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2-s-h2s", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2o-f2-hf-o2", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2o2-h2o-o2", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2s-o2-s-h2o", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2s-o2-so2-h2o", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2s-pb-no3-2-pbs-hno3", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2s-so2-h2o-s", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2so3-h2o-so2", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2so3-k2cr2o7-h2so4-k2so4-cr2", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2so4-bacl2-baso4-hcl", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2so4-ca3-po4-2-caso4-h3po4", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h2so4-nacl-na2so4-hcl", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:h3po4-ca3-po4-2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hbr-agbr", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hcl-cacl2-h2co3", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hcl-cl2", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hcl-fecl2-h2s", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hcl-mno-mncl-cl-h", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hcl-mno2-mncl2-cl2-h2o", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hcl-zncl2-h2o", "to": "8-sinf-kimyo:topic:3-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hclo-hcl-o", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hg-h2so4-bacl2-h2so4", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hg-o2-hgo", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hgo-h2-hg-h2o", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hi-agi", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hno3-ca-no3-2", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hno3-cu-cu-no3-2-no2-h2o", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hno3-no2-o2-h2o", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hpo3-h2o-h3po4", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:hpo3-h3po4", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:k-h2o-koh-h2", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:k-o2-k2o2", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:kbr-br2", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:kbr-cl2-kcl-br2", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:kcl-agno3-kno3-agcl", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:kclo3-kcl-o2", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ki-br2-kbr-i2", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ki-cl2-kcl-i2", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:kmno4-hcl-kcl-mncl2-cl2-h2o", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:kmno4-k2mno4-mno2-o2", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:koh-cl2-kclo3-kcl-h2o", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:koh-h2s-k2s-h2o", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:li-h2-lih", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:li-n2-li3n", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:mg-n2-mg3n2", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:mg-oh-2-h2so4-mgso4-h2o", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:n-ar", "to": "8-sinf-kimyo:topic:8-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:n2-h2-nh3", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:n2-nh3", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:n2-o2-no", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:na-cl2-nacl", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:na-h2o-naoh-h2", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:na-h3po4-na3po4-h2", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:na-nah", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:na-o2-na2o2", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:na-s-na2s", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:na2co3-h3po4-na3po4-co2-h2o", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:na2co3-hno3-nano3-h2o-co2", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:na2s-pb-no3-2-pbs-nano3", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:na2so3-h2so4-na2so4-h2o-so2", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:na2so3-h2so4-nano3-hcl", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:na2so4-bacl2-baso4-nacl", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nabr-nacl", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nacl-agno3-agcl-nano3", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nacl-cl2", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nacl-h2so4-hcl-na2so4", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nacl-h2so4-na2so4-hcl", "to": "8-sinf-kimyo:topic:24-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nacl-h2so4-nahso4-hcl", "to": "8-sinf-kimyo:topic:24-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nacl-hcl", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nanh4hpo4-napo3-nh3-h2o", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nano3-h2so4-na2so4-hno3", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nano3-h2so4-nahso4-hno3", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nano3-nano2-o2", "to": "8-sinf-kimyo:topic:40-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:naoh-h2so4-mgcl2-h2so4", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:naoh-h2so4-na2so4-h2o", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:naoh-h2so4-nahso4-h2o", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:naoh-h3po4-na3po4-h2o", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:naoh-hno3-nano3-h2o", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:naoh-na2zno2-h2o", "to": "8-sinf-kimyo:topic:3-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:naoh-nano3", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:naoh-so2-h2o-na2so3", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:napo3-sio2-na2sio3-p2o5", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nh3-h2so4-nh4hso4", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nh3-hcl-nh4cl", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nh3-hno3", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nh3-hno3-nh4no3", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nh3-o2-n2-h2o", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nh3-o2-no-h2o", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nh4cl-ca-oh-2-cacl2-h2o-nh3", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:nh4cl-naoh-nacl-h2o-nh3", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:no-no2", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:no-o2-no2", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:no2-h2o-hno3-hno2", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:no2-h2o-hno3-no", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:no2-h2o-o2-hno3", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:o-h-fe-h", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:o-o", "to": "8-sinf-kimyo:topic:15-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:o3-kcl-o2", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p-ca-ca3p2", "to": "8-sinf-kimyo:topic:40-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p-cl2-pcl3", "to": "8-sinf-kimyo:topic:40-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p-h2-ph3", "to": "8-sinf-kimyo:topic:40-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p-h3po4-no2-h2o", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p-h3po4-so2-h2o", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p-kclo3-p2o5-kcl", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p-o2-p2o5", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p-p2o5", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p-s-p2s3", "to": "8-sinf-kimyo:topic:40-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p2o5-c-p4-co", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p2o5-h2o-h3po4", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p2o5-h2o-hpo3", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p2o5-koh-k3po4-h2o", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:p4o10-h3po4", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:ph3-p2o5", "to": "8-sinf-kimyo:topic:41-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:pt-hno3-hcl-ptcl4-no-h2o", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:s-o2-so2", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:s-so2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:s-zns", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:sio2-casio3-p", "to": "8-sinf-kimyo:topic:40-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:sio2-f2-sif4-o2", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:so2-h2o-h2so3", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:so2-s", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:so2-so3", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:so3-h2o-h2so4", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:so3-h2so4", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:so4-naoh-na2so4-nh3-h2o", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:xe-f2-xef2", "to": "8-sinf-kimyo:topic:28-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:zn-h2so4-znso4-h2", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:zn-hcl-zncl2-h2", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:zn-hno3-zn", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:zn-hno3-zn-no3-2-no2-h2o", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:zno-h2so4-znso4-h2o", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:zno-hcl-zncl2-h2o", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:zns-h2s", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:reaction:zns-o2-zno-so2", "to": "8-sinf-kimyo:topic:31-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:scientist:avogadro", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:scientist:bor", "to": "8-sinf-kimyo:topic:10-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:scientist:butlerov", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:scientist:dalton", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:scientist:kekule", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:scientist:lomonosov", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:scientist:mendeleyev", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:scientist:prust", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:scientist:rezerford", "to": "8-sinf-kimyo:topic:7-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:ammoniy-sulfat", "to": "8-sinf-kimyo:topic:42-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:ammoniy-xlorid", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:azot", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:bromid-kislota", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:chiqayotgan-gaz", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:esa-fosfor", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:ftorid-kislota", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:gidroksid-guruh", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:ham-asos", "to": "8-sinf-kimyo:topic:3-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:kaliy", "to": "8-sinf-kimyo:topic:5-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:kumush", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:magniy", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:magniy-nitrid", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:moddalar-kislorod", "to": "8-sinf-kimyo:topic:15-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:natriy-nitrat", "to": "8-sinf-kimyo:topic:40-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:oltin", "to": "8-sinf-kimyo:topic:32-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:peroksid-katalizator", "to": "8-sinf-kimyo:topic:20-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:perxlorat-kislota", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:sulfat-kislota", "to": "8-sinf-kimyo:topic:1-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:xlorid-kislota", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:xossalari-kremniy", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:xossasi-bor", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:substance:yodid-kislota", "to": "8-sinf-kimyo:topic:4-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:atomlarni-elektron-olgan-atomlar", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:atomning-oksidla-nish-darajasi", "to": "8-sinf-kimyo:topic:18-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:b-mikrobiogen-elementlar", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:bilan-farqlanadigan-elementlar-izotonlar", "to": "8-sinf-kimyo:topic:8-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:birikmalar", "to": "8-sinf-kimyo:topic:16-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:boglanish-qutbli-kovalent-boglanish", "to": "8-sinf-kimyo:topic:15-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:boglanish-qutbsiz-kovalent-boglanish", "to": "8-sinf-kimyo:topic:15-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:bolgan-atomlar-turi-izobarlar", "to": "8-sinf-kimyo:topic:8-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:bolgan-murakkab-moddalar-asoslar", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:bolgan-tuzlar-aralash-tuzlar", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:boradigan-reaksiya-teskari-reaksiya", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:digan-reaksiyalar-oksidlanish-qaytarilish-reaksi", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:donor-akseptor-yoki-koordinatsion-boglanish", "to": "8-sinf-kimyo:topic:15-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:ekvivalentlik-qonuni", "to": "8-sinf-kimyo:topic:26-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:ele-mentlar-esa-mikroelementlar", "to": "8-sinf-kimyo:topic:42-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:elektronlar-p-elek-tronlar", "to": "8-sinf-kimyo:topic:10-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:elementlarning-gorizontal-qatori-davrlar", "to": "8-sinf-kimyo:topic:6-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:farqlanuvchi-atomlarning-turlari-izotoplar", "to": "8-sinf-kimyo:topic:8-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:gaz-sublimatlanish", "to": "8-sinf-kimyo:topic:22-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:havoning-aralashmasi-qaynovchi-qatlam", "to": "8-sinf-kimyo:topic:35-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:kislota-aralashmasi-zar-suvi", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:kislota-tutovchi-kislota-ham", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:kovalent-boglanish", "to": "8-sinf-kimyo:topic:15-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:kristall-panjara-tugunlarida-alohi", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:lashgan-holat-kimyoviy-muvozanat", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:luvchi-gidroksidlar-amfoter-gidroksidlar", "to": "8-sinf-kimyo:topic:3-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:metallmaslari-inert-gazlar", "to": "8-sinf-kimyo:topic:21-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:moddalar-mine-ral-ogitlar", "to": "8-sinf-kimyo:topic:42-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:moddalar-oksidlar", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:molekular-kristall-pan-jaralar", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:molyar-hajmi-vm", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:murakkab-moddalar-ammoniy-tuzlari", "to": "8-sinf-kimyo:topic:37-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:nadi-va-bu-s-elektronlar", "to": "8-sinf-kimyo:topic:10-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:nitrat-kislota-tuzlari-nitratlar", "to": "8-sinf-kimyo:topic:39-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:ozgarishi-kimyoviy-reaksiyaning-tezligi", "to": "8-sinf-kimyo:topic:33-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:ozgarmay-qoladigan-moddalar-katalizatorlar", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:qiladigan-asoslar-amfoter-asoslar", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:qiluvchi-elementlar-amfoter-elementlar", "to": "8-sinf-kimyo:topic:3-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:ravishda-joylashuvi-kristall-panjara-lar", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:reak-siyalar-qaytar-reaksiyalar", "to": "8-sinf-kimyo:topic:34-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:suvdagi-eritmasi-sulfid-kislota", "to": "8-sinf-kimyo:topic:30-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:topgan-murakkab-moddalar-kislotalar", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:tuzilmalar-atom-kristall-panjaralar", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:tuzilmalar-ionli-kristall-panjaralar", "to": "8-sinf-kimyo:topic:17-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:tuzlar-murakkab-moddalar-tuzlar", "to": "8-sinf-kimyo:topic:2-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:ularning-barchasi-makrobiogen-elementlar", "to": "8-sinf-kimyo:topic:44-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:uning-ekvivalent-mas-sasi", "to": "8-sinf-kimyo:topic:26-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:va-u-molyar-hajm", "to": "8-sinf-kimyo:topic:25-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:xlorid-kislotaning-tuzlari-xloridlar", "to": "8-sinf-kimyo:topic:27-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "in_topic", "from": "8-sinf-kimyo:term:yoki-ion-qayta-ruvchi", "to": "8-sinf-kimyo:topic:19-mavzu", "book": "8-sinf_Kimyo"}
+{"type": "law_scientist", "from": "8-sinf-kimyo:law:avogadro-qonuni", "to": "8-sinf-kimyo:scientist:avogadro", "book": "8-sinf_Kimyo"}
+{"type": "law_scientist", "from": "8-sinf-kimyo:law:j-l-prust-tarkibning-doimiylik-qonuni", "to": "8-sinf-kimyo:scientist:prust", "book": "8-sinf_Kimyo"}
+{"type": "law_scientist", "from": "8-sinf-kimyo:law:kimyoviy-elementlarning-davriy-qonuni", "to": "8-sinf-kimyo:scientist:mendeleyev", "book": "8-sinf_Kimyo"}
+{"type": "law_scientist", "from": "8-sinf-kimyo:law:m-v-lomonosov-massaning-saqlanish-qonuni", "to": "8-sinf-kimyo:scientist:lomonosov", "book": "8-sinf_Kimyo"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:agno3-hcl-agcl-hno3", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:agno3-nabr-agbr-nano3", "to": "8-sinf-kimyo:substance:natriy-nitrat", "book": "8-sinf_Kimyo", "formula": "NaNO3"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:agno3-nacl-agcl-nano3", "to": "8-sinf-kimyo:substance:natriy-nitrat", "book": "8-sinf_Kimyo", "formula": "NaNO3"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:agno3-nai-agi-nano3", "to": "8-sinf-kimyo:substance:natriy-nitrat", "book": "8-sinf_Kimyo", "formula": "NaNO3"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:al-h2so4-al2-so4-3-h2", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:al-hcl-alcl3-h2", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:al-o2-al2o3", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:ar-n", "to": "8-sinf-kimyo:substance:azot", "book": "8-sinf_Kimyo", "formula": "N"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:au-hno3-hcl-aucl3-no-h2o", "to": "8-sinf-kimyo:substance:oltin", "book": "8-sinf_Kimyo", "formula": "Au"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:au-hno3-hcl-aucl3-no-h2o", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:b-c", "to": "8-sinf-kimyo:substance:uglerod", "book": "8-sinf_Kimyo", "formula": "C"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:b-c", "to": "8-sinf-kimyo:substance:xossasi-bor", "book": "8-sinf_Kimyo", "formula": "B"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:c-co2", "to": "8-sinf-kimyo:substance:uglerod", "book": "8-sinf_Kimyo", "formula": "C"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:ca-oh-2-hcl-cacl2-h2o", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:ca3-po4-2-c-sio2-p-co-casio3", "to": "8-sinf-kimyo:substance:esa-fosfor", "book": "8-sinf_Kimyo", "formula": "P"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:ca3-po4-2-c-sio2-p-co-casio3", "to": "8-sinf-kimyo:substance:uglerod", "book": "8-sinf_Kimyo", "formula": "C"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:ca3-po4-2-h2so4-ca-h2po4-2-caso4", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:caco3-hcl-cacl2-co2-h2o", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:cao-hcl-cacl2-h2o", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:cl2-h2-hcl", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:cu-oh-2-hcl-cucl2-h2o", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:cu2s-o2-cuo-so2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:cucl2-h2s-cus-hcl", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:cuo-h2so4-cuso4-h2o", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:cuso4-hno3-cu-hcl", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:fe-hcl-fecl2-h2", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:fes-hcl-fecl2-h2s", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:fes2-o2-fe2o3-so2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:feso4-kmno4-h2so4-fe2-so4-3-k2so4-mnso4-h2o", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:h2-cl2-hcl", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:h2o-f2-hf-o2", "to": "8-sinf-kimyo:substance:ftorid-kislota", "book": "8-sinf_Kimyo", "formula": "HF"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:h2o-f2-hf-o2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:h2o2-h2o-o2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:h2s-o2-s-h2o", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:h2s-o2-so2-h2o", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:h2so3-k2cr2o7-h2so4-k2so4-cr2", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:h2so4-bacl2-baso4-hcl", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:h2so4-bacl2-baso4-hcl", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:h2so4-ca3-po4-2-caso4-h3po4", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:h2so4-nacl-na2so4-hcl", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:h2so4-nacl-na2so4-hcl", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hbr-agbr", "to": "8-sinf-kimyo:substance:bromid-kislota", "book": "8-sinf_Kimyo", "formula": "HBr"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hcl-cacl2-h2co3", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hcl-cl2", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hcl-fecl2-h2s", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hcl-mno-mncl-cl-h", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hcl-mno2-mncl2-cl2-h2o", "to": "8-sinf-kimyo:substance:peroksid-katalizator", "book": "8-sinf_Kimyo", "formula": "MnO2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hcl-mno2-mncl2-cl2-h2o", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hcl-zncl2-h2o", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hclo-hcl-o", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hg-h2so4-bacl2-h2so4", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hg-o2-hgo", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hi-agi", "to": "8-sinf-kimyo:substance:yodid-kislota", "book": "8-sinf_Kimyo", "formula": "HI"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:hno3-no2-o2-h2o", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:k-h2o-koh-h2", "to": "8-sinf-kimyo:substance:kaliy", "book": "8-sinf_Kimyo", "formula": "K"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:k-o2-k2o2", "to": "8-sinf-kimyo:substance:kaliy", "book": "8-sinf_Kimyo", "formula": "K"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:k-o2-k2o2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:kclo3-kcl-o2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:kmno4-hcl-kcl-mncl2-cl2-h2o", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:kmno4-k2mno4-mno2-o2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:kmno4-k2mno4-mno2-o2", "to": "8-sinf-kimyo:substance:peroksid-katalizator", "book": "8-sinf_Kimyo", "formula": "MnO2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:mg-n2-mg3n2", "to": "8-sinf-kimyo:substance:magniy", "book": "8-sinf_Kimyo", "formula": "Mg"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:mg-n2-mg3n2", "to": "8-sinf-kimyo:substance:magniy-nitrid", "book": "8-sinf_Kimyo", "formula": "Mg3N2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:mg-oh-2-h2so4-mgso4-h2o", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:n-ar", "to": "8-sinf-kimyo:substance:azot", "book": "8-sinf_Kimyo", "formula": "N"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:n2-o2-no", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:na-o2-na2o2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:na2co3-hno3-nano3-h2o-co2", "to": "8-sinf-kimyo:substance:natriy-nitrat", "book": "8-sinf_Kimyo", "formula": "NaNO3"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:na2s-pb-no3-2-pbs-nano3", "to": "8-sinf-kimyo:substance:natriy-nitrat", "book": "8-sinf_Kimyo", "formula": "NaNO3"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:na2so3-h2so4-na2so4-h2o-so2", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:na2so3-h2so4-nano3-hcl", "to": "8-sinf-kimyo:substance:natriy-nitrat", "book": "8-sinf_Kimyo", "formula": "NaNO3"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:na2so3-h2so4-nano3-hcl", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:na2so3-h2so4-nano3-hcl", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nacl-agno3-agcl-nano3", "to": "8-sinf-kimyo:substance:natriy-nitrat", "book": "8-sinf_Kimyo", "formula": "NaNO3"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nacl-h2so4-hcl-na2so4", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nacl-h2so4-hcl-na2so4", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nacl-h2so4-na2so4-hcl", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nacl-h2so4-na2so4-hcl", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nacl-h2so4-nahso4-hcl", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nacl-h2so4-nahso4-hcl", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nacl-hcl", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nano3-h2so4-na2so4-hno3", "to": "8-sinf-kimyo:substance:natriy-nitrat", "book": "8-sinf_Kimyo", "formula": "NaNO3"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nano3-h2so4-na2so4-hno3", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nano3-h2so4-nahso4-hno3", "to": "8-sinf-kimyo:substance:natriy-nitrat", "book": "8-sinf_Kimyo", "formula": "NaNO3"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nano3-h2so4-nahso4-hno3", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nano3-nano2-o2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nano3-nano2-o2", "to": "8-sinf-kimyo:substance:natriy-nitrat", "book": "8-sinf_Kimyo", "formula": "NaNO3"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:naoh-h2so4-mgcl2-h2so4", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:naoh-h2so4-na2so4-h2o", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:naoh-h2so4-nahso4-h2o", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:naoh-hno3-nano3-h2o", "to": "8-sinf-kimyo:substance:natriy-nitrat", "book": "8-sinf_Kimyo", "formula": "NaNO3"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:naoh-nano3", "to": "8-sinf-kimyo:substance:natriy-nitrat", "book": "8-sinf_Kimyo", "formula": "NaNO3"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nh3-h2so4-nh4hso4", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nh3-hcl-nh4cl", "to": "8-sinf-kimyo:substance:ammoniy-xlorid", "book": "8-sinf_Kimyo", "formula": "NH4Cl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nh3-hcl-nh4cl", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nh3-o2-n2-h2o", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nh3-o2-no-h2o", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nh4cl-ca-oh-2-cacl2-h2o-nh3", "to": "8-sinf-kimyo:substance:ammoniy-xlorid", "book": "8-sinf_Kimyo", "formula": "NH4Cl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:nh4cl-naoh-nacl-h2o-nh3", "to": "8-sinf-kimyo:substance:ammoniy-xlorid", "book": "8-sinf_Kimyo", "formula": "NH4Cl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:no-o2-no2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:no2-h2o-o2-hno3", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:o3-kcl-o2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:p-ca-ca3p2", "to": "8-sinf-kimyo:substance:esa-fosfor", "book": "8-sinf_Kimyo", "formula": "P"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:p-cl2-pcl3", "to": "8-sinf-kimyo:substance:esa-fosfor", "book": "8-sinf_Kimyo", "formula": "P"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:p-h2-ph3", "to": "8-sinf-kimyo:substance:esa-fosfor", "book": "8-sinf_Kimyo", "formula": "P"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:p-h3po4-no2-h2o", "to": "8-sinf-kimyo:substance:esa-fosfor", "book": "8-sinf_Kimyo", "formula": "P"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:p-h3po4-so2-h2o", "to": "8-sinf-kimyo:substance:esa-fosfor", "book": "8-sinf_Kimyo", "formula": "P"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:p-kclo3-p2o5-kcl", "to": "8-sinf-kimyo:substance:esa-fosfor", "book": "8-sinf_Kimyo", "formula": "P"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:p-o2-p2o5", "to": "8-sinf-kimyo:substance:esa-fosfor", "book": "8-sinf_Kimyo", "formula": "P"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:p-o2-p2o5", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:p-p2o5", "to": "8-sinf-kimyo:substance:esa-fosfor", "book": "8-sinf_Kimyo", "formula": "P"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:p-s-p2s3", "to": "8-sinf-kimyo:substance:esa-fosfor", "book": "8-sinf_Kimyo", "formula": "P"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:p2o5-c-p4-co", "to": "8-sinf-kimyo:substance:uglerod", "book": "8-sinf_Kimyo", "formula": "C"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:pt-hno3-hcl-ptcl4-no-h2o", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:s-o2-so2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:sio2-casio3-p", "to": "8-sinf-kimyo:substance:esa-fosfor", "book": "8-sinf_Kimyo", "formula": "P"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:sio2-f2-sif4-o2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:so3-h2o-h2so4", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:so3-h2so4", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:zn-h2so4-znso4-h2", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:zn-hcl-zncl2-h2", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:zno-h2so4-znso4-h2o", "to": "8-sinf-kimyo:substance:sulfat-kislota", "book": "8-sinf_Kimyo", "formula": "H2SO4"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:zno-hcl-zncl2-h2o", "to": "8-sinf-kimyo:substance:xlorid-kislota", "book": "8-sinf_Kimyo", "formula": "HCl"}
+{"type": "reaction_substance", "from": "8-sinf-kimyo:reaction:zns-o2-zno-so2", "to": "8-sinf-kimyo:substance:moddalar-kislorod", "book": "8-sinf_Kimyo", "formula": "O2"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:ammoniy-xlorid", "to": "8-sinf-kimyo:property:buning-uchun-teng-hajmda-ammoniy-xlorid-nh4cl-kr", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:azot", "to": "8-sinf-kimyo:property:n-sh-da-olchangan-0-448-l-gaz-0-88-g-keladi", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:azot", "to": "8-sinf-kimyo:property:n-sh-da-olchangan-56-m3-xlor-gazini-olish-uchun-", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:natriy-nitrat", "to": "8-sinf-kimyo:property:nano3-natriyli-selitra-kno3-kaliyli-selitra-ca-n", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:sulfat-kislota", "to": "8-sinf-kimyo:property:reaksiya-natijasida-suvda-ham-nitrat-kislotada-h", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:1-hajm-suvda-0-c-da-0-7-hajm-no-eriydi", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:1-l-suvdagi-modda-miqdorini-va-molekulalar-sonin", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:112-8-c-da-suyuqlanadi-444-5-c-da-qaynaydi", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:20-c-da-1-hajm-suvda-2-hajm-xlor-eriydi-natijada", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:20-c-dagi-90-g-suv-gaz-bug-holatga-otkazilganda-", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:21-3-c-da-qaynaydi-9-3-c-da-rangsiz-kristall-hol", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:41-c-da-kristallanadi", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:42-3-c-da-suyuqlanadi", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:82-30-c-da-suyuqla-nadi-60-28-c-da-qaynaydi", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:azotning-suyuqlanish-harorati-210-c-qaynash-haro", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:buning-sababi-azotning-qaynash-harorati-196-c-ki", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:eruvchanligi-0-c-da-35-6-g", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:harorat-har-10-c-ga-oshirilganda-reaksiya-tezlig", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:harorat-kotarilgan-sari-mahsulot-kamayib-boradi-", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:masa-lan-suyuq-holatdagi-suvning-6-02-1023-ta-mo", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:masalan-reaksiya-tezligining-harorat-koeffitsiye", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:osh-tuzining-qaynash-harorati-1413-c-suyuqlanish", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:reaksiya-ekzotermik-reaksiya-bolib-400-c-da-99-2", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:reaksiya-tezligi-necha-marta-50-c-dan-70-c-ga-ot", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:suyuqlanish-harorati-163-6-c-qaynash-harorati-15", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:t-50-c-5-1-3cl-6koh-kcl-o-5kcl-3h-o-1-2-cl-cl-e-", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:t-t-bunda-kimyoviy-reaksiya-tezligi-1024-t1-dast", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:tabiiy-gips-150-170-c-da-qizdirilganda-3-4-qism-", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:uglerod", "to": "8-sinf-kimyo:property:temperatura-30-c-dan-80-c-ga-kotarilganda-reaksi", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:xlorid-kislota", "to": "8-sinf-kimyo:property:reaksiya-natijasida-ajralib-chiqayotgan-gaz-hcl-", "book": "8-sinf_Kimyo"}
+{"type": "substance_property", "from": "8-sinf-kimyo:substance:xlorid-kislota", "to": "8-sinf-kimyo:property:suvda-juda-yaxshi-eriydi-yani-1-hajm-suvda-500-h", "book": "8-sinf_Kimyo"}

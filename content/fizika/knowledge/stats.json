@@ -23,11 +23,11 @@
     "topic": 44,
     "unit": 3
    },
-   "relations": 402,
+   "relations": 423,
    "relations_by_type": {
     "device_measures": 3,
     "formula_quantity": 129,
-    "in_topic": 251,
+    "in_topic": 272,
     "law_scientist": 15,
     "quantity_unit": 3,
     "term_phenomenon": 1
@@ -41,6 +41,8 @@
     "term_definition": 70
    },
    "quiz_items": 114,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
    "topics_covered": 44
   },
   "11-sinf_Fizika": {
@@ -66,12 +68,12 @@
     "topic": 42,
     "unit": 10
    },
-   "relations": 541,
+   "relations": 566,
    "relations_by_type": {
     "application_of": 7,
     "device_measures": 2,
     "formula_quantity": 196,
-    "in_topic": 311,
+    "in_topic": 336,
     "law_scientist": 12,
     "quantity_unit": 4,
     "term_phenomenon": 9
@@ -85,6 +87,8 @@
     "term_definition": 79
    },
    "quiz_items": 133,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
    "topics_covered": 42
   },
   "6-sinf_Fizika": {
@@ -110,12 +114,12 @@
     "topic": 46,
     "unit": 11
    },
-   "relations": 243,
+   "relations": 255,
    "relations_by_type": {
     "application_of": 1,
     "device_measures": 3,
     "formula_quantity": 54,
-    "in_topic": 175,
+    "in_topic": 187,
     "law_scientist": 5,
     "quantity_unit": 5
    },
@@ -128,6 +132,8 @@
     "term_definition": 70
    },
    "quiz_items": 123,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
    "topics_covered": 46
   },
   "7-sinf_Fizika": {
@@ -151,10 +157,10 @@
     "topic": 32,
     "unit": 9
    },
-   "relations": 369,
+   "relations": 385,
    "relations_by_type": {
     "formula_quantity": 110,
-    "in_topic": 237,
+    "in_topic": 253,
     "law_scientist": 16,
     "quantity_unit": 6
    },
@@ -167,6 +173,8 @@
     "term_definition": 61
    },
    "quiz_items": 85,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
    "topics_covered": 32
   },
   "8-sinf_Fizika": {
@@ -192,12 +200,12 @@
     "topic": 22,
     "unit": 9
    },
-   "relations": 449,
+   "relations": 471,
    "relations_by_type": {
     "application_of": 9,
     "device_measures": 6,
     "formula_quantity": 162,
-    "in_topic": 258,
+    "in_topic": 280,
     "law_scientist": 9,
     "quantity_unit": 5
    },
@@ -210,6 +218,8 @@
     "term_definition": 42
    },
    "quiz_items": 215,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
    "topics_covered": 22
   },
   "9-sinf_Fizika": {
@@ -234,11 +244,11 @@
     "topic": 45,
     "unit": 9
    },
-   "relations": 605,
+   "relations": 624,
    "relations_by_type": {
     "application_of": 1,
     "formula_quantity": 261,
-    "in_topic": 322,
+    "in_topic": 341,
     "law_scientist": 7,
     "quantity_unit": 4,
     "term_phenomenon": 10
@@ -252,13 +262,15 @@
     "term_definition": 77
    },
    "quiz_items": 158,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
    "topics_covered": 45
   }
  },
  "totals": {
   "books": 6,
   "entities": 1907,
-  "relations": 2609,
+  "relations": 2724,
   "seeds": 752,
   "entities_by_kind": {
    "application": 73,
@@ -278,7 +290,7 @@
    "application_of": 18,
    "device_measures": 14,
    "formula_quantity": 912,
-   "in_topic": 1554,
+   "in_topic": 1669,
    "law_scientist": 64,
    "quantity_unit": 27,
    "term_phenomenon": 20
@@ -289,6 +301,8 @@
    "law_scientist": 53,
    "quantity_unit": 119,
    "term_definition": 399
-  }
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
  }
 }

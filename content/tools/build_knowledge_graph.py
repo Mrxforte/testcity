@@ -31,7 +31,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SUBJECT = "fizika"
-OCR_BOOKS = ("8-sinf_Fizika", "9-sinf_Fizika")
+DEFAULT_CHEM_SUBJECT = "kimyo"
+OCR_BOOKS = ("8-sinf_Fizika", "9-sinf_Fizika", "10-sinf_Kimyo", "11-sinf_Kimyo")
+INCLUDE_OCR_SEEDS = False
 
 # Physical symbol -> quantity name. Only unambiguous symbols take part in
 # formula relations; `N`/`T`/`E` are kept for display but flagged ambiguous.
@@ -634,26 +636,377 @@ def build_quiz_items(facts: dict[str, list[dict]], book: str, grade: int) -> lis
     return items
 
 
+CHEM_SOURCE = "Kimyo.txt"
+PHYS_SOURCE = "Fizika.txt"
+
+CHEM_ENTITY_SPECS = (
+    # (fact kind, entity kind, name field, data fields)
+    ("definition", "term", "term", ("definition",)),
+    ("substance", "substance", "name", ("formula",)),
+    ("equation", "reaction", "equation", ("reactants", "products")),
+    ("element", "element", "name", ("symbol", "z")),
+    ("property", "property", "property", ("substance",)),
+    ("compound_class", "concept", "concept", ("items",)),
+    ("key_term", "key_term", "term", ("topic_terms",)),
+    ("law", "law", "name", ("statement",)),
+    ("scientist", "scientist", "name", ("statement",)),
+    ("apparatus", "device", "name", ("usage",)),
+    ("quantity", "quantity", "name", ("description", "unit")),
+    ("unit", "unit", "name", ("symbol", "equivalence")),
+    ("integration", "application", "statement", ("statement",)),
+)
+
+REFERENCE_PATH = ROOT / DEFAULT_CHEM_SUBJECT / "reference" / "periodic_table.json"
+
+
+def load_periodic_table() -> list[dict]:
+    if not REFERENCE_PATH.exists():
+        return []
+    return json.loads(REFERENCE_PATH.read_text(encoding="utf-8")).get("elements", [])
+
+
+def build_reference_entities(page_map: list[tuple[int, dict]] | None = None) -> list[dict]:
+    """All 118 elements as standalone nodes marked `source: reference`."""
+    nodes = []
+    for entry in load_periodic_table():
+        nodes.append({
+            "id": f"reference:element:{slug(entry['name_uz'])}",
+            "kind": "element",
+            "name": entry["name_uz"],
+            "book": "reference",
+            "grade": 0,
+            "quality": "reference",
+            "page": 0,
+            "topic": None,
+            "topic_title": "",
+            "chapter": "",
+            "evidence": ["Mendeleyev davriy jadvali (ma'lumotnoma)"],
+            "data": {
+                "symbol": entry["symbol"],
+                "z": entry["z"],
+                "period": entry["period"],
+                "group": entry["group"],
+                "category": entry["category"],
+                "name_en": entry["name_en"],
+                "source": "reference",
+            },
+            "mentions": 0,
+        })
+    return nodes
+
+
+def build_reference_seeds(nodes: list[dict], allowed_symbols: set[str] | None = None) -> list[dict]:
+    """symbol -> name, name -> symbol and atomic number questions.
+
+    Only elements the textbooks actually mention are allowed by default: the
+    reference table describes all 118 elements, but questions about elements
+    that never appear in a book are excluded (see content/RULES.md).
+    Distractors still come from the full table, so four options stay available.
+    """
+    all_nodes = nodes
+    targets = [node for node in all_nodes
+               if allowed_symbols is None or node["data"]["symbol"] in allowed_symbols]
+    seeds: list[dict] = []
+    names = [node["name"] for node in all_nodes]
+    symbols = [node["data"]["symbol"] for node in all_nodes]
+    numbers = [node["data"]["z"] for node in all_nodes]
+    positions = {node["id"]: index for index, node in enumerate(all_nodes)}
+    names = [node["name"] for node in nodes]
+    symbols = [node["data"]["symbol"] for node in nodes]
+
+    def emit(template: str, question: str, answer: str, options: list[str], node: dict, difficulty: str) -> None:
+        if len(options) < 4 or answer not in options:
+            return
+        seeds.append({
+            "id": f"{template}:{node['id']}",
+            "template": template,
+            "question": question,
+            "options": options,
+            "answer": answer,
+            "answer_index": options.index(answer),
+            "explanation": "Mendeleyev davriy jadvali bo\u2018yicha.",
+            "evidence": node["evidence"][0],
+            "page": 0,
+            "topic": None,
+            "topic_title": "",
+            "chapter": "",
+            "book": "reference",
+            "grade": 0,
+            "quality": "reference",
+            "difficulty": difficulty,
+            "entity": node["id"],
+        })
+
+    def neighbours(values: list[str], index: int, count: int = 3) -> list[str]:
+        picks: list[str] = []
+        step = 1
+        while len(picks) < count and step < len(values):
+            for candidate in (values[(index + step) % len(values)], values[(index - step) % len(values)]):
+                if candidate not in picks and candidate != values[index]:
+                    picks.append(candidate)
+                if len(picks) == count:
+                    break
+            step += 1
+        return picks
+
+    for node in targets:
+        index = positions[node["id"]]
+        symbol = node["data"]["symbol"]
+        name = node["name"]
+        emit("element_name", f"{symbol} \u2014 qaysi kimyoviy element?", name,
+             [name] + neighbours(names, index), node, "EASY")
+        emit("element_symbol", f"\u00ab{name}\u00bb elementining belgisi qaysi?", symbol,
+             [symbol] + neighbours(symbols, index), node, "EASY")
+        emit("element_number", f"{symbol} elementining tartib raqami nechchi?",
+             str(node["data"]["z"]),
+             [str(node["data"]["z"])] + [str(x) for x in neighbours(numbers, index)],
+             node, "MEDIUM")
+    return seeds
+
+
+def build_chem_entities(graph: Graph, facts: dict[str, list[dict]],
+                        page_map: list[tuple[int, dict]]) -> dict[str, list[str]]:
+    ids: dict[str, list[str]] = defaultdict(list)
+    for fact_kind, entity_kind, name_field, data_fields in CHEM_ENTITY_SPECS:
+        for item in facts.get(fact_kind, []):
+            name = item.get(name_field, "")
+            if not name:
+                continue
+            topic = topic_for(item["page"], page_map)
+            data = {field: item.get(field, "") for field in data_fields}
+            ids[entity_kind].append(graph.add_entity(
+                entity_kind, name, item["page"], item["evidence"], topic,
+                source_kind=fact_kind, **data,
+            ))
+    for item in facts.get("apparatus", []):
+        topic = topic_for(item["page"], page_map)
+        graph.add_entity("device", item["name"], item["page"], item["evidence"], topic,
+                         usage=item.get("usage", ""), source_kind="apparatus")
+    for item in facts.get("application", []):
+        topic = topic_for(item["page"], page_map)
+        graph.add_entity("application", item["statement"][:60], item["page"], item["evidence"],
+                         topic, statement=item.get("statement", ""), source_kind="application")
+    return ids
+
+
+def build_chem_relations(graph: Graph, facts: dict[str, list[dict]]) -> None:
+    """Link reactions to substances, properties to substances, laws to scientists."""
+    formulas: dict[str, str] = {}
+    for node_id, node in graph.entities.items():
+        if node["kind"] == "substance":
+            formula = node["data"].get("formula", "")
+            if formula:
+                formulas.setdefault(formula, node_id)
+
+    for node_id, node in graph.entities.items():
+        if node["kind"] == "reaction":
+            species = list(node["data"].get("reactants", [])) + list(node["data"].get("products", []))
+            for formula in species:
+                target = formulas.get(formula)
+                if target:
+                    graph.relate("reaction_substance", node_id, target, formula=formula)
+        elif node["kind"] == "property":
+            formula = node["data"].get("substance", "")
+            target = formulas.get(formula)
+            if target:
+                graph.relate("substance_property", target, node_id)
+
+    scientists = {node["name"].lower(): node_id for node_id, node in graph.entities.items()
+                  if node["kind"] == "scientist"}
+    for node_id, node in graph.entities.items():
+        if node["kind"] == "law":
+            statement = node["data"].get("statement", "").lower()
+            for name, scientist_id in scientists.items():
+                if name in statement:
+                    graph.relate("law_scientist", node_id, scientist_id)
+        elif node["kind"] == "application":
+            statement = node["data"].get("statement", "").lower()
+            for other_id, other in graph.entities.items():
+                if other["kind"] in ("substance", "device") and other["name"].lower() in statement:
+                    graph.relate("application_of", node_id, other_id)
+
+
+def build_chem_seeds(graph: Graph, quiz_items: list[dict]) -> list[dict]:
+    """Chemistry question seeds: term, substance<->formula, element, reaction, unit, book mcq."""
+    seeds: list[dict] = []
+
+    def pool(kind: str) -> list[dict]:
+        return [n for n in graph.entities.values() if n["kind"] == kind]
+
+    def emit(template: str, question: str, answer: str, options: list[str], node: dict,
+             difficulty: str = "MEDIUM") -> None:
+        if len(options) < 4 or answer not in options:
+            return
+        seeds.append({
+            "id": f"{template}:{node['id']}",
+            "template": template,
+            "question": clean(question),
+            "options": [clean(o) for o in options],
+            "answer": clean(answer),
+            "answer_index": [clean(o) for o in options].index(clean(answer)),
+            "explanation": f"Manba: {node['book']}, {node['page']}-bet.",
+            "evidence": node["evidence"][0],
+            "page": node["page"],
+            "topic": node["topic"],
+            "topic_title": node["topic_title"],
+            "chapter": node["chapter"],
+            "book": node["book"],
+            "grade": node["grade"],
+            "quality": node["quality"],
+            "difficulty": difficulty,
+            "entity": node["id"],
+        })
+
+    def distract(pool_items: list[dict], answer: str, topic: int | None, field: str = "name") -> list[str]:
+        same = [n.get(field) or n["name"] for n in pool_items
+                if n["topic"] == topic and (n.get(field) or n["name"]) != answer]
+        other = [n.get(field) or n["name"] for n in pool_items if (n.get(field) or n["name"]) != answer]
+        picked: list[str] = []
+        for candidate in same + other:
+            if candidate and candidate not in picked and candidate != answer:
+                picked.append(candidate)
+            if len(picked) == 3:
+                break
+        return picked
+
+    # 1) term -> definition
+    for node in pool("term"):
+        definition = node["data"].get("definition", "")
+        if not clear_definition(definition) or not good_name(node["name"]):
+            continue
+        others = [n["data"].get("definition", "") for n in pool("term")
+                  if n["name"] != node["name"] and clear_definition(n["data"].get("definition", ""))]
+        same = [n["data"]["definition"] for n in pool("term")
+                if n["topic"] == node["topic"] and n["name"] != node["name"]
+                and clear_definition(n["data"].get("definition", ""))]
+        options = [definition] + (same + [o for o in others if o not in same])[:3]
+        emit("term_definition", f"\u00ab{node['name']}\u00bb nima?", definition, options, node)
+
+    # 2) formula -> substance name ("H2SO4 qanday modda?")
+    for node in pool("substance"):
+        formula = node["data"].get("formula", "")
+        if not formula or (len(formula) <= 2 and formula.isalpha()):
+            continue  # bare "H" is an element, not a substance
+        options = [node["name"]] + distract(pool("substance"), node["name"], node["topic"])
+        emit("substance_formula", f"{formula} \u2014 qanday modda?", node["name"], options, node, "EASY")
+
+    # 3) substance name -> formula
+    for node in pool("substance"):
+        formula = node["data"].get("formula", "")
+        if not formula or (len(formula) <= 2 and formula.isalpha()):
+            continue
+        others = [n["data"].get("formula", "") for n in pool("substance") if n["data"].get("formula") != formula]
+        options = [formula] + [f for f in dict.fromkeys(others)][:3]
+        emit("substance_from_name", f"\u00ab{node['name']}\u00bb moddasining formulasi qanday?",
+             formula, options, node, "EASY")
+
+    # 4) element symbol -> name
+    for node in pool("element"):
+        symbol = node["data"].get("symbol", "")
+        if not symbol:
+            continue
+        options = [node["name"]] + distract(pool("element"), node["name"], node["topic"])
+        emit("element_name", f"{symbol} \u2014 qaysi kimyoviy element?", node["name"], options, node, "EASY")
+
+    # 5) reaction products (skip equations whose right side was cut by the text layer)
+    product_sets = []
+    for node in pool("reaction"):
+        if node["data"].get("partial") in (True, "True", "true"):
+            continue
+        products = node["data"].get("products", [])
+        if products:
+            product_sets.append(" + ".join(products))
+    for node in pool("reaction"):
+        if node["data"].get("partial") in (True, "True", "true"):
+            continue
+        reactants = node["data"].get("reactants", [])
+        products = node["data"].get("products", [])
+        if not reactants or not products:
+            continue
+        if len(reactants) < 2 and len(products) < 2:
+            continue  # "B -> C" style fragments say nothing on their own
+        answer = " + ".join(products)
+        options = [answer] + [p for p in dict.fromkeys(product_sets) if p != answer][:3]
+        emit("reaction_products", f"{' + '.join(reactants)} \u2192 ? Reaksiya mahsulotini toping.",
+             answer, options, node, "HARD")
+
+    # 6) quantity -> unit
+    for node in pool("quantity"):
+        unit = node["data"].get("unit", "")
+        if not accepted_unit(unit):
+            continue
+        options = [unit] + [n["data"].get("unit", "") for n in pool("quantity")
+                            if accepted_unit(n["data"].get("unit", "")) and n["data"].get("unit") != unit][:3]
+        emit("quantity_unit", f"\u00ab{node['name']}\u00bb qanday birlikda o\u2018lchanadi?",
+             unit, options, node, "EASY")
+
+    # 7) the book's own questions
+    for item in quiz_items:
+        if item["kind"] != "mcq":
+            continue
+        seeds.append({
+            "id": f"mcq:{slug(item['book'], 20)}:{item['page']}:{item['number']}",
+            "template": "book_mcq",
+            "question": clean(item["question"]),
+            "options": [clean(o) for o in item["options"]],
+            "answer": "",
+            "answer_index": None,
+            "explanation": "Darslikning o\u2018z test savoli.",
+            "evidence": item["evidence"],
+            "page": item["page"],
+            "topic": None,
+            "topic_title": "",
+            "chapter": "",
+            "book": item["book"],
+            "grade": item.get("grade", 0),
+            "quality": "ocr" if item["book"] in OCR_BOOKS else "text",
+            "difficulty": "MEDIUM",
+            "entity": "",
+        })
+    return seeds
+
+
 def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], list[dict], dict]:
     book = book_dir.name
     grade = int(re.match(r"(\d+)", book).group(1)) if re.match(r"(\d+)", book) else 0
     quality = "ocr" if book in OCR_BOOKS else "text"
+    source_name = CHEM_SOURCE if subject == DEFAULT_CHEM_SUBJECT else PHYS_SOURCE
 
     topics, facts = load_book(book_dir)
-    source_path = book_dir / "source" / "Fizika.txt"
+    source_path = book_dir / "source" / source_name
     source_text = source_path.read_text(encoding="utf-8") if source_path.exists() else ""
     topics, topic_quality = prepare_topics(topics, source_text)
     apply_chapters(topics, source_text)
     page_map = build_page_map(topics)
     graph = Graph(book, grade, quality)
 
-    ids = build_entities(graph, facts, page_map)
-    add_application_nodes(graph, facts, page_map)
-    build_relations(graph, facts, ids, page_map)
-    link_quantities(graph, facts)
+    if subject == DEFAULT_CHEM_SUBJECT:
+        build_chem_entities(graph, facts, page_map)
+        build_chem_relations(graph, facts)
+        link_quantities(graph, facts)
+    else:
+        ids = build_entities(graph, facts, page_map)
+        add_application_nodes(graph, facts, page_map)
+        build_relations(graph, facts, ids, page_map)
+        link_quantities(graph, facts)
+
+    # topic edges for every node
+    for node_id, node in list(graph.entities.items()):
+        if node["topic"] is not None:
+            topic_id = graph.add_entity(
+                "topic", f"{node['topic']}-mavzu", node["page"], node["evidence"][0], None,
+                number=node["topic"], title=node["topic_title"], chapter=node["chapter"],
+            )
+            graph.relate("in_topic", node_id, topic_id)
 
     quiz_items = build_quiz_items(facts, book, grade)
-    seeds = filter_seeds(build_seeds(graph, facts, quiz_items))
+    if subject != DEFAULT_CHEM_SUBJECT:
+        seeds = build_seeds(graph, facts, quiz_items)
+    elif quality == "ocr" and not INCLUDE_OCR_SEEDS:
+        seeds = []  # OCR text mangles formulas; keep facts, skip generated questions
+    else:
+        seeds = build_chem_seeds(graph, quiz_items)
+    seeds = filter_seeds(seeds)
 
     out_dir = book_dir / "knowledge"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -679,6 +1032,8 @@ def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], 
         "seeds": len(seeds),
         "seeds_by_template": dict(sorted(Counter(s["template"] for s in seeds).items())),
         "quiz_items": len(quiz_items),
+        "elements_mentioned": len(facts.get("element_mention", [])),
+        "mentioned_symbols": sorted(item["symbol"] for item in facts.get("element_mention", [])),
         "topics_covered": len({n["topic"] for n in entities if n["topic"] is not None}),
     }
     (out_dir / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -691,6 +1046,8 @@ ACCEPTED_UNITS = set(UNIT_SI) | {
     "Hz", "K", "mol", "cd", "m/s", "m/s\u00b2", "m/s2", "rad/s", "rad/s\u00b2",
     "rad/s2", "rad", "kg/m\u00b3", "kg/m3", "J/K", "J/(kg\u00b7\u00b0C)", "kg/mol",
     "N/kg", "m\u00b3", "m3", "\u00b0C", "J/kg", "W/m\u00b2", "Pa\u00b7s", "N\u00b7m",
+    "g/mol", "%", "l/mol", "mol/l", "g/sm\u00b3", "g/sm3", "l", "ml", "sm\u00b3",
+    "kJ/mol", "kkal", "kJ",
 }
 VAGUE_START = ("bunday", "bu", "shu", "shunday", "masalan", "demak", "lekin", "endi")
 CONSTANT_SEED_SYMBOLS = {"g", "G", "c", "h", "k", "R", "NA", "Na", "e", "me", "mp"}
@@ -725,8 +1082,13 @@ def filter_seeds(seeds: list[dict]) -> list[dict]:
     """Drop seeds whose distractors are not comparable (units that are not units, ...)."""
     kept: list[dict] = []
     for seed in seeds:
-        if seed["template"] == "quantity_unit" and not all(accepted_unit(o) for o in seed["options"]):
-            continue
+        if seed["template"] in ("quantity_unit", "substance_formula", "element_name") and seed["options"]:
+            if seed["template"] == "quantity_unit" and not all(accepted_unit(o) for o in seed["options"]):
+                continue
+            if seed["template"] in ("substance_formula", "element_name") and not all(
+                o and len(o) <= 60 for o in seed["options"]
+            ):
+                continue
         if seed["template"] == "constant_value":
             symbol = seed["question"].split()[0]
             parts = seed["options"][0].split(maxsplit=1)
@@ -748,8 +1110,15 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build the physics knowledge graph and question seeds")
     parser.add_argument("--subject", default=DEFAULT_SUBJECT)
     parser.add_argument("--book", default="", help="one book folder; default: every book")
+    parser.add_argument("--include-ocr-seeds", action="store_true",
+                        help="also generate questions from scanned (OCR) books")
+    parser.add_argument("--include-unmentioned-elements", action="store_true",
+                        help="also generate element questions for elements no textbook mentions")
     parser.add_argument("--quiet", action="store_true")
     args = parser.parse_args(argv)
+
+    global INCLUDE_OCR_SEEDS
+    INCLUDE_OCR_SEEDS = args.include_ocr_seeds
 
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -785,20 +1154,37 @@ def main(argv: list[str] | None = None) -> int:
 
     knowledge_dir = subject_dir / "knowledge"
     knowledge_dir.mkdir(parents=True, exist_ok=True)
+
+    reference_entities: list[dict] = []
+    reference_seeds: list[dict] = []
+    if args.subject == DEFAULT_CHEM_SUBJECT:
+        reference_entities = build_reference_entities()
+        mentioned: set[str] = set()
+        for stats in per_book.values():
+            mentioned.update(stats.get("mentioned_symbols", []))
+        allowed = None if args.include_unmentioned_elements else mentioned
+        reference_seeds = build_reference_seeds(reference_entities, allowed)
+        write_jsonl(knowledge_dir / "reference.jsonl", reference_entities)
+        if not args.quiet:
+            scope = "all 118" if allowed is None else f"{len(mentioned)} mentioned in books"
+            print(f"  reference elements: {scope}")
+
     write_jsonl(knowledge_dir / "entities.jsonl", sorted(all_entities, key=lambda n: n["id"]))
     write_jsonl(knowledge_dir / "relations.jsonl", sorted(all_relations, key=lambda r: (r["type"], r["from"], r["to"])))
-    write_jsonl(knowledge_dir / "seeds.jsonl", sorted(all_seeds, key=lambda s: s["id"]))
+    write_jsonl(knowledge_dir / "seeds.jsonl", sorted(all_seeds + reference_seeds, key=lambda s: s["id"]))
     subject_stats = {
         "subject": args.subject,
         "books": per_book,
         "totals": {
             "books": len(per_book),
-            "entities": len(all_entities),
+            "entities": len(all_entities) + len(reference_entities),
             "relations": len(all_relations),
-            "seeds": len(all_seeds),
-            "entities_by_kind": dict(sorted(Counter(n["kind"] for n in all_entities).items())),
+            "seeds": len(all_seeds) + len(reference_seeds),
+            "entities_by_kind": dict(sorted(Counter(n["kind"] for n in all_entities + reference_entities).items())),
             "relations_by_type": dict(sorted(Counter(r["type"] for r in all_relations).items())),
-            "seeds_by_template": dict(sorted(Counter(s["template"] for s in all_seeds).items())),
+            "seeds_by_template": dict(sorted(Counter(s["template"] for s in all_seeds + reference_seeds).items())),
+            "reference_elements": len(reference_entities),
+            "reference_seeds": len(reference_seeds),
         },
     }
     (knowledge_dir / "stats.json").write_text(json.dumps(subject_stats, ensure_ascii=False, indent=1), encoding="utf-8")
