@@ -1,3 +1,4 @@
+<!-- generated: content/tools/sync_readmes.py -->
 # Iqtisod — kontent
 
 Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Arxetip: `fact_extraction` · oila: `economics` · faqat kontent (app katalogida hali yo'q)

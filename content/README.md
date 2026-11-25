@@ -30,30 +30,87 @@ content/
   certificates/<kod>.json  milliy sertifikat / attestatsiya / SAT / IELTS / TOEFL / CEFR
   schema/                  registrlar: archetypes.json, generators.json, certificate_kinds.json
   library/books.json       PDF inventari: fan/sinf/nashr yili/nashr raqami/sahifa (PDF'siz)
-  tools/                   pdf_to_text, extract_*_facts, build_knowledge_graph, validate_structure
+  library/text_quality.json  har PDF ning matn sifati (belgi/bet, glif kodlari, OCR holati)
+  tools/                   pdf_to_text, extract_*_facts, build_knowledge_graph,
+                           build_book_structure, book_library, compare_book_editions,
+                           sync_content, sync_profiles, sync_readmes, validate_structure
 ```
 
-## Amaldagi fanlar (app katalogi = 11 fan)
+## Amaldagi fanlar (31 fan, 219 kitob)
 
-Har fan **arxetip** bilan yoziladi — "hamma fan kimyo kabi" bo'lishi shart emas:
-manba siyosati (`textbook` / `spec` / `original`) va generatorlar fanga qarab tanlanadi.
+Har fan **oila** (`family` — matndan qanday fakt turlari olinadi) va **arxetip**
+(`archetype` — savol qanday yasaladi) bilan yoziladi. Shu sababli "hamma fan kimyo
+kabi" bo'lishi shart emas: tarixda voqea/shaxs/qonun, matematikada formula/masala,
+texnologiyada asbob/material/xavfsizlik olinadi (RULES.md 3.5).
 
-| Fan | Arxetip | Manba | Savol manbasi | `status` |
-|---|---|---|---|---|
-| `tarix` | `fact_extraction` | `textbook` | `banks/*.ndjson.xz` + `manifest.json` | `active` |
-| `kimyo` | `fact_extraction` | `textbook` | `knowledge/seeds.jsonl` (graf) | `questions` |
-| `fizika` | `fact_extraction` | `textbook` | `knowledge/seeds.jsonl` (graf) | `questions` |
-| `biologiya` | `fact_extraction` | `textbook` | `knowledge/seeds.jsonl` (graf) | `questions` |
-| `adabiyot` | `fact_extraction` | `textbook` | `knowledge/seeds.jsonl` (graf) | `questions` |
-| `matematika` | `problem_solving` | `textbook` | `knowledge/seeds.jsonl` (graf) | `questions` |
-| `informatika` | `problem_solving` | `textbook` | `knowledge/seeds.jsonl` (graf) | `questions` |
-| `geografiya` | `data_interpretation` | `textbook` | `knowledge/seeds.jsonl` (graf, `map_table`) | `questions` |
-| `ingliz-tili` | `skill_language` | `textbook` | `knowledge/seeds.jsonl` (graf, seed yo'q) | `graph` |
-| `rus-tili` | `skill_language` | `textbook` | `knowledge/seeds.jsonl` (graf, `rule_topic`) | `graph` |
-| `ona-tili` | `skill_language` | `textbook` | `knowledge/seeds.jsonl` (graf, `seed_templates`) | `questions` |
+Jami: **219 kitob**, **172 843 fakt**, **89 611 entity**, **6 875 seed**;
+42 kitob OCR kutmoqda (matn qatlami yoki shrift xaritasi yo'q).
 
-`status` faqat haqiqiy holatni ko'rsatadi: `active` bo'lish uchun barcha sifat
-qarzlari (gate-ogohlantirishlar) yopilgan bo'lishi shart.
+| Fan | Oila | Arxetip | Kitob | Tayyor | Bloklangan | Fakt | Entity | Seed | `status` | Katalog |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `informatika` | `problem` | `problem_solving` | 7 | 6 | 1 | 6 711 | 3 236 | 165 | `questions` | ha |
+| `matematika` | `problem` | `problem_solving` | 17 | 12 | 5 | 25 198 | 4 486 | 496 | `questions` | ha |
+| `fransuz-tili` | `language` | `skill_language` | 15 | 8 | 7 | 10 721 | 8 410 | 0 | `graph` | — |
+| `ingliz-tili` | `language` | `skill_language` | 16 | 9 | 7 | 31 253 | 23 076 | 0 | `graph` | ha |
+| `nemis-tili` | `language` | `skill_language` | 14 | 10 | 4 | 15 513 | 12 056 | 0 | `graph` | — |
+| `ona-tili` | `language` | `skill_language` | 21 | 15 | 3 | 5 605 | 6 193 | 704 | `questions` | ha |
+| `ozbek-tili` | `language` | `skill_language` | 4 | 3 | 1 | 5 238 | 4 398 | 0 | `graph` | — |
+| `rus-tili` | `language` | `skill_language` | 10 | 10 | 0 | 11 661 | 10 430 | 9 | `questions` | ha |
+| `astronomiya` | `science` | `fact_extraction` | 1 | 1 | 0 | 952 | 230 | 104 | `questions` | — |
+| `biologiya` | `science` | `fact_extraction` | 7 | 7 | 0 | 3 135 | 2 062 | 1 082 | `questions` | ha |
+| `fizika` | `science` | `fact_extraction` | 7 | 7 | 0 | 3 540 | 2 166 | 609 | `questions` | ha |
+| `geografiya` | `science` | `data_interpretation` | 6 | 6 | 0 | 3 771 | 3 807 | 1 805 | `questions` | ha |
+| `kimyo` | `science` | `fact_extraction` | 5 | 5 | 0 | 4 532 | 3 422 | 785 | `questions` | ha |
+| `tabiatshunoslik` | `science` | `fact_extraction` | 4 | 4 | 0 | 1 142 | 173 | 58 | `questions` | — |
+| `tabiiy-fanlar` | `science` | `fact_extraction` | 1 | 1 | 0 | 532 | 117 | 40 | `questions` | — |
+| `adabiyot` | `humanities` | `fact_extraction` | 10 | 2 | 0 | 3 069 | 3 290 | 474 | `questions` | ha |
+| `dunyo-dinlari-tarixi` | `humanities` | `fact_extraction` | 2 | 2 | 0 | 1 203 | 105 | 5 | `questions` | — |
+| `huquq` | `humanities` | `fact_extraction` | 4 | 4 | 0 | 4 397 | 160 | 68 | `questions` | — |
+| `manaviyat-asoslari` | `humanities` | `fact_extraction` | 2 | 2 | 0 | 1 076 | 60 | 16 | `questions` | — |
+| `milliy-istiqlol-goyasi` | `humanities` | `fact_extraction` | 3 | 3 | 0 | 1 202 | 97 | 12 | `questions` | — |
+| `odobnoma` | `humanities` | `fact_extraction` | 4 | 3 | 1 | 655 | 57 | 8 | `questions` | — |
+| `tarbiya` | `humanities` | `fact_extraction` | 7 | 5 | 1 | 2 329 | 92 | 0 | `graph` | — |
+| `tarix` | `humanities` | `fact_extraction` | 11 | 0 | 0 | 8 934 | — | — | `questions` | ha |
+| `vatan-tuygusi` | `humanities` | `fact_extraction` | 2 | 2 | 0 | 980 | 55 | 12 | `questions` | — |
+| `chaqiruv-tayyorgarligi` | `arts` | `fact_extraction` | 3 | 3 | 0 | 1 410 | 270 | 86 | `questions` | — |
+| `chizmachilik` | `arts` | `fact_extraction` | 2 | 1 | 1 | 818 | 49 | 38 | `questions` | — |
+| `jismoniy-tarbiya` | `arts` | `fact_extraction` | 8 | 7 | 1 | 5 106 | 276 | 39 | `questions` | — |
+| `musiqa` | `arts` | `fact_extraction` | 7 | 2 | 5 | 490 | 39 | 2 | `questions` | — |
+| `tasviriy-sanat` | `arts` | `fact_extraction` | 7 | 3 | 4 | 1 091 | 120 | 16 | `questions` | — |
+| `texnologiya` | `arts` | `fact_extraction` | 9 | 8 | 1 | 7 217 | 490 | 96 | `questions` | — |
+| `iqtisod` | `economics` | `fact_extraction` | 3 | 3 | 0 | 3 362 | 189 | 146 | `questions` | — |
+
+- **Katalog** ustuni — fan app katalogida (`application/seeds.py`) bormi. `—` bo'lsa
+  `PROFILE.json` da `catalog: false`: struktura va faktlar tayyor, lekin app savol
+  generatsiyasini talab qilmaydi.
+- **Tayyor** — `training.ready=true`; **Bloklangan** — `training.blocked` (3.8):
+  matn qatlami (`no_text_layer`) yoki glif kodlari (`glyph_cipher`).
+- `tarix` banklari (`banks/`) alohida yig'iladi, shuning uchun kitob darajasida
+  entity/seed ko'rsatilmaydi.
+- `status` faqat haqiqiy holatni ko'rsatadi: `active` bo'lish uchun barcha sifat
+  qarzlari (gate-ogohlantirishlar) yopilgan bo'lishi shart.
+
+## Kutubxona → `content/` sinxronizatsiyasi
+
+Butun kutubxona bir quvurdan o'tadi (qo'lda kitob qo'shilmaydi):
+
+```bash
+# qaysi kitoblar hali quvurda yo'q
+python content/tools/sync_content.py --list
+# matn → metadata → faktlar → struktura (fan yoki hammasi)
+python content/tools/sync_content.py --subject huquq
+python content/tools/sync_content.py --all
+python content/tools/sync_content.py --all --force
+# profillarni diskdagi haqiqiy holatga keltirish (kitoblar, fakt turlari,
+# knowledge, yo'nalishlar, generatorlar, struktura, status, catalog)
+python content/tools/sync_profiles.py
+# README'larni haqiqiy raqamlardan qayta yozish
+python content/tools/sync_readmes.py --all
+```
+
+Batafsil qoidalar: [RULES.md](./RULES.md) 7.2. Bitta nashrning yangi varianti
+kelganda eski nashr ustiga yozilmaydi (`...-<yil>-<N>nashr` papkasi) va
+`compare_book_editions.py` bilan farqi ko'rsatiladi.
 
 ## Sertifikatlar
 
@@ -102,11 +159,20 @@ python content/tools/build_book_structure.py --subject geografiya
 python content/tools/build_book_structure.py --subject kimyo --no-text
 ```
 
-- `structure.json` — arxetip, qatlamlar, `page_coverage`, `fact_kind_coverage`,
-  `training.ready`; qamrov `min_page_coverage`/`min_fact_kinds` dan past bo'lsa
-  validator xato beradi. `knowledge` qatlami bo'sh bo'lsa ham kitob `ready` bo'lishi
-  mumkin — G4 (bilim grafi) alohida darvoza; glif-kod manbada `training.blocked`
-  qo'yiladi va `ready=false` bo'ladi.
+- `structure.json` — arxetip, qatlamlar, `page_coverage`, `text_page_coverage`,
+  `fact_kind_coverage`, `training.ready`; qamrov `min_page_coverage`/`min_fact_kinds`
+  dan past bo'lsa validator sifat qarzi yozadi (gate), `status: active` da xatoga
+  aylanadi. `knowledge` qatlami bo'sh bo'lsa ham kitob `ready` bo'lishi mumkin —
+  G4 (bilim grafi) alohida darvoza.
+- **Rasmli kitob:** `page_coverage` butun kitobga nisbatan hisoblanadi, shuning uchun
+  matni kam kitob (boshlang'ich sinf, san'at, musiqa) past ko'rsatkich beradi.
+  `text_page_coverage` esa faqat **matni bor** sahifalarni hisobga oladi — qamrov
+  `max(page_coverage, text_page_coverage)` bo'yicha baholanadi. Suv belgisi/URL
+  qatorlari matn sahifasi hisoblanmaydi.
+- **Bloklangan kitob:** matn qatlami yaroqsiz bo'lsa (o'qiladigan sahifa 3 tadan yoki
+  5% dan kam → `no_text_layer`; boshqaruv belgilari 2% dan ko'p → `glyph_cipher`)
+  `training.blocked` yoziladi, `ready=false` bo'ladi va validator U10 talab qilmaydi —
+  kitob `ocr_pdf_book.py` dan keyin qayta yig'iladi (RULES.md G1, 7.2).
 - `chunks.jsonl` — har bo'lak `title`, `chapter`, `page_start..page_end`,
   `char_start..char_end`, `facts`, `keywords` va `text` bilan; `id` deterministik.
 - `structure/index.json` — fan bo'yicha yagona kirish nuqtasi

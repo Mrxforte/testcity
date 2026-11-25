@@ -1,11 +1,16 @@
-# Rus tili — matn, faktlar, bilim grafi va kitob strukturasi
+<!-- generated: content/tools/sync_readmes.py -->
+# Rus tili — kontent
 
-7 ta darslik (5–11-sinf) matnga aylantirilgan, fanga xos faktlar ajratilgan, bilim grafi qurilgan va U10 bo'yicha chunklarga bo'lingan. Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md).
+Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Arxetip: `skill_language` · oila: `language` · app katalogida
+
+Fan turi: til fan (lug'at, grammatika, matn, mashq).
+
+**Holat:** `questions` · **Kitoblar:** 10 (10 tayyor) · **Bet:** 1697 · **Chunk:** 221
 
 ```
 content/rus-tili/
   books/<kitob>/
-    source/<Nomi>.txt         matn (<<<PAGE n>>>) + topics.json
+    source/<Nomi>.txt         matn (<<<PAGE n>>>) + topics.json + metadata.json
     facts/<kind>.json          {book, kind, count, items[]}
     knowledge/*.jsonl          entities / relations / seeds / quiz_items + stats.json
     structure/structure.json   arxetip, qamrov, chunk statistikasi (U10)
@@ -14,61 +19,46 @@ content/rus-tili/
   structure/index.json         fan bo'yicha barcha kitoblar qamrovi
 ```
 
-**Arxetip:** `skill_language` · **Manba siyorati:** `textbook` · **Holat:** `graph`
+## Kitoblar
 
-## Fakt turlari (9, jami 9026)
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|
+| `10-sinf-rus-tili` | 2017 | 192 | 24 | 0.97 | 0.97 | 7 | 1651 | ✅ |
+| `11-sinf-rus-tili` | 2018 | 192 | 24 | 0.95 | 0.95 | 8 | 1236 | ✅ |
+| `2-sinf-rus-tili` | 2018 | 128 | 16 | 0.67 | 0.70 | 6 | 366 | ✅ |
+| `3-sinf-rus-tili` | 2019 | 144 | 24 | 0.99 | 0.99 | 7 | 815 | ✅ |
+| `4-sinf-rus-tili` | 2016 | 160 | 20 | 0.96 | 0.97 | 7 | 1454 | ✅ |
+| `5-sinf-rus-tili` | 2020 | 225 | 34 | 0.96 | 0.96 | 8 | 1371 | ✅ |
+| `6-sinf-rus-tili` | 2017 | 176 | 19 | 0.94 | 0.95 | 8 | 1024 | ✅ |
+| `7-sinf-rus-tili` | 2017 | 176 | 22 | 0.97 | 0.97 | 7 | 1341 | ✅ |
+| `8-sinf-rus-tili-uz` | 2022 | 144 | 18 | 0.82 | 0.82 | 5 | 1188 | ✅ |
+| `9-sinf-rus-tili` | 2019 | 160 | 20 | 0.99 | 0.99 | 8 | 1215 | ✅ |
+
+## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `exercise` | 4075 | task |
-| `vocabulary` | 2845 | word, translation |
-| `caption` | 1109 | text |
-| `passage` | 426 | prompt |
-| `dialogue` | 337 | line |
-| `section` | 161 | title |
+| `exercise` | 5232 | number, task |
+| `vocabulary` | 3673 | translation, word |
+| `caption` | 1340 | text |
+| `dialogue` | 573 | line |
+| `passage` | 539 | prompt |
+| `section` | 221 | number, title |
 | `grammar_rule` | 63 | rule, statement |
-| `figure` | 10 | caption |
-| `phrase` | 0 | phrase |
+| `figure` | 20 | caption |
 
-## Kitoblar (qamrov va chunklar)
+## Bilim grafi
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Fakt turi | Tayyor |
-|---|---|---|---|---|---|---|
-| `10-sinf-rus-tili` | 2017 | 192 | 24 | 0.97 | 7 | ✅ |
-| `11-sinf-rus-tili` | 2018 | 192 | 24 | 0.95 | 8 | ✅ |
-| `5-sinf-rus-tili` | 2020 | 225 | 34 | 0.96 | 8 | ✅ |
-| `6-sinf-rus-tili` | 2017 | 176 | 19 | 0.94 | 8 | ✅ |
-| `7-sinf-rus-tili` | 2017 | 176 | 22 | 0.97 | 7 | ✅ |
-| `8-sinf-rus-tili-uz` | 2022 | 144 | 18 | 0.82 | 5 | ✅ |
-| `9-sinf-rus-tili` | 2019 | 160 | 20 | 0.99 | 8 | ✅ |
-
-Jami: **7/7** kitob `training.ready` (section birligida 161 chunk, 1265 bet).
-Nashr yillari `content/library/books.json` inventaridan (`source/metadata.json`,
-`structure/structure.json` dagi `edition` bloki).
-
-## Bilim grafi va savollar
-
-G4 bajarilgan: **8150** entity, **10070** relation, **9** seed (`rule_topic`). Har bir
-kitobda `knowledge/` papkasi bor (entities, relations, seeds, quiz_items, stats).
-
-- `knowledge/` — `build_knowledge_graph.py --subject rus-tili` hosilasi.
-- `status: graph` — bilim grafi tayyor; savol banki hali to'liq emas.
-- `vocabulary` juftliklari hozircha faqat grafda: ekstraktor har qanday `so'z — matn`
-  qatorini lug'at deb oladi, shuning uchun tarjima savoli ishonchli emas.
-
-## Cheklovlar
-
-- Ekstraktor qoidaga asoslangan: [extract_structural_facts.py](../tools/extract_structural_facts.py) — TOC bo'yicha bo'limlar, satr darajasidagi andozalar. Nasriy fanlardagi kabi qo'lda sozlangan ekstraktorlar (masalan `extract_biology_facts.py`) darajasida emas.
-- `topics.json` darslik mundarijasidan (nuqtali sarlavhalar) quriladi; mundarija topilmasa 8 betlik oynalar (`N–M-betlar`) ishlatiladi.
-- `caption`/`vocabulary` turlari satr andozasi bilan olinadi; ularning bir qismi mashq matni.
-- Til fanlarida `evidence_policy` `textbook` ga o'zgartirilgan (profil `deviations`): CEFR spetsifikatsiyasi hali ulanmagan.
+- entities: 10430
+- relations: 12827
+- seeds: 9 (rule_topic)
 
 ## Buyruqlar
 
 ```bash
-python content/tools/pdf_to_text.py --pdf <pdf> --subject rus-tili --book <kitob>
-python content/tools/extract_structural_facts.py --subject rus-tili --book <kitob>
+python content/tools/sync_content.py --subject rus-tili
 python content/tools/build_knowledge_graph.py --subject rus-tili
 python content/tools/build_book_structure.py --subject rus-tili
+python content/tools/sync_profiles.py --subject rus-tili
 python content/tools/validate_structure.py --subject rus-tili
 ```

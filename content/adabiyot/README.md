@@ -1,107 +1,71 @@
-# Adabiyot — matn, faktlar va bilim grafi
+<!-- generated: content/tools/sync_readmes.py -->
+# Adabiyot — kontent
 
-8 ta darslik (5–11-sinf) matnga aylantirilgan, faktlar ajratilgan va bilim grafi
-qurilgan. Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md).
+Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Arxetip: `fact_extraction` · oila: `humanities` · app katalogida
+
+Fan turi: gumanitar fan (voqea, shaxs, sana, qoida, tushuncha).
+
+**Holat:** `questions` · **Kitoblar:** 10 (2 tayyor) · **Bet:** 2277 · **Chunk:** 285
 
 ```
 content/adabiyot/
   books/<kitob>/
-    source/Adabiyot.txt        matn (<<<PAGE n>>>)
+    source/<Nomi>.txt         matn (<<<PAGE n>>>) + topics.json + metadata.json
     facts/<kind>.json          {book, kind, count, items[]}
-    knowledge/                 entities/relations/seeds/quiz_items + stats
-  knowledge/                   fan darajasidagi birlashma
-  reference/genres.json        janrlar ma'lumotnomasi (R1)
-  reference/prosody.json       vazn/bahr/turoq ma'lumotnomasi
+    knowledge/*.jsonl          entities / relations / seeds / quiz_items + stats.json
+    structure/structure.json   arxetip, qamrov, chunk statistikasi (U10)
+    structure/chunks.jsonl     AI uchun bo'laklar
+  knowledge/*.jsonl            fan darajasidagi birlashma
+  structure/index.json         fan bo'yicha barcha kitoblar qamrovi
 ```
 
-`source_requirements.topics: false` — matn mavzularga bo'linmagan
-(`topics.json` yo'q): mavzular faktlardan (`section`) quriladi.
+## Kitoblar
 
-## Fakt turlari (15, jami 2 540)
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|
+| `10-sinf-adabiyot-1-qism` | 2017 | 184 | 17 | 0.40 | 0.40 | 9 | 178 | — |
+| `10-sinf-adabiyot-2-qism` | 2017 | 184 | 23 | 0.30 | 0.31 | 11 | 192 | — |
+| `11-sinf-adabiyot` | 2018 | 200 | 25 | 0.49 | 0.49 | 11 | 351 | — |
+| `5-sinf-adabiyot` | 2020 | 272 | 58 | 0.47 | 0.48 | 10 | 332 | — |
+| `6-sinf-adabiyot-1-qism` | 2017 | 160 | 16 | 0.33 | 0.34 | 11 | 166 | — |
+| `6-sinf-adabiyot-2-qism` | 2017 | 160 | 29 | 0.45 | 0.45 | 11 | 163 | — |
+| `7-sinf-adabiyot` | 2017 | 369 | 48 | 0.38 | 0.38 | 10 | 317 | — |
+| `8-sinf-adabiyot` | 2019 | 180 | 26 | 0.58 | 0.58 | 14 | 490 | ✅ |
+| `9-sinf-adabiyot` | 2019 | 368 | 37 | 0.51 | 0.51 | 11 | 660 | ✅ |
+| `adabiyot-11-sinf-2-qism` | 2018 | 200 | 6 | 0.31 | 0.31 | 12 | 220 | — |
 
-| Tur | Maydonlar | Jami |
+## Fakt turlari
+
+| Tur | Jami | Maydonlar |
 |---|---|---|
-| `exercise` | `number`, `task` (qatorga bo'lingan savol birlashtiriladi) | 688 |
-| `history` | `year`, `statement` | 529 |
-| `poem` | `lines[]`, `text`, `line_count` | 514 |
-| `work` | `title`, `mentions` | 349 |
-| `section` | `title` (KATTA HARFLI sarlavha) | 243 |
-| `author` | `name`, `born`, `died` | 67 |
-| `prosody` | `name`, `statement` | 46 |
-| `genre` | `name`, `statement` | 45 |
-| `translation` | `statement` | 23 |
-| `movement` | `name`, `statement` | 12 |
-| `memorize` | `task` | 9 |
-| `definition` | `term`, `definition` | 5 |
-| `work_genre` | `title`, `genre` | 4 |
-| `scholar` | `name`, `statement` | 4 |
-| `hero` | `name`, `statement` | 2 |
+| `exercise` | 950 | number, task |
+| `poem` | 656 | line_count, lines, text |
+| `history` | 532 | statement, year |
+| `work` | 409 | mentions, title |
+| `section` | 261 | title |
+| `author` | 68 | born, died, name |
+| `prosody` | 67 | name, statement |
+| `genre` | 57 | name, statement |
+| `translation` | 24 | statement |
+| `movement` | 14 | name, statement |
+| `memorize` | 14 | task |
+| `definition` | 6 | definition, term |
+| `scholar` | 4 | name, statement |
+| `work_genre` | 4 | genre, title |
+| `hero` | 3 | name, statement |
 
-Sifat filtrlari: she'riy band — ketma-ket ≥3 qator, har biri katta harf bilan
-boshlanadi, qo'shtirnoq/raqam yo'q; sarlavhalar va nasriy qatorlar banddan
-chiqarib tashlanadi. Asar nomi `“…”`/`«…»` (OCR da `<…>`) ichidan olinadi va
-kamida 2 marta uchrashi shart. Muallif ismi PDF qoldiqlaridan tozalanadi
-(`Mil ABDULLA QODIRIY` → `ABDULLA QODIRIY`), kirill-lotin ko'rinishidagi
-harflar normallashtiriladi.
+## Bilim grafi
 
-## Bilim grafi (fan darajasida)
-
-| Ko'rsatkich | Qiymat |
-|---|---|
-| Obyektlar | 2 785 |
-| Bog'lanishlar | 2 879 (`in_topic` 2 462, `authored_poem` 203, `wrote` 200, `in_movement` 9, `in_genre` 4) |
-| Seedlar | 530 (`poem_author` 203, `work_author` 200, `author_born` 67, `genre_definition` 32, `prosody_reference` 24, `work_genre` 4) |
-| Reference seedlar | 56 (uchragan 19 janr + 14 nazm atamasi) |
-
-Kitoblar bo'yicha: 5-sinf 99, 6-sinf (1-qism) 71, 6-sinf (2-qism) 36,
-7-sinf 72, **8-sinf 64 (OCR)**, 9-sinf 24, 10-sinf 21, 11-sinf 87.
-
-`wrote`/`authored_poem` bog'lanishi eng yaqin muallifga quriladi (bir bo'lim
-yoki bir sahifa) — shu sababli «asar → muallif» va «misra → ijodkor»
-savollarida chalg'ituvchi variantlar bir xil kitobdan olinadi.
-
-## Yo'nalishlar (7)
-
-`AUTHOR`, `WORK`, `GENRE`, `POETRY`, `TERM`, `HISTORY`, `PRACTICE` — har biri
-profilda `source_kinds` bilan bog'langan.
-
-## Skan kitob (OCR) — 8-sinf
-
-8-sinf adabiyot matn qatlamisiz skan (352 sahifa). RapidOCR bilan o'qildi
-(150 dpi, ikki qismga bo'lib parallel):
-
-```bash
-python content/tools/ocr_pdf_book.py --pdf <pdf> --pages 1-180 \
-  --out content/adabiyot/books/8-sinf-adabiyot/source/Adabiyot.ocr.a.txt --dpi 150
-python content/tools/ocr_pdf_book.py --pdf <pdf> --pages 181-352 \
-  --out content/adabiyot/books/8-sinf-adabiyot/source/Adabiyot.ocr.b.txt --dpi 150
-python content/tools/clean_ocr.py --in .../Adabiyot.ocr.txt --out .../Adabiyot.clean.txt
-```
-
-- Qismlar sahifa raqami bo'yicha birlashtiriladi (`Adabiyot.ocr.txt`).
-- OCR qo'shtirnoqni `<…>` ga aylantiradi — ekstraktor buni ham asar nomi deb
-  qabul qiladi (`O'tkan kunlar`, `Kuntug'mish`, `Alpomish`).
-- Natija: 335 sahifa, 513 obyekt, **64 savol** (`poem_author`, `work_author`,
-  `author_born`), `quality: "ocr"`.
-
-## Cheklovlar
-
-- `work` va `definition` yozuvlari sarlavha/ta'rif chegarasida shovqinli
-  bo'lishi mumkin — savolga faqat to'liq yozuvlar chiqadi (R4).
-- `definition` deyarli bo'sh (4 ta): adabiyot darsliklari atamalarni
-  «X deb ataladi» shaklida kam tushuntiradi. Janr/nazm ta'riflari
-  reference fayllardan olinadi.
-- Janr/vazn savollari reference'ga tayanadi (`source: reference`).
-- She'r matni `poem.lines[]` da; qatorlar soni `line_count` bilan solishtiriladi.
-- **8-sinf — OCR** (150 dpi RapidOCR): matn o'qiladi va 64 savol quriladi;
-  ba'zi so'zlar buzilgan bo'lishi mumkin, shuning uchun `quality: "ocr"`.
-- Muallif ismlari kitobdagidek (KATTA HARFLAR yoki aralash) saqlanadi —
-  faqat ortiqcha bo'laklar tozalanadi.
+- entities: 3290
+- relations: 3060
+- seeds: 536 (author_born, genre_definition, poem_author, prosody_reference, work_author, work_genre)
 
 ## Buyruqlar
 
 ```bash
-python content/tools/extract_literature_facts.py --book 9-sinf-adabiyot
+python content/tools/sync_content.py --subject adabiyot
 python content/tools/build_knowledge_graph.py --subject adabiyot
+python content/tools/build_book_structure.py --subject adabiyot
+python content/tools/sync_profiles.py --subject adabiyot
 python content/tools/validate_structure.py --subject adabiyot
 ```

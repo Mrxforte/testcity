@@ -1,3 +1,4 @@
+<!-- generated: content/tools/sync_readmes.py -->
 # Tabiiy-Fanlar — kontent
 
 Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Arxetip: `fact_extraction` · oila: `science` · faqat kontent (app katalogida hali yo'q)

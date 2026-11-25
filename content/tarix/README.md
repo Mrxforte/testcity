@@ -1,75 +1,65 @@
-# Tarix — matn, faktlar va savol banklari
+<!-- generated: content/tools/sync_readmes.py -->
+# Tarix — kontent
 
-Fan kontenti `active` holatda: darsliklar → faktlar → 100 000 talik banklar →
-backend. Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md).
+Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Arxetip: `fact_extraction` · oila: `humanities` · app katalogida
 
-## Tuzilma
+Fan turi: gumanitar fan (voqea, shaxs, sana, qoida, tushuncha).
+
+**Holat:** `questions` · **Kitoblar:** 11 (0 tayyor) · **Bet:** 1730 · **Chunk:** 381
 
 ```
 content/tarix/
   books/<kitob>/
-    source/   <Nomi>.txt (<<<PAGE n>>>), .ocr.txt, .clean.txt, topics.json, titles.json
-    facts/    chA.json, chB.json, …  ({chapter, topics:[{number,title,page,items[]}]})
-  banks/      <kitob>.ndjson.xz + manifest.json (11 ta bank)
+    source/<Nomi>.txt         matn (<<<PAGE n>>>) + topics.json + metadata.json
+    facts/<kind>.json          {book, kind, count, items[]}
+    knowledge/*.jsonl          entities / relations / seeds / quiz_items + stats.json
+    structure/structure.json   arxetip, qamrov, chunk statistikasi (U10)
+    structure/chunks.jsonl     AI uchun bo'laklar
+  knowledge/*.jsonl            fan darajasidagi birlashma
+  structure/index.json         fan bo'yicha barcha kitoblar qamrovi
 ```
 
-- `facts_layout: chapter_files` — fakt `page` i mavzudan olinadi.
-- Bilim grafi yo'q: savollar `generate_questions.py` bilan to'g'ridan-to'g'ri
-  faktlardan yasaladi (20 kombinatsiya).
+## Kitoblar
 
-## Kitoblar (11)
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|
+| `10-sinf_Jahon_tarixi` | 2017 | 144 | 22 | 0.15 | 0.15 | 6 | 516 | — |
+| `10-sinf_Ozbekiston_tarixi` | 2017 | 144 | 28 | 0.19 | 0.19 | 6 | 654 | — |
+| `11-sinf_Jahon_tarixi` | 2018 | 144 | 29 | 0.20 | 0.20 | 6 | 678 | — |
+| `11-sinf_Ozbekiston_tarixi` | 2018 | 144 | 22 | 0.15 | 0.15 | 6 | 524 | — |
+| `6-sinf_Qadimgi_dunyo_tarixi` | 2017 | 192 | 44 | 0.23 | 0.23 | 6 | 988 | — |
+| `7-sinf_Jahon_tarixi` | 2017 | 161 | 44 | 0.27 | 0.27 | 6 | 1049 | — |
+| `7-sinf_Ozbekiston_tarixi` | 2017 | 161 | 42 | 0.26 | 0.26 | 6 | 1000 | — |
+| `8-sinf_Jahon_tarixi` | 2019 | 160 | 32 | 0.20 | 0.20 | 6 | 768 | — |
+| `8-sinf_Ozbekiston_tarixi` | 2023 | 160 | 40 | 0.25 | 0.25 | 6 | 941 | — |
+| `9-sinf_Jahon_tarixi` | 2019 | 160 | 41 | 0.26 | 0.26 | 6 | 966 | — |
+| `9-sinf_Ozbekiston_tarixi` | 2019 | 160 | 37 | 0.23 | 0.23 | 6 | 850 | — |
 
-| Papka | Sinf | Mavzular | Holat |
-|---|---|---|---|
-| `6-sinf_Qadimgi_dunyo_tarixi` | 6 | 44 | 100 000 test |
-| `7-sinf_Jahon_tarixi` | 7 | 44 | 100 000 test |
-| `7-sinf_Ozbekiston_tarixi` | 7 | 42 | 100 000 test |
-| `8-sinf_Jahon_tarixi` | 8 | 32 | 100 000 test |
-| `8-sinf_Ozbekiston_tarixi` | 8 | 40 | 100 000 test (skan, OCR) |
-| `9-sinf_Ozbekiston_tarixi` | 9 | 37 | 100 000 test |
-| `9-sinf_Jahon_tarixi` | 9 | 41 | 100 000 test (skan, OCR) |
-| `10-sinf_Jahon_tarixi` | 10 | 22 | 100 000 test |
-| `10-sinf_Ozbekiston_tarixi` | 10 | 28 | 100 000 test |
-| `11-sinf_Jahon_tarixi` | 11 | 29 | 100 000 test |
-| `11-sinf_Ozbekiston_tarixi` | 11 | 22 | 100 000 test |
+## Fakt turlari
 
-Batafsil quvur va yuklash buyruqlari: [books/README.md](./books/README.md).
-
-## Fakt turlari (6)
-
-| Tur | Maydonlar | Jami |
+| Tur | Jami | Maydonlar |
 |---|---|---|
-| `date_event` | `date`, `date_label`, `event` | 2 717 |
-| `term` | `term`, `definition` | 1 688 |
-| `person` | `person`, `role`, `activity` | 1 503 |
-| `cause` | `cause`, `effect` | 1 398 |
-| `place` | `place`, `event` | 1 028 |
-| `number` | `number`, `unit`, `meaning` | 600 |
+| `date_event` | 2717 | date, date_label, event |
+| `term` | 1688 | definition, term |
+| `person` | 1503 | activity, person, role |
+| `cause` | 1398 | cause, effect |
+| `place` | 1028 | event, place |
+| `number` | 600 | meaning, number, unit |
 
-Har bir yozuvda `kind` + `evidence` (R1) bor; to'liq bo'lmagan yozuv savolga
-aylanmaydi (R4).
+## Bilim grafi
 
-## Yo'nalishlar (7)
+- entities: 0
+- relations: 0
+- seeds: 0
 
-`EVENT`, `PERSON`, `WAR`, `YEAR`, `CITY`, `FACT`, `LOGICAL` —
-karta kodlari `domain/assessment/directions.py` bilan aynan mos
-(`catalog/tests/test_content_structure.py` tekshiradi).
+Savollar kitob banklari (`banks/manifest.json`) orqali beriladi.
 
-20 kombinatsiya: `DATE_TO_EVENT`, `EVENT_TO_DATE`, `PERSON_TO_ACTIVITY`,
-`ACTIVITY_TO_PERSON`, `TERM_TO_DEFINITION`, `DEFINITION_TO_TERM`, `MATCHING`,
-`CHRONOLOGY`, `TRUE_FALSE`, `CAUSE_TO_EFFECT`, `EFFECT_TO_CAUSE`,
-`COMPARE_SIMILAR`, `COMPARE_DIFFERENT`, `SOURCE_BASED`, `MAP_BASED`,
-`ODD_ONE_OUT`, `WHO_WAS_FIRST`, `MAIN_CAUSE`, `NUMBER_TO_MEANING`, `PLACE_TO_EVENT`.
-
-## Cheklovlar
-
-- **8-sinf O'zbekiston, 9-sinf Jahon — skan (OCR).** Matn xatolari bor; savollar
-  faqat tekshirilgandan keyin bankka kiradi (R2).
-- Banklar `.xz` arxivda — ochish uchun `manifest.json` dagi `archive` dan foydalaning.
-
-## Tekshiruv
+## Buyruqlar
 
 ```bash
-python content/tools/validate_structure.py --subject tarix --strict   # 0 xato, 0 ogohlantirish
-python manage.py test catalog
+python content/tools/sync_content.py --subject tarix
+python content/tools/build_knowledge_graph.py --subject tarix
+python content/tools/build_book_structure.py --subject tarix
+python content/tools/sync_profiles.py --subject tarix
+python content/tools/validate_structure.py --subject tarix
 ```

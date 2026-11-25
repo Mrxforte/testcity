@@ -1,11 +1,16 @@
-# Matematika — matn, faktlar, bilim grafi va kitob strukturasi
+<!-- generated: content/tools/sync_readmes.py -->
+# Matematika — kontent
 
-8 ta darslik (5–11-sinf) matnga aylantirilgan, fanga xos faktlar ajratilgan, bilim grafi qurilgan va U10 bo'yicha chunklarga bo'lingan. Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md).
+Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Arxetip: `problem_solving` · oila: `problem` · app katalogida
+
+Fan turi: hisoblash fan (formula, masala, teorema, birlik).
+
+**Holat:** `questions` · **Kitoblar:** 17 (12 tayyor) · **Bet:** 3073 · **Chunk:** 442
 
 ```
 content/matematika/
   books/<kitob>/
-    source/<Nomi>.txt         matn (<<<PAGE n>>>) + topics.json
+    source/<Nomi>.txt         matn (<<<PAGE n>>>) + topics.json + metadata.json
     facts/<kind>.json          {book, kind, count, items[]}
     knowledge/*.jsonl          entities / relations / seeds / quiz_items + stats.json
     structure/structure.json   arxetip, qamrov, chunk statistikasi (U10)
@@ -14,61 +19,65 @@ content/matematika/
   structure/index.json         fan bo'yicha barcha kitoblar qamrovi
 ```
 
-**Arxetip:** `problem_solving` · **Manba siyorati:** `textbook` · **Holat:** `questions`
+## Kitoblar
 
-## Fakt turlari (8, jami 19531)
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|
+| `1-sinf-matematika` | 2019 | 160 | 20 | 0.85 | 0.98 | 8 | 743 | ✅ |
+| `1-sinf-matematika-daftari` | 2019 | 72 | 0 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
+| `10-sinf-matematika` | 2015 | 144 | 18 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
+| `11-sinf-matematika-1-qism` | 2017 | 192 | 24 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
+| `11-sinf-matematika-2-qism` | 2018 | 192 | 8 | 0.96 | 0.96 | 8 | 1965 | ✅ |
+| `2-sinf-matematika` | 2018 | 208 | 26 | 0.98 | 0.99 | 7 | 1629 | ✅ |
+| `3-sinf-matematika` | 2019 | 213 | 27 | 0.96 | 0.97 | 8 | 1462 | ✅ |
+| `4-sinf-matematika` | 2020 | 212 | 27 | 0.95 | 0.97 | 7 | 1776 | ✅ |
+| `5-sinf-matematika-1-qism` | 2020 | 144 | 34 | 0.97 | 0.97 | 8 | 1888 | ✅ |
+| `5-sinf-matematika-2-qism` | 2020 | 144 | 24 | 0.97 | 0.97 | 8 | 1831 | ✅ |
+| `6-sinf-matematika` | 2017 | 240 | 30 | 0.70 | 0.70 | 6 | 4092 | ✅ |
+| `7-sinf-algebra` | 2017 | 192 | 24 | 0.98 | 0.98 | 8 | 2699 | ✅ |
+| `7-sinf-geometriya` | 2017 | 160 | 55 | 0.91 | 0.95 | 8 | 2157 | ✅ |
+| `8-sinf-algebra` | 2019 | 240 | 30 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
+| `8-sinf-geometriya` | 2014 | 160 | 20 | 0.99 | 0.99 | 4 | 3219 | ✅ |
+| `9-sinf-algebra` | 2019 | 240 | 30 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
+| `9-sinf-geometriya` | 2019 | 160 | 45 | 0.94 | 0.94 | 8 | 1737 | ✅ |
+
+## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `problem` | 15825 | prompt |
-| `unit` | 1048 | value, unit |
-| `formula` | 987 | expression |
-| `figure` | 845 | caption |
-| `section` | 240 | title |
-| `definition` | 227 | term, definition |
-| `rule` | 206 | rule, statement |
-| `theorem` | 153 | name, statement |
+| `problem` | 20006 | number, prompt |
+| `unit` | 1929 | unit, value |
+| `formula` | 1263 | expression, lhs, rhs |
+| `figure` | 1051 | caption |
+| `section` | 297 | chapter, number, title |
+| `definition` | 270 | definition, term |
+| `rule` | 221 | rule, statement |
+| `theorem` | 170 | name, statement |
 
-## Kitoblar (qamrov va chunklar)
+## Bilim grafi
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Fakt turi | Tayyor |
-|---|---|---|---|---|---|---|
-| `11-sinf-matematika-2-qism` | 2018 | 192 | 8 | 0.96 | 8 | ✅ |
-| `5-sinf-matematika-1-qism` | 2020 | 144 | 34 | 0.97 | 8 | ✅ |
-| `5-sinf-matematika-2-qism` | 2020 | 144 | 24 | 0.97 | 8 | ✅ |
-| `6-sinf-matematika` | 2017 | 240 | 30 | 0.70 | 6 | ✅ |
-| `7-sinf-algebra` | 2017 | 192 | 24 | 0.98 | 8 | ✅ |
-| `7-sinf-geometriya` | 2017 | 160 | 55 | 0.91 | 8 | ✅ |
-| `8-sinf-geometriya` | 2014 | 160 | 20 | 0.99 | 4 | ✅ |
-| `9-sinf-geometriya` | 2019 | 160 | 45 | 0.94 | 8 | ✅ |
+- entities: 0
+- relations: 0
+- seeds: 0 (definition_term, rule_topic, term_definition)
 
-Jami: **8/8** kitob `training.ready` (section birligida 240 chunk, 1392 bet).
-Nashr yillari `content/library/books.json` inventaridan (`source/metadata.json`,
-`structure/structure.json` dagi `edition` bloki).
+## OCR kerak
 
-## Bilim grafi va savollar
+Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
 
-G4 bajarilgan: **3441** entity, **3242** relation, **426** seed (`term_definition` 174,
-`definition_term` 174, `rule_topic` 78). Har bir kitobda `knowledge/` papkasi bor
-(entities, relations, seeds, quiz_items, stats).
+- `1-sinf-matematika-daftari`
+- `10-sinf-matematika`
+- `11-sinf-matematika-1-qism`
+- `8-sinf-algebra`
+- `9-sinf-algebra`
 
-- `knowledge/` — `build_knowledge_graph.py --subject matematika` hosilasi.
-- `status: questions` — seed va generator e'lon qilingan; savol banki hali yig'ilmagan.
-- `quiz_items.jsonl` darslikdagi masalalarni (`problem`) o'zgartirmasdan saqlaydi.
-
-## Cheklovlar
-
-- Ekstraktor qoidaga asoslangan: [extract_structural_facts.py](../tools/extract_structural_facts.py) — TOC bo'yicha bo'limlar, satr darajasidagi andozalar. Nasriy fanlardagi kabi qo'lda sozlangan ekstraktorlar (masalan `extract_biology_facts.py`) darajasida emas.
-- `topics.json` darslik mundarijasidan (nuqtali sarlavhalar) quriladi; mundarija topilmasa 8 betlik oynalar (`N–M-betlar`) ishlatiladi.
-- Skan (matn qatlamisiz) kitoblar: `8-sinf-algebra`, `9-sinf-algebra`, `10-sinf-matematika`, `11-sinf-matematika-1-qism`. Ular Tesseract/RapidOCR o'rnatilmagani uchun hozircha qayta ishlanmagan (RULES G1).
-- `unit` fakti — matndagi son + birlik juftligi (masala shartidagi qiymat), o'lchov birligi ta'rifi emas.
+Tiklash: `python content/tools/ocr_pdf_book.py --pdf <pdf> --out <txt>` (RULES.md G1).
 
 ## Buyruqlar
 
 ```bash
-python content/tools/pdf_to_text.py --pdf <pdf> --subject matematika --book <kitob>
-python content/tools/extract_structural_facts.py --subject matematika --book <kitob>
+python content/tools/sync_content.py --subject matematika
 python content/tools/build_knowledge_graph.py --subject matematika
 python content/tools/build_book_structure.py --subject matematika
+python content/tools/sync_profiles.py --subject matematika
 python content/tools/validate_structure.py --subject matematika
 ```

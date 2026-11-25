@@ -1,6 +1,6 @@
 # Kontent qoidalari — GLOBAL (majburiy)
 
-> **Versiya:** 2.7.0 · **Oxirgi o'zgarish:** 2026-11-25 · **Holat:** OCHIQ
+> **Versiya:** 2.8.0 · **Oxirgi o'zgarish:** 2026-11-25 · **Holat:** OCHIQ
 >
 > Bu fayl — kontent quvurining **yagona qoida manbai** (single source of truth).
 > Kod, `content/schema/*.json` registrlari, `PROFILE.json` fayllari va testlar shu
@@ -111,6 +111,8 @@ Majburiy kalitlar (validator tekshiradi):
 | `category` | `exact` \| `natural` \| `humanities` \| `language`. |
 | `catalog_subject` | App'dagi `Subject.code`. |
 | `archetype` | Fan turi (3.5): `fact_extraction` \| `problem_solving` \| `skill_language` \| `data_interpretation`. |
+| `family` | Domen oilasi (3.5): `problem` \| `language` \| `science` \| `humanities` \| `arts` \| `economics` — matndan qanday fakt turlari olinishini belgilaydi. |
+| `catalog` | `true` — fan app katalogida (`application/seeds.py`); `false` — faqat kutubxona kitoblari uchun struktura. |
 | `evidence_policy` | Ixtiyoriy override (3.7). Bo'lmasa arxetip standarti ishlatiladi. |
 | `grades` | Qamralgan sinflar (1–11). |
 | `facts_layout` | `kind_files` \| `chapter_files`. |
@@ -168,17 +170,44 @@ Majburiy kalitlar (validator tekshiradi):
 - Yangi imtihon turi (masalan DTM, olimpiada, Duolingo) **avval registrga** yoziladi
   (`certificate_kinds.json`), keyin `--new-certificate` bilan profil yaratiladi.
 
-### 3.5 Fan arxetiplari — `content/schema/archetypes.json`
+### 3.5 Fan arxetiplari va domen oilalari
 
 Fan turi **qanday manbadan** va **qanday savol** yasashini belgilaydi. Har fan
 o'z arxetipini tanlaydi, shu sababli "hamma fan kimyo kabi" bo'lishi shart emas.
 
 | Arxetip | Manba siyosati | Nimaga mos | Hozirgi fanlar |
 |---|---|---|---|
-| `fact_extraction` | `textbook` | Matn → fakt → savol | tarix, kimyo, fizika, biologiya, adabiyot |
+| `fact_extraction` | `textbook` | Matn → fakt → savol | tarix, kimyo, fizika, biologiya, adabiyot, huquq, iqtisod, texnologiya, … |
 | `problem_solving` | `textbook` (yoki `spec`) | Formula/qoida → parametrli masala | matematika, informatika |
-| `skill_language` | `spec` | Tinglash/o'qish/yozish/gapirish, CEFR deskriptorlari | ingliz-tili, rus-tili, ona-tili |
+| `skill_language` | `spec` | Tinglash/o'qish/yozish/gapirish, CEFR deskriptorlari | ingliz-tili, rus-tili, ona-tili, nemis-tili, fransuz-tili, ozbek-tili |
 | `data_interpretation` | `textbook` | Xarita, jadval, statistika → hukm | geografiya |
+
+Arxetip — **savol qanday yasaladi**; **domen oilasi** (`family`) esa — **matndan
+qanday fakt turlari olinadi**. Ikkisi bog'liq, lekin bir xil emas: `huquq` ham,
+`biologiya` ham `fact_extraction`, lekin birinchisi qonun/persona/voqea, ikkinchisi
+organizm/jarayon/qonuniyat yig'adi. Shu sababli "tarix bilan matematika bir xil
+bo'lib qolmaydi": har fan o'z `family` siga mos ekstraktorga tushadi
+(`extract_structural_facts.py` → `FAMILY_EXTRACTORS`).
+
+| Oila (`family`) | Fakt turlari (`fact_kinds`) | Fanlar |
+|---|---|---|
+| `problem` | definition, rule, formula, problem, unit, theorem, algorithm, command, figure | matematika, informatika |
+| `language` | vocabulary, grammar_rule, exercise, passage, phrase, dialogue, caption, figure | ingliz-tili, rus-tili, ona-tili, ozbek-tili, nemis-tili, fransuz-tili |
+| `science` | definition, law, process, quantity, experiment, table, figure, exercise | kimyo, fizika, biologiya, geografiya, astronomiya, tabiatshunoslik, tabiiy-fanlar |
+| `humanities` | definition, event, person, date, rule, concept, exercise | tarix, adabiyot, huquq, odobnoma, tarbiya, dunyo-dinlari-tarixi, ma'naviyat-asoslari, milliy-istiqlol-goyasi, vatan-tuygusi |
+| `arts` | definition, tool, material, technique, safety, figure, exercise | texnologiya, tasviriy-sanat, musiqa, chizmachilik, jismoniy-tarbiya, chaqiruv-tayyorgarligi |
+| `economics` | definition, indicator, statistic, law, process, exercise | iqtisod |
+
+- Oila `PROFILE.json` dagi `family` maydonida yoziladi. `extract_structural_facts.py`
+  oilani `SUBJECT_RULES` dan oladi (`FAMILY_BY_SUBJECT` — maxsus ekstratori bor
+  fanlar uchun zaxira xarita, `sync_profiles.py`).
+- Maxsus ekstratori bor fanlar (`kimyo`, `fizika`, `biologiya`, `geografiya`,
+  `adabiyot`, `ona-tili`) oilasi bilan bir xil **shaklda** ishlaydi, lekin fakt
+  turlari o'z faylida (masalan `extract_chemistry_facts.py`) aniqlanadi — oila
+  hujjatlashtirish va yo'nalish tanlash uchun, faktlar to'plami esa fan uchun.
+- Yangi fan qo'shganda oila `SUBJECT_RULES` ga (yoki `FAMILY_BY_SUBJECT` ga)
+  yoziladi; yangi **oila** kerak bo'lsa `FAMILY_EXTRACTORS` ga ekstraktor
+  qo'shiladi va shu jadval yangilanadi.
 
 Arxetip yozuvi (registr):
 
@@ -257,7 +286,8 @@ content/<fan>/structure/
 **Manifest (`structure.json`) majburiy maydonlari:** `book`, `subject`,
 `archetype`, `grade`, `source{pages,chars}`, `layers{facts{records,kinds,kinds_total,
 pages_with_facts}, knowledge{...}}`, `chunks{unit,count,file}`, `coverage{page_coverage,
-fact_kind_coverage}`, `training{ready}`.
+text_page_coverage,fact_kind_coverage}`, `training{ready, blocked?}` va (nashr
+ma'lumoti bo'lsa) `edition{year, edition}`.
 
 **Chunk yozuvi:** `id`, `book`, `subject`, `archetype`, `grade`, `unit`, `title`,
 `number`, `chapter`, `page_start`, `page_end`, `char_start`, `char_end`, `chars`,
@@ -269,9 +299,18 @@ Qoidalar:
 
 - **Birlik arxetipdan** (`content/schema/book_structure.json`): hozir hamma
   arxetipda `section`; sarlavha yo'q kitobda `page_band` (standart 8 bet).
-- **Qamrov chegarasi:** `coverage.page_coverage ≥ min_page_coverage` va
-  `layers.facts.kinds_total ≥ min_fact_kinds`. Past bo'lsa `training.ready=false`
-  va validator xato beradi.
+- **Qamrov chegarasi:** `max(page_coverage, text_page_coverage) ≥ min_page_coverage` va
+  `layers.facts.kinds_total ≥ min_fact_kinds`. Past bo'lsa `training.ready=false` va
+  validator sifat qarzi (gate) yozadi — `status: active` bo'lsa xatoga aylanadi.
+  `text_page_coverage` — faktlar **matni bor** sahifalarning qanchasini qamragani:
+  rasmli kitob (boshlang'ich sinf, san'at, musiqa) 200 betdan 40 tasida matn bo'lsa ham
+  to'g'ri baholanadi.
+- **Matni yo'q kitob bloklanadi:** suv belgisi/URL qatorlari matn hisoblanmaydi
+  (`build_book_structure.page_text`); bet `< 100` belgi yoki `< 40` harf bo'lsa matn
+  sahifasi emas. Skanerlangan kitobda o'qiladigan sahifa 3 tadan yoki 5% dan kam
+  bo'lsa → `training.blocked=no_text_layer`, glif kodlari 2% dan ko'p bo'lsa →
+  `training.blocked=glyph_cipher`. Bloklangan kitobdan validator U10 talab qilmaydi,
+  faqat `quality` ogohlantirishi yoziladi (`RULES.md` G1: OCR kerak).
 - **Bog'lanish uzilmaydi:** har chunk sahifa oralig'i, manba belgilar oralig'i va
   fakt turlari bilan bog'langan — shuning uchun deep-research javobi iqtibosga
   qaytadi (U1). `char_start..char_end` `source` bilan aynan mos bo'lishi shart.
@@ -420,6 +459,45 @@ Qoidalar:
 **Yangi imtihon kelganda tartib:** `certificate_kinds.json` → `ExamProgram` →
 `--new-certificate` → bo'limlar sxemasi → fan `certificates` ro'yxati → test.
 
+### 7.2 Kutubxona → `content/` sinxronizatsiyasi
+
+Butun kutubxona (230 PDF, 31 fan) bir xil quvurdan o'tadi; qo'lda takrorlash yo'q.
+Har bir kitob **o'z fanining oilasiga** mos faktlarga ajratiladi (3.5), shuning uchun
+tarix matematikaga o'xshab qolmaydi.
+
+```bash
+# 1) qaysi kitoblar hali quvurda yo'q
+python content/tools/sync_content.py --list
+# 2) bitta fan yoki hammasini yig'ish (matn → metadata → faktlar → struktura)
+python content/tools/sync_content.py --subject huquq
+python content/tools/sync_content.py --all
+python content/tools/sync_content.py --all --force        # matn ham qayta olinadi
+# 3) profillarni diskdagi haqiqiy holatga keltirish (kitoblar, fakt turlari,
+#    knowledge, yo'nalishlar, generatorlar, struktura, status, catalog, deviations)
+python content/tools/sync_profiles.py
+# 4) README'larni haqiqiy raqamlardan qayta yozish (qo'lda yozilganlari tegilmaydi)
+python content/tools/sync_readmes.py --all
+```
+
+Qoidalar:
+
+- Kitob papkasi nomi `<sinf>-sinf-<fan>[-<qism>][-<nashr>]`; bir xil nomli yangi
+  nashr `...-<yil>-<N>nashr` qo'shimchasi bilan alohida papkaga tushadi
+  (`find_book_dir`/`unique_book_dir`), shuning uchun eski nashr ustiga yozilmaydi.
+- Boshqa fanning kodi sarlavhada bo'lsa kitob o'sha fanga ketadi
+  (`fizika/11-sinf-astronomiya.pdf` → `astronomiya`); qisqaroq kod to'qnashuv
+  hisoblanmaydi (`jismoniy-tarbiya` ≠ `tarbiya`).
+- Matn qatlami yaroqsiz kitob **bloklanadi**, bo'sh struktura yozilmaydi:
+  `training.blocked = no_text_layer | glyph_cipher` (3.8). Bunday kitob ro'yxati
+  profilning `quality.ocr_books` ida turadi va `content/README.md` da ko'rinadi —
+  OCR (`ocr_pdf_book.py`) dan keyin `sync_content.py --force` bilan qayta yig'iladi.
+- App katalogida yo'q fanlar `PROFILE.json` da `catalog: false` bilan yoziladi:
+  struktura va faktlar tayyor bo'ladi, lekin `catalog` testlari ulardan savol
+  generatsiyasini talab qilmaydi.
+- Oila bo'yicha yo'nalishlar `FAMILY_DIRECTIONS` dan olinadi (fan/voqea, asbob/material,
+  qonun/kattalik, formula/masala, lug'at/grammatika, ko'rsatkich/qonun) — qo'lda
+  yozilgan `directions` hech qachon ustidan yozilmaydi.
+
 ---
 
 ## 8. Amaldagi amaliy qoidalar R1–R6
@@ -509,6 +587,7 @@ urg'u belgilari (`diréktor`) olib tashlanadi.
 
 | Versiya | Sana | O'zgarish |
 |---|---|---|
+| 2.8.0 | 2026-11-25 | **Butun kutubxona fanlar bo'yicha strukturalandi** (230 PDF → 31 fan, 219 kitob): `extract_structural_facts.py` da 6 domen oilasi (`problem`, `language`, `science`, `humanities`, `arts`, `economics`) va har oila uchun alohida fakt turlari — tarix matematikaga o'xshamaydi. `build_knowledge_graph.py` da oila/language/problem shoxobchalari entity/relation/seed qurishi. Yangi vositalar: `sync_content.py` (matn → metadata → faktlar → struktura, bloklangan kitob manifesti, nashr bo'yicha papka), `sync_profiles.py` (profillarni diskdagi holatga keltirish), `sync_readmes.py`. U10 qamrovi `text_page_coverage` bilan baholanadi (rasmli kitob), qamrov/fakt-turi kamchiligi **sifat qarzi**ga aylandi, matni yo'q va glif-kod kitoblar `training.blocked` bilan ajratildi. `catalog: false` — faqat kutubxona fanlari. |
 | 2.7.0 | 2026-11-25 | **Kutubxona inventari va nashr tahlili**: `book_library.py` 230 PDF dan nashr yili/nashr raqamini oladi (`content/library/books.json`, skanerlarda OCR), `compare_book_editions.py` yangi nashrni oldingi nashr bilan taqqoslaydi (bet/bo'lim/matn/fakt). `source/metadata.json` → `structure.json` dagi `edition` bloki. |
 | 2.6.0 | 2026-11-25 | **Matematika, informatika, ingliz tili, rus tili quvurga qo'shildi** (27 darslik): yangi generic ekstraktor `extract_structural_facts.py`, `build_knowledge_graph.py` da `problem_solving` va `skill_language` shoxobchalari (entity/relation/seed). G4 endi bu fanlarda ham bajariladi. Glif-kod manbalar uchun qo'riqchi: `control_ratio > 2%` → OCR talab, kitob `training.blocked=glyph_cipher` (5-sinf ingliz tili). Ta'rif termini va minglik ajratgichli birlik ekstraktsiyasi tuzatildi. |
 | 2.5.0 | 2026-11-22 | **U10 — kitob data strukturasi**: har bir kitob arxetipiga mos `structure/structure.json` + `structure/chunks.jsonl` ga bo'linadi (qamrov, `char_start..char_end`, fakt teglari, keywordlar), fan bo'yicha `structure/index.json` yig'iladi. Yangi registr `content/schema/book_structure.json`, yangi vosita `build_book_structure.py`, G4b darvozasi. Maqsad: AI training, deep thinking va internet-research uchun tekshiriladigan manba formati. Geografiya: 313 chunk, qamrov 82–95%. |

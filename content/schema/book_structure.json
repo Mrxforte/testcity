@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "updated": "2026-11-25",
   "note": "Kitob struktura shartnomasi (RULES.md U10 / 3.8). Har bir kitob fan arxetipiga mos holda qatlamlarga bo'linadi: source -> facts -> knowledge -> structure. `structure/chunks.jsonl` — AI training, deep research va RAG uchun yagona o'qish formati; har bir chunk darslik sahifalariga va faktlarga qaytariladi.",
   "layers": [
@@ -68,12 +68,18 @@
     ],
     "coverage_fields": [
       "page_coverage",
+      "text_page_coverage",
       "fact_kind_coverage"
     ],
-    "ready_rule": "page_coverage >= min_page_coverage va facts.kinds_total >= min_fact_kinds va training.blocked yo'q",
-    "edition_field": "`edition` (ixtiyoriy) - source/metadata.json dan nashr yili va raqami: {year, edition, edition_text, file, source}. Manba: content/library/books.json."
+    "ready_rule": "max(page_coverage, text_page_coverage) >= min_page_coverage va facts.kinds_total >= min_fact_kinds va training.blocked yo'q",
+    "edition_field": "`edition` (ixtiyoriy) - source/metadata.json dan nashr yili va raqami: {year, edition, edition_text, file, source}. Manba: content/library/books.json.",
+    "text_page_coverage_note": "`text_page_coverage` - faktlar matni bor sahifalarning qanchasini qamragani: rasmli kitob (boshlang'ich sinf, san'at, musiqa) to'g'ri baholanadi. Suv belgisi/URL qatorlari matn sahifasi hisoblanmaydi (kamida 100 belgi va 40 harf talab qilinadi).",
+    "blocked_rules": {
+      "glyph_cipher": "boshqaruv belgilari > 2% (PDF shriftida ToUnicode yo'q): OCR kerak",
+      "no_text_layer": "o'qiladigan sahifa 3 tadan yoki 5% dan kam: skanerlangan kitob, OCR kerak"
+    }
   },
-    "chunk_record": {
+  "chunk_record": {
     "required": [
       "id",
       "book",
@@ -104,6 +110,7 @@
       "context": "chunk.title, chapter, page_start, page_end, keywords",
       "labels": "chunk.facts — qaysi fakt turlari borligi; seedlar knowledge/seeds.jsonl dan ulanadi",
       "provenance": "book, subject, archetype, grade, char_start, char_end"
-    }
+    },
+    "blocked_note": "`training.blocked` - OCR kerakligini bildiradi; bloklangan kitobdan validator U10 talab qilmaydi, faqat sifat ogohlantirishi yoziladi."
   }
 }

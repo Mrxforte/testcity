@@ -1,11 +1,16 @@
-# Informatika — matn, faktlar, bilim grafi va kitob strukturasi
+<!-- generated: content/tools/sync_readmes.py -->
+# Informatika — kontent
 
-6 ta darslik (5–11-sinf) matnga aylantirilgan, fanga xos faktlar ajratilgan, bilim grafi qurilgan va U10 bo'yicha chunklarga bo'lingan. Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md).
+Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Arxetip: `problem_solving` · oila: `problem` · app katalogida
+
+Fan turi: hisoblash fan (formula, masala, teorema, birlik).
+
+**Holat:** `questions` · **Kitoblar:** 7 (6 tayyor) · **Bet:** 1241 · **Chunk:** 131
 
 ```
 content/informatika/
   books/<kitob>/
-    source/<Nomi>.txt         matn (<<<PAGE n>>>) + topics.json
+    source/<Nomi>.txt         matn (<<<PAGE n>>>) + topics.json + metadata.json
     facts/<kind>.json          {book, kind, count, items[]}
     knowledge/*.jsonl          entities / relations / seeds / quiz_items + stats.json
     structure/structure.json   arxetip, qamrov, chunk statistikasi (U10)
@@ -14,60 +19,52 @@ content/informatika/
   structure/index.json         fan bo'yicha barcha kitoblar qamrovi
 ```
 
-**Arxetip:** `problem_solving` · **Manba siyorati:** `textbook` · **Holat:** `questions`
+## Kitoblar
 
-## Fakt turlari (9, jami 6696)
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|
+| `10-sinf-informatika` | 2017 | 160 | 20 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
+| `11-sinf-informatika` | 2018 | 376 | 47 | 0.94 | 0.94 | 9 | 2463 | ✅ |
+| `5-sinf-informatika` | 2020 | 114 | 15 | 0.89 | 0.89 | 9 | 763 | ✅ |
+| `6-sinf-informatika` | 2017 | 276 | 8 | 0.71 | 0.71 | 9 | 612 | ✅ |
+| `7-sinf-informatika` | 2017 | 89 | 12 | 0.92 | 0.92 | 9 | 466 | ✅ |
+| `8-sinf-informatika` | 2020 | 112 | 14 | 0.70 | 0.70 | 6 | 561 | ✅ |
+| `9-sinf-informatika` | 2020 | 114 | 15 | 0.96 | 0.96 | 9 | 1846 | ✅ |
+
+## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `problem` | 3276 | prompt |
+| `problem` | 3276 | number, prompt |
 | `command` | 1511 | name, statement |
 | `figure` | 865 | caption |
-| `formula` | 342 | expression |
+| `formula` | 342 | expression, lhs, rhs |
 | `algorithm` | 171 | name, statement |
+| `unit` | 158 | unit, value |
 | `rule` | 152 | rule, statement |
-| `unit` | 143 | value, unit |
-| `definition` | 125 | term, definition |
-| `section` | 111 | title |
+| `definition` | 125 | definition, term |
+| `section` | 111 | number, title |
 
-## Kitoblar (qamrov va chunklar)
+## Bilim grafi
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Fakt turi | Tayyor |
-|---|---|---|---|---|---|---|
-| `11-sinf-informatika` | 2018 | 376 | 47 | 0.94 | 9 | ✅ |
-| `5-sinf-informatika` | 2020 | 114 | 15 | 0.89 | 9 | ✅ |
-| `6-sinf-informatika` | 2017 | 276 | 8 | 0.71 | 9 | ✅ |
-| `7-sinf-informatika` | 2017 | 89 | 12 | 0.92 | 9 | ✅ |
-| `8-sinf-informatika` | 2020 | 112 | 14 | 0.69 | 6 | ✅ |
-| `9-sinf-informatika` | 2020 | 114 | 15 | 0.96 | 9 | ✅ |
+- entities: 3236
+- relations: 3244
+- seeds: 165 (definition_term, rule_topic, term_definition)
 
-Jami: **6/6** kitob `training.ready` (section birligida 111 chunk, 1081 bet).
-Nashr yillari `content/library/books.json` inventaridan (`source/metadata.json`,
-`structure/structure.json` dagi `edition` bloki).
+## OCR kerak
 
-## Bilim grafi va savollar
+Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
 
-G4 bajarilgan: **3236** entity, **3244** relation, **165** seed (`term_definition` 79,
-`definition_term` 79, `rule_topic` 7). Har bir kitobda `knowledge/` papkasi bor
-(entities, relations, seeds, quiz_items, stats).
+- `10-sinf-informatika`
 
-- `knowledge/` — `build_knowledge_graph.py --subject informatika` hosilasi.
-- `status: questions` — seed va generator e'lon qilingan; savol banki hali yig'ilmagan.
-- `quiz_items.jsonl` darslikdagi topshiriqlarni (`problem`) o'zgartirmasdan saqlaydi.
-
-## Cheklovlar
-
-- Ekstraktor qoidaga asoslangan: [extract_structural_facts.py](../tools/extract_structural_facts.py) — TOC bo'yicha bo'limlar, satr darajasidagi andozalar. Nasriy fanlardagi kabi qo'lda sozlangan ekstraktorlar (masalan `extract_biology_facts.py`) darajasida emas.
-- `topics.json` darslik mundarijasidan (nuqtali sarlavhalar) quriladi; mundarija topilmasa 8 betlik oynalar (`N–M-betlar`) ishlatiladi (masalan 5-sinf kitobi).
-- Skan (matn qatlamisiz) kitoblar: `10-sinf-informatika`. Ular Tesseract/RapidOCR o'rnatilmagani uchun hozircha qayta ishlanmagan (RULES G1).
-- `algorithm`/`command` faktlari kalit so'z qatorlaridan olinadi; ba'zilari mashq matni bo'lib qoladi.
+Tiklash: `python content/tools/ocr_pdf_book.py --pdf <pdf> --out <txt>` (RULES.md G1).
 
 ## Buyruqlar
 
 ```bash
-python content/tools/pdf_to_text.py --pdf <pdf> --subject informatika --book <kitob>
-python content/tools/extract_structural_facts.py --subject informatika --book <kitob>
+python content/tools/sync_content.py --subject informatika
 python content/tools/build_knowledge_graph.py --subject informatika
 python content/tools/build_book_structure.py --subject informatika
+python content/tools/sync_profiles.py --subject informatika
 python content/tools/validate_structure.py --subject informatika
 ```

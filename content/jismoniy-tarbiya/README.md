@@ -1,3 +1,4 @@
+<!-- generated: content/tools/sync_readmes.py -->
 # Jismoniy-Tarbiya — kontent
 
 Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Arxetip: `fact_extraction` · oila: `arts` · faqat kontent (app katalogida hali yo'q)

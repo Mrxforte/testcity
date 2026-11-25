@@ -19,6 +19,8 @@ from pathlib import Path
 TOOLS = Path(__file__).resolve().parent
 CONTENT = TOOLS.parent
 SUBJECT_SKIP = {"tools", "certificates", "schema", "library"}
+# Hand-written READMEs (no marker) are kept unless --all is passed.
+GENERATED_MARKER = "<!-- generated: content/tools/sync_readmes.py -->"
 
 FAMILY_LABEL = {
     "science": "tabiiy fan (qonun, jarayon, kattalik, tajriba)",
@@ -119,7 +121,7 @@ def render(subject_dir: Path) -> str:
     total_chunks = sum(row["chunks"] for row in rows)
     ready = sum(1 for row in rows if row["ready"])
 
-    lines = [f"# {name} — kontent", ""]
+    lines = [GENERATED_MARKER, f"# {name} — kontent", ""]
     lines.append(f"Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md)."
                  f" · Arxetip: `{archetype}`"
                  + (f" · oila: `{family}`" if family else "")
@@ -235,7 +237,8 @@ def main(argv: list[str] | None = None) -> int:
         profile = load_json(subject_dir / "PROFILE.json", {})
         if target.exists() and not args.all:
             body = target.read_text(encoding="utf-8", errors="replace")
-            curated = profile.get("catalog", True) and "TODO:" not in body
+            curated = (profile.get("catalog", True) and "TODO:" not in body
+                       and GENERATED_MARKER not in body)
             if curated:
                 continue  # hand-written README: keep it
         body = render(subject_dir)

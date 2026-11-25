@@ -83,10 +83,19 @@ Profil `structure` bloki shu registrga tayanadi: `build_book_structure.py` shu y
 | `chunk_record` | Chunkning majburiy maydonlari va `text`/`research` izohi. |
 | `training_record` | AI training uchun `input` / `context` / `labels` / `provenance` tavsifi. |
 
-`structure_record.ready_rule` — qamrov va fakt turlari yetarli **va**
-`training.blocked` yo'q. Manba matni glif kodlari bo'lsa (`control_ratio > 2%`)
-`build_book_structure.py` kitobni `training.blocked=glyph_cipher` bilan yozadi,
-matn chunkdan olib tashlanadi va validator qamrov talabini qo'ymaydi (RULES G1).
+`structure_record.ready_rule` — `max(page_coverage, text_page_coverage) >= min_page_coverage`
+**va** fakt turlari yetarli **va** `training.blocked` yo'q. `text_page_coverage` faqat
+matni bor sahifalarni hisobga oladi (suv belgisi/URL qatorlari matn sahifasi emas:
+kamida 100 belgi va 40 harf), shuning uchun rasmli kitob adolatli baholanadi.
+
+Matn qatlami yaroqsiz bo'lsa `build_book_structure.py` kitobni bloklaydi va matnni
+chunkdan olib tashlaydi; validator qamrov talabini qo'ymaydi, faqat sifat
+ogohlantirishi yoziladi (RULES G1):
+
+| `training.blocked` | Sharti | Tiklash |
+|---|---|---|
+| `glyph_cipher` | boshqaruv belgilari > 2% (shriftda ToUnicode yo'q) | `ocr_pdf_book.py` |
+| `no_text_layer` | o'qiladigan sahifa 3 tadan yoki 5% dan kam (skan kitob) | `ocr_pdf_book.py` |
 
 `structure_record.edition_field` — `source/metadata.json` bo'lsa manifestga
 `edition{year, edition, edition_text}` qo'shiladi (manba: `content/library/books.json`,

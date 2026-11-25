@@ -225,8 +225,9 @@ def knowledge_state(subject_dir: Path, books: list[Path]) -> dict:
     if kdir.is_dir():
         artifacts = sorted(p.name for p in kdir.iterdir() if p.is_file())
     templates: Counter = Counter()
-    seeds = kdir / "seeds.jsonl"
-    if seeds.exists():
+    for seeds in [kdir / "seeds.jsonl"] + [book / "knowledge" / "seeds.jsonl" for book in books]:
+        if not seeds.exists():
+            continue
         for line in seeds.read_text(encoding="utf-8").splitlines():
             line = line.strip()
             if not line:
@@ -329,8 +330,11 @@ def sync_subject(subject_dir: Path, rules: dict, schema: dict, dry_run: bool = F
             directions = built
 
     generators = [g for g in profile.get("generators") or []]
-    if knowledge["has_graph"] and "seed_templates" not in generators:
+    banks = (profile.get("knowledge") or {}).get("layout") == "banks"
+    if not banks and knowledge["has_graph"] and "seed_templates" not in generators:
         generators.append("seed_templates")
+    if banks:
+        generators = [g for g in generators if g != "seed_templates"]
 
     knowledge_block = profile.get("knowledge") or {}
     if knowledge_block.get("layout") != "banks":

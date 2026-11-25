@@ -1,106 +1,76 @@
-# Biologiya — matn, faktlar va bilim grafi
+<!-- generated: content/tools/sync_readmes.py -->
+# Biologiya — kontent
 
-7 ta darslik (5–11-sinf) matnga aylantirilgan, 22 turdagi faktlar ajratilgan va
-bilim grafi qurilgan. Profil: [PROFILE.json](./PROFILE.json).
-Qoidalar: [RULES.md](../RULES.md).
+Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Arxetip: `fact_extraction` · oila: `science` · app katalogida
+
+Fan turi: tabiiy fan (qonun, jarayon, kattalik, tajriba).
+
+**Holat:** `questions` · **Kitoblar:** 7 (7 tayyor) · **Bet:** 1313 · **Chunk:** 558
 
 ```
 content/biologiya/
   books/<kitob>/
-    source/Biologiya.txt       matn (<<<PAGE n>>>) + topics.json
+    source/<Nomi>.txt         matn (<<<PAGE n>>>) + topics.json + metadata.json
     facts/<kind>.json          {book, kind, count, items[]}
-    knowledge/                 entities/relations/seeds/quiz_items + stats
-  knowledge/                   fan darajasidagi birlashma
-  reference/vitamins.json      vitaminlar ma'lumotnomasi (R1)
+    knowledge/*.jsonl          entities / relations / seeds / quiz_items + stats.json
+    structure/structure.json   arxetip, qamrov, chunk statistikasi (U10)
+    structure/chunks.jsonl     AI uchun bo'laklar
+  knowledge/*.jsonl            fan darajasidagi birlashma
+  structure/index.json         fan bo'yicha barcha kitoblar qamrovi
 ```
 
-## Fakt turlari (22, jami 3 135)
+## Kitoblar
 
-| Tur | Maydonlar | Jami |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|
+| `10-sinf-biologiya` | 2017 | 240 | 61 | 0.89 | 0.89 | 20 | 1190 | ✅ |
+| `11-sinf-biologiya` | 2018 | 240 | 46 | 0.66 | 0.66 | 15 | 272 | ✅ |
+| `5-sinf-biologiya` | 2020 | 97 | 17 | 0.75 | 0.75 | 15 | 163 | ✅ |
+| `6-sinf-botanika` | 2017 | 144 | 118 | 0.81 | 0.81 | 14 | 285 | ✅ |
+| `8-sinf-odam-va-uning-salomatligi` | 2019 | 192 | 140 | 0.74 | 0.74 | 16 | 405 | ✅ |
+| `9-sinf-biologiya` | 2019 | 192 | 83 | 0.87 | 0.87 | 19 | 520 | ✅ |
+| `biologiya-7-sinf` | 2017 | 208 | 93 | 0.76 | 0.76 | 13 | 300 | ✅ |
+
+## Fakt turlari
+
+| Tur | Jami | Maydonlar |
 |---|---|---|
-| `section` | `number`, `title` (ko'p qatorli sarlavha birlashtiriladi) | 558 |
-| `biomolecule` | `name`, `statement` | 550 |
-| `figure` | `number`, `caption` (izoh keyingi qatorlardan yig'iladi) | 322 |
-| `task` | `number`, `task` (qatorga bo'lingan savol birlashtiriladi) | 280 |
-| `key_term` | `term`, `topic_terms` | 272 |
-| `definition` | `term`, `definition` | 267 |
-| `application` | `statement` | 178 |
-| `experiment` | `description` | 121 |
-| `feeding` | `prey`, `statement` | 83 |
-| `role` | `subject`, `value` | 82 |
-| `process` | `name`, `statement` | 80 |
-| `history` | `year`, `statement` | 78 |
-| `organelle` | `name`, `statement` | 75 |
-| `scientist` | `name`, `statement` | 58 |
-| `disease` | `name`, `statement` | 49 |
-| `law` | `name`, `statement` | 19 |
-| `genetics_problem` | `number`, `statement`, `cross`, `answer` | 17 |
-| `vitamin` | `letter`, `statement` | 15 |
-| `enzyme` | `name`, `statement` | 12 |
-| `function` | `subject`, `value` | 9 |
-| `hormone` | `name`, `statement` | 8 |
-| `table` / `lab_work` | `number`, `caption` / `title` | 1 + 1 |
-
-Sifat filtrlari: atama kitobda kamida 2 marta uchraydi; `enzyme` faqat
-`-aza`/`-in` shaklidagi nomlar (`amilaza`, `pepsin`) yoki `DNK-polimeraza`
-kabi belgili nomlar; `hormone` — ma'lum ro'yxat; rasm izohi 8–90 belgi,
-raqam/`;`/`:` yo'q va ketma-ket 3 ta bosh harfli so'z bo'lmasligi kerak
-(jadval sarlavhalari tushib qoladi).
+| `section` | 558 | number, title |
+| `biomolecule` | 550 | name, statement |
+| `figure` | 322 | caption, number |
+| `task` | 280 | number, task |
+| `key_term` | 272 | term, topic_terms |
+| `definition` | 267 | definition, term |
+| `application` | 178 | statement |
+| `experiment` | 121 | description |
+| `feeding` | 83 | prey, statement |
+| `role` | 82 | subject, value |
+| `process` | 80 | name, statement |
+| `history` | 78 | statement, year |
+| `organelle` | 75 | name, statement |
+| `scientist` | 58 | name, statement |
+| `disease` | 49 | name, statement |
+| `law` | 19 | name, statement |
+| `genetics_problem` | 17 | cross, left, number, right, statement |
+| `vitamin` | 15 | letter, statement |
+| `enzyme` | 12 | name, statement |
+| `function` | 9 | subject, value |
+| `hormone` | 8 | name, statement |
+| `table` | 1 | caption, number |
+| `lab_work` | 1 | title |
 
 ## Bilim grafi
 
-| Ko'rsatkich | Qiymat |
-|---|---|
-| Obyektlar | 2 075 (2 062 kitoblardan + 13 reference) |
-| Bog'lanishlar | 1 758 (`in_topic` 1 716, `used_in` 17, `defined_in` 13, `application_of` 7, `proved_by` 5) |
-| Seedlar | 1 092 (`section_title` 558, `figure_caption` 320, `term_definition` 199, `vitamin_*` 10, `law_scientist` 5) |
-| Reference | 13 vitamin, 10 seed (darslikda uchragan 6 tasi) |
-
-Kitoblar bo'yicha: 10-sinf 170, 11-sinf 122, 5-sinf 68, **6-sinf botanika 195**,
-**8-sinf odam 192**, 9-sinf 146, 7-sinf 189 savol.
-
-## Yo'nalishlar (7)
-
-`ORGANISM`, `PROCESS`, `GENETICS`, `HEALTH`, `TERM`, `ECOLOGY`, `HISTORY`.
-
-## Skan kitoblar (OCR) — 6-sinf botanika, 8-sinf odam va salomatligi
-
-Ikki kitob matn qatlamisiz skan. Ular RapidOCR bilan o'qildi:
-
-```bash
-python content/tools/ocr_pdf_book.py --pdf <pdf> \
-  --out content/biologiya/books/<kitob>/source/Biologiya.ocr.txt --dpi 150
-python content/tools/clean_ocr.py --in .../Biologiya.ocr.txt --out .../Biologiya.clean.txt
-```
-
-- `--resume` bilan to'xtagan joydan davom etadi (natija har sahifadan keyin
-  darhol yoziladi).
-- `clean_ocr.py` qator oxiridagi defisni qo'shadi, `|`, `~` kabi artefaktlarni
-  olib tashlaydi.
-- Sarlavha OCR da `12-S.` ko'rinishida chiqadi — ekstraktor `§`, `S`, `s` ni
-  teng qabul qiladi, shuning uchun 144 sahifadan 118 ta `section` olindi.
-- `quality: "ocr"` belgisi yozuvlarda qoladi; R2 bo'yicha **nasriy fanlarda**
-  OCR kitoblardan ham savol quriladi (botanika 195, odam 192).
-
-## Cheklovlar
-
-- **6-sinf botanika, 8-sinf odam va salomatligi — OCR** (150 dpi RapidOCR).
-  Matn o'qiladi va savollar quriladi; ba'zi so'zlar buzilgan bo'lishi mumkin
-  (`ko°ndalangiga`), shuning uchun OCR kitob savollari `quality: "ocr"` bilan
-  belgilanadi.
-- `book_mcq` yozuvlarida darslik javob kaliti yo'q — ular `quiz_items` manbasi,
-  seed sifatida berilmaydi (R3).
-- `genetics_problem` javobi faqat matnda aniq yechim bo'lsa `answer` bilan to'ladi.
-- `biomolecule` savolga aylanmaydi — u `key_term`/`definition` bilan birga
-  kontekst beradi.
-- `classification` (`X – Y tipi`) amalda juda kam uchraydi: darsliklar
-  sistematikani jadval ko'rinishida beradi, jadval matni esa qatorlarga
-  bo'linib ketadi.
+- entities: 2062
+- relations: 1758
+- seeds: 1092 (figure_caption, law_scientist, section_title, term_definition, vitamin_deficiency, vitamin_name)
 
 ## Buyruqlar
 
 ```bash
-python content/tools/extract_biology_facts.py --book 9-sinf-biologiya
+python content/tools/sync_content.py --subject biologiya
 python content/tools/build_knowledge_graph.py --subject biologiya
+python content/tools/build_book_structure.py --subject biologiya
+python content/tools/sync_profiles.py --subject biologiya
 python content/tools/validate_structure.py --subject biologiya
 ```

@@ -3,7 +3,7 @@
   "name": "Matematika",
   "version": "1.7.0",
   "updated": "2026-11-25",
-  "status": "graph",
+  "status": "questions",
   "category": "exact",
   "catalog_subject": "matematika",
   "archetype": "problem_solving",
@@ -179,7 +179,11 @@
       "seeds.jsonl",
       "stats.json"
     ],
-    "seed_templates": []
+    "seed_templates": [
+      "definition_term",
+      "rule_topic",
+      "term_definition"
+    ]
   },
   "references": [],
   "certificates": [
