@@ -1,0 +1,50 @@
+{
+ "book": "4-sinf-ona-tili",
+ "subject": "ona-tili",
+ "archetype": "skill_language",
+ "grade": 4,
+ "source": {
+  "file": "source/4-sinf-ona-tili.txt",
+  "pages": 192,
+  "chars": 206442
+ },
+ "layers": {
+  "facts": {
+   "records": 166,
+   "kinds": {
+    "definition": 7,
+    "exercise": 99,
+    "question": 4,
+    "rule": 13,
+    "section": 43
+   },
+   "kinds_total": 5,
+   "pages_with_facts": 86
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 43,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.4479,
+  "text_page_coverage": 0.4479,
+  "fact_kind_coverage": 0.7143,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 8,
+  "edition_text": "R. Ikromova [va boshq.]. 8- nashri. —",
+  "file": "ona-tili/4-sinf/4-sinf-ona-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

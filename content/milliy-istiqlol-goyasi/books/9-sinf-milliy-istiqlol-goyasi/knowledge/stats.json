@@ -1,0 +1,26 @@
+{
+ "book": "9-sinf-milliy-istiqlol-goyasi",
+ "subject": "milliy-istiqlol-goyasi",
+ "grade": 9,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 16,
+ "pages": 121,
+ "entities": 32,
+ "entities_by_kind": {
+  "concept": 8,
+  "rule": 10,
+  "term": 3,
+  "topic": 11
+ },
+ "relations": 21,
+ "relations_by_type": {
+  "in_topic": 21
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 118,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 11
+}

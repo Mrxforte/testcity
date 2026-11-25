@@ -1,0 +1,214 @@
+{
+  "code": "tarbiya",
+  "name": "Tarbiya",
+  "version": "1.0.0",
+  "updated": "2026-11-25",
+  "status": "graph",
+  "category": "natural",
+  "catalog_subject": "tarbiya",
+  "archetype": "fact_extraction",
+  "evidence_policy": "textbook",
+  "grades": [
+    1
+  ],
+  "facts_layout": "kind_files",
+  "books": [
+    "1-sinf-tarbiya",
+    "10-sinf-tarbiya",
+    "2-sinf-tarbiya",
+    "3-sinf-tarbiya",
+    "7-sinf-tarbiya",
+    "8-sinf-tarbiya",
+    "9-sinf-tarbiya"
+  ],
+  "source_requirements": {
+    "text": true,
+    "topics": true,
+    "note": ""
+  },
+  "record_contract": {
+    "required": [
+      "kind",
+      "page",
+      "evidence",
+      "book"
+    ],
+    "evidence_min_chars": 12,
+    "blocked_quality": [
+      "ocr"
+    ]
+  },
+  "fact_kinds": {
+    "concept": {
+      "questionable": true,
+      "required": [
+        "name",
+        "statement"
+      ]
+    },
+    "date": {
+      "required": [
+        "year",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "definition": {
+      "questionable": true,
+      "required": [
+        "term",
+        "definition"
+      ]
+    },
+    "event": {
+      "questionable": true,
+      "required": [
+        "year",
+        "statement"
+      ]
+    },
+    "exercise": {
+      "required": [
+        "task",
+        "number"
+      ],
+      "questionable": true
+    },
+    "person": {
+      "questionable": true,
+      "required": [
+        "name",
+        "statement"
+      ]
+    },
+    "rule": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "section": {
+      "questionable": false,
+      "required": [
+        "title"
+      ]
+    }
+  },
+  "directions": [
+    {
+      "code": "EVENT",
+      "name": "Voqealar",
+      "source_kinds": [
+        "event"
+      ]
+    },
+    {
+      "code": "PERSON",
+      "name": "Shaxslar",
+      "source_kinds": [
+        "person"
+      ]
+    },
+    {
+      "code": "DATE",
+      "name": "Sanalar",
+      "source_kinds": [
+        "date"
+      ]
+    },
+    {
+      "code": "RULE",
+      "name": "Qonun va qoidalar",
+      "source_kinds": [
+        "rule"
+      ]
+    },
+    {
+      "code": "CONCEPT",
+      "name": "Tushunchalar",
+      "source_kinds": [
+        "concept",
+        "definition"
+      ]
+    },
+    {
+      "code": "PRACTICE",
+      "name": "Mashq va topshiriqlar",
+      "source_kinds": [
+        "exercise"
+      ]
+    },
+    {
+      "code": "TOPIC",
+      "name": "Mavzular",
+      "source_kinds": [
+        "section"
+      ]
+    }
+  ],
+  "generators": [
+    "seed_templates"
+  ],
+  "knowledge": {
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": []
+  },
+  "references": [],
+  "certificates": [],
+  "sources": {
+    "extractor": "content/tools/extract_structural_facts.py",
+    "graph": "content/tools/build_knowledge_graph.py",
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject tarbiya --book <kitob>",
+      "python content/tools/extract_structural_facts.py --subject tarbiya --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject tarbiya",
+      "python content/tools/build_book_structure.py --subject tarbiya"
+    ]
+  },
+  "quality": {
+    "ocr_books": [
+      "9-sinf-tarbiya"
+    ],
+    "notes": [
+      "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 9-sinf-tarbiya. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
+    ]
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-25",
+      "change": "Amaliyotdan avtomatik olindi"
+    }
+  ],
+  "structure": {
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.5,
+    "min_fact_kinds": 5
+  },
+  "catalog": false,
+  "deviations": [
+    {
+      "code": "generator",
+      "value": "book_bank",
+      "reason": "Kitob bo'yicha katta deterministik bank hali yig'ilmagan: savollar graf seed shablonlaridan quriladi (seed_templates)."
+    }
+  ],
+  "family": "humanities"
+}

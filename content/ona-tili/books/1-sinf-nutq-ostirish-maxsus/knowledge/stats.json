@@ -1,0 +1,25 @@
+{
+ "book": "1-sinf-nutq-ostirish-maxsus",
+ "subject": "ona-tili",
+ "grade": 1,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 47,
+ "pages": 86,
+ "entities": 107,
+ "entities_by_kind": {
+  "question": 18,
+  "section": 47,
+  "topic": 42
+ },
+ "relations": 65,
+ "relations_by_type": {
+  "in_topic": 65
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 0,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 42
+}

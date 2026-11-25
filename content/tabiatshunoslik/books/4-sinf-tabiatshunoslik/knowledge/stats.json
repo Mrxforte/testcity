@@ -1,0 +1,30 @@
+{
+ "book": "4-sinf-tabiatshunoslik",
+ "subject": "tabiatshunoslik",
+ "grade": 4,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 15,
+ "pages": 113,
+ "entities": 40,
+ "entities_by_kind": {
+  "experiment": 4,
+  "process": 3,
+  "quantity": 7,
+  "term": 15,
+  "topic": 11
+ },
+ "relations": 29,
+ "relations_by_type": {
+  "in_topic": 29
+ },
+ "seeds": 20,
+ "seeds_by_template": {
+  "definition_term": 10,
+  "term_definition": 10
+ },
+ "quiz_items": 269,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 11
+}

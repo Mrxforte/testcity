@@ -6,60 +6,13 @@
  "min_fact_kinds": 4,
  "books": [
   {
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "pages": 376,
-   "page_coverage": 0.9362,
-   "fact_kinds": 9,
-   "chunks": 47,
-   "chars": 1787489,
-   "ready": true
-  },
-  {
-   "book": "5-sinf-informatika",
-   "grade": 5,
-   "pages": 114,
-   "page_coverage": 0.886,
-   "fact_kinds": 9,
-   "chunks": 15,
-   "chars": 285936,
-   "ready": true
-  },
-  {
-   "book": "6-sinf-informatika",
-   "grade": 6,
-   "pages": 276,
-   "page_coverage": 0.7065,
-   "fact_kinds": 9,
-   "chunks": 8,
-   "chars": 542074,
-   "ready": true
-  },
-  {
-   "book": "7-sinf-informatika",
-   "grade": 7,
-   "pages": 89,
-   "page_coverage": 0.9213,
-   "fact_kinds": 9,
-   "chunks": 12,
-   "chars": 205528,
-   "ready": true
-  },
-  {
-   "book": "8-sinf-informatika",
-   "grade": 8,
-   "pages": 112,
-   "page_coverage": 0.6875,
-   "fact_kinds": 6,
-   "chunks": 14,
-   "chars": 192797,
-   "ready": true
-  },
-  {
    "book": "9-sinf-informatika",
    "grade": 9,
+   "year": 2020,
+   "edition": null,
    "pages": 114,
    "page_coverage": 0.9561,
+   "text_page_coverage": 0.9643,
    "fact_kinds": 9,
    "chunks": 15,
    "chars": 222706,
@@ -67,10 +20,10 @@
   }
  ],
  "totals": {
-  "books": 6,
-  "pages": 1081,
-  "chunks": 111,
-  "chars": 3236530,
-  "ready_books": 6
+  "books": 1,
+  "pages": 114,
+  "chunks": 15,
+  "chars": 222706,
+  "ready_books": 1
  }
 }

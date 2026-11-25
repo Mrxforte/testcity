@@ -1,0 +1,51 @@
+{
+ "book": "10-sinf_Jahon_tarixi",
+ "subject": "tarix",
+ "archetype": "fact_extraction",
+ "grade": 10,
+ "source": {
+  "file": "source/Jahon_tarixi.txt",
+  "pages": 144,
+  "chars": 227612
+ },
+ "layers": {
+  "facts": {
+   "records": 516,
+   "kinds": {
+    "cause": 74,
+    "date_event": 184,
+    "number": 24,
+    "person": 87,
+    "place": 56,
+    "term": 91
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 22
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 22,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.1528,
+  "text_page_coverage": 0.1528,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 1,
+  "edition_text": "Birinchi nashr",
+  "file": "tarix/10-sinf/10-sinf-jahon-tarixi.pdf",
+  "source": "content/library/books.json"
+ }
+}

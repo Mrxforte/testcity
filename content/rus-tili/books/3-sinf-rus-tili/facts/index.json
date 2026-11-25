@@ -1,0 +1,19 @@
+{
+ "book": "3-sinf-rus-tili",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\rus-tili\\books\\3-sinf-rus-tili\\source\\Rus-tili.txt",
+ "pages": 144,
+ "kinds": {
+  "caption": 15,
+  "dialogue": 50,
+  "exercise": 492,
+  "figure": 4,
+  "grammar_rule": 0,
+  "passage": 1,
+  "phrase": 0,
+  "section": 24,
+  "vocabulary": 229
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "rus-tili",
+ "archetype": "skill_language"
+}

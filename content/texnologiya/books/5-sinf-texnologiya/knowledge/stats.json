@@ -1,0 +1,31 @@
+{
+ "book": "5-sinf-texnologiya",
+ "subject": "texnologiya",
+ "grade": 5,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 30,
+ "pages": 233,
+ "entities": 136,
+ "entities_by_kind": {
+  "material": 11,
+  "rule": 61,
+  "technique": 10,
+  "term": 14,
+  "tool": 12,
+  "topic": 28
+ },
+ "relations": 108,
+ "relations_by_type": {
+  "in_topic": 108
+ },
+ "seeds": 28,
+ "seeds_by_template": {
+  "definition_term": 14,
+  "term_definition": 14
+ },
+ "quiz_items": 1209,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 28
+}

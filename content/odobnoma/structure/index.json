@@ -1,0 +1,29 @@
+{
+ "subject": "odobnoma",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "4-sinf-odobnoma",
+   "grade": 4,
+   "year": 2017,
+   "edition": 4,
+   "pages": 96,
+   "page_coverage": 0.7604,
+   "text_page_coverage": 0.7766,
+   "fact_kinds": 7,
+   "chunks": 12,
+   "chars": 102935,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 96,
+  "chunks": 12,
+  "chars": 102935,
+  "ready_books": 1
+ }
+}

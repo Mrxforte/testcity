@@ -1,7 +1,7 @@
 {
  "book": "11-sinf-matematika-2-qism",
  "kind": "unit",
- "count": 25,
+ "count": 28,
  "items": [
   {
    "kind": "unit",
@@ -18,8 +18,8 @@
    "evidence": "30 foizi kisloroddan iborat. Idishga har bir sekundda 0,2 litr azot quyiladi va",
    "book": "11-sinf-matematika-2-qism",
    "grade": 11,
-   "value": "0,2",
-   "unit": "litr"
+   "value": "30",
+   "unit": "foizi"
   },
   {
    "kind": "unit",
@@ -65,6 +65,15 @@
    "grade": 11,
    "value": "3",
    "unit": "kg"
+  },
+  {
+   "kind": "unit",
+   "page": 40,
+   "evidence": "nafari (ya'ni taxminan 11 foizi) sport bilan shug'ullanganligi aniqlandi.",
+   "book": "11-sinf-matematika-2-qism",
+   "grade": 11,
+   "value": "11",
+   "unit": "foizi"
   },
   {
    "kind": "unit",
@@ -164,6 +173,24 @@
    "grade": 11,
    "value": "8",
    "unit": "kg"
+  },
+  {
+   "kind": "unit",
+   "page": 164,
+   "evidence": "usining 20 foizi po'choqdan iborat bo'lib, u 3500 so'mdan sotilmoqda.",
+   "book": "11-sinf-matematika-2-qism",
+   "grade": 11,
+   "value": "20",
+   "unit": "foizi"
+  },
+  {
+   "kind": "unit",
+   "page": 167,
+   "evidence": "621. Yer sirtining taxminan 75 foizini suv tashkil qiladi. Yerning radiusi",
+   "book": "11-sinf-matematika-2-qism",
+   "grade": 11,
+   "value": "75",
+   "unit": "foizini"
   },
   {
    "kind": "unit",

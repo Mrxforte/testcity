@@ -1,0 +1,26 @@
+{
+ "book": "3-sinf-odobnoma",
+ "subject": "odobnoma",
+ "grade": 3,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 12,
+ "pages": 89,
+ "entities": 19,
+ "entities_by_kind": {
+  "event": 4,
+  "rule": 6,
+  "term": 1,
+  "topic": 8
+ },
+ "relations": 11,
+ "relations_by_type": {
+  "in_topic": 11
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 147,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 8
+}

@@ -1,0 +1,57 @@
+{
+ "book": "5-sinf-ona-tili",
+ "subject": "ona-tili",
+ "archetype": "skill_language",
+ "grade": 5,
+ "source": {
+  "file": "source/Ona_tili.txt",
+  "pages": 192,
+  "chars": 363390
+ },
+ "layers": {
+  "facts": {
+   "records": 460,
+   "kinds": {
+    "definition": 41,
+    "example": 13,
+    "exercise": 87,
+    "question": 149,
+    "rule": 74,
+    "section": 67,
+    "task": 29
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 161
+  },
+  "knowledge": {
+   "entities": 522,
+   "relations": 573,
+   "seeds": 113,
+   "quiz_items": 116
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 67,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.8385,
+  "text_page_coverage": 0.8385,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 5,
+  "edition_text": "To‘la yangilangan 5-nashr",
+  "file": "ona-tili/5-sinf/5-sinf-ona-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

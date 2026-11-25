@@ -1,0 +1,25 @@
+{
+ "book": "3-sinf-tarbiya",
+ "subject": "tarbiya",
+ "grade": 3,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 12,
+ "pages": 89,
+ "entities": 8,
+ "entities_by_kind": {
+  "concept": 1,
+  "rule": 3,
+  "topic": 4
+ },
+ "relations": 4,
+ "relations_by_type": {
+  "in_topic": 4
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 295,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 4
+}

@@ -1,0 +1,57 @@
+{
+ "book": "4-sinf-musiqa",
+ "subject": "musiqa",
+ "archetype": "fact_extraction",
+ "grade": 4,
+ "source": {
+  "file": "source/Musiqa.txt",
+  "pages": 115,
+  "chars": 105488
+ },
+ "layers": {
+  "facts": {
+   "records": 278,
+   "kinds": {
+    "definition": 129,
+    "exercise": 88,
+    "figure": 2,
+    "material": 4,
+    "section": 15,
+    "technique": 23,
+    "tool": 17
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 90
+  },
+  "knowledge": {
+   "entities": 24,
+   "relations": 13,
+   "seeds": 2,
+   "quiz_items": 90
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 15,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.7826,
+  "text_page_coverage": 0.7876,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 7,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan 7-nashri",
+  "file": "musiqa/4-sinf/4-sinf-musiqa.pdf",
+  "source": "content/library/books.json"
+ }
+}

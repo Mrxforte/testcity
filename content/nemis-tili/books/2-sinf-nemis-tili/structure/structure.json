@@ -1,0 +1,49 @@
+{
+ "book": "2-sinf-nemis-tili",
+ "subject": "nemis-tili",
+ "archetype": "skill_language",
+ "grade": 2,
+ "source": {
+  "file": "source/Nemis-tili.txt",
+  "pages": 120,
+  "chars": 5532
+ },
+ "layers": {
+  "facts": {
+   "records": 0,
+   "kinds": {},
+   "kinds_total": 0,
+   "pages_with_facts": 0
+  },
+  "knowledge": {
+   "entities": 0,
+   "relations": 0,
+   "seeds": 0,
+   "quiz_items": 0
+  }
+ },
+ "chunks": {
+  "unit": "page_band",
+  "count": 20,
+  "file": "structure/chunks.jsonl",
+  "with_text": false
+ },
+ "coverage": {
+  "page_coverage": 0.0,
+  "text_page_coverage": 0.0,
+  "fact_kind_coverage": 0.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false,
+  "blocked": "no_text_layer"
+ },
+ "quality": "no_text_layer",
+ "edition": {
+  "year": 2018,
+  "file": "nemis-tili/2-sinf/2-sinf-nemis-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

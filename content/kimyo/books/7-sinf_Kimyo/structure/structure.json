@@ -1,0 +1,69 @@
+{
+ "book": "7-sinf_Kimyo",
+ "subject": "kimyo",
+ "archetype": "fact_extraction",
+ "grade": 7,
+ "source": {
+  "file": "source/Kimyo.txt",
+  "pages": 81,
+  "chars": 259762
+ },
+ "layers": {
+  "facts": {
+   "records": 920,
+   "kinds": {
+    "apparatus": 135,
+    "application": 59,
+    "compound_class": 5,
+    "constant": 1,
+    "definition": 50,
+    "element": 2,
+    "element_mention": 36,
+    "equation": 127,
+    "experiment": 20,
+    "figure": 54,
+    "history": 17,
+    "ion": 3,
+    "law": 6,
+    "problem": 7,
+    "property": 328,
+    "scientist": 34,
+    "substance": 21,
+    "table": 13,
+    "valency": 2
+   },
+   "kinds_total": 19,
+   "pages_with_facts": 79
+  },
+  "knowledge": {
+   "entities": 655,
+   "relations": 709,
+   "seeds": 172,
+   "quiz_items": 74
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 50,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9753,
+  "text_page_coverage": 0.9875,
+  "fact_kind_coverage": 0.7917,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 5,
+  "edition_text": "Qayta ishlangan beshinchi nashri",
+  "file": "kimyo/7-sinf/7-sinf-kimyo.pdf",
+  "source": "content/library/books.json"
+ }
+}

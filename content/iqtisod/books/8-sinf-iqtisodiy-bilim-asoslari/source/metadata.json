@@ -1,0 +1,23 @@
+{
+ "year": 2019,
+ "edition": null,
+ "edition_text": "",
+ "pages": 160,
+ "file": "iqtisodiy-bilim-asoslari/8-sinf/8-sinf-iqtisodiy-bilim-asoslari.pdf",
+ "year_source": "title_page",
+ "year_confidence": "high",
+ "source": "content/library/books.json",
+ "candidates": [
+  {
+   "file": "iqtisod/8-sinf/8-sinf-iqtisodiy-bilim-asoslari.pdf",
+   "year": 2019,
+   "edition": null
+  },
+  {
+   "file": "iqtisodiy-bilim-asoslari/8-sinf/8-sinf-iqtisodiy-bilim-asoslari.pdf",
+   "year": 2019,
+   "edition": null
+  }
+ ],
+ "ambiguous": true
+}

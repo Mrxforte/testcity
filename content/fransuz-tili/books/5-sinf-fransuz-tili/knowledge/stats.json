@@ -1,0 +1,27 @@
+{
+ "book": "5-sinf-fransuz-tili",
+ "subject": "fransuz-tili",
+ "grade": 5,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 20,
+ "pages": 153,
+ "entities": 198,
+ "entities_by_kind": {
+  "caption": 168,
+  "exercise": 9,
+  "rule": 1,
+  "topic": 13,
+  "vocabulary": 7
+ },
+ "relations": 185,
+ "relations_by_type": {
+  "in_topic": 185
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 9,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 13
+}

@@ -1,0 +1,17 @@
+{
+ "book": "9-sinf-iqtisodiy-bilimlar",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\iqtisod\\books\\9-sinf-iqtisodiy-bilimlar\\source\\Iqtisod.txt",
+ "pages": 160,
+ "kinds": {
+  "definition": 140,
+  "exercise": 655,
+  "indicator": 17,
+  "law": 22,
+  "process": 313,
+  "section": 20,
+  "statistic": 17
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "iqtisod",
+ "archetype": "fact_extraction"
+}

@@ -35,6 +35,7 @@
  },
  "coverage": {
   "page_coverage": 0.9938,
+  "text_page_coverage": 0.9937,
   "fact_kind_coverage": 0.5,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 4
@@ -42,5 +43,12 @@
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
   "ready": true
+ },
+ "edition": {
+  "year": 2014,
+  "edition": 3,
+  "edition_text": "xtaxo‘jayeva. - Uzviylashtirilgan dasturga mos qayta ishlangan 3-nashri. - Toshkent :",
+  "file": "matematika/8-sinf/8-sinf-geometriya.pdf",
+  "source": "content/library/books.json"
  }
 }

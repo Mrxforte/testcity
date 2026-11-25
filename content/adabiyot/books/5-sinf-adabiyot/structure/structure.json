@@ -1,0 +1,60 @@
+{
+ "book": "5-sinf-adabiyot",
+ "subject": "adabiyot",
+ "archetype": "fact_extraction",
+ "grade": 5,
+ "source": {
+  "file": "source/Adabiyot.txt",
+  "pages": 272,
+  "chars": 385734
+ },
+ "layers": {
+  "facts": {
+   "records": 332,
+   "kinds": {
+    "author": 9,
+    "exercise": 16,
+    "genre": 2,
+    "history": 77,
+    "memorize": 1,
+    "poem": 88,
+    "prosody": 2,
+    "section": 58,
+    "translation": 1,
+    "work": 78
+   },
+   "kinds_total": 10,
+   "pages_with_facts": 128
+  },
+  "knowledge": {
+   "entities": 376,
+   "relations": 422,
+   "seeds": 99,
+   "quiz_items": 17
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 58,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.4706,
+  "text_page_coverage": 0.4794,
+  "fact_kind_coverage": 0.6667,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 4,
+  "edition_text": "To‘rtinchi nashr",
+  "file": "adabiyot/5-sinf/5-sinf-adabiyot.pdf",
+  "source": "content/library/books.json"
+ }
+}

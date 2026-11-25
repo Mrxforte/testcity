@@ -1,0 +1,51 @@
+{
+ "book": "7-sinf_Jahon_tarixi",
+ "subject": "tarix",
+ "archetype": "fact_extraction",
+ "grade": 7,
+ "source": {
+  "file": "source/Jahon_tarixi.txt",
+  "pages": 161,
+  "chars": 262413
+ },
+ "layers": {
+  "facts": {
+   "records": 1049,
+   "kinds": {
+    "cause": 169,
+    "date_event": 288,
+    "number": 64,
+    "person": 169,
+    "place": 129,
+    "term": 230
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 44
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 44,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.2733,
+  "text_page_coverage": 0.2733,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 3,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan 3-nashri",
+  "file": "tarix/7-sinf/7-sinf-jahon-tarixi.pdf",
+  "source": "content/library/books.json"
+ }
+}

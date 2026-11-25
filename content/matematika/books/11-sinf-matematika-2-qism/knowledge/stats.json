@@ -6,7 +6,7 @@
  "topic_quality": "sections",
  "topics": 8,
  "pages": 177,
- "entities": 434,
+ "entities": 437,
  "entities_by_kind": {
   "figure": 172,
   "formula": 131,
@@ -15,12 +15,12 @@
   "term": 47,
   "theorem": 19,
   "topic": 7,
-  "unit": 23
+  "unit": 26
  },
- "relations": 253,
+ "relations": 255,
  "relations_by_type": {
   "defined_in": 27,
-  "in_topic": 225,
+  "in_topic": 227,
   "rule_formula": 1
  },
  "seeds": 85,

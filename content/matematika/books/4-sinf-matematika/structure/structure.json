@@ -1,0 +1,57 @@
+{
+ "book": "4-sinf-matematika",
+ "subject": "matematika",
+ "archetype": "problem_solving",
+ "grade": 4,
+ "source": {
+  "file": "source/Matematika.txt",
+  "pages": 212,
+  "chars": 190252
+ },
+ "layers": {
+  "facts": {
+   "records": 1776,
+   "kinds": {
+    "definition": 11,
+    "figure": 25,
+    "formula": 145,
+    "problem": 1295,
+    "rule": 5,
+    "section": 1,
+    "unit": 294
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 202
+  },
+  "knowledge": {
+   "entities": 303,
+   "relations": 254,
+   "seeds": 14,
+   "quiz_items": 1320
+  }
+ },
+ "chunks": {
+  "unit": "page_band",
+  "count": 27,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9528,
+  "text_page_coverage": 0.9712,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 4
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 5,
+  "edition_text": "5- nashri",
+  "file": "matematika/4-sinf/4-sinf-matematika.pdf",
+  "source": "content/library/books.json"
+ }
+}

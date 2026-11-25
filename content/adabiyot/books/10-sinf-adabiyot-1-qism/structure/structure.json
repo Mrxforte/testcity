@@ -1,0 +1,54 @@
+{
+ "book": "10-sinf-adabiyot-1-qism",
+ "subject": "adabiyot",
+ "archetype": "fact_extraction",
+ "grade": 10,
+ "source": {
+  "file": "source/10-sinf-adabiyot-1-qism.txt",
+  "pages": 184,
+  "chars": 309260
+ },
+ "layers": {
+  "facts": {
+   "records": 178,
+   "kinds": {
+    "definition": 1,
+    "exercise": 55,
+    "genre": 5,
+    "history": 3,
+    "movement": 1,
+    "poem": 54,
+    "prosody": 11,
+    "section": 17,
+    "work": 31
+   },
+   "kinds_total": 9,
+   "pages_with_facts": 73
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 17,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.3967,
+  "text_page_coverage": 0.4033,
+  "fact_kind_coverage": 0.6,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 1,
+  "edition_text": "Birinchi nashr",
+  "file": "adabiyot/10-sinf/10-sinf-adabiyot-1-qism.pdf",
+  "source": "content/library/books.json"
+ }
+}

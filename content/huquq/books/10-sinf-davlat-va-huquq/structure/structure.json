@@ -1,0 +1,57 @@
+{
+ "book": "10-sinf-davlat-va-huquq",
+ "subject": "huquq",
+ "archetype": "fact_extraction",
+ "grade": 10,
+ "source": {
+  "file": "source/Huquq.txt",
+  "pages": 144,
+  "chars": 221431
+ },
+ "layers": {
+  "facts": {
+   "records": 707,
+   "kinds": {
+    "concept": 8,
+    "date": 58,
+    "definition": 90,
+    "event": 4,
+    "exercise": 224,
+    "rule": 305,
+    "section": 18
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 128
+  },
+  "knowledge": {
+   "entities": 42,
+   "relations": 30,
+   "seeds": 14,
+   "quiz_items": 223
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 18,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.8889,
+  "text_page_coverage": 0.8889,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 1,
+  "edition_text": "1-nashri",
+  "file": "huquq/10-sinf/10-sinf-davlat-va-huquq.pdf",
+  "source": "content/library/books.json"
+ }
+}

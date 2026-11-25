@@ -1,0 +1,57 @@
+{
+ "book": "11-sinf-tadbirkorlik",
+ "subject": "iqtisod",
+ "archetype": "fact_extraction",
+ "grade": 11,
+ "source": {
+  "file": "source/Iqtisod.txt",
+  "pages": 144,
+  "chars": 240090
+ },
+ "layers": {
+  "facts": {
+   "records": 819,
+   "kinds": {
+    "definition": 181,
+    "exercise": 310,
+    "indicator": 13,
+    "law": 37,
+    "process": 247,
+    "section": 18,
+    "statistic": 13
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 138
+  },
+  "knowledge": {
+   "entities": 44,
+   "relations": 31,
+   "seeds": 28,
+   "quiz_items": 307
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 18,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9583,
+  "text_page_coverage": 0.9583,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 1,
+  "edition_text": "1-nashri",
+  "file": "tadbirkorlik/11-sinf/11-sinf-tadbirkorlik.pdf",
+  "source": "content/library/books.json"
+ }
+}

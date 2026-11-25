@@ -1,0 +1,48 @@
+{
+ "book": "4-sinf-oqish-metodika",
+ "subject": "ona-tili",
+ "archetype": "skill_language",
+ "grade": 4,
+ "source": {
+  "file": "source/4-sinf-oqish-metodika.txt",
+  "pages": 240,
+  "chars": 465751
+ },
+ "layers": {
+  "facts": {
+   "records": 512,
+   "kinds": {
+    "definition": 1,
+    "example": 2,
+    "question": 486,
+    "rule": 14,
+    "section": 9
+   },
+   "kinds_total": 5,
+   "pages_with_facts": 151
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 9,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.6292,
+  "text_page_coverage": 0.6292,
+  "fact_kind_coverage": 0.7143,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "file": "ona-tili/4-sinf/4-sinf-oqish-metodika.pdf",
+  "source": "content/library/books.json"
+ }
+}

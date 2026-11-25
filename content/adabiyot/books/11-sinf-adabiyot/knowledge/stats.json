@@ -1,0 +1,57 @@
+{
+ "book": "11-sinf-adabiyot",
+ "subject": "adabiyot",
+ "grade": 11,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 1,
+ "pages": 188,
+ "entities": 350,
+ "entities_by_kind": {
+  "author": 1,
+  "exercise": 205,
+  "genre": 7,
+  "hero": 1,
+  "memorize": 5,
+  "movement": 1,
+  "poem": 88,
+  "prosody_term": 10,
+  "section": 1,
+  "topic": 1,
+  "translation": 1,
+  "work": 29
+ },
+ "relations": 47,
+ "relations_by_type": {
+  "authored_poem": 6,
+  "in_topic": 36,
+  "wrote": 5
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 212,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 1,
+ "mentioned_genres": [
+  "bayt",
+  "doston",
+  "hikoya",
+  "latifa",
+  "marsiya",
+  "qissa",
+  "ruboiy"
+ ],
+ "mentioned_prosody": [
+  "aruz",
+  "band",
+  "barmoq",
+  "bayt",
+  "misra",
+  "ohang",
+  "qofiya",
+  "radif",
+  "tajnis",
+  "vazn"
+ ]
+}

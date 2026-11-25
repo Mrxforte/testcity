@@ -1,0 +1,191 @@
+{
+ "subject": "tasviriy-sanat",
+ "books": {
+  "1-sinf-tasviriy-sanat": {
+   "book": "1-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "grade": 1,
+   "quality": "text",
+   "topic_quality": "pages",
+   "topics": 7,
+   "pages": 49,
+   "entities": 0,
+   "entities_by_kind": {},
+   "relations": 0,
+   "relations_by_type": {},
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 0,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 0
+  },
+  "2-sinf-tasviriy-sanat": {
+   "book": "2-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "grade": 2,
+   "quality": "text",
+   "topic_quality": "pages",
+   "topics": 16,
+   "pages": 121,
+   "entities": 0,
+   "entities_by_kind": {},
+   "relations": 0,
+   "relations_by_type": {},
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 0,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 0
+  },
+  "3-sinf-tasviriy-sanat": {
+   "book": "3-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "grade": 3,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 21,
+   "pages": 125,
+   "entities": 51,
+   "entities_by_kind": {
+    "material": 6,
+    "section": 19,
+    "technique": 2,
+    "term": 3,
+    "tool": 2,
+    "topic": 19
+   },
+   "relations": 34,
+   "relations_by_type": {
+    "defined_in": 3,
+    "in_topic": 31
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 217,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 19
+  },
+  "4-sinf-tasviriy-sanat": {
+   "book": "4-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "grade": 4,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 15,
+   "pages": 113,
+   "entities": 25,
+   "entities_by_kind": {
+    "material": 7,
+    "technique": 4,
+    "term": 3,
+    "tool": 3,
+    "topic": 8
+   },
+   "relations": 17,
+   "relations_by_type": {
+    "in_topic": 17
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 294,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 8
+  },
+  "5-sinf-tasviriy-sanat": {
+   "book": "5-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 16,
+   "pages": 121,
+   "entities": 44,
+   "entities_by_kind": {
+    "material": 11,
+    "technique": 8,
+    "term": 10,
+    "tool": 3,
+    "topic": 12
+   },
+   "relations": 32,
+   "relations_by_type": {
+    "in_topic": 32
+   },
+   "seeds": 16,
+   "seeds_by_template": {
+    "definition_term": 8,
+    "term_definition": 8
+   },
+   "quiz_items": 194,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 12
+  },
+  "6-sinf-tasviriy-sanat": {
+   "book": "6-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "pages",
+   "topics": 15,
+   "pages": 113,
+   "entities": 0,
+   "entities_by_kind": {},
+   "relations": 0,
+   "relations_by_type": {},
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 0,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 0
+  },
+  "7-sinf-tasviriy-sanat": {
+   "book": "7-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "pages",
+   "topics": 10,
+   "pages": 73,
+   "entities": 0,
+   "entities_by_kind": {},
+   "relations": 0,
+   "relations_by_type": {},
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 0,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 0
+  }
+ },
+ "totals": {
+  "books": 7,
+  "entities": 120,
+  "relations": 83,
+  "seeds": 16,
+  "entities_by_kind": {
+   "material": 24,
+   "section": 19,
+   "technique": 14,
+   "term": 16,
+   "tool": 8,
+   "topic": 39
+  },
+  "relations_by_type": {
+   "defined_in": 3,
+   "in_topic": 80
+  },
+  "seeds_by_template": {
+   "definition_term": 8,
+   "term_definition": 8
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

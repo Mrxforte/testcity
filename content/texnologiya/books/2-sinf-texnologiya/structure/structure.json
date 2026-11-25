@@ -1,0 +1,58 @@
+{
+ "book": "2-sinf-texnologiya",
+ "subject": "texnologiya",
+ "archetype": "fact_extraction",
+ "grade": 2,
+ "source": {
+  "file": "source/Texnologiya.txt",
+  "pages": 81,
+  "chars": 22360
+ },
+ "layers": {
+  "facts": {
+   "records": 75,
+   "kinds": {
+    "definition": 1,
+    "exercise": 26,
+    "figure": 3,
+    "material": 9,
+    "safety": 2,
+    "section": 11,
+    "technique": 18,
+    "tool": 5
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 34
+  },
+  "knowledge": {
+   "entities": 16,
+   "relations": 10,
+   "seeds": 0,
+   "quiz_items": 29
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 11,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.4198,
+  "text_page_coverage": 0.5652,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 2,
+  "edition_text": "To‘ldirilgan ikkinchi nashr",
+  "file": "texnologiya/2-sinf/2-sinf-texnologiya.pdf",
+  "source": "content/library/books.json"
+ }
+}

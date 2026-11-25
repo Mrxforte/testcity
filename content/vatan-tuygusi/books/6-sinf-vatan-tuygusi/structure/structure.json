@@ -1,0 +1,57 @@
+{
+ "book": "6-sinf-vatan-tuygusi",
+ "subject": "vatan-tuygusi",
+ "archetype": "fact_extraction",
+ "grade": 6,
+ "source": {
+  "file": "source/Vatan-tuygusi.txt",
+  "pages": 120,
+  "chars": 158253
+ },
+ "layers": {
+  "facts": {
+   "records": 557,
+   "kinds": {
+    "concept": 38,
+    "date": 144,
+    "definition": 21,
+    "event": 4,
+    "exercise": 321,
+    "rule": 14,
+    "section": 15
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 105
+  },
+  "knowledge": {
+   "entities": 29,
+   "relations": 19,
+   "seeds": 0,
+   "quiz_items": 319
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 15,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.875,
+  "text_page_coverage": 0.875,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2015,
+  "edition": 7,
+  "edition_text": "To‘ldirilgan va qayta ishlangan 7-nashri",
+  "file": "vatan-tuygusi/6-sinf/6-sinf-vatan-tuygusi.pdf",
+  "source": "content/library/books.json"
+ }
+}

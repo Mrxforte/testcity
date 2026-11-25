@@ -1,0 +1,58 @@
+{
+ "book": "2-sinf-atrofimizdagi-olam",
+ "subject": "tabiatshunoslik",
+ "archetype": "fact_extraction",
+ "grade": 2,
+ "source": {
+  "file": "source/Tabiatshunoslik.txt",
+  "pages": 104,
+  "chars": 66778
+ },
+ "layers": {
+  "facts": {
+   "records": 284,
+   "kinds": {
+    "definition": 15,
+    "exercise": 153,
+    "experiment": 5,
+    "figure": 92,
+    "process": 2,
+    "quantity": 2,
+    "section": 13,
+    "table": 2
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 98
+  },
+  "knowledge": {
+   "entities": 25,
+   "relations": 16,
+   "seeds": 14,
+   "quiz_items": 247
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 13,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9423,
+  "text_page_coverage": 0.9394,
+  "fact_kind_coverage": 0.8889,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 6,
+  "edition_text": "oltinchi nashri",
+  "file": "tabiatshunoslik/2-sinf/2-sinf-atrofimizdagi-olam.pdf",
+  "source": "content/library/books.json"
+ }
+}

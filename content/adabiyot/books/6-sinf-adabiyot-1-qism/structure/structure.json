@@ -1,0 +1,61 @@
+{
+ "book": "6-sinf-adabiyot-1-qism",
+ "subject": "adabiyot",
+ "archetype": "fact_extraction",
+ "grade": 6,
+ "source": {
+  "file": "source/Adabiyot.txt",
+  "pages": 160,
+  "chars": 266917
+ },
+ "layers": {
+  "facts": {
+   "records": 166,
+   "kinds": {
+    "author": 8,
+    "exercise": 10,
+    "genre": 5,
+    "history": 54,
+    "movement": 1,
+    "poem": 30,
+    "prosody": 1,
+    "section": 16,
+    "translation": 1,
+    "work": 37,
+    "work_genre": 3
+   },
+   "kinds_total": 11,
+   "pages_with_facts": 53
+  },
+  "knowledge": {
+   "entities": 179,
+   "relations": 229,
+   "seeds": 71,
+   "quiz_items": 10
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 16,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.3312,
+  "text_page_coverage": 0.3354,
+  "fact_kind_coverage": 0.7333,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 4,
+  "edition_text": "QAYTA ISHLANGAN 4-NASHRI",
+  "file": "adabiyot/6-sinf/6-sinf-adabiyot-1-qism.pdf",
+  "source": "content/library/books.json"
+ }
+}

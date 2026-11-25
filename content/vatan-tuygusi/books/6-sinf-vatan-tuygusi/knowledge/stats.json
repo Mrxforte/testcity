@@ -1,0 +1,27 @@
+{
+ "book": "6-sinf-vatan-tuygusi",
+ "subject": "vatan-tuygusi",
+ "grade": 6,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 15,
+ "pages": 113,
+ "entities": 29,
+ "entities_by_kind": {
+  "concept": 7,
+  "event": 4,
+  "rule": 6,
+  "term": 2,
+  "topic": 10
+ },
+ "relations": 19,
+ "relations_by_type": {
+  "in_topic": 19
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 319,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 10
+}

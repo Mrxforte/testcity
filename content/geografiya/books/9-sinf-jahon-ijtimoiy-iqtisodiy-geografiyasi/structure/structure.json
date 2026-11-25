@@ -44,6 +44,7 @@
  },
  "coverage": {
   "page_coverage": 0.9379,
+  "text_page_coverage": 0.9432,
   "fact_kind_coverage": 0.9286,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5
@@ -51,5 +52,12 @@
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
   "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 5,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan beshinchi nashri",
+  "file": "geografiya/9-sinf/9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi.pdf",
+  "source": "content/library/books.json"
  }
 }

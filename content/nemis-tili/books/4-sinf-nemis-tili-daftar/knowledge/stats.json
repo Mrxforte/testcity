@@ -1,0 +1,28 @@
+{
+ "book": "4-sinf-nemis-tili-daftar",
+ "subject": "nemis-tili",
+ "grade": 4,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 10,
+ "pages": 73,
+ "entities": 456,
+ "entities_by_kind": {
+  "caption": 169,
+  "exercise": 255,
+  "passage": 6,
+  "rule": 1,
+  "topic": 10,
+  "vocabulary": 15
+ },
+ "relations": 446,
+ "relations_by_type": {
+  "in_topic": 446
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 270,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 10
+}

@@ -1,0 +1,45 @@
+{
+ "book": "6-sinf-fizika-afudm",
+ "subject": "fizika",
+ "grade": 6,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 64,
+ "pages": 177,
+ "entities": 259,
+ "entities_by_kind": {
+  "application": 9,
+  "concept": 1,
+  "constant": 1,
+  "device": 9,
+  "formula": 31,
+  "law": 14,
+  "phenomenon": 7,
+  "quantity": 20,
+  "scientist": 13,
+  "term": 94,
+  "topic": 48,
+  "unit": 12
+ },
+ "relations": 295,
+ "relations_by_type": {
+  "application_of": 1,
+  "device_measures": 3,
+  "formula_quantity": 66,
+  "in_topic": 211,
+  "law_scientist": 8,
+  "quantity_unit": 6
+ },
+ "seeds": 98,
+ "seeds_by_template": {
+  "book_mcq": 1,
+  "constant_value": 1,
+  "law_scientist": 7,
+  "quantity_unit": 14,
+  "term_definition": 75
+ },
+ "quiz_items": 174,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 48
+}

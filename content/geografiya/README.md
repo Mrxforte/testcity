@@ -17,14 +17,17 @@ content/geografiya/
 
 ## Kitoblar
 
-| Kitob | Sinf | Bet | Manba |
-|---|---|---|---|
-| `5-sinf-geografiya` | 5 | 113 | «Tabiiy geografiya boshlang'ich kursi» (2020) |
-| `6-sinf-geografiya` | 6 | 160 | «Materiklar va okeanlar tabiiy geografiyasi» |
-| `7-sinf-geografiya` | 7 | 176 | Materiklar va okeanlar tabiiy geografiyasi |
-| `8-sinf-ijtimoiy-iqtisodiy-geografiya` | 8 | 176 | O'zbekiston iqtisodiy va ijtimoiy geografiyasi |
-| `9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi` | 9 | 177 | Jahon iqtisodiy-ijtimoiy geografiyasi |
-| `10-sinf-geografiya` | 10 | 160 | Geografiya (tabiiy geografiya asoslari) |
+| Kitob | Sinf | Bet | Nashr yili | Manba |
+|---|---|---|---|---|
+| `5-sinf-geografiya` | 5 | 113 | 2020 | «Tabiiy geografiya boshlang'ich kursi» (2020) |
+| `6-sinf-geografiya` | 6 | 160 | 2017 | «Materiklar va okeanlar tabiiy geografiyasi» |
+| `7-sinf-geografiya` | 7 | 176 | 2017 | Materiklar va okeanlar tabiiy geografiyasi |
+| `8-sinf-ijtimoiy-iqtisodiy-geografiya` | 8 | 176 | 2019 | O'zbekiston iqtisodiy va ijtimoiy geografiyasi |
+| `9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi` | 9 | 177 | 2019 | Jahon iqtisodiy-ijtimoiy geografiyasi |
+| `10-sinf-geografiya` | 10 | 160 | 2017 | Geografiya (tabiiy geografiya asoslari) |
+
+Nashr yillari `content/library/books.json` inventaridan (`source/metadata.json`,
+`structure/structure.json` dagi `edition` bloki) olingan.
 
 Barcha PDF raqamli matn qatlamiga ega — OCR ishlatilmagan (`blocked_quality: []`).
 

@@ -1,0 +1,57 @@
+{
+ "book": "8-sinf-tarbiya",
+ "subject": "tarbiya",
+ "archetype": "fact_extraction",
+ "grade": 8,
+ "source": {
+  "file": "source/Tarbiya.txt",
+  "pages": 114,
+  "chars": 135180
+ },
+ "layers": {
+  "facts": {
+   "records": 471,
+   "kinds": {
+    "concept": 14,
+    "date": 58,
+    "definition": 43,
+    "event": 2,
+    "exercise": 326,
+    "rule": 13,
+    "section": 15
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 103
+  },
+  "knowledge": {
+   "entities": 23,
+   "relations": 16,
+   "seeds": 0,
+   "quiz_items": 326
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 15,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9035,
+  "text_page_coverage": 0.9115,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 1,
+  "edition_text": "Birinchi nashr",
+  "file": "tarbiya/8-sinf/8-sinf-tarbiya.pdf",
+  "source": "content/library/books.json"
+ }
+}

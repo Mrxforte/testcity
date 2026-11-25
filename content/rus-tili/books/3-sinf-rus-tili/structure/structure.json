@@ -1,0 +1,57 @@
+{
+ "book": "3-sinf-rus-tili",
+ "subject": "rus-tili",
+ "archetype": "skill_language",
+ "grade": 3,
+ "source": {
+  "file": "source/Rus-tili.txt",
+  "pages": 144,
+  "chars": 109816
+ },
+ "layers": {
+  "facts": {
+   "records": 815,
+   "kinds": {
+    "caption": 15,
+    "dialogue": 50,
+    "exercise": 492,
+    "figure": 4,
+    "passage": 1,
+    "section": 24,
+    "vocabulary": 229
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 143
+  },
+  "knowledge": {
+   "entities": 591,
+   "relations": 614,
+   "seeds": 0,
+   "quiz_items": 496
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 24,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9931,
+  "text_page_coverage": 0.9931,
+  "fact_kind_coverage": 0.7778,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 3,
+  "edition_text": "Uchinchi nashr",
+  "file": "rus-tili/3-sinf/3-sinf-rus-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

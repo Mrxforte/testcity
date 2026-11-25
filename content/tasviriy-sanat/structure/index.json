@@ -1,0 +1,29 @@
+{
+ "subject": "tasviriy-sanat",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "5-sinf-tasviriy-sanat",
+   "grade": 5,
+   "year": 2015,
+   "edition": null,
+   "pages": 128,
+   "page_coverage": 0.7656,
+   "text_page_coverage": 0.7815,
+   "fact_kinds": 7,
+   "chunks": 16,
+   "chars": 142205,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 128,
+  "chunks": 16,
+  "chars": 142205,
+  "ready_books": 1
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "book": "3-sinf-oqish",
+ "subject": "ona-tili",
+ "archetype": "skill_language",
+ "grade": 3,
+ "source": {
+  "file": "source/3-sinf-oqish.txt",
+  "pages": 283,
+  "chars": 276698
+ },
+ "layers": {
+  "facts": {
+   "records": 149,
+   "kinds": {
+    "definition": 2,
+    "question": 140,
+    "rule": 6,
+    "section": 1
+   },
+   "kinds_total": 4,
+   "pages_with_facts": 92
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "page_band",
+  "count": 48,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.3251,
+  "text_page_coverage": 0.3251,
+  "fact_kind_coverage": 0.5714,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 4,
+  "edition_text": "4- nashri",
+  "file": "ona-tili/3-sinf/3-sinf-oqish.pdf",
+  "source": "content/library/books.json"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "book": "9-sinf-konstitutsiyaviy-huquq-asoslari",
+ "subject": "huquq",
+ "grade": 9,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 26,
+ "pages": 201,
+ "entities": 35,
+ "entities_by_kind": {
+  "concept": 7,
+  "event": 3,
+  "rule": 10,
+  "term": 4,
+  "topic": 11
+ },
+ "relations": 24,
+ "relations_by_type": {
+  "in_topic": 24
+ },
+ "seeds": 8,
+ "seeds_by_template": {
+  "definition_term": 4,
+  "term_definition": 4
+ },
+ "quiz_items": 655,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 11
+}

@@ -19,9 +19,19 @@
   ],
   "facts_layout": "kind_files",
   "books": [
+    "1-sinf-ingliz-tili",
     "10-sinf-ingliz-tili",
+    "11-sinf-ingliz-tili",
+    "2-sinf-ingliz-tili",
+    "2-sinf-ingliz-tili-daftar",
+    "3-sinf-ingliz-tili",
+    "3-sinf-ingliz-tili-daftar",
+    "4-sinf-ingliz-tili",
+    "4-sinf-ingliz-tili-daftar",
     "5-sinf-ingliz-tili",
+    "5-sinf-ingliz-tili-metodika",
     "6-sinf-ingliz-tili",
+    "6-sinf-ingliz-tili-metodika",
     "7-sinf-ingliz-tili",
     "8-sinf-ingliz-tili",
     "9-sinf-ingliz-tili"
@@ -44,16 +54,27 @@
     ]
   },
   "fact_kinds": {
-    "section": {
+    "caption": {
       "required": [
-        "title"
+        "text"
       ],
-      "questionable": false
+      "questionable": true
     },
-    "vocabulary": {
+    "dialogue": {
       "required": [
-        "word",
-        "translation"
+        "line"
+      ],
+      "questionable": true
+    },
+    "exercise": {
+      "required": [
+        "task"
+      ],
+      "questionable": true
+    },
+    "figure": {
+      "required": [
+        "caption"
       ],
       "questionable": true
     },
@@ -61,12 +82,6 @@
       "required": [
         "rule",
         "statement"
-      ],
-      "questionable": true
-    },
-    "exercise": {
-      "required": [
-        "task"
       ],
       "questionable": true
     },
@@ -82,21 +97,16 @@
       ],
       "questionable": true
     },
-    "dialogue": {
+    "section": {
       "required": [
-        "line"
+        "title"
       ],
-      "questionable": true
+      "questionable": false
     },
-    "figure": {
+    "vocabulary": {
       "required": [
-        "caption"
-      ],
-      "questionable": true
-    },
-    "caption": {
-      "required": [
-        "text"
+        "word",
+        "translation"
       ],
       "questionable": true
     }
@@ -181,13 +191,19 @@
   "quality": {
     "ocr_books": [
       "11-sinf-ingliz-tili",
+      "2-sinf-ingliz-tili",
+      "2-sinf-ingliz-tili-daftar",
+      "3-sinf-ingliz-tili",
+      "3-sinf-ingliz-tili-daftar",
+      "4-sinf-ingliz-tili",
       "5-sinf-ingliz-tili"
     ],
     "notes": [
       "Arxetip `skill_language`: Tinglash/o'qish/yozish/gapirish. Darslik o'rniga CEFR deskriptori va grammatika sillabusi (spec).",
       "Bilim grafi 5 kitob uchun qurildi (15066 entity, 15944 relation); seedlar hali yo'q.",
       "Faktlar generic extract_structural_facts.py orqali ajratildi; knowledge/ qatlami build_knowledge_graph.py bilan qurildi (G4).",
-      "5-sinf-ingliz-tili manbasi glif kodlari (PDF shriftida ToUnicode xaritasi yo'q): facts/structure bloklandi, OCR kerak (RULES.md G1)."
+      "5-sinf-ingliz-tili manbasi glif kodlari (PDF shriftida ToUnicode xaritasi yo'q): facts/structure bloklandi, OCR kerak (RULES.md G1).",
+      "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 11-sinf-ingliz-tili, 2-sinf-ingliz-tili, 2-sinf-ingliz-tili-daftar, 3-sinf-ingliz-tili, 3-sinf-ingliz-tili-daftar, 4-sinf-ingliz-tili, 5-sinf-ingliz-tili. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
     ]
   },
   "change_log": [
@@ -241,5 +257,7 @@
       "value": "textbook",
       "reason": "5-11 sinf darsliklari mavjud; CEFR spetsifikatsiyasi (spec_ref) hali ulanmagan, shuning uchun iqtibos darslik sahifasidan olinadi."
     }
-  ]
+  ],
+  "catalog": true,
+  "family": "language"
 }

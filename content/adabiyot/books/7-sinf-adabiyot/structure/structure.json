@@ -1,0 +1,60 @@
+{
+ "book": "7-sinf-adabiyot",
+ "subject": "adabiyot",
+ "archetype": "fact_extraction",
+ "grade": 7,
+ "source": {
+  "file": "source/Adabiyot.txt",
+  "pages": 369,
+  "chars": 556330
+ },
+ "layers": {
+  "facts": {
+   "records": 317,
+   "kinds": {
+    "author": 14,
+    "definition": 4,
+    "genre": 6,
+    "history": 114,
+    "movement": 2,
+    "poem": 71,
+    "prosody": 8,
+    "section": 48,
+    "translation": 1,
+    "work": 49
+   },
+   "kinds_total": 10,
+   "pages_with_facts": 140
+  },
+  "knowledge": {
+   "entities": 362,
+   "relations": 374,
+   "seeds": 72,
+   "quiz_items": 0
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 48,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.3794,
+  "text_page_coverage": 0.3836,
+  "fact_kind_coverage": 0.6667,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 4,
+  "edition_text": "Qayta ishlangan 4-nashri",
+  "file": "adabiyot/7-sinf/7-sinf-adabiyot.pdf",
+  "source": "content/library/books.json"
+ }
+}

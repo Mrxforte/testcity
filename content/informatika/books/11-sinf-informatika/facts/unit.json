@@ -1,7 +1,7 @@
 {
  "book": "11-sinf-informatika",
  "kind": "unit",
- "count": 46,
+ "count": 59,
  "items": [
   {
    "kind": "unit",
@@ -213,11 +213,110 @@
   {
    "kind": "unit",
    "page": 80,
+   "evidence": "foiziga telefon va 3G aloqasini, 41 foiziga esa 4G Maktab, kollej va universitetlarda ham keng",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "41",
+   "unit": "foiziga"
+  },
+  {
+   "kind": "unit",
+   "page": 80,
+   "evidence": "binoan, mamlakat aholisining 78 foizi eng",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "78",
+   "unit": "foizi"
+  },
+  {
+   "kind": "unit",
+   "page": 80,
    "evidence": "kamida 30 mb/s tezlikda ishlaydigan keng",
    "book": "11-sinf-informatika",
    "grade": 11,
    "value": "30",
    "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 81,
+   "evidence": "Britaniyada turli shakllarda namoyon bo'lmoqda. aholining 70 foizi internetdan foydalanish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "70",
+   "unit": "foizi"
+  },
+  {
+   "kind": "unit",
+   "page": 81,
+   "evidence": "mamlakatdagi keksa aholining 11 foizi (5,9 mamlakat, ham aholi uchun qator muammolarni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "11",
+   "unit": "foizi"
+  },
+  {
+   "kind": "unit",
+   "page": 81,
+   "evidence": "foydalanmaydigan aholining 39 foizi 65 yosh",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "39",
+   "unit": "foizi"
+  },
+  {
+   "kind": "unit",
+   "page": 81,
+   "evidence": "nuqsonlarga ega kattalarning 68 foizi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "68",
+   "unit": "foizi"
+  },
+  {
+   "kind": "unit",
+   "page": 81,
+   "evidence": "esa bu ko'rsatkich 92 foizni tashkil qilgan. Ba'zi • Qolaversa, ko'plab mahsulot va xizmatlar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "92",
+   "unit": "foizni"
+  },
+  {
+   "kind": "unit",
+   "page": 81,
+   "evidence": "sifatida ishlaydigan aholining 16 foizdan Janubiy (cid:4)frika Respublikasidagi raqamli tengsizlik",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "16",
+   "unit": "foizdan"
+  },
+  {
+   "kind": "unit",
+   "page": 81,
+   "evidence": "mamlakatdagi aholining 95 foizini tezkor",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "95",
+   "unit": "foizini"
+  },
+  {
+   "kind": "unit",
+   "page": 82,
+   "evidence": "kelib, ushbu ko'rsatkich 49 foizga o'sdi,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "49",
+   "unit": "foizga"
+  },
+  {
+   "kind": "unit",
+   "page": 82,
+   "evidence": "internetga ulangan. 86 foizdan ortiq uylar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "86",
+   "unit": "foizdan"
   },
   {
    "kind": "unit",
@@ -227,6 +326,15 @@
    "grade": 11,
    "value": "24",
    "unit": "soat"
+  },
+  {
+   "kind": "unit",
+   "page": 92,
+   "evidence": "2014-yilda yuborilgan xabarlarning 69 foizi spam bo'lgan.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "69",
+   "unit": "foizi"
   },
   {
    "kind": "unit",
@@ -281,6 +389,15 @@
    "grade": 11,
    "value": "2,5",
    "unit": "soat"
+  },
+  {
+   "kind": "unit",
+   "page": 144,
+   "evidence": "• Agar narx 20 foizga oshirilsa, jami oylik",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "20",
+   "unit": "foizga"
   },
   {
    "kind": "unit",

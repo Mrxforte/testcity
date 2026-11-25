@@ -41,6 +41,7 @@
  },
  "coverage": {
   "page_coverage": 0.823,
+  "text_page_coverage": 0.823,
   "fact_kind_coverage": 0.7143,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5
@@ -48,5 +49,12 @@
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
   "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 5,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan 5-nashri",
+  "file": "geografiya/5-sinf/5-sinf-geografiya.pdf",
+  "source": "content/library/books.json"
  }
 }

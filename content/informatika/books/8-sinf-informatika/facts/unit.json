@@ -1,7 +1,7 @@
 {
  "book": "8-sinf-informatika",
  "kind": "unit",
- "count": 2,
+ "count": 3,
  "items": [
   {
    "kind": "unit",
@@ -20,6 +20,15 @@
    "grade": 8,
    "value": "40",
    "unit": "minut"
+  },
+  {
+   "kind": "unit",
+   "page": 75,
+   "evidence": "o'nlab mahsulotlar bilan boyitildi. Internetdan foydalanuvchilarning taxminan 82 foizi",
+   "book": "8-sinf-informatika",
+   "grade": 8,
+   "value": "82",
+   "unit": "foizi"
   }
  ]
 }

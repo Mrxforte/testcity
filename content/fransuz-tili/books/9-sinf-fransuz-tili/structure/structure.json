@@ -1,0 +1,58 @@
+{
+ "book": "9-sinf-fransuz-tili",
+ "subject": "fransuz-tili",
+ "archetype": "skill_language",
+ "grade": 9,
+ "source": {
+  "file": "source/Fransuz-tili.txt",
+  "pages": 160,
+  "chars": 300587
+ },
+ "layers": {
+  "facts": {
+   "records": 2714,
+   "kinds": {
+    "caption": 1352,
+    "dialogue": 62,
+    "exercise": 790,
+    "figure": 3,
+    "grammar_rule": 23,
+    "passage": 37,
+    "section": 20,
+    "vocabulary": 427
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 157
+  },
+  "knowledge": {
+   "entities": 2349,
+   "relations": 2329,
+   "seeds": 0,
+   "quiz_items": 793
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 20,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9812,
+  "text_page_coverage": 0.9873,
+  "fact_kind_coverage": 0.8889,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2014,
+  "edition": 3,
+  "edition_text": "To‘ldirilgan, uchinchi nashri",
+  "file": "fransuz-tili/9-sinf/9-sinf-fransuz-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

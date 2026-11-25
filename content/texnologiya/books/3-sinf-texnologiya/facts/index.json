@@ -1,0 +1,18 @@
+{
+ "book": "3-sinf-texnologiya",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\texnologiya\\books\\3-sinf-texnologiya\\source\\Texnologiya.txt",
+ "pages": 80,
+ "kinds": {
+  "definition": 2,
+  "exercise": 5,
+  "figure": 2,
+  "material": 6,
+  "safety": 2,
+  "section": 10,
+  "technique": 22,
+  "tool": 6
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "texnologiya",
+ "archetype": "fact_extraction"
+}

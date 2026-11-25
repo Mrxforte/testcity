@@ -1,0 +1,18 @@
+{
+ "book": "3-sinf-tarbiya",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\tarbiya\\books\\3-sinf-tarbiya\\source\\Tarbiya.txt",
+ "pages": 96,
+ "kinds": {
+  "concept": 0,
+  "date": 18,
+  "definition": 9,
+  "event": 0,
+  "exercise": 295,
+  "person": 0,
+  "rule": 48,
+  "section": 12
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "tarbiya",
+ "archetype": "fact_extraction"
+}

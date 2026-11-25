@@ -1,0 +1,18 @@
+{
+ "book": "4-sinf-matematika",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\matematika\\books\\4-sinf-matematika\\source\\Matematika.txt",
+ "pages": 212,
+ "kinds": {
+  "definition": 11,
+  "figure": 25,
+  "formula": 145,
+  "problem": 1295,
+  "rule": 5,
+  "section": 1,
+  "theorem": 0,
+  "unit": 294
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "matematika",
+ "archetype": "problem_solving"
+}

@@ -19,6 +19,7 @@
   ],
   "facts_layout": "kind_files",
   "books": [
+    "10-sinf-informatika",
     "11-sinf-informatika",
     "5-sinf-informatika",
     "6-sinf-informatika",
@@ -42,11 +43,19 @@
     ]
   },
   "fact_kinds": {
-    "section": {
+    "algorithm": {
       "required": [
-        "title"
+        "name",
+        "statement"
       ],
-      "questionable": false
+      "questionable": true
+    },
+    "command": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
     },
     "definition": {
       "required": [
@@ -55,10 +64,9 @@
       ],
       "questionable": true
     },
-    "rule": {
+    "figure": {
       "required": [
-        "rule",
-        "statement"
+        "caption"
       ],
       "questionable": true
     },
@@ -74,30 +82,23 @@
       ],
       "questionable": true
     },
+    "rule": {
+      "required": [
+        "rule",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "section": {
+      "required": [
+        "title"
+      ],
+      "questionable": false
+    },
     "unit": {
       "required": [
         "value",
         "unit"
-      ],
-      "questionable": true
-    },
-    "algorithm": {
-      "required": [
-        "name",
-        "statement"
-      ],
-      "questionable": true
-    },
-    "command": {
-      "required": [
-        "name",
-        "statement"
-      ],
-      "questionable": true
-    },
-    "figure": {
-      "required": [
-        "caption"
       ],
       "questionable": true
     }
@@ -188,7 +189,8 @@
     "notes": [
       "Arxetip `problem_solving`: Formula/qoida -> parametrli masala. Matematika, informatika, fizika hisob qismi.",
       "Bilim grafi qurildi: 3236 entity, 3244 relation, 165 seed (G4).",
-      "Faktlar generic extract_structural_facts.py orqali ajratildi; knowledge/ qatlami build_knowledge_graph.py bilan qurildi (G4)."
+      "Faktlar generic extract_structural_facts.py orqali ajratildi; knowledge/ qatlami build_knowledge_graph.py bilan qurildi (G4).",
+      "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 10-sinf-informatika. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
     ]
   },
   "change_log": [
@@ -235,5 +237,8 @@
     "chunk_unit": "section",
     "min_page_coverage": 0.4,
     "min_fact_kinds": 4
-  }
+  },
+  "catalog": true,
+  "deviations": [],
+  "family": "problem"
 }

@@ -1,0 +1,58 @@
+{
+ "book": "4-sinf-tabiatshunoslik",
+ "subject": "tabiatshunoslik",
+ "archetype": "fact_extraction",
+ "grade": 4,
+ "source": {
+  "file": "source/Tabiatshunoslik.txt",
+  "pages": 120,
+  "chars": 130327
+ },
+ "layers": {
+  "facts": {
+   "records": 331,
+   "kinds": {
+    "definition": 17,
+    "exercise": 149,
+    "experiment": 4,
+    "figure": 118,
+    "process": 10,
+    "quantity": 16,
+    "section": 15,
+    "table": 2
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 100
+  },
+  "knowledge": {
+   "entities": 40,
+   "relations": 29,
+   "seeds": 20,
+   "quiz_items": 269
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 15,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.8333,
+  "text_page_coverage": 0.8333,
+  "fact_kind_coverage": 0.8889,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 5,
+  "edition_text": "Beshinchi nashr",
+  "file": "tabiatshunoslik/4-sinf/4-sinf-tabiatshunoslik.pdf",
+  "source": "content/library/books.json"
+ }
+}

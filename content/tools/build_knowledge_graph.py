@@ -42,9 +42,31 @@ DEFAULT_ENG_SUBJECT = "ingliz-tili"
 DEFAULT_RUS_SUBJECT = "rus-tili"
 # Subjects whose books are split into `section` facts by extract_structural_facts.py.
 PROBLEM_SUBJECTS = (DEFAULT_MATH_SUBJECT, DEFAULT_INFO_SUBJECT)
-LANGUAGE_SUBJECTS = (DEFAULT_ENG_SUBJECT, DEFAULT_RUS_SUBJECT)
+LANGUAGE_SUBJECTS = (DEFAULT_ENG_SUBJECT, DEFAULT_RUS_SUBJECT,
+                     "fransuz-tili", "nemis-tili", "ozbek-tili")
+# Families that share one generic entity/seed builder (RULES.md 3.5).
+FAMILY_SUBJECTS = {
+    "astronomiya": "science",
+    "tabiatshunoslik": "science",
+    "tabiiy-fanlar": "science",
+    "dunyo-dinlari-tarixi": "humanities",
+    "huquq": "humanities",
+    "manaviyat-asoslari": "humanities",
+    "milliy-istiqlol-goyasi": "humanities",
+    "odobnoma": "humanities",
+    "tarbiya": "humanities",
+    "vatan-tuygusi": "humanities",
+    "musiqa": "arts",
+    "tasviriy-sanat": "arts",
+    "chizmachilik": "arts",
+    "texnologiya": "arts",
+    "jismoniy-tarbiya": "arts",
+    "chaqiruv-tayyorgarligi": "arts",
+    "iqtisod": "economics",
+}
 SECTION_SUBJECTS = (DEFAULT_BIO_SUBJECT, DEFAULT_LIT_SUBJECT, DEFAULT_GEO_SUBJECT,
-                    DEFAULT_ONA_SUBJECT) + PROBLEM_SUBJECTS + LANGUAGE_SUBJECTS
+                    DEFAULT_ONA_SUBJECT) + PROBLEM_SUBJECTS + LANGUAGE_SUBJECTS \
+    + tuple(FAMILY_SUBJECTS)
 # A source where >2% of characters are control codes comes from a font without a
 # ToUnicode map (glyph indexes, not letters). OCR is required first (RULES.md G1).
 GLYPH_CONTROL_RATIO = 0.02
@@ -63,6 +85,26 @@ SOURCE_NAMES = {
     "informatika": "Informatika.txt",
     "ingliz-tili": "Ingliz-tili.txt",
     "rus-tili": "Rus-tili.txt",
+    "fransuz-tili": "Fransuz-tili.txt",
+    "nemis-tili": "Nemis-tili.txt",
+    "ozbek-tili": "Ozbek-tili.txt",
+    "astronomiya": "Astronomiya.txt",
+    "tabiatshunoslik": "Tabiatshunoslik.txt",
+    "tabiiy-fanlar": "Tabiiy-fanlar.txt",
+    "dunyo-dinlari-tarixi": "Dunyo-dinlari-tarixi.txt",
+    "huquq": "Huquq.txt",
+    "manaviyat-asoslari": "Manaviyat-asoslari.txt",
+    "milliy-istiqlol-goyasi": "Milliy-istiqlol-goyasi.txt",
+    "odobnoma": "Odobnoma.txt",
+    "tarbiya": "Tarbiya.txt",
+    "vatan-tuygusi": "Vatan-tuygusi.txt",
+    "musiqa": "Musiqa.txt",
+    "tasviriy-sanat": "Tasviriy-sanat.txt",
+    "chizmachilik": "Chizmachilik.txt",
+    "texnologiya": "Texnologiya.txt",
+    "jismoniy-tarbiya": "Jismoniy-tarbiya.txt",
+    "chaqiruv-tayyorgarligi": "Chaqiruv-tayyorgarligi.txt",
+    "iqtisod": "Iqtisod.txt",
 }
 INCLUDE_OCR_SEEDS = False
 # OCR corrupts formulas and symbols, so formula subjects never build questions
@@ -2133,6 +2175,38 @@ LANGUAGE_ENTITY_SPECS = (
     ("figure", "figure", "caption", ("caption",)),
     ("caption", "caption", "text", ()),
 )
+# Domain families share one generic builder: (fact kind, entity kind, name field,
+# extra data fields). Each subject keeps its own kinds; only the graph shape is shared.
+FAMILY_ENTITY_SPECS = {
+    "science": (
+        ("definition", "term", "term", ("definition",)),
+        ("law", "law", "name", ("statement",)),
+        ("process", "process", "name", ("statement",)),
+        ("experiment", "experiment", "description", ()),
+        ("quantity", "quantity", "name", ("value", "unit")),
+    ),
+    "humanities": (
+        ("definition", "term", "term", ("definition",)),
+        ("event", "event", "statement", ("year",)),
+        ("person", "person", "name", ("statement", "born", "died")),
+        ("rule", "rule", "name", ("statement",)),
+        ("concept", "concept", "name", ("statement",)),
+    ),
+    "arts": (
+        ("definition", "term", "term", ("definition",)),
+        ("tool", "tool", "name", ("purpose",)),
+        ("material", "material", "name", ("usage",)),
+        ("technique", "technique", "name", ("steps",)),
+        ("safety", "rule", "rule", ()),
+    ),
+    "economics": (
+        ("definition", "term", "term", ("definition",)),
+        ("law", "law", "name", ("statement",)),
+        ("process", "process", "name", ("statement",)),
+        ("indicator", "indicator", "name", ("value", "unit")),
+        ("statistic", "indicator", "subject", ("value", "unit")),
+    ),
+}
 
 
 def readable(text: str, minimum: int = 3) -> bool:
@@ -2206,6 +2280,31 @@ def build_problem_relations(graph: Graph, facts: dict[str, list[dict]],
             if section["topic"] == node["topic"] and section["page"] <= node["page"]:
                 graph.relate("defined_in", node["id"], section["id"])
                 break
+
+
+def build_family_entities(graph: Graph, facts: dict[str, list[dict]],
+                          page_map: list[tuple[int, dict]], family: str) -> dict[str, list[str]]:
+    """Entities for science/humanities/arts/economics books, driven by the family spec."""
+    ids: dict[str, list[str]] = defaultdict(list)
+    add_sections(graph, facts, page_map)
+    for fact_kind, entity_kind, name_field, data_fields in FAMILY_ENTITY_SPECS[family]:
+        for item in facts.get(fact_kind, []):
+            name = clean(item.get(name_field, ""))
+            evidence = clean(item.get("evidence", ""))
+            page = item.get("page")
+            if not isinstance(page, int) or len(evidence) < 12 or not readable(name):
+                continue
+            if fact_kind in ("law", "process", "rule", "concept", "technique") \
+                    and len(name) < 4:
+                continue
+            if fact_kind == "definition" and len(clean(item.get("definition", ""))) < 20:
+                continue
+            data = {field: item.get(field, "") for field in data_fields
+                    if item.get(field) not in (None, "", [])}
+            node = graph.add_entity(entity_kind, name[:90], page, evidence,
+                                    topic_for(page, page_map), source_kind=fact_kind, **data)
+            ids[entity_kind].append(node)
+    return ids
 
 
 def build_language_entities(graph: Graph, facts: dict[str, list[dict]],
@@ -2602,6 +2701,10 @@ def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], 
     elif subject in LANGUAGE_SUBJECTS:
         ids = build_language_entities(graph, facts, page_map)
         build_language_relations(graph, facts, ids)
+    elif subject in FAMILY_SUBJECTS:
+        family = FAMILY_SUBJECTS[subject]
+        ids = build_family_entities(graph, facts, page_map, family)
+        build_problem_relations(graph, facts, ids)
     else:
         ids = build_entities(graph, facts, page_map)
         add_application_nodes(graph, facts, page_map)
@@ -2632,6 +2735,8 @@ def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], 
         seeds = build_problem_seeds(graph, facts, quiz_items)
     elif subject in LANGUAGE_SUBJECTS:
         seeds = build_language_seeds(graph, facts, quiz_items)
+    elif subject in FAMILY_SUBJECTS:
+        seeds = build_problem_seeds(graph, facts, quiz_items)
     elif subject == DEFAULT_CHEM_SUBJECT:
         seeds = build_chem_seeds(graph, quiz_items)
     else:

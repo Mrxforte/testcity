@@ -1,0 +1,33 @@
+{
+ "book": "6-sinf-ingliz-tili-metodika",
+ "subject": "ingliz-tili",
+ "grade": 6,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 24,
+ "pages": 185,
+ "entities": 3982,
+ "entities_by_kind": {
+  "caption": 1189,
+  "exercise": 1933,
+  "figure": 470,
+  "passage": 69,
+  "phrase": 119,
+  "rule": 9,
+  "section": 24,
+  "topic": 24,
+  "vocabulary": 145
+ },
+ "relations": 4112,
+ "relations_by_type": {
+  "defined_in": 145,
+  "explains": 9,
+  "in_topic": 3958
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 3203,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 24
+}

@@ -1,0 +1,30 @@
+{
+ "book": "10-sinf-davlat-va-huquq",
+ "subject": "huquq",
+ "grade": 10,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 18,
+ "pages": 137,
+ "entities": 42,
+ "entities_by_kind": {
+  "concept": 5,
+  "event": 4,
+  "rule": 11,
+  "term": 10,
+  "topic": 12
+ },
+ "relations": 30,
+ "relations_by_type": {
+  "in_topic": 30
+ },
+ "seeds": 14,
+ "seeds_by_template": {
+  "definition_term": 7,
+  "term_definition": 7
+ },
+ "quiz_items": 223,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 12
+}

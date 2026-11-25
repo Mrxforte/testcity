@@ -1,0 +1,57 @@
+{
+ "book": "5-sinf-nemis-tili-metodika",
+ "subject": "nemis-tili",
+ "archetype": "skill_language",
+ "grade": 5,
+ "source": {
+  "file": "source/Nemis-tili.txt",
+  "pages": 192,
+  "chars": 292057
+ },
+ "layers": {
+  "facts": {
+   "records": 2748,
+   "kinds": {
+    "caption": 1146,
+    "dialogue": 14,
+    "exercise": 970,
+    "grammar_rule": 29,
+    "passage": 20,
+    "section": 24,
+    "vocabulary": 545
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 190
+  },
+  "knowledge": {
+   "entities": 1431,
+   "relations": 1407,
+   "seeds": 0,
+   "quiz_items": 970
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 24,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9896,
+  "text_page_coverage": 0.989,
+  "fact_kind_coverage": 0.7778,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 3,
+  "edition_text": "Qayta ishlangan 3-nashri",
+  "file": "nemis-tili/5-sinf/5-sinf-nemis-tili-metodika.pdf",
+  "source": "content/library/books.json"
+ }
+}

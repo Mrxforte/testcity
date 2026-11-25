@@ -1,0 +1,46 @@
+{
+ "book": "1-sinf-alifbe",
+ "subject": "ona-tili",
+ "archetype": "skill_language",
+ "grade": 1,
+ "source": {
+  "file": "source/1-sinf-alifbe.txt",
+  "pages": 80,
+  "chars": 23693
+ },
+ "layers": {
+  "facts": {
+   "records": 2,
+   "kinds": {
+    "section": 2
+   },
+   "kinds_total": 1,
+   "pages_with_facts": 1
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 2,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.0125,
+  "text_page_coverage": 0.0145,
+  "fact_kind_coverage": 0.1429,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 18,
+  "edition_text": "Qayta ishlangan 18-nashri",
+  "file": "ona-tili/1-sinf/1-sinf-alifbe.pdf",
+  "source": "content/library/books.json"
+ }
+}

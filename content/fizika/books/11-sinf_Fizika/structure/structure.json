@@ -1,0 +1,67 @@
+{
+ "book": "11-sinf_Fizika",
+ "subject": "fizika",
+ "archetype": "fact_extraction",
+ "grade": 11,
+ "source": {
+  "file": "source/Fizika.txt",
+  "pages": 193,
+  "chars": 338121
+ },
+ "layers": {
+  "facts": {
+   "records": 628,
+   "kinds": {
+    "application": 14,
+    "classification": 2,
+    "constant": 15,
+    "definition": 109,
+    "device": 10,
+    "experiment": 10,
+    "figure": 73,
+    "formula": 91,
+    "history": 72,
+    "lab_work": 2,
+    "law": 28,
+    "mcq": 58,
+    "phenomenon": 19,
+    "quantity": 6,
+    "relationship": 1,
+    "scientist": 107,
+    "unit": 11
+   },
+   "kinds_total": 17,
+   "pages_with_facts": 174
+  },
+  "knowledge": {
+   "entities": 378,
+   "relations": 566,
+   "seeds": 175,
+   "quiz_items": 133
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 45,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9016,
+  "text_page_coverage": 0.9062,
+  "fact_kind_coverage": 0.85,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 1,
+  "edition_text": "1-nashri",
+  "file": "fizika/11-sinf/11-sinf-fizika.pdf",
+  "source": "content/library/books.json"
+ }
+}

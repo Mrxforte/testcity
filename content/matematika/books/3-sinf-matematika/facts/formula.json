@@ -1,0 +1,687 @@
+{
+ "book": "3-sinf-matematika",
+ "kind": "formula",
+ "count": 68,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 2,
+   "evidence": "– >, <, = belgilaridan mosini qo'ying",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "– >, <, = belgilaridan mosini qo'ying",
+   "lhs": "– >, <,",
+   "rhs": "belgilaridan mosini qo'ying"
+  },
+  {
+   "kind": "formula",
+   "page": 4,
+   "evidence": "Namuna: 100 + 60 + 2 = 162.",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "Namuna: 100 + 60 + 2 = 162.",
+   "lhs": "Namuna: 100 + 60 + 2",
+   "rhs": "162."
+  },
+  {
+   "kind": "formula",
+   "page": 6,
+   "evidence": "1 km = 350 m + * m",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "1 km = 350 m + * m",
+   "lhs": "1 km",
+   "rhs": "350 m + * m"
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "9 o'nl. : 3 o'nl = 3 yoki",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "9 o'nl. : 3 o'nl = 3 yoki",
+   "lhs": "9 o'nl. : 3 o'nl",
+   "rhs": "3 yoki"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "11 : 2 = 5 (1 qold.)",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "11 : 2 = 5 (1 qold.)",
+   "lhs": "11 : 2",
+   "rhs": "5 (1 qold.)"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "11 : 3 = 3 (2 qold.)",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "11 : 3 = 3 (2 qold.)",
+   "lhs": "11 : 3",
+   "rhs": "3 (2 qold.)"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "11 : 4 = 2 (3 qold.)",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "11 : 4 = 2 (3 qold.)",
+   "lhs": "11 : 4",
+   "rhs": "2 (3 qold.)"
+  },
+  {
+   "kind": "formula",
+   "page": 31,
+   "evidence": "chakning yuzi S = 36 cm2. Uning tomonlari",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "chakning yuzi S = 36 cm2. Uning tomonlari",
+   "lhs": "chakning yuzi S",
+   "rhs": "36 cm2. Uning tomonlari"
+  },
+  {
+   "kind": "formula",
+   "page": 31,
+   "evidence": "31 : 7 = 4 (3 qold.)",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "31 : 7 = 4 (3 qold.)",
+   "lhs": "31 : 7",
+   "rhs": "4 (3 qold.)"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "BE=3 cm, EF=6 cm siniq chiziqning uzunligini",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "BE=3 cm, EF=6 cm siniq chiziqning uzunligini",
+   "lhs": "BE",
+   "rhs": "3 cm, EF=6 cm siniq chiziqning uzunligini"
+  },
+  {
+   "kind": "formula",
+   "page": 78,
+   "evidence": "Namuna: 2000 + 40 + 3 = 2043",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "Namuna: 2000 + 40 + 3 = 2043",
+   "lhs": "Namuna: 2000 + 40 + 3",
+   "rhs": "2043"
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": "3. x · 7 = 945",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "3. x · 7 = 945",
+   "lhs": "3. x · 7",
+   "rhs": "945"
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": "257 – y = 308 : 4",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "257 – y = 308 : 4",
+   "lhs": "257 – y",
+   "rhs": "308 : 4"
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": "x · 4 = 245 – 17",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "x · 4 = 245 – 17",
+   "lhs": "x · 4",
+   "rhs": "245 – 17"
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "4. 720 – x = 1180 – 739",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "4. 720 – x = 1180 – 739",
+   "lhs": "4. 720 – x",
+   "rhs": "1180 – 739"
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "x – 2904 = 3705 + 230",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "x – 2904 = 3705 + 230",
+   "lhs": "x – 2904",
+   "rhs": "3705 + 230"
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "370 + x = 640 – 190",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "370 + x = 640 – 190",
+   "lhs": "370 + x",
+   "rhs": "640 – 190"
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "15 ∙ x = 630 : 7",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "15 ∙ x = 630 : 7",
+   "lhs": "15 ∙ x",
+   "rhs": "630 : 7"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "720 – x = 1180 – 739",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "720 – x = 1180 – 739",
+   "lhs": "720 – x",
+   "rhs": "1180 – 739"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "x – 2904 = 3705 + 230",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "x – 2904 = 3705 + 230",
+   "lhs": "x – 2904",
+   "rhs": "3705 + 230"
+  },
+  {
+   "kind": "formula",
+   "page": 103,
+   "evidence": "300 cm = 30 dm = 3 m",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "300 cm = 30 dm = 3 m",
+   "lhs": "300 cm",
+   "rhs": "30 dm = 3 m"
+  },
+  {
+   "kind": "formula",
+   "page": 103,
+   "evidence": "504 cm = 5 m 4 cm",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "504 cm = 5 m 4 cm",
+   "lhs": "504 cm",
+   "rhs": "5 m 4 cm"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "10000 dm = 1000 m = 1 km",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "10000 dm = 1000 m = 1 km",
+   "lhs": "10000 dm",
+   "rhs": "1000 m = 1 km"
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "1 kg = 1000 g.",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "1 kg = 1000 g.",
+   "lhs": "1 kg",
+   "rhs": "1000 g."
+  },
+  {
+   "kind": "formula",
+   "page": 113,
+   "evidence": "chizib, ifoda tuzing. x = 7000 bo'lganda ifodaning",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "chizib, ifoda tuzing. x = 7000 bo'lganda ifodaning",
+   "lhs": "chizib, ifoda tuzing. x",
+   "rhs": "7000 bo'lganda ifodaning"
+  },
+  {
+   "kind": "formula",
+   "page": 119,
+   "evidence": "chunki 5 < 8, 5 = 5.",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "chunki 5 < 8, 5 = 5.",
+   "lhs": "chunki 5 < 8, 5",
+   "rhs": "5."
+  },
+  {
+   "kind": "formula",
+   "page": 119,
+   "evidence": "6 = 4 tengsizliklar noto'g'ri.",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "6 = 4 tengsizliklar noto'g'ri.",
+   "lhs": "6",
+   "rhs": "4 tengsizliklar noto'g'ri."
+  },
+  {
+   "kind": "formula",
+   "page": 128,
+   "evidence": "Namuna: 4 ∙ 10 = 40.",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "Namuna: 4 ∙ 10 = 40.",
+   "lhs": "Namuna: 4 ∙ 10",
+   "rhs": "40."
+  },
+  {
+   "kind": "formula",
+   "page": 130,
+   "evidence": "d + d + d = x",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "d + d + d = x",
+   "lhs": "d + d + d",
+   "rhs": "x"
+  },
+  {
+   "kind": "formula",
+   "page": 134,
+   "evidence": "x ∙ 2 = 1102",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "x ∙ 2 = 1102",
+   "lhs": "x ∙ 2",
+   "rhs": "1102"
+  },
+  {
+   "kind": "formula",
+   "page": 134,
+   "evidence": "4 ∙ x = 3244",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "4 ∙ x = 3244",
+   "lhs": "4 ∙ x",
+   "rhs": "3244"
+  },
+  {
+   "kind": "formula",
+   "page": 134,
+   "evidence": "x ∙ 6 = 7566",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "x ∙ 6 = 7566",
+   "lhs": "x ∙ 6",
+   "rhs": "7566"
+  },
+  {
+   "kind": "formula",
+   "page": 137,
+   "evidence": "Namuna: — m = 100 cm",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "Namuna: — m = 100 cm",
+   "lhs": "Namuna: — m",
+   "rhs": "100 cm"
+  },
+  {
+   "kind": "formula",
+   "page": 139,
+   "evidence": "Namuna: 11 : 2 = = 5",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "Namuna: 11 : 2 = = 5",
+   "lhs": "Namuna: 11 : 2",
+   "rhs": "= 5"
+  },
+  {
+   "kind": "formula",
+   "page": 139,
+   "evidence": "Namuna: 19 : 2 = = 9",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "Namuna: 19 : 2 = = 9",
+   "lhs": "Namuna: 19 : 2",
+   "rhs": "= 9"
+  },
+  {
+   "kind": "formula",
+   "page": 152,
+   "evidence": "laymiz, 1 : 2 = 1",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "laymiz, 1 : 2 = 1",
+   "lhs": "laymiz, 1 : 2",
+   "rhs": "1"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "3 ∙ x = 5415",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "3 ∙ x = 5415",
+   "lhs": "3 ∙ x",
+   "rhs": "5415"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "580 : x = 29",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "580 : x = 29",
+   "lhs": "580 : x",
+   "rhs": "29"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "x ∙ 7 = 9807",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "x ∙ 7 = 9807",
+   "lhs": "x ∙ 7",
+   "rhs": "9807"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "Namuna: + = = 1",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "Namuna: + = = 1",
+   "lhs": "Namuna: +",
+   "rhs": "= 1"
+  },
+  {
+   "kind": "formula",
+   "page": 159,
+   "evidence": "Yechish: 1 cm = 10 mm.",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "Yechish: 1 cm = 10 mm.",
+   "lhs": "Yechish: 1 cm",
+   "rhs": "10 mm."
+  },
+  {
+   "kind": "formula",
+   "page": 159,
+   "evidence": "Yuzini topamiz. 10 ∙ 10 = 100 mm2.",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "Yuzini topamiz. 10 ∙ 10 = 100 mm2.",
+   "lhs": "Yuzini topamiz. 10 ∙ 10",
+   "rhs": "100 mm2."
+  },
+  {
+   "kind": "formula",
+   "page": 159,
+   "evidence": "1 cm2 = 100 mm2",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "1 cm2 = 100 mm2",
+   "lhs": "1 cm2",
+   "rhs": "100 mm2"
+  },
+  {
+   "kind": "formula",
+   "page": 160,
+   "evidence": "1 dm2 = 100 cm2",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "1 dm2 = 100 cm2",
+   "lhs": "1 dm2",
+   "rhs": "100 cm2"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "1 m2 = 10000 cm2",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "1 m2 = 10000 cm2",
+   "lhs": "1 m2",
+   "rhs": "10000 cm2"
+  },
+  {
+   "kind": "formula",
+   "page": 162,
+   "evidence": "1 cm2 = 100 mm2",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "1 cm2 = 100 mm2",
+   "lhs": "1 cm2",
+   "rhs": "100 mm2"
+  },
+  {
+   "kind": "formula",
+   "page": 162,
+   "evidence": "1 m2 = 10000 cm2",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "1 m2 = 10000 cm2",
+   "lhs": "1 m2",
+   "rhs": "10000 cm2"
+  },
+  {
+   "kind": "formula",
+   "page": 162,
+   "evidence": "1 dm2 = 10000 mm2",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "1 dm2 = 10000 mm2",
+   "lhs": "1 dm2",
+   "rhs": "10000 mm2"
+  },
+  {
+   "kind": "formula",
+   "page": 164,
+   "evidence": "1 d (sutka) = 24 h (soat)",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "1 d (sutka) = 24 h (soat)",
+   "lhs": "1 d (sutka)",
+   "rhs": "24 h (soat)"
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "2. <ABC = 140° bo'lgan burchak chizing.",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "2. <ABC = 140° bo'lgan burchak chizing.",
+   "lhs": "2. <ABC",
+   "rhs": "140° bo'lgan burchak chizing."
+  },
+  {
+   "kind": "formula",
+   "page": 174,
+   "evidence": "qismi: = 4,9",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "qismi: = 4,9",
+   "lhs": "qismi:",
+   "rhs": "4,9"
+  },
+  {
+   "kind": "formula",
+   "page": 183,
+   "evidence": "Namuna: 70 cm = 70",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "Namuna: 70 cm = 70",
+   "lhs": "Namuna: 70 cm",
+   "rhs": "70"
+  },
+  {
+   "kind": "formula",
+   "page": 183,
+   "evidence": "100 m = 0,7 m",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "100 m = 0,7 m",
+   "lhs": "100 m",
+   "rhs": "0,7 m"
+  },
+  {
+   "kind": "formula",
+   "page": 185,
+   "evidence": "x – 2461 = 5364 – 1681",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "x – 2461 = 5364 – 1681",
+   "lhs": "x – 2461",
+   "rhs": "5364 – 1681"
+  },
+  {
+   "kind": "formula",
+   "page": 185,
+   "evidence": "2356 + x = 3537 + 269",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "2356 + x = 3537 + 269",
+   "lhs": "2356 + x",
+   "rhs": "3537 + 269"
+  },
+  {
+   "kind": "formula",
+   "page": 185,
+   "evidence": "6271– x = 2347 + 257",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "6271– x = 2347 + 257",
+   "lhs": "6271– x",
+   "rhs": "2347 + 257"
+  },
+  {
+   "kind": "formula",
+   "page": 185,
+   "evidence": "x – 356 = 456 + 168",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "x – 356 = 456 + 168",
+   "lhs": "x – 356",
+   "rhs": "456 + 168"
+  },
+  {
+   "kind": "formula",
+   "page": 192,
+   "evidence": "d = 3085 c = 5",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "d = 3085 c = 5",
+   "lhs": "d",
+   "rhs": "3085 c = 5"
+  },
+  {
+   "kind": "formula",
+   "page": 192,
+   "evidence": "d = 4270 c = 7",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "d = 4270 c = 7",
+   "lhs": "d",
+   "rhs": "4270 c = 7"
+  },
+  {
+   "kind": "formula",
+   "page": 192,
+   "evidence": "d = 8652 c = 6",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "d = 8652 c = 6",
+   "lhs": "d",
+   "rhs": "8652 c = 6"
+  },
+  {
+   "kind": "formula",
+   "page": 192,
+   "evidence": "6. 570 : x + 297 = 354",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "6. 570 : x + 297 = 354",
+   "lhs": "6. 570 : x + 297",
+   "rhs": "354"
+  },
+  {
+   "kind": "formula",
+   "page": 192,
+   "evidence": "3072 + c · 8 = 3304.",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "3072 + c · 8 = 3304.",
+   "lhs": "3072 + c · 8",
+   "rhs": "3304."
+  },
+  {
+   "kind": "formula",
+   "page": 193,
+   "evidence": "2. 1971 + x : 7 = 2129",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "2. 1971 + x : 7 = 2129",
+   "lhs": "2. 1971 + x : 7",
+   "rhs": "2129"
+  },
+  {
+   "kind": "formula",
+   "page": 193,
+   "evidence": "1224 – x : 6 = 859",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "1224 – x : 6 = 859",
+   "lhs": "1224 – x : 6",
+   "rhs": "859"
+  },
+  {
+   "kind": "formula",
+   "page": 200,
+   "evidence": "x + 5164 = 7333",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "x + 5164 = 7333",
+   "lhs": "x + 5164",
+   "rhs": "7333"
+  },
+  {
+   "kind": "formula",
+   "page": 200,
+   "evidence": "4346 + x = 9545",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "4346 + x = 9545",
+   "lhs": "4346 + x",
+   "rhs": "9545"
+  },
+  {
+   "kind": "formula",
+   "page": 200,
+   "evidence": "3502 – x = 1246",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "3502 – x = 1246",
+   "lhs": "3502 – x",
+   "rhs": "1246"
+  },
+  {
+   "kind": "formula",
+   "page": 200,
+   "evidence": "x – 248 = 7356",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "expression": "x – 248 = 7356",
+   "lhs": "x – 248",
+   "rhs": "7356"
+  }
+ ]
+}

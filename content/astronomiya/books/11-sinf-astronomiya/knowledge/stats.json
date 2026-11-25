@@ -1,0 +1,31 @@
+{
+ "book": "11-sinf-astronomiya",
+ "subject": "astronomiya",
+ "grade": 11,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 22,
+ "pages": 169,
+ "entities": 230,
+ "entities_by_kind": {
+  "experiment": 58,
+  "law": 2,
+  "process": 11,
+  "quantity": 60,
+  "term": 77,
+  "topic": 22
+ },
+ "relations": 208,
+ "relations_by_type": {
+  "in_topic": 208
+ },
+ "seeds": 104,
+ "seeds_by_template": {
+  "definition_term": 52,
+  "term_definition": 52
+ },
+ "quiz_items": 464,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 22
+}

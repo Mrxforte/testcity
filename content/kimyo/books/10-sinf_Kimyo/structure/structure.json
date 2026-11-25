@@ -1,0 +1,65 @@
+{
+ "book": "10-sinf_Kimyo",
+ "subject": "kimyo",
+ "archetype": "fact_extraction",
+ "grade": 10,
+ "source": {
+  "file": "source/Kimyo.txt",
+  "pages": 160,
+  "chars": 188705
+ },
+ "layers": {
+  "facts": {
+   "records": 466,
+   "kinds": {
+    "apparatus": 31,
+    "application": 42,
+    "compound_class": 3,
+    "constant": 2,
+    "definition": 73,
+    "element_mention": 30,
+    "equation": 59,
+    "experiment": 6,
+    "history": 12,
+    "ion": 9,
+    "lab_work": 6,
+    "law": 3,
+    "property": 160,
+    "scientist": 20,
+    "substance": 10
+   },
+   "kinds_total": 15,
+   "pages_with_facts": 125
+  },
+  "knowledge": {
+   "entities": 391,
+   "relations": 403,
+   "seeds": 0,
+   "quiz_items": 6
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 35,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.7812,
+  "text_page_coverage": 0.7812,
+  "fact_kind_coverage": 0.625,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 1,
+  "edition_text": "1-nashri. - T.: G'afur G'ulom nomidagi nashriyot-matbaa ijodiy uyi, 2017. - 160 b.",
+  "file": "kimyo/10-sinf/10-sinf-organik-kimyo.pdf",
+  "source": "content/library/books.json"
+ }
+}

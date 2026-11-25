@@ -1,0 +1,18 @@
+{
+ "book": "6-sinf-vatan-tuygusi",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\vatan-tuygusi\\books\\6-sinf-vatan-tuygusi\\source\\Vatan-tuygusi.txt",
+ "pages": 120,
+ "kinds": {
+  "concept": 38,
+  "date": 144,
+  "definition": 21,
+  "event": 4,
+  "exercise": 321,
+  "person": 0,
+  "rule": 14,
+  "section": 15
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "vatan-tuygusi",
+ "archetype": "fact_extraction"
+}

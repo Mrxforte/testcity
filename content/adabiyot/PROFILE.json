@@ -2,7 +2,7 @@
   "code": "adabiyot",
   "name": "Adabiyot",
   "version": "1.2.0",
-  "updated": "2026-11-21",
+  "updated": "2026-11-25",
   "status": "questions",
   "category": "humanities",
   "catalog_subject": "adabiyot",
@@ -18,7 +18,9 @@
   ],
   "facts_layout": "kind_files",
   "books": [
+    "10-sinf-adabiyot-1-qism",
     "10-sinf-adabiyot-2-qism",
+    "11-sinf-adabiyot",
     "5-sinf-adabiyot",
     "6-sinf-adabiyot-1-qism",
     "6-sinf-adabiyot-2-qism",
@@ -62,6 +64,20 @@
       "required": [
         "task",
         "number"
+      ],
+      "questionable": true
+    },
+    "genre": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "hero": {
+      "required": [
+        "name",
+        "statement"
       ],
       "questionable": true
     },
@@ -124,24 +140,10 @@
       ],
       "questionable": true
     },
-    "genre": {
-      "required": [
-        "name",
-        "statement"
-      ],
-      "questionable": true
-    },
     "work_genre": {
       "required": [
         "title",
         "genre"
-      ],
-      "questionable": true
-    },
-    "hero": {
-      "required": [
-        "name",
-        "statement"
       ],
       "questionable": true
     }
@@ -249,13 +251,13 @@
     "graph": "content/tools/build_knowledge_graph.py",
     "commands": [
       "python content/tools/pdf_to_text.py --pdf <pdf> --subject adabiyot --book <kitob>",
-      "python content/tools/extract_literature_facts.py --book <kitob>"
+      "python content/tools/extract_literature_facts.py --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject adabiyot",
+      "python content/tools/build_book_structure.py --subject adabiyot"
     ]
   },
   "quality": {
-    "ocr_books": [
-      "8-sinf-adabiyot"
-    ],
+    "ocr_books": [],
     "notes": [
       "Graf va seeds qurilgan; `active` uchun sifat qarzlari yopilishi kerak.",
       "Ba'zi kitoblarda `source/topics.json` yo'q (matn bo'linmagan) — profil `source_requirements.topics=false`.",
@@ -283,5 +285,22 @@
       "date": "2026-11-21",
       "change": "8-sinf skan OCR qilindi va quvurga ulandi."
     }
-  ]
+  ],
+  "structure": {
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.5,
+    "min_fact_kinds": 5
+  },
+  "catalog": true,
+  "deviations": [
+    {
+      "code": "generator",
+      "value": "book_bank",
+      "reason": "Kitob bo'yicha katta deterministik bank hali yig'ilmagan: savollar graf seed shablonlaridan quriladi (seed_templates)."
+    }
+  ],
+  "family": "humanities"
 }

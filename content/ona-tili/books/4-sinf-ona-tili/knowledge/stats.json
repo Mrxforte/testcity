@@ -1,0 +1,34 @@
+{
+ "book": "4-sinf-ona-tili",
+ "subject": "ona-tili",
+ "grade": 4,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 43,
+ "pages": 188,
+ "entities": 206,
+ "entities_by_kind": {
+  "exercise": 98,
+  "question": 4,
+  "rule": 13,
+  "section": 43,
+  "term": 7,
+  "topic": 41
+ },
+ "relations": 163,
+ "relations_by_type": {
+  "defined_in": 7,
+  "explains": 13,
+  "in_topic": 143
+ },
+ "seeds": 27,
+ "seeds_by_template": {
+  "definition_term": 7,
+  "rule_topic": 13,
+  "term_definition": 7
+ },
+ "quiz_items": 99,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 41
+}

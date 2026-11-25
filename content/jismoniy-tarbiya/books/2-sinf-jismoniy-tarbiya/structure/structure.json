@@ -1,0 +1,57 @@
+{
+ "book": "2-sinf-jismoniy-tarbiya",
+ "subject": "jismoniy-tarbiya",
+ "archetype": "fact_extraction",
+ "grade": 2,
+ "source": {
+  "file": "source/Jismoniy-tarbiya.txt",
+  "pages": 136,
+  "chars": 83642
+ },
+ "layers": {
+  "facts": {
+   "records": 393,
+   "kinds": {
+    "definition": 9,
+    "exercise": 175,
+    "figure": 147,
+    "safety": 2,
+    "section": 17,
+    "technique": 30,
+    "tool": 13
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 109
+  },
+  "knowledge": {
+   "entities": 18,
+   "relations": 11,
+   "seeds": 0,
+   "quiz_items": 323
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 17,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.8015,
+  "text_page_coverage": 0.8258,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 5,
+  "edition_text": "Qayta ishlangan beshinchi nashri",
+  "file": "jismoniy-tarbiya/2-sinf/2-sinf-jismoniy-tarbiya.pdf",
+  "source": "content/library/books.json"
+ }
+}

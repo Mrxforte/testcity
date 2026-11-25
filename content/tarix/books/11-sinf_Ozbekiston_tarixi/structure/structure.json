@@ -1,0 +1,51 @@
+{
+ "book": "11-sinf_Ozbekiston_tarixi",
+ "subject": "tarix",
+ "archetype": "fact_extraction",
+ "grade": 11,
+ "source": {
+  "file": "source/Ozbekiston_tarixi.txt",
+  "pages": 144,
+  "chars": 291867
+ },
+ "layers": {
+  "facts": {
+   "records": 524,
+   "kinds": {
+    "cause": 88,
+    "date_event": 164,
+    "number": 43,
+    "person": 84,
+    "place": 54,
+    "term": 91
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 22
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 22,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.1528,
+  "text_page_coverage": 0.1528,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 1,
+  "edition_text": "1-nashri",
+  "file": "tarix/11-sinf/11-sinf-ozbekiston-tarixi.pdf",
+  "source": "content/library/books.json"
+ }
+}

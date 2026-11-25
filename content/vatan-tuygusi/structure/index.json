@@ -1,0 +1,29 @@
+{
+ "subject": "vatan-tuygusi",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "6-sinf-vatan-tuygusi",
+   "grade": 6,
+   "year": 2015,
+   "edition": 7,
+   "pages": 120,
+   "page_coverage": 0.875,
+   "text_page_coverage": 0.875,
+   "fact_kinds": 7,
+   "chunks": 15,
+   "chars": 158253,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 120,
+  "chunks": 15,
+  "chars": 158253,
+  "ready_books": 1
+ }
+}

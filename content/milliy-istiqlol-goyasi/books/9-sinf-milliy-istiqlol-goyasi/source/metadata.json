@@ -1,0 +1,23 @@
+{
+ "year": 2015,
+ "edition": 7,
+ "edition_text": "Qayta ishlangan va to‘ldirilgan 7-nashri",
+ "pages": 128,
+ "file": "milliy-istiqlol-goyasi/9-sinf/9-sinf-milliy-istiqlol-goyasi.pdf",
+ "year_source": "title_page",
+ "year_confidence": "high",
+ "source": "content/library/books.json",
+ "candidates": [
+  {
+   "file": "milliy-goya/9-sinf/9-sinf-milliy-istiqlol-goyasi.pdf",
+   "year": 2015,
+   "edition": 7
+  },
+  {
+   "file": "milliy-istiqlol-goyasi/9-sinf/9-sinf-milliy-istiqlol-goyasi.pdf",
+   "year": 2015,
+   "edition": 7
+  }
+ ],
+ "ambiguous": true
+}

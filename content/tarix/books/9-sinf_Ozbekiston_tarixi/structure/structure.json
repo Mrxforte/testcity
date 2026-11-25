@@ -1,0 +1,51 @@
+{
+ "book": "9-sinf_Ozbekiston_tarixi",
+ "subject": "tarix",
+ "archetype": "fact_extraction",
+ "grade": 9,
+ "source": {
+  "file": "source/Ozbekiston_tarixi.txt",
+  "pages": 160,
+  "chars": 322175
+ },
+ "layers": {
+  "facts": {
+   "records": 850,
+   "kinds": {
+    "cause": 125,
+    "date_event": 271,
+    "number": 55,
+    "person": 141,
+    "place": 102,
+    "term": 156
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 37
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 37,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.2313,
+  "text_page_coverage": 0.2313,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 3,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan uchinchi nashr",
+  "file": "tarix/9-sinf/9-sinf-ozbekiston-tarixi.pdf",
+  "source": "content/library/books.json"
+ }
+}

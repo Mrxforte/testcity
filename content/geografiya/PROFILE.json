@@ -2,7 +2,7 @@
   "code": "geografiya",
   "name": "Geografiya",
   "version": "1.2.0",
-  "updated": "2026-11-22",
+  "updated": "2026-11-25",
   "status": "questions",
   "category": "natural",
   "catalog_subject": "geografiya",
@@ -236,7 +236,6 @@
   },
   "references": [],
   "structure": {
-    "required": true,
     "artifact": "structure/structure.json",
     "chunks": "structure/chunks.jsonl",
     "index": "structure/index.json",
@@ -249,9 +248,10 @@
     "extractor": "content/tools/extract_geography_facts.py",
     "graph": "content/tools/build_knowledge_graph.py",
     "commands": [
-      "python content/tools/pdf_to_text.py --pdf <pdf> --subject geografiya --book <kitob> --drop-watermark",
-      "python content/tools/extract_geography_facts.py --book <kitob> --pdf <pdf>",
-      "python content/tools/build_knowledge_graph.py --subject geografiya"
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject geografiya --book <kitob>",
+      "python content/tools/extract_geography_facts.py --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject geografiya",
+      "python content/tools/build_book_structure.py --subject geografiya"
     ]
   },
   "quality": {
@@ -286,5 +286,8 @@
       "date": "2026-11-22",
       "change": "U10 / 3.8: `structure/` qatlami qo'shildi ? har bir kitob uchun structure.json (qamrov manifesti) va chunks.jsonl (313 bo'lak), fan indeksi structure/index.json. AI training/deep research uchun tayyor."
     }
-  ]
+  ],
+  "catalog": true,
+  "deviations": [],
+  "family": "science"
 }

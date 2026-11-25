@@ -1,0 +1,88 @@
+{
+ "book": "3-sinf-matematika",
+ "kind": "rule",
+ "count": 9,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 7,
+   "evidence": "Qo'shishning guruhlash xossasi",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "rule": "xossasi",
+   "statement": "Qo'shishning guruhlash xossasi"
+  },
+  {
+   "kind": "rule",
+   "page": 11,
+   "evidence": "almashtirish xossasi",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "rule": "xossasi",
+   "statement": "almashtirish xossasi"
+  },
+  {
+   "kind": "rule",
+   "page": 21,
+   "evidence": "ko'paytiriladi. Bu qoida sonni yig'indiga",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "rule": "qoida",
+   "statement": "ko'paytiriladi. Bu qoida sonni yig'indiga"
+  },
+  {
+   "kind": "rule",
+   "page": 21,
+   "evidence": "qoida son­ni yig'indiga ko'payti­rish uchun",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "rule": "qoida",
+   "statement": "qoida son­ni yig'indiga ko'payti­rish uchun"
+  },
+  {
+   "kind": "rule",
+   "page": 36,
+   "evidence": "Ko'paytuvchilarning o'rnini almashtirish xossa­",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "rule": "xossa",
+   "statement": "Ko'paytuvchilarning o'rnini almashtirish xossa­"
+  },
+  {
+   "kind": "rule",
+   "page": 39,
+   "evidence": "Masala yechimini topishga doir algoritm to'g'ri",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "rule": "algoritm",
+   "statement": "Masala yechimini topishga doir algoritm to'g'ri"
+  },
+  {
+   "kind": "rule",
+   "page": 43,
+   "evidence": "2. Algoritm bo'yicha amallarni bajarib, natijani",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "rule": "Algoritm",
+   "statement": "2. Algoritm bo'yicha amallarni bajarib, natijani"
+  },
+  {
+   "kind": "rule",
+   "page": 67,
+   "evidence": "Algoritm – bu har qanday matematik masala-",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "rule": "Algoritm",
+   "statement": "Algoritm – bu har qanday matematik masala-"
+  },
+  {
+   "kind": "rule",
+   "page": 102,
+   "evidence": "3. Algoritm bo'yicha amallarni bajarib, natijani toping:",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "rule": "Algoritm",
+   "statement": "3. Algoritm bo'yicha amallarni bajarib, natijani toping:"
+  }
+ ]
+}

@@ -37,6 +37,7 @@
  },
  "coverage": {
   "page_coverage": 0.6958,
+  "text_page_coverage": 0.6958,
   "fact_kind_coverage": 0.75,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 4
@@ -44,5 +45,12 @@
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
   "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 2,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan 2- nashri",
+  "file": "matematika/6-sinf/6-sinf-matematika.pdf",
+  "source": "content/library/books.json"
  }
 }

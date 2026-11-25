@@ -1,0 +1,18 @@
+{
+ "book": "3-sinf-tasviriy-sanat",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\tasviriy-sanat\\books\\3-sinf-tasviriy-sanat\\source\\Tasviriy-sanat.txt",
+ "pages": 144,
+ "kinds": {
+  "definition": 15,
+  "exercise": 161,
+  "figure": 56,
+  "material": 14,
+  "safety": 0,
+  "section": 21,
+  "technique": 35,
+  "tool": 2
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "tasviriy-sanat",
+ "archetype": "fact_extraction"
+}

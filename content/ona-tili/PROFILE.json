@@ -2,7 +2,7 @@
   "code": "ona-tili",
   "name": "Ona tili",
   "version": "1.0.0",
-  "updated": "2026-11-22",
+  "updated": "2026-11-25",
   "status": "questions",
   "category": "language",
   "catalog_subject": "ona-tili",
@@ -19,8 +19,22 @@
   ],
   "facts_layout": "kind_files",
   "books": [
+    "1-sinf-alifbe",
+    "1-sinf-nutq-ostirish-maxsus",
+    "1-sinf-ona-tili",
+    "1-sinf-oqish",
+    "1-sinf-yozuv-daftari",
     "10-sinf-ona-tili",
+    "11-sinf-ona-tili-1-qism",
     "11-sinf-ona-tili-2-qism",
+    "2-sinf-ona-tili",
+    "2-sinf-oqish",
+    "3-sinf-ona-tili",
+    "3-sinf-oqish",
+    "3-sinf-oqish-metodika",
+    "4-sinf-ona-tili",
+    "4-sinf-oqish",
+    "4-sinf-oqish-metodika",
     "5-sinf-ona-tili",
     "6-sinf-ona-tili",
     "7-sinf-ona-tili",
@@ -60,12 +74,6 @@
     "blocked_quality": []
   },
   "fact_kinds": {
-    "section": {
-      "required": [
-        "title"
-      ],
-      "questionable": false
-    },
     "definition": {
       "required": [
         "term",
@@ -73,20 +81,14 @@
       ],
       "questionable": true
     },
-    "rule": {
+    "example": {
       "required": [
-        "statement"
-      ],
-      "questionable": true
-    },
-    "exercise": {
-      "required": [
-        "task",
-        "number"
+        "marker",
+        "text"
       ],
       "questionable": false
     },
-    "task": {
+    "exercise": {
       "required": [
         "task",
         "number"
@@ -100,10 +102,22 @@
       ],
       "questionable": false
     },
-    "example": {
+    "rule": {
       "required": [
-        "marker",
-        "text"
+        "statement"
+      ],
+      "questionable": true
+    },
+    "section": {
+      "required": [
+        "title"
+      ],
+      "questionable": false
+    },
+    "task": {
+      "required": [
+        "task",
+        "number"
       ],
       "questionable": false
     }
@@ -166,9 +180,9 @@
       "stats.json"
     ],
     "seed_templates": [
-      "term_definition",
       "definition_term",
-      "rule_topic"
+      "rule_topic",
+      "term_definition"
     ]
   },
   "references": [],
@@ -177,17 +191,23 @@
     "extractor": "content/tools/extract_ona_tili_facts.py",
     "graph": "content/tools/build_knowledge_graph.py",
     "commands": [
-      "python content/tools/pdf_to_text.py --pdf <pdf> --subject ona-tili --book <kitob> --drop-watermark --repair-glyphs",
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject ona-tili --book <kitob>",
       "python content/tools/extract_ona_tili_facts.py --book <kitob>",
-      "python content/tools/build_knowledge_graph.py --subject ona-tili"
+      "python content/tools/build_knowledge_graph.py --subject ona-tili",
+      "python content/tools/build_book_structure.py --subject ona-tili"
     ]
   },
   "quality": {
-    "ocr_books": [],
+    "ocr_books": [
+      "1-sinf-oqish",
+      "1-sinf-yozuv-daftari",
+      "3-sinf-ona-tili"
+    ],
     "notes": [
       "7 darslik (5-11-sinf) matnga aylantirilgan; false-bold sarlavhalar va ligatura bo'shliqlari `pdf_to_text.py --repair-glyphs` bilan tuzatilgan.",
       "6-9-sinf kitoblarida shrift ToUnicode xatosi bor (qo‘shimñhalari, gaðlar, NISBAÒI) — ekstraktor yuklashda tuzatadi.",
-      "`definition` faqat tilshunoslik markeri bor va kitobda kamida ikki marta uchraydigan atamalar uchun yoziladi (R1/R4)."
+      "`definition` faqat tilshunoslik markeri bor va kitobda kamida ikki marta uchraydigan atamalar uchun yoziladi (R1/R4).",
+      "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-oqish, 1-sinf-yozuv-daftari, 3-sinf-ona-tili. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
     ]
   },
   "change_log": [
@@ -201,5 +221,15 @@
       "date": "2026-11-22",
       "change": "7 darslik matnga aylantirildi, faktlar ajratildi va bilim grafi qurildi (614 seed)."
     }
-  ]
+  ],
+  "structure": {
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.4,
+    "min_fact_kinds": 2
+  },
+  "catalog": true,
+  "family": "language"
 }

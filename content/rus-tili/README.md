@@ -32,17 +32,19 @@ content/rus-tili/
 
 ## Kitoblar (qamrov va chunklar)
 
-| Kitob | Bet | Chunk | Qamrov | Fakt turi | Tayyor |
-|---|---|---|---|---|---|
-| `10-sinf-rus-tili` | 192 | 24 | 0.97 | 7 | ✅ |
-| `11-sinf-rus-tili` | 192 | 24 | 0.95 | 8 | ✅ |
-| `5-sinf-rus-tili` | 225 | 34 | 0.96 | 8 | ✅ |
-| `6-sinf-rus-tili` | 176 | 19 | 0.94 | 8 | ✅ |
-| `7-sinf-rus-tili` | 176 | 22 | 0.97 | 7 | ✅ |
-| `8-sinf-rus-tili-uz` | 144 | 18 | 0.82 | 5 | ✅ |
-| `9-sinf-rus-tili` | 160 | 20 | 0.99 | 8 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Fakt turi | Tayyor |
+|---|---|---|---|---|---|---|
+| `10-sinf-rus-tili` | 2017 | 192 | 24 | 0.97 | 7 | ✅ |
+| `11-sinf-rus-tili` | 2018 | 192 | 24 | 0.95 | 8 | ✅ |
+| `5-sinf-rus-tili` | 2020 | 225 | 34 | 0.96 | 8 | ✅ |
+| `6-sinf-rus-tili` | 2017 | 176 | 19 | 0.94 | 8 | ✅ |
+| `7-sinf-rus-tili` | 2017 | 176 | 22 | 0.97 | 7 | ✅ |
+| `8-sinf-rus-tili-uz` | 2022 | 144 | 18 | 0.82 | 5 | ✅ |
+| `9-sinf-rus-tili` | 2019 | 160 | 20 | 0.99 | 8 | ✅ |
 
 Jami: **7/7** kitob `training.ready` (section birligida 161 chunk, 1265 bet).
+Nashr yillari `content/library/books.json` inventaridan (`source/metadata.json`,
+`structure/structure.json` dagi `edition` bloki).
 
 ## Bilim grafi va savollar
 

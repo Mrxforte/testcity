@@ -1,0 +1,57 @@
+{
+ "book": "9-sinf-nemis-tili",
+ "subject": "nemis-tili",
+ "archetype": "skill_language",
+ "grade": 9,
+ "source": {
+  "file": "source/Nemis-tili.txt",
+  "pages": 160,
+  "chars": 218911
+ },
+ "layers": {
+  "facts": {
+   "records": 1917,
+   "kinds": {
+    "caption": 883,
+    "exercise": 846,
+    "figure": 3,
+    "grammar_rule": 4,
+    "passage": 2,
+    "section": 20,
+    "vocabulary": 159
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 154
+  },
+  "knowledge": {
+   "entities": 1875,
+   "relations": 1855,
+   "seeds": 0,
+   "quiz_items": 849
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 20,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9625,
+  "text_page_coverage": 0.9623,
+  "fact_kind_coverage": 0.7778,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2014,
+  "edition": 3,
+  "edition_text": "Uchinchi nashr",
+  "file": "nemis-tili/9-sinf/9-sinf-nemis-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

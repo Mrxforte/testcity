@@ -1,0 +1,34 @@
+{
+ "book": "1-sinf-matematika",
+ "subject": "matematika",
+ "grade": 1,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 20,
+ "pages": 153,
+ "entities": 125,
+ "entities_by_kind": {
+  "figure": 30,
+  "formula": 7,
+  "rule": 1,
+  "section": 20,
+  "term": 5,
+  "theorem": 1,
+  "topic": 20,
+  "unit": 41
+ },
+ "relations": 110,
+ "relations_by_type": {
+  "defined_in": 5,
+  "in_topic": 105
+ },
+ "seeds": 10,
+ "seeds_by_template": {
+  "definition_term": 5,
+  "term_definition": 5
+ },
+ "quiz_items": 642,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 20
+}

@@ -1,0 +1,51 @@
+{
+ "book": "8-sinf_Jahon_tarixi",
+ "subject": "tarix",
+ "archetype": "fact_extraction",
+ "grade": 8,
+ "source": {
+  "file": "source/Jahon_tarixi.txt",
+  "pages": 160,
+  "chars": 291675
+ },
+ "layers": {
+  "facts": {
+   "records": 768,
+   "kinds": {
+    "cause": 119,
+    "date_event": 262,
+    "number": 45,
+    "person": 122,
+    "place": 84,
+    "term": 136
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 32
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 32,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.2,
+  "text_page_coverage": 0.2,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 4,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan to‘rtinchi nashri",
+  "file": "tarix/8-sinf/8-sinf-jahon-tarixi.pdf",
+  "source": "content/library/books.json"
+ }
+}

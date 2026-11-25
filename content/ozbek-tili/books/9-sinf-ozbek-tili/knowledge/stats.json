@@ -1,0 +1,30 @@
+{
+ "book": "9-sinf-ozbek-tili",
+ "subject": "ozbek-tili",
+ "grade": 9,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 16,
+ "pages": 121,
+ "entities": 1863,
+ "entities_by_kind": {
+  "caption": 451,
+  "dialogue": 73,
+  "exercise": 496,
+  "figure": 6,
+  "passage": 127,
+  "rule": 4,
+  "topic": 16,
+  "vocabulary": 690
+ },
+ "relations": 1847,
+ "relations_by_type": {
+  "in_topic": 1847
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 504,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 16
+}

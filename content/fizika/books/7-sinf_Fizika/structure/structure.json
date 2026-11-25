@@ -1,0 +1,66 @@
+{
+ "book": "7-sinf_Fizika",
+ "subject": "fizika",
+ "archetype": "fact_extraction",
+ "grade": 7,
+ "source": {
+  "file": "source/Fizika.txt",
+  "pages": 170,
+  "chars": 317895
+ },
+ "layers": {
+  "facts": {
+   "records": 388,
+   "kinds": {
+    "application": 9,
+    "constant": 21,
+    "definition": 94,
+    "device": 2,
+    "experiment": 11,
+    "figure": 73,
+    "formula": 66,
+    "history": 10,
+    "lab_work": 1,
+    "law": 33,
+    "mcq": 8,
+    "quantity": 14,
+    "relationship": 2,
+    "scientist": 29,
+    "table": 3,
+    "unit": 12
+   },
+   "kinds_total": 16,
+   "pages_with_facts": 137
+  },
+  "knowledge": {
+   "entities": 285,
+   "relations": 385,
+   "seeds": 112,
+   "quiz_items": 85
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 35,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.8059,
+  "text_page_coverage": 0.8059,
+  "fact_kind_coverage": 0.8,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 4,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan to‘rtinchi nashri",
+  "file": "fizika/7-sinf/7-sinf-fizika.pdf",
+  "source": "content/library/books.json"
+ }
+}

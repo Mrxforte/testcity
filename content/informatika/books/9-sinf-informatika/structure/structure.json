@@ -40,6 +40,7 @@
  },
  "coverage": {
   "page_coverage": 0.9561,
+  "text_page_coverage": 0.9643,
   "fact_kind_coverage": 1.0,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 4
@@ -47,5 +48,10 @@
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
   "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "file": "informatika/9-sinf/9-sinf-informatika.pdf",
+  "source": "content/library/books.json"
  }
 }

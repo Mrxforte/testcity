@@ -1,0 +1,23 @@
+{
+ "year": 2018,
+ "edition": 1,
+ "edition_text": "1-nashri",
+ "pages": 144,
+ "file": "tadbirkorlik/11-sinf/11-sinf-tadbirkorlik.pdf",
+ "year_source": "title_page",
+ "year_confidence": "high",
+ "source": "content/library/books.json",
+ "candidates": [
+  {
+   "file": "iqtisodiy-bilim-asoslari/11-sinf/11-sinf-tadbirkorlik.pdf",
+   "year": 2018,
+   "edition": 1
+  },
+  {
+   "file": "tadbirkorlik/11-sinf/11-sinf-tadbirkorlik.pdf",
+   "year": 2018,
+   "edition": 1
+  }
+ ],
+ "ambiguous": true
+}

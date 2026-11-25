@@ -1,0 +1,19 @@
+{
+ "book": "2-sinf-atrofimizdagi-olam",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\tabiatshunoslik\\books\\2-sinf-atrofimizdagi-olam\\source\\Tabiatshunoslik.txt",
+ "pages": 104,
+ "kinds": {
+  "definition": 15,
+  "exercise": 153,
+  "experiment": 5,
+  "figure": 92,
+  "law": 0,
+  "process": 2,
+  "quantity": 2,
+  "section": 13,
+  "table": 2
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "tabiatshunoslik",
+ "archetype": "fact_extraction"
+}

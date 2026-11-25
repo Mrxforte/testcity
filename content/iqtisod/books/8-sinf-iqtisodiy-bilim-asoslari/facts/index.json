@@ -1,0 +1,17 @@
+{
+ "book": "8-sinf-iqtisodiy-bilim-asoslari",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\iqtisod\\books\\8-sinf-iqtisodiy-bilim-asoslari\\source\\Iqtisod.txt",
+ "pages": 160,
+ "kinds": {
+  "definition": 169,
+  "exercise": 666,
+  "indicator": 4,
+  "law": 59,
+  "process": 437,
+  "section": 20,
+  "statistic": 4
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "iqtisod",
+ "archetype": "fact_extraction"
+}

@@ -1,0 +1,57 @@
+{
+ "book": "4-sinf-jismoniy-tarbiya",
+ "subject": "jismoniy-tarbiya",
+ "archetype": "fact_extraction",
+ "grade": 4,
+ "source": {
+  "file": "source/Jismoniy-tarbiya.txt",
+  "pages": 176,
+  "chars": 170542
+ },
+ "layers": {
+  "facts": {
+   "records": 660,
+   "kinds": {
+    "definition": 25,
+    "exercise": 261,
+    "figure": 97,
+    "safety": 9,
+    "section": 22,
+    "technique": 151,
+    "tool": 95
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 146
+  },
+  "knowledge": {
+   "entities": 32,
+   "relations": 22,
+   "seeds": 3,
+   "quiz_items": 358
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 22,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.8295,
+  "text_page_coverage": 0.8735,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 7,
+  "edition_text": "Yettinchi nashri",
+  "file": "jismoniy-tarbiya/4-sinf/4-sinf-jismoniy-tarbiya.pdf",
+  "source": "content/library/books.json"
+ }
+}

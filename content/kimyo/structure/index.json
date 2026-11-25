@@ -1,0 +1,81 @@
+{
+ "subject": "kimyo",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "10-sinf_Kimyo",
+   "grade": 10,
+   "year": 2017,
+   "edition": 1,
+   "pages": 160,
+   "page_coverage": 0.7812,
+   "text_page_coverage": 0.7812,
+   "fact_kinds": 15,
+   "chunks": 35,
+   "chars": 188705,
+   "ready": true
+  },
+  {
+   "book": "11-sinf_Kimyo",
+   "grade": 11,
+   "year": 2018,
+   "edition": 1,
+   "pages": 160,
+   "page_coverage": 0.9062,
+   "text_page_coverage": 0.9062,
+   "fact_kinds": 18,
+   "chunks": 26,
+   "chars": 287441,
+   "ready": true
+  },
+  {
+   "book": "7-sinf_Kimyo",
+   "grade": 7,
+   "year": 2017,
+   "edition": 5,
+   "pages": 81,
+   "page_coverage": 0.9753,
+   "text_page_coverage": 0.9875,
+   "fact_kinds": 19,
+   "chunks": 50,
+   "chars": 259762,
+   "ready": true
+  },
+  {
+   "book": "8-sinf_Kimyo",
+   "grade": 8,
+   "year": 2019,
+   "edition": 4,
+   "pages": 208,
+   "page_coverage": 0.899,
+   "text_page_coverage": 0.899,
+   "fact_kinds": 19,
+   "chunks": 44,
+   "chars": 302214,
+   "ready": true
+  },
+  {
+   "book": "9-sinf_Kimyo",
+   "grade": 9,
+   "year": 2019,
+   "edition": 4,
+   "pages": 208,
+   "page_coverage": 0.9327,
+   "text_page_coverage": 0.9327,
+   "fact_kinds": 16,
+   "chunks": 41,
+   "chars": 323207,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 5,
+  "pages": 817,
+  "chunks": 196,
+  "chars": 1361329,
+  "ready_books": 5
+ }
+}

@@ -2,7 +2,7 @@
   "code": "fizika",
   "name": "Fizika",
   "version": "1.1.0",
-  "updated": "2026-11-21",
+  "updated": "2026-11-25",
   "status": "questions",
   "category": "natural",
   "catalog_subject": "fizika",
@@ -20,6 +20,7 @@
   "books": [
     "10-sinf_Fizika",
     "11-sinf_Fizika",
+    "6-sinf-fizika-afudm",
     "6-sinf_Fizika",
     "7-sinf_Fizika",
     "8-sinf_Fizika",
@@ -46,6 +47,13 @@
     "application": {
       "required": [
         "statement"
+      ],
+      "questionable": true
+    },
+    "classification": {
+      "required": [
+        "concept",
+        "items"
       ],
       "questionable": true
     },
@@ -164,24 +172,17 @@
       ],
       "questionable": true
     },
+    "task": {
+      "required": [
+        "task"
+      ],
+      "questionable": true
+    },
     "unit": {
       "required": [
         "name",
         "symbol",
         "equivalence"
-      ],
-      "questionable": true
-    },
-    "classification": {
-      "required": [
-        "concept",
-        "items"
-      ],
-      "questionable": true
-    },
-    "task": {
-      "required": [
-        "task"
       ],
       "questionable": true
     }
@@ -275,9 +276,9 @@
       "stats.json"
     ],
     "seed_templates": [
+      "book_mcq",
       "constant_value",
       "law_scientist",
-      "book_mcq",
       "quantity_unit",
       "term_definition"
     ]
@@ -290,14 +291,12 @@
     "commands": [
       "python content/tools/pdf_to_text.py --pdf <pdf> --subject fizika --book <kitob>",
       "python content/tools/extract_physics_facts.py --book <kitob>",
-      "python content/tools/build_knowledge_graph.py --subject fizika"
+      "python content/tools/build_knowledge_graph.py --subject fizika",
+      "python content/tools/build_book_structure.py --subject fizika"
     ]
   },
   "quality": {
-    "ocr_books": [
-      "8-sinf_Fizika",
-      "9-sinf_Fizika"
-    ],
+    "ocr_books": [],
     "notes": [
       "OCR kitoblarda `problem` javoblari va `constant` qiymatlari ishonchsizroq.",
       "Sonli savollar `constant.value`/`si_value` normallashtirilgan qiymatlarga tayanadi."
@@ -314,5 +313,22 @@
       "date": "2026-11-21",
       "change": "Arxetip `fact_extraction` va generatorlar registrga bog'landi (RULES.md 3.5-3.6)."
     }
-  ]
+  ],
+  "structure": {
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.5,
+    "min_fact_kinds": 5
+  },
+  "catalog": true,
+  "deviations": [
+    {
+      "code": "generator",
+      "value": "book_bank",
+      "reason": "Kitob bo'yicha katta deterministik bank hali yig'ilmagan: savollar graf seed shablonlaridan quriladi (seed_templates)."
+    }
+  ],
+  "family": "science"
 }

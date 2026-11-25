@@ -1,0 +1,18 @@
+{
+ "book": "3-sinf-matematika",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\matematika\\books\\3-sinf-matematika\\source\\Matematika.txt",
+ "pages": 213,
+ "kinds": {
+  "definition": 17,
+  "figure": 75,
+  "formula": 68,
+  "problem": 1045,
+  "rule": 9,
+  "section": 1,
+  "theorem": 14,
+  "unit": 233
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "matematika",
+ "archetype": "problem_solving"
+}

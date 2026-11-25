@@ -1,0 +1,55 @@
+{
+ "book": "8-sinf-iqtisodiy-bilim-asoslari",
+ "subject": "iqtisod",
+ "archetype": "fact_extraction",
+ "grade": 8,
+ "source": {
+  "file": "source/Iqtisod.txt",
+  "pages": 160,
+  "chars": 286699
+ },
+ "layers": {
+  "facts": {
+   "records": 1359,
+   "kinds": {
+    "definition": 169,
+    "exercise": 666,
+    "indicator": 4,
+    "law": 59,
+    "process": 437,
+    "section": 20,
+    "statistic": 4
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 152
+  },
+  "knowledge": {
+   "entities": 61,
+   "relations": 45,
+   "seeds": 48,
+   "quiz_items": 662
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 20,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.95,
+  "text_page_coverage": 0.95,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "file": "iqtisodiy-bilim-asoslari/8-sinf/8-sinf-iqtisodiy-bilim-asoslari.pdf",
+  "source": "content/library/books.json"
+ }
+}

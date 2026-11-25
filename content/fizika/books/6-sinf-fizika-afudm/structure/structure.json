@@ -1,0 +1,64 @@
+{
+ "book": "6-sinf-fizika-afudm",
+ "subject": "fizika",
+ "archetype": "fact_extraction",
+ "grade": 6,
+ "source": {
+  "file": "source/Fizika.txt",
+  "pages": 194,
+  "chars": 336877
+ },
+ "layers": {
+  "facts": {
+   "records": 496,
+   "kinds": {
+    "application": 9,
+    "classification": 1,
+    "constant": 1,
+    "definition": 97,
+    "device": 15,
+    "experiment": 20,
+    "figure": 137,
+    "formula": 31,
+    "history": 24,
+    "lab_work": 5,
+    "law": 14,
+    "mcq": 1,
+    "phenomenon": 7,
+    "problem": 3,
+    "quantity": 7,
+    "scientist": 81,
+    "table": 6,
+    "task": 22,
+    "unit": 15
+   },
+   "kinds_total": 19,
+   "pages_with_facts": 152
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 64,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.7835,
+  "text_page_coverage": 0.7917,
+  "fact_kind_coverage": 0.95,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 2,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan ikkinchi nashr",
+  "file": "fizika/6-sinf/6-sinf-fizika-afudm.pdf",
+  "source": "content/library/books.json"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "subject": "ozbek-tili",
+ "archetype": "skill_language",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.4,
+ "min_fact_kinds": 3,
+ "books": [
+  {
+   "book": "9-sinf-ozbek-tili",
+   "grade": 9,
+   "year": 2019,
+   "edition": 4,
+   "pages": 128,
+   "page_coverage": 0.9844,
+   "text_page_coverage": 0.9844,
+   "fact_kinds": 8,
+   "chunks": 16,
+   "chars": 180217,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 128,
+  "chunks": 16,
+  "chars": 180217,
+  "ready_books": 1
+ }
+}

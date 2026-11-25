@@ -1,0 +1,31 @@
+{
+ "book": "5-sinf-tabiiy-fanlar",
+ "subject": "tabiiy-fanlar",
+ "grade": 5,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 21,
+ "pages": 161,
+ "entities": 117,
+ "entities_by_kind": {
+  "experiment": 61,
+  "law": 1,
+  "process": 9,
+  "quantity": 3,
+  "term": 24,
+  "topic": 19
+ },
+ "relations": 98,
+ "relations_by_type": {
+  "in_topic": 98
+ },
+ "seeds": 40,
+ "seeds_by_template": {
+  "definition_term": 20,
+  "term_definition": 20
+ },
+ "quiz_items": 331,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 19
+}

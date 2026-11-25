@@ -1,0 +1,31 @@
+{
+ "book": "3-sinf-oqish-metodika",
+ "subject": "ona-tili",
+ "grade": 3,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 36,
+ "pages": 165,
+ "entities": 385,
+ "entities_by_kind": {
+  "example": 1,
+  "question": 294,
+  "rule": 19,
+  "section": 34,
+  "task": 2,
+  "topic": 35
+ },
+ "relations": 369,
+ "relations_by_type": {
+  "explains": 19,
+  "in_topic": 350
+ },
+ "seeds": 18,
+ "seeds_by_template": {
+  "rule_topic": 18
+ },
+ "quiz_items": 2,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 35
+}

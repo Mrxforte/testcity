@@ -1,0 +1,58 @@
+{
+ "book": "3-sinf-tabiatshunoslik",
+ "subject": "tabiatshunoslik",
+ "archetype": "fact_extraction",
+ "grade": 3,
+ "source": {
+  "file": "source/Tabiatshunoslik.txt",
+  "pages": 128,
+  "chars": 122249
+ },
+ "layers": {
+  "facts": {
+   "records": 459,
+   "kinds": {
+    "definition": 24,
+    "exercise": 182,
+    "experiment": 10,
+    "figure": 203,
+    "process": 10,
+    "quantity": 11,
+    "section": 16,
+    "table": 3
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 118
+  },
+  "knowledge": {
+   "entities": 45,
+   "relations": 33,
+   "seeds": 24,
+   "quiz_items": 385
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 16,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9219,
+  "text_page_coverage": 0.9213,
+  "fact_kind_coverage": 0.8889,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 6,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan 6-nashri",
+  "file": "tabiatshunoslik/3-sinf/3-sinf-tabiatshunoslik.pdf",
+  "source": "content/library/books.json"
+ }
+}

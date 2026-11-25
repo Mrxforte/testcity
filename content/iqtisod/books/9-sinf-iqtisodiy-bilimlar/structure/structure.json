@@ -1,0 +1,57 @@
+{
+ "book": "9-sinf-iqtisodiy-bilimlar",
+ "subject": "iqtisod",
+ "archetype": "fact_extraction",
+ "grade": 9,
+ "source": {
+  "file": "source/Iqtisod.txt",
+  "pages": 160,
+  "chars": 294007
+ },
+ "layers": {
+  "facts": {
+   "records": 1184,
+   "kinds": {
+    "definition": 140,
+    "exercise": 655,
+    "indicator": 17,
+    "law": 22,
+    "process": 313,
+    "section": 20,
+    "statistic": 17
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 149
+  },
+  "knowledge": {
+   "entities": 84,
+   "relations": 64,
+   "seeds": 70,
+   "quiz_items": 652
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 20,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9313,
+  "text_page_coverage": 0.9313,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 4,
+  "edition_text": "To‘rtinchi nashri",
+  "file": "iqtisodiy-bilim-asoslari/9-sinf/9-sinf-iqtisodiy-bilimlar.pdf",
+  "source": "content/library/books.json"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "book": "5-sinf-fransuz-tili-daftar",
+ "subject": "fransuz-tili",
+ "archetype": "skill_language",
+ "grade": 5,
+ "source": {
+  "file": "source/Fransuz-tili.txt",
+  "pages": 160,
+  "chars": 24847
+ },
+ "layers": {
+  "facts": {
+   "records": 240,
+   "kinds": {
+    "caption": 192,
+    "exercise": 9,
+    "grammar_rule": 1,
+    "passage": 1,
+    "section": 20,
+    "vocabulary": 17
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 45
+  },
+  "knowledge": {
+   "entities": 211,
+   "relations": 197,
+   "seeds": 0,
+   "quiz_items": 9
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 20,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.2812,
+  "text_page_coverage": 0.8378,
+  "fact_kind_coverage": 0.6667,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 4,
+  "edition_text": "4- nashri",
+  "file": "fransuz-tili/5-sinf/5-sinf-fransuz-tili-daftar.pdf",
+  "source": "content/library/books.json"
+ }
+}

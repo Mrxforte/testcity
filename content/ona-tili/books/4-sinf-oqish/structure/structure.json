@@ -1,0 +1,48 @@
+{
+ "book": "4-sinf-oqish",
+ "subject": "ona-tili",
+ "archetype": "skill_language",
+ "grade": 4,
+ "source": {
+  "file": "source/4-sinf-oqish.txt",
+  "pages": 160,
+  "chars": 203623
+ },
+ "layers": {
+  "facts": {
+   "records": 145,
+   "kinds": {
+    "definition": 1,
+    "question": 105,
+    "section": 39
+   },
+   "kinds_total": 3,
+   "pages_with_facts": 79
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 39,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.4938,
+  "text_page_coverage": 0.4969,
+  "fact_kind_coverage": 0.4286,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 6,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan 6-nashri",
+  "file": "ona-tili/4-sinf/4-sinf-oqish.pdf",
+  "source": "content/library/books.json"
+ }
+}

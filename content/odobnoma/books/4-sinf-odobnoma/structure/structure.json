@@ -1,0 +1,57 @@
+{
+ "book": "4-sinf-odobnoma",
+ "subject": "odobnoma",
+ "archetype": "fact_extraction",
+ "grade": 4,
+ "source": {
+  "file": "source/Odobnoma.txt",
+  "pages": 96,
+  "chars": 102935
+ },
+ "layers": {
+  "facts": {
+   "records": 301,
+   "kinds": {
+    "concept": 8,
+    "date": 35,
+    "definition": 41,
+    "event": 2,
+    "exercise": 158,
+    "rule": 45,
+    "section": 12
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 73
+  },
+  "knowledge": {
+   "entities": 27,
+   "relations": 19,
+   "seeds": 8,
+   "quiz_items": 158
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 12,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.7604,
+  "text_page_coverage": 0.7766,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 4,
+  "edition_text": "Tuzatilgan va to‘ldirilgan to‘rtinchi nashr",
+  "file": "odobnoma/4-sinf/4-sinf-odobnoma.pdf",
+  "source": "content/library/books.json"
+ }
+}

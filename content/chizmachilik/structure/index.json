@@ -1,0 +1,29 @@
+{
+ "subject": "chizmachilik",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "9-sinf-chizmachilik",
+   "grade": 9,
+   "year": 2019,
+   "edition": 3,
+   "pages": 105,
+   "page_coverage": 0.8571,
+   "text_page_coverage": 0.9535,
+   "fact_kinds": 8,
+   "chunks": 14,
+   "chars": 122649,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 105,
+  "chunks": 14,
+  "chars": 122649,
+  "ready_books": 1
+ }
+}

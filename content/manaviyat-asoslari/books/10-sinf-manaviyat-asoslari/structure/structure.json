@@ -1,0 +1,56 @@
+{
+ "book": "10-sinf-manaviyat-asoslari",
+ "subject": "manaviyat-asoslari",
+ "archetype": "fact_extraction",
+ "grade": 10,
+ "source": {
+  "file": "source/Manaviyat-asoslari.txt",
+  "pages": 144,
+  "chars": 254929
+ },
+ "layers": {
+  "facts": {
+   "records": 538,
+   "kinds": {
+    "concept": 53,
+    "date": 50,
+    "definition": 31,
+    "exercise": 314,
+    "rule": 72,
+    "section": 18
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 134
+  },
+  "knowledge": {
+   "entities": 30,
+   "relations": 21,
+   "seeds": 8,
+   "quiz_items": 313
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 18,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9306,
+  "text_page_coverage": 0.9371,
+  "fact_kind_coverage": 0.75,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 2,
+  "edition_text": "Tuzatilgan ikkinchi nashri",
+  "file": "manaviyat-asoslari/10-sinf/10-sinf-manaviyat-asoslari.pdf",
+  "source": "content/library/books.json"
+ }
+}

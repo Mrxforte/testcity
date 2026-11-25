@@ -1,0 +1,51 @@
+{
+ "book": "7-sinf_Ozbekiston_tarixi",
+ "subject": "tarix",
+ "archetype": "fact_extraction",
+ "grade": 7,
+ "source": {
+  "file": "source/Ozbekiston_tarixi.txt",
+  "pages": 161,
+  "chars": 287890
+ },
+ "layers": {
+  "facts": {
+   "records": 1000,
+   "kinds": {
+    "cause": 155,
+    "date_event": 292,
+    "number": 65,
+    "person": 168,
+    "place": 121,
+    "term": 199
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 42
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 42,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.2609,
+  "text_page_coverage": 0.2609,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 3,
+  "edition_text": "Qayta ishlangan uchinchi nashr",
+  "file": "tarix/7-sinf/7-sinf-ozbekiston-tarixi.pdf",
+  "source": "content/library/books.json"
+ }
+}

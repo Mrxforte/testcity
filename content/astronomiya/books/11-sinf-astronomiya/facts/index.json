@@ -1,0 +1,19 @@
+{
+ "book": "11-sinf-astronomiya",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\astronomiya\\books\\11-sinf-astronomiya\\source\\Astronomiya.txt",
+ "pages": 176,
+ "kinds": {
+  "definition": 102,
+  "exercise": 243,
+  "experiment": 58,
+  "figure": 224,
+  "law": 11,
+  "process": 181,
+  "quantity": 107,
+  "section": 22,
+  "table": 4
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "astronomiya",
+ "archetype": "fact_extraction"
+}

@@ -1,0 +1,29 @@
+{
+ "subject": "jismoniy-tarbiya",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "8-sinf-jismoniy-tarbiya",
+   "grade": 8,
+   "year": 2017,
+   "edition": 3,
+   "pages": 152,
+   "page_coverage": 0.8684,
+   "text_page_coverage": 0.8859,
+   "fact_kinds": 8,
+   "chunks": 19,
+   "chars": 214287,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 152,
+  "chunks": 19,
+  "chars": 214287,
+  "ready_books": 1
+ }
+}

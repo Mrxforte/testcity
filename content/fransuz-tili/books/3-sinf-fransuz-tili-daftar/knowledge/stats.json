@@ -1,0 +1,28 @@
+{
+ "book": "3-sinf-fransuz-tili-daftar",
+ "subject": "fransuz-tili",
+ "grade": 3,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 10,
+ "pages": 73,
+ "entities": 189,
+ "entities_by_kind": {
+  "caption": 81,
+  "exercise": 75,
+  "figure": 2,
+  "passage": 4,
+  "topic": 10,
+  "vocabulary": 17
+ },
+ "relations": 179,
+ "relations_by_type": {
+  "in_topic": 179
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 105,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 10
+}

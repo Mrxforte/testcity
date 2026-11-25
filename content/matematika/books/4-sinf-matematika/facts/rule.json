@@ -1,0 +1,52 @@
+{
+ "book": "4-sinf-matematika",
+ "kind": "rule",
+ "count": 5,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 7,
+   "evidence": "3. Ifodalar ustuni qanday qonuniyat bo'yicha tuzilgan:",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "rule": "qonuniyat",
+   "statement": "3. Ifodalar ustuni qanday qonuniyat bo'yicha tuzilgan:"
+  },
+  {
+   "kind": "rule",
+   "page": 37,
+   "evidence": "guruhlash xossasi",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "rule": "xossasi",
+   "statement": "guruhlash xossasi"
+  },
+  {
+   "kind": "rule",
+   "page": 37,
+   "evidence": "2. Misollarni qo'shishning o'rin almashtirish xossa-",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "rule": "xossa",
+   "statement": "2. Misollarni qo'shishning o'rin almashtirish xossa-"
+  },
+  {
+   "kind": "rule",
+   "page": 160,
+   "evidence": "tun\" qoidasi bo'yicha bajariladi. Bunda kasrlar-",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "rule": "qoidasi",
+   "statement": "tun\" qoidasi bo'yicha bajariladi. Bunda kasrlar-"
+  },
+  {
+   "kind": "rule",
+   "page": 205,
+   "evidence": "1. Algoritm asosida masala tuzing va yeching:",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "rule": "Algoritm",
+   "statement": "1. Algoritm asosida masala tuzing va yeching:"
+  }
+ ]
+}

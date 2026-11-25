@@ -3,7 +3,7 @@
   "name": "Matematika",
   "version": "1.7.0",
   "updated": "2026-11-25",
-  "status": "questions",
+  "status": "graph",
   "category": "exact",
   "catalog_subject": "matematika",
   "archetype": "problem_solving",
@@ -19,13 +19,22 @@
   ],
   "facts_layout": "kind_files",
   "books": [
+    "1-sinf-matematika",
+    "1-sinf-matematika-daftari",
+    "10-sinf-matematika",
+    "11-sinf-matematika-1-qism",
     "11-sinf-matematika-2-qism",
+    "2-sinf-matematika",
+    "3-sinf-matematika",
+    "4-sinf-matematika",
     "5-sinf-matematika-1-qism",
     "5-sinf-matematika-2-qism",
     "6-sinf-matematika",
     "7-sinf-algebra",
     "7-sinf-geometriya",
+    "8-sinf-algebra",
     "8-sinf-geometriya",
+    "9-sinf-algebra",
     "9-sinf-geometriya"
   ],
   "source_requirements": {
@@ -46,12 +55,6 @@
     ]
   },
   "fact_kinds": {
-    "section": {
-      "required": [
-        "title"
-      ],
-      "questionable": false
-    },
     "definition": {
       "required": [
         "term",
@@ -59,10 +62,9 @@
       ],
       "questionable": true
     },
-    "rule": {
+    "figure": {
       "required": [
-        "rule",
-        "statement"
+        "caption"
       ],
       "questionable": true
     },
@@ -78,12 +80,18 @@
       ],
       "questionable": true
     },
-    "unit": {
+    "rule": {
       "required": [
-        "value",
-        "unit"
+        "rule",
+        "statement"
       ],
       "questionable": true
+    },
+    "section": {
+      "required": [
+        "title"
+      ],
+      "questionable": false
     },
     "theorem": {
       "required": [
@@ -92,9 +100,10 @@
       ],
       "questionable": true
     },
-    "figure": {
+    "unit": {
       "required": [
-        "caption"
+        "value",
+        "unit"
       ],
       "questionable": true
     }
@@ -170,11 +179,7 @@
       "seeds.jsonl",
       "stats.json"
     ],
-    "seed_templates": [
-      "definition_term",
-      "rule_topic",
-      "term_definition"
-    ]
+    "seed_templates": []
   },
   "references": [],
   "certificates": [
@@ -192,16 +197,18 @@
   },
   "quality": {
     "ocr_books": [
-      "8-sinf-algebra",
-      "9-sinf-algebra",
+      "1-sinf-matematika-daftari",
       "10-sinf-matematika",
-      "11-sinf-matematika-1-qism"
+      "11-sinf-matematika-1-qism",
+      "8-sinf-algebra",
+      "9-sinf-algebra"
     ],
     "notes": [
       "Reja profili: `milliy-sertifikat-matematika` uchun kontent kutilmoqda.",
       "PDF kelganda RULES.md 5-bo'lim checklist bo'yicha `fact_kinds`, `directions` va `knowledge` to'ldiriladi.",
       "Bilim grafi qurildi: 3441 entity, 3242 relation, 426 seed (G4).",
-      "Faktlar generic extract_structural_facts.py orqali ajratildi; knowledge/ qatlami build_knowledge_graph.py bilan qurildi (G4)."
+      "Faktlar generic extract_structural_facts.py orqali ajratildi; knowledge/ qatlami build_knowledge_graph.py bilan qurildi (G4).",
+      "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-matematika-daftari, 10-sinf-matematika, 11-sinf-matematika-1-qism, 8-sinf-algebra, 9-sinf-algebra. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
     ]
   },
   "change_log": [
@@ -258,5 +265,8 @@
     "chunk_unit": "section",
     "min_page_coverage": 0.4,
     "min_fact_kinds": 4
-  }
+  },
+  "catalog": true,
+  "deviations": [],
+  "family": "problem"
 }

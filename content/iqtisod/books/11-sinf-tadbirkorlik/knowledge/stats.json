@@ -1,0 +1,30 @@
+{
+ "book": "11-sinf-tadbirkorlik",
+ "subject": "iqtisod",
+ "grade": 11,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 18,
+ "pages": 137,
+ "entities": 44,
+ "entities_by_kind": {
+  "indicator": 2,
+  "law": 6,
+  "process": 9,
+  "term": 14,
+  "topic": 13
+ },
+ "relations": 31,
+ "relations_by_type": {
+  "in_topic": 31
+ },
+ "seeds": 28,
+ "seeds_by_template": {
+  "definition_term": 14,
+  "term_definition": 14
+ },
+ "quiz_items": 307,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 13
+}

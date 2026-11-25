@@ -1,0 +1,55 @@
+{
+ "book": "3-sinf-nemis-tili-daftar",
+ "subject": "nemis-tili",
+ "archetype": "skill_language",
+ "grade": 3,
+ "source": {
+  "file": "source/Nemis-tili.txt",
+  "pages": 80,
+  "chars": 48435
+ },
+ "layers": {
+  "facts": {
+   "records": 515,
+   "kinds": {
+    "caption": 194,
+    "exercise": 190,
+    "grammar_rule": 1,
+    "section": 10,
+    "vocabulary": 120
+   },
+   "kinds_total": 5,
+   "pages_with_facts": 78
+  },
+  "knowledge": {
+   "entities": 408,
+   "relations": 398,
+   "seeds": 0,
+   "quiz_items": 190
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 10,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.975,
+  "text_page_coverage": 0.9737,
+  "fact_kind_coverage": 0.5556,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 42,
+  "edition_text": "2,42 nashriyot bosma tobog‘i.",
+  "file": "nemis-tili/3-sinf/3-sinf-nemis-tili-daftar.pdf",
+  "source": "content/library/books.json"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "book": "1-sinf-musiqa",
+ "subject": "musiqa",
+ "archetype": "fact_extraction",
+ "grade": 1,
+ "source": {
+  "file": "source/Musiqa.txt",
+  "pages": 64,
+  "chars": 4250
+ },
+ "layers": {
+  "facts": {
+   "records": 0,
+   "kinds": {},
+   "kinds_total": 0,
+   "pages_with_facts": 0
+  },
+  "knowledge": {
+   "entities": 0,
+   "relations": 0,
+   "seeds": 0,
+   "quiz_items": 0
+  }
+ },
+ "chunks": {
+  "unit": "page_band",
+  "count": 8,
+  "file": "structure/chunks.jsonl",
+  "with_text": false
+ },
+ "coverage": {
+  "page_coverage": 0.0,
+  "text_page_coverage": 0.0,
+  "fact_kind_coverage": 0.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false,
+  "blocked": "no_text_layer"
+ },
+ "quality": "no_text_layer",
+ "edition": {
+  "year": 2019,
+  "edition": 17,
+  "edition_text": "Qayta ishlangan 17-nashri",
+  "file": "musiqa/1-sinf/1-sinf-musiqa.pdf",
+  "source": "content/library/books.json"
+ }
+}

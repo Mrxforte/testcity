@@ -1,0 +1,31 @@
+{
+ "book": "10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+ "subject": "chaqiruv-tayyorgarligi",
+ "grade": 10,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 20,
+ "pages": 153,
+ "entities": 118,
+ "entities_by_kind": {
+  "material": 6,
+  "rule": 63,
+  "technique": 6,
+  "term": 20,
+  "tool": 4,
+  "topic": 19
+ },
+ "relations": 99,
+ "relations_by_type": {
+  "in_topic": 99
+ },
+ "seeds": 40,
+ "seeds_by_template": {
+  "definition_term": 20,
+  "term_definition": 20
+ },
+ "quiz_items": 282,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 19
+}

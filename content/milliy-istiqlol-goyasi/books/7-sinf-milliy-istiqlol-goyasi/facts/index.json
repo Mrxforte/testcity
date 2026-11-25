@@ -1,0 +1,18 @@
+{
+ "book": "7-sinf-milliy-istiqlol-goyasi",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\milliy-istiqlol-goyasi\\books\\7-sinf-milliy-istiqlol-goyasi\\source\\Milliy-istiqlol-goyasi.txt",
+ "pages": 120,
+ "kinds": {
+  "concept": 106,
+  "date": 86,
+  "definition": 38,
+  "event": 1,
+  "exercise": 133,
+  "person": 0,
+  "rule": 25,
+  "section": 15
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "milliy-istiqlol-goyasi",
+ "archetype": "fact_extraction"
+}

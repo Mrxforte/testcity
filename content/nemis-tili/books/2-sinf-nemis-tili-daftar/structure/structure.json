@@ -1,0 +1,54 @@
+{
+ "book": "2-sinf-nemis-tili-daftar",
+ "subject": "nemis-tili",
+ "archetype": "skill_language",
+ "grade": 2,
+ "source": {
+  "file": "source/Nemis-tili.txt",
+  "pages": 80,
+  "chars": 38656
+ },
+ "layers": {
+  "facts": {
+   "records": 404,
+   "kinds": {
+    "caption": 185,
+    "exercise": 105,
+    "figure": 2,
+    "passage": 3,
+    "section": 10,
+    "vocabulary": 99
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 79
+  },
+  "knowledge": {
+   "entities": 261,
+   "relations": 251,
+   "seeds": 0,
+   "quiz_items": 107
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 10,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9875,
+  "text_page_coverage": 0.9872,
+  "fact_kind_coverage": 0.6667,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "file": "nemis-tili/2-sinf/2-sinf-nemis-tili-daftar.pdf",
+  "source": "content/library/books.json"
+ }
+}

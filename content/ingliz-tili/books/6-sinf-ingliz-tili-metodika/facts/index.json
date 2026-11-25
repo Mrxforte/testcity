@@ -1,0 +1,19 @@
+{
+ "book": "6-sinf-ingliz-tili-metodika",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\ingliz-tili\\books\\6-sinf-ingliz-tili-metodika\\source\\Ingliz-tili.txt",
+ "pages": 192,
+ "kinds": {
+  "caption": 1685,
+  "dialogue": 0,
+  "exercise": 2411,
+  "figure": 792,
+  "grammar_rule": 83,
+  "passage": 76,
+  "phrase": 153,
+  "section": 24,
+  "vocabulary": 1658
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "ingliz-tili",
+ "archetype": "skill_language"
+}

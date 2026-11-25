@@ -1,0 +1,52 @@
+{
+ "book": "10-sinf-adabiyot-1-qism",
+ "subject": "adabiyot",
+ "grade": 10,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 17,
+ "pages": 179,
+ "entities": 193,
+ "entities_by_kind": {
+  "event": 3,
+  "exercise": 55,
+  "genre": 5,
+  "movement": 1,
+  "poem": 53,
+  "prosody_term": 11,
+  "section": 17,
+  "term": 1,
+  "topic": 16,
+  "work": 31
+ },
+ "relations": 134,
+ "relations_by_type": {
+  "in_topic": 134
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 55,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 16,
+ "mentioned_genres": [
+  "doston",
+  "masnaviy",
+  "qasida",
+  "ruboiy",
+  "sarguzasht"
+ ],
+ "mentioned_prosody": [
+  "aruz",
+  "bahr",
+  "barmoq",
+  "bayt",
+  "misra",
+  "ohang",
+  "qofiya",
+  "radif",
+  "ritm",
+  "tajnis",
+  "vazn"
+ ]
+}

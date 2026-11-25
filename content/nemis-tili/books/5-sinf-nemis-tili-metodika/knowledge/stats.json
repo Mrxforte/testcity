@@ -1,0 +1,29 @@
+{
+ "book": "5-sinf-nemis-tili-metodika",
+ "subject": "nemis-tili",
+ "grade": 5,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 24,
+ "pages": 185,
+ "entities": 1431,
+ "entities_by_kind": {
+  "caption": 856,
+  "dialogue": 9,
+  "exercise": 371,
+  "passage": 12,
+  "rule": 3,
+  "topic": 24,
+  "vocabulary": 156
+ },
+ "relations": 1407,
+ "relations_by_type": {
+  "in_topic": 1407
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 970,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 24
+}

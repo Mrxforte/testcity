@@ -29,6 +29,7 @@ content/
     reference/             ma'lumotnoma (masalan, periodic_table.json)
   certificates/<kod>.json  milliy sertifikat / attestatsiya / SAT / IELTS / TOEFL / CEFR
   schema/                  registrlar: archetypes.json, generators.json, certificate_kinds.json
+  library/books.json       PDF inventari: fan/sinf/nashr yili/nashr raqami/sahifa (PDF'siz)
   tools/                   pdf_to_text, extract_*_facts, build_knowledge_graph, validate_structure
 ```
 
@@ -144,3 +145,30 @@ Qoidalar:
   `ocr_pdf_book.py` (RULES.md G1). Bunday kitob `structure.json` da
   `training.blocked=glyph_cipher` bilan belgilanadi.
 - **PDF faylning o'zi `content/` ichiga ko'chirilmaydi** — repoda faqat matn saqlanadi (U6).
+
+## Kutubxona inventari (nashr yili)
+
+PDF'lar tashqarida turadi, lekin ularning nashr metama'lumoti repoda yig'iladi:
+
+```bash
+# barcha PDF: fan/sinf/yil/nashr/sahifa -> content/library/books.json
+python content/tools/book_library.py --root "C:/Users/Azamat/Desktop/Darsliklar"
+# skanerlangan sarlavha sahifasini OCR qilib yilni aniqlash
+python content/tools/book_library.py --root "C:/Users/Azamat/Desktop/Darsliklar" --ocr-missing
+# kitoblar ro'yxati: yil / nashr / ishonch darajasi
+python content/tools/book_library.py --list
+python content/tools/book_library.py --list --subject matematika
+# kontentdagi kitoblarga yilni bog'lash: source/metadata.json
+python content/tools/book_library.py --write-content-meta
+```
+
+Yangi nashr kelganda avvalgi nashr(lar) bilan taqqoslash:
+
+```bash
+python content/tools/compare_book_editions.py --subject matematika --grade 5
+python content/tools/compare_book_editions.py --subject tarix --grade 8 --all-previous
+python content/tools/compare_book_editions.py --old eski.pdf --new yangi.pdf --out farq.json
+```
+
+Hisobot: nashr yili/raqami, bet va belgi farqi, bo'limlar diffi, matn o'xshashligi,
+ikkala kitob tayyor bo'lsa fakt/knowledge sonlari. Batafsil: [RULES.md](./RULES.md) 7.1.

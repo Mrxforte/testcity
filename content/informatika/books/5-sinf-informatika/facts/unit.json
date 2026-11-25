@@ -1,7 +1,7 @@
 {
  "book": "5-sinf-informatika",
  "kind": "unit",
- "count": 21,
+ "count": 22,
  "items": [
   {
    "kind": "unit",
@@ -173,6 +173,15 @@
    "grade": 5,
    "value": "16",
    "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 42,
+   "evidence": "Hozirgi vaqtda barcha smartfonlarning qariyb 20 foizi bu operatsion tizimda ishlaydi va yuqori",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "20",
+   "unit": "foizi"
   },
   {
    "kind": "unit",

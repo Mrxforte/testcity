@@ -1,0 +1,220 @@
+{
+  "code": "musiqa",
+  "name": "Musiqa",
+  "version": "1.0.0",
+  "updated": "2026-11-25",
+  "status": "questions",
+  "category": "natural",
+  "catalog_subject": "musiqa",
+  "archetype": "fact_extraction",
+  "evidence_policy": "textbook",
+  "grades": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "facts_layout": "kind_files",
+  "books": [
+    "1-sinf-musiqa",
+    "2-sinf-musiqa",
+    "3-sinf-musiqa",
+    "4-sinf-musiqa",
+    "5-sinf-musiqa",
+    "6-sinf-musiqa",
+    "7-sinf-musiqa"
+  ],
+  "source_requirements": {
+    "text": true,
+    "topics": false,
+    "note": "topics.json yo'q: 1-sinf-musiqa, 2-sinf-musiqa, 3-sinf-musiqa"
+  },
+  "record_contract": {
+    "required": [
+      "kind",
+      "page",
+      "evidence",
+      "book"
+    ],
+    "evidence_min_chars": 12,
+    "blocked_quality": [
+      "ocr"
+    ]
+  },
+  "fact_kinds": {
+    "definition": {
+      "required": [
+        "term",
+        "definition"
+      ],
+      "questionable": true
+    },
+    "exercise": {
+      "required": [
+        "task",
+        "number"
+      ],
+      "questionable": true
+    },
+    "figure": {
+      "required": [
+        "caption"
+      ],
+      "questionable": true
+    },
+    "material": {
+      "required": [
+        "name",
+        "usage"
+      ],
+      "questionable": true
+    },
+    "safety": {
+      "questionable": true,
+      "required": [
+        "rule"
+      ]
+    },
+    "section": {
+      "questionable": false,
+      "required": [
+        "title"
+      ]
+    },
+    "technique": {
+      "required": [
+        "name",
+        "steps"
+      ],
+      "questionable": true
+    },
+    "tool": {
+      "required": [
+        "name",
+        "purpose"
+      ],
+      "questionable": true
+    }
+  },
+  "directions": [
+    {
+      "code": "TOOL",
+      "name": "Asbob va jihozlar",
+      "source_kinds": [
+        "tool"
+      ]
+    },
+    {
+      "code": "MATERIAL",
+      "name": "Materiallar",
+      "source_kinds": [
+        "material"
+      ]
+    },
+    {
+      "code": "TECHNIQUE",
+      "name": "Usul va texnikalar",
+      "source_kinds": [
+        "technique"
+      ]
+    },
+    {
+      "code": "SAFETY",
+      "name": "Xavfsizlik qoidalari",
+      "source_kinds": [
+        "safety"
+      ]
+    },
+    {
+      "code": "TERM",
+      "name": "Tushunchalar",
+      "source_kinds": [
+        "definition"
+      ]
+    },
+    {
+      "code": "PRACTICE",
+      "name": "Amaliy topshiriqlar",
+      "source_kinds": [
+        "exercise"
+      ]
+    },
+    {
+      "code": "TOPIC",
+      "name": "Mavzular",
+      "source_kinds": [
+        "section"
+      ]
+    }
+  ],
+  "generators": [
+    "seed_templates"
+  ],
+  "knowledge": {
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": [
+      "term_definition"
+    ]
+  },
+  "references": [],
+  "certificates": [],
+  "sources": {
+    "extractor": "content/tools/extract_structural_facts.py",
+    "graph": "content/tools/build_knowledge_graph.py",
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject musiqa --book <kitob>",
+      "python content/tools/extract_structural_facts.py --subject musiqa --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject musiqa",
+      "python content/tools/build_book_structure.py --subject musiqa"
+    ]
+  },
+  "quality": {
+    "ocr_books": [
+      "1-sinf-musiqa",
+      "2-sinf-musiqa",
+      "3-sinf-musiqa",
+      "6-sinf-musiqa",
+      "7-sinf-musiqa"
+    ],
+    "notes": [
+      "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-musiqa, 2-sinf-musiqa, 3-sinf-musiqa, 6-sinf-musiqa, 7-sinf-musiqa. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
+    ]
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-25",
+      "change": "Amaliyotdan avtomatik olindi"
+    }
+  ],
+  "structure": {
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.5,
+    "min_fact_kinds": 5
+  },
+  "catalog": false,
+  "deviations": [
+    {
+      "code": "generator",
+      "value": "book_bank",
+      "reason": "Kitob bo'yicha katta deterministik bank hali yig'ilmagan: savollar graf seed shablonlaridan quriladi (seed_templates)."
+    }
+  ],
+  "family": "arts"
+}

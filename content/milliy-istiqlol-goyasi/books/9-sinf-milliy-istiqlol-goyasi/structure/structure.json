@@ -1,0 +1,56 @@
+{
+ "book": "9-sinf-milliy-istiqlol-goyasi",
+ "subject": "milliy-istiqlol-goyasi",
+ "archetype": "fact_extraction",
+ "grade": 9,
+ "source": {
+  "file": "source/Milliy-istiqlol-goyasi.txt",
+  "pages": 128,
+  "chars": 219723
+ },
+ "layers": {
+  "facts": {
+   "records": 389,
+   "kinds": {
+    "concept": 89,
+    "date": 89,
+    "definition": 35,
+    "exercise": 118,
+    "rule": 42,
+    "section": 16
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 110
+  },
+  "knowledge": {
+   "entities": 32,
+   "relations": 21,
+   "seeds": 0,
+   "quiz_items": 118
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 16,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.8594,
+  "text_page_coverage": 0.8594,
+  "fact_kind_coverage": 0.75,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2015,
+  "edition": 7,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan 7-nashri",
+  "file": "milliy-istiqlol-goyasi/9-sinf/9-sinf-milliy-istiqlol-goyasi.pdf",
+  "source": "content/library/books.json"
+ }
+}

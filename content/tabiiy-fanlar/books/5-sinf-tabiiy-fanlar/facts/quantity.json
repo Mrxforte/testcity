@@ -1,0 +1,37 @@
+{
+ "book": "5-sinf-tabiiy-fanlar",
+ "kind": "quantity",
+ "count": 3,
+ "items": [
+  {
+   "kind": "quantity",
+   "page": 52,
+   "evidence": "30 sekund ichida qancha \"o'lja\" izlab topdingiz?",
+   "book": "5-sinf-tabiiy-fanlar",
+   "grade": 5,
+   "name": "sekund qiymati",
+   "value": "30",
+   "unit": "sekund"
+  },
+  {
+   "kind": "quantity",
+   "page": 119,
+   "evidence": "Shimoliy qutb ekvatordan 10 000 km uzoqlikda joylashgan.",
+   "book": "5-sinf-tabiiy-fanlar",
+   "grade": 5,
+   "name": "qutb ekvatordan",
+   "value": "10000",
+   "unit": "km"
+  },
+  {
+   "kind": "quantity",
+   "page": 130,
+   "evidence": "4. Tajriba qurilmasini 5 minut shu holatda qoldiring. Idish ichiga sellofan parchasidan",
+   "book": "5-sinf-tabiiy-fanlar",
+   "grade": 5,
+   "name": "Tajriba qurilmasini",
+   "value": "5",
+   "unit": "minut"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "book": "4-sinf-ingliz-tili",
+ "subject": "ingliz-tili",
+ "archetype": "skill_language",
+ "grade": 4,
+ "source": {
+  "file": "source/Ingliz-tili.txt",
+  "pages": 82,
+  "chars": 3763
+ },
+ "layers": {
+  "facts": {
+   "records": 0,
+   "kinds": {},
+   "kinds_total": 0,
+   "pages_with_facts": 0
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "page_band",
+  "count": 14,
+  "file": "structure/chunks.jsonl",
+  "with_text": false
+ },
+ "coverage": {
+  "page_coverage": 0.0,
+  "text_page_coverage": 0.0,
+  "fact_kind_coverage": 0.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false,
+  "blocked": "no_text_layer"
+ },
+ "quality": "no_text_layer",
+ "edition": {
+  "year": 2018,
+  "file": "ingliz-tili/4-sinf/4-sinf-ingliz-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

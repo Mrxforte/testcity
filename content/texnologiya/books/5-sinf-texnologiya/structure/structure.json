@@ -1,0 +1,56 @@
+{
+ "book": "5-sinf-texnologiya",
+ "subject": "texnologiya",
+ "archetype": "fact_extraction",
+ "grade": 5,
+ "source": {
+  "file": "source/Texnologiya.txt",
+  "pages": 240,
+  "chars": 342836
+ },
+ "layers": {
+  "facts": {
+   "records": 2128,
+   "kinds": {
+    "definition": 101,
+    "exercise": 879,
+    "figure": 330,
+    "material": 256,
+    "safety": 63,
+    "section": 30,
+    "technique": 309,
+    "tool": 160
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 237
+  },
+  "knowledge": {
+   "entities": 136,
+   "relations": 108,
+   "seeds": 28,
+   "quiz_items": 1209
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 30,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9875,
+  "text_page_coverage": 0.9875,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2015,
+  "file": "texnologiya/5-sinf/5-sinf-texnologiya.pdf",
+  "source": "content/library/books.json"
+ }
+}

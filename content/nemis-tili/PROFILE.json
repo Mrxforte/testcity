@@ -1,0 +1,216 @@
+{
+  "code": "nemis-tili",
+  "name": "Nemis-Tili",
+  "version": "1.0.0",
+  "updated": "2026-11-25",
+  "status": "graph",
+  "category": "language",
+  "catalog_subject": "nemis-tili",
+  "archetype": "skill_language",
+  "evidence_policy": "textbook",
+  "grades": [
+    1,
+    2
+  ],
+  "facts_layout": "kind_files",
+  "books": [
+    "1-sinf-nemis-tili",
+    "11-sinf-nemis-tili",
+    "2-sinf-nemis-tili",
+    "2-sinf-nemis-tili-daftar",
+    "3-sinf-nemis-tili",
+    "3-sinf-nemis-tili-daftar",
+    "4-sinf-nemis-tili",
+    "4-sinf-nemis-tili-daftar",
+    "5-sinf-nemis-tili",
+    "5-sinf-nemis-tili-metodika",
+    "6-sinf-nemis-tili",
+    "7-sinf-nemis-tili",
+    "8-sinf-nemis-tili",
+    "9-sinf-nemis-tili"
+  ],
+  "source_requirements": {
+    "text": true,
+    "topics": false,
+    "note": "topics.json yo'q: 1-sinf-nemis-tili"
+  },
+  "record_contract": {
+    "required": [
+      "kind",
+      "page",
+      "evidence",
+      "book"
+    ],
+    "evidence_min_chars": 12,
+    "blocked_quality": [
+      "ocr"
+    ]
+  },
+  "fact_kinds": {
+    "caption": {
+      "required": [
+        "text"
+      ],
+      "questionable": true
+    },
+    "dialogue": {
+      "questionable": true,
+      "required": [
+        "line"
+      ]
+    },
+    "exercise": {
+      "required": [
+        "task",
+        "number"
+      ],
+      "questionable": true
+    },
+    "figure": {
+      "required": [
+        "caption"
+      ],
+      "questionable": true
+    },
+    "grammar_rule": {
+      "questionable": true,
+      "required": [
+        "rule",
+        "statement"
+      ]
+    },
+    "passage": {
+      "required": [
+        "prompt"
+      ],
+      "questionable": true
+    },
+    "phrase": {
+      "questionable": true,
+      "required": [
+        "phrase"
+      ]
+    },
+    "section": {
+      "questionable": false,
+      "required": [
+        "title"
+      ]
+    },
+    "vocabulary": {
+      "required": [
+        "word",
+        "translation"
+      ],
+      "questionable": true
+    }
+  },
+  "directions": [
+    {
+      "code": "VOCAB",
+      "name": "Lug'at boyligi",
+      "source_kinds": [
+        "vocabulary",
+        "phrase"
+      ]
+    },
+    {
+      "code": "GRAMMAR",
+      "name": "Grammatika",
+      "source_kinds": [
+        "grammar_rule"
+      ]
+    },
+    {
+      "code": "READING",
+      "name": "O'qish va matn",
+      "source_kinds": [
+        "passage",
+        "dialogue",
+        "caption"
+      ]
+    },
+    {
+      "code": "PRACTICE",
+      "name": "Mashq va topshiriqlar",
+      "source_kinds": [
+        "exercise",
+        "figure"
+      ]
+    },
+    {
+      "code": "TOPIC",
+      "name": "Mavzular",
+      "source_kinds": [
+        "section"
+      ]
+    }
+  ],
+  "generators": [
+    "seed_templates"
+  ],
+  "knowledge": {
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": []
+  },
+  "references": [],
+  "certificates": [],
+  "sources": {
+    "extractor": "content/tools/extract_structural_facts.py",
+    "graph": "content/tools/build_knowledge_graph.py",
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject nemis-tili --book <kitob>",
+      "python content/tools/extract_structural_facts.py --subject nemis-tili --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject nemis-tili",
+      "python content/tools/build_book_structure.py --subject nemis-tili"
+    ]
+  },
+  "quality": {
+    "ocr_books": [
+      "1-sinf-nemis-tili",
+      "2-sinf-nemis-tili",
+      "7-sinf-nemis-tili",
+      "8-sinf-nemis-tili"
+    ],
+    "notes": [
+      "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-nemis-tili, 2-sinf-nemis-tili, 7-sinf-nemis-tili, 8-sinf-nemis-tili. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
+    ]
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-25",
+      "change": "Amaliyotdan avtomatik olindi"
+    }
+  ],
+  "structure": {
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.4,
+    "min_fact_kinds": 3
+  },
+  "catalog": false,
+  "deviations": [
+    {
+      "code": "evidence_policy",
+      "value": "textbook",
+      "reason": "Darslik matni mavjud; CEFR/sillabus spetsifikatsiyasi (spec_ref) hali ulanmagan, shuning uchun iqtibos darslik sahifasidan olinadi."
+    }
+  ],
+  "family": "language"
+}

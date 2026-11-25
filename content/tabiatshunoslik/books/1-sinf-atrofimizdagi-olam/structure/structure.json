@@ -1,0 +1,55 @@
+{
+ "book": "1-sinf-atrofimizdagi-olam",
+ "subject": "tabiatshunoslik",
+ "archetype": "fact_extraction",
+ "grade": 1,
+ "source": {
+  "file": "source/Tabiatshunoslik.txt",
+  "pages": 63,
+  "chars": 24316
+ },
+ "layers": {
+  "facts": {
+   "records": 68,
+   "kinds": {
+    "definition": 2,
+    "exercise": 32,
+    "figure": 1,
+    "process": 2,
+    "section": 31
+   },
+   "kinds_total": 5,
+   "pages_with_facts": 43
+  },
+  "knowledge": {
+   "entities": 63,
+   "relations": 35,
+   "seeds": 0,
+   "quiz_items": 33
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 31,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.6825,
+  "text_page_coverage": 0.7,
+  "fact_kind_coverage": 0.5556,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 4,
+  "edition_text": "Tuzatilgan va to‘ldirilgan to‘rtinchi nashri",
+  "file": "tabiatshunoslik/1-sinf/1-sinf-atrofimizdagi-olam.pdf",
+  "source": "content/library/books.json"
+ }
+}

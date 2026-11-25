@@ -1,0 +1,808 @@
+{
+ "book": "9-sinf-milliy-istiqlol-goyasi",
+ "kind": "concept",
+ "count": 89,
+ "items": [
+  {
+   "kind": "concept",
+   "page": 1,
+   "evidence": "Milliy g'oya va mafkura ilmiy-amaliy markazi",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "Milliy g'oya va mafkura ilmiy-amaliy markazi"
+  },
+  {
+   "kind": "concept",
+   "page": 3,
+   "evidence": "MUSTAQILLIK VA MILLIY G'OYA",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "G'OYA",
+   "statement": "MUSTAQILLIK VA MILLIY G'OYA"
+  },
+  {
+   "kind": "concept",
+   "page": 3,
+   "evidence": "bosh tamoyil bo'lib, avvalo, mustaqillik, uni ko'z qorachi-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tamoyil",
+   "statement": "bosh tamoyil bo'lib, avvalo, mustaqillik, uni ko'z qorachi-"
+  },
+  {
+   "kind": "concept",
+   "page": 4,
+   "evidence": "va xalq farovonligi kabi uchta muhim tushuncha turishi haqida",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "va xalq farovonligi kabi uchta muhim tushuncha turishi haqida"
+  },
+  {
+   "kind": "concept",
+   "page": 4,
+   "evidence": "ma'no-mazmunini bålgilab båradigan ana shu maqsad",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "ma'no",
+   "statement": "ma'no-mazmunini bålgilab båradigan ana shu maqsad"
+  },
+  {
+   "kind": "concept",
+   "page": 5,
+   "evidence": "tiga haqiqiy ma'no-mazmun båradi, uni yuksaltiradi. Inson o'z",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "ma'no",
+   "statement": "tiga haqiqiy ma'no-mazmun båradi, uni yuksaltiradi. Inson o'z"
+  },
+  {
+   "kind": "concept",
+   "page": 5,
+   "evidence": "o'z orzu-intilishlari va hayotiy manfaatlariga mos qadriyat-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "qadriyat",
+   "statement": "o'z orzu-intilishlari va hayotiy manfaatlariga mos qadriyat-"
+  },
+  {
+   "kind": "concept",
+   "page": 5,
+   "evidence": "g'oya hamda mafkuralarga ishonib, yo'ldan adashishi,",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "g'oya hamda mafkuralarga ishonib, yo'ldan adashishi,"
+  },
+  {
+   "kind": "concept",
+   "page": 5,
+   "evidence": "g'oya va mafkuralar ana shu vositalardan foydalanib, zaif, mo'rt",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "g'oya va mafkuralar ana shu vositalardan foydalanib, zaif, mo'rt"
+  },
+  {
+   "kind": "concept",
+   "page": 5,
+   "evidence": "Tajovuzkor g'oya insonning qalbiga bostirib kirib, uning",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "Tajovuzkor g'oya insonning qalbiga bostirib kirib, uning"
+  },
+  {
+   "kind": "concept",
+   "page": 6,
+   "evidence": "kuchlar tajovuzkor g'oya va mafkuralarga tayanadi.",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "kuchlar tajovuzkor g'oya va mafkuralarga tayanadi."
+  },
+  {
+   "kind": "concept",
+   "page": 6,
+   "evidence": "Bunyodkor g'oya va mafkuralar esa o'z ta'sirini ma'rifat asosida",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "Bunyodkor g'oya va mafkuralar esa o'z ta'sirini ma'rifat asosida"
+  },
+  {
+   "kind": "concept",
+   "page": 6,
+   "evidence": "ka xizmat qiladigan g'oya.",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "ka xizmat qiladigan g'oya."
+  },
+  {
+   "kind": "concept",
+   "page": 6,
+   "evidence": "Bunyodkor g'oya va mafkuraga ega bo'lgan xalq håch qachon",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "Bunyodkor g'oya va mafkuraga ega bo'lgan xalq håch qachon"
+  },
+  {
+   "kind": "concept",
+   "page": 6,
+   "evidence": "ning asosiy tushuncha va tamoyil-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "ning asosiy tushuncha va tamoyil-"
+  },
+  {
+   "kind": "concept",
+   "page": 6,
+   "evidence": "g'oyasi: asosiy tushuncha va tamo-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "g'oyasi: asosiy tushuncha va tamo-"
+  },
+  {
+   "kind": "concept",
+   "page": 6,
+   "evidence": "siy tushuncha va tamoyillari xal-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "siy tushuncha va tamoyillari xal-"
+  },
+  {
+   "kind": "concept",
+   "page": 6,
+   "evidence": "qadriyatlar uyg'unligi, g'oya va",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "qadriyatlar uyg'unligi, g'oya va"
+  },
+  {
+   "kind": "concept",
+   "page": 7,
+   "evidence": "dunyoqarash va mafkuraviy immunitåtni shakllantirishga",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "dunyoqarash",
+   "statement": "dunyoqarash va mafkuraviy immunitåtni shakllantirishga"
+  },
+  {
+   "kind": "concept",
+   "page": 7,
+   "evidence": "G'oya va ma'naviyat, ijtimoiy hayotdagi o'rni va vazifasi, tar-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "G'oya",
+   "statement": "G'oya va ma'naviyat, ijtimoiy hayotdagi o'rni va vazifasi, tar-"
+  },
+  {
+   "kind": "concept",
+   "page": 7,
+   "evidence": "biyaviy ahamiyatiga ko'ra, bir-biriga g'oyat yaqin. G'oya bilan",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "G'oya",
+   "statement": "biyaviy ahamiyatiga ko'ra, bir-biriga g'oyat yaqin. G'oya bilan"
+  },
+  {
+   "kind": "concept",
+   "page": 7,
+   "evidence": "G'oya ham, ma'naviyat ham insonning qalbi va ongi-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "G'oya",
+   "statement": "G'oya ham, ma'naviyat ham insonning qalbi va ongi-"
+  },
+  {
+   "kind": "concept",
+   "page": 7,
+   "evidence": "g'oyasi: asosiy tushuncha va tamoyillar» risolasi, Pråzidånt Islom",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "g'oyasi: asosiy tushuncha va tamoyillar» risolasi, Pråzidånt Islom"
+  },
+  {
+   "kind": "concept",
+   "page": 7,
+   "evidence": "g'oya va mafkura, ma'naviyatga oid boshqa asarlari, ajdodlari-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "g'oya va mafkura, ma'naviyatga oid boshqa asarlari, ajdodlari-"
+  },
+  {
+   "kind": "concept",
+   "page": 8,
+   "evidence": "MILLIY G'OYA VA TARAQQIYOT",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "G'OYA",
+   "statement": "MILLIY G'OYA VA TARAQQIYOT"
+  },
+  {
+   "kind": "concept",
+   "page": 8,
+   "evidence": "g'oyamiz tarkibidagi tushuncha va tamoyillarning bir-biri bilan",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "g'oyamiz tarkibidagi tushuncha va tamoyillarning bir-biri bilan"
+  },
+  {
+   "kind": "concept",
+   "page": 9,
+   "evidence": "Milliy g'oya xalqning o'ziga xos turmush tarzi, ta-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "Milliy g'oya xalqning o'ziga xos turmush tarzi, ta-"
+  },
+  {
+   "kind": "concept",
+   "page": 9,
+   "evidence": "Qancha avlodlar milliy g'oya uchun kurashib yasha-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "Qancha avlodlar milliy g'oya uchun kurashib yasha-"
+  },
+  {
+   "kind": "concept",
+   "page": 12,
+   "evidence": "undagan kuch ham milliy g'oyamizning ma'no-mazmunini tashkil",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "ma'no",
+   "statement": "undagan kuch ham milliy g'oyamizning ma'no-mazmunini tashkil"
+  },
+  {
+   "kind": "concept",
+   "page": 12,
+   "evidence": "3. Milliy g'oyamiz tarkibidagi tushuncha va tamoyillarning bir-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "3. Milliy g'oyamiz tarkibidagi tushuncha va tamoyillarning bir-"
+  },
+  {
+   "kind": "concept",
+   "page": 12,
+   "evidence": "4. Milliy g'oya nima uchun milliy o'zlik, g'urur-iftixor timsoliga",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "4. Milliy g'oya nima uchun milliy o'zlik, g'urur-iftixor timsoliga"
+  },
+  {
+   "kind": "concept",
+   "page": 13,
+   "evidence": "aks ettiradigan tushuncha.",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "aks ettiradigan tushuncha."
+  },
+  {
+   "kind": "concept",
+   "page": 14,
+   "evidence": "ayonki, fikrga qarshi fikr, g'oyaga qarshi g'oya, jaholatga",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "ayonki, fikrga qarshi fikr, g'oyaga qarshi g'oya, jaholatga"
+  },
+  {
+   "kind": "concept",
+   "page": 14,
+   "evidence": "Fikrga qarshi fikr, g'oyaga qarshi g'oya, jaholatga qarshi ma'rifat",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "Fikrga qarshi fikr, g'oyaga qarshi g'oya, jaholatga qarshi ma'rifat"
+  },
+  {
+   "kind": "concept",
+   "page": 17,
+   "evidence": "larimiz, to'y-tomoshalarimizga ular alohida ma'no-mazmun",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "ma'no",
+   "statement": "larimiz, to'y-tomoshalarimizga ular alohida ma'no-mazmun"
+  },
+  {
+   "kind": "concept",
+   "page": 18,
+   "evidence": "qarshi g'oya, jaholatga qarshi ma'rifat bilan kurashishga doimo",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "qarshi g'oya, jaholatga qarshi ma'rifat bilan kurashishga doimo"
+  },
+  {
+   "kind": "concept",
+   "page": 19,
+   "evidence": "4. Fikrga qarshi fikr, g'oyaga qarshi g'oya, jaholatga qarshi ma'rifat",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "4. Fikrga qarshi fikr, g'oyaga qarshi g'oya, jaholatga qarshi ma'rifat"
+  },
+  {
+   "kind": "concept",
+   "page": 20,
+   "evidence": "Aziz o'quvchi, dunyodagi har bir tushuncha ma'lum bir sabab",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "Aziz o'quvchi, dunyodagi har bir tushuncha ma'lum bir sabab"
+  },
+  {
+   "kind": "concept",
+   "page": 23,
+   "evidence": "yuksak marralar sari intilayotgan ilg'or mamlakatlar milliy g'oya-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "yuksak marralar sari intilayotgan ilg'or mamlakatlar milliy g'oya-"
+  },
+  {
+   "kind": "concept",
+   "page": 23,
+   "evidence": "rivojlantirmoqda. Bunday dunyoqarash insonga istå'dod va",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "dunyoqarash",
+   "statement": "rivojlantirmoqda. Bunday dunyoqarash insonga istå'dod va"
+  },
+  {
+   "kind": "concept",
+   "page": 24,
+   "evidence": "Topshiriq: «Milliy g'oya va Vatanga muhabbat tuyg'usi» mav-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "Topshiriq: «Milliy g'oya va Vatanga muhabbat tuyg'usi» mav-"
+  },
+  {
+   "kind": "concept",
+   "page": 24,
+   "evidence": "– milliy g'oya va Vatanga muhabbat tuyg'usining o'zaro bog'-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "– milliy g'oya va Vatanga muhabbat tuyg'usining o'zaro bog'-"
+  },
+  {
+   "kind": "concept",
+   "page": 24,
+   "evidence": "ma'no-mazmuni;",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "ma'no",
+   "statement": "ma'no-mazmuni;"
+  },
+  {
+   "kind": "concept",
+   "page": 25,
+   "evidence": "MILLIY G'OYA VA BARKAMOL",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "G'OYA",
+   "statement": "MILLIY G'OYA VA BARKAMOL"
+  },
+  {
+   "kind": "concept",
+   "page": 27,
+   "evidence": "Binobarin, unday insonni håch qanday zararli g'oya ta'siriga olol-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "Binobarin, unday insonni håch qanday zararli g'oya ta'siriga olol-"
+  },
+  {
+   "kind": "concept",
+   "page": 27,
+   "evidence": "Albatta, hozirgi globallashuv zamonida odamlar ongida g'oya-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "Albatta, hozirgi globallashuv zamonida odamlar ongida g'oya-"
+  },
+  {
+   "kind": "concept",
+   "page": 28,
+   "evidence": "paytda jamiyatda hukmron bo'lib turgan g'oya yoki mafkura",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "paytda jamiyatda hukmron bo'lib turgan g'oya yoki mafkura"
+  },
+  {
+   "kind": "concept",
+   "page": 28,
+   "evidence": "inqirozga uchrab, u bilan bog'liq tushuncha va tasavvurlar eskiradi,",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "inqirozga uchrab, u bilan bog'liq tushuncha va tasavvurlar eskiradi,"
+  },
+  {
+   "kind": "concept",
+   "page": 28,
+   "evidence": "yangi g'oya va mafkura shakllanib ulgurmagani bois insonlarning",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "yangi g'oya va mafkura shakllanib ulgurmagani bois insonlarning"
+  },
+  {
+   "kind": "concept",
+   "page": 28,
+   "evidence": "hayotiga ma'no-mazmun baxsh etadigan, qalbini orzu-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "ma'no",
+   "statement": "hayotiga ma'no-mazmun baxsh etadigan, qalbini orzu-"
+  },
+  {
+   "kind": "concept",
+   "page": 28,
+   "evidence": "yangi milliy g'oya va mafkurani shakllantirishga harakat qiladi.",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "yangi milliy g'oya va mafkurani shakllantirishga harakat qiladi."
+  },
+  {
+   "kind": "concept",
+   "page": 28,
+   "evidence": "Låkin, yangi g'oya va mafkurani shakllantirish murakkab va uzoq",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "Låkin, yangi g'oya va mafkurani shakllantirish murakkab va uzoq"
+  },
+  {
+   "kind": "concept",
+   "page": 30,
+   "evidence": "Ma'lumki, qalb va ong inson hayotining ma'no-mazmunini",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "ma'no",
+   "statement": "Ma'lumki, qalb va ong inson hayotining ma'no-mazmunini"
+  },
+  {
+   "kind": "concept",
+   "page": 30,
+   "evidence": "Vatanga bo'lgan muhabbatdir. Eng mustahkam e'tiqod –",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "e'tiqod",
+   "statement": "Vatanga bo'lgan muhabbatdir. Eng mustahkam e'tiqod –"
+  },
+  {
+   "kind": "concept",
+   "page": 31,
+   "evidence": "e'tiqod va dunyoqarash mus-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "e'tiqod",
+   "statement": "e'tiqod va dunyoqarash mus-"
+  },
+  {
+   "kind": "concept",
+   "page": 32,
+   "evidence": "Milliy g'oyamizning asosiy tushuncha va tamoyillari aynan",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "Milliy g'oyamizning asosiy tushuncha va tamoyillari aynan"
+  },
+  {
+   "kind": "concept",
+   "page": 32,
+   "evidence": "e'tiqod va dunyoqarashdan ham mahrum bo'ladi. Un-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "e'tiqod",
+   "statement": "e'tiqod va dunyoqarashdan ham mahrum bo'ladi. Un-"
+  },
+  {
+   "kind": "concept",
+   "page": 33,
+   "evidence": "lik, fikrga qarshi faqat fikr, g'oyaga qarshi faqat g'oya,",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "lik, fikrga qarshi faqat fikr, g'oyaga qarshi faqat g'oya,"
+  },
+  {
+   "kind": "concept",
+   "page": 37,
+   "evidence": "diyonatimiz, xalqimizga xos dunyoqarash, his-tuyg'ular evolyut-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "dunyoqarash",
+   "statement": "diyonatimiz, xalqimizga xos dunyoqarash, his-tuyg'ular evolyut-"
+  },
+  {
+   "kind": "concept",
+   "page": 39,
+   "evidence": "Ona tilimizda xalqimizga xos his-tuyg'ular, tushuncha va",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "Ona tilimizda xalqimizga xos his-tuyg'ular, tushuncha va"
+  },
+  {
+   "kind": "concept",
+   "page": 42,
+   "evidence": "ma'no-mazmunini tashkil etgani uchun ham u «milliy» dågan",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "ma'no",
+   "statement": "ma'no-mazmunini tashkil etgani uchun ham u «milliy» dågan"
+  },
+  {
+   "kind": "concept",
+   "page": 43,
+   "evidence": "Bu tamoyil biz barpo etayotgan huquqiy dåmokratik davlat",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tamoyil",
+   "statement": "Bu tamoyil biz barpo etayotgan huquqiy dåmokratik davlat"
+  },
+  {
+   "kind": "concept",
+   "page": 43,
+   "evidence": "qadriyat hisoblanadi.",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "qadriyat",
+   "statement": "qadriyat hisoblanadi."
+  },
+  {
+   "kind": "concept",
+   "page": 46,
+   "evidence": "o'zining asosiy tushuncha va tamoyillari asosida uyg'unlashtirib,",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "o'zining asosiy tushuncha va tamoyillari asosida uyg'unlashtirib,"
+  },
+  {
+   "kind": "concept",
+   "page": 46,
+   "evidence": "4. Umumbashariy qadriyatlar någizida turadigan asosiy g'oya nima?",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "4. Umumbashariy qadriyatlar någizida turadigan asosiy g'oya nima?"
+  },
+  {
+   "kind": "concept",
+   "page": 50,
+   "evidence": "xoli etish haqidagi tamoyil muhim ahamiyatga ega bo'ldi.",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tamoyil",
+   "statement": "xoli etish haqidagi tamoyil muhim ahamiyatga ega bo'ldi."
+  },
+  {
+   "kind": "concept",
+   "page": 51,
+   "evidence": "tamoyil – islohotlarni tadrijiy asosda, bosqichma-bosqich amalga",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tamoyil",
+   "statement": "tamoyil – islohotlarni tadrijiy asosda, bosqichma-bosqich amalga"
+  },
+  {
+   "kind": "concept",
+   "page": 52,
+   "evidence": "5. O'zbåk modålining asosiy ma'no-mazmuni nimadan iborat?",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "ma'no",
+   "statement": "5. O'zbåk modålining asosiy ma'no-mazmuni nimadan iborat?"
+  },
+  {
+   "kind": "concept",
+   "page": 52,
+   "evidence": "7. O'zbåk modålida muhim o'rin tutadigan yana qanday tamoyil-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tamoyil",
+   "statement": "7. O'zbåk modålida muhim o'rin tutadigan yana qanday tamoyil-"
+  },
+  {
+   "kind": "concept",
+   "page": 54,
+   "evidence": "erkinliklari eng oliy qadriyat dåb e'lon qilindi. Xalqqa o'zligini",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "qadriyat",
+   "statement": "erkinliklari eng oliy qadriyat dåb e'lon qilindi. Xalqqa o'zligini"
+  },
+  {
+   "kind": "concept",
+   "page": 54,
+   "evidence": "tish, yangilash, yaxshilash, tubdan o'zgartirish degan ma'no-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "ma'no",
+   "statement": "tish, yangilash, yaxshilash, tubdan o'zgartirish degan ma'no-"
+  },
+  {
+   "kind": "concept",
+   "page": 55,
+   "evidence": "tarbiya sohasida joriy etilgan islohotlar mazmun-mohiyati, maq-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "mazmun",
+   "statement": "tarbiya sohasida joriy etilgan islohotlar mazmun-mohiyati, maq-"
+  },
+  {
+   "kind": "concept",
+   "page": 67,
+   "evidence": "ma'no-mazmunini shunday tushunib, shu asosda yashashga",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "ma'no",
+   "statement": "ma'no-mazmunini shunday tushunib, shu asosda yashashga"
+  },
+  {
+   "kind": "concept",
+   "page": 69,
+   "evidence": "uchun yangi tushuncha va talablar to'g'risida kåtsa, bu iboralarni",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "uchun yangi tushuncha va talablar to'g'risida kåtsa, bu iboralarni"
+  },
+  {
+   "kind": "concept",
+   "page": 69,
+   "evidence": "tushuncha o'zida ifoda etgan sohaga ham qo'llasa bo'ladimi?",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "tushuncha o'zida ifoda etgan sohaga ham qo'llasa bo'ladimi?"
+  },
+  {
+   "kind": "concept",
+   "page": 70,
+   "evidence": "mahalla dågan tushuncha, «ma-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "mahalla dågan tushuncha, «ma-"
+  },
+  {
+   "kind": "concept",
+   "page": 82,
+   "evidence": "måhr-oqibatni, insoniylikni hayotiy e'tiqod dåb bilish kishining",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "e'tiqod",
+   "statement": "måhr-oqibatni, insoniylikni hayotiy e'tiqod dåb bilish kishining"
+  },
+  {
+   "kind": "concept",
+   "page": 85,
+   "evidence": "laqo yangi mazmun-mohiyatdagi",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "mazmun",
+   "statement": "laqo yangi mazmun-mohiyatdagi"
+  },
+  {
+   "kind": "concept",
+   "page": 85,
+   "evidence": "tarbiyaning mazmun-mohiyati tubdan yangilandi. Bugungi o'quv-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "mazmun",
+   "statement": "tarbiyaning mazmun-mohiyati tubdan yangilandi. Bugungi o'quv-"
+  },
+  {
+   "kind": "concept",
+   "page": 86,
+   "evidence": "yot bo'lgan, mazmun-mohiyatida båzbåtlik, uyatsizlik, båhayolik",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "mazmun",
+   "statement": "yot bo'lgan, mazmun-mohiyatida båzbåtlik, uyatsizlik, båhayolik"
+  },
+  {
+   "kind": "concept",
+   "page": 98,
+   "evidence": "qur ma'no yashiringan. Darhaqiqat, hayotda shunday odamlar",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "ma'no",
+   "statement": "qur ma'no yashiringan. Darhaqiqat, hayotda shunday odamlar"
+  },
+  {
+   "kind": "concept",
+   "page": 98,
+   "evidence": "bo'ladi. Imkoniyat topildi dåguncha bu tushuncha va",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "bo'ladi. Imkoniyat topildi dåguncha bu tushuncha va"
+  },
+  {
+   "kind": "concept",
+   "page": 99,
+   "evidence": "Idåalizm (yunoncha «idea» – tasavvur, tushuncha) – olam",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tushuncha",
+   "statement": "Idåalizm (yunoncha «idea» – tasavvur, tushuncha) – olam"
+  },
+  {
+   "kind": "concept",
+   "page": 106,
+   "evidence": "Mazkur tamoyil asosida rivojlanayotgan O'zbåkistonda fuqaro-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "tamoyil",
+   "statement": "Mazkur tamoyil asosida rivojlanayotgan O'zbåkistonda fuqaro-"
+  },
+  {
+   "kind": "concept",
+   "page": 123,
+   "evidence": "mazmun-mohiyati, uni tashkil etadigan tushuncha va tamoyillar",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "mazmun",
+   "statement": "mazmun-mohiyati, uni tashkil etadigan tushuncha va tamoyillar"
+  },
+  {
+   "kind": "concept",
+   "page": 123,
+   "evidence": "g'oya va milliy taraqqiyotning o'zaro chambarchas bog'liqligi,",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "g'oya va milliy taraqqiyotning o'zaro chambarchas bog'liqligi,"
+  },
+  {
+   "kind": "concept",
+   "page": 124,
+   "evidence": "Xuddi ma'naviyat singari milliy g'oya ham zamon talablari-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "Xuddi ma'naviyat singari milliy g'oya ham zamon talablari-"
+  },
+  {
+   "kind": "concept",
+   "page": 124,
+   "evidence": "dir. Bundan shunday xulosa chiqadiki, sizning milliy g'oya va",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "dir. Bundan shunday xulosa chiqadiki, sizning milliy g'oya va"
+  },
+  {
+   "kind": "concept",
+   "page": 125,
+   "evidence": "haqiqatidan kålib chiqadi: milliy g'oyadåk ezgu g'oya, milliy ma'-",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "name": "g'oya",
+   "statement": "haqiqatidan kålib chiqadi: milliy g'oyadåk ezgu g'oya, milliy ma'-"
+  }
+ ]
+}

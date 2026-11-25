@@ -1,0 +1,146 @@
+{
+ "subject": "tabiatshunoslik",
+ "books": {
+  "1-sinf-atrofimizdagi-olam": {
+   "book": "1-sinf-atrofimizdagi-olam",
+   "subject": "tabiatshunoslik",
+   "grade": 1,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 31,
+   "pages": 62,
+   "entities": 63,
+   "entities_by_kind": {
+    "process": 2,
+    "section": 31,
+    "term": 1,
+    "topic": 29
+   },
+   "relations": 35,
+   "relations_by_type": {
+    "defined_in": 1,
+    "in_topic": 34
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 33,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 29
+  },
+  "2-sinf-atrofimizdagi-olam": {
+   "book": "2-sinf-atrofimizdagi-olam",
+   "subject": "tabiatshunoslik",
+   "grade": 2,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 13,
+   "pages": 97,
+   "entities": 25,
+   "entities_by_kind": {
+    "experiment": 5,
+    "process": 1,
+    "quantity": 2,
+    "term": 8,
+    "topic": 9
+   },
+   "relations": 16,
+   "relations_by_type": {
+    "in_topic": 16
+   },
+   "seeds": 14,
+   "seeds_by_template": {
+    "definition_term": 7,
+    "term_definition": 7
+   },
+   "quiz_items": 247,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 9
+  },
+  "3-sinf-tabiatshunoslik": {
+   "book": "3-sinf-tabiatshunoslik",
+   "subject": "tabiatshunoslik",
+   "grade": 3,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 16,
+   "pages": 121,
+   "entities": 45,
+   "entities_by_kind": {
+    "experiment": 10,
+    "process": 2,
+    "quantity": 9,
+    "term": 12,
+    "topic": 12
+   },
+   "relations": 33,
+   "relations_by_type": {
+    "in_topic": 33
+   },
+   "seeds": 24,
+   "seeds_by_template": {
+    "definition_term": 12,
+    "term_definition": 12
+   },
+   "quiz_items": 385,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 12
+  },
+  "4-sinf-tabiatshunoslik": {
+   "book": "4-sinf-tabiatshunoslik",
+   "subject": "tabiatshunoslik",
+   "grade": 4,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 15,
+   "pages": 113,
+   "entities": 40,
+   "entities_by_kind": {
+    "experiment": 4,
+    "process": 3,
+    "quantity": 7,
+    "term": 15,
+    "topic": 11
+   },
+   "relations": 29,
+   "relations_by_type": {
+    "in_topic": 29
+   },
+   "seeds": 20,
+   "seeds_by_template": {
+    "definition_term": 10,
+    "term_definition": 10
+   },
+   "quiz_items": 269,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 11
+  }
+ },
+ "totals": {
+  "books": 4,
+  "entities": 173,
+  "relations": 113,
+  "seeds": 58,
+  "entities_by_kind": {
+   "experiment": 19,
+   "process": 8,
+   "quantity": 18,
+   "section": 31,
+   "term": 36,
+   "topic": 61
+  },
+  "relations_by_type": {
+   "defined_in": 1,
+   "in_topic": 112
+  },
+  "seeds_by_template": {
+   "definition_term": 29,
+   "term_definition": 29
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

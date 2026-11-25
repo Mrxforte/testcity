@@ -1,0 +1,29 @@
+{
+ "subject": "milliy-istiqlol-goyasi",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "year": 2015,
+   "edition": 7,
+   "pages": 128,
+   "page_coverage": 0.8594,
+   "text_page_coverage": 0.8594,
+   "fact_kinds": 6,
+   "chunks": 16,
+   "chars": 219723,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 128,
+  "chunks": 16,
+  "chars": 219723,
+  "ready_books": 1
+ }
+}

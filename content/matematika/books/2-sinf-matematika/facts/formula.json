@@ -1,0 +1,567 @@
+{
+ "book": "2-sinf-matematika",
+ "kind": "formula",
+ "count": 56,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 10,
+   "evidence": "Tekshirish: 61 + 6 = 67",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Tekshirish: 61 + 6 = 67",
+   "lhs": "Tekshirish: 61 + 6",
+   "rhs": "67"
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "4. Namuna bo'yicha bajaring: 26=20+6.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "4. Namuna bo'yicha bajaring: 26=20+6.",
+   "lhs": "4. Namuna bo'yicha bajaring: 26",
+   "rhs": "20+6."
+  },
+  {
+   "kind": "formula",
+   "page": 23,
+   "evidence": "Namuna: 76 + 24 = 100.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 76 + 24 = 100.",
+   "lhs": "Namuna: 76 + 24",
+   "rhs": "100."
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "5 birl. + 3 birl. = 8 birl.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "5 birl. + 3 birl. = 8 birl.",
+   "lhs": "5 birl. + 3 birl.",
+   "rhs": "8 birl."
+  },
+  {
+   "kind": "formula",
+   "page": 27,
+   "evidence": "9 birl. + 2 birl. = 11 birl.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "9 birl. + 2 birl. = 11 birl.",
+   "lhs": "9 birl. + 2 birl.",
+   "rhs": "11 birl."
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "4 birl. + 6 birl. = 10 birl.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "4 birl. + 6 birl. = 10 birl.",
+   "lhs": "4 birl. + 6 birl.",
+   "rhs": "10 birl."
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "5 birl. + 5 birl. = 10 birl.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "5 birl. + 5 birl. = 10 birl.",
+   "lhs": "5 birl. + 5 birl.",
+   "rhs": "10 birl."
+  },
+  {
+   "kind": "formula",
+   "page": 31,
+   "evidence": "6. Misollarni namuna bo'yicha bajaring: 35=30+5",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "6. Misollarni namuna bo'yicha bajaring: 35=30+5",
+   "lhs": "6. Misollarni namuna bo'yicha bajaring: 35",
+   "rhs": "30+5"
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "1. Misollarni namuna bo'yicha bajaring: 22=11+11",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "1. Misollarni namuna bo'yicha bajaring: 22=11+11",
+   "lhs": "1. Misollarni namuna bo'yicha bajaring: 22",
+   "rhs": "11+11"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "7 birl. – 6 birl. = 1 birl.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "7 birl. – 6 birl. = 1 birl.",
+   "lhs": "7 birl. – 6 birl.",
+   "rhs": "1 birl."
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "1 o'nlik = 10 birlik",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "1 o'nlik = 10 birlik",
+   "lhs": "1 o'nlik",
+   "rhs": "10 birlik"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "10 birl. – 4 birl. = 6 birl.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "10 birl. – 4 birl. = 6 birl.",
+   "lhs": "10 birl. – 4 birl.",
+   "rhs": "6 birl."
+  },
+  {
+   "kind": "formula",
+   "page": 43,
+   "evidence": "12 birl. – 4 birl. = 8 birl.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "12 birl. – 4 birl. = 8 birl.",
+   "lhs": "12 birl. – 4 birl.",
+   "rhs": "8 birl."
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "1 soat = 60 minut.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "1 soat = 60 minut.",
+   "lhs": "1 soat",
+   "rhs": "60 minut."
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "ifodalang: 29 = 20 + 9.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "ifodalang: 29 = 20 + 9.",
+   "lhs": "ifodalang: 29",
+   "rhs": "20 + 9."
+  },
+  {
+   "kind": "formula",
+   "page": 54,
+   "evidence": "Namuna: 1 + 9 = 10",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 1 + 9 = 10",
+   "lhs": "Namuna: 1 + 9",
+   "rhs": "10"
+  },
+  {
+   "kind": "formula",
+   "page": 54,
+   "evidence": "Namuna: 2 + 18 = 20",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 2 + 18 = 20",
+   "lhs": "Namuna: 2 + 18",
+   "rhs": "20"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": "30 + 24= (metr mato)",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "30 + 24= (metr mato)",
+   "lhs": "30 + 24",
+   "rhs": "(metr mato)"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": "54 – 34= (metr mato)",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "54 – 34= (metr mato)",
+   "lhs": "54 – 34",
+   "rhs": "(metr mato)"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "1) 7 + 2 = ta yong'oq yeyildi",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "1) 7 + 2 = ta yong'oq yeyildi",
+   "lhs": "1) 7 + 2",
+   "rhs": "ta yong'oq yeyildi"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "2) 10 – 9 = ta yong'oq qoldi.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "2) 10 – 9 = ta yong'oq qoldi.",
+   "lhs": "2) 10 – 9",
+   "rhs": "ta yong'oq qoldi."
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "Namuna: 8 = 4 + 4",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 8 = 4 + 4",
+   "lhs": "Namuna: 8",
+   "rhs": "4 + 4"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "1. 27+x = 27 ko'rinishidagi tenglamani yeching.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "1. 27+x = 27 ko'rinishidagi tenglamani yeching.",
+   "lhs": "1. 27+x",
+   "rhs": "27 ko'rinishidagi tenglamani yeching."
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "27 + x = 27 — bu tenglama.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "27 + x = 27 — bu tenglama.",
+   "lhs": "27 + x",
+   "rhs": "27 — bu tenglama."
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "Namuna: 37 + x = 47",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 37 + x = 47",
+   "lhs": "Namuna: 37 + x",
+   "rhs": "47"
+  },
+  {
+   "kind": "formula",
+   "page": 72,
+   "evidence": "Namuna: 57 – x = 17",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 57 – x = 17",
+   "lhs": "Namuna: 57 – x",
+   "rhs": "17"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "4. Misollarni namuna bo'yicha bajaring: 24=12+12.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "4. Misollarni namuna bo'yicha bajaring: 24=12+12.",
+   "lhs": "4. Misollarni namuna bo'yicha bajaring: 24",
+   "rhs": "12+12."
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "nishida bunday yoziladi: 2 • 5 = 10.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "nishida bunday yoziladi: 2 • 5 = 10.",
+   "lhs": "nishida bunday yoziladi: 2 • 5",
+   "rhs": "10."
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "Namuna: 8•3 = 8 + 8 + 8",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 8•3 = 8 + 8 + 8",
+   "lhs": "Namuna: 8•3",
+   "rhs": "8 + 8 + 8"
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "Yechish: 8 : 4 = 2 tadan to'tiqush.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Yechish: 8 : 4 = 2 tadan to'tiqush.",
+   "lhs": "Yechish: 8 : 4",
+   "rhs": "2 tadan to'tiqush."
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "Yechish: 8 : 2 = 4 ta qafas.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Yechish: 8 : 2 = 4 ta qafas.",
+   "lhs": "Yechish: 8 : 2",
+   "rhs": "4 ta qafas."
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "10 : 5 = 2 ifoda bunday o'qiladi:",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "10 : 5 = 2 ifoda bunday o'qiladi:",
+   "lhs": "10 : 5",
+   "rhs": "2 ifoda bunday o'qiladi:"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "10 : 2= ta qulupnay.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "10 : 2= ta qulupnay.",
+   "lhs": "10 : 2",
+   "rhs": "ta qulupnay."
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "Yechilishi: 6 : 3 = 2 ta rediska",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Yechilishi: 6 : 3 = 2 ta rediska",
+   "lhs": "Yechilishi: 6 : 3",
+   "rhs": "2 ta rediska"
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "Namuna: 2•x = 8",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 2•x = 8",
+   "lhs": "Namuna: 2•x",
+   "rhs": "8"
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "1 sm = 10 mm",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "1 sm = 10 mm",
+   "lhs": "1 sm",
+   "rhs": "10 mm"
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "Namuna: AB = 9 sm 1 mm.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: AB = 9 sm 1 mm.",
+   "lhs": "Namuna: AB",
+   "rhs": "9 sm 1 mm."
+  },
+  {
+   "kind": "formula",
+   "page": 98,
+   "evidence": "Namuna: AB = 2 sm 4 mm.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: AB = 2 sm 4 mm.",
+   "lhs": "Namuna: AB",
+   "rhs": "2 sm 4 mm."
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "Namuna: 2 + 2 = 2• 2",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 2 + 2 = 2• 2",
+   "lhs": "Namuna: 2 + 2",
+   "rhs": "2• 2"
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "Namuna: 3 + 3 = 3•2",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 3 + 3 = 3•2",
+   "lhs": "Namuna: 3 + 3",
+   "rhs": "3•2"
+  },
+  {
+   "kind": "formula",
+   "page": 115,
+   "evidence": "Namuna: (58 – 43) : 3 = 5",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: (58 – 43) : 3 = 5",
+   "lhs": "Namuna: (58 – 43) : 3",
+   "rhs": "5"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "Yechish: 25 : 6 = 4 (1 qoldiq)",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Yechish: 25 : 6 = 4 (1 qoldiq)",
+   "lhs": "Yechish: 25 : 6",
+   "rhs": "4 (1 qoldiq)"
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "13 : 3 = 3 (4 qoldiq)",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "13 : 3 = 3 (4 qoldiq)",
+   "lhs": "13 : 3",
+   "rhs": "3 (4 qoldiq)"
+  },
+  {
+   "kind": "formula",
+   "page": 157,
+   "evidence": "4•3 = 12 yoki 3•4 = 12",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "4•3 = 12 yoki 3•4 = 12",
+   "lhs": "4•3",
+   "rhs": "12 yoki 3•4 = 12"
+  },
+  {
+   "kind": "formula",
+   "page": 166,
+   "evidence": "10 birlik = 1 o'nlik",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "10 birlik = 1 o'nlik",
+   "lhs": "10 birlik",
+   "rhs": "1 o'nlik"
+  },
+  {
+   "kind": "formula",
+   "page": 166,
+   "evidence": "1 yuzlik = 100 birlik",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "1 yuzlik = 100 birlik",
+   "lhs": "1 yuzlik",
+   "rhs": "100 birlik"
+  },
+  {
+   "kind": "formula",
+   "page": 166,
+   "evidence": "10 o'nlik = 1 yuzlik",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "10 o'nlik = 1 yuzlik",
+   "lhs": "10 o'nlik",
+   "rhs": "1 yuzlik"
+  },
+  {
+   "kind": "formula",
+   "page": 166,
+   "evidence": "1 minglik = 1000 birlik",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "1 minglik = 1000 birlik",
+   "lhs": "1 minglik",
+   "rhs": "1000 birlik"
+  },
+  {
+   "kind": "formula",
+   "page": 166,
+   "evidence": "10 yuzlik = 1 minglik",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "10 yuzlik = 1 minglik",
+   "lhs": "10 yuzlik",
+   "rhs": "1 minglik"
+  },
+  {
+   "kind": "formula",
+   "page": 166,
+   "evidence": "1 minglik = 100 o'nlik",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "1 minglik = 100 o'nlik",
+   "lhs": "1 minglik",
+   "rhs": "100 o'nlik"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "Namuna: 500 + 70 + 5 = 575.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 500 + 70 + 5 = 575.",
+   "lhs": "Namuna: 500 + 70 + 5",
+   "rhs": "575."
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "Namuna: 300 + 20 + 7 = 327.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 300 + 20 + 7 = 327.",
+   "lhs": "Namuna: 300 + 20 + 7",
+   "rhs": "327."
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "Namuna: 200 + 40 + 6 = 246.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 200 + 40 + 6 = 246.",
+   "lhs": "Namuna: 200 + 40 + 6",
+   "rhs": "246."
+  },
+  {
+   "kind": "formula",
+   "page": 174,
+   "evidence": "1 km = 1000 m",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "1 km = 1000 m",
+   "lhs": "1 km",
+   "rhs": "1000 m"
+  },
+  {
+   "kind": "formula",
+   "page": 178,
+   "evidence": "Namuna: 567 = 500 + 60 + 7.",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Namuna: 567 = 500 + 60 + 7.",
+   "lhs": "Namuna: 567",
+   "rhs": "500 + 60 + 7."
+  },
+  {
+   "kind": "formula",
+   "page": 196,
+   "evidence": "Yechish: 12 : 2 = 6 (sm).",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "expression": "Yechish: 12 : 2 = 6 (sm).",
+   "lhs": "Yechish: 12 : 2",
+   "rhs": "6 (sm)."
+  }
+ ]
+}

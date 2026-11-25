@@ -1,0 +1,57 @@
+{
+ "book": "3-sinf-jismoniy-tarbiya",
+ "subject": "jismoniy-tarbiya",
+ "archetype": "fact_extraction",
+ "grade": 3,
+ "source": {
+  "file": "source/Jismoniy-tarbiya.txt",
+  "pages": 168,
+  "chars": 145685
+ },
+ "layers": {
+  "facts": {
+   "records": 731,
+   "kinds": {
+    "definition": 15,
+    "exercise": 398,
+    "figure": 146,
+    "safety": 3,
+    "section": 23,
+    "technique": 101,
+    "tool": 45
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 151
+  },
+  "knowledge": {
+   "entities": 54,
+   "relations": 42,
+   "seeds": 8,
+   "quiz_items": 544
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 23,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.8988,
+  "text_page_coverage": 0.8988,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2016,
+  "edition": 5,
+  "edition_text": "Beshinchi nashri",
+  "file": "jismoniy-tarbiya/3-sinf/3-sinf-jismoniy-tarbiya.pdf",
+  "source": "content/library/books.json"
+ }
+}

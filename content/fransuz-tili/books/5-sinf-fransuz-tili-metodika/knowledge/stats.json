@@ -1,0 +1,30 @@
+{
+ "book": "5-sinf-fransuz-tili-metodika",
+ "subject": "fransuz-tili",
+ "grade": 5,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 20,
+ "pages": 153,
+ "entities": 1655,
+ "entities_by_kind": {
+  "caption": 451,
+  "dialogue": 43,
+  "exercise": 907,
+  "figure": 84,
+  "passage": 38,
+  "rule": 1,
+  "topic": 20,
+  "vocabulary": 111
+ },
+ "relations": 1635,
+ "relations_by_type": {
+  "in_topic": 1635
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 1082,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 20
+}

@@ -1,0 +1,136 @@
+{
+ "subject": "ozbek-tili",
+ "books": {
+  "5-sinf-ozbek-tili": {
+   "book": "5-sinf-ozbek-tili",
+   "subject": "ozbek-tili",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 21,
+   "pages": 161,
+   "entities": 1045,
+   "entities_by_kind": {
+    "caption": 406,
+    "dialogue": 6,
+    "exercise": 455,
+    "figure": 14,
+    "passage": 36,
+    "rule": 1,
+    "topic": 21,
+    "vocabulary": 106
+   },
+   "relations": 1024,
+   "relations_by_type": {
+    "in_topic": 1024
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 513,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 21
+  },
+  "6-sinf-ozbek-tili": {
+   "book": "6-sinf-ozbek-tili",
+   "subject": "ozbek-tili",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 22,
+   "pages": 169,
+   "entities": 1490,
+   "entities_by_kind": {
+    "caption": 607,
+    "dialogue": 25,
+    "exercise": 685,
+    "figure": 7,
+    "passage": 27,
+    "rule": 1,
+    "topic": 22,
+    "vocabulary": 116
+   },
+   "relations": 1468,
+   "relations_by_type": {
+    "in_topic": 1468
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 971,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 22
+  },
+  "8-sinf-ozbek-tili": {
+   "book": "8-sinf-ozbek-tili",
+   "subject": "ozbek-tili",
+   "grade": 8,
+   "quality": "text",
+   "topic_quality": "pages",
+   "topics": 16,
+   "pages": 121,
+   "entities": 0,
+   "entities_by_kind": {},
+   "relations": 0,
+   "relations_by_type": {},
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 0,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 0
+  },
+  "9-sinf-ozbek-tili": {
+   "book": "9-sinf-ozbek-tili",
+   "subject": "ozbek-tili",
+   "grade": 9,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 16,
+   "pages": 121,
+   "entities": 1863,
+   "entities_by_kind": {
+    "caption": 451,
+    "dialogue": 73,
+    "exercise": 496,
+    "figure": 6,
+    "passage": 127,
+    "rule": 4,
+    "topic": 16,
+    "vocabulary": 690
+   },
+   "relations": 1847,
+   "relations_by_type": {
+    "in_topic": 1847
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 504,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 16
+  }
+ },
+ "totals": {
+  "books": 4,
+  "entities": 4398,
+  "relations": 4339,
+  "seeds": 0,
+  "entities_by_kind": {
+   "caption": 1464,
+   "dialogue": 104,
+   "exercise": 1636,
+   "figure": 27,
+   "passage": 190,
+   "rule": 6,
+   "topic": 59,
+   "vocabulary": 912
+  },
+  "relations_by_type": {
+   "in_topic": 4339
+  },
+  "seeds_by_template": {},
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

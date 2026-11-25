@@ -1,0 +1,50 @@
+{
+ "book": "1-sinf-ona-tili",
+ "subject": "ona-tili",
+ "archetype": "skill_language",
+ "grade": 1,
+ "source": {
+  "file": "source/1-sinf-ona-tili.txt",
+  "pages": 112,
+  "chars": 63933
+ },
+ "layers": {
+  "facts": {
+   "records": 140,
+   "kinds": {
+    "example": 14,
+    "exercise": 87,
+    "question": 31,
+    "rule": 5,
+    "section": 3
+   },
+   "kinds_total": 5,
+   "pages_with_facts": 68
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 3,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.6071,
+  "text_page_coverage": 0.6071,
+  "fact_kind_coverage": 0.7143,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 15,
+  "edition_text": "O‘n beshinchi nashr",
+  "file": "ona-tili/1-sinf/1-sinf-ona-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

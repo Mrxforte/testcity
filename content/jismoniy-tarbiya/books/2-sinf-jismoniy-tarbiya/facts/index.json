@@ -1,0 +1,18 @@
+{
+ "book": "2-sinf-jismoniy-tarbiya",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\jismoniy-tarbiya\\books\\2-sinf-jismoniy-tarbiya\\source\\Jismoniy-tarbiya.txt",
+ "pages": 136,
+ "kinds": {
+  "definition": 9,
+  "exercise": 175,
+  "figure": 147,
+  "material": 0,
+  "safety": 2,
+  "section": 17,
+  "technique": 30,
+  "tool": 13
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "jismoniy-tarbiya",
+ "archetype": "fact_extraction"
+}

@@ -1,0 +1,25 @@
+{
+ "book": "1-sinf-tarbiya",
+ "kind": "rule",
+ "count": 2,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 4,
+   "evidence": "ODOB DURDONALARI",
+   "book": "1-sinf-tarbiya",
+   "grade": 1,
+   "name": "ODOB",
+   "statement": "ODOB DURDONALARI"
+  },
+  {
+   "kind": "rule",
+   "page": 19,
+   "evidence": "Biz maktabda quyidagi tartib-qoidalarga",
+   "book": "1-sinf-tarbiya",
+   "grade": 1,
+   "name": "tartib",
+   "statement": "Biz maktabda quyidagi tartib-qoidalarga"
+  }
+ ]
+}

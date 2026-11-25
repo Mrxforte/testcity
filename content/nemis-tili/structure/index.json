@@ -1,0 +1,29 @@
+{
+ "subject": "nemis-tili",
+ "archetype": "skill_language",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.4,
+ "min_fact_kinds": 3,
+ "books": [
+  {
+   "book": "9-sinf-nemis-tili",
+   "grade": 9,
+   "year": 2014,
+   "edition": 3,
+   "pages": 160,
+   "page_coverage": 0.9625,
+   "text_page_coverage": 0.9623,
+   "fact_kinds": 7,
+   "chunks": 20,
+   "chars": 218911,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 160,
+  "chunks": 20,
+  "chars": 218911,
+  "ready_books": 1
+ }
+}

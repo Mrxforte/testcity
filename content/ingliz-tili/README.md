@@ -32,16 +32,18 @@ content/ingliz-tili/
 
 ## Kitoblar (qamrov va chunklar)
 
-| Kitob | Bet | Chunk | Qamrov | Fakt turi | Tayyor |
-|---|---|---|---|---|---|
-| `10-sinf-ingliz-tili` | 224 | 28 | 0.96 | 9 | ✅ |
-| `5-sinf-ingliz-tili` | 160 | 27 | 0.00 | 0 | ⛔ |
-| `6-sinf-ingliz-tili` | 160 | 20 | 0.95 | 9 | ✅ |
-| `7-sinf-ingliz-tili` | 160 | 20 | 1.00 | 9 | ✅ |
-| `8-sinf-ingliz-tili` | 160 | 20 | 1.00 | 8 | ✅ |
-| `9-sinf-ingliz-tili` | 176 | 22 | 0.99 | 8 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Fakt turi | Tayyor |
+|---|---|---|---|---|---|---|
+| `10-sinf-ingliz-tili` | 2017 | 224 | 28 | 0.96 | 9 | ✅ |
+| `5-sinf-ingliz-tili` | 2017 | 160 | 27 | 0.00 | 0 | ⛔ |
+| `6-sinf-ingliz-tili` | 2018 | 160 | 20 | 0.95 | 9 | ✅ |
+| `7-sinf-ingliz-tili` | 2019 | 160 | 20 | 1.00 | 9 | ✅ |
+| `8-sinf-ingliz-tili` | 2020 | 160 | 20 | 1.00 | 8 | ✅ |
+| `9-sinf-ingliz-tili` | 2014 | 176 | 22 | 0.99 | 8 | ✅ |
 
 Jami: **5/6** kitob `training.ready` (section birligida 137 chunk, 1040 bet).
+Nashr yillari `content/library/books.json` inventaridan (`source/metadata.json`,
+`structure/structure.json` dagi `edition` bloki).
 
 ## Bilim grafi va savollar
 

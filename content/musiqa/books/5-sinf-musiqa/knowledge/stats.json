@@ -1,0 +1,28 @@
+{
+ "book": "5-sinf-musiqa",
+ "subject": "musiqa",
+ "grade": 5,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 12,
+ "pages": 89,
+ "entities": 15,
+ "entities_by_kind": {
+  "material": 1,
+  "rule": 1,
+  "technique": 2,
+  "term": 2,
+  "tool": 3,
+  "topic": 6
+ },
+ "relations": 9,
+ "relations_by_type": {
+  "in_topic": 9
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 148,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 6
+}

@@ -1,0 +1,56 @@
+{
+ "book": "2-sinf-tarbiya",
+ "subject": "tarbiya",
+ "archetype": "fact_extraction",
+ "grade": 2,
+ "source": {
+  "file": "source/Tarbiya.txt",
+  "pages": 80,
+  "chars": 60383
+ },
+ "layers": {
+  "facts": {
+   "records": 271,
+   "kinds": {
+    "concept": 1,
+    "date": 16,
+    "definition": 13,
+    "exercise": 204,
+    "rule": 27,
+    "section": 10
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 70
+  },
+  "knowledge": {
+   "entities": 7,
+   "relations": 4,
+   "seeds": 0,
+   "quiz_items": 202
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 10,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.875,
+  "text_page_coverage": 0.8861,
+  "fact_kind_coverage": 0.75,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 1,
+  "edition_text": "Tarbiya: 2-sinf uchun darslik. 1-nashr. – T.: G‘afur G‘ulom nomidagi nashriyot-",
+  "file": "tarbiya/2-sinf/2-sinf-tarbiya.pdf",
+  "source": "content/library/books.json"
+ }
+}

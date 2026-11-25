@@ -1,0 +1,51 @@
+{
+ "book": "6-sinf_Qadimgi_dunyo_tarixi",
+ "subject": "tarix",
+ "archetype": "fact_extraction",
+ "grade": 6,
+ "source": {
+  "file": "source/Qadimgi_dunyo_tarixi.txt",
+  "pages": 192,
+  "chars": 262176
+ },
+ "layers": {
+  "facts": {
+   "records": 988,
+   "kinds": {
+    "cause": 162,
+    "date_event": 259,
+    "number": 65,
+    "person": 179,
+    "place": 125,
+    "term": 198
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 44
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 44,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.2292,
+  "text_page_coverage": 0.2304,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 5,
+  "edition_text": "Tuzatilgan va to‘ldirilgan beshinchi nashr",
+  "file": "tarix/6-sinf/6-sinf-qadimgi-dunyo-tarixi.pdf",
+  "source": "content/library/books.json"
+ }
+}

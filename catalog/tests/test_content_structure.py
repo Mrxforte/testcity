@@ -56,7 +56,12 @@ class ContentContractTests(SimpleTestCase):
                 self.assertIsNotNone(profile, f"{folder.name}: PROFILE.json yo'q")
                 self.assertEqual(folder.name, profile["code"])
                 self.assertEqual(profile["code"], profile["catalog_subject"])
-                self.assertIn(profile["code"], catalogue)
+                if profile.get("catalog", True):
+                    self.assertIn(profile["code"], catalogue,
+                                  f"{folder.name}: app katalogida emas")
+                else:
+                    self.assertNotIn(profile["code"], catalogue,
+                                     f"{folder.name}: katalogda bor, `catalog: false` noto'g'ri")
 
     def test_tarix_direction_cards_match_domain(self):
         profile = VALIDATOR.subject_profile(CONTENT, "tarix")
@@ -223,6 +228,24 @@ class ContentContractDetectorTests(SimpleTestCase):
         self.assertFalse(any("topics.json" in error for error in errors), errors)
         self.assertEqual("glyph_cipher", structure["training"]["blocked"])
         self.assertFalse(structure["training"]["ready"])
+
+    def test_structure_records_edition_year(self):
+        (self.book / "source" / "Demo.txt").write_text(
+            "<<<PAGE 1>>>\n1-§. Birinchi mavzu\nMatn bir.\n", encoding="utf-8")
+        self.write_facts("definition", [{
+            "kind": "definition", "page": 1, "book": "5-sinf_Demo",
+            "evidence": "Fotosintez — yashil o'simliklarda organik modda hosil bo'lishi.",
+            "term": "Fotosintez",
+            "definition": "yashil o'simliklarda organik modda hosil bo'lishi."}])
+        (self.book / "source" / "metadata.json").write_text(json.dumps({
+            "year": 2020, "edition": 3, "edition_text": "uchinchi nashri",
+            "source": "content/library/books.json"}), encoding="utf-8")
+
+        structure, _chunks = STRUCTURE_TOOL.build_book(
+            self.book, "demo", "fact_extraction", STRUCTURE_TOOL.load_schema())
+
+        self.assertEqual(2020, structure["edition"]["year"])
+        self.assertEqual(3, structure["edition"]["edition"])
 
     def test_clean_fixture_passes(self):
         self.write_facts("definition", [{

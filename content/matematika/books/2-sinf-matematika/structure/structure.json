@@ -1,0 +1,57 @@
+{
+ "book": "2-sinf-matematika",
+ "subject": "matematika",
+ "archetype": "problem_solving",
+ "grade": 2,
+ "source": {
+  "file": "source/Matematika.txt",
+  "pages": 208,
+  "chars": 170175
+ },
+ "layers": {
+  "facts": {
+   "records": 1629,
+   "kinds": {
+    "definition": 10,
+    "figure": 70,
+    "formula": 56,
+    "problem": 1235,
+    "section": 26,
+    "theorem": 2,
+    "unit": 230
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 204
+  },
+  "knowledge": {
+   "entities": 293,
+   "relations": 277,
+   "seeds": 18,
+   "quiz_items": 1305
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 26,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9808,
+  "text_page_coverage": 0.9855,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 4
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 4,
+  "edition_text": "Tuzatilgan va to‘ldirilgan to‘rtinchi nashri",
+  "file": "matematika/2-sinf/2-sinf-matematika.pdf",
+  "source": "content/library/books.json"
+ }
+}

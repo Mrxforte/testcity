@@ -1,0 +1,18 @@
+{
+ "book": "11-sinf-davlat-va-huquq",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\huquq\\books\\11-sinf-davlat-va-huquq\\source\\Huquq.txt",
+ "pages": 144,
+ "kinds": {
+  "concept": 13,
+  "date": 61,
+  "definition": 22,
+  "event": 1,
+  "exercise": 207,
+  "person": 0,
+  "rule": 245,
+  "section": 18
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "huquq",
+ "archetype": "fact_extraction"
+}

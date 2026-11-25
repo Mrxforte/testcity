@@ -1,0 +1,17 @@
+{
+ "book": "11-sinf-tadbirkorlik",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\iqtisod\\books\\11-sinf-tadbirkorlik\\source\\Iqtisod.txt",
+ "pages": 144,
+ "kinds": {
+  "definition": 181,
+  "exercise": 310,
+  "indicator": 13,
+  "law": 37,
+  "process": 247,
+  "section": 18,
+  "statistic": 13
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "iqtisod",
+ "archetype": "fact_extraction"
+}

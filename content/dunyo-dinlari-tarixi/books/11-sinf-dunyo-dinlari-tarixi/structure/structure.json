@@ -1,0 +1,58 @@
+{
+ "book": "11-sinf-dunyo-dinlari-tarixi",
+ "subject": "dunyo-dinlari-tarixi",
+ "archetype": "fact_extraction",
+ "grade": 11,
+ "source": {
+  "file": "source/Dunyo-dinlari-tarixi.txt",
+  "pages": 144,
+  "chars": 214261
+ },
+ "layers": {
+  "facts": {
+   "records": 560,
+   "kinds": {
+    "concept": 73,
+    "date": 212,
+    "definition": 51,
+    "event": 9,
+    "exercise": 151,
+    "person": 3,
+    "rule": 43,
+    "section": 18
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 132
+  },
+  "knowledge": {
+   "entities": 52,
+   "relations": 38,
+   "seeds": 3,
+   "quiz_items": 150
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 18,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9167,
+  "text_page_coverage": 0.9231,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 1,
+  "edition_text": "1-nashri",
+  "file": "dunyo-dinlari-tarixi/11-sinf/11-sinf-dunyo-dinlari-tarixi.pdf",
+  "source": "content/library/books.json"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "book": "5-sinf-musiqa",
+ "subject": "musiqa",
+ "archetype": "fact_extraction",
+ "grade": 5,
+ "source": {
+  "file": "source/Musiqa.txt",
+  "pages": 96,
+  "chars": 102535
+ },
+ "layers": {
+  "facts": {
+   "records": 212,
+   "kinds": {
+    "definition": 17,
+    "exercise": 149,
+    "material": 6,
+    "safety": 1,
+    "section": 12,
+    "technique": 9,
+    "tool": 18
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 64
+  },
+  "knowledge": {
+   "entities": 15,
+   "relations": 9,
+   "seeds": 0,
+   "quiz_items": 148
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 12,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.6667,
+  "text_page_coverage": 0.6809,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 6,
+  "edition_text": "Qayta ishlangan 6-nashri",
+  "file": "musiqa/5-sinf/5-sinf-musiqa.pdf",
+  "source": "content/library/books.json"
+ }
+}

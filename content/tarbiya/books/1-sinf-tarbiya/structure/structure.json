@@ -1,0 +1,55 @@
+{
+ "book": "1-sinf-tarbiya",
+ "subject": "tarbiya",
+ "archetype": "fact_extraction",
+ "grade": 1,
+ "source": {
+  "file": "source/Tarbiya.txt",
+  "pages": 64,
+  "chars": 29202
+ },
+ "layers": {
+  "facts": {
+   "records": 80,
+   "kinds": {
+    "date": 9,
+    "definition": 1,
+    "exercise": 60,
+    "rule": 2,
+    "section": 8
+   },
+   "kinds_total": 5,
+   "pages_with_facts": 28
+  },
+  "knowledge": {
+   "entities": 4,
+   "relations": 2,
+   "seeds": 0,
+   "quiz_items": 60
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 8,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.4375,
+  "text_page_coverage": 0.4286,
+  "fact_kind_coverage": 0.625,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 1,
+  "edition_text": "Tarbiya: 1-sinf o‘quvchilari uchun darslik. 1-nashr. – T.: G‘afur G‘ulom",
+  "file": "tarbiya/1-sinf/1-sinf-tarbiya.pdf",
+  "source": "content/library/books.json"
+ }
+}

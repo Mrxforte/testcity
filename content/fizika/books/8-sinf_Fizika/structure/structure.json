@@ -1,0 +1,69 @@
+{
+ "book": "8-sinf_Fizika",
+ "subject": "fizika",
+ "archetype": "fact_extraction",
+ "grade": 8,
+ "source": {
+  "file": "source/Fizika.txt",
+  "pages": 176,
+  "chars": 279459
+ },
+ "layers": {
+  "facts": {
+   "records": 583,
+   "kinds": {
+    "application": 30,
+    "classification": 1,
+    "constant": 27,
+    "definition": 62,
+    "device": 31,
+    "figure": 159,
+    "formula": 86,
+    "history": 18,
+    "lab_work": 1,
+    "law": 17,
+    "mcq": 20,
+    "phenomenon": 10,
+    "problem": 31,
+    "quantity": 9,
+    "relationship": 3,
+    "scientist": 62,
+    "table": 2,
+    "task": 2,
+    "unit": 12
+   },
+   "kinds_total": 19,
+   "pages_with_facts": 164
+  },
+  "knowledge": {
+   "entities": 302,
+   "relations": 471,
+   "seeds": 0,
+   "quiz_items": 215
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 54,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9318,
+  "text_page_coverage": 0.9318,
+  "fact_kind_coverage": 0.95,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 3,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan 3-nashri",
+  "file": "fizika/8-sinf/8-sinf-fizika.pdf",
+  "source": "content/library/books.json"
+ }
+}

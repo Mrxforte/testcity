@@ -1,0 +1,51 @@
+{
+ "book": "8-sinf-ozbek-tili",
+ "subject": "ozbek-tili",
+ "archetype": "skill_language",
+ "grade": 8,
+ "source": {
+  "file": "source/Ozbek-tili.txt",
+  "pages": 128,
+  "chars": 1940
+ },
+ "layers": {
+  "facts": {
+   "records": 0,
+   "kinds": {},
+   "kinds_total": 0,
+   "pages_with_facts": 0
+  },
+  "knowledge": {
+   "entities": 0,
+   "relations": 0,
+   "seeds": 0,
+   "quiz_items": 0
+  }
+ },
+ "chunks": {
+  "unit": "page_band",
+  "count": 22,
+  "file": "structure/chunks.jsonl",
+  "with_text": false
+ },
+ "coverage": {
+  "page_coverage": 0.0,
+  "text_page_coverage": 0.0,
+  "fact_kind_coverage": 0.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false,
+  "blocked": "no_text_layer"
+ },
+ "quality": "no_text_layer",
+ "edition": {
+  "year": 2019,
+  "edition": 4,
+  "edition_text": "Qayta ishlangan 4 - nashri",
+  "file": "ozbek-tili/8-sinf/8-sinf-ozbek-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

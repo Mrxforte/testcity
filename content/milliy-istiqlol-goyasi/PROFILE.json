@@ -1,0 +1,209 @@
+{
+  "code": "milliy-istiqlol-goyasi",
+  "name": "Milliy-Istiqlol-Goyasi",
+  "version": "1.0.0",
+  "updated": "2026-11-25",
+  "status": "questions",
+  "category": "natural",
+  "catalog_subject": "milliy-istiqlol-goyasi",
+  "archetype": "fact_extraction",
+  "evidence_policy": "textbook",
+  "grades": [
+    7
+  ],
+  "facts_layout": "kind_files",
+  "books": [
+    "7-sinf-milliy-istiqlol-goyasi",
+    "8-sinf-milliy-istiqlol-goyasi",
+    "9-sinf-milliy-istiqlol-goyasi"
+  ],
+  "source_requirements": {
+    "text": true,
+    "topics": true,
+    "note": ""
+  },
+  "record_contract": {
+    "required": [
+      "kind",
+      "page",
+      "evidence",
+      "book"
+    ],
+    "evidence_min_chars": 12,
+    "blocked_quality": [
+      "ocr"
+    ]
+  },
+  "fact_kinds": {
+    "concept": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "date": {
+      "required": [
+        "year",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "definition": {
+      "required": [
+        "term",
+        "definition"
+      ],
+      "questionable": true
+    },
+    "event": {
+      "required": [
+        "year",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "exercise": {
+      "required": [
+        "task",
+        "number"
+      ],
+      "questionable": true
+    },
+    "person": {
+      "questionable": true,
+      "required": [
+        "name",
+        "statement"
+      ]
+    },
+    "rule": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "section": {
+      "questionable": false,
+      "required": [
+        "title"
+      ]
+    }
+  },
+  "directions": [
+    {
+      "code": "EVENT",
+      "name": "Voqealar",
+      "source_kinds": [
+        "event"
+      ]
+    },
+    {
+      "code": "PERSON",
+      "name": "Shaxslar",
+      "source_kinds": [
+        "person"
+      ]
+    },
+    {
+      "code": "DATE",
+      "name": "Sanalar",
+      "source_kinds": [
+        "date"
+      ]
+    },
+    {
+      "code": "RULE",
+      "name": "Qonun va qoidalar",
+      "source_kinds": [
+        "rule"
+      ]
+    },
+    {
+      "code": "CONCEPT",
+      "name": "Tushunchalar",
+      "source_kinds": [
+        "concept",
+        "definition"
+      ]
+    },
+    {
+      "code": "PRACTICE",
+      "name": "Mashq va topshiriqlar",
+      "source_kinds": [
+        "exercise"
+      ]
+    },
+    {
+      "code": "TOPIC",
+      "name": "Mavzular",
+      "source_kinds": [
+        "section"
+      ]
+    }
+  ],
+  "generators": [
+    "seed_templates"
+  ],
+  "knowledge": {
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": [
+      "definition_term",
+      "term_definition"
+    ]
+  },
+  "references": [],
+  "certificates": [],
+  "sources": {
+    "extractor": "content/tools/extract_structural_facts.py",
+    "graph": "content/tools/build_knowledge_graph.py",
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject milliy-istiqlol-goyasi --book <kitob>",
+      "python content/tools/extract_structural_facts.py --subject milliy-istiqlol-goyasi --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject milliy-istiqlol-goyasi",
+      "python content/tools/build_book_structure.py --subject milliy-istiqlol-goyasi"
+    ]
+  },
+  "quality": {
+    "ocr_books": [],
+    "notes": []
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-25",
+      "change": "Amaliyotdan avtomatik olindi"
+    }
+  ],
+  "structure": {
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.5,
+    "min_fact_kinds": 5
+  },
+  "catalog": false,
+  "deviations": [
+    {
+      "code": "generator",
+      "value": "book_bank",
+      "reason": "Kitob bo'yicha katta deterministik bank hali yig'ilmagan: savollar graf seed shablonlaridan quriladi (seed_templates)."
+    }
+  ],
+  "family": "humanities"
+}

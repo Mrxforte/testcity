@@ -39,6 +39,7 @@
  },
  "coverage": {
   "page_coverage": 1.0,
+  "text_page_coverage": 1.0,
   "fact_kind_coverage": 0.8889,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 3
@@ -46,5 +47,10 @@
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
   "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "file": "ingliz-tili/8-sinf/8-sinf-ingliz-tili.pdf",
+  "source": "content/library/books.json"
  }
 }

@@ -1,0 +1,19 @@
+{
+ "book": "4-sinf-tabiatshunoslik",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\tabiatshunoslik\\books\\4-sinf-tabiatshunoslik\\source\\Tabiatshunoslik.txt",
+ "pages": 120,
+ "kinds": {
+  "definition": 17,
+  "exercise": 149,
+  "experiment": 4,
+  "figure": 118,
+  "law": 0,
+  "process": 10,
+  "quantity": 16,
+  "section": 15,
+  "table": 2
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "tabiatshunoslik",
+ "archetype": "fact_extraction"
+}

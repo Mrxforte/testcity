@@ -1,0 +1,66 @@
+{
+ "book": "8-sinf-odam-va-uning-salomatligi",
+ "subject": "biologiya",
+ "archetype": "fact_extraction",
+ "grade": 8,
+ "source": {
+  "file": "source/Biologiya.txt",
+  "pages": 192,
+  "chars": 384772
+ },
+ "layers": {
+  "facts": {
+   "records": 405,
+   "kinds": {
+    "application": 17,
+    "biomolecule": 94,
+    "definition": 31,
+    "disease": 21,
+    "enzyme": 2,
+    "experiment": 13,
+    "figure": 30,
+    "function": 1,
+    "history": 6,
+    "hormone": 4,
+    "organelle": 12,
+    "process": 5,
+    "role": 21,
+    "scientist": 3,
+    "section": 140,
+    "vitamin": 5
+   },
+   "kinds_total": 16,
+   "pages_with_facts": 143
+  },
+  "knowledge": {
+   "entities": 228,
+   "relations": 181,
+   "seeds": 192,
+   "quiz_items": 30
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 140,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.7448,
+  "text_page_coverage": 0.7448,
+  "fact_kind_coverage": 0.6957,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 6,
+  "edition_text": "Qayta ishlangan va to'ldirilgan 6-nashri",
+  "file": "biologiya/8-sinf/8-sinf-odam-va-uning-salomatligi.pdf",
+  "source": "content/library/books.json"
+ }
+}

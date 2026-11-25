@@ -1,0 +1,1457 @@
+{
+ "book": "4-sinf-matematika",
+ "kind": "formula",
+ "count": 145,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "3 mingl. = 3 000 birl.",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3 mingl. = 3 000 birl.",
+   "lhs": "3 mingl.",
+   "rhs": "3 000 birl."
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "+ 5 birl. = 3 745 birl.",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "+ 5 birl. = 3 745 birl.",
+   "lhs": "+ 5 birl.",
+   "rhs": "3 745 birl."
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "1 mingl. = 10 yuzl. = 100 o'nl.",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 mingl. = 10 yuzl. = 100 o'nl.",
+   "lhs": "1 mingl.",
+   "rhs": "10 yuzl. = 100 o'nl."
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "3 mingl. = 300 o'nl.",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3 mingl. = 300 o'nl.",
+   "lhs": "3 mingl.",
+   "rhs": "300 o'nl."
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "1 o'nlik = 10 birlik",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 o'nlik = 10 birlik",
+   "lhs": "1 o'nlik",
+   "rhs": "10 birlik"
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "7 yuzlik = 700 birlik",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "7 yuzlik = 700 birlik",
+   "lhs": "7 yuzlik",
+   "rhs": "700 birlik"
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "6 ming = 6 000 birlik",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "6 ming = 6 000 birlik",
+   "lhs": "6 ming",
+   "rhs": "6 000 birlik"
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "726 cm = m cm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "726 cm = m cm",
+   "lhs": "726 cm",
+   "rhs": "m cm"
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "2 h 30 min = min",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "2 h 30 min = min",
+   "lhs": "2 h 30 min",
+   "rhs": "min"
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "380 + x + 121 = 968",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "380 + x + 121 = 968",
+   "lhs": "380 + x + 121",
+   "rhs": "968"
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "a + 888 + 111 = 1 000",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "a + 888 + 111 = 1 000",
+   "lhs": "a + 888 + 111",
+   "rhs": "1 000"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "z + x = x + z",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "z + x = x + z",
+   "lhs": "z + x",
+   "rhs": "x + z"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "1 cm = 10 mm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 cm = 10 mm",
+   "lhs": "1 cm",
+   "rhs": "10 mm"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "1 dm = 10 cm = 100 mm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 dm = 10 cm = 100 mm",
+   "lhs": "1 dm",
+   "rhs": "10 cm = 100 mm"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "1 m = 10 dm = 100 cm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 m = 10 dm = 100 cm",
+   "lhs": "1 m",
+   "rhs": "10 dm = 100 cm"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "1 km = 1000 m",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 km = 1000 m",
+   "lhs": "1 km",
+   "rhs": "1000 m"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "6. 4 m 56 cm = cm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "6. 4 m 56 cm = cm",
+   "lhs": "6. 4 m 56 cm",
+   "rhs": "cm"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "6 m 09 cm = cm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "6 m 09 cm = cm",
+   "lhs": "6 m 09 cm",
+   "rhs": "cm"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "9 cm 8 mm = mm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "9 cm 8 mm = mm",
+   "lhs": "9 cm 8 mm",
+   "rhs": "mm"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "5 dm 7 cm = cm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "5 dm 7 cm = cm",
+   "lhs": "5 dm 7 cm",
+   "rhs": "cm"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "x + 240 = 360",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x + 240 = 360",
+   "lhs": "x + 240",
+   "rhs": "360"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "x = 360 – 240",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x = 360 – 240",
+   "lhs": "x",
+   "rhs": "360 – 240"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "x + 186 = 542 – 127",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x + 186 = 542 – 127",
+   "lhs": "x + 186",
+   "rhs": "542 – 127"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "x + 186 = 415",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x + 186 = 415",
+   "lhs": "x + 186",
+   "rhs": "415"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "x = 415 – 186",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x = 415 – 186",
+   "lhs": "x",
+   "rhs": "415 – 186"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "x – 240 = 510",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x – 240 = 510",
+   "lhs": "x – 240",
+   "rhs": "510"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "x = 510 + 240",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x = 510 + 240",
+   "lhs": "x",
+   "rhs": "510 + 240"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "1) (x – 110) – 100 = 400",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1) (x – 110) – 100 = 400",
+   "lhs": "1) (x – 110) – 100",
+   "rhs": "400"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "x – 35 = 72 + 64",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x – 35 = 72 + 64",
+   "lhs": "x – 35",
+   "rhs": "72 + 64"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "x – 35 = 136",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x – 35 = 136",
+   "lhs": "x – 35",
+   "rhs": "136"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "x = 136 + 35",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x = 136 + 35",
+   "lhs": "x",
+   "rhs": "136 + 35"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "500 – x = 350",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "500 – x = 350",
+   "lhs": "500 – x",
+   "rhs": "350"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "x = 500 – 350",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x = 500 – 350",
+   "lhs": "x",
+   "rhs": "500 – 350"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "1) 900 – (x + 200) = 600",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1) 900 – (x + 200) = 600",
+   "lhs": "1) 900 – (x + 200)",
+   "rhs": "600"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "x + 130 = 750 – 90",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x + 130 = 750 – 90",
+   "lhs": "x + 130",
+   "rhs": "750 – 90"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "x + 130 = 660",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x + 130 = 660",
+   "lhs": "x + 130",
+   "rhs": "660"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "x = 660 – 130",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x = 660 – 130",
+   "lhs": "x",
+   "rhs": "660 – 130"
+  },
+  {
+   "kind": "formula",
+   "page": 50,
+   "evidence": "136 m 45 cm = 13 645 cm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "136 m 45 cm = 13 645 cm",
+   "lhs": "136 m 45 cm",
+   "rhs": "13 645 cm"
+  },
+  {
+   "kind": "formula",
+   "page": 50,
+   "evidence": "28 m 95 cm = 2 895 cm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "28 m 95 cm = 2 895 cm",
+   "lhs": "28 m 95 cm",
+   "rhs": "2 895 cm"
+  },
+  {
+   "kind": "formula",
+   "page": 50,
+   "evidence": "16 540 cm = 165 m 40 cm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "16 540 cm = 165 m 40 cm",
+   "lhs": "16 540 cm",
+   "rhs": "165 m 40 cm"
+  },
+  {
+   "kind": "formula",
+   "page": 50,
+   "evidence": "16 879 kg = 16 t 879 kg",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "16 879 kg = 16 t 879 kg",
+   "lhs": "16 879 kg",
+   "rhs": "16 t 879 kg"
+  },
+  {
+   "kind": "formula",
+   "page": 52,
+   "evidence": "4 m 3 dm = dm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "4 m 3 dm = dm",
+   "lhs": "4 m 3 dm",
+   "rhs": "dm"
+  },
+  {
+   "kind": "formula",
+   "page": 52,
+   "evidence": "4 m 03 ñm = ñm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "4 m 03 ñm = ñm",
+   "lhs": "4 m 03 ñm",
+   "rhs": "ñm"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "1 kg = 1000 g",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 kg = 1000 g",
+   "lhs": "1 kg",
+   "rhs": "1000 g"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "1 q = 100 kg",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 q = 100 kg",
+   "lhs": "1 q",
+   "rhs": "100 kg"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "1 t = 1000 kg",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 t = 1000 kg",
+   "lhs": "1 t",
+   "rhs": "1000 kg"
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "14 : 2 = 7 (cm)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "14 : 2 = 7 (cm)",
+   "lhs": "14 : 2",
+   "rhs": "7 (cm)"
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "(6 +1) · 2 = 14 (cm)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "(6 +1) · 2 = 14 (cm)",
+   "lhs": "(6 +1) · 2",
+   "rhs": "14 (cm)"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "5 · 8 = 40 ekani noto'g'ri.",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "5 · 8 = 40 ekani noto'g'ri.",
+   "lhs": "5 · 8",
+   "rhs": "40 ekani noto'g'ri."
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "9 + 6 = 15 ekani noto'g'ri.",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "9 + 6 = 15 ekani noto'g'ri.",
+   "lhs": "9 + 6",
+   "rhs": "15 ekani noto'g'ri."
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "a) 1 h = 60 min;",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "a) 1 h = 60 min;",
+   "lhs": "a) 1 h",
+   "rhs": "60 min;"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "b) 1 h = 100 min;",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "b) 1 h = 100 min;",
+   "lhs": "b) 1 h",
+   "rhs": "100 min;"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "f) 657 + 203 = 650 + 203.",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "f) 657 + 203 = 650 + 203.",
+   "lhs": "f) 657 + 203",
+   "rhs": "650 + 203."
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "yoziladi: A = R, A = Y.",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "yoziladi: A = R, A = Y.",
+   "lhs": "yoziladi: A",
+   "rhs": "R, A = Y."
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "A = Y, A = R.",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "A = Y, A = R.",
+   "lhs": "A",
+   "rhs": "Y, A = R."
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "1) 2 500•6 = 15 000 (so'm)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1) 2 500•6 = 15 000 (so'm)",
+   "lhs": "1) 2 500•6",
+   "rhs": "15 000 (so'm)"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "2) 20 700 – = (so'm)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "2) 20 700 – = (so'm)",
+   "lhs": "2) 20 700 –",
+   "rhs": "(so'm)"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "3) : = (so'm)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3) : = (so'm)",
+   "lhs": "3) :",
+   "rhs": "(so'm)"
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "274 : 10 = 27 (qold. 4).",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "274 : 10 = 27 (qold. 4).",
+   "lhs": "274 : 10",
+   "rhs": "27 (qold. 4)."
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "170 + 540 : x = 260",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "170 + 540 : x = 260",
+   "lhs": "170 + 540 : x",
+   "rhs": "260"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "100 + x :40 = 115",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "100 + x :40 = 115",
+   "lhs": "100 + x :40",
+   "rhs": "115"
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "4 km 050 m = m",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "4 km 050 m = m",
+   "lhs": "4 km 050 m",
+   "rhs": "m"
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "6 t 840 kg = kg",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "6 t 840 kg = kg",
+   "lhs": "6 t 840 kg",
+   "rhs": "kg"
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "3 d 12 h = h",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3 d 12 h = h",
+   "lhs": "3 d 12 h",
+   "rhs": "h"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "5. Katakchalar o'rniga >, <, yoki = belgilaridan",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "5. Katakchalar o'rniga >, <, yoki = belgilaridan",
+   "lhs": "5. Katakchalar o'rniga >, <, yoki",
+   "rhs": "belgilaridan"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "a) x•9 = 4 500",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "a) x•9 = 4 500",
+   "lhs": "a) x•9",
+   "rhs": "4 500"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "b) x•3 + 5 000 = 17 000",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "b) x•3 + 5 000 = 17 000",
+   "lhs": "b) x•3 + 5 000",
+   "rhs": "17 000"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "x = 4 500 : 9",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x = 4 500 : 9",
+   "lhs": "x",
+   "rhs": "4 500 : 9"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "x•3 = 17 000 – 5 000",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x•3 = 17 000 – 5 000",
+   "lhs": "x•3",
+   "rhs": "17 000 – 5 000"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "x•3 = 12 000",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x•3 = 12 000",
+   "lhs": "x•3",
+   "rhs": "12 000"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "x = 12 000 : 3",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x = 12 000 : 3",
+   "lhs": "x",
+   "rhs": "12 000 : 3"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "x•112 – 3 054 = 9 490",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x•112 – 3 054 = 9 490",
+   "lhs": "x•112 – 3 054",
+   "rhs": "9 490"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "58•x = 37 932",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "58•x = 37 932",
+   "lhs": "58•x",
+   "rhs": "37 932"
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "6. x•68 = 40 052",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "6. x•68 = 40 052",
+   "lhs": "6. x•68",
+   "rhs": "40 052"
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "x•38 – 5 840 = 14 946",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x•38 – 5 840 = 14 946",
+   "lhs": "x•38 – 5 840",
+   "rhs": "14 946"
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "9 018 : x = 18",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "9 018 : x = 18",
+   "lhs": "9 018 : x",
+   "rhs": "18"
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "x = 9 018 : 18",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x = 9 018 : 18",
+   "lhs": "x",
+   "rhs": "9 018 : 18"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "x : 40 = 2 300",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x : 40 = 2 300",
+   "lhs": "x : 40",
+   "rhs": "2 300"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "x = 2 300•40",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x = 2 300•40",
+   "lhs": "x",
+   "rhs": "2 300•40"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "2. x : 35 = 16 800",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "2. x : 35 = 16 800",
+   "lhs": "2. x : 35",
+   "rhs": "16 800"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "357 000 : x = 357",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "357 000 : x = 357",
+   "lhs": "357 000 : x",
+   "rhs": "357"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "30 336 : x + 537 = 921",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "30 336 : x + 537 = 921",
+   "lhs": "30 336 : x + 537",
+   "rhs": "921"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "54•x + 960 = 3 120",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "54•x + 960 = 3 120",
+   "lhs": "54•x + 960",
+   "rhs": "3 120"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "7 800 : (x – 7) = 78",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "7 800 : (x – 7) = 78",
+   "lhs": "7 800 : (x – 7)",
+   "rhs": "78"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "(13 900 – x) : 80 = 140",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "(13 900 – x) : 80 = 140",
+   "lhs": "(13 900 – x) : 80",
+   "rhs": "140"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "13 900 – x = 11 200",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "13 900 – x = 11 200",
+   "lhs": "13 900 – x",
+   "rhs": "11 200"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "x = 13 900 – 11 200",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "x = 13 900 – 11 200",
+   "lhs": "x",
+   "rhs": "13 900 – 11 200"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "miz: P = 2•(a + b).",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "miz: P = 2•(a + b).",
+   "lhs": "miz: P",
+   "rhs": "2•(a + b)."
+  },
+  {
+   "kind": "formula",
+   "page": 109,
+   "evidence": "4. 60•x = 42 600 + 12 000",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "4. 60•x = 42 600 + 12 000",
+   "lhs": "4. 60•x",
+   "rhs": "42 600 + 12 000"
+  },
+  {
+   "kind": "formula",
+   "page": 120,
+   "evidence": "8 km 056 m = 8 056 m",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "8 km 056 m = 8 056 m",
+   "lhs": "8 km 056 m",
+   "rhs": "8 056 m"
+  },
+  {
+   "kind": "formula",
+   "page": 120,
+   "evidence": "32 224 m = 32 km 224 m",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "32 224 m = 32 km 224 m",
+   "lhs": "32 224 m",
+   "rhs": "32 km 224 m"
+  },
+  {
+   "kind": "formula",
+   "page": 120,
+   "evidence": "3 t 225 = 3 225 kg",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3 t 225 = 3 225 kg",
+   "lhs": "3 t 225",
+   "rhs": "3 225 kg"
+  },
+  {
+   "kind": "formula",
+   "page": 120,
+   "evidence": "3 h•7 = 21 h",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3 h•7 = 21 h",
+   "lhs": "3 h•7",
+   "rhs": "21 h"
+  },
+  {
+   "kind": "formula",
+   "page": 120,
+   "evidence": "18 min•7 = 126 min",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "18 min•7 = 126 min",
+   "lhs": "18 min•7",
+   "rhs": "126 min"
+  },
+  {
+   "kind": "formula",
+   "page": 120,
+   "evidence": "126 min = 2 h 6 min",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "126 min = 2 h 6 min",
+   "lhs": "126 min",
+   "rhs": "2 h 6 min"
+  },
+  {
+   "kind": "formula",
+   "page": 120,
+   "evidence": "9 675 kg = 9 t 675 kg",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "9 675 kg = 9 t 675 kg",
+   "lhs": "9 675 kg",
+   "rhs": "9 t 675 kg"
+  },
+  {
+   "kind": "formula",
+   "page": 120,
+   "evidence": "1) 12•3 = 36 (d.)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1) 12•3 = 36 (d.)",
+   "lhs": "1) 12•3",
+   "rhs": "36 (d.)"
+  },
+  {
+   "kind": "formula",
+   "page": 120,
+   "evidence": "3) 64 : 16 = 4 (soat)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3) 64 : 16 = 4 (soat)",
+   "lhs": "3) 64 : 16",
+   "rhs": "4 (soat)"
+  },
+  {
+   "kind": "formula",
+   "page": 120,
+   "evidence": "2) 100 – 36 = 64 (d.)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "2) 100 – 36 = 64 (d.)",
+   "lhs": "2) 100 – 36",
+   "rhs": "64 (d.)"
+  },
+  {
+   "kind": "formula",
+   "page": 121,
+   "evidence": "1 yil = 12 oy",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 yil = 12 oy",
+   "lhs": "1 yil",
+   "rhs": "12 oy"
+  },
+  {
+   "kind": "formula",
+   "page": 121,
+   "evidence": "1 asr = 100 yil",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 asr = 100 yil",
+   "lhs": "1 asr",
+   "rhs": "100 yil"
+  },
+  {
+   "kind": "formula",
+   "page": 122,
+   "evidence": "9 t 352 kg = 9 352 kg",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "9 t 352 kg = 9 352 kg",
+   "lhs": "9 t 352 kg",
+   "rhs": "9 352 kg"
+  },
+  {
+   "kind": "formula",
+   "page": 122,
+   "evidence": "4 676 kg = 4 t 676 kg",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "4 676 kg = 4 t 676 kg",
+   "lhs": "4 676 kg",
+   "rhs": "4 t 676 kg"
+  },
+  {
+   "kind": "formula",
+   "page": 123,
+   "evidence": "25 319 cm = 253 m 19 cm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "25 319 cm = 253 m 19 cm",
+   "lhs": "25 319 cm",
+   "rhs": "253 m 19 cm"
+  },
+  {
+   "kind": "formula",
+   "page": 123,
+   "evidence": "1) 5 – 3 = 2 (banka)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1) 5 – 3 = 2 (banka)",
+   "lhs": "1) 5 – 3",
+   "rhs": "2 (banka)"
+  },
+  {
+   "kind": "formula",
+   "page": 123,
+   "evidence": "3) 7 000•3 = 21 000 (so'm)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3) 7 000•3 = 21 000 (so'm)",
+   "lhs": "3) 7 000•3",
+   "rhs": "21 000 (so'm)"
+  },
+  {
+   "kind": "formula",
+   "page": 123,
+   "evidence": "4) 7 000•5 = 35 000 (so'm)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "4) 7 000•5 = 35 000 (so'm)",
+   "lhs": "4) 7 000•5",
+   "rhs": "35 000 (so'm)"
+  },
+  {
+   "kind": "formula",
+   "page": 130,
+   "evidence": "1) 11 – 8 = 3 (h)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1) 11 – 8 = 3 (h)",
+   "lhs": "1) 11 – 8",
+   "rhs": "3 (h)"
+  },
+  {
+   "kind": "formula",
+   "page": 131,
+   "evidence": "3) 130•3 = 390 (km)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3) 130•3 = 390 (km)",
+   "lhs": "3) 130•3",
+   "rhs": "390 (km)"
+  },
+  {
+   "kind": "formula",
+   "page": 131,
+   "evidence": "3) 70•3 = 210 (km)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3) 70•3 = 210 (km)",
+   "lhs": "3) 70•3",
+   "rhs": "210 (km)"
+  },
+  {
+   "kind": "formula",
+   "page": 131,
+   "evidence": "4) 180 + 210 = 390 (km)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "4) 180 + 210 = 390 (km)",
+   "lhs": "4) 180 + 210",
+   "rhs": "390 (km)"
+  },
+  {
+   "kind": "formula",
+   "page": 132,
+   "evidence": "1) 50•4 = 200 (km)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1) 50•4 = 200 (km)",
+   "lhs": "1) 50•4",
+   "rhs": "200 (km)"
+  },
+  {
+   "kind": "formula",
+   "page": 132,
+   "evidence": "1) 50 + 70 = 120 (km/h)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1) 50 + 70 = 120 (km/h)",
+   "lhs": "1) 50 + 70",
+   "rhs": "120 (km/h)"
+  },
+  {
+   "kind": "formula",
+   "page": 132,
+   "evidence": "2) 70•4 = 280 (km)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "2) 70•4 = 280 (km)",
+   "lhs": "2) 70•4",
+   "rhs": "280 (km)"
+  },
+  {
+   "kind": "formula",
+   "page": 132,
+   "evidence": "2) 120•4 = 480 (km)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "2) 120•4 = 480 (km)",
+   "lhs": "2) 120•4",
+   "rhs": "480 (km)"
+  },
+  {
+   "kind": "formula",
+   "page": 132,
+   "evidence": "3) 200 + 280 = 480 (km)",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3) 200 + 280 = 480 (km)",
+   "lhs": "3) 200 + 280",
+   "rhs": "480 (km)"
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "4. 43 m 08 cm = cm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "4. 43 m 08 cm = cm",
+   "lhs": "4. 43 m 08 cm",
+   "rhs": "cm"
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "3 844 kg = t kg",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3 844 kg = t kg",
+   "lhs": "3 844 kg",
+   "rhs": "t kg"
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "8 min 7 s = s",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "8 min 7 s = s",
+   "lhs": "8 min 7 s",
+   "rhs": "s"
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "784 mm = cm mm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "784 mm = cm mm",
+   "lhs": "784 mm",
+   "rhs": "cm mm"
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "3 h 30 min = min",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3 h 30 min = min",
+   "lhs": "3 h 30 min",
+   "rhs": "min"
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "906 cm = dm cm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "906 cm = dm cm",
+   "lhs": "906 cm",
+   "rhs": "dm cm"
+  },
+  {
+   "kind": "formula",
+   "page": 143,
+   "evidence": "2) 32 : 8•3 = 12 (cm2).",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "2) 32 : 8•3 = 12 (cm2).",
+   "lhs": "2) 32 : 8•3",
+   "rhs": "12 (cm2)."
+  },
+  {
+   "kind": "formula",
+   "page": 143,
+   "evidence": "2) 32 : 8 = 4 (cm2);",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "2) 32 : 8 = 4 (cm2);",
+   "lhs": "2) 32 : 8",
+   "rhs": "4 (cm2);"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "4 214 : x = 623 : 89",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "4 214 : x = 623 : 89",
+   "lhs": "4 214 : x",
+   "rhs": "623 : 89"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "536 423 – a = 487 967",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "536 423 – a = 487 967",
+   "lhs": "536 423 – a",
+   "rhs": "487 967"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "5 780 – a = 665 : 7",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "5 780 – a = 665 : 7",
+   "lhs": "5 780 – a",
+   "rhs": "665 : 7"
+  },
+  {
+   "kind": "formula",
+   "page": 149,
+   "evidence": "250 cm2 = dm2 cm2",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "250 cm2 = dm2 cm2",
+   "lhs": "250 cm2",
+   "rhs": "dm2 cm2"
+  },
+  {
+   "kind": "formula",
+   "page": 149,
+   "evidence": "300 cm2 = dm2",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "300 cm2 = dm2",
+   "lhs": "300 cm2",
+   "rhs": "dm2"
+  },
+  {
+   "kind": "formula",
+   "page": 149,
+   "evidence": "2 dm 6 cm = cm",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "2 dm 6 cm = cm",
+   "lhs": "2 dm 6 cm",
+   "rhs": "cm"
+  },
+  {
+   "kind": "formula",
+   "page": 150,
+   "evidence": "4 kg = 250 g.",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "4 kg = 250 g.",
+   "lhs": "4 kg",
+   "rhs": "250 g."
+  },
+  {
+   "kind": "formula",
+   "page": 153,
+   "evidence": "7 2 = 5 yoki",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "7 2 = 5 yoki",
+   "lhs": "7 2",
+   "rhs": "5 yoki"
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "Davom ettiring: 0,04 = ?; 0,004 = ?",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "Davom ettiring: 0,04 = ?; 0,004 = ?",
+   "lhs": "Davom ettiring: 0,04",
+   "rhs": "?; 0,004 = ?"
+  },
+  {
+   "kind": "formula",
+   "page": 157,
+   "evidence": "Davom ettiring: 8,2 = ?; 8,02 = ?",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "Davom ettiring: 8,2 = ?; 8,02 = ?",
+   "lhs": "Davom ettiring: 8,2",
+   "rhs": "?; 8,02 = ?"
+  },
+  {
+   "kind": "formula",
+   "page": 158,
+   "evidence": "45 025 + x = 641 · 100",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "45 025 + x = 641 · 100",
+   "lhs": "45 025 + x",
+   "rhs": "641 · 100"
+  },
+  {
+   "kind": "formula",
+   "page": 158,
+   "evidence": "725 – x = 43 500 : 100",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "725 – x = 43 500 : 100",
+   "lhs": "725 – x",
+   "rhs": "43 500 : 100"
+  },
+  {
+   "kind": "formula",
+   "page": 159,
+   "evidence": "Xulosa: 0,7 dm = 0,70 dm.",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "Xulosa: 0,7 dm = 0,70 dm.",
+   "lhs": "Xulosa: 0,7 dm",
+   "rhs": "0,70 dm."
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "45 287•x = 361 751 + 45 832",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "45 287•x = 361 751 + 45 832",
+   "lhs": "45 287•x",
+   "rhs": "361 751 + 45 832"
+  },
+  {
+   "kind": "formula",
+   "page": 191,
+   "evidence": "1 cm2 = 100 mm2",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 cm2 = 100 mm2",
+   "lhs": "1 cm2",
+   "rhs": "100 mm2"
+  },
+  {
+   "kind": "formula",
+   "page": 191,
+   "evidence": "1 m2 = 100 dm2",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 m2 = 100 dm2",
+   "lhs": "1 m2",
+   "rhs": "100 dm2"
+  },
+  {
+   "kind": "formula",
+   "page": 191,
+   "evidence": "1 dm2 = 100 cm2",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 dm2 = 100 cm2",
+   "lhs": "1 dm2",
+   "rhs": "100 cm2"
+  },
+  {
+   "kind": "formula",
+   "page": 191,
+   "evidence": "1 m2 = 10 000 cm2",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "1 m2 = 10 000 cm2",
+   "lhs": "1 m2",
+   "rhs": "10 000 cm2"
+  },
+  {
+   "kind": "formula",
+   "page": 191,
+   "evidence": "400 dm2 = m2",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "400 dm2 = m2",
+   "lhs": "400 dm2",
+   "rhs": "m2"
+  },
+  {
+   "kind": "formula",
+   "page": 191,
+   "evidence": "3 000 cm2 = dm2",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "3 000 cm2 = dm2",
+   "lhs": "3 000 cm2",
+   "rhs": "dm2"
+  },
+  {
+   "kind": "formula",
+   "page": 191,
+   "evidence": "700 cm2 = dm2",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "expression": "700 cm2 = dm2",
+   "lhs": "700 cm2",
+   "rhs": "dm2"
+  }
+ ]
+}

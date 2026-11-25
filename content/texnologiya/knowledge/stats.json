@@ -1,0 +1,279 @@
+{
+ "subject": "texnologiya",
+ "books": {
+  "1-sinf-texnologiya": {
+   "book": "1-sinf-texnologiya",
+   "subject": "texnologiya",
+   "grade": 1,
+   "quality": "text",
+   "topic_quality": "pages",
+   "topics": 10,
+   "pages": 73,
+   "entities": 0,
+   "entities_by_kind": {},
+   "relations": 0,
+   "relations_by_type": {},
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 0,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 0
+  },
+  "2-sinf-texnologiya": {
+   "book": "2-sinf-texnologiya",
+   "subject": "texnologiya",
+   "grade": 2,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 11,
+   "pages": 81,
+   "entities": 16,
+   "entities_by_kind": {
+    "material": 4,
+    "rule": 2,
+    "technique": 1,
+    "tool": 3,
+    "topic": 6
+   },
+   "relations": 10,
+   "relations_by_type": {
+    "in_topic": 10
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 29,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 6
+  },
+  "3-sinf-texnologiya": {
+   "book": "3-sinf-texnologiya",
+   "subject": "texnologiya",
+   "grade": 3,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 10,
+   "pages": 73,
+   "entities": 10,
+   "entities_by_kind": {
+    "material": 1,
+    "rule": 2,
+    "technique": 1,
+    "tool": 1,
+    "topic": 5
+   },
+   "relations": 5,
+   "relations_by_type": {
+    "in_topic": 5
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 7,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 5
+  },
+  "4-sinf-texnologiya": {
+   "book": "4-sinf-texnologiya",
+   "subject": "texnologiya",
+   "grade": 4,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 14,
+   "pages": 105,
+   "entities": 44,
+   "entities_by_kind": {
+    "material": 12,
+    "rule": 5,
+    "technique": 7,
+    "term": 2,
+    "tool": 8,
+    "topic": 10
+   },
+   "relations": 34,
+   "relations_by_type": {
+    "in_topic": 34
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 60,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 10
+  },
+  "5-sinf-texnologiya": {
+   "book": "5-sinf-texnologiya",
+   "subject": "texnologiya",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 30,
+   "pages": 233,
+   "entities": 136,
+   "entities_by_kind": {
+    "material": 11,
+    "rule": 61,
+    "technique": 10,
+    "term": 14,
+    "tool": 12,
+    "topic": 28
+   },
+   "relations": 108,
+   "relations_by_type": {
+    "in_topic": 108
+   },
+   "seeds": 28,
+   "seeds_by_template": {
+    "definition_term": 14,
+    "term_definition": 14
+   },
+   "quiz_items": 1209,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 28
+  },
+  "6-sinf-texnologiya": {
+   "book": "6-sinf-texnologiya",
+   "subject": "texnologiya",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 30,
+   "pages": 233,
+   "entities": 87,
+   "entities_by_kind": {
+    "material": 12,
+    "rule": 31,
+    "technique": 6,
+    "term": 11,
+    "tool": 9,
+    "topic": 18
+   },
+   "relations": 69,
+   "relations_by_type": {
+    "in_topic": 69
+   },
+   "seeds": 20,
+   "seeds_by_template": {
+    "definition_term": 10,
+    "term_definition": 10
+   },
+   "quiz_items": 875,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 18
+  },
+  "7-sinf-texnologiya": {
+   "book": "7-sinf-texnologiya",
+   "subject": "texnologiya",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 30,
+   "pages": 233,
+   "entities": 103,
+   "entities_by_kind": {
+    "material": 10,
+    "rule": 43,
+    "technique": 9,
+    "term": 10,
+    "tool": 10,
+    "topic": 21
+   },
+   "relations": 82,
+   "relations_by_type": {
+    "in_topic": 82
+   },
+   "seeds": 20,
+   "seeds_by_template": {
+    "definition_term": 10,
+    "term_definition": 10
+   },
+   "quiz_items": 894,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 21
+  },
+  "8-sinf-texnologiya": {
+   "book": "8-sinf-texnologiya",
+   "subject": "texnologiya",
+   "grade": 8,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 19,
+   "pages": 145,
+   "entities": 7,
+   "entities_by_kind": {
+    "material": 2,
+    "technique": 1,
+    "tool": 1,
+    "topic": 3
+   },
+   "relations": 4,
+   "relations_by_type": {
+    "in_topic": 4
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 19,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 3
+  },
+  "9-sinf-texnologiya": {
+   "book": "9-sinf-texnologiya",
+   "subject": "texnologiya",
+   "grade": 9,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 20,
+   "pages": 153,
+   "entities": 87,
+   "entities_by_kind": {
+    "material": 12,
+    "rule": 23,
+    "technique": 10,
+    "term": 18,
+    "tool": 8,
+    "topic": 16
+   },
+   "relations": 71,
+   "relations_by_type": {
+    "in_topic": 71
+   },
+   "seeds": 28,
+   "seeds_by_template": {
+    "definition_term": 14,
+    "term_definition": 14
+   },
+   "quiz_items": 699,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 16
+  }
+ },
+ "totals": {
+  "books": 9,
+  "entities": 490,
+  "relations": 383,
+  "seeds": 96,
+  "entities_by_kind": {
+   "material": 64,
+   "rule": 167,
+   "technique": 45,
+   "term": 55,
+   "tool": 52,
+   "topic": 107
+  },
+  "relations_by_type": {
+   "in_topic": 383
+  },
+  "seeds_by_template": {
+   "definition_term": 48,
+   "term_definition": 48
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

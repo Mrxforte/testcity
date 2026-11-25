@@ -1,0 +1,29 @@
+{
+ "subject": "chaqiruv-tayyorgarligi",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "11-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+   "grade": 11,
+   "year": 2018,
+   "edition": 1,
+   "pages": 200,
+   "page_coverage": 0.445,
+   "text_page_coverage": 0.881,
+   "fact_kinds": 8,
+   "chunks": 25,
+   "chars": 158562,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 200,
+  "chunks": 25,
+  "chars": 158562,
+  "ready_books": 1
+ }
+}

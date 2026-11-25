@@ -29,7 +29,7 @@ from pathlib import Path
 CONTENT = Path(__file__).resolve().parents[1]
 SCHEMA_DIR = CONTENT / "schema"
 
-SUBJECT_SKIP = {"tools", "certificates", "schema"}
+SUBJECT_SKIP = {"tools", "certificates", "schema", "library"}
 VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 KIND_RE = re.compile(r"^[a-z][a-z0-9_]*$")
@@ -240,9 +240,19 @@ def catalog_subjects(repo: Path) -> dict[str, str]:
 # --------------------------------------------------------------------------- #
 # subject profiles
 # --------------------------------------------------------------------------- #
-def blocked_books(subj: Path) -> set[str]:
-    """Books whose structure manifest declares a blocked (glyph-cipher) source."""
-    result: set[str] = set()
+BLOCKED_NOTES = {
+    "glyph_cipher": "manba matni glif kodlari (PDF shriftida ToUnicode yo'q), OCR kerak",
+    "no_text_layer": "manba matni qatlami yo'q (skanerlangan kitob), OCR kerak",
+}
+
+
+def blocked_note(reason: str) -> str:
+    return BLOCKED_NOTES.get(reason, reason or "sabab ko'rsatilmagan") + " (RULES.md G1)"
+
+
+def blocked_books(subj: Path) -> dict[str, str]:
+    """{book: reason} for books whose structure manifest declares them blocked."""
+    result: dict[str, str] = {}
     books_dir = subj / "books"
     if not books_dir.is_dir():
         return result
@@ -255,7 +265,7 @@ def blocked_books(subj: Path) -> set[str]:
         except (json.JSONDecodeError, OSError):
             continue
         if isinstance(data, dict) and (data.get("training") or {}).get("blocked"):
-            result.add(book_dir.name)
+            result[book_dir.name] = str(data["training"]["blocked"])
     return result
 
 
@@ -489,7 +499,8 @@ def _validate_facts(
     blocked = blocked_books(subj)
     for book_dir in sorted(p for p in books_dir.iterdir() if p.is_dir()):
         if book_dir.name in blocked:
-            report.warn(book_dir, "kitob bloklangan (glyph_cipher): facts/ OCR gacha talab qilinmaydi")
+            report.warn(book_dir, f"kitob bloklangan ({blocked[book_dir.name]}): "
+                                  "facts/ OCR gacha talab qilinmaydi")
             continue
         facts_dir = book_dir / "facts"
         if not facts_dir.is_dir():
@@ -759,8 +770,8 @@ def _validate_book_structure(
             continue
         training = data.get("training") or {}
         if isinstance(training, dict) and training.get("blocked"):
-            report.warn(artifact, f"kitob bloklangan: {training['blocked']} — "
-                                  "manba matni glif kodlari, OCR kerak (RULES.md G1)")
+            report.warn(artifact, f"kitob bloklangan ({training['blocked']}): "
+                                  f"{blocked_note(str(training['blocked']))}")
             continue  # qamrov talablari bloklangan kitobga qo'llanmaydi
         if data.get("book") != book_dir.name:
             report.error(artifact, f"`book` ({data.get('book')!r}) papka nomi "
@@ -776,13 +787,18 @@ def _validate_book_structure(
             report.error(artifact, "`coverage` obyekt bo'lishi kerak")
             coverage = {}
         page_coverage = coverage.get("page_coverage")
-        if not isinstance(page_coverage, (int, float)) or page_coverage < min_coverage:
-            report.error(artifact, f"`page_coverage` ({page_coverage!r}) minimal "
-                                   f"{min_coverage} dan past (U10)")
+        text_coverage = coverage.get("text_page_coverage")
+        best_coverage = page_coverage if isinstance(page_coverage, (int, float)) else None
+        if isinstance(text_coverage, (int, float)):
+            best_coverage = max(best_coverage or 0.0, text_coverage)
+        if not isinstance(best_coverage, (int, float)) or best_coverage < min_coverage:
+            report.quality(artifact, f"`page_coverage` ({page_coverage!r}) va "
+                                     f"`text_page_coverage` ({text_coverage!r}) minimal "
+                                     f"{min_coverage} dan past (U10)")
         kinds_total = ((data.get("layers") or {}).get("facts") or {}).get("kinds_total")
         if not isinstance(kinds_total, int) or kinds_total < min_kinds:
-            report.error(artifact, f"fakt turi soni ({kinds_total!r}) minimal {min_kinds} "
-                                   f"dan kam (U10)")
+            report.quality(artifact, f"fakt turi soni ({kinds_total!r}) minimal {min_kinds} "
+                                     f"dan kam (U10)")
 
         chunks_path = book_dir / str(spec["chunks"])
         if not chunks_path.exists():

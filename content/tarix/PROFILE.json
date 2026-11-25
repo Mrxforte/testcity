@@ -2,8 +2,8 @@
   "code": "tarix",
   "name": "Tarix",
   "version": "1.2.0",
-  "updated": "2026-11-21",
-  "status": "active",
+  "updated": "2026-11-25",
+  "status": "questions",
   "category": "humanities",
   "catalog_subject": "tarix",
   "archetype": "fact_extraction",
@@ -64,11 +64,26 @@
     ]
   },
   "fact_kinds": {
+    "cause": {
+      "required": [
+        "cause",
+        "effect"
+      ],
+      "questionable": true
+    },
     "date_event": {
       "required": [
         "date",
         "date_label",
         "event"
+      ],
+      "questionable": true
+    },
+    "number": {
+      "required": [
+        "number",
+        "unit",
+        "meaning"
       ],
       "questionable": true
     },
@@ -80,13 +95,6 @@
       ],
       "questionable": true
     },
-    "term": {
-      "required": [
-        "term",
-        "definition"
-      ],
-      "questionable": true
-    },
     "place": {
       "required": [
         "place",
@@ -94,18 +102,10 @@
       ],
       "questionable": true
     },
-    "cause": {
+    "term": {
       "required": [
-        "cause",
-        "effect"
-      ],
-      "questionable": true
-    },
-    "number": {
-      "required": [
-        "number",
-        "unit",
-        "meaning"
+        "term",
+        "definition"
       ],
       "questionable": true
     }
@@ -206,7 +206,8 @@
     }
   ],
   "generators": [
-    "book_bank"
+    "book_bank",
+    "seed_templates"
   ],
   "knowledge": {
     "layout": "banks",
@@ -243,8 +244,8 @@
     "attestatsiya-tarix"
   ],
   "sources": {
-    "extractor": "content/tools/generate_questions.py",
-    "graph": "content/tools/build_book_bank.py",
+    "extractor": "",
+    "graph": "content/tools/build_knowledge_graph.py",
     "commands": [
       "python content/tools/pdf_to_text.py --pdf <pdf> --subject tarix --book <kitob>",
       "python content/tools/extract_mavzu_book.py --in <txt> --out-dir content/tarix/books/<kitob>/source --name <Nomi>",
@@ -253,13 +254,11 @@
     ]
   },
   "quality": {
-    "ocr_books": [
-      "8-sinf_Ozbekiston_tarixi",
-      "9-sinf_Jahon_tarixi"
-    ],
+    "ocr_books": [],
     "notes": [
       "OCR kitoblarda faktlar tekshiriladi, lekin savol sifati pastroq — bankni alohida tekshirish kerak.",
-      "Har bir kitob uchun 20 kombinatsiya (generate_questions.py TYPE_LABELS) ishlatiladi."
+      "Har bir kitob uchun 20 kombinatsiya (generate_questions.py TYPE_LABELS) ishlatiladi.",
+      "U10 qamrovi past (15?27%): tarix faktlari bob fayllari (chapter_files) asosida, sahifa qamrovi to'liq emas."
     ]
   },
   "change_log": [
@@ -278,5 +277,15 @@
       "date": "2026-11-21",
       "change": "Arxetip standartidan chetlashishlar `deviations` ga sabab bilan yozildi (RULES.md 7.2)."
     }
-  ]
+  ],
+  "structure": {
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.5,
+    "min_fact_kinds": 5
+  },
+  "catalog": true,
+  "family": "humanities"
 }

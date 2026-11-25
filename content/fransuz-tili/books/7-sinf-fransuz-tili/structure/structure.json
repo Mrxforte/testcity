@@ -1,0 +1,56 @@
+{
+ "book": "7-sinf-fransuz-tili",
+ "subject": "fransuz-tili",
+ "archetype": "skill_language",
+ "grade": 7,
+ "source": {
+  "file": "source/Fransuz-tili.txt",
+  "pages": 160,
+  "chars": 254310
+ },
+ "layers": {
+  "facts": {
+   "records": 2243,
+   "kinds": {
+    "caption": 710,
+    "dialogue": 81,
+    "exercise": 710,
+    "figure": 8,
+    "grammar_rule": 5,
+    "passage": 31,
+    "section": 20,
+    "vocabulary": 678
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 150
+  },
+  "knowledge": {
+   "entities": 1649,
+   "relations": 1629,
+   "seeds": 0,
+   "quiz_items": 718
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 20,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9375,
+  "text_page_coverage": 0.9375,
+  "fact_kind_coverage": 0.8889,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "file": "fransuz-tili/7-sinf/7-sinf-fransuz-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

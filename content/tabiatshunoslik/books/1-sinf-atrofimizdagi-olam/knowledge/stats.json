@@ -1,0 +1,27 @@
+{
+ "book": "1-sinf-atrofimizdagi-olam",
+ "subject": "tabiatshunoslik",
+ "grade": 1,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 31,
+ "pages": 62,
+ "entities": 63,
+ "entities_by_kind": {
+  "process": 2,
+  "section": 31,
+  "term": 1,
+  "topic": 29
+ },
+ "relations": 35,
+ "relations_by_type": {
+  "defined_in": 1,
+  "in_topic": 34
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 33,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 29
+}

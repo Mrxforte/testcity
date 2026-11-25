@@ -1,0 +1,29 @@
+{
+ "subject": "tabiiy-fanlar",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "5-sinf-tabiiy-fanlar",
+   "grade": 5,
+   "year": 2024,
+   "edition": null,
+   "pages": 166,
+   "page_coverage": 0.7349,
+   "text_page_coverage": 0.7423,
+   "fact_kinds": 9,
+   "chunks": 21,
+   "chars": 151751,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 166,
+  "chunks": 21,
+  "chars": 151751,
+  "ready_books": 1
+ }
+}

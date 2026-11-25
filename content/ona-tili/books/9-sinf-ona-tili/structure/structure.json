@@ -1,0 +1,57 @@
+{
+ "book": "9-sinf-ona-tili",
+ "subject": "ona-tili",
+ "archetype": "skill_language",
+ "grade": 9,
+ "source": {
+  "file": "source/Ona_tili.txt",
+  "pages": 130,
+  "chars": 237570
+ },
+ "layers": {
+  "facts": {
+   "records": 504,
+   "kinds": {
+    "definition": 39,
+    "example": 12,
+    "exercise": 97,
+    "question": 36,
+    "rule": 154,
+    "section": 46,
+    "task": 120
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 94
+  },
+  "knowledge": {
+   "entities": 539,
+   "relations": 693,
+   "seeds": 104,
+   "quiz_items": 217
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 46,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.7231,
+  "text_page_coverage": 0.7231,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2014,
+  "edition": 3,
+  "edition_text": "Qayta ushlangan va to‘ldirilgan 3-nashri",
+  "file": "ona-tili/9-sinf/9-sinf-ona-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

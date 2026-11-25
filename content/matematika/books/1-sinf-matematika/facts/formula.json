@@ -1,0 +1,77 @@
+{
+ "book": "1-sinf-matematika",
+ "kind": "formula",
+ "count": 7,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "5 ichida =, +, $ ishoralaridan",
+   "book": "1-sinf-matematika",
+   "grade": 1,
+   "expression": "5 ichida =, +, $ ishoralaridan",
+   "lhs": "5 ichida",
+   "rhs": ", +, $ ishoralaridan"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "10 ichida =, +, $ ishoralaridan",
+   "book": "1-sinf-matematika",
+   "grade": 1,
+   "expression": "10 ichida =, +, $ ishoralaridan",
+   "lhs": "10 ichida",
+   "rhs": ", +, $ ishoralaridan"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "11 $ 6 = 5 yoki",
+   "book": "1-sinf-matematika",
+   "grade": 1,
+   "expression": "11 $ 6 = 5 yoki",
+   "lhs": "11 $ 6",
+   "rhs": "5 yoki"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "Yechish: 11 $ 6 = ta olma.",
+   "book": "1-sinf-matematika",
+   "grade": 1,
+   "expression": "Yechish: 11 $ 6 = ta olma.",
+   "lhs": "Yechish: 11 $ 6",
+   "rhs": "ta olma."
+  },
+  {
+   "kind": "formula",
+   "page": 81,
+   "evidence": "1 o'nlik + 1 o'nlik = 2 o'nlik",
+   "book": "1-sinf-matematika",
+   "grade": 1,
+   "expression": "1 o'nlik + 1 o'nlik = 2 o'nlik",
+   "lhs": "1 o'nlik + 1 o'nlik",
+   "rhs": "2 o'nlik"
+  },
+  {
+   "kind": "formula",
+   "page": 119,
+   "evidence": "100 sm = 1 m",
+   "book": "1-sinf-matematika",
+   "grade": 1,
+   "expression": "100 sm = 1 m",
+   "lhs": "100 sm",
+   "rhs": "1 m"
+  },
+  {
+   "kind": "formula",
+   "page": 119,
+   "evidence": "10 sm = 1 dm",
+   "book": "1-sinf-matematika",
+   "grade": 1,
+   "expression": "10 sm = 1 dm",
+   "lhs": "10 sm",
+   "rhs": "1 dm"
+  }
+ ]
+}

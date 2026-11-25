@@ -1,6 +1,6 @@
 # Kontent qoidalari — GLOBAL (majburiy)
 
-> **Versiya:** 2.6.0 · **Oxirgi o'zgarish:** 2026-11-25 · **Holat:** OCHIQ
+> **Versiya:** 2.7.0 · **Oxirgi o'zgarish:** 2026-11-25 · **Holat:** OCHIQ
 >
 > Bu fayl — kontent quvurining **yagona qoida manbai** (single source of truth).
 > Kod, `content/schema/*.json` registrlari, `PROFILE.json` fayllari va testlar shu
@@ -382,9 +382,40 @@ Qoida muzlatilmaydi. Har bir yangi PDF yoki amaliyot uni **boyitadi**, lekin tar
 5. **To'rt joy birga o'zgaradi:** `RULES.md` (qoida + changelog), `content/schema/*.json` (yangi tur bo'lsa), `PROFILE.json` (`version`, `change_log`), `validate_structure.py`/test (tekshiruv).
 6. **Yashillik sharti:** `validate_structure.py` (0 xato) va `python manage.py test catalog` o'tadi. `status: active` qilinsa — `--strict` ham. O'tmasa — o'zgarish qabul qilinmaydi.
 
-**PDF kelganda tartib:** fan profilini oching → arxetipni va `evidence_policy` ni tanlang →
+**PDF kelganda tartib:** avval kitobni inventarga yozing — `book_library.py` nashr yili va
+raqamini aniqlaydi; oldingi nashr bo'lsa `compare_book_editions.py` bilan farqni ko'ring →
+fan profilini oching → arxetipni va `evidence_policy` ni tanlang →
 `books` ga kitob qo'shing → G0–G4 → yangi fakt turlarini `fact_kinds` ga yozing →
 agar yangi tur boshqa fanlarga ham tegishli bo'lsa, 7.3 bo'yicha qoidaga ko'taring → changelog.
+
+### 7.1 Kutubxona inventari va nashr tahlili
+
+PDF'lar repoda saqlanmaydi (U6), lekin ularning **faktik metama'lumoti** saqlanadi:
+`content/library/books.json` — fan/sinf/nashr yili/nashr raqami/sahifa soni.
+
+```bash
+# barcha PDF'larni inventarga yozish (skanerlarda sarlavha sahifasini OCR qiladi)
+python content/tools/book_library.py --root "C:/Users/Azamat/Desktop/Darsliklar" --ocr-missing
+# yil/nashr ro'yxati va bitta fan bo'yicha filtr
+python content/tools/book_library.py --list
+python content/tools/book_library.py --list --subject matematika
+# nashr yilini content/<fan>/books/<kitob>/source/metadata.json ga bog'lash
+python content/tools/book_library.py --write-content-meta
+# yangi nashrni oldingi nashr(lar) bilan taqqoslash
+python content/tools/compare_book_editions.py --subject matematika --grade 5
+python content/tools/compare_book_editions.py --subject tarix --grade 8 --all-previous
+```
+
+Qoidalar:
+
+- Nashr yili **sarlavha sahifasi va kolofon**dan olinadi (birinchi 2 va oxirgi 2 bet);
+  asosiy matndagi tarixiy yillar hisobga olinmaydi. Topilmasa — PDF yaratilgan yili
+  `year_source=pdf_metadata`, `year_confidence=low` bilan (taxminiy) yoziladi.
+- Kitobning `source/metadata.json` fayli `structure.json` ga `edition{year, edition}`
+  bo'lib tushadi; `structure/index.json` da har kitob yili ko'rinadi.
+- Taqqoslash `(part, kind)` bo'yicha guruhlanadi: `1-qism` va `2-qism` — nashr emas.
+  Hisobot: bet/belgi farqi, bo'limlar diffi, matn o'xshashligi va (ikkala kitob
+  tayyor bo'lsa) fakt/knowledge sonlari.
 
 **Yangi imtihon kelganda tartib:** `certificate_kinds.json` → `ExamProgram` →
 `--new-certificate` → bo'limlar sxemasi → fan `certificates` ro'yxati → test.
@@ -478,6 +509,7 @@ urg'u belgilari (`diréktor`) olib tashlanadi.
 
 | Versiya | Sana | O'zgarish |
 |---|---|---|
+| 2.7.0 | 2026-11-25 | **Kutubxona inventari va nashr tahlili**: `book_library.py` 230 PDF dan nashr yili/nashr raqamini oladi (`content/library/books.json`, skanerlarda OCR), `compare_book_editions.py` yangi nashrni oldingi nashr bilan taqqoslaydi (bet/bo'lim/matn/fakt). `source/metadata.json` → `structure.json` dagi `edition` bloki. |
 | 2.6.0 | 2026-11-25 | **Matematika, informatika, ingliz tili, rus tili quvurga qo'shildi** (27 darslik): yangi generic ekstraktor `extract_structural_facts.py`, `build_knowledge_graph.py` da `problem_solving` va `skill_language` shoxobchalari (entity/relation/seed). G4 endi bu fanlarda ham bajariladi. Glif-kod manbalar uchun qo'riqchi: `control_ratio > 2%` → OCR talab, kitob `training.blocked=glyph_cipher` (5-sinf ingliz tili). Ta'rif termini va minglik ajratgichli birlik ekstraktsiyasi tuzatildi. |
 | 2.5.0 | 2026-11-22 | **U10 — kitob data strukturasi**: har bir kitob arxetipiga mos `structure/structure.json` + `structure/chunks.jsonl` ga bo'linadi (qamrov, `char_start..char_end`, fakt teglari, keywordlar), fan bo'yicha `structure/index.json` yig'iladi. Yangi registr `content/schema/book_structure.json`, yangi vosita `build_book_structure.py`, G4b darvozasi. Maqsad: AI training, deep thinking va internet-research uchun tekshiriladigan manba formati. Geografiya: 313 chunk, qamrov 82–95%. |
 | 2.4.0 | 2026-11-22 | **Ona tili quvurga qo'shildi** (5–11-sinf, 7 darslik): `extract_ona_tili_facts.py` (7 fakt turi), `pdf_to_text.py --repair-glyphs`, `seed_templates` (614 seed). `skill_language` arxetipi darslik manbasida (`deviations`), R6 shrift/ligatura artefaktlariga kengaytirildi. |

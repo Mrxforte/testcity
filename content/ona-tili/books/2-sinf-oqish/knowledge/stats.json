@@ -1,0 +1,30 @@
+{
+ "book": "2-sinf-oqish",
+ "subject": "ona-tili",
+ "grade": 2,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 48,
+ "pages": 167,
+ "entities": 219,
+ "entities_by_kind": {
+  "question": 118,
+  "section": 48,
+  "term": 6,
+  "topic": 47
+ },
+ "relations": 172,
+ "relations_by_type": {
+  "defined_in": 6,
+  "in_topic": 166
+ },
+ "seeds": 12,
+ "seeds_by_template": {
+  "definition_term": 6,
+  "term_definition": 6
+ },
+ "quiz_items": 0,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 47
+}

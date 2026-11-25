@@ -1,0 +1,56 @@
+{
+ "book": "6-sinf-ozbek-tili",
+ "subject": "ozbek-tili",
+ "archetype": "skill_language",
+ "grade": 6,
+ "source": {
+  "file": "source/Ozbek-tili.txt",
+  "pages": 176,
+  "chars": 207983
+ },
+ "layers": {
+  "facts": {
+   "records": 1869,
+   "kinds": {
+    "caption": 697,
+    "dialogue": 25,
+    "exercise": 964,
+    "figure": 7,
+    "grammar_rule": 3,
+    "passage": 30,
+    "section": 22,
+    "vocabulary": 121
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 173
+  },
+  "knowledge": {
+   "entities": 1490,
+   "relations": 1468,
+   "seeds": 0,
+   "quiz_items": 971
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 22,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.983,
+  "text_page_coverage": 0.9886,
+  "fact_kind_coverage": 0.8889,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2022,
+  "file": "ozbek-tili/6-sinf/6-sinf-ozbek-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

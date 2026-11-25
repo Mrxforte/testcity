@@ -6,80 +6,13 @@
  "min_fact_kinds": 4,
  "books": [
   {
-   "book": "11-sinf-matematika-2-qism",
-   "grade": 11,
-   "pages": 192,
-   "page_coverage": 0.9635,
-   "fact_kinds": 8,
-   "chunks": 8,
-   "chars": 311829,
-   "ready": true
-  },
-  {
-   "book": "5-sinf-matematika-1-qism",
-   "grade": 5,
-   "pages": 144,
-   "page_coverage": 0.9653,
-   "fact_kinds": 8,
-   "chunks": 34,
-   "chars": 224722,
-   "ready": true
-  },
-  {
-   "book": "5-sinf-matematika-2-qism",
-   "grade": 5,
-   "pages": 144,
-   "page_coverage": 0.9653,
-   "fact_kinds": 8,
-   "chunks": 24,
-   "chars": 409186,
-   "ready": true
-  },
-  {
-   "book": "6-sinf-matematika",
-   "grade": 6,
-   "pages": 240,
-   "page_coverage": 0.6958,
-   "fact_kinds": 6,
-   "chunks": 30,
-   "chars": 2175756,
-   "ready": true
-  },
-  {
-   "book": "7-sinf-algebra",
-   "grade": 7,
-   "pages": 192,
-   "page_coverage": 0.9792,
-   "fact_kinds": 8,
-   "chunks": 24,
-   "chars": 498997,
-   "ready": true
-  },
-  {
-   "book": "7-sinf-geometriya",
-   "grade": 7,
-   "pages": 160,
-   "page_coverage": 0.9062,
-   "fact_kinds": 8,
-   "chunks": 55,
-   "chars": 410365,
-   "ready": true
-  },
-  {
-   "book": "8-sinf-geometriya",
-   "grade": 8,
-   "pages": 160,
-   "page_coverage": 0.9938,
-   "fact_kinds": 4,
-   "chunks": 20,
-   "chars": 2096057,
-   "ready": true
-  },
-  {
    "book": "9-sinf-geometriya",
    "grade": 9,
+   "year": 2019,
+   "edition": 4,
    "pages": 160,
    "page_coverage": 0.9437,
+   "text_page_coverage": 0.9437,
    "fact_kinds": 8,
    "chunks": 45,
    "chars": 480528,
@@ -87,10 +20,10 @@
   }
  ],
  "totals": {
-  "books": 8,
-  "pages": 1392,
-  "chunks": 240,
-  "chars": 6607440,
-  "ready_books": 8
+  "books": 1,
+  "pages": 160,
+  "chunks": 45,
+  "chars": 480528,
+  "ready_books": 1
  }
 }

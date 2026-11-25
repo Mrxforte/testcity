@@ -1,0 +1,57 @@
+{
+ "book": "3-sinf-tasviriy-sanat",
+ "subject": "tasviriy-sanat",
+ "archetype": "fact_extraction",
+ "grade": 3,
+ "source": {
+  "file": "source/Tasviriy-sanat.txt",
+  "pages": 144,
+  "chars": 57558
+ },
+ "layers": {
+  "facts": {
+   "records": 304,
+   "kinds": {
+    "definition": 15,
+    "exercise": 161,
+    "figure": 56,
+    "material": 14,
+    "section": 21,
+    "technique": 35,
+    "tool": 2
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 112
+  },
+  "knowledge": {
+   "entities": 51,
+   "relations": 34,
+   "seeds": 0,
+   "quiz_items": 217
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 21,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.7778,
+  "text_page_coverage": 0.8168,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2016,
+  "edition": 4,
+  "edition_text": "Tuzatilgan va to‘ldirilgan to‘rtinchi nashri",
+  "file": "tasviriy-sanat/3-sinf/3-sinf-tasviriy-sanat.pdf",
+  "source": "content/library/books.json"
+ }
+}

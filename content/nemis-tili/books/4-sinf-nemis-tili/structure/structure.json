@@ -1,0 +1,57 @@
+{
+ "book": "4-sinf-nemis-tili",
+ "subject": "nemis-tili",
+ "archetype": "skill_language",
+ "grade": 4,
+ "source": {
+  "file": "source/Nemis-tili.txt",
+  "pages": 120,
+  "chars": 163543
+ },
+ "layers": {
+  "facts": {
+   "records": 1005,
+   "kinds": {
+    "caption": 341,
+    "dialogue": 1,
+    "exercise": 255,
+    "grammar_rule": 40,
+    "passage": 27,
+    "section": 15,
+    "vocabulary": 326
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 109
+  },
+  "knowledge": {
+   "entities": 675,
+   "relations": 660,
+   "seeds": 0,
+   "quiz_items": 255
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 15,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9083,
+  "text_page_coverage": 0.9083,
+  "fact_kind_coverage": 0.7778,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "edition": 2,
+  "edition_text": "2-nashr",
+  "file": "nemis-tili/4-sinf/4-sinf-nemis-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "book": "6-sinf-ona-tili",
+ "subject": "ona-tili",
+ "archetype": "skill_language",
+ "grade": 6,
+ "source": {
+  "file": "source/Ona_tili.txt",
+  "pages": 208,
+  "chars": 398853
+ },
+ "layers": {
+  "facts": {
+   "records": 965,
+   "kinds": {
+    "definition": 30,
+    "example": 18,
+    "exercise": 98,
+    "question": 60,
+    "rule": 508,
+    "section": 82,
+    "task": 169
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 181
+  },
+  "knowledge": {
+   "entities": 1042,
+   "relations": 1490,
+   "seeds": 140,
+   "quiz_items": 267
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 82,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.8702,
+  "text_page_coverage": 0.8702,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 4,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan to‘rtinchi nashri",
+  "file": "ona-tili/6-sinf/6-sinf-ona-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

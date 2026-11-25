@@ -1,0 +1,147 @@
+{
+ "subject": "huquq",
+ "books": {
+  "10-sinf-davlat-va-huquq": {
+   "book": "10-sinf-davlat-va-huquq",
+   "subject": "huquq",
+   "grade": 10,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 18,
+   "pages": 137,
+   "entities": 42,
+   "entities_by_kind": {
+    "concept": 5,
+    "event": 4,
+    "rule": 11,
+    "term": 10,
+    "topic": 12
+   },
+   "relations": 30,
+   "relations_by_type": {
+    "in_topic": 30
+   },
+   "seeds": 14,
+   "seeds_by_template": {
+    "definition_term": 7,
+    "term_definition": 7
+   },
+   "quiz_items": 223,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 12
+  },
+  "11-sinf-davlat-va-huquq": {
+   "book": "11-sinf-davlat-va-huquq",
+   "subject": "huquq",
+   "grade": 11,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 18,
+   "pages": 137,
+   "entities": 34,
+   "entities_by_kind": {
+    "concept": 5,
+    "event": 1,
+    "rule": 10,
+    "term": 9,
+    "topic": 9
+   },
+   "relations": 25,
+   "relations_by_type": {
+    "in_topic": 25
+   },
+   "seeds": 18,
+   "seeds_by_template": {
+    "definition_term": 9,
+    "term_definition": 9
+   },
+   "quiz_items": 207,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 9
+  },
+  "8-sinf-ozbekiston-davlati-va-huquqi-asoslari": {
+   "book": "8-sinf-ozbekiston-davlati-va-huquqi-asoslari",
+   "subject": "huquq",
+   "grade": 8,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 24,
+   "pages": 185,
+   "entities": 49,
+   "entities_by_kind": {
+    "concept": 7,
+    "event": 1,
+    "rule": 11,
+    "term": 14,
+    "topic": 16
+   },
+   "relations": 33,
+   "relations_by_type": {
+    "in_topic": 33
+   },
+   "seeds": 28,
+   "seeds_by_template": {
+    "definition_term": 14,
+    "term_definition": 14
+   },
+   "quiz_items": 825,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 16
+  },
+  "9-sinf-konstitutsiyaviy-huquq-asoslari": {
+   "book": "9-sinf-konstitutsiyaviy-huquq-asoslari",
+   "subject": "huquq",
+   "grade": 9,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 26,
+   "pages": 201,
+   "entities": 35,
+   "entities_by_kind": {
+    "concept": 7,
+    "event": 3,
+    "rule": 10,
+    "term": 4,
+    "topic": 11
+   },
+   "relations": 24,
+   "relations_by_type": {
+    "in_topic": 24
+   },
+   "seeds": 8,
+   "seeds_by_template": {
+    "definition_term": 4,
+    "term_definition": 4
+   },
+   "quiz_items": 655,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 11
+  }
+ },
+ "totals": {
+  "books": 4,
+  "entities": 160,
+  "relations": 112,
+  "seeds": 68,
+  "entities_by_kind": {
+   "concept": 24,
+   "event": 9,
+   "rule": 42,
+   "term": 37,
+   "topic": 48
+  },
+  "relations_by_type": {
+   "in_topic": 112
+  },
+  "seeds_by_template": {
+   "definition_term": 34,
+   "term_definition": 34
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

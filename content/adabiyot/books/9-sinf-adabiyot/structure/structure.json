@@ -1,0 +1,61 @@
+{
+ "book": "9-sinf-adabiyot",
+ "subject": "adabiyot",
+ "archetype": "fact_extraction",
+ "grade": 9,
+ "source": {
+  "file": "source/Adabiyot.txt",
+  "pages": 368,
+  "chars": 689724
+ },
+ "layers": {
+  "facts": {
+   "records": 660,
+   "kinds": {
+    "author": 7,
+    "exercise": 312,
+    "genre": 11,
+    "history": 100,
+    "memorize": 3,
+    "movement": 2,
+    "poem": 125,
+    "prosody": 10,
+    "section": 37,
+    "translation": 8,
+    "work": 45
+   },
+   "kinds_total": 11,
+   "pages_with_facts": 188
+  },
+  "knowledge": {
+   "entities": 693,
+   "relations": 661,
+   "seeds": 24,
+   "quiz_items": 315
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 37,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.5109,
+  "text_page_coverage": 0.5109,
+  "fact_kind_coverage": 0.7333,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 4,
+  "edition_text": "Qayta ishlangan va to‘ldirilgan 4- nashri",
+  "file": "adabiyot/9-sinf/9-sinf-adabiyot.pdf",
+  "source": "content/library/books.json"
+ }
+}

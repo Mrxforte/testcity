@@ -3,7 +3,7 @@
   "name": "Rus tili",
   "version": "0.7.0",
   "updated": "2026-11-25",
-  "status": "graph",
+  "status": "questions",
   "category": "language",
   "catalog_subject": "rus-tili",
   "archetype": "skill_language",
@@ -21,6 +21,9 @@
   "books": [
     "10-sinf-rus-tili",
     "11-sinf-rus-tili",
+    "2-sinf-rus-tili",
+    "3-sinf-rus-tili",
+    "4-sinf-rus-tili",
     "5-sinf-rus-tili",
     "6-sinf-rus-tili",
     "7-sinf-rus-tili",
@@ -45,16 +48,27 @@
     ]
   },
   "fact_kinds": {
-    "section": {
+    "caption": {
       "required": [
-        "title"
+        "text"
       ],
-      "questionable": false
+      "questionable": true
     },
-    "vocabulary": {
+    "dialogue": {
       "required": [
-        "word",
-        "translation"
+        "line"
+      ],
+      "questionable": true
+    },
+    "exercise": {
+      "required": [
+        "task"
+      ],
+      "questionable": true
+    },
+    "figure": {
+      "required": [
+        "caption"
       ],
       "questionable": true
     },
@@ -62,12 +76,6 @@
       "required": [
         "rule",
         "statement"
-      ],
-      "questionable": true
-    },
-    "exercise": {
-      "required": [
-        "task"
       ],
       "questionable": true
     },
@@ -83,21 +91,16 @@
       ],
       "questionable": true
     },
-    "dialogue": {
+    "section": {
       "required": [
-        "line"
+        "title"
       ],
-      "questionable": true
+      "questionable": false
     },
-    "figure": {
+    "vocabulary": {
       "required": [
-        "caption"
-      ],
-      "questionable": true
-    },
-    "caption": {
-      "required": [
-        "text"
+        "word",
+        "translation"
       ],
       "questionable": true
     }
@@ -238,5 +241,7 @@
       "value": "textbook",
       "reason": "5-11 sinf darsliklari mavjud; CEFR spetsifikatsiyasi (spec_ref) hali ulanmagan, shuning uchun iqtibos darslik sahifasidan olinadi."
     }
-  ]
+  ],
+  "catalog": true,
+  "family": "language"
 }

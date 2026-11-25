@@ -44,6 +44,7 @@
  },
  "coverage": {
   "page_coverage": 0.8375,
+  "text_page_coverage": 0.8375,
   "fact_kind_coverage": 0.9286,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5
@@ -51,5 +52,12 @@
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
   "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 1,
+  "edition_text": "Birinchi nashri",
+  "file": "geografiya/10-sinf/10-sinf-geografiya.pdf",
+  "source": "content/library/books.json"
  }
 }

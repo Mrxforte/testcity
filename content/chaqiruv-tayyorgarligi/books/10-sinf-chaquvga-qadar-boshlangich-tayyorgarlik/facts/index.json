@@ -1,0 +1,18 @@
+{
+ "book": "10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\chaqiruv-tayyorgarligi\\books\\10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik\\source\\Chaqiruv-tayyorgarligi.txt",
+ "pages": 158,
+ "kinds": {
+  "definition": 20,
+  "exercise": 279,
+  "figure": 3,
+  "material": 11,
+  "safety": 63,
+  "section": 20,
+  "technique": 78,
+  "tool": 5
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "chaqiruv-tayyorgarligi",
+ "archetype": "fact_extraction"
+}

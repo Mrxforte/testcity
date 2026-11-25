@@ -39,6 +39,7 @@
  },
  "coverage": {
   "page_coverage": 0.9644,
+  "text_page_coverage": 0.9644,
   "fact_kind_coverage": 0.8889,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 3
@@ -46,5 +47,10 @@
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
   "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "file": "rus-tili/5-sinf/5-sinf-rus-tili.pdf",
+  "source": "content/library/books.json"
  }
 }

@@ -1,0 +1,52 @@
+{
+ "book": "2-sinf-atrofimizdagi-olam",
+ "kind": "experiment",
+ "count": 5,
+ "items": [
+  {
+   "kind": "experiment",
+   "page": 8,
+   "evidence": "Uyingizda suvning uch holatda bo'lishini tajriba",
+   "book": "2-sinf-atrofimizdagi-olam",
+   "grade": 2,
+   "description": "Uyingizda suvning uch holatda bo'lishini tajriba",
+   "tool": "tajriba"
+  },
+  {
+   "kind": "experiment",
+   "page": 9,
+   "evidence": "doim kuzatib turish kerak. Kuzatish ma'lu-",
+   "book": "2-sinf-atrofimizdagi-olam",
+   "grade": 2,
+   "description": "doim kuzatib turish kerak. Kuzatish ma'lu-",
+   "tool": "Kuzatish"
+  },
+  {
+   "kind": "experiment",
+   "page": 52,
+   "evidence": "B) Yerda uzunlikni o'lchaydigan asbob.",
+   "book": "2-sinf-atrofimizdagi-olam",
+   "grade": 2,
+   "description": "B) Yerda uzunlikni o'lchaydigan asbob.",
+   "tool": "asbob"
+  },
+  {
+   "kind": "experiment",
+   "page": 52,
+   "evidence": "C) Og'irlikni o'lchaydigan asbob.",
+   "book": "2-sinf-atrofimizdagi-olam",
+   "grade": 2,
+   "description": "C) Og'irlikni o'lchaydigan asbob.",
+   "tool": "asbob"
+  },
+  {
+   "kind": "experiment",
+   "page": 52,
+   "evidence": "D) Metrlarga bo'lingan asbob.",
+   "book": "2-sinf-atrofimizdagi-olam",
+   "grade": 2,
+   "description": "D) Metrlarga bo'lingan asbob.",
+   "tool": "asbob"
+  }
+ ]
+}

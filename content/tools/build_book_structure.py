@@ -38,6 +38,29 @@ DEFAULT_BAND = 8
 KEYWORD_FIELDS = ("term", "name", "title", "zone", "region", "subject", "row_label", "label")
 # >2% control characters means the PDF font had no ToUnicode map (glyph indexes).
 GLYPH_CONTROL_RATIO = 0.02
+# A scanned book keeps only the watermark line: below this the text layer is useless.
+MIN_CHARS_PER_PAGE = 100
+# Scanned books keep only a watermark line on every page: below this share of
+# readable pages the text layer cannot carry a structure at all.
+MIN_TEXT_PAGE_RATIO = 0.05
+# Workbook pages carry only numbers and a watermark: they cannot be a text page.
+MIN_LETTERS_PER_PAGE = 40
+# Every page of these library PDFs carries a pirated-site watermark line.
+WATERMARK_RE = re.compile(
+    r"(?i)(https?://|www\.|bepul darsliklar|testmakon|eduportal|darsliklar\.uz|telegram)")
+
+
+def page_text(body: str) -> str:
+    """Drop watermark/URL lines so a scanned page is not counted as text."""
+    return "\n".join(line for line in body.splitlines()
+                     if not WATERMARK_RE.search(line)).strip()
+
+
+def readable_pages(body_by_page: dict[int, str]) -> set[int]:
+    """Pages whose own text can carry facts (a watermark is not text)."""
+    return {page for page, body in body_by_page.items()
+            if len((text := page_text(body))) >= MIN_CHARS_PER_PAGE
+            and sum(1 for char in text if char.isalpha()) >= MIN_LETTERS_PER_PAGE}
 
 
 def glyph_control_ratio(text: str) -> float:
@@ -80,6 +103,15 @@ def page_map(source_text: str) -> list[tuple[int, int, int]]:
     for match in PAGE_MARK.finditer(source_text):
         marks.append((int(match.group(1)), match.start(), match.end()))
     return marks
+
+
+def page_bodies(source_text: str) -> dict[int, str]:
+    marks = list(PAGE_MARK.finditer(source_text))
+    bodies: dict[int, str] = {}
+    for index, match in enumerate(marks):
+        end = marks[index + 1].start() if index + 1 < len(marks) else len(source_text)
+        bodies[int(match.group(1))] = source_text[match.end():end]
+    return bodies
 
 
 def page_slice(pages: list[tuple[int, int, int]], source_text: str, first: int,
@@ -225,9 +257,13 @@ def knowledge_counts(knowledge_dir: Path) -> dict:
 
 def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
                with_text: bool = True) -> tuple[dict, list[dict]] | None:
-    source_files = sorted((book_dir / "source").glob("*.txt"))
-    if not source_files:
+    files = sorted((book_dir / "source").glob("*.txt"))
+    if not files:
         return None
+    # `<Nomi>.raw.txt` is the unprocessed dump: prefer the cleaned text.
+    source_files = ([p for p in files if not p.name.endswith((".raw.txt", ".ocr.txt", ".clean.txt"))]
+                    or [p for p in files if p.name.endswith((".clean.txt", ".ocr.txt"))]
+                    or files)
     source_path = source_files[0]
     source_text = source_path.read_text(encoding="utf-8")
     pages = page_map(source_text)
@@ -236,7 +272,17 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
         return None
 
     records, kinds = load_facts(book_dir / "facts")
-    blocked = glyph_control_ratio(source_text) > GLYPH_CONTROL_RATIO
+    # Image-heavy books (primary school, art, music) have few text pages: the
+    # meaningful gate is how much of the *readable* text is covered by facts.
+    body_by_page = page_bodies(source_text)
+    text_pages = readable_pages(body_by_page)
+    blocked_reason = ""
+    if glyph_control_ratio(source_text) > GLYPH_CONTROL_RATIO:
+        blocked_reason = "glyph_cipher"
+    elif total_pages >= 8 and (len(text_pages) < 3
+                               or len(text_pages) / total_pages < MIN_TEXT_PAGE_RATIO):
+        blocked_reason = "no_text_layer"
+    blocked = bool(blocked_reason)
     facts_by_page: dict[int, Counter] = defaultdict(Counter)
     facts_by_range: dict[int, list[dict]] = defaultdict(list)
     pages_with_facts: set[int] = set()
@@ -250,6 +296,7 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
     spec = archetype_spec(schema, archetype)
     spine, unit = section_spine(book_dir, records, pages, spec["band_pages"])
     knowledge = knowledge_counts(book_dir / "knowledge")
+    book_meta = load_json(book_dir / "source" / "metadata.json", {})
     book_slug = book_dir.name
     grade_match = re.search(r"(\d{1,2})-sinf", book_slug) or re.match(r"(\d{1,2})", book_slug)
     grade = int(grade_match.group(1)) if grade_match else 0
@@ -305,6 +352,8 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
 
     covered = len(pages_with_facts & {page for page, _s, _b in pages})
     coverage = covered / total_pages if total_pages else 0.0
+    covered_text = len(pages_with_facts & text_pages)
+    text_coverage = covered_text / len(text_pages) if text_pages else 0.0
     declared_kinds = set((load_json(book_dir.parent.parent / "PROFILE.json", {})
                           .get("fact_kinds") or {}))
     kind_coverage = (len(set(kinds) & declared_kinds) / len(declared_kinds)) if declared_kinds else 1.0
@@ -335,20 +384,26 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
         },
         "coverage": {
             "page_coverage": round(coverage, 4),
+            "text_page_coverage": round(text_coverage, 4),
             "fact_kind_coverage": round(kind_coverage, 4),
             "min_page_coverage": spec["min_page_coverage"],
             "min_fact_kinds": spec["min_fact_kinds"],
         },
         "training": {
             "schema": "content/schema/book_structure.json#chunk_record",
-            "ready": coverage >= spec["min_page_coverage"]
+            "ready": max(coverage, text_coverage) >= spec["min_page_coverage"]
                      and len(kinds) >= spec["min_fact_kinds"]
                      and not blocked,
         },
     }
     if blocked:
-        structure["quality"] = "glyph_cipher"
-        structure["training"]["blocked"] = "glyph_cipher"
+        structure["quality"] = blocked_reason
+        structure["training"]["blocked"] = blocked_reason
+    if isinstance(book_meta, dict) and (book_meta.get("year") or book_meta.get("edition")):
+        structure["edition"] = {key: book_meta.get(key) for key in
+                                ("year", "edition", "edition_text", "file")
+                                if book_meta.get(key) not in (None, "")}
+        structure["edition"]["source"] = book_meta.get("source", "content/library/books.json")
     return structure, chunks
 
 
@@ -403,8 +458,11 @@ def main(argv: list[str] | None = None) -> int:
         summaries.append({
             "book": structure["book"],
             "grade": structure["grade"],
+            "year": (structure.get("edition") or {}).get("year"),
+            "edition": (structure.get("edition") or {}).get("edition"),
             "pages": structure["source"]["pages"],
             "page_coverage": structure["coverage"]["page_coverage"],
+            "text_page_coverage": structure["coverage"]["text_page_coverage"],
             "fact_kinds": structure["layers"]["facts"]["kinds_total"],
             "chunks": structure["chunks"]["count"],
             "chars": structure["source"]["chars"],

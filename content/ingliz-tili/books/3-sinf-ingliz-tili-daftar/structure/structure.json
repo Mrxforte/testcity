@@ -1,0 +1,46 @@
+{
+ "book": "3-sinf-ingliz-tili-daftar",
+ "subject": "ingliz-tili",
+ "archetype": "skill_language",
+ "grade": 3,
+ "source": {
+  "file": "source/Ingliz-tili.txt",
+  "pages": 81,
+  "chars": 5337
+ },
+ "layers": {
+  "facts": {
+   "records": 0,
+   "kinds": {},
+   "kinds_total": 0,
+   "pages_with_facts": 0
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "page_band",
+  "count": 14,
+  "file": "structure/chunks.jsonl",
+  "with_text": false
+ },
+ "coverage": {
+  "page_coverage": 0.0,
+  "text_page_coverage": 0.0,
+  "fact_kind_coverage": 0.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false,
+  "blocked": "no_text_layer"
+ },
+ "quality": "no_text_layer",
+ "edition": {
+  "year": 2020,
+  "edition": 6,
+  "edition_text": "Oltinchi nashri",
+  "file": "ingliz-tili/3-sinf/3-sinf-ingliz-tili-daftar.pdf",
+  "source": "content/library/books.json"
+ }
+}

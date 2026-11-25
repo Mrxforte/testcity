@@ -1,0 +1,67 @@
+{
+ "book": "9-sinf_Fizika",
+ "subject": "fizika",
+ "archetype": "fact_extraction",
+ "grade": 9,
+ "source": {
+  "file": "source/Fizika.txt",
+  "pages": 176,
+  "chars": 292053
+ },
+ "layers": {
+  "facts": {
+   "records": 587,
+   "kinds": {
+    "application": 8,
+    "constant": 13,
+    "definition": 140,
+    "device": 2,
+    "figure": 68,
+    "formula": 122,
+    "history": 36,
+    "lab_work": 1,
+    "law": 26,
+    "mcq": 39,
+    "phenomenon": 14,
+    "problem": 48,
+    "quantity": 12,
+    "relationship": 1,
+    "scientist": 45,
+    "task": 2,
+    "unit": 10
+   },
+   "kinds_total": 17,
+   "pages_with_facts": 157
+  },
+  "knowledge": {
+   "entities": 386,
+   "relations": 624,
+   "seeds": 0,
+   "quiz_items": 158
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 54,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.892,
+  "text_page_coverage": 0.892,
+  "fact_kind_coverage": 0.85,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 3,
+  "edition_text": "Qayta ishlangan va to ldirilgan uchinchi nashri",
+  "file": "fizika/9-sinf/9-sinf-fizika.pdf",
+  "source": "content/library/books.json"
+ }
+}

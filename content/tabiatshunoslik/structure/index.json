@@ -1,0 +1,29 @@
+{
+ "subject": "tabiatshunoslik",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "4-sinf-tabiatshunoslik",
+   "grade": 4,
+   "year": 2020,
+   "edition": 5,
+   "pages": 120,
+   "page_coverage": 0.8333,
+   "text_page_coverage": 0.8333,
+   "fact_kinds": 8,
+   "chunks": 15,
+   "chars": 130327,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 120,
+  "chunks": 15,
+  "chars": 130327,
+  "ready_books": 1
+ }
+}

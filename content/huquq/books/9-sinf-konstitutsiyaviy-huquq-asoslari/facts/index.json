@@ -1,0 +1,18 @@
+{
+ "book": "9-sinf-konstitutsiyaviy-huquq-asoslari",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\huquq\\books\\9-sinf-konstitutsiyaviy-huquq-asoslari\\source\\Huquq.txt",
+ "pages": 201,
+ "kinds": {
+  "concept": 27,
+  "date": 201,
+  "definition": 77,
+  "event": 3,
+  "exercise": 655,
+  "person": 0,
+  "rule": 548,
+  "section": 26
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "huquq",
+ "archetype": "fact_extraction"
+}

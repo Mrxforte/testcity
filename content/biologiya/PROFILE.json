@@ -2,7 +2,7 @@
   "code": "biologiya",
   "name": "Biologiya",
   "version": "1.2.0",
-  "updated": "2026-11-21",
+  "updated": "2026-11-25",
   "status": "questions",
   "category": "natural",
   "catalog_subject": "biologiya",
@@ -287,7 +287,6 @@
       "stats.json"
     ],
     "seed_templates": [
-      "book_genetics_problem",
       "figure_caption",
       "law_scientist",
       "section_title",
@@ -309,14 +308,12 @@
     "commands": [
       "python content/tools/pdf_to_text.py --pdf <pdf> --subject biologiya --book <kitob>",
       "python content/tools/extract_biology_facts.py --book <kitob>",
-      "python content/tools/build_knowledge_graph.py --subject biologiya"
+      "python content/tools/build_knowledge_graph.py --subject biologiya",
+      "python content/tools/build_book_structure.py --subject biologiya"
     ]
   },
   "quality": {
-    "ocr_books": [
-      "6-sinf-botanika",
-      "8-sinf-odam-va-uning-salomatligi"
-    ],
+    "ocr_books": [],
     "notes": [
       "`genetics_problem` va `vitamin` yozuvlari reference bilan solishtiriladi.",
       "Ba'zi `book_mcq` yozuvlarida javob kaliti yo'q — ular `quiz_items` manbasi, seed emas (R3).",
@@ -344,5 +341,22 @@
       "date": "2026-11-21",
       "change": "`lab_work` fakt turi qo'shildi; OCR kitoblar ulandi (botanika, odam va salomatligi)."
     }
-  ]
+  ],
+  "structure": {
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.5,
+    "min_fact_kinds": 5
+  },
+  "catalog": true,
+  "deviations": [
+    {
+      "code": "generator",
+      "value": "book_bank",
+      "reason": "Kitob bo'yicha katta deterministik bank hali yig'ilmagan: savollar graf seed shablonlaridan quriladi (seed_templates)."
+    }
+  ],
+  "family": "science"
 }

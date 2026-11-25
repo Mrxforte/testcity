@@ -1,0 +1,29 @@
+{
+ "subject": "fransuz-tili",
+ "archetype": "skill_language",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.4,
+ "min_fact_kinds": 3,
+ "books": [
+  {
+   "book": "9-sinf-fransuz-tili",
+   "grade": 9,
+   "year": 2014,
+   "edition": 3,
+   "pages": 160,
+   "page_coverage": 0.9812,
+   "text_page_coverage": 0.9873,
+   "fact_kinds": 8,
+   "chunks": 20,
+   "chars": 300587,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 160,
+  "chunks": 20,
+  "chars": 300587,
+  "ready_books": 1
+ }
+}

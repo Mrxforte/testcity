@@ -1,0 +1,27 @@
+{
+ "book": "2-sinf-atrofimizdagi-olam",
+ "kind": "quantity",
+ "count": 2,
+ "items": [
+  {
+   "kind": "quantity",
+   "page": 34,
+   "evidence": "yorlanadi. Buning uchun bo'yi 40 sm, eni",
+   "book": "2-sinf-atrofimizdagi-olam",
+   "grade": 2,
+   "name": "uchun bo'yi",
+   "value": "40",
+   "unit": "sm"
+  },
+  {
+   "kind": "quantity",
+   "page": 34,
+   "evidence": "30 sm qog'oz ikki buklanadi. Buklangan",
+   "book": "2-sinf-atrofimizdagi-olam",
+   "grade": 2,
+   "name": "sm qiymati",
+   "value": "30",
+   "unit": "sm"
+  }
+ ]
+}

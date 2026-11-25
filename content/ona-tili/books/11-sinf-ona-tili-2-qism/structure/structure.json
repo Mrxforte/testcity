@@ -1,0 +1,55 @@
+{
+ "book": "11-sinf-ona-tili-2-qism",
+ "subject": "ona-tili",
+ "archetype": "skill_language",
+ "grade": 11,
+ "source": {
+  "file": "source/Ona_tili.txt",
+  "pages": 96,
+  "chars": 204160
+ },
+ "layers": {
+  "facts": {
+   "records": 269,
+   "kinds": {
+    "definition": 4,
+    "example": 6,
+    "exercise": 116,
+    "question": 38,
+    "rule": 14,
+    "section": 33,
+    "task": 58
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 86
+  },
+  "knowledge": {
+   "entities": 292,
+   "relations": 286,
+   "seeds": 20,
+   "quiz_items": 174
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 33,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.8958,
+  "text_page_coverage": 0.8958,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2020,
+  "file": "ona-tili/11-sinf/11-sinf-ona-tili-2-qism.pdf",
+  "source": "content/library/books.json"
+ }
+}

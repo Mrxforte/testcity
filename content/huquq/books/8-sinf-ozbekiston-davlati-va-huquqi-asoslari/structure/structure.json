@@ -1,0 +1,55 @@
+{
+ "book": "8-sinf-ozbekiston-davlati-va-huquqi-asoslari",
+ "subject": "huquq",
+ "archetype": "fact_extraction",
+ "grade": 8,
+ "source": {
+  "file": "source/Huquq.txt",
+  "pages": 192,
+  "chars": 334389
+ },
+ "layers": {
+  "facts": {
+   "records": 1586,
+   "kinds": {
+    "concept": 21,
+    "date": 90,
+    "definition": 141,
+    "event": 1,
+    "exercise": 826,
+    "rule": 483,
+    "section": 24
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 186
+  },
+  "knowledge": {
+   "entities": 49,
+   "relations": 33,
+   "seeds": 28,
+   "quiz_items": 825
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 24,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9688,
+  "text_page_coverage": 0.9688,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "file": "huquq/8-sinf/8-sinf-ozbekiston-davlati-va-huquqi-asoslari.pdf",
+  "source": "content/library/books.json"
+ }
+}

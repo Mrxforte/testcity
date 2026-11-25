@@ -1,0 +1,29 @@
+{
+ "subject": "dunyo-dinlari-tarixi",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "11-sinf-dunyo-dinlari-tarixi",
+   "grade": 11,
+   "year": 2018,
+   "edition": 1,
+   "pages": 144,
+   "page_coverage": 0.9167,
+   "text_page_coverage": 0.9231,
+   "fact_kinds": 8,
+   "chunks": 18,
+   "chars": 214261,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 144,
+  "chunks": 18,
+  "chars": 214261,
+  "ready_books": 1
+ }
+}

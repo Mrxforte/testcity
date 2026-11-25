@@ -31,18 +31,20 @@ content/matematika/
 
 ## Kitoblar (qamrov va chunklar)
 
-| Kitob | Bet | Chunk | Qamrov | Fakt turi | Tayyor |
-|---|---|---|---|---|---|
-| `11-sinf-matematika-2-qism` | 192 | 8 | 0.96 | 8 | ✅ |
-| `5-sinf-matematika-1-qism` | 144 | 34 | 0.97 | 8 | ✅ |
-| `5-sinf-matematika-2-qism` | 144 | 24 | 0.97 | 8 | ✅ |
-| `6-sinf-matematika` | 240 | 30 | 0.70 | 6 | ✅ |
-| `7-sinf-algebra` | 192 | 24 | 0.98 | 8 | ✅ |
-| `7-sinf-geometriya` | 160 | 55 | 0.91 | 8 | ✅ |
-| `8-sinf-geometriya` | 160 | 20 | 0.99 | 4 | ✅ |
-| `9-sinf-geometriya` | 160 | 45 | 0.94 | 8 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Fakt turi | Tayyor |
+|---|---|---|---|---|---|---|
+| `11-sinf-matematika-2-qism` | 2018 | 192 | 8 | 0.96 | 8 | ✅ |
+| `5-sinf-matematika-1-qism` | 2020 | 144 | 34 | 0.97 | 8 | ✅ |
+| `5-sinf-matematika-2-qism` | 2020 | 144 | 24 | 0.97 | 8 | ✅ |
+| `6-sinf-matematika` | 2017 | 240 | 30 | 0.70 | 6 | ✅ |
+| `7-sinf-algebra` | 2017 | 192 | 24 | 0.98 | 8 | ✅ |
+| `7-sinf-geometriya` | 2017 | 160 | 55 | 0.91 | 8 | ✅ |
+| `8-sinf-geometriya` | 2014 | 160 | 20 | 0.99 | 4 | ✅ |
+| `9-sinf-geometriya` | 2019 | 160 | 45 | 0.94 | 8 | ✅ |
 
 Jami: **8/8** kitob `training.ready` (section birligida 240 chunk, 1392 bet).
+Nashr yillari `content/library/books.json` inventaridan (`source/metadata.json`,
+`structure/structure.json` dagi `edition` bloki).
 
 ## Bilim grafi va savollar
 

@@ -1,0 +1,46 @@
+{
+ "book": "8-sinf-algebra",
+ "subject": "matematika",
+ "archetype": "problem_solving",
+ "grade": 8,
+ "source": {
+  "file": "source/Matematika.txt",
+  "pages": 240,
+  "chars": 15972
+ },
+ "layers": {
+  "facts": {
+   "records": 0,
+   "kinds": {},
+   "kinds_total": 0,
+   "pages_with_facts": 0
+  },
+  "knowledge": {}
+ },
+ "chunks": {
+  "unit": "page_band",
+  "count": 30,
+  "file": "structure/chunks.jsonl",
+  "with_text": false
+ },
+ "coverage": {
+  "page_coverage": 0.0,
+  "text_page_coverage": 0.0,
+  "fact_kind_coverage": 0.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 4
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false,
+  "blocked": "no_text_layer"
+ },
+ "quality": "no_text_layer",
+ "edition": {
+  "year": 2019,
+  "edition": 4,
+  "edition_text": "Qayta ishlangan 4-nashri",
+  "file": "matematika/8-sinf/8-sinf-algebra.pdf",
+  "source": "content/library/books.json"
+ }
+}

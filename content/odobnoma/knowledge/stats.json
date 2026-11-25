@@ -1,0 +1,128 @@
+{
+ "subject": "odobnoma",
+ "books": {
+  "1-sinf-odobnoma": {
+   "book": "1-sinf-odobnoma",
+   "subject": "odobnoma",
+   "grade": 1,
+   "quality": "text",
+   "topic_quality": "pages",
+   "topics": 8,
+   "pages": 57,
+   "entities": 0,
+   "entities_by_kind": {},
+   "relations": 0,
+   "relations_by_type": {},
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 0,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 0
+  },
+  "2-sinf-odobnoma": {
+   "book": "2-sinf-odobnoma",
+   "subject": "odobnoma",
+   "grade": 2,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 10,
+   "pages": 73,
+   "entities": 11,
+   "entities_by_kind": {
+    "concept": 1,
+    "rule": 4,
+    "term": 1,
+    "topic": 5
+   },
+   "relations": 6,
+   "relations_by_type": {
+    "in_topic": 6
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 82,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 5
+  },
+  "3-sinf-odobnoma": {
+   "book": "3-sinf-odobnoma",
+   "subject": "odobnoma",
+   "grade": 3,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 12,
+   "pages": 89,
+   "entities": 19,
+   "entities_by_kind": {
+    "event": 4,
+    "rule": 6,
+    "term": 1,
+    "topic": 8
+   },
+   "relations": 11,
+   "relations_by_type": {
+    "in_topic": 11
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 147,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 8
+  },
+  "4-sinf-odobnoma": {
+   "book": "4-sinf-odobnoma",
+   "subject": "odobnoma",
+   "grade": 4,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 12,
+   "pages": 89,
+   "entities": 27,
+   "entities_by_kind": {
+    "concept": 4,
+    "event": 2,
+    "rule": 8,
+    "term": 5,
+    "topic": 8
+   },
+   "relations": 19,
+   "relations_by_type": {
+    "in_topic": 19
+   },
+   "seeds": 8,
+   "seeds_by_template": {
+    "definition_term": 4,
+    "term_definition": 4
+   },
+   "quiz_items": 158,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 8
+  }
+ },
+ "totals": {
+  "books": 4,
+  "entities": 57,
+  "relations": 36,
+  "seeds": 8,
+  "entities_by_kind": {
+   "concept": 5,
+   "event": 6,
+   "rule": 18,
+   "term": 7,
+   "topic": 21
+  },
+  "relations_by_type": {
+   "in_topic": 36
+  },
+  "seeds_by_template": {
+   "definition_term": 4,
+   "term_definition": 4
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

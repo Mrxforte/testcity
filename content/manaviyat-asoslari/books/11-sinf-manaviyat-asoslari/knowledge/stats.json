@@ -1,0 +1,29 @@
+{
+ "book": "11-sinf-manaviyat-asoslari",
+ "subject": "manaviyat-asoslari",
+ "grade": 11,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 18,
+ "pages": 137,
+ "entities": 30,
+ "entities_by_kind": {
+  "concept": 8,
+  "rule": 8,
+  "term": 5,
+  "topic": 9
+ },
+ "relations": 21,
+ "relations_by_type": {
+  "in_topic": 21
+ },
+ "seeds": 8,
+ "seeds_by_template": {
+  "definition_term": 4,
+  "term_definition": 4
+ },
+ "quiz_items": 313,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 9
+}

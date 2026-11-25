@@ -25,6 +25,7 @@
  },
  "coverage": {
   "page_coverage": 0.0,
+  "text_page_coverage": 0.0,
   "fact_kind_coverage": 0.0,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 3
@@ -34,5 +35,12 @@
   "ready": false,
   "blocked": "glyph_cipher"
  },
- "quality": "glyph_cipher"
+ "quality": "glyph_cipher",
+ "edition": {
+  "year": 2017,
+  "edition": 4,
+  "edition_text": "Qayta ishlangan to‘rtinchi nashri",
+  "file": "ingliz-tili/5-sinf/5-sinf-ingliz-tili.pdf",
+  "source": "content/library/books.json"
+ }
 }

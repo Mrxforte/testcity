@@ -1,0 +1,30 @@
+{
+ "book": "8-sinf-ozbekiston-davlati-va-huquqi-asoslari",
+ "subject": "huquq",
+ "grade": 8,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 24,
+ "pages": 185,
+ "entities": 49,
+ "entities_by_kind": {
+  "concept": 7,
+  "event": 1,
+  "rule": 11,
+  "term": 14,
+  "topic": 16
+ },
+ "relations": 33,
+ "relations_by_type": {
+  "in_topic": 33
+ },
+ "seeds": 28,
+ "seeds_by_template": {
+  "definition_term": 14,
+  "term_definition": 14
+ },
+ "quiz_items": 825,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 16
+}

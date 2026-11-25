@@ -1,0 +1,18 @@
+{
+ "book": "10-sinf-dunyo-dinlari-tarixi",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\dunyo-dinlari-tarixi\\books\\10-sinf-dunyo-dinlari-tarixi\\source\\Dunyo-dinlari-tarixi.txt",
+ "pages": 144,
+ "kinds": {
+  "concept": 82,
+  "date": 167,
+  "definition": 58,
+  "event": 7,
+  "exercise": 247,
+  "person": 7,
+  "rule": 57,
+  "section": 18
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "dunyo-dinlari-tarixi",
+ "archetype": "fact_extraction"
+}

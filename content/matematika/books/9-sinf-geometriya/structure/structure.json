@@ -39,6 +39,7 @@
  },
  "coverage": {
   "page_coverage": 0.9437,
+  "text_page_coverage": 0.9437,
   "fact_kind_coverage": 1.0,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 4
@@ -46,5 +47,12 @@
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
   "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 4,
+  "edition_text": "To‘ldirilgan va qayta ishlangan to‘rtinchi nashr",
+  "file": "matematika/9-sinf/9-sinf-geometriya.pdf",
+  "source": "content/library/books.json"
  }
 }

@@ -1,0 +1,29 @@
+{
+ "book": "2-sinf-rus-tili",
+ "subject": "rus-tili",
+ "grade": 2,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 16,
+ "pages": 121,
+ "entities": 371,
+ "entities_by_kind": {
+  "caption": 193,
+  "dialogue": 144,
+  "figure": 1,
+  "section": 16,
+  "topic": 16,
+  "vocabulary": 1
+ },
+ "relations": 356,
+ "relations_by_type": {
+  "defined_in": 1,
+  "in_topic": 355
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 2,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 16
+}

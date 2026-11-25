@@ -1,0 +1,83 @@
+{
+ "subject": "vatan-tuygusi",
+ "books": {
+  "5-sinf-vatan-tuygusi": {
+   "book": "5-sinf-vatan-tuygusi",
+   "subject": "vatan-tuygusi",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 14,
+   "pages": 105,
+   "entities": 26,
+   "entities_by_kind": {
+    "concept": 4,
+    "rule": 7,
+    "term": 6,
+    "topic": 9
+   },
+   "relations": 17,
+   "relations_by_type": {
+    "in_topic": 17
+   },
+   "seeds": 12,
+   "seeds_by_template": {
+    "definition_term": 6,
+    "term_definition": 6
+   },
+   "quiz_items": 194,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 9
+  },
+  "6-sinf-vatan-tuygusi": {
+   "book": "6-sinf-vatan-tuygusi",
+   "subject": "vatan-tuygusi",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 15,
+   "pages": 113,
+   "entities": 29,
+   "entities_by_kind": {
+    "concept": 7,
+    "event": 4,
+    "rule": 6,
+    "term": 2,
+    "topic": 10
+   },
+   "relations": 19,
+   "relations_by_type": {
+    "in_topic": 19
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 319,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 10
+  }
+ },
+ "totals": {
+  "books": 2,
+  "entities": 55,
+  "relations": 36,
+  "seeds": 12,
+  "entities_by_kind": {
+   "concept": 11,
+   "event": 4,
+   "rule": 13,
+   "term": 8,
+   "topic": 19
+  },
+  "relations_by_type": {
+   "in_topic": 36
+  },
+  "seeds_by_template": {
+   "definition_term": 6,
+   "term_definition": 6
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

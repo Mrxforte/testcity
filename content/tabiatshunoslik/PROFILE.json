@@ -1,0 +1,216 @@
+{
+  "code": "tabiatshunoslik",
+  "name": "Tabiatshunoslik",
+  "version": "1.0.0",
+  "updated": "2026-11-25",
+  "status": "questions",
+  "category": "natural",
+  "catalog_subject": "tabiatshunoslik",
+  "archetype": "fact_extraction",
+  "evidence_policy": "textbook",
+  "grades": [
+    1
+  ],
+  "facts_layout": "kind_files",
+  "books": [
+    "1-sinf-atrofimizdagi-olam",
+    "2-sinf-atrofimizdagi-olam",
+    "3-sinf-tabiatshunoslik",
+    "4-sinf-tabiatshunoslik"
+  ],
+  "source_requirements": {
+    "text": true,
+    "topics": true,
+    "note": ""
+  },
+  "record_contract": {
+    "required": [
+      "kind",
+      "page",
+      "evidence",
+      "book"
+    ],
+    "evidence_min_chars": 12,
+    "blocked_quality": [
+      "ocr"
+    ]
+  },
+  "fact_kinds": {
+    "definition": {
+      "required": [
+        "term",
+        "definition"
+      ],
+      "questionable": true
+    },
+    "exercise": {
+      "required": [
+        "task",
+        "number"
+      ],
+      "questionable": true
+    },
+    "experiment": {
+      "questionable": true,
+      "required": [
+        "description"
+      ]
+    },
+    "figure": {
+      "required": [
+        "caption"
+      ],
+      "questionable": true
+    },
+    "law": {
+      "questionable": true,
+      "required": [
+        "name",
+        "statement"
+      ]
+    },
+    "process": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "quantity": {
+      "questionable": true,
+      "required": [
+        "name",
+        "value",
+        "unit"
+      ]
+    },
+    "section": {
+      "required": [
+        "title",
+        "number",
+        "chapter"
+      ],
+      "questionable": true
+    },
+    "table": {
+      "questionable": true,
+      "required": [
+        "caption"
+      ]
+    }
+  },
+  "directions": [
+    {
+      "code": "LAW",
+      "name": "Qonun va qoidalar",
+      "source_kinds": [
+        "law"
+      ]
+    },
+    {
+      "code": "PROCESS",
+      "name": "Jarayon va hodisalar",
+      "source_kinds": [
+        "process"
+      ]
+    },
+    {
+      "code": "QUANTITY",
+      "name": "Kattalik va o'lchovlar",
+      "source_kinds": [
+        "quantity"
+      ]
+    },
+    {
+      "code": "EXPERIMENT",
+      "name": "Tajriba va asboblar",
+      "source_kinds": [
+        "experiment"
+      ]
+    },
+    {
+      "code": "TERM",
+      "name": "Tushunchalar",
+      "source_kinds": [
+        "definition"
+      ]
+    },
+    {
+      "code": "PRACTICE",
+      "name": "Mashq va topshiriqlar",
+      "source_kinds": [
+        "exercise"
+      ]
+    },
+    {
+      "code": "TOPIC",
+      "name": "Mavzular",
+      "source_kinds": [
+        "section"
+      ]
+    }
+  ],
+  "generators": [
+    "seed_templates"
+  ],
+  "knowledge": {
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": [
+      "definition_term",
+      "term_definition"
+    ]
+  },
+  "references": [],
+  "certificates": [],
+  "sources": {
+    "extractor": "content/tools/extract_structural_facts.py",
+    "graph": "content/tools/build_knowledge_graph.py",
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject tabiatshunoslik --book <kitob>",
+      "python content/tools/extract_structural_facts.py --subject tabiatshunoslik --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject tabiatshunoslik",
+      "python content/tools/build_book_structure.py --subject tabiatshunoslik"
+    ]
+  },
+  "quality": {
+    "ocr_books": [],
+    "notes": []
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-25",
+      "change": "Amaliyotdan avtomatik olindi"
+    }
+  ],
+  "structure": {
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.5,
+    "min_fact_kinds": 5
+  },
+  "catalog": false,
+  "deviations": [
+    {
+      "code": "generator",
+      "value": "book_bank",
+      "reason": "Kitob bo'yicha katta deterministik bank hali yig'ilmagan: savollar graf seed shablonlaridan quriladi (seed_templates)."
+    }
+  ],
+  "family": "science"
+}

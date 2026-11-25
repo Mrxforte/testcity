@@ -1,0 +1,18 @@
+{
+ "book": "1-sinf-matematika-daftari",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\matematika\\books\\1-sinf-matematika-daftari\\source\\Matematika.txt",
+ "pages": 72,
+ "kinds": {
+  "definition": 0,
+  "figure": 0,
+  "formula": 0,
+  "problem": 0,
+  "rule": 0,
+  "section": 9,
+  "theorem": 0,
+  "unit": 0
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "matematika",
+ "archetype": "problem_solving"
+}

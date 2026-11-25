@@ -32,16 +32,18 @@ content/informatika/
 
 ## Kitoblar (qamrov va chunklar)
 
-| Kitob | Bet | Chunk | Qamrov | Fakt turi | Tayyor |
-|---|---|---|---|---|---|
-| `11-sinf-informatika` | 376 | 47 | 0.94 | 9 | ✅ |
-| `5-sinf-informatika` | 114 | 15 | 0.89 | 9 | ✅ |
-| `6-sinf-informatika` | 276 | 8 | 0.71 | 9 | ✅ |
-| `7-sinf-informatika` | 89 | 12 | 0.92 | 9 | ✅ |
-| `8-sinf-informatika` | 112 | 14 | 0.69 | 6 | ✅ |
-| `9-sinf-informatika` | 114 | 15 | 0.96 | 9 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Fakt turi | Tayyor |
+|---|---|---|---|---|---|---|
+| `11-sinf-informatika` | 2018 | 376 | 47 | 0.94 | 9 | ✅ |
+| `5-sinf-informatika` | 2020 | 114 | 15 | 0.89 | 9 | ✅ |
+| `6-sinf-informatika` | 2017 | 276 | 8 | 0.71 | 9 | ✅ |
+| `7-sinf-informatika` | 2017 | 89 | 12 | 0.92 | 9 | ✅ |
+| `8-sinf-informatika` | 2020 | 112 | 14 | 0.69 | 6 | ✅ |
+| `9-sinf-informatika` | 2020 | 114 | 15 | 0.96 | 9 | ✅ |
 
 Jami: **6/6** kitob `training.ready` (section birligida 111 chunk, 1081 bet).
+Nashr yillari `content/library/books.json` inventaridan (`source/metadata.json`,
+`structure/structure.json` dagi `edition` bloki).
 
 ## Bilim grafi va savollar
 

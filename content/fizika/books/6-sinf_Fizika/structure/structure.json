@@ -1,0 +1,69 @@
+{
+ "book": "6-sinf_Fizika",
+ "subject": "fizika",
+ "archetype": "fact_extraction",
+ "grade": 6,
+ "source": {
+  "file": "source/Fizika.txt",
+  "pages": 194,
+  "chars": 346730
+ },
+ "layers": {
+  "facts": {
+   "records": 417,
+   "kinds": {
+    "application": 9,
+    "classification": 1,
+    "constant": 1,
+    "definition": 86,
+    "device": 15,
+    "experiment": 19,
+    "figure": 93,
+    "formula": 26,
+    "history": 21,
+    "lab_work": 5,
+    "law": 14,
+    "mcq": 1,
+    "phenomenon": 8,
+    "problem": 2,
+    "quantity": 6,
+    "scientist": 75,
+    "table": 6,
+    "task": 16,
+    "unit": 13
+   },
+   "kinds_total": 19,
+   "pages_with_facts": 144
+  },
+  "knowledge": {
+   "entities": 240,
+   "relations": 255,
+   "seeds": 88,
+   "quiz_items": 123
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 53,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.7423,
+  "text_page_coverage": 0.7423,
+  "fact_kind_coverage": 0.95,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 3,
+  "edition_text": "Qayta ishlangan uchinchi nashri",
+  "file": "fizika/6-sinf/6-sinf-fizika.pdf",
+  "source": "content/library/books.json"
+ }
+}

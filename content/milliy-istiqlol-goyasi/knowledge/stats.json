@@ -1,0 +1,110 @@
+{
+ "subject": "milliy-istiqlol-goyasi",
+ "books": {
+  "7-sinf-milliy-istiqlol-goyasi": {
+   "book": "7-sinf-milliy-istiqlol-goyasi",
+   "subject": "milliy-istiqlol-goyasi",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 15,
+   "pages": 113,
+   "entities": 32,
+   "entities_by_kind": {
+    "concept": 9,
+    "event": 1,
+    "rule": 6,
+    "term": 8,
+    "topic": 8
+   },
+   "relations": 24,
+   "relations_by_type": {
+    "in_topic": 24
+   },
+   "seeds": 12,
+   "seeds_by_template": {
+    "definition_term": 6,
+    "term_definition": 6
+   },
+   "quiz_items": 132,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 8
+  },
+  "8-sinf-milliy-istiqlol-goyasi": {
+   "book": "8-sinf-milliy-istiqlol-goyasi",
+   "subject": "milliy-istiqlol-goyasi",
+   "grade": 8,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 16,
+   "pages": 121,
+   "entities": 33,
+   "entities_by_kind": {
+    "concept": 9,
+    "event": 2,
+    "rule": 10,
+    "term": 1,
+    "topic": 11
+   },
+   "relations": 22,
+   "relations_by_type": {
+    "in_topic": 22
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 143,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 11
+  },
+  "9-sinf-milliy-istiqlol-goyasi": {
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "subject": "milliy-istiqlol-goyasi",
+   "grade": 9,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 16,
+   "pages": 121,
+   "entities": 32,
+   "entities_by_kind": {
+    "concept": 8,
+    "rule": 10,
+    "term": 3,
+    "topic": 11
+   },
+   "relations": 21,
+   "relations_by_type": {
+    "in_topic": 21
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 118,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 11
+  }
+ },
+ "totals": {
+  "books": 3,
+  "entities": 97,
+  "relations": 67,
+  "seeds": 12,
+  "entities_by_kind": {
+   "concept": 26,
+   "event": 3,
+   "rule": 26,
+   "term": 12,
+   "topic": 30
+  },
+  "relations_by_type": {
+   "in_topic": 67
+  },
+  "seeds_by_template": {
+   "definition_term": 6,
+   "term_definition": 6
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

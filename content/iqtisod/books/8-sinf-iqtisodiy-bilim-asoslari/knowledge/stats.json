@@ -1,0 +1,30 @@
+{
+ "book": "8-sinf-iqtisodiy-bilim-asoslari",
+ "subject": "iqtisod",
+ "grade": 8,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 20,
+ "pages": 153,
+ "entities": 61,
+ "entities_by_kind": {
+  "indicator": 3,
+  "law": 6,
+  "process": 10,
+  "term": 26,
+  "topic": 16
+ },
+ "relations": 45,
+ "relations_by_type": {
+  "in_topic": 45
+ },
+ "seeds": 48,
+ "seeds_by_template": {
+  "definition_term": 24,
+  "term_definition": 24
+ },
+ "quiz_items": 662,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 16
+}

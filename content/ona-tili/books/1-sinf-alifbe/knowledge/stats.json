@@ -1,0 +1,24 @@
+{
+ "book": "1-sinf-alifbe",
+ "subject": "ona-tili",
+ "grade": 1,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 2,
+ "pages": 80,
+ "entities": 3,
+ "entities_by_kind": {
+  "section": 2,
+  "topic": 1
+ },
+ "relations": 2,
+ "relations_by_type": {
+  "in_topic": 2
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 0,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 1
+}

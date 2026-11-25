@@ -1,0 +1,31 @@
+{
+ "book": "9-sinf-chizmachilik",
+ "subject": "chizmachilik",
+ "grade": 9,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 14,
+ "pages": 105,
+ "entities": 49,
+ "entities_by_kind": {
+  "material": 5,
+  "rule": 3,
+  "technique": 5,
+  "term": 22,
+  "tool": 2,
+  "topic": 12
+ },
+ "relations": 37,
+ "relations_by_type": {
+  "in_topic": 37
+ },
+ "seeds": 38,
+ "seeds_by_template": {
+  "definition_term": 19,
+  "term_definition": 19
+ },
+ "quiz_items": 641,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 12
+}

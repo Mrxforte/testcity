@@ -1,0 +1,197 @@
+{
+ "subject": "tarbiya",
+ "books": {
+  "1-sinf-tarbiya": {
+   "book": "1-sinf-tarbiya",
+   "subject": "tarbiya",
+   "grade": 1,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 8,
+   "pages": 57,
+   "entities": 4,
+   "entities_by_kind": {
+    "rule": 2,
+    "topic": 2
+   },
+   "relations": 2,
+   "relations_by_type": {
+    "in_topic": 2
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 60,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 2
+  },
+  "10-sinf-tarbiya": {
+   "book": "10-sinf-tarbiya",
+   "subject": "tarbiya",
+   "grade": 10,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 16,
+   "pages": 121,
+   "entities": 30,
+   "entities_by_kind": {
+    "concept": 7,
+    "event": 1,
+    "rule": 9,
+    "term": 3,
+    "topic": 10
+   },
+   "relations": 20,
+   "relations_by_type": {
+    "in_topic": 20
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 480,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 10
+  },
+  "2-sinf-tarbiya": {
+   "book": "2-sinf-tarbiya",
+   "subject": "tarbiya",
+   "grade": 2,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 10,
+   "pages": 73,
+   "entities": 7,
+   "entities_by_kind": {
+    "concept": 1,
+    "rule": 3,
+    "topic": 3
+   },
+   "relations": 4,
+   "relations_by_type": {
+    "in_topic": 4
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 202,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 3
+  },
+  "3-sinf-tarbiya": {
+   "book": "3-sinf-tarbiya",
+   "subject": "tarbiya",
+   "grade": 3,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 12,
+   "pages": 89,
+   "entities": 8,
+   "entities_by_kind": {
+    "concept": 1,
+    "rule": 3,
+    "topic": 4
+   },
+   "relations": 4,
+   "relations_by_type": {
+    "in_topic": 4
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 295,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 4
+  },
+  "7-sinf-tarbiya": {
+   "book": "7-sinf-tarbiya",
+   "subject": "tarbiya",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 15,
+   "pages": 113,
+   "entities": 20,
+   "entities_by_kind": {
+    "concept": 3,
+    "rule": 6,
+    "term": 3,
+    "topic": 8
+   },
+   "relations": 12,
+   "relations_by_type": {
+    "in_topic": 12
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 345,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 8
+  },
+  "8-sinf-tarbiya": {
+   "book": "8-sinf-tarbiya",
+   "subject": "tarbiya",
+   "grade": 8,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 15,
+   "pages": 113,
+   "entities": 23,
+   "entities_by_kind": {
+    "concept": 6,
+    "event": 2,
+    "rule": 7,
+    "term": 1,
+    "topic": 7
+   },
+   "relations": 16,
+   "relations_by_type": {
+    "in_topic": 16
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 326,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 7
+  },
+  "9-sinf-tarbiya": {
+   "book": "9-sinf-tarbiya",
+   "subject": "tarbiya",
+   "grade": 9,
+   "quality": "text",
+   "topic_quality": "pages",
+   "topics": 16,
+   "pages": 121,
+   "entities": 0,
+   "entities_by_kind": {},
+   "relations": 0,
+   "relations_by_type": {},
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 0,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 0
+  }
+ },
+ "totals": {
+  "books": 7,
+  "entities": 92,
+  "relations": 58,
+  "seeds": 0,
+  "entities_by_kind": {
+   "concept": 18,
+   "event": 3,
+   "rule": 30,
+   "term": 7,
+   "topic": 34
+  },
+  "relations_by_type": {
+   "in_topic": 58
+  },
+  "seeds_by_template": {},
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

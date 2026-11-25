@@ -1,0 +1,58 @@
+{
+ "book": "11-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+ "subject": "chaqiruv-tayyorgarligi",
+ "archetype": "fact_extraction",
+ "grade": 11,
+ "source": {
+  "file": "source/Chaqiruv-tayyorgarligi.txt",
+  "pages": 200,
+  "chars": 158562
+ },
+ "layers": {
+  "facts": {
+   "records": 257,
+   "kinds": {
+    "definition": 9,
+    "exercise": 64,
+    "figure": 62,
+    "material": 11,
+    "safety": 41,
+    "section": 25,
+    "technique": 41,
+    "tool": 4
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 89
+  },
+  "knowledge": {
+   "entities": 68,
+   "relations": 59,
+   "seeds": 14,
+   "quiz_items": 126
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 25,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.445,
+  "text_page_coverage": 0.881,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 1,
+  "edition_text": "1-nashri",
+  "file": "chaqiruvga-qadar-tayyorgarlik/11-sinf/11-sinf-chaquvga-qadar-boshlangich-tayyorgarlik.pdf",
+  "source": "content/library/books.json"
+ }
+}

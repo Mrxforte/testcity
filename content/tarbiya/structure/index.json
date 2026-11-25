@@ -1,0 +1,29 @@
+{
+ "subject": "tarbiya",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "8-sinf-tarbiya",
+   "grade": 8,
+   "year": 2020,
+   "edition": 1,
+   "pages": 114,
+   "page_coverage": 0.9035,
+   "text_page_coverage": 0.9115,
+   "fact_kinds": 7,
+   "chunks": 15,
+   "chars": 135180,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 114,
+  "chunks": 15,
+  "chars": 135180,
+  "ready_books": 1
+ }
+}

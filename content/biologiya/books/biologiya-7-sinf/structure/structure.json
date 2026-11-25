@@ -1,0 +1,63 @@
+{
+ "book": "biologiya-7-sinf",
+ "subject": "biologiya",
+ "archetype": "fact_extraction",
+ "grade": 7,
+ "source": {
+  "file": "source/Biologiya.txt",
+  "pages": 208,
+  "chars": 378191
+ },
+ "layers": {
+  "facts": {
+   "records": 300,
+   "kinds": {
+    "application": 12,
+    "biomolecule": 3,
+    "definition": 27,
+    "disease": 4,
+    "experiment": 2,
+    "feeding": 54,
+    "figure": 72,
+    "function": 1,
+    "organelle": 7,
+    "process": 2,
+    "role": 19,
+    "scientist": 4,
+    "section": 93
+   },
+   "kinds_total": 13,
+   "pages_with_facts": 159
+  },
+  "knowledge": {
+   "entities": 267,
+   "relations": 204,
+   "seeds": 189,
+   "quiz_items": 72
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 93,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.7644,
+  "text_page_coverage": 0.7644,
+  "fact_kind_coverage": 0.5652,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "edition": 4,
+  "edition_text": "to‘rtinchi nashr",
+  "file": "biologiya/7-sinf/7-sinf-biologiya.pdf",
+  "source": "content/library/books.json"
+ }
+}

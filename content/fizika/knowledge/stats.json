@@ -91,6 +91,51 @@
    "mentioned_symbols": [],
    "topics_covered": 42
   },
+  "6-sinf-fizika-afudm": {
+   "book": "6-sinf-fizika-afudm",
+   "subject": "fizika",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "headings",
+   "topics": 64,
+   "pages": 177,
+   "entities": 259,
+   "entities_by_kind": {
+    "application": 9,
+    "concept": 1,
+    "constant": 1,
+    "device": 9,
+    "formula": 31,
+    "law": 14,
+    "phenomenon": 7,
+    "quantity": 20,
+    "scientist": 13,
+    "term": 94,
+    "topic": 48,
+    "unit": 12
+   },
+   "relations": 295,
+   "relations_by_type": {
+    "application_of": 1,
+    "device_measures": 3,
+    "formula_quantity": 66,
+    "in_topic": 211,
+    "law_scientist": 8,
+    "quantity_unit": 6
+   },
+   "seeds": 98,
+   "seeds_by_template": {
+    "book_mcq": 1,
+    "constant_value": 1,
+    "law_scientist": 7,
+    "quantity_unit": 14,
+    "term_definition": 75
+   },
+   "quiz_items": 174,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 48
+  },
   "6-sinf_Fizika": {
    "book": "6-sinf_Fizika",
    "subject": "fizika",
@@ -256,39 +301,39 @@
   }
  },
  "totals": {
-  "books": 6,
-  "entities": 1907,
-  "relations": 2724,
-  "seeds": 511,
+  "books": 7,
+  "entities": 2166,
+  "relations": 3019,
+  "seeds": 609,
   "entities_by_kind": {
-   "application": 73,
-   "concept": 4,
-   "constant": 79,
-   "device": 26,
-   "formula": 421,
-   "law": 163,
-   "phenomenon": 60,
-   "quantity": 163,
-   "scientist": 70,
-   "term": 566,
-   "topic": 231,
-   "unit": 51
+   "application": 82,
+   "concept": 5,
+   "constant": 80,
+   "device": 35,
+   "formula": 452,
+   "law": 177,
+   "phenomenon": 67,
+   "quantity": 183,
+   "scientist": 83,
+   "term": 660,
+   "topic": 279,
+   "unit": 63
   },
   "relations_by_type": {
-   "application_of": 18,
-   "device_measures": 14,
-   "formula_quantity": 912,
-   "in_topic": 1669,
-   "law_scientist": 64,
-   "quantity_unit": 27,
+   "application_of": 19,
+   "device_measures": 17,
+   "formula_quantity": 978,
+   "in_topic": 1880,
+   "law_scientist": 72,
+   "quantity_unit": 33,
    "term_phenomenon": 20
   },
   "seeds_by_template": {
-   "book_mcq": 94,
-   "constant_value": 20,
-   "law_scientist": 40,
-   "quantity_unit": 77,
-   "term_definition": 280
+   "book_mcq": 95,
+   "constant_value": 21,
+   "law_scientist": 47,
+   "quantity_unit": 91,
+   "term_definition": 355
   },
   "reference_elements": 0,
   "reference_seeds": 0

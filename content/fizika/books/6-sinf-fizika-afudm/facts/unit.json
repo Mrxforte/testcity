@@ -1,0 +1,142 @@
+{
+ "book": "6-sinf-fizika-afudm",
+ "kind": "unit",
+ "count": 15,
+ "items": [
+  {
+   "kind": "unit",
+   "page": 44,
+   "evidence": "Masalan, 1 N = 1 kg ·∙ 1 m/s2.",
+   "name": "N",
+   "symbol": "N",
+   "equivalence": "1 N = 1 kg ·∙ 1 m/s2",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 45,
+   "evidence": "Taxminan o‘rtacha quyosh sutkasi­ ning 1/86400 qismiga teng (1 sutka = 24 soat = 86400 s).",
+   "name": "sutka",
+   "symbol": "sutka",
+   "equivalence": "1 sutka = 24 soat = 86400 s)",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 49,
+   "evidence": "1 km = 1000 m; 1 m = 10 dm; 1 dm = 10 cm; 1 cm = 10 mm.",
+   "name": "km",
+   "symbol": "km",
+   "equivalence": "1 km = 1000 m",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 49,
+   "evidence": "1 sutka = 24 soat; 1 soat = 60 minut; 1 min = 60 sekund, 1 millisekund = 0,001 sekund.",
+   "name": "sutka",
+   "symbol": "sutka",
+   "equivalence": "1 sutka = 24 soat",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 50,
+   "evidence": "Masalan, Angliya va Amerika Qo‘shma Shtatlarida uzunlikning quyidagi birlik­lari ishlatilgan: 1 duym = 2,54 cm; 1 fut = 12 duym = 30,48 cm; 1 milya = 1609 m; 1 dengiz milyasi = 1852 m.",
+   "name": "duym",
+   "symbol": "duym",
+   "equivalence": "1 duym = 2,54 cm",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 50,
+   "evidence": "Rossiyada: 1 ver­ shok = 4,445 cm; 1 versta = 1066,8 m; 1 arshin = 71 cm; 1 milya = = 7 vers­ta = 7467,6 m; 1 sajen = 3 arshin = 2,13 m.",
+   "name": "versta",
+   "symbol": "versta",
+   "equivalence": "1 versta = 1066,8 m",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 78,
+   "evidence": "Uning qiymati 1 atm = 101325 Pa ga teng.",
+   "name": "atm",
+   "symbol": "atm",
+   "equivalence": "1 atm = 101325 Pa ga teng",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 78,
+   "evidence": "1 Pa = 0,0075 mm.",
+   "name": "Pa",
+   "symbol": "Pa",
+   "equivalence": "1 Pa = 0,0075 mm",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 83,
+   "evidence": "Ish birligi [A ] = 1N · 1 m = 1 Joul.",
+   "name": "m",
+   "symbol": "m",
+   "equivalence": "1 m = 1 Joul",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 93,
+   "evidence": "Normal atmosfera bosimi 1 atm = 760 mm.",
+   "name": "atm",
+   "symbol": "atm",
+   "equivalence": "1 atm = 760 mm",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 94,
+   "evidence": "Ish birligi Joul (J).",
+   "name": "Joul",
+   "symbol": "J",
+   "equivalence": "Ish birligi Joul (J).",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 105,
+   "evidence": "Bajarilgan ish uchun F1s1 = F2s2 yoki A1 = A2.",
+   "name": "s1",
+   "symbol": "s1",
+   "equivalence": "1 s1 = F2s2 yoki A1 = A2",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 163,
+   "evidence": "Berilgan: Formulasi: Yechilishi: F = 20 cm f = 30 cm 1 1 1 F f d = + 1 1 1 d F f = − 1 1 20 1 30 3 2 60 1 60 1 d = − = = − ⋅cm .",
+   "name": "d",
+   "symbol": "d",
+   "equivalence": "1 d = − = = − ⋅cm",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 167,
+   "evidence": "D = 1 m = 1 dptr.",
+   "name": "m",
+   "symbol": "m",
+   "equivalence": "1 m = 1 dptr",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "unit",
+   "page": 173,
+   "evidence": "Og‘riq sezish bo‘sag‘asini 130 dB deb qabul qilingan (1 detsi­bel = 1dB = 0,1 B).",
+   "name": "dB",
+   "symbol": "dB",
+   "equivalence": "1 dB = 0,1 B)",
+   "book": "6-sinf-fizika-afudm"
+  }
+ ]
+}

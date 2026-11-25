@@ -1,0 +1,31 @@
+{
+ "book": "6-sinf-jismoniy-tarbiya",
+ "subject": "jismoniy-tarbiya",
+ "grade": 6,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 20,
+ "pages": 153,
+ "entities": 53,
+ "entities_by_kind": {
+  "material": 1,
+  "rule": 16,
+  "technique": 7,
+  "term": 10,
+  "tool": 4,
+  "topic": 15
+ },
+ "relations": 38,
+ "relations_by_type": {
+  "in_topic": 38
+ },
+ "seeds": 14,
+ "seeds_by_template": {
+  "definition_term": 7,
+  "term_definition": 7
+ },
+ "quiz_items": 435,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 15
+}

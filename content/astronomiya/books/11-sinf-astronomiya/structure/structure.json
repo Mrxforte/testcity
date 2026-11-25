@@ -1,0 +1,59 @@
+{
+ "book": "11-sinf-astronomiya",
+ "subject": "astronomiya",
+ "archetype": "fact_extraction",
+ "grade": 11,
+ "source": {
+  "file": "source/Astronomiya.txt",
+  "pages": 176,
+  "chars": 336013
+ },
+ "layers": {
+  "facts": {
+   "records": 952,
+   "kinds": {
+    "definition": 102,
+    "exercise": 243,
+    "experiment": 58,
+    "figure": 224,
+    "law": 11,
+    "process": 181,
+    "quantity": 107,
+    "section": 22,
+    "table": 4
+   },
+   "kinds_total": 9,
+   "pages_with_facts": 165
+  },
+  "knowledge": {
+   "entities": 230,
+   "relations": 208,
+   "seeds": 104,
+   "quiz_items": 464
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 22,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9375,
+  "text_page_coverage": 0.9375,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 1,
+  "edition_text": "1-nashri",
+  "file": "astronomiya/11-sinf/11-sinf-astronomiya.pdf",
+  "source": "content/library/books.json"
+ }
+}

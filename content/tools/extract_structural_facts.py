@@ -63,17 +63,92 @@ LANGUAGE_KINDS = {
     "caption":      {"questionable": True,  "required": ["text"]},
 }
 
+# --------------------------------------------------------------------------- #
+# Domain families: every subject gets its own fact kinds, not one generic set
+# --------------------------------------------------------------------------- #
+SCIENCE_KINDS = {
+    "section":      {"questionable": False, "required": ["title"]},
+    "definition":   {"questionable": True,  "required": ["term", "definition"]},
+    "law":          {"questionable": True,  "required": ["name", "statement"]},
+    "process":      {"questionable": True,  "required": ["name", "statement"]},
+    "quantity":     {"questionable": True,  "required": ["name", "value", "unit"]},
+    "experiment":   {"questionable": True,  "required": ["description"]},
+    "table":        {"questionable": True,  "required": ["caption"]},
+    "figure":       {"questionable": True,  "required": ["caption"]},
+    "exercise":     {"questionable": True,  "required": ["task"]},
+}
+
+HUMANITIES_KINDS = {
+    "section":      {"questionable": False, "required": ["title"]},
+    "definition":   {"questionable": True,  "required": ["term", "definition"]},
+    "event":        {"questionable": True,  "required": ["year", "statement"]},
+    "person":       {"questionable": True,  "required": ["name", "statement"]},
+    "date":         {"questionable": True,  "required": ["year", "statement"]},
+    "rule":         {"questionable": True,  "required": ["name", "statement"]},
+    "concept":      {"questionable": True,  "required": ["name", "statement"]},
+    "exercise":     {"questionable": True,  "required": ["task"]},
+}
+
+ARTS_KINDS = {
+    "section":      {"questionable": False, "required": ["title"]},
+    "definition":   {"questionable": True,  "required": ["term", "definition"]},
+    "tool":         {"questionable": True,  "required": ["name", "purpose"]},
+    "material":     {"questionable": True,  "required": ["name", "usage"]},
+    "technique":    {"questionable": True,  "required": ["name", "steps"]},
+    "safety":       {"questionable": True,  "required": ["rule"]},
+    "figure":       {"questionable": True,  "required": ["caption"]},
+    "exercise":     {"questionable": True,  "required": ["task"]},
+}
+
+ECONOMICS_KINDS = {
+    "section":      {"questionable": False, "required": ["title"]},
+    "definition":   {"questionable": True,  "required": ["term", "definition"]},
+    "indicator":    {"questionable": True,  "required": ["name", "value", "unit"]},
+    "statistic":    {"questionable": True,  "required": ["subject", "value", "unit"]},
+    "law":          {"questionable": True,  "required": ["name", "statement"]},
+    "process":      {"questionable": True,  "required": ["name", "statement"]},
+    "exercise":     {"questionable": True,  "required": ["task"]},
+}
+
+# subject -> (archetype, family, fact kinds)
+SUBJECT_PROFILES = {
+    # problem solving
+    "matematika": ("problem_solving", "problem",
+                   {k: v for k, v in PROBLEM_KINDS.items() if k not in {"command", "algorithm"}}),
+    "informatika": ("problem_solving", "problem",
+                    {k: v for k, v in PROBLEM_KINDS.items() if k != "theorem"}),
+    # languages
+    "ingliz-tili": ("skill_language", "language", LANGUAGE_KINDS),
+    "rus-tili": ("skill_language", "language", LANGUAGE_KINDS),
+    "fransuz-tili": ("skill_language", "language", LANGUAGE_KINDS),
+    "nemis-tili": ("skill_language", "language", LANGUAGE_KINDS),
+    "ozbek-tili": ("skill_language", "language", LANGUAGE_KINDS),
+    # natural sciences
+    "astronomiya": ("fact_extraction", "science", SCIENCE_KINDS),
+    "tabiatshunoslik": ("fact_extraction", "science", SCIENCE_KINDS),
+    "tabiiy-fanlar": ("fact_extraction", "science", SCIENCE_KINDS),
+    # humanities / civics
+    "dunyo-dinlari-tarixi": ("fact_extraction", "humanities", HUMANITIES_KINDS),
+    "huquq": ("fact_extraction", "humanities", HUMANITIES_KINDS),
+    "manaviyat-asoslari": ("fact_extraction", "humanities", HUMANITIES_KINDS),
+    "milliy-istiqlol-goyasi": ("fact_extraction", "humanities", HUMANITIES_KINDS),
+    "odobnoma": ("fact_extraction", "humanities", HUMANITIES_KINDS),
+    "tarbiya": ("fact_extraction", "humanities", HUMANITIES_KINDS),
+    "vatan-tuygusi": ("fact_extraction", "humanities", HUMANITIES_KINDS),
+    # arts, crafts and physical training
+    "musiqa": ("fact_extraction", "arts", ARTS_KINDS),
+    "tasviriy-sanat": ("fact_extraction", "arts", ARTS_KINDS),
+    "chizmachilik": ("fact_extraction", "arts", ARTS_KINDS),
+    "texnologiya": ("fact_extraction", "arts", ARTS_KINDS),
+    "jismoniy-tarbiya": ("fact_extraction", "arts", ARTS_KINDS),
+    "chaqiruv-tayyorgarligi": ("fact_extraction", "arts", ARTS_KINDS),
+    # economics
+    "iqtisod": ("fact_extraction", "economics", ECONOMICS_KINDS),
+}
+
 SUBJECT_RULES = {
-    "matematika": {
-        "archetype": "problem_solving", "family": "problem",
-        "kinds": {k: v for k, v in PROBLEM_KINDS.items() if k not in {"command", "algorithm"}},
-    },
-    "informatika": {
-        "archetype": "problem_solving", "family": "problem",
-        "kinds": {k: v for k, v in PROBLEM_KINDS.items() if k != "theorem"},
-    },
-    "ingliz-tili": {"archetype": "skill_language", "kinds": LANGUAGE_KINDS, "family": "language"},
-    "rus-tili": {"archetype": "skill_language", "kinds": LANGUAGE_KINDS, "family": "language"},
+    subject: {"archetype": archetype, "family": family, "kinds": kinds}
+    for subject, (archetype, family, kinds) in SUBJECT_PROFILES.items()
 }
 
 DEFINITION_RE = re.compile(
@@ -123,7 +198,7 @@ DIALOGUE_RE = re.compile(r"^[—–-]\s*\S.{10,200}[?:]$")
 CAPTION_RE = re.compile(r"^[A-ZÀ-Ý0-9„\"'][^.!?]{5,70}$")
 UNIT_RE = re.compile(
     r"(?i)(\d{1,3}(?:[ \u00a0\u202f]\d{3})+|\d+(?:[.,]\d+)?)\s*"
-    r"(mm|sm|dm|km|kg|gramm|tonna|soat|minut|sekund|bayt|bit|kb|mb|gb|%|gradus|litr|m²|m³)\b"
+    r"(mm|sm|dm|km|kg|gramm|tonna|soat|minut|sekund|bayt|bit|kb|mb|gb|%|foiz\w*|gradus|litr|m²|m³)\b"
 )
 VOCAB_RE = re.compile(r"^([A-Za-zÀ-ÿ‘'ʻ\u0400-\u04FF][\w‘'ʻ\u0400-\u04FF -]{1,28}?)\s*[—–:-]\s*(.{2,60})$")
 EXERCISE_RE = re.compile(
@@ -143,6 +218,69 @@ GRAMMAR_RE = re.compile(
     r"present perfect|zamon|fe'l|feʼl|артикль|глагол|существительн|прилагательн|"
     r"plural|ko'plik|grammatika|grammar|remember|rule|verb|noun|adjective|pronoun|"
     r"preposition|предлог|местоимени|olmosh|article|sentence)\b"
+)
+
+# --- domain families ------------------------------------------------------- #
+YEAR_ANY = re.compile(r"(?<!\d)(\d{3,4})(?!\d)")
+
+SCIENCE_LAW_RE = re.compile(
+    r"(?i)\b(qonun|qonuni|qonuniyat|printsip|aksioma|postulat|teorema|qoida|qoidasi)\b"
+)
+SCIENCE_PROCESS_RE = re.compile(
+    r"(?i)\b(jarayon|hodisa|aylanish|harakat|parchalanish|sintez|erish|bug'lanish|"
+    r"kondensatsiya|nurlanish|yutilish|tarqalish|tortishish|bosim|reaksiya)\b"
+)
+SCIENCE_EXPERIMENT_RE = re.compile(
+    r"(?i)\b(tajriba|kuzatish|o'lchash|tajribani|asbob|qurilma|teleskop|mikroskop)\b"
+)
+SCIENCE_TABLE_RE = re.compile(r"(?i)\b(\d{1,2})?[-\s]?jadval\b")
+
+HUMANITIES_EVENT_RE = re.compile(
+    r"(?i)\b(urush|jang|inqilob|qo'zg'olon|tuzilgan|tashkil etilgan|qurilgan|ochilgan|"
+    r"qabul qilingan|e'lon qilingan|imzolangan|boshlangan|tugagan|vafot etgan|"
+    r"tavallud topgan|asos solingan|qulatilgan)\b"
+)
+HUMANITIES_RULE_RE = re.compile(
+    r"(?i)\b(modda|kodeks|konstitutsiya|qonun|farmon|qaror|huquq|majburiyat|"
+    r"tartib|qoida|axloq|odob|burch)\b"
+)
+HUMANITIES_CONCEPT_RE = re.compile(
+    r"(?i)\b(tushuncha|g'oya|ta'limot|mazmun|mohiyat|ma'no|qadriyat|e'tiqod|"
+    r"dunyoqarash|tamoyil)\b"
+)
+PERSON_RE = re.compile(
+    r"^([A-ZÀ-ÝO\u2018\u2019][\w\u2018\u2019'.-]+(?:\s+[A-ZÀ-ÝO\u2018\u2019][\w\u2018\u2019'.-]+){1,3})"
+    r"\s*\((\d{3,4})\s*[-\u2013]\s*(\d{3,4})?\)"
+)
+
+ARTS_TOOL_RE = re.compile(
+    r"(?i)\b(asbob|jihoz|cholg'u|qalam|mo'yqalam|qaychi|igna|burchak\s?o'lchagich|"
+    r"sirkul|lineyka|ruchka|apparat|stanok|to'p|halqa|chang'i|sport anjom)\b"
+)
+ARTS_MATERIAL_RE = re.compile(
+    r"(?i)\b(qog'oz|karton|mato|yog'och|metall|sim|loy|plastilin|bo'yoq|gips|"
+    r"yelim|plastik|ip|jun|charm|shisha)\b"
+)
+ARTS_TECHNIQUE_RE = re.compile(
+    r"(?i)\b(usul\w*|texnika\w*|bosqich\w*|ketma-ketlik\w*|bajarish tartibi|yasaladi|"
+    r"tikiladi|chiziladi|bo'yaladi|yopishtiriladi|kuylanadi|o'ynaladi|bajariladi)\b"
+)
+ARTS_SAFETY_RE = re.compile(
+    r"(?i)\b(xavfsizlik|ehtiyot|shikastlan|jarohat|zaharli|o'tkir|elektr toki|"
+    r"gigiyena|sog'liqni saqlash)\b"
+)
+
+ECON_INDICATOR_RE = re.compile(
+    r"(?i)\b(so'm\w*|ming\w*|million\w*|milliard\w*|foiz\w*|%|dollar\w*|yevro\w*|narx\w*|"
+    r"foyda\w*|zarar\w*|daromad\w*|xarajat\w*|solig\w*|byudjet\w*|yalpi|hajm\w*|"
+    r"o'sish\w*|inflyatsiya\w*)\b"
+)
+ECON_LAW_RE = re.compile(
+    r"(?i)\b(qonun|kodeks|qaror|farmon|tamoyil|qoida|litsenziya|shartnoma|bojxona)\b"
+)
+ECON_PROCESS_RE = re.compile(
+    r"(?i)\b(jarayon|ishlab chiqarish|savdo|ayirboshlash|taqsimlash|iste'mol|"
+    r"investitsiya|kredit|bank|bozor)\b"
 )
 
 MIN_EVIDENCE = 12
@@ -317,6 +455,236 @@ def term_definition(line: str) -> tuple[str, str] | None:
     return term, norm(line)
 
 
+def make_adder(out: dict[str, list[dict]], book: str):
+    """Shared `add(kind, page, evidence, **fields)` with dedupe + quality guards."""
+    seen: set[tuple[str, int, str]] = set()
+    grade = book_grade(book)
+
+    def add(kind: str, page: int, evidence: str, **extra) -> None:
+        key = (kind, page, evidence[:80])
+        if key in seen or kind not in out:
+            return
+        if len(evidence) < MIN_EVIDENCE or control_ratio(evidence) > GLYPH_CONTROL_RATIO:
+            return
+        if len(out[kind]) >= MAX_ITEMS_PER_KIND:
+            return
+        seen.add(key)
+        out[kind].append({"kind": kind, "page": page, "evidence": evidence, "book": book,
+                          "grade": grade, **extra})
+
+    return add
+
+
+DASH_DEFINITION = re.compile(r"^([A-Z\u0400-\u04ff][^–—:]{2,58}?)\s*[–—]\s*(.{15,300})$")
+
+
+def family_definition(line: str) -> tuple[str, str] | None:
+    """`X – Y` ("Teleskop – kuzatish asbobi") counts as a definition too."""
+    if DEFINITION_RE.search(line) and is_definition(line):
+        return term_definition(line)
+    match = DASH_DEFINITION.match(norm(line))
+    if not match:
+        return None
+    term = match.group(1).strip()
+    body = match.group(2).strip()
+    if len(term.split()) > 4 or not any(ch.isalpha() for ch in term):
+        return None
+    if "(" in term or term[-1].isdigit() or body[:1].isdigit():
+        return None
+    if len(body.split()) < 3:
+        return None
+    return term, body
+
+
+def quantity_name(line: str, unit_match) -> str:
+    """The noun phrase right before a number: "Oyning diametri 3474 km" -> "Oyning diametri"."""
+    head = norm(line[: unit_match.start()]).strip(" ,;:-")
+    words = [word for word in head.split() if word]
+    return " ".join(words[-2:]) if words else ""
+
+
+def extract_science_facts(pages, book: str, subject: str) -> dict[str, list[dict]]:
+    out: dict[str, list[dict]] = {
+        "definition": [], "law": [], "process": [], "quantity": [], "experiment": [],
+        "table": [], "figure": [], "exercise": [],
+    }
+    add = make_adder(out, book)
+
+    for page, body in pages:
+        if len(DOTTED.findall(body)) >= 3:
+            continue
+        for raw_line in body.splitlines():
+            line = norm(raw_line)
+            if len(line) < MIN_EVIDENCE:
+                continue
+            pair = family_definition(line)
+            if pair:
+                add("definition", page, sentence_of(line), term=pair[0], definition=pair[1])
+                continue
+            law = SCIENCE_LAW_RE.search(line)
+            if law:
+                add("law", page, sentence_of(line), name=law.group(1), statement=sentence_of(line))
+            process = SCIENCE_PROCESS_RE.search(line)
+            if process:
+                add("process", page, sentence_of(line), name=process.group(1),
+                    statement=sentence_of(line))
+            experiment = SCIENCE_EXPERIMENT_RE.search(line)
+            if experiment:
+                add("experiment", page, sentence_of(line), description=sentence_of(line),
+                    tool=experiment.group(1))
+            table = SCIENCE_TABLE_RE.search(line)
+            if table:
+                add("table", page, sentence_of(line), caption=sentence_of(line))
+            elif FIGURE_RE.search(line):
+                add("figure", page, sentence_of(line), caption=sentence_of(line))
+            unit = UNIT_RE.search(line)
+            if unit:
+                value = re.sub(r"[\s\u00a0\u202f]", "", unit.group(1))
+                name = quantity_name(line, unit) or clean_unit_label(unit.group(2))
+                add("quantity", page, sentence_of(line), name=name, value=value,
+                    unit=unit.group(2).lower())
+            exercise = EXERCISE_RE.match(line)
+            if exercise:
+                add("exercise", page, sentence_of(line), task=sentence_of(line),
+                    number=exercise.group(1))
+    return out
+
+
+def clean_unit_label(unit: str) -> str:
+    return f"{norm(unit).lower()} qiymati"
+
+
+def extract_humanities_facts(pages, book: str, subject: str) -> dict[str, list[dict]]:
+    out: dict[str, list[dict]] = {
+        "definition": [], "event": [], "person": [], "date": [], "rule": [],
+        "concept": [], "exercise": [],
+    }
+    add = make_adder(out, book)
+
+    for page, body in pages:
+        if len(DOTTED.findall(body)) >= 3:
+            continue
+        for raw_line in body.splitlines():
+            line = norm(raw_line)
+            if len(line) < MIN_EVIDENCE:
+                continue
+            pair = family_definition(line)
+            if pair:
+                add("definition", page, sentence_of(line), term=pair[0], definition=pair[1])
+                continue
+            person = PERSON_RE.match(line)
+            if person:
+                add("person", page, sentence_of(line), name=person.group(1),
+                    born=person.group(2), died=person.group(3) or "",
+                    statement=sentence_of(line))
+            years = YEAR_ANY.findall(line)
+            if years and HUMANITIES_EVENT_RE.search(line):
+                add("event", page, sentence_of(line), year=int(years[0]),
+                    statement=sentence_of(line))
+            elif years:
+                add("date", page, sentence_of(line), year=int(years[0]),
+                    statement=sentence_of(line))
+            rule = HUMANITIES_RULE_RE.search(line)
+            if rule:
+                add("rule", page, sentence_of(line), name=rule.group(1),
+                    statement=sentence_of(line))
+            concept = HUMANITIES_CONCEPT_RE.search(line)
+            if concept:
+                add("concept", page, sentence_of(line), name=concept.group(1),
+                    statement=sentence_of(line))
+            exercise = EXERCISE_RE.match(line)
+            if exercise:
+                add("exercise", page, sentence_of(line), task=sentence_of(line),
+                    number=exercise.group(1))
+    return out
+
+
+def extract_arts_facts(pages, book: str, subject: str) -> dict[str, list[dict]]:
+    out: dict[str, list[dict]] = {
+        "definition": [], "tool": [], "material": [], "technique": [], "safety": [],
+        "figure": [], "exercise": [],
+    }
+    add = make_adder(out, book)
+
+    for page, body in pages:
+        if len(DOTTED.findall(body)) >= 3:
+            continue
+        for raw_line in body.splitlines():
+            line = norm(raw_line)
+            if len(line) < MIN_EVIDENCE:
+                continue
+            pair = family_definition(line)
+            if pair:
+                add("definition", page, sentence_of(line), term=pair[0], definition=pair[1])
+                continue
+            tool = ARTS_TOOL_RE.search(line)
+            if tool:
+                add("tool", page, sentence_of(line), name=tool.group(1),
+                    purpose=sentence_of(line))
+            material = ARTS_MATERIAL_RE.search(line)
+            if material:
+                add("material", page, sentence_of(line), name=material.group(1),
+                    usage=sentence_of(line))
+            technique = ARTS_TECHNIQUE_RE.search(line)
+            if technique:
+                add("technique", page, sentence_of(line), name=technique.group(1),
+                    steps=sentence_of(line))
+            safety = ARTS_SAFETY_RE.search(line)
+            if safety:
+                add("safety", page, sentence_of(line), rule=sentence_of(line),
+                    keyword=safety.group(1))
+            if FIGURE_RE.search(line):
+                add("figure", page, sentence_of(line), caption=sentence_of(line))
+            exercise = EXERCISE_RE.match(line)
+            if exercise:
+                add("exercise", page, sentence_of(line), task=sentence_of(line),
+                    number=exercise.group(1))
+    return out
+
+
+def extract_economics_facts(pages, book: str, subject: str) -> dict[str, list[dict]]:
+    out: dict[str, list[dict]] = {
+        "definition": [], "indicator": [], "statistic": [], "law": [], "process": [],
+        "exercise": [],
+    }
+    add = make_adder(out, book)
+
+    for page, body in pages:
+        if len(DOTTED.findall(body)) >= 3:
+            continue
+        for raw_line in body.splitlines():
+            line = norm(raw_line)
+            if len(line) < MIN_EVIDENCE:
+                continue
+            pair = family_definition(line)
+            if pair:
+                add("definition", page, sentence_of(line), term=pair[0], definition=pair[1])
+                continue
+            unit = UNIT_RE.search(line)
+            if unit and ECON_INDICATOR_RE.search(line):
+                value = re.sub(r"[\s\u00a0\u202f]", "", unit.group(1))
+                name = quantity_name(line, unit) or clean_unit_label(unit.group(2))
+                add("indicator", page, sentence_of(line), name=name, value=value,
+                    unit=unit.group(2).lower())
+                add("statistic", page, sentence_of(line), subject=name, value=value,
+                    unit=unit.group(2).lower())
+            law = ECON_LAW_RE.search(line)
+            if law:
+                add("law", page, sentence_of(line), name=law.group(1), statement=sentence_of(line))
+            process = ECON_PROCESS_RE.search(line)
+            if process:
+                add("process", page, sentence_of(line), name=process.group(1),
+                    statement=sentence_of(line))
+            exercise = EXERCISE_RE.match(line)
+            if exercise:
+                add("exercise", page, sentence_of(line), task=sentence_of(line),
+                    number=exercise.group(1))
+    return out
+
+
+FAMILY_EXTRACTORS: dict = {}
+
+
 def extract_problem_facts(pages, book: str, subject: str) -> dict[str, list[dict]]:
     out: dict[str, list[dict]] = {
         "definition": [], "rule": [], "formula": [], "problem": [], "unit": [],
@@ -428,6 +796,16 @@ def extract_language_facts(pages, book: str, subject: str) -> dict[str, list[dic
     return out
 
 
+FAMILY_EXTRACTORS = {
+    "problem": extract_problem_facts,
+    "language": extract_language_facts,
+    "science": extract_science_facts,
+    "humanities": extract_humanities_facts,
+    "arts": extract_arts_facts,
+    "economics": extract_economics_facts,
+}
+
+
 def write_topics(pages, sections: list[dict], subject: str, book: str) -> int:
     """Rewrite source/topics.json from the detected spine (page bands when no TOC)."""
     topics_path = CONTENT / subject / "books" / book / "source" / "topics.json"
@@ -510,10 +888,8 @@ def main(argv: list[str] | None = None) -> int:
     topics_written = 0
     if not args.keep_topics:
         topics_written = write_topics(pages, sections, args.subject, args.book)
-    if rules["family"] == "problem":
-        facts = extract_problem_facts(pages, args.book, args.subject)
-    else:
-        facts = extract_language_facts(pages, args.book, args.subject)
+    extractor = FAMILY_EXTRACTORS[rules["family"]]
+    facts = extractor(pages, args.book, args.subject)
 
     declared = rules["kinds"]
     facts = {kind: items for kind, items in facts.items() if kind in declared}

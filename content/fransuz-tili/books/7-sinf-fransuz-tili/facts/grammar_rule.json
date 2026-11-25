@@ -1,0 +1,52 @@
+{
+ "book": "7-sinf-fransuz-tili",
+ "kind": "grammar_rule",
+ "count": 5,
+ "items": [
+  {
+   "kind": "grammar_rule",
+   "page": 15,
+   "evidence": "13. Reliez un article à un lieu.",
+   "book": "7-sinf-fransuz-tili",
+   "grade": 7,
+   "rule": "article",
+   "statement": "13. Reliez un article à un lieu."
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 81,
+   "evidence": "3. Vous avez écrit cet article? Non, ...",
+   "book": "7-sinf-fransuz-tili",
+   "grade": 7,
+   "rule": "article",
+   "statement": "3. Vous avez écrit cet article? Non, ..."
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 145,
+   "evidence": "doctorant en STAPS à Lyon l'article",
+   "book": "7-sinf-fransuz-tili",
+   "grade": 7,
+   "rule": "article",
+   "statement": "doctorant en STAPS à Lyon l'article"
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 149,
+   "evidence": "adj – adjective",
+   "book": "7-sinf-fransuz-tili",
+   "grade": 7,
+   "rule": "adjective",
+   "statement": "adj – adjective"
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 149,
+   "evidence": "yordamchi fe'l",
+   "book": "7-sinf-fransuz-tili",
+   "grade": 7,
+   "rule": "fe'l",
+   "statement": "yordamchi fe'l"
+  }
+ ]
+}

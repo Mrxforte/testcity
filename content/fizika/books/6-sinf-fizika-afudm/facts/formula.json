@@ -1,0 +1,286 @@
+{
+ "book": "6-sinf-fizika-afudm",
+ "kind": "formula",
+ "count": 31,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 17,
+   "evidence": "A = a ± ∆a,",
+   "lhs": "A",
+   "rhs": "a ± ∆a",
+   "expression": "A = a ± ∆a",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "V = 2 cm3",
+   "lhs": "V",
+   "rhs": "2 cm3",
+   "expression": "V = 2 cm3",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "ρ = m",
+   "lhs": "ρ",
+   "rhs": "m",
+   "expression": "ρ = m",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "m = r · V.",
+   "lhs": "m",
+   "rhs": "r · V",
+   "expression": "m = r · V",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "m = 19,3",
+   "lhs": "m",
+   "rhs": "19,3",
+   "expression": "m = 19,3",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "u = s",
+   "lhs": "u",
+   "rhs": "s",
+   "expression": "u = s",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "s = u∙ t.",
+   "lhs": "s",
+   "rhs": "u∙ t",
+   "expression": "s = u∙ t",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "S = 300 cm2",
+   "lhs": "S",
+   "rhs": "300 cm2",
+   "expression": "S = 300 cm2",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "S1 = 0,06 m2",
+   "lhs": "S1",
+   "rhs": "0,06 m2",
+   "expression": "S1 = 0,06 m2",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "S2 = 0,6 m2",
+   "lhs": "S2",
+   "rhs": "0,6 m2",
+   "expression": "S2 = 0,6 m2",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "F = mg",
+   "lhs": "F",
+   "rhs": "mg",
+   "expression": "F = mg",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "F = 60 kg · 10 N",
+   "lhs": "F",
+   "rhs": "60 kg · 10 N",
+   "expression": "F = 60 kg · 10 N",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 72,
+   "evidence": "S1 = 5 cm2",
+   "lhs": "S1",
+   "rhs": "5 cm2",
+   "expression": "S1 = 5 cm2",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 72,
+   "evidence": "S2 = 50 cm2",
+   "lhs": "S2",
+   "rhs": "50 cm2",
+   "expression": "S2 = 50 cm2",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "p = ρgh.",
+   "lhs": "p",
+   "rhs": "ρgh",
+   "expression": "p = ρgh",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "p1 = p2.",
+   "lhs": "p1",
+   "rhs": "p2",
+   "expression": "p1 = p2",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "ρ1 = ρ2.",
+   "lhs": "ρ1",
+   "rhs": "ρ2",
+   "expression": "ρ1 = ρ2",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 81,
+   "evidence": "FA = ρs · Vjism · g",
+   "lhs": "FA",
+   "rhs": "ρs · Vjism · g",
+   "expression": "FA = ρs · Vjism · g",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "A = F · s",
+   "lhs": "A",
+   "rhs": "F · s",
+   "expression": "A = F · s",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "Ep = mgh.",
+   "lhs": "Ep",
+   "rhs": "mgh",
+   "expression": "Ep = mgh",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "N = A",
+   "lhs": "N",
+   "rhs": "A",
+   "expression": "N = A",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 99,
+   "evidence": "M = F · l.",
+   "lhs": "M",
+   "rhs": "F · l",
+   "expression": "M = F · l",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "M1 = M2",
+   "lhs": "M1",
+   "rhs": "M2",
+   "expression": "M1 = M2",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "g = 9,81",
+   "lhs": "g",
+   "rhs": "9,81",
+   "expression": "g = 9,81",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "F2 = mg.",
+   "lhs": "F2",
+   "rhs": "mg",
+   "expression": "F2 = mg",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "F2 = 100 kg · 9,8",
+   "lhs": "F2",
+   "rhs": "100 kg · 9,8",
+   "expression": "F2 = 100 kg · 9,8",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "s = 980",
+   "lhs": "s",
+   "rhs": "980",
+   "expression": "s = 980",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "η = A",
+   "lhs": "η",
+   "rhs": "A",
+   "expression": "η = A",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 167,
+   "evidence": "m = 1 dptr. (dioptriya).",
+   "lhs": "m",
+   "rhs": "1 dptr. (dioptriya)",
+   "expression": "m = 1 dptr. (dioptriya)",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "Hz = s .",
+   "lhs": "Hz",
+   "rhs": "s",
+   "expression": "Hz = s",
+   "book": "6-sinf-fizika-afudm"
+  },
+  {
+   "kind": "formula",
+   "page": 176,
+   "evidence": "l = ut · t",
+   "lhs": "l",
+   "rhs": "ut · t",
+   "expression": "l = ut · t",
+   "book": "6-sinf-fizika-afudm"
+  }
+ ]
+}

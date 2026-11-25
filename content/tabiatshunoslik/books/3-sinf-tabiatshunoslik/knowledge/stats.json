@@ -1,0 +1,30 @@
+{
+ "book": "3-sinf-tabiatshunoslik",
+ "subject": "tabiatshunoslik",
+ "grade": 3,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 16,
+ "pages": 121,
+ "entities": 45,
+ "entities_by_kind": {
+  "experiment": 10,
+  "process": 2,
+  "quantity": 9,
+  "term": 12,
+  "topic": 12
+ },
+ "relations": 33,
+ "relations_by_type": {
+  "in_topic": 33
+ },
+ "seeds": 24,
+ "seeds_by_template": {
+  "definition_term": 12,
+  "term_definition": 12
+ },
+ "quiz_items": 385,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 12
+}

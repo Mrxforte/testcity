@@ -1,0 +1,51 @@
+{
+ "book": "11-sinf-fransuz-tili",
+ "subject": "fransuz-tili",
+ "archetype": "skill_language",
+ "grade": 11,
+ "source": {
+  "file": "source/Fransuz-tili.txt",
+  "pages": 224,
+  "chars": 3476
+ },
+ "layers": {
+  "facts": {
+   "records": 0,
+   "kinds": {},
+   "kinds_total": 0,
+   "pages_with_facts": 0
+  },
+  "knowledge": {
+   "entities": 0,
+   "relations": 0,
+   "seeds": 0,
+   "quiz_items": 0
+  }
+ },
+ "chunks": {
+  "unit": "page_band",
+  "count": 38,
+  "file": "structure/chunks.jsonl",
+  "with_text": false
+ },
+ "coverage": {
+  "page_coverage": 0.0,
+  "text_page_coverage": 0.0,
+  "fact_kind_coverage": 0.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": false,
+  "blocked": "no_text_layer"
+ },
+ "quality": "no_text_layer",
+ "edition": {
+  "year": 2016,
+  "edition": 4,
+  "edition_text": "28,0 shartli bosma toboq. 22,4 nashr tobog'i.",
+  "file": "fransuz-tili/11-sinf/11-sinf-fransuz-tili.pdf",
+  "source": "content/library/books.json"
+ }
+}

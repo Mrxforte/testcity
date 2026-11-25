@@ -1,0 +1,65 @@
+{
+ "book": "11-sinf-biologiya",
+ "subject": "biologiya",
+ "archetype": "fact_extraction",
+ "grade": 11,
+ "source": {
+  "file": "source/Biologiya.txt",
+  "pages": 240,
+  "chars": 501214
+ },
+ "layers": {
+  "facts": {
+   "records": 272,
+   "kinds": {
+    "application": 16,
+    "biomolecule": 33,
+    "definition": 38,
+    "experiment": 9,
+    "feeding": 15,
+    "figure": 48,
+    "history": 15,
+    "law": 3,
+    "organelle": 6,
+    "process": 16,
+    "role": 19,
+    "scientist": 5,
+    "section": 46,
+    "table": 1,
+    "vitamin": 2
+   },
+   "kinds_total": 15,
+   "pages_with_facts": 158
+  },
+  "knowledge": {
+   "entities": 240,
+   "relations": 198,
+   "seeds": 122,
+   "quiz_items": 49
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 46,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.6583,
+  "text_page_coverage": 0.6583,
+  "fact_kind_coverage": 0.6522,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 1,
+  "edition_text": "1-nashr",
+  "file": "biologiya/11-sinf/11-sinf-biologiya.pdf",
+  "source": "content/library/books.json"
+ }
+}

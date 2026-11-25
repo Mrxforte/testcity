@@ -1,0 +1,66 @@
+{
+ "book": "9-sinf_Kimyo",
+ "subject": "kimyo",
+ "archetype": "fact_extraction",
+ "grade": 9,
+ "source": {
+  "file": "source/Kimyo.txt",
+  "pages": 208,
+  "chars": 323207
+ },
+ "layers": {
+  "facts": {
+   "records": 1233,
+   "kinds": {
+    "apparatus": 56,
+    "application": 130,
+    "compound_class": 4,
+    "definition": 40,
+    "element_mention": 56,
+    "equation": 368,
+    "experiment": 15,
+    "history": 17,
+    "ion": 52,
+    "key_term": 74,
+    "law": 2,
+    "mcq": 8,
+    "property": 369,
+    "scientist": 8,
+    "substance": 30,
+    "task": 4
+   },
+   "kinds_total": 16,
+   "pages_with_facts": 194
+  },
+  "knowledge": {
+   "entities": 1060,
+   "relations": 1092,
+   "seeds": 375,
+   "quiz_items": 12
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 41,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9327,
+  "text_page_coverage": 0.9327,
+  "fact_kind_coverage": 0.6667,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2019,
+  "edition": 4,
+  "edition_text": "Qayta ishlangan to‘rtinchi nashri",
+  "file": "kimyo/9-sinf/9-sinf-kimyo.pdf",
+  "source": "content/library/books.json"
+ }
+}

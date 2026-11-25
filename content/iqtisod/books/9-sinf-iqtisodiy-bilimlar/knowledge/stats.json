@@ -1,0 +1,30 @@
+{
+ "book": "9-sinf-iqtisodiy-bilimlar",
+ "subject": "iqtisod",
+ "grade": 9,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 20,
+ "pages": 153,
+ "entities": 84,
+ "entities_by_kind": {
+  "indicator": 6,
+  "law": 7,
+  "process": 10,
+  "term": 41,
+  "topic": 20
+ },
+ "relations": 64,
+ "relations_by_type": {
+  "in_topic": 64
+ },
+ "seeds": 70,
+ "seeds_by_template": {
+  "definition_term": 35,
+  "term_definition": 35
+ },
+ "quiz_items": 652,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 20
+}

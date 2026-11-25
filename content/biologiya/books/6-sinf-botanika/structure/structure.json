@@ -1,0 +1,62 @@
+{
+ "book": "6-sinf-botanika",
+ "subject": "biologiya",
+ "archetype": "fact_extraction",
+ "grade": 6,
+ "source": {
+  "file": "source/Biologiya.txt",
+  "pages": 144,
+  "chars": 225829
+ },
+ "layers": {
+  "facts": {
+   "records": 285,
+   "kinds": {
+    "application": 30,
+    "biomolecule": 7,
+    "definition": 45,
+    "disease": 1,
+    "experiment": 17,
+    "feeding": 1,
+    "figure": 43,
+    "history": 2,
+    "lab_work": 1,
+    "organelle": 7,
+    "process": 8,
+    "role": 3,
+    "scientist": 2,
+    "section": 118
+   },
+   "kinds_total": 14,
+   "pages_with_facts": 116
+  },
+  "knowledge": {
+   "entities": 211,
+   "relations": 160,
+   "seeds": 195,
+   "quiz_items": 44
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 118,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.8056,
+  "text_page_coverage": 0.8056,
+  "fact_kind_coverage": 0.6087,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2017,
+  "file": "biologiya/6-sinf/6-sinf-botanika.pdf",
+  "source": "content/library/books.json"
+ }
+}

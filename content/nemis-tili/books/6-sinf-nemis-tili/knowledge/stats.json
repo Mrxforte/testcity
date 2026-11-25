@@ -1,0 +1,29 @@
+{
+ "book": "6-sinf-nemis-tili",
+ "subject": "nemis-tili",
+ "grade": 6,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 20,
+ "pages": 153,
+ "entities": 1140,
+ "entities_by_kind": {
+  "caption": 426,
+  "exercise": 580,
+  "figure": 2,
+  "passage": 10,
+  "rule": 2,
+  "topic": 20,
+  "vocabulary": 100
+ },
+ "relations": 1120,
+ "relations_by_type": {
+  "in_topic": 1120
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 591,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 20
+}

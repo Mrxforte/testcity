@@ -1,0 +1,18 @@
+{
+ "book": "10-sinf-manaviyat-asoslari",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\manaviyat-asoslari\\books\\10-sinf-manaviyat-asoslari\\source\\Manaviyat-asoslari.txt",
+ "pages": 144,
+ "kinds": {
+  "concept": 53,
+  "date": 50,
+  "definition": 31,
+  "event": 0,
+  "exercise": 314,
+  "person": 0,
+  "rule": 72,
+  "section": 18
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "manaviyat-asoslari",
+ "archetype": "fact_extraction"
+}

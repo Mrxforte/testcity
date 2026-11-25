@@ -88,6 +88,10 @@ Profil `structure` bloki shu registrga tayanadi: `build_book_structure.py` shu y
 `build_book_structure.py` kitobni `training.blocked=glyph_cipher` bilan yozadi,
 matn chunkdan olib tashlanadi va validator qamrov talabini qo'ymaydi (RULES G1).
 
+`structure_record.edition_field` — `source/metadata.json` bo'lsa manifestga
+`edition{year, edition, edition_text}` qo'shiladi (manba: `content/library/books.json`,
+`book_library.py` bilan to'ldiriladi).
+
 ## Yangi turni qanday qo'shish kerak
 1. **Fan turi:** `archetypes.json` → `archetypes` ga yozuv. So'ng
    `--new-subject <kod> --archetype <yangi_kod>` ishlaydi.

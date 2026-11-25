@@ -1,0 +1,55 @@
+{
+ "book": "10-sinf-tarbiya",
+ "subject": "tarbiya",
+ "archetype": "fact_extraction",
+ "grade": 10,
+ "source": {
+  "file": "source/Tarbiya.txt",
+  "pages": 128,
+  "chars": 192822
+ },
+ "layers": {
+  "facts": {
+   "records": 661,
+   "kinds": {
+    "concept": 21,
+    "date": 80,
+    "definition": 25,
+    "event": 1,
+    "exercise": 480,
+    "rule": 38,
+    "section": 16
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 120
+  },
+  "knowledge": {
+   "entities": 30,
+   "relations": 20,
+   "seeds": 0,
+   "quiz_items": 480
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 16,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9375,
+  "text_page_coverage": 0.9449,
+  "fact_kind_coverage": 0.875,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2021,
+  "file": "tarbiya/10-sinf/10-sinf-tarbiya.pdf",
+  "source": "content/library/books.json"
+ }
+}

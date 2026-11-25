@@ -1,0 +1,29 @@
+{
+ "subject": "manaviyat-asoslari",
+ "archetype": "fact_extraction",
+ "chunk_unit": "section",
+ "min_page_coverage": 0.5,
+ "min_fact_kinds": 5,
+ "books": [
+  {
+   "book": "11-sinf-manaviyat-asoslari",
+   "grade": 11,
+   "year": 2018,
+   "edition": 2,
+   "pages": 144,
+   "page_coverage": 0.9306,
+   "text_page_coverage": 0.9371,
+   "fact_kinds": 6,
+   "chunks": 18,
+   "chars": 250321,
+   "ready": true
+  }
+ ],
+ "totals": {
+  "books": 1,
+  "pages": 144,
+  "chunks": 18,
+  "chars": 250321,
+  "ready_books": 1
+ }
+}

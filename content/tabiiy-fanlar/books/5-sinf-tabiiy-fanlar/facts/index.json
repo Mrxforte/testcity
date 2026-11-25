@@ -1,0 +1,19 @@
+{
+ "book": "5-sinf-tabiiy-fanlar",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\tabiiy-fanlar\\books\\5-sinf-tabiiy-fanlar\\source\\Tabiiy-fanlar.txt",
+ "pages": 166,
+ "kinds": {
+  "definition": 26,
+  "exercise": 301,
+  "experiment": 74,
+  "figure": 13,
+  "law": 1,
+  "process": 76,
+  "quantity": 3,
+  "section": 21,
+  "table": 17
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "tabiiy-fanlar",
+ "archetype": "fact_extraction"
+}

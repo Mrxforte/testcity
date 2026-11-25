@@ -1,0 +1,30 @@
+{
+ "book": "5-sinf-tasviriy-sanat",
+ "subject": "tasviriy-sanat",
+ "grade": 5,
+ "quality": "text",
+ "topic_quality": "headings",
+ "topics": 16,
+ "pages": 121,
+ "entities": 44,
+ "entities_by_kind": {
+  "material": 11,
+  "technique": 8,
+  "term": 10,
+  "tool": 3,
+  "topic": 12
+ },
+ "relations": 32,
+ "relations_by_type": {
+  "in_topic": 32
+ },
+ "seeds": 16,
+ "seeds_by_template": {
+  "definition_term": 8,
+  "term_definition": 8
+ },
+ "quiz_items": 194,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 12
+}

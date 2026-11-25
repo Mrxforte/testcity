@@ -1,0 +1,56 @@
+{
+ "book": "2-sinf-odobnoma",
+ "subject": "odobnoma",
+ "archetype": "fact_extraction",
+ "grade": 2,
+ "source": {
+  "file": "source/Odobnoma.txt",
+  "pages": 80,
+  "chars": 46172
+ },
+ "layers": {
+  "facts": {
+   "records": 128,
+   "kinds": {
+    "concept": 1,
+    "date": 14,
+    "definition": 11,
+    "exercise": 82,
+    "rule": 10,
+    "section": 10
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 47
+  },
+  "knowledge": {
+   "entities": 11,
+   "relations": 6,
+   "seeds": 0,
+   "quiz_items": 82
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 10,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.5875,
+  "text_page_coverage": 0.5875,
+  "fact_kind_coverage": 0.75,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ },
+ "edition": {
+  "year": 2018,
+  "edition": 4,
+  "edition_text": "To‘rtinchi nashr",
+  "file": "odobnoma/2-sinf/2-sinf-odobnoma.pdf",
+  "source": "content/library/books.json"
+ }
+}
