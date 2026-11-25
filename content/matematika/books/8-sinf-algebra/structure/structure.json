@@ -6,36 +6,50 @@
  "source": {
   "file": "source/Matematika.txt",
   "pages": 240,
-  "chars": 15972
+  "chars": 259401
  },
  "layers": {
   "facts": {
-   "records": 0,
-   "kinds": {},
-   "kinds_total": 0,
-   "pages_with_facts": 0
+   "records": 2301,
+   "kinds": {
+    "definition": 48,
+    "figure": 37,
+    "formula": 449,
+    "problem": 1573,
+    "rule": 15,
+    "section": 30,
+    "theorem": 9,
+    "unit": 140
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 232
   },
-  "knowledge": {}
+  "knowledge": {
+   "entities": 656,
+   "relations": 673,
+   "seeds": 70,
+   "quiz_items": 1610
+  }
  },
  "chunks": {
-  "unit": "page_band",
+  "unit": "section",
   "count": 30,
   "file": "structure/chunks.jsonl",
-  "with_text": false
+  "with_text": true
  },
  "coverage": {
-  "page_coverage": 0.0,
-  "text_page_coverage": 0.0,
-  "fact_kind_coverage": 0.0,
+  "page_coverage": 0.9667,
+  "text_page_coverage": 0.9667,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 1.0,
+  "fact_kind_coverage": 1.0,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 4
  },
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
-  "ready": false,
-  "blocked": "no_text_layer"
+  "ready": true
  },
- "quality": "no_text_layer",
  "edition": {
   "year": 2019,
   "edition": 4,

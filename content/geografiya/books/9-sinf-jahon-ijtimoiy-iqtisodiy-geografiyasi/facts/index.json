@@ -2,7 +2,7 @@
  "book": "9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi",
  "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\geografiya\\books\\9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi\\source\\Geografiya.txt",
  "pages": 177,
- "pdf_tables": true,
+ "pdf_tables": false,
  "kinds": {
   "application": 26,
   "climate": 7,
@@ -15,7 +15,6 @@
   "section": 61,
   "statistic": 335,
   "table": 9,
-  "table_row": 75,
   "task": 90
  }
 }

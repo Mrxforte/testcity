@@ -6,9 +6,9 @@
  "topic_quality": "sections",
  "topics": 19,
  "pages": 96,
- "entities": 929,
+ "entities": 843,
  "entities_by_kind": {
-  "caption": 62,
+  "caption": 61,
   "dialogue": 77,
   "exercise": 392,
   "figure": 1,
@@ -16,13 +16,13 @@
   "rule": 4,
   "section": 19,
   "topic": 19,
-  "vocabulary": 331
+  "vocabulary": 246
  },
- "relations": 1233,
+ "relations": 1067,
  "relations_by_type": {
-  "defined_in": 328,
+  "defined_in": 245,
   "explains": 4,
-  "in_topic": 901
+  "in_topic": 818
  },
  "seeds": 4,
  "seeds_by_template": {

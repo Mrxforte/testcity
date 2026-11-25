@@ -2,7 +2,7 @@
   "code": "matematika",
   "name": "Matematika",
   "version": "1.7.0",
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "status": "questions",
   "category": "exact",
   "catalog_subject": "matematika",
@@ -201,18 +201,14 @@
   },
   "quality": {
     "ocr_books": [
-      "1-sinf-matematika-daftari",
-      "10-sinf-matematika",
-      "11-sinf-matematika-1-qism",
-      "8-sinf-algebra",
-      "9-sinf-algebra"
+      "1-sinf-matematika-daftari"
     ],
     "notes": [
       "Reja profili: `milliy-sertifikat-matematika` uchun kontent kutilmoqda.",
       "PDF kelganda RULES.md 5-bo'lim checklist bo'yicha `fact_kinds`, `directions` va `knowledge` to'ldiriladi.",
       "Bilim grafi qurildi: 3441 entity, 3242 relation, 426 seed (G4).",
       "Faktlar generic extract_structural_facts.py orqali ajratildi; knowledge/ qatlami build_knowledge_graph.py bilan qurildi (G4).",
-      "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-matematika-daftari, 10-sinf-matematika, 11-sinf-matematika-1-qism, 8-sinf-algebra, 9-sinf-algebra. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
+      "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-matematika-daftari. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
     ]
   },
   "change_log": [

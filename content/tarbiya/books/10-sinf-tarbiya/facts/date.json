@@ -1,26 +1,8 @@
 {
  "book": "10-sinf-tarbiya",
  "kind": "date",
- "count": 80,
+ "count": 74,
  "items": [
-  {
-   "kind": "date",
-   "page": 1,
-   "evidence": "Toshkent – 2021",
-   "book": "10-sinf-tarbiya",
-   "grade": 10,
-   "year": 2021,
-   "statement": "Toshkent – 2021"
-  },
-  {
-   "kind": "date",
-   "page": 2,
-   "evidence": "ISBN 978-9943-7519-8-9",
-   "book": "10-sinf-tarbiya",
-   "grade": 10,
-   "year": 978,
-   "statement": "ISBN 978-9943-7519-8-9"
-  },
   {
    "kind": "date",
    "page": 2,
@@ -29,15 +11,6 @@
    "grade": 10,
    "year": 2021,
    "statement": "© Respublika ta'lim markazi, 2021"
-  },
-  {
-   "kind": "date",
-   "page": 2,
-   "evidence": "UO'K 373:17(075.3)",
-   "book": "10-sinf-tarbiya",
-   "grade": 10,
-   "year": 373,
-   "statement": "UO'K 373:17(075.3)"
   },
   {
    "kind": "date",
@@ -681,15 +654,6 @@
   {
    "kind": "date",
    "page": 127,
-   "evidence": "Adadi 497 888 nusxada. Buyurtma № 950-21.",
-   "book": "10-sinf-tarbiya",
-   "grade": 10,
-   "year": 497,
-   "statement": "Adadi 497 888 nusxada. Buyurtma № 950-21."
-  },
-  {
-   "kind": "date",
-   "page": 127,
    "evidence": "Toshkent sh., Bog'ishamol k. 160.",
    "book": "10-sinf-tarbiya",
    "grade": 10,
@@ -699,29 +663,11 @@
   {
    "kind": "date",
    "page": 127,
-   "evidence": "UO'K 373:17(075.3)",
-   "book": "10-sinf-tarbiya",
-   "grade": 10,
-   "year": 373,
-   "statement": "UO'K 373:17(075.3)"
-  },
-  {
-   "kind": "date",
-   "page": 127,
    "evidence": "Toshkent: Respublika ta'lim markazi, 2021. – 128 b.",
    "book": "10-sinf-tarbiya",
    "grade": 10,
    "year": 2021,
    "statement": "Toshkent: Respublika ta'lim markazi, 2021. – 128 b."
-  },
-  {
-   "kind": "date",
-   "page": 127,
-   "evidence": "ISBN 978-9943-7519-8-9",
-   "book": "10-sinf-tarbiya",
-   "grade": 10,
-   "year": 978,
-   "statement": "ISBN 978-9943-7519-8-9"
   }
  ]
 }

@@ -3,28 +3,30 @@
  "subject": "milliy-istiqlol-goyasi",
  "grade": 7,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 15,
  "pages": 113,
- "entities": 32,
+ "entities": 84,
  "entities_by_kind": {
   "concept": 9,
   "event": 1,
   "rule": 6,
-  "term": 8,
-  "topic": 8
+  "section": 15,
+  "term": 38,
+  "topic": 15
  },
- "relations": 24,
+ "relations": 107,
  "relations_by_type": {
-  "in_topic": 24
+  "defined_in": 38,
+  "in_topic": 69
  },
- "seeds": 12,
+ "seeds": 54,
  "seeds_by_template": {
-  "definition_term": 6,
-  "term_definition": 6
+  "definition_term": 27,
+  "term_definition": 27
  },
- "quiz_items": 132,
+ "quiz_items": 133,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 8
+ "topics_covered": 15
 }

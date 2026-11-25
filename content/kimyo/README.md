@@ -21,13 +21,13 @@ content/kimyo/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `10-sinf_Kimyo` | 2017 | 160 | 35 | 0.78 | 0.78 | 15 | 466 | ✅ |
-| `11-sinf_Kimyo` | 2018 | 160 | 26 | 0.91 | 0.91 | 18 | 755 | ✅ |
-| `7-sinf_Kimyo` | 2017 | 81 | 50 | 0.98 | 0.99 | 19 | 920 | ✅ |
-| `8-sinf_Kimyo` | 2019 | 208 | 44 | 0.90 | 0.90 | 19 | 1158 | ✅ |
-| `9-sinf_Kimyo` | 2019 | 208 | 41 | 0.93 | 0.93 | 16 | 1233 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `10-sinf_Kimyo` | 2017 | 160 | 35 | 0.78 | 0.78 | 1.00 | 15 | 466 | ✅ |
+| `11-sinf_Kimyo` | 2018 | 160 | 26 | 0.91 | 0.91 | 1.00 | 18 | 755 | ✅ |
+| `7-sinf_Kimyo` | 2017 | 81 | 50 | 0.98 | 0.99 | 1.00 | 19 | 920 | ✅ |
+| `8-sinf_Kimyo` | 2019 | 208 | 44 | 0.90 | 0.90 | 1.00 | 19 | 1158 | ✅ |
+| `9-sinf_Kimyo` | 2019 | 208 | 41 | 0.93 | 0.93 | 1.00 | 16 | 1233 | ✅ |
 
 ## Fakt turlari
 

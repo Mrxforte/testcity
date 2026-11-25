@@ -3,28 +3,30 @@
  "subject": "huquq",
  "grade": 11,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 18,
  "pages": 137,
- "entities": 34,
+ "entities": 70,
  "entities_by_kind": {
   "concept": 5,
   "event": 1,
   "rule": 10,
-  "term": 9,
-  "topic": 9
+  "section": 18,
+  "term": 18,
+  "topic": 18
  },
- "relations": 25,
+ "relations": 70,
  "relations_by_type": {
-  "in_topic": 25
+  "defined_in": 18,
+  "in_topic": 52
  },
- "seeds": 18,
+ "seeds": 30,
  "seeds_by_template": {
-  "definition_term": 9,
-  "term_definition": 9
+  "definition_term": 15,
+  "term_definition": 15
  },
  "quiz_items": 207,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 9
+ "topics_covered": 18
 }

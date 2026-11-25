@@ -1,0 +1,19 @@
+{
+ "book": "8-sinf-ozbek-tili",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\ozbek-tili\\books\\8-sinf-ozbek-tili\\source\\Ozbek-tili.clean.txt",
+ "pages": 128,
+ "kinds": {
+  "caption": 651,
+  "dialogue": 37,
+  "exercise": 257,
+  "figure": 11,
+  "grammar_rule": 47,
+  "passage": 127,
+  "phrase": 0,
+  "section": 16,
+  "vocabulary": 60
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "ozbek-tili",
+ "archetype": "skill_language"
+}

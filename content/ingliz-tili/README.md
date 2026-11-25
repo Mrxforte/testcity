@@ -5,7 +5,7 @@ Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Ar
 
 Fan turi: til fan (lug'at, grammatika, matn, mashq).
 
-**Holat:** `graph` · **Kitoblar:** 16 (9 tayyor) · **Bet:** 2285 · **Chunk:** 326
+**Holat:** `graph` · **Kitoblar:** 16 (16 tayyor) · **Bet:** 2285 · **Chunk:** 289
 
 ```
 content/ingliz-tili/
@@ -21,58 +21,44 @@ content/ingliz-tili/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `1-sinf-ingliz-tili` | 2019 | 104 | 13 | 1.00 | 1.00 | 7 | 766 | ✅ |
-| `10-sinf-ingliz-tili` | 2017 | 224 | 28 | 0.96 | 0.96 | 9 | 3619 | ✅ |
-| `11-sinf-ingliz-tili` | 2018 | 224 | 38 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `2-sinf-ingliz-tili` | 2018 | 121 | 21 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `2-sinf-ingliz-tili-daftar` | 2019 | 80 | 14 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `3-sinf-ingliz-tili` | 2017 | 120 | 20 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `3-sinf-ingliz-tili-daftar` | 2020 | 81 | 14 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `4-sinf-ingliz-tili` | 2018 | 82 | 14 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `4-sinf-ingliz-tili-daftar` | 2020 | 81 | 11 | 1.00 | 1.00 | 6 | 857 | ✅ |
-| `5-sinf-ingliz-tili` | 2017 | 160 | 27 | 0.00 | 0.00 | 0 | 0 | ⛔ glyph_cipher |
-| `5-sinf-ingliz-tili-metodika` | 2017 | 160 | 20 | 1.00 | 1.00 | 8 | 5225 | ✅ |
-| `6-sinf-ingliz-tili` | 2018 | 160 | 20 | 0.95 | 1.00 | 9 | 3070 | ✅ |
-| `6-sinf-ingliz-tili-metodika` | 2018 | 192 | 24 | 0.98 | 0.98 | 8 | 6882 | ✅ |
-| `7-sinf-ingliz-tili` | 2019 | 160 | 20 | 1.00 | 1.00 | 9 | 3024 | ✅ |
-| `8-sinf-ingliz-tili` | 2020 | 160 | 20 | 1.00 | 1.00 | 8 | 4593 | ✅ |
-| `9-sinf-ingliz-tili` | 2014 | 176 | 22 | 0.99 | 0.99 | 8 | 3217 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `1-sinf-ingliz-tili` | 2019 | 104 | 13 | 1.00 | 1.00 | 1.00 | 7 | 720 | ✅ |
+| `10-sinf-ingliz-tili` | 2017 | 224 | 28 | 0.96 | 0.96 | 1.00 | 9 | 3531 | ✅ |
+| `11-sinf-ingliz-tili` | 2018 | 224 | 28 | 1.00 | 1.00 | 1.00 | 9 | 3452 | ✅ |
+| `2-sinf-ingliz-tili` | 2018 | 121 | 16 | 0.74 | 0.74 | 1.00 | 8 | 320 | ✅ |
+| `2-sinf-ingliz-tili-daftar` | 2019 | 80 | 10 | 0.56 | 0.58 | 1.00 | 7 | 108 | ✅ |
+| `3-sinf-ingliz-tili` | 2017 | 120 | 15 | 0.97 | 0.97 | 1.00 | 8 | 881 | ✅ |
+| `3-sinf-ingliz-tili-daftar` | 2020 | 81 | 11 | 0.99 | 1.00 | 1.00 | 7 | 483 | ✅ |
+| `4-sinf-ingliz-tili` | 2018 | 82 | 11 | 0.99 | 1.00 | 1.00 | 6 | 617 | ✅ |
+| `4-sinf-ingliz-tili-daftar` | 2020 | 81 | 11 | 1.00 | 1.00 | 1.00 | 6 | 827 | ✅ |
+| `5-sinf-ingliz-tili` | 2017 | 160 | 20 | 1.00 | 1.00 | 1.00 | 9 | 1990 | ✅ |
+| `5-sinf-ingliz-tili-metodika` | 2017 | 160 | 20 | 1.00 | 1.00 | 1.00 | 8 | 4992 | ✅ |
+| `6-sinf-ingliz-tili` | 2018 | 160 | 20 | 0.95 | 1.00 | 1.00 | 9 | 2994 | ✅ |
+| `6-sinf-ingliz-tili-metodika` | 2018 | 192 | 24 | 0.98 | 0.98 | 1.00 | 8 | 6078 | ✅ |
+| `7-sinf-ingliz-tili` | 2019 | 160 | 20 | 1.00 | 1.00 | 1.00 | 9 | 2878 | ✅ |
+| `8-sinf-ingliz-tili` | 2020 | 160 | 20 | 1.00 | 1.00 | 1.00 | 8 | 4439 | ✅ |
+| `9-sinf-ingliz-tili` | 2014 | 176 | 22 | 0.99 | 0.99 | 1.00 | 8 | 3077 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `exercise` | 11910 | number, task |
-| `caption` | 10571 | text |
-| `vocabulary` | 4513 | translation, word |
-| `figure` | 2483 | caption |
-| `grammar_rule` | 834 | rule, statement |
-| `phrase` | 510 | phrase |
-| `passage` | 232 | prompt |
-| `section` | 178 | number, title |
-| `dialogue` | 22 | line |
+| `exercise` | 15170 | number, task |
+| `caption` | 13959 | text |
+| `vocabulary` | 3067 | translation, word |
+| `figure` | 2946 | caption |
+| `grammar_rule` | 1009 | rule, statement |
+| `phrase` | 608 | phrase |
+| `passage` | 305 | prompt |
+| `section` | 289 | number, title |
+| `dialogue` | 34 | line |
 
 ## Bilim grafi
 
-- entities: 23076
-- relations: 24242
+- entities: 29330
+- relations: 29962
 - seeds: 0
-
-## OCR kerak
-
-Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
-
-- `11-sinf-ingliz-tili`
-- `2-sinf-ingliz-tili`
-- `2-sinf-ingliz-tili-daftar`
-- `3-sinf-ingliz-tili`
-- `3-sinf-ingliz-tili-daftar`
-- `4-sinf-ingliz-tili`
-- `5-sinf-ingliz-tili`
-
-Tiklash: `python content/tools/ocr_pdf_book.py --pdf <pdf> --out <txt>` (RULES.md G1).
 
 ## Buyruqlar
 

@@ -1,26 +1,8 @@
 {
  "book": "7-sinf-tarbiya",
  "kind": "date",
- "count": 39,
+ "count": 34,
  "items": [
-  {
-   "kind": "date",
-   "page": 2,
-   "evidence": "UO'K 17(075.3)",
-   "book": "7-sinf-tarbiya",
-   "grade": 7,
-   "year": 75,
-   "statement": "UO'K 17(075.3)"
-  },
-  {
-   "kind": "date",
-   "page": 2,
-   "evidence": "ISBN 978-9943-6576-7-0",
-   "book": "7-sinf-tarbiya",
-   "grade": 7,
-   "year": 978,
-   "statement": "ISBN 978-9943-6576-7-0"
-  },
   {
    "kind": "date",
    "page": 2,
@@ -294,15 +276,6 @@
   {
    "kind": "date",
    "page": 118,
-   "evidence": "Nashriyot litsenziyasi AI ʋ158, 14.08.2009.",
-   "book": "7-sinf-tarbiya",
-   "grade": 7,
-   "year": 158,
-   "statement": "Nashriyot litsenziyasi AI ʋ158, 14.08.2009."
-  },
-  {
-   "kind": "date",
-   "page": 118,
    "evidence": "Bosishga 2020-yil -dekabrda ruxsat etildi. Bichimi 60×841/8.",
    "book": "7-sinf-tarbiya",
    "grade": 7,
@@ -335,24 +308,6 @@
    "grade": 7,
    "year": 2020,
    "statement": "«O'zbekiston» NMIU, 2020. – 120 b."
-  },
-  {
-   "kind": "date",
-   "page": 118,
-   "evidence": "ISBN 978-9943-6576-7-0",
-   "book": "7-sinf-tarbiya",
-   "grade": 7,
-   "year": 978,
-   "statement": "ISBN 978-9943-6576-7-0"
-  },
-  {
-   "kind": "date",
-   "page": 118,
-   "evidence": "UO'K 17(075.3)",
-   "book": "7-sinf-tarbiya",
-   "grade": 7,
-   "year": 75,
-   "statement": "UO'K 17(075.3)"
   }
  ]
 }

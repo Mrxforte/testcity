@@ -6,24 +6,25 @@
  "min_fact_kinds": 5,
  "books": [
   {
-   "book": "5-sinf-musiqa",
-   "grade": 5,
-   "year": 2020,
-   "edition": 6,
-   "pages": 96,
-   "page_coverage": 0.6667,
-   "text_page_coverage": 0.6809,
-   "fact_kinds": 7,
-   "chunks": 12,
-   "chars": 102535,
+   "book": "7-sinf-musiqa",
+   "grade": 7,
+   "year": 2017,
+   "edition": 5,
+   "pages": 160,
+   "page_coverage": 0.4375,
+   "text_page_coverage": 0.4459,
+   "section_coverage": 0.95,
+   "fact_kinds": 5,
+   "chunks": 20,
+   "chars": 140431,
    "ready": true
   }
  ],
  "totals": {
   "books": 1,
-  "pages": 96,
-  "chunks": 12,
-  "chars": 102535,
+  "pages": 160,
+  "chunks": 20,
+  "chars": 140431,
   "ready_books": 1
  }
 }

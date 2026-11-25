@@ -10,10 +10,10 @@
  },
  "layers": {
   "facts": {
-   "records": 471,
+   "records": 467,
    "kinds": {
     "concept": 14,
-    "date": 58,
+    "date": 54,
     "definition": 43,
     "event": 2,
     "exercise": 326,
@@ -21,12 +21,12 @@
     "section": 15
    },
    "kinds_total": 7,
-   "pages_with_facts": 103
+   "pages_with_facts": 102
   },
   "knowledge": {
-   "entities": 23,
-   "relations": 16,
-   "seeds": 0,
+   "entities": 85,
+   "relations": 110,
+   "seeds": 70,
    "quiz_items": 326
   }
  },
@@ -37,8 +37,10 @@
   "with_text": true
  },
  "coverage": {
-  "page_coverage": 0.9035,
-  "text_page_coverage": 0.9115,
+  "page_coverage": 0.8947,
+  "text_page_coverage": 0.9027,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 1.0,
   "fact_kind_coverage": 0.875,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5

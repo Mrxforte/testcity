@@ -43,13 +43,15 @@
  "coverage": {
   "page_coverage": 0.3043,
   "text_page_coverage": 0.306,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 0.9837,
   "fact_kind_coverage": 0.7333,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5
  },
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
-  "ready": false
+  "ready": true
  },
  "edition": {
   "year": 2017,

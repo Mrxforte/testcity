@@ -1,0 +1,18 @@
+{
+ "book": "1-sinf-odobnoma",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\odobnoma\\books\\1-sinf-odobnoma\\source\\Odobnoma.clean.txt",
+ "pages": 64,
+ "kinds": {
+  "concept": 0,
+  "date": 6,
+  "definition": 1,
+  "event": 0,
+  "exercise": 31,
+  "person": 0,
+  "rule": 10,
+  "section": 8
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "odobnoma",
+ "archetype": "fact_extraction"
+}

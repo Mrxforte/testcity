@@ -6,27 +6,27 @@
  "topic_quality": "sections",
  "topics": 20,
  "pages": 153,
- "entities": 3957,
+ "entities": 3825,
  "entities_by_kind": {
-  "caption": 1604,
-  "exercise": 1799,
+  "caption": 1598,
+  "exercise": 1798,
   "figure": 237,
   "passage": 22,
   "phrase": 28,
   "rule": 16,
   "section": 20,
   "topic": 20,
-  "vocabulary": 211
+  "vocabulary": 86
  },
- "relations": 4164,
+ "relations": 3907,
  "relations_by_type": {
-  "defined_in": 211,
+  "defined_in": 86,
   "explains": 16,
-  "in_topic": 3937
+  "in_topic": 3805
  },
  "seeds": 0,
  "seeds_by_template": {},
- "quiz_items": 2131,
+ "quiz_items": 2130,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
  "topics_covered": 20

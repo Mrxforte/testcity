@@ -6,7 +6,7 @@
  "topic_quality": "sections",
  "topics": 36,
  "pages": 158,
- "entities": 581,
+ "entities": 530,
  "entities_by_kind": {
   "application": 27,
   "climate": 6,
@@ -18,19 +18,17 @@
   "section": 35,
   "statistic": 137,
   "table": 8,
-  "table_row": 51,
   "task": 68,
   "term": 69,
   "topic": 36
  },
- "relations": 675,
+ "relations": 573,
  "relations_by_type": {
   "about_region": 77,
   "application_of": 2,
-  "in_topic": 545,
-  "row_of": 51
+  "in_topic": 494
  },
- "seeds": 297,
+ "seeds": 276,
  "seeds_by_template": {
   "climate_zone": 2,
   "figure_caption": 18,
@@ -39,7 +37,6 @@
   "section_title": 36,
   "statistic_value": 122,
   "table_caption": 8,
-  "table_row_value": 21,
   "term_definition": 26
  },
  "quiz_items": 94,

@@ -243,6 +243,8 @@ def catalog_subjects(repo: Path) -> dict[str, str]:
 BLOCKED_NOTES = {
     "glyph_cipher": "manba matni glif kodlari (PDF shriftida ToUnicode yo'q), OCR kerak",
     "no_text_layer": "manba matni qatlami yo'q (skanerlangan kitob), OCR kerak",
+    "image_only_workbook": "faqat rasm, raqam va mashq kataklari: o'qiladigan matn yo'q "
+                           "(OCR ham bermaydi, 300 dpi da tekshirilgan)",
 }
 
 
@@ -786,15 +788,13 @@ def _validate_book_structure(
         if not isinstance(coverage, dict):
             report.error(artifact, "`coverage` obyekt bo'lishi kerak")
             coverage = {}
-        page_coverage = coverage.get("page_coverage")
-        text_coverage = coverage.get("text_page_coverage")
-        best_coverage = page_coverage if isinstance(page_coverage, (int, float)) else None
-        if isinstance(text_coverage, (int, float)):
-            best_coverage = max(best_coverage or 0.0, text_coverage)
+        metrics = {name: coverage.get(name) for name in
+                   ("page_coverage", "text_page_coverage", "section_coverage")}
+        numbers = [value for value in metrics.values() if isinstance(value, (int, float))]
+        best_coverage = max(numbers) if numbers else None
         if not isinstance(best_coverage, (int, float)) or best_coverage < min_coverage:
-            report.quality(artifact, f"`page_coverage` ({page_coverage!r}) va "
-                                     f"`text_page_coverage` ({text_coverage!r}) minimal "
-                                     f"{min_coverage} dan past (U10)")
+            shown = ", ".join(f"`{name}` {value!r}" for name, value in metrics.items())
+            report.quality(artifact, f"{shown} minimal {min_coverage} dan past (U10)")
         kinds_total = ((data.get("layers") or {}).get("facts") or {}).get("kinds_total")
         if not isinstance(kinds_total, int) or kinds_total < min_kinds:
             report.quality(artifact, f"fakt turi soni ({kinds_total!r}) minimal {min_kinds} "

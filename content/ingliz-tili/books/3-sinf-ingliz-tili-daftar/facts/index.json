@@ -1,0 +1,19 @@
+{
+ "book": "3-sinf-ingliz-tili-daftar",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\ingliz-tili\\books\\3-sinf-ingliz-tili-daftar\\source\\Ingliz-tili.clean.txt",
+ "pages": 81,
+ "kinds": {
+  "caption": 236,
+  "dialogue": 0,
+  "exercise": 171,
+  "figure": 30,
+  "grammar_rule": 0,
+  "passage": 12,
+  "phrase": 2,
+  "section": 11,
+  "vocabulary": 21
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "ingliz-tili",
+ "archetype": "skill_language"
+}

@@ -21,29 +21,29 @@ content/dunyo-dinlari-tarixi/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `10-sinf-dunyo-dinlari-tarixi` | 2017 | 144 | 18 | 0.92 | 0.92 | 8 | 643 | ✅ |
-| `11-sinf-dunyo-dinlari-tarixi` | 2018 | 144 | 18 | 0.92 | 0.92 | 8 | 560 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `10-sinf-dunyo-dinlari-tarixi` | 2017 | 144 | 18 | 0.92 | 0.92 | 1.00 | 8 | 635 | ✅ |
+| `11-sinf-dunyo-dinlari-tarixi` | 2018 | 144 | 18 | 0.92 | 0.92 | 1.00 | 8 | 552 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
 | `exercise` | 398 | number, task |
-| `date` | 379 | statement, year |
-| `concept` | 155 | name, statement |
-| `definition` | 109 | definition, term |
-| `rule` | 100 | name, statement |
+| `date` | 369 | statement, year |
+| `concept` | 154 | name, statement |
+| `definition` | 106 | definition, term |
+| `rule` | 98 | name, statement |
 | `section` | 36 | number, title |
 | `event` | 16 | statement, year |
 | `person` | 10 | born, died, name, statement |
 
 ## Bilim grafi
 
-- entities: 105
-- relations: 76
-- seeds: 5 (term_definition)
+- entities: 237
+- relations: 303
+- seeds: 162 (definition_term, term_definition)
 
 ## Buyruqlar
 

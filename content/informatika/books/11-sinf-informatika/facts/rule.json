@@ -1,7 +1,7 @@
 {
  "book": "11-sinf-informatika",
  "kind": "rule",
- "count": 51,
+ "count": 50,
  "items": [
   {
    "kind": "rule",
@@ -326,15 +326,6 @@
    "grade": 11,
    "rule": "qoidasi",
    "statement": "ma'lumotlar turi qoidasi xabar"
-  },
-  {
-   "kind": "rule",
-   "page": 285,
-   "evidence": "3b)Namunadan foydalanib mehmonxona buyurtma tizimi uchun validatsiya qoidasi",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "rule": "qoidasi",
-   "statement": "3b)Namunadan foydalanib mehmonxona buyurtma tizimi uchun validatsiya qoidasi"
   },
   {
    "kind": "rule",

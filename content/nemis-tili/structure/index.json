@@ -6,24 +6,25 @@
  "min_fact_kinds": 3,
  "books": [
   {
-   "book": "9-sinf-nemis-tili",
-   "grade": 9,
-   "year": 2014,
-   "edition": 3,
-   "pages": 160,
-   "page_coverage": 0.9625,
-   "text_page_coverage": 0.9623,
+   "book": "7-sinf-nemis-tili",
+   "grade": 7,
+   "year": 2019,
+   "edition": 7,
+   "pages": 162,
+   "page_coverage": 0.9568,
+   "text_page_coverage": 0.9688,
+   "section_coverage": 1.0,
    "fact_kinds": 7,
-   "chunks": 20,
-   "chars": 218911,
+   "chunks": 21,
+   "chars": 165825,
    "ready": true
   }
  ],
  "totals": {
   "books": 1,
-  "pages": 160,
-  "chunks": 20,
-  "chars": 218911,
+  "pages": 162,
+  "chunks": 21,
+  "chars": 165825,
   "ready_books": 1
  }
 }

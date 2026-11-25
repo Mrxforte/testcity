@@ -1,0 +1,43 @@
+{
+ "book": "2-sinf-ingliz-tili",
+ "kind": "grammar_rule",
+ "count": 4,
+ "items": [
+  {
+   "kind": "grammar_rule",
+   "page": 77,
+   "evidence": "the correct sentence.",
+   "book": "2-sinf-ingliz-tili",
+   "grade": 2,
+   "rule": "sentence",
+   "statement": "the correct sentence."
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 93,
+   "evidence": "[u:] rule [ru:l]",
+   "book": "2-sinf-ingliz-tili",
+   "grade": 2,
+   "rule": "rule",
+   "statement": "[u:] rule [ru:l]"
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 106,
+   "evidence": "pl - plural - ko'plik",
+   "book": "2-sinf-ingliz-tili",
+   "grade": 2,
+   "rule": "plural",
+   "statement": "pl - plural - ko'plik"
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 106,
+   "evidence": "bolmoq (ko'plik shaxslar uchun)",
+   "book": "2-sinf-ingliz-tili",
+   "grade": 2,
+   "rule": "ko'plik",
+   "statement": "bolmoq (ko'plik shaxslar uchun)"
+  }
+ ]
+}

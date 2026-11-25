@@ -3,27 +3,29 @@
  "subject": "vatan-tuygusi",
  "grade": 5,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 14,
  "pages": 105,
- "entities": 26,
+ "entities": 62,
  "entities_by_kind": {
   "concept": 4,
   "rule": 7,
-  "term": 6,
-  "topic": 9
+  "section": 14,
+  "term": 23,
+  "topic": 14
  },
- "relations": 17,
+ "relations": 71,
  "relations_by_type": {
-  "in_topic": 17
+  "defined_in": 23,
+  "in_topic": 48
  },
- "seeds": 12,
+ "seeds": 32,
  "seeds_by_template": {
-  "definition_term": 6,
-  "term_definition": 6
+  "definition_term": 16,
+  "term_definition": 16
  },
  "quiz_items": 194,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 9
+ "topics_covered": 14
 }

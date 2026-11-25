@@ -3,17 +3,22 @@
  "subject": "matematika",
  "grade": 1,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 9,
  "pages": 65,
- "entities": 0,
- "entities_by_kind": {},
- "relations": 0,
- "relations_by_type": {},
+ "entities": 18,
+ "entities_by_kind": {
+  "section": 9,
+  "topic": 9
+ },
+ "relations": 9,
+ "relations_by_type": {
+  "in_topic": 9
+ },
  "seeds": 0,
  "seeds_by_template": {},
  "quiz_items": 0,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 0
+ "topics_covered": 9
 }

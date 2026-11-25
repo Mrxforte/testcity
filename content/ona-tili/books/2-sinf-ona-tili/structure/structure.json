@@ -22,7 +22,12 @@
    "kinds_total": 6,
    "pages_with_facts": 87
   },
-  "knowledge": {}
+  "knowledge": {
+   "entities": 208,
+   "relations": 190,
+   "seeds": 16,
+   "quiz_items": 74
+  }
  },
  "chunks": {
   "unit": "section",
@@ -33,6 +38,8 @@
  "coverage": {
   "page_coverage": 0.6042,
   "text_page_coverage": 0.6042,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 0.9653,
   "fact_kind_coverage": 0.8571,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 3

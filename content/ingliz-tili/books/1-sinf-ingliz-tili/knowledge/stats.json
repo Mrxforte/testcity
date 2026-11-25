@@ -6,20 +6,20 @@
  "topic_quality": "sections",
  "topics": 13,
  "pages": 97,
- "entities": 250,
+ "entities": 243,
  "entities_by_kind": {
-  "caption": 100,
+  "caption": 99,
   "exercise": 73,
   "figure": 29,
   "phrase": 5,
   "section": 13,
   "topic": 13,
-  "vocabulary": 17
+  "vocabulary": 11
  },
- "relations": 254,
+ "relations": 241,
  "relations_by_type": {
-  "defined_in": 17,
-  "in_topic": 237
+  "defined_in": 11,
+  "in_topic": 230
  },
  "seeds": 0,
  "seeds_by_template": {},

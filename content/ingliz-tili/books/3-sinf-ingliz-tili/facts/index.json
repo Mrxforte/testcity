@@ -1,0 +1,19 @@
+{
+ "book": "3-sinf-ingliz-tili",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\ingliz-tili\\books\\3-sinf-ingliz-tili\\source\\Ingliz-tili.clean.txt",
+ "pages": 120,
+ "kinds": {
+  "caption": 342,
+  "dialogue": 0,
+  "exercise": 323,
+  "figure": 125,
+  "grammar_rule": 4,
+  "passage": 3,
+  "phrase": 44,
+  "section": 15,
+  "vocabulary": 25
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "ingliz-tili",
+ "archetype": "skill_language"
+}

@@ -6,14 +6,22 @@
  "source": {
   "file": "source/Fransuz-tili.txt",
   "pages": 192,
-  "chars": 8916
+  "chars": 238516
  },
  "layers": {
   "facts": {
-   "records": 0,
-   "kinds": {},
-   "kinds_total": 0,
-   "pages_with_facts": 0
+   "records": 1124,
+   "kinds": {
+    "caption": 595,
+    "dialogue": 120,
+    "exercise": 31,
+    "figure": 3,
+    "grammar_rule": 14,
+    "passage": 217,
+    "vocabulary": 144
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 187
   },
   "knowledge": {
    "entities": 0,
@@ -23,24 +31,24 @@
   }
  },
  "chunks": {
-  "unit": "page_band",
-  "count": 32,
+  "unit": "section",
+  "count": 24,
   "file": "structure/chunks.jsonl",
-  "with_text": false
+  "with_text": true
  },
  "coverage": {
-  "page_coverage": 0.0,
-  "text_page_coverage": 0.0,
-  "fact_kind_coverage": 0.0,
+  "page_coverage": 0.974,
+  "text_page_coverage": 0.974,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 1.0,
+  "fact_kind_coverage": 0.7778,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 3
  },
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
-  "ready": false,
-  "blocked": "no_text_layer"
+  "ready": true
  },
- "quality": "no_text_layer",
  "edition": {
   "year": 2018,
   "file": "fransuz-tili/6-sinf/6-sinf-fransuz-tili-metodika.pdf",

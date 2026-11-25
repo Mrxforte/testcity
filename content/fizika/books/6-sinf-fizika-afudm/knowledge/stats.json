@@ -6,7 +6,7 @@
  "topic_quality": "headings",
  "topics": 64,
  "pages": 177,
- "entities": 259,
+ "entities": 258,
  "entities_by_kind": {
   "application": 9,
   "concept": 1,
@@ -19,14 +19,14 @@
   "scientist": 13,
   "term": 94,
   "topic": 48,
-  "unit": 12
+  "unit": 11
  },
- "relations": 295,
+ "relations": 294,
  "relations_by_type": {
   "application_of": 1,
   "device_measures": 3,
   "formula_quantity": 66,
-  "in_topic": 211,
+  "in_topic": 210,
   "law_scientist": 8,
   "quantity_unit": 6
  },

@@ -6,6 +6,20 @@
  "min_fact_kinds": 5,
  "books": [
   {
+   "book": "10-sinf-manaviyat-asoslari",
+   "grade": 10,
+   "year": 2018,
+   "edition": 2,
+   "pages": 144,
+   "page_coverage": 0.9306,
+   "text_page_coverage": 0.9371,
+   "section_coverage": 1.0,
+   "fact_kinds": 6,
+   "chunks": 18,
+   "chars": 254929,
+   "ready": true
+  },
+  {
    "book": "11-sinf-manaviyat-asoslari",
    "grade": 11,
    "year": 2018,
@@ -13,6 +27,7 @@
    "pages": 144,
    "page_coverage": 0.9306,
    "text_page_coverage": 0.9371,
+   "section_coverage": 1.0,
    "fact_kinds": 6,
    "chunks": 18,
    "chars": 250321,
@@ -20,10 +35,10 @@
   }
  ],
  "totals": {
-  "books": 1,
-  "pages": 144,
-  "chunks": 18,
-  "chars": 250321,
-  "ready_books": 1
+  "books": 2,
+  "pages": 288,
+  "chunks": 36,
+  "chars": 505250,
+  "ready_books": 2
  }
 }

@@ -43,7 +43,9 @@
  },
  "coverage": {
   "page_coverage": 0.8466,
-  "text_page_coverage": 0.8712,
+  "text_page_coverage": 0.8696,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 0.983,
   "fact_kind_coverage": 0.8571,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5

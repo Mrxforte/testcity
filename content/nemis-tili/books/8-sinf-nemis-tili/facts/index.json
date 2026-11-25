@@ -1,0 +1,18 @@
+{
+ "book": "8-sinf-nemis-tili",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\nemis-tili\\books\\8-sinf-nemis-tili\\source\\Nemis-tili.clean.txt",
+ "pages": 160,
+ "kinds": {
+  "caption": 1009,
+  "dialogue": 9,
+  "exercise": 349,
+  "figure": 5,
+  "grammar_rule": 3,
+  "passage": 2,
+  "phrase": 0,
+  "vocabulary": 213
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "nemis-tili",
+ "archetype": "skill_language"
+}

@@ -2,7 +2,7 @@
  "book": "10-sinf-geografiya",
  "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\geografiya\\books\\10-sinf-geografiya\\source\\Geografiya.txt",
  "pages": 160,
- "pdf_tables": true,
+ "pdf_tables": false,
  "kinds": {
   "application": 27,
   "climate": 6,
@@ -15,7 +15,6 @@
   "section": 36,
   "statistic": 154,
   "table": 8,
-  "table_row": 51,
   "task": 68
  }
 }

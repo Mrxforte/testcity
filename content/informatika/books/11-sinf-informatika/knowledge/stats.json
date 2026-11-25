@@ -6,29 +6,29 @@
  "topic_quality": "sections",
  "topics": 47,
  "pages": 369,
- "entities": 1492,
+ "entities": 1496,
  "entities_by_kind": {
   "algorithm": 29,
-  "command": 621,
-  "figure": 566,
+  "command": 618,
+  "figure": 561,
   "formula": 66,
-  "rule": 49,
+  "rule": 48,
   "section": 47,
   "term": 31,
   "topic": 47,
-  "unit": 36
+  "unit": 49
  },
- "relations": 1476,
+ "relations": 1480,
  "relations_by_type": {
   "defined_in": 31,
-  "in_topic": 1445
+  "in_topic": 1449
  },
  "seeds": 34,
  "seeds_by_template": {
   "definition_term": 17,
   "term_definition": 17
  },
- "quiz_items": 1516,
+ "quiz_items": 1498,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
  "topics_covered": 47

@@ -1,17 +1,8 @@
 {
  "book": "4-sinf-odobnoma",
  "kind": "date",
- "count": 35,
+ "count": 30,
  "items": [
-  {
-   "kind": "date",
-   "page": 2,
-   "evidence": "UO'K: 17=512.133(075.2)",
-   "book": "4-sinf-odobnoma",
-   "grade": 4,
-   "year": 512,
-   "statement": "UO'K: 17=512.133(075.2)"
-  },
   {
    "kind": "date",
    "page": 2,
@@ -33,15 +24,6 @@
   {
    "kind": "date",
    "page": 2,
-   "evidence": "ISBN 978-9943-382-83-1 KBK: 74.200.51ya72",
-   "book": "4-sinf-odobnoma",
-   "grade": 4,
-   "year": 978,
-   "statement": "ISBN 978-9943-382-83-1 KBK: 74.200.51ya72"
-  },
-  {
-   "kind": "date",
-   "page": 2,
    "evidence": "© «Yangiyo'l poligraf servis», 2011-2017.",
    "book": "4-sinf-odobnoma",
    "grade": 4,
@@ -56,15 +38,6 @@
    "grade": 4,
    "year": 2011,
    "statement": "© M. Xoliqova, Sh. Ergasheva, 2011-2017."
-  },
-  {
-   "kind": "date",
-   "page": 2,
-   "evidence": "ISBN 978-9943-382-83-1",
-   "book": "4-sinf-odobnoma",
-   "grade": 4,
-   "year": 978,
-   "statement": "ISBN 978-9943-382-83-1"
   },
   {
    "kind": "date",
@@ -294,29 +267,11 @@
   {
    "kind": "date",
    "page": 95,
-   "evidence": "Nashriyot litsenziyasi AI №185, 10.05.2011 y.",
-   "book": "4-sinf-odobnoma",
-   "grade": 4,
-   "year": 185,
-   "statement": "Nashriyot litsenziyasi AI №185, 10.05.2011 y."
-  },
-  {
-   "kind": "date",
-   "page": 95,
    "evidence": "Original-maketdan bosishga ruxsat etildi 01.06.2017.",
    "book": "4-sinf-odobnoma",
    "grade": 4,
    "year": 2017,
    "statement": "Original-maketdan bosishga ruxsat etildi 01.06.2017."
-  },
-  {
-   "kind": "date",
-   "page": 95,
-   "evidence": "Buyurtma № 4740.",
-   "book": "4-sinf-odobnoma",
-   "grade": 4,
-   "year": 4740,
-   "statement": "Buyurtma № 4740."
   }
  ]
 }

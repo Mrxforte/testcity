@@ -6,87 +6,93 @@
    "subject": "iqtisod",
    "grade": 11,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 18,
    "pages": 137,
-   "entities": 44,
+   "entities": 211,
    "entities_by_kind": {
-    "indicator": 2,
+    "indicator": 13,
     "law": 6,
     "process": 9,
-    "term": 14,
-    "topic": 13
+    "section": 18,
+    "term": 147,
+    "topic": 18
    },
-   "relations": 31,
+   "relations": 340,
    "relations_by_type": {
-    "in_topic": 31
+    "defined_in": 147,
+    "in_topic": 193
    },
-   "seeds": 28,
+   "seeds": 282,
    "seeds_by_template": {
-    "definition_term": 14,
-    "term_definition": 14
+    "definition_term": 141,
+    "term_definition": 141
    },
-   "quiz_items": 307,
+   "quiz_items": 310,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 13
+   "topics_covered": 18
   },
   "8-sinf-iqtisodiy-bilim-asoslari": {
    "book": "8-sinf-iqtisodiy-bilim-asoslari",
    "subject": "iqtisod",
    "grade": 8,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 61,
+   "entities": 218,
    "entities_by_kind": {
-    "indicator": 3,
+    "indicator": 4,
     "law": 6,
     "process": 10,
-    "term": 26,
-    "topic": 16
+    "section": 20,
+    "term": 158,
+    "topic": 20
    },
-   "relations": 45,
+   "relations": 356,
    "relations_by_type": {
-    "in_topic": 45
+    "defined_in": 158,
+    "in_topic": 198
    },
-   "seeds": 48,
+   "seeds": 302,
    "seeds_by_template": {
-    "definition_term": 24,
-    "term_definition": 24
+    "definition_term": 151,
+    "term_definition": 151
    },
-   "quiz_items": 662,
+   "quiz_items": 666,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 16
+   "topics_covered": 20
   },
   "9-sinf-iqtisodiy-bilimlar": {
    "book": "9-sinf-iqtisodiy-bilimlar",
    "subject": "iqtisod",
    "grade": 9,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 84,
+   "entities": 200,
    "entities_by_kind": {
-    "indicator": 6,
+    "indicator": 16,
     "law": 7,
     "process": 10,
-    "term": 41,
+    "section": 20,
+    "term": 127,
     "topic": 20
    },
-   "relations": 64,
+   "relations": 307,
    "relations_by_type": {
-    "in_topic": 64
+    "defined_in": 127,
+    "in_topic": 180
    },
-   "seeds": 70,
+   "seeds": 226,
    "seeds_by_template": {
-    "definition_term": 35,
-    "term_definition": 35
+    "definition_term": 113,
+    "term_definition": 113
    },
-   "quiz_items": 652,
+   "quiz_items": 655,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
    "topics_covered": 20
@@ -94,22 +100,24 @@
  },
  "totals": {
   "books": 3,
-  "entities": 189,
-  "relations": 140,
-  "seeds": 146,
+  "entities": 629,
+  "relations": 1003,
+  "seeds": 810,
   "entities_by_kind": {
-   "indicator": 11,
+   "indicator": 33,
    "law": 19,
    "process": 29,
-   "term": 81,
-   "topic": 49
+   "section": 58,
+   "term": 432,
+   "topic": 58
   },
   "relations_by_type": {
-   "in_topic": 140
+   "defined_in": 432,
+   "in_topic": 571
   },
   "seeds_by_template": {
-   "definition_term": 73,
-   "term_definition": 73
+   "definition_term": 405,
+   "term_definition": 405
   },
   "reference_elements": 0,
   "reference_seeds": 0

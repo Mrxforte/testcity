@@ -6,6 +6,48 @@
  "min_fact_kinds": 5,
  "books": [
   {
+   "book": "1-sinf-atrofimizdagi-olam",
+   "grade": 1,
+   "year": 2019,
+   "edition": 4,
+   "pages": 63,
+   "page_coverage": 0.6825,
+   "text_page_coverage": 0.7,
+   "section_coverage": 1.0,
+   "fact_kinds": 5,
+   "chunks": 31,
+   "chars": 24316,
+   "ready": true
+  },
+  {
+   "book": "2-sinf-atrofimizdagi-olam",
+   "grade": 2,
+   "year": 2018,
+   "edition": 6,
+   "pages": 104,
+   "page_coverage": 0.9423,
+   "text_page_coverage": 0.9394,
+   "section_coverage": 1.0,
+   "fact_kinds": 8,
+   "chunks": 13,
+   "chars": 66778,
+   "ready": true
+  },
+  {
+   "book": "3-sinf-tabiatshunoslik",
+   "grade": 3,
+   "year": 2019,
+   "edition": 6,
+   "pages": 128,
+   "page_coverage": 0.9219,
+   "text_page_coverage": 0.9213,
+   "section_coverage": 1.0,
+   "fact_kinds": 8,
+   "chunks": 16,
+   "chars": 122249,
+   "ready": true
+  },
+  {
    "book": "4-sinf-tabiatshunoslik",
    "grade": 4,
    "year": 2020,
@@ -13,6 +55,7 @@
    "pages": 120,
    "page_coverage": 0.8333,
    "text_page_coverage": 0.8333,
+   "section_coverage": 1.0,
    "fact_kinds": 8,
    "chunks": 15,
    "chars": 130327,
@@ -20,10 +63,10 @@
   }
  ],
  "totals": {
-  "books": 1,
-  "pages": 120,
-  "chunks": 15,
-  "chars": 130327,
-  "ready_books": 1
+  "books": 4,
+  "pages": 415,
+  "chunks": 75,
+  "chars": 343670,
+  "ready_books": 4
  }
 }

@@ -25,9 +25,9 @@
    "pages_with_facts": 221
   },
   "knowledge": {
-   "entities": 87,
-   "relations": 69,
-   "seeds": 20,
+   "entities": 242,
+   "relations": 306,
+   "seeds": 178,
    "quiz_items": 875
   }
  },
@@ -40,6 +40,8 @@
  "coverage": {
   "page_coverage": 0.9208,
   "text_page_coverage": 0.9208,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 1.0,
   "fact_kind_coverage": 1.0,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5

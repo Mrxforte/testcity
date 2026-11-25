@@ -1,0 +1,43 @@
+{
+ "book": "4-sinf-fransuz-tili",
+ "kind": "grammar_rule",
+ "count": 4,
+ "items": [
+  {
+   "kind": "grammar_rule",
+   "page": 22,
+   "evidence": ",Etre\" fe'lini hozirgi zamon shaklida yoz.",
+   "book": "4-sinf-fransuz-tili",
+   "grade": 4,
+   "rule": "zamon",
+   "statement": ",Etre\" fe'lini hozirgi zamon shaklida yoz."
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 22,
+   "evidence": ",Etre\" fe'lini kelasi zamon shaklida yoz.",
+   "book": "4-sinf-fransuz-tili",
+   "grade": 4,
+   "rule": "zamon",
+   "statement": ",Etre\" fe'lini kelasi zamon shaklida yoz."
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 24,
+   "evidence": ",Etre\" fe'lini kelasi zamon shaklida tusla.",
+   "book": "4-sinf-fransuz-tili",
+   "grade": 4,
+   "rule": "zamon",
+   "statement": ",Etre\" fe'lini kelasi zamon shaklida tusla."
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 41,
+   "evidence": "O'qi va fikrla. Egani olmosh bilan almashtirib,",
+   "book": "4-sinf-fransuz-tili",
+   "grade": 4,
+   "rule": "olmosh",
+   "statement": "O'qi va fikrla. Egani olmosh bilan almashtirib,"
+  }
+ ]
+}

@@ -6,76 +6,85 @@
    "subject": "vatan-tuygusi",
    "grade": 5,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 14,
    "pages": 105,
-   "entities": 26,
+   "entities": 62,
    "entities_by_kind": {
     "concept": 4,
     "rule": 7,
-    "term": 6,
-    "topic": 9
+    "section": 14,
+    "term": 23,
+    "topic": 14
    },
-   "relations": 17,
+   "relations": 71,
    "relations_by_type": {
-    "in_topic": 17
+    "defined_in": 23,
+    "in_topic": 48
    },
-   "seeds": 12,
+   "seeds": 32,
    "seeds_by_template": {
-    "definition_term": 6,
-    "term_definition": 6
+    "definition_term": 16,
+    "term_definition": 16
    },
    "quiz_items": 194,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 9
+   "topics_covered": 14
   },
   "6-sinf-vatan-tuygusi": {
    "book": "6-sinf-vatan-tuygusi",
    "subject": "vatan-tuygusi",
    "grade": 6,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 15,
    "pages": 113,
-   "entities": 29,
+   "entities": 65,
    "entities_by_kind": {
     "concept": 7,
     "event": 4,
     "rule": 6,
-    "term": 2,
-    "topic": 10
+    "section": 15,
+    "term": 18,
+    "topic": 15
    },
-   "relations": 19,
+   "relations": 68,
    "relations_by_type": {
-    "in_topic": 19
+    "defined_in": 18,
+    "in_topic": 50
    },
-   "seeds": 0,
-   "seeds_by_template": {},
-   "quiz_items": 319,
+   "seeds": 16,
+   "seeds_by_template": {
+    "definition_term": 8,
+    "term_definition": 8
+   },
+   "quiz_items": 318,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 10
+   "topics_covered": 15
   }
  },
  "totals": {
   "books": 2,
-  "entities": 55,
-  "relations": 36,
-  "seeds": 12,
+  "entities": 127,
+  "relations": 139,
+  "seeds": 48,
   "entities_by_kind": {
    "concept": 11,
    "event": 4,
    "rule": 13,
-   "term": 8,
-   "topic": 19
+   "section": 29,
+   "term": 41,
+   "topic": 29
   },
   "relations_by_type": {
-   "in_topic": 36
+   "defined_in": 41,
+   "in_topic": 98
   },
   "seeds_by_template": {
-   "definition_term": 6,
-   "term_definition": 6
+   "definition_term": 24,
+   "term_definition": 24
   },
   "reference_elements": 0,
   "reference_seeds": 0

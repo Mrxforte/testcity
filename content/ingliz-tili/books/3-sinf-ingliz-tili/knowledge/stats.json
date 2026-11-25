@@ -3,17 +3,31 @@
  "subject": "ingliz-tili",
  "grade": 3,
  "quality": "text",
- "topic_quality": "pages",
+ "topic_quality": "sections",
  "topics": 15,
  "pages": 113,
- "entities": 0,
- "entities_by_kind": {},
- "relations": 0,
- "relations_by_type": {},
+ "entities": 641,
+ "entities_by_kind": {
+  "caption": 294,
+  "exercise": 222,
+  "figure": 65,
+  "passage": 3,
+  "phrase": 6,
+  "rule": 2,
+  "section": 15,
+  "topic": 15,
+  "vocabulary": 19
+ },
+ "relations": 647,
+ "relations_by_type": {
+  "defined_in": 19,
+  "explains": 2,
+  "in_topic": 626
+ },
  "seeds": 0,
  "seeds_by_template": {},
- "quiz_items": 0,
+ "quiz_items": 448,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 0
+ "topics_covered": 15
 }

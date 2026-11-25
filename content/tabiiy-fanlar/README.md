@@ -21,9 +21,9 @@ content/tabiiy-fanlar/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `5-sinf-tabiiy-fanlar` | 2024 | 166 | 21 | 0.73 | 0.74 | 9 | 532 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `5-sinf-tabiiy-fanlar` | 2024 | 166 | 21 | 0.73 | 0.74 | 1.00 | 9 | 532 | ✅ |
 
 ## Fakt turlari
 
@@ -41,9 +41,9 @@ content/tabiiy-fanlar/
 
 ## Bilim grafi
 
-- entities: 117
-- relations: 98
-- seeds: 40 (definition_term, term_definition)
+- entities: 141
+- relations: 145
+- seeds: 42 (definition_term, term_definition)
 
 ## Buyruqlar
 

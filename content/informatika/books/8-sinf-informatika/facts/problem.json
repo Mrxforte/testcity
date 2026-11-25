@@ -1,7 +1,7 @@
 {
  "book": "8-sinf-informatika",
  "kind": "problem",
- "count": 493,
+ "count": 490,
  "items": [
   {
    "kind": "problem",
@@ -2202,15 +2202,6 @@
   {
    "kind": "problem",
    "page": 49,
-   "evidence": "4. Keyingi oynada sayt nomi (masalan, Kitoblar olami), muharrir bo'limidan foydalanish uchun",
-   "book": "8-sinf-informatika",
-   "grade": 8,
-   "prompt": "Keyingi oynada sayt nomi (masalan, Kitoblar olami), muharrir bo'limidan foydalanish uchun",
-   "number": 4
-  },
-  {
-   "kind": "problem",
-   "page": 49,
    "evidence": "5. Platforma o'rnatilgandan keyin Sign In orqali saytga kirish mumkin.",
    "book": "8-sinf-informatika",
    "grade": 8,
@@ -2342,15 +2333,6 @@
    "grade": 8,
    "prompt": "OpenServerni ishga tushiring (Start server).",
    "number": 1
-  },
-  {
-   "kind": "problem",
-   "page": 51,
-   "evidence": "2. Brauzer manzil qatoriga kitoblar/wp-admin yoziladi hamda login va parol yordamida muharrir",
-   "book": "8-sinf-informatika",
-   "grade": 8,
-   "prompt": "Brauzer manzil qatoriga kitoblar/wp-admin yoziladi hamda login va parol yordamida muharrir",
-   "number": 2
   },
   {
    "kind": "problem",
@@ -3944,15 +3926,6 @@
    "grade": 8,
    "prompt": "https://hirelancer.uz/ frilans birja saytida rо'yxatdan о'ting.",
    "number": 6
-  },
-  {
-   "kind": "problem",
-   "page": 103,
-   "evidence": "7. Frilanserlar, Buyurtmalar va Buyurtma qо'shish bо'limlari bilan tanishib chiqing.",
-   "book": "8-sinf-informatika",
-   "grade": 8,
-   "prompt": "Frilanserlar, Buyurtmalar va Buyurtma qо'shish bо'limlari bilan tanishib chiqing.",
-   "number": 7
   },
   {
    "kind": "problem",

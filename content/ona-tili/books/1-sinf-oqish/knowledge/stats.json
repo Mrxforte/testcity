@@ -3,17 +3,25 @@
  "subject": "ona-tili",
  "grade": 1,
  "quality": "text",
- "topic_quality": "pages",
- "topics": 16,
- "pages": 121,
- "entities": 0,
- "entities_by_kind": {},
- "relations": 0,
- "relations_by_type": {},
+ "topic_quality": "sections",
+ "topics": 6,
+ "pages": 94,
+ "entities": 63,
+ "entities_by_kind": {
+  "question": 50,
+  "section": 6,
+  "term": 1,
+  "topic": 6
+ },
+ "relations": 43,
+ "relations_by_type": {
+  "defined_in": 1,
+  "in_topic": 42
+ },
  "seeds": 0,
  "seeds_by_template": {},
  "quiz_items": 0,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 0
+ "topics_covered": 6
 }

@@ -6,36 +6,51 @@
  "source": {
   "file": "source/Ingliz-tili.txt",
   "pages": 160,
-  "chars": 271323
+  "chars": 236860
  },
  "layers": {
   "facts": {
-   "records": 0,
-   "kinds": {},
-   "kinds_total": 0,
-   "pages_with_facts": 0
+   "records": 1990,
+   "kinds": {
+    "caption": 806,
+    "dialogue": 6,
+    "exercise": 827,
+    "figure": 143,
+    "grammar_rule": 64,
+    "passage": 26,
+    "phrase": 32,
+    "section": 20,
+    "vocabulary": 66
+   },
+   "kinds_total": 9,
+   "pages_with_facts": 160
   },
-  "knowledge": {}
+  "knowledge": {
+   "entities": 1705,
+   "relations": 1739,
+   "seeds": 0,
+   "quiz_items": 970
+  }
  },
  "chunks": {
-  "unit": "page_band",
-  "count": 27,
+  "unit": "section",
+  "count": 20,
   "file": "structure/chunks.jsonl",
-  "with_text": false
+  "with_text": true
  },
  "coverage": {
-  "page_coverage": 0.0,
-  "text_page_coverage": 0.0,
-  "fact_kind_coverage": 0.0,
+  "page_coverage": 1.0,
+  "text_page_coverage": 1.0,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 1.0,
+  "fact_kind_coverage": 1.0,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 3
  },
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
-  "ready": false,
-  "blocked": "glyph_cipher"
+  "ready": true
  },
- "quality": "glyph_cipher",
  "edition": {
   "year": 2017,
   "edition": 4,

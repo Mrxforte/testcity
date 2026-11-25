@@ -1,0 +1,5218 @@
+{
+ "book": "10-sinf-matematika",
+ "kind": "problem",
+ "count": 579,
+ "items": [
+  {
+   "kind": "problem",
+   "page": 3,
+   "evidence": "Masalan, {0, 1, 2, 3, 4, 5, 6, 7, 8, 9) - o'nlik sanoq sistemasidagi raqamlar",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "- o'nlik sanoq sistemasidagi raqamlar",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 4,
+   "evidence": "Masalan, A = {1, 2, 3, 4, 5, 6, 7) uchun 4 E A, ammo 9 A.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "uchun 4 E A, ammo 9 A.",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 4,
+   "evidence": "Masalan, {2, 3, 5) {1, 2, 3, 4, 5, 6), chunki birinchi to'plamning hamma",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "{1, 2, 3, 4, 5, 6), chunki birinchi to'plamning hamma",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 5,
+   "evidence": "1) A, B to'plamlarning birlashmasi deb bu to plamlardan kamida bittasining",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "A, B to'plamlarning birlashmasi deb bu to plamlardan kamida bittasining",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 5,
+   "evidence": "Masalan, P ={1, 3, 4} va Q={2, 3, 5) uchun Pu Q ={1, 2, 3, 4, 5).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "uchun Pu Q ={1, 2, 3, 4, 5).",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 5,
+   "evidence": "2) A, B to'plamlarning kesishmasi deb bu to 'plamlarning umumiy elementlaridan tashkil topgan to'plamga aytiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "A, B to'plamlarning kesishmasi deb bu to 'plamlarning umumiy elementlaridan tashkil topgan to'plamga aytiladi.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 5,
+   "evidence": "quyidagilarni aniqlang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "quyidagilarni aniqlang:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 5,
+   "evidence": "b) to'plamlarni toping:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "b) to'plamlarni toping:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 5,
+   "evidence": "E, , belgilardan foydalanib, yozing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "E, , belgilardan foydalanib, yozing:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 5,
+   "evidence": "c) {2, 5) to'plam {1, 2, 3, 4, 5, 6} to'plamning qism to'plami;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "to'plam {1, 2, 3, 4, 5, 6} to'plamning qism to'plami;",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 6,
+   "evidence": "c) A = {1, 3, 5, 7), B = {1, 2, 3, 4, 5, 6, 7, 8, 9) to'plamlar uchun",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "to'plamlar uchun",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 6,
+   "evidence": "A U B va A B larni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "A U B va A B larni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 6,
+   "evidence": "To'plamlarning elementlari sonini toping:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "To'plamlarning elementlari sonini toping:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 6,
+   "evidence": "To'plamlarning chekli yoki cheksiz ekanini aniqlang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "To'plamlarning chekli yoki cheksiz ekanini aniqlang:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 6,
+   "evidence": "Ko'rinib turibdiki, B = [-2, 4) va u cheksiz, bunda n(B) = oo.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va u cheksiz, bunda n(B) = oo.",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 6,
+   "evidence": "c) n(A) ni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "c) n(A) ni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 7,
+   "evidence": "Quyidagi to'plamlarni yozing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Quyidagi to'plamlarni yozing:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 7,
+   "evidence": "yozing. Ular nechta?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "yozing. Ular nechta?",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 7,
+   "evidence": "A = (2, 5, 8, 9) va B = {8, 9);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va B = {8, 9);",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 8,
+   "evidence": "C' ni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "C' ni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 8,
+   "evidence": "B = { x I -3 < x < 2, x E Z} bo'lsa, quyidagi to'plam elementlarini yozing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "B = { x I -3 < x < 2, x E Z} bo'lsa, quyidagi to'plam elementlarini yozing:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 8,
+   "evidence": "B = { x I 5 < x < 8, x E Z} bo'lsa, qo'yidagilarni toping:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "B = { x I 5 < x < 8, x E Z} bo'lsa, qo'yidagilarni toping:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 8,
+   "evidence": "n(U) = 15, n(P) = 6, n(Q) = 4 bo'lsa, quyidagilarni toping:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "n(U) = 15, n(P) = 6, n(Q) = 4 bo'lsa, quyidagilarni toping:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 9,
+   "evidence": "a) P,Q to'plamlar elementlarini yozing;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) P,Q to'plamlar elementlarini yozing;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 9,
+   "evidence": "b) P n Q ni toping;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "b) P n Q ni toping;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 9,
+   "evidence": "c) P U Qni toping;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "c) P U Qni toping;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 9,
+   "evidence": "a) P to'plam elementlarini yozing;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) P to'plam elementlarini yozing;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 9,
+   "evidence": "c) P U Q ni toping;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "c) P U Q ni toping;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 9,
+   "evidence": "a) P, Q to'plamlarning elementlarini yozing;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) P, Q to'plamlarning elementlarini yozing;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 10,
+   "evidence": "a) C, D to'plamlarning elementlarini yozing;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) C, D to'plamlarning elementlarini yozing;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 10,
+   "evidence": "b) C n D ni toping;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "b) C n D ni toping;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 10,
+   "evidence": "c) C U D ni toping;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "c) C U D ni toping;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 10,
+   "evidence": "a) P, Q, R to'plamlarning elementlarini yozing;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) P, Q, R to'plamlarning elementlarini yozing;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 10,
+   "evidence": "larni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "larni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 10,
+   "evidence": "21. U = N, A = (4 sonining 40 dan kichik bo'lgan karralilari),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "U = N, A = (4 sonining 40 dan kichik bo'lgan karralilari),",
+   "number": 21
+  },
+  {
+   "kind": "problem",
+   "page": 10,
+   "evidence": "a) A, B, C to'plamlarning elementlarini yozing;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) A, B, C to'plamlarning elementlarini yozing;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 10,
+   "evidence": "c) A U B U C ni toping;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "c) A U B U C ni toping;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 10,
+   "evidence": "To'plamlarning elementlarini yozing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "To'plamlarning elementlarini yozing:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 12,
+   "evidence": "6-misol. U = {1, 2, 3, 4, 5, 6, 7, 8) bo'lsa, quyidagi to'plamlarni Venn",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "bo'lsa, quyidagi to'plamlarni Venn",
+   "number": 8
+  },
+  {
+   "kind": "problem",
+   "page": 12,
+   "evidence": "23. A, B to'plamlarni Venn diagrammasida tasvirlang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "A, B to'plamlarni Venn diagrammasida tasvirlang:",
+   "number": 23
+  },
+  {
+   "kind": "problem",
+   "page": 12,
+   "evidence": "A = (2, 4, 5, 6) va B = {1, 4, 6, 7);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va B = {1, 4, 6, 7);",
+   "number": 6
+  },
+  {
+   "kind": "problem",
+   "page": 12,
+   "evidence": "A = (3, 4, 5, 7) va B = (3, 5).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va B = (3, 5).",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 12,
+   "evidence": "a) A, B to'plamlarning elementlarini yozing;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) A, B to'plamlarning elementlarini yozing;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 12,
+   "evidence": "c) A N B va A U B to'plamlarni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "c) A N B va A U B to'plamlarni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 12,
+   "evidence": "b) A N B va A U B to'plamlarni toping;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "b) A N B va A U B to'plamlarni toping;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 13,
+   "evidence": "Quyidagi to'plamlarning elementlarini yozing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Quyidagi to'plamlarning elementlarini yozing:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 13,
+   "evidence": "b) Quyidagilarni toping:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "b) Quyidagilarni toping:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 16,
+   "evidence": "33. Mulohazalarning inkorini yozing. Bu mulohaza va uning inkori rostyolg'onligini aniqlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazalarning inkorini yozing. Bu mulohaza va uning inkori rostyolg'onligini aniqlang.",
+   "number": 33
+  },
+  {
+   "kind": "problem",
+   "page": 16,
+   "evidence": "x, y E R bo'lsin. Mulohazalarning inkorini yozing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x, y E R bo'lsin. Mulohazalarning inkorini yozing:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 16,
+   "evidence": "inkorini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "inkorini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 16,
+   "evidence": "Mulohazaning inkorini tuzing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazaning inkorini tuzing:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 17,
+   "evidence": "Mulohazaning inkorini tuzing.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazaning inkorini tuzing.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 17,
+   "evidence": "p va p ning rostlik to'plamlarini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "p va p ning rostlik to'plamlarini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 17,
+   "evidence": "37. Mulohazalarning inkorini tuzing, Venn diagrammasida tasvirlang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazalarning inkorini tuzing, Venn diagrammasida tasvirlang:",
+   "number": 37
+  },
+  {
+   "kind": "problem",
+   "page": 18,
+   "evidence": "tasvirlang va -p inkorning rostlik to'plami elementlarini yozing.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tasvirlang va -p inkorning rostlik to'plami elementlarini yozing.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 18,
+   "evidence": "tasvirlang va inkorning rostlik to'plami elementlarini yozing.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tasvirlang va inkorning rostlik to'plami elementlarini yozing.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 19,
+   "evidence": "Quyidagi mulohazalarning konyunksiyasini yozing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Quyidagi mulohazalarning konyunksiyasini yozing:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 19,
+   "evidence": "pAq mulohazaning rost-yolg'on ekanligini aniqlang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "pAq mulohazaning rost-yolg'on ekanligini aniqlang:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 20,
+   "evidence": "44. pVq mulohazaning rost-yolgon ekanligini aniqlang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "pVq mulohazaning rost-yolgon ekanligini aniqlang:",
+   "number": 44
+  },
+  {
+   "kind": "problem",
+   "page": 20,
+   "evidence": "45. pVq mulohazaning rost-yolg'on ekanligini aniqlang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "pVq mulohazaning rost-yolg'on ekanligini aniqlang:",
+   "number": 45
+  },
+  {
+   "kind": "problem",
+   "page": 20,
+   "evidence": "46. U= ( x I 1 ≤ x ≤ 20, x E Z) uchun:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "U= ( x I 1 ≤ x ≤ 20, x E Z) uchun:",
+   "number": 46
+  },
+  {
+   "kind": "problem",
+   "page": 20,
+   "evidence": "47. U= { x| 1 ≤x≤ 12, x E Z) uchun:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "U= { x| 1 ≤x≤ 12, x E Z) uchun:",
+   "number": 47
+  },
+  {
+   "kind": "problem",
+   "page": 20,
+   "evidence": "48. x: Sardor ertaga suzishga boradi;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x: Sardor ertaga suzishga boradi;",
+   "number": 48
+  },
+  {
+   "kind": "problem",
+   "page": 21,
+   "evidence": "50. Mulohazalar Sardorning taxminiy kun tartibini belgilaydi:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazalar Sardorning taxminiy kun tartibini belgilaydi:",
+   "number": 50
+  },
+  {
+   "kind": "problem",
+   "page": 21,
+   "evidence": "1. Salim uyda emas.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Salim uyda emas.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 21,
+   "evidence": "2. Mablag\" osonlikcha topilmaydi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mablag\" osonlikcha topilmaydi.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 21,
+   "evidence": "3. Rashidning kitob o'qiyotganligi noto'g'ri.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Rashidning kitob o'qiyotganligi noto'g'ri.",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 21,
+   "evidence": "4. Maryam Buxorodan ekanligi yo'lg'on.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Maryam Buxorodan ekanligi yo'lg'on.",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 21,
+   "evidence": "5. Akmal va Sunnat ikkalasi o'qituvchi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Akmal va Sunnat ikkalasi o'qituvchi.",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 21,
+   "evidence": "6. Bobir hamda A'lo sport bilan shug'ullanadi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Bobir hamda A'lo sport bilan shug'ullanadi.",
+   "number": 6
+  },
+  {
+   "kind": "problem",
+   "page": 21,
+   "evidence": "7. Bobir kuchli, ammo A'lo undan kuchliroq.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Bobir kuchli, ammo A'lo undan kuchliroq.",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 21,
+   "evidence": "8. Barcha media (axborot) vositalari qarshi bo'lsa",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Barcha media (axborot) vositalari qarshi bo'lsa",
+   "number": 8
+  },
+  {
+   "kind": "problem",
+   "page": 21,
+   "evidence": "10. Ra'no yoki metroda yoki avtobusda keladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Ra'no yoki metroda yoki avtobusda keladi.",
+   "number": 10
+  },
+  {
+   "kind": "problem",
+   "page": 21,
+   "evidence": "11. Bobir yoki A'lo sportning bu turini tanladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Bobir yoki A'lo sportning bu turini tanladi.",
+   "number": 11
+  },
+  {
+   "kind": "problem",
+   "page": 22,
+   "evidence": "1-misol. p V -q mulohazaning rostlik jadvalini tuzing.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1-misol. p V -q mulohazaning rostlik jadvalini tuzing.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 22,
+   "evidence": "2-misol. p v -p mulohaza tavtologiya ekanligini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "2-misol. p v -p mulohaza tavtologiya ekanligini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 23,
+   "evidence": "51. Mulohazalar uchun rostlik jadvallarini tuzing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazalar uchun rostlik jadvallarini tuzing:",
+   "number": 51
+  },
+  {
+   "kind": "problem",
+   "page": 23,
+   "evidence": "52. Mulohazalar tavtologiya bo'ladimi:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazalar tavtologiya bo'ladimi:",
+   "number": 52
+  },
+  {
+   "kind": "problem",
+   "page": 23,
+   "evidence": "53. Mantiqiy tengkuchliliklarni isbotlang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mantiqiy tengkuchliliklarni isbotlang:",
+   "number": 53
+  },
+  {
+   "kind": "problem",
+   "page": 23,
+   "evidence": "54. Mulohazalar berilgan bo'lsin:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazalar berilgan bo'lsin:",
+   "number": 54
+  },
+  {
+   "kind": "problem",
+   "page": 23,
+   "evidence": "kuchli ekanligini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "kuchli ekanligini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 24,
+   "evidence": "1. pA -q: \"Anora kinofilmlarni ko'p ko'radi, Barno esa yo'q\".",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "pA -q: \"Anora kinofilmlarni ko'p ko'radi, Barno esa yo'q\".",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 24,
+   "evidence": "2. p= -q: \"Anora kinofilmlarni ko'p ko'rsa, Barno kinofilmlarni ko'p",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "p= -q: \"Anora kinofilmlarni ko'p ko'rsa, Barno kinofilmlarni ko'p",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 24,
+   "evidence": "3. p=(r V s): \"Barno kinofilmlarni ko'p ko'rsa, u yoki imtihondan o'ta olmaydi",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "p=(r V s): \"Barno kinofilmlarni ko'p ko'rsa, u yoki imtihondan o'ta olmaydi",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 24,
+   "evidence": "4. (pA -s) = r: \"Barno kinofilmlarni ko'p ko'rsa va mo'jiza ro'y bermasa, u",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(pA -s) = r: \"Barno kinofilmlarni ko'p ko'rsa va mo'jiza ro'y bermasa, u",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 24,
+   "evidence": "5. (qAs) V r: \"Yoki Barno kinofilmlarni ko'p ko'radi va mo'jiza ro'y beradi,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(qAs) V r: \"Yoki Barno kinofilmlarni ko'p ko'radi va mo'jiza ro'y beradi,",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 25,
+   "evidence": "56. Quyidagi implikativ mulohazalarda zaruriy va yetarli shartlarni aniqlang va",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Quyidagi implikativ mulohazalarda zaruriy va yetarli shartlarni aniqlang va",
+   "number": 56
+  },
+  {
+   "kind": "problem",
+   "page": 25,
+   "evidence": "57. p→q mulohazani tabiy tilda ifodalang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "p→q mulohazani tabiy tilda ifodalang:",
+   "number": 57
+  },
+  {
+   "kind": "problem",
+   "page": 25,
+   "evidence": "mulohazalarning rostlik jadvallarini tuzing.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "mulohazalarning rostlik jadvallarini tuzing.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 25,
+   "evidence": "59. Mulohazalarni simvolik shaklda ifodalang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazalarni simvolik shaklda ifodalang:",
+   "number": 59
+  },
+  {
+   "kind": "problem",
+   "page": 26,
+   "evidence": "60. Rostlik jadvallarini tuzib,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Rostlik jadvallarini tuzib,",
+   "number": 60
+  },
+  {
+   "kind": "problem",
+   "page": 26,
+   "evidence": "pq = (p^q)v(-p^-q) ekanligini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "pq = (p^q)v(-p^-q) ekanligini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 26,
+   "evidence": "q = p mulohazaga mantiqiy tengkuchli mulohazani toping:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "q = p mulohazaga mantiqiy tengkuchli mulohazani toping:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 26,
+   "evidence": "62. Mulohazalardan qaysilari doimo rost, doimo yolg'on bo'ladi?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazalardan qaysilari doimo rost, doimo yolg'on bo'ladi?",
+   "number": 62
+  },
+  {
+   "kind": "problem",
+   "page": 27,
+   "evidence": "kontrapozitsiyasini tuzing.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "kontrapozitsiyasini tuzing.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 27,
+   "evidence": "kontrapozitsiyani tuzing.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "kontrapozitsiyani tuzing.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 27,
+   "evidence": "63. Konversiya va inversiyani tuzing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Konversiya va inversiyani tuzing:",
+   "number": 63
+  },
+  {
+   "kind": "problem",
+   "page": 28,
+   "evidence": "64. Quyidagi mulohazalarning kontrapozitsiyalarini tuzing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Quyidagi mulohazalarning kontrapozitsiyalarini tuzing:",
+   "number": 64
+  },
+  {
+   "kind": "problem",
+   "page": 28,
+   "evidence": "kontrapozitsiyasini tuzing;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "kontrapozitsiyasini tuzing;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 28,
+   "evidence": "66. Mulohazalarning kontrapozitsiyalarini tuzing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazalarning kontrapozitsiyalarini tuzing:",
+   "number": 66
+  },
+  {
+   "kind": "problem",
+   "page": 28,
+   "evidence": "67. p: Uy eng ko'pi bilan 3 ta derazali bo'ladi,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "p: Uy eng ko'pi bilan 3 ta derazali bo'ladi,",
+   "number": 67
+  },
+  {
+   "kind": "problem",
+   "page": 28,
+   "evidence": "a) konversiya, inversiya va kontrapozitsiyani tuzing;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) konversiya, inversiya va kontrapozitsiyani tuzing;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 28,
+   "evidence": "uchun rost-yolg'onlikni aniqlang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "uchun rost-yolg'onlikni aniqlang:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 29,
+   "evidence": "68. Diagrammada W - sust o'zlashtiradigan",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Diagrammada W - sust o'zlashtiradigan",
+   "number": 68
+  },
+  {
+   "kind": "problem",
+   "page": 29,
+   "evidence": "P(2), P(), P(-) mulohazalarning rost-yolg'onligini aniqlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "P(2), P(), P(-) mulohazalarning rost-yolg'onligini aniqlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 30,
+   "evidence": "3-misol. m E Z, m?≥m mulohaza rost ekanligini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "3-misol. m E Z, m?≥m mulohaza rost ekanligini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 31,
+   "evidence": "ko'rsatish mumkin (mustaqil ravishda misollar tuzing).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ko'rsatish mumkin (mustaqil ravishda misollar tuzing).",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 31,
+   "evidence": "69. Mulohazalarni predikatlar va kvantorlar yordamida ifodalang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazalarni predikatlar va kvantorlar yordamida ifodalang:",
+   "number": 69
+  },
+  {
+   "kind": "problem",
+   "page": 31,
+   "evidence": "Shu mulohazalarning inkorini tuzing-chi?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Shu mulohazalarning inkorini tuzing-chi?",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 34,
+   "evidence": "I-misol. Quyidagi hukmning noto'g'riligini isbotlang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "I-misol. Quyidagi hukmning noto'g'riligini isbotlang:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 35,
+   "evidence": "75. Quyidagi hukmni qaraylik:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Quyidagi hukmni qaraylik:",
+   "number": 75
+  },
+  {
+   "kind": "problem",
+   "page": 35,
+   "evidence": "a) hukmning mantiqiy shaklini yozing;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) hukmning mantiqiy shaklini yozing;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 35,
+   "evidence": "b) hukmning to'g'ri ekanligini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "b) hukmning to'g'ri ekanligini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 35,
+   "evidence": "76. Hukmlarning mantiqiy shaklini yozing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Hukmlarning mantiqiy shaklini yozing:",
+   "number": 76
+  },
+  {
+   "kind": "problem",
+   "page": 35,
+   "evidence": "ekanligini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ekanligini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 35,
+   "evidence": "77. Mulohazalarni hukm shaklida yozing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazalarni hukm shaklida yozing:",
+   "number": 77
+  },
+  {
+   "kind": "problem",
+   "page": 37,
+   "evidence": "Oxirgi tenglikning o'ng va chap qisimlarini umumiy (5-4-1) ko'paytuvchiga",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ko'paytuvchiga",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 37,
+   "evidence": "△ Bu yerdagi qilinayotgan asosiy \"xatolik\" 2-2-(5-4-1)=5·(5-4-1) tenglikning ikki qismini nolga teng bo'lgan (5-4-1) ko'paytuvchiga qisqartirishda.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tenglikning ikki qismini nolga teng bo'lgan (5-4-1) ko'paytuvchiga qisqartirishda.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 39,
+   "evidence": "a) n(A U B) ni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) n(A U B) ni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 40,
+   "evidence": "Diagrammadan foydalanib, quyidagi to'plamlar elementlari sonini toping:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Diagrammadan foydalanib, quyidagi to'plamlar elementlari sonini toping:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 40,
+   "evidence": "85. n(U)=26, n(A)=11, n(B)=12 va n(A n B)=8 bo'lsa:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "n(U)=26, n(A)=11, n(B)=12 va n(A n B)=8 bo'lsa:",
+   "number": 85
+  },
+  {
+   "kind": "problem",
+   "page": 40,
+   "evidence": "a) n(A U B) ni toping;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) n(A U B) ni toping;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 40,
+   "evidence": "a) n(N); b) n(M u M)) ni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) n(N); b) n(M u M)) ni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 41,
+   "evidence": "87. n(U)=50, n(S)=30, n(R)=25 va n(R U S)=48 bo'1sa:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "n(U)=50, n(S)=30, n(R)=25 va n(R U S)=48 bo'1sa:",
+   "number": 87
+  },
+  {
+   "kind": "problem",
+   "page": 42,
+   "evidence": "91. Venn diagrammasidan foydalanib,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Venn diagrammasidan foydalanib,",
+   "number": 91
+  },
+  {
+   "kind": "problem",
+   "page": 43,
+   "evidence": "93. Xalqaro anjumanda 58 nafar ishtirokchilar turli tillarda, jumladan 28 nafari arab, 27 nafari xitoy, 39 nafari esa ingliz tilida muloqot qila oladilar.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Xalqaro anjumanda 58 nafar ishtirokchilar turli tillarda, jumladan 28 nafari arab, 27 nafari xitoy, 39 nafari esa ingliz tilida muloqot qila oladilar.",
+   "number": 93
+  },
+  {
+   "kind": "problem",
+   "page": 43,
+   "evidence": "94. Quyidagi mulohazalarning inkorini tuzing:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Quyidagi mulohazalarning inkorini tuzing:",
+   "number": 94
+  },
+  {
+   "kind": "problem",
+   "page": 44,
+   "evidence": "Mulohazalarni mantiqiy bog' lovchilar yordamida ifodalang va rost-yolg'onligini aniqlang (105-117):",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mulohazalarni mantiqiy bog' lovchilar yordamida ifodalang va rost-yolg'onligini aniqlang (105-117):",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 45,
+   "evidence": "115. Men yo maktabga boraman, yo meni onam urishadi. Men maktabga bormayman. Demak, meni onam albatta urishadi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Men yo maktabga boraman, yo meni onam urishadi. Men maktabga bormayman. Demak, meni onam albatta urishadi.",
+   "number": 115
+  },
+  {
+   "kind": "problem",
+   "page": 45,
+   "evidence": "116. Agar men masalani bexato yechsam, olingan natija darslikdagi javob bilan bir xil bo'ladi. Mening natijam bilan darslikdagi javob farqlanmoqda.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Agar men masalani bexato yechsam, olingan natija darslikdagi javob bilan bir xil bo'ladi. Mening natijam bilan darslikdagi javob farqlanmoqda.",
+   "number": 116
+  },
+  {
+   "kind": "problem",
+   "page": 45,
+   "evidence": "117. Fan murakkab emas yoki u yaxshi o'qitilmoqda. Agar fan murakkab bo'1-",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Fan murakkab emas yoki u yaxshi o'qitilmoqda. Agar fan murakkab bo'1-",
+   "number": 117
+  },
+  {
+   "kind": "problem",
+   "page": 45,
+   "evidence": "Rostlik jadvallari yordamida quyidagi mulohazalarning turini aniqlang va",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Rostlik jadvallari yordamida quyidagi mulohazalarning turini aniqlang va",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 45,
+   "evidence": "rost-yolg'onligini aniqlang:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "rost-yolg'onligini aniqlang:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 45,
+   "evidence": "123. Hech qanday metall gaz emas. Ayrim moddalar metallar. Demak, ayrim",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Hech qanday metall gaz emas. Ayrim moddalar metallar. Demak, ayrim",
+   "number": 123
+  },
+  {
+   "kind": "problem",
+   "page": 45,
+   "evidence": "126. Barcha alpinistlar dovyurak. Ayrim alpinistlar erkaklar. Demak, ayrim",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Barcha alpinistlar dovyurak. Ayrim alpinistlar erkaklar. Demak, ayrim",
+   "number": 126
+  },
+  {
+   "kind": "problem",
+   "page": 46,
+   "evidence": "129. Barcha kromanyonlar - agressiv (tajovuskor). Birorta neandertal kromanyon emas. Demak, hech qanday neandertal agressiv emas.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Barcha kromanyonlar - agressiv (tajovuskor). Birorta neandertal kromanyon emas. Demak, hech qanday neandertal agressiv emas.",
+   "number": 129
+  },
+  {
+   "kind": "problem",
+   "page": 46,
+   "evidence": "130. Ayrim sut emizuvchilar - kitlar. Barcha kitlar - yirik hayvonlar. Demak,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Ayrim sut emizuvchilar - kitlar. Barcha kitlar - yirik hayvonlar. Demak,",
+   "number": 130
+  },
+  {
+   "kind": "problem",
+   "page": 47,
+   "evidence": "bo'luvchilari) bo'lsa, A N B to'plam elementlarini yozing .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "bo'luvchilari) bo'lsa, A N B to'plam elementlarini yozing .",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 47,
+   "evidence": "Hukmlarning mantiqiy shakllarini yozing. Bu hukmlarning to' g'ri",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Hukmlarning mantiqiy shakllarini yozing. Bu hukmlarning to' g'ri",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 47,
+   "evidence": "elementlarini yozing .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "elementlarini yozing .",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 47,
+   "evidence": "Hukmlarning mantiqiy shakllarini yozing. Bu hukmlarning to' g'rinoto'g'riligini tekshiring. Barcha o'qituvchilar ilmga chanqoq.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Hukmlarning mantiqiy shakllarini yozing. Bu hukmlarning to' g'rinoto'g'riligini tekshiring. Barcha o'qituvchilar ilmga chanqoq.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 48,
+   "evidence": "17. -2 000 000-3 = 1 020 000 so'm tolanishi lozim.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "-2 000 000-3 = 1 020 000 so'm tolanishi lozim.",
+   "number": 17
+  },
+  {
+   "kind": "problem",
+   "page": 49,
+   "evidence": "to'lovni hisoblang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "to'lovni hisoblang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 52,
+   "evidence": "kreditorga to'lanadigan foiz to'lovini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "kreditorga to'lanadigan foiz to'lovini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 53,
+   "evidence": "bilan 3 yilda to'lash sharti ostida olingan bo'lsa, yakuniy balansni hisoblang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "bilan 3 yilda to'lash sharti ostida olingan bo'lsa, yakuniy balansni hisoblang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 55,
+   "evidence": "Qurilish uskunasi 2400 funt sterling narxda sotib olingan. Agar amortizatsiya normasi 15% deb belgilangan bo'lsa, uning 6 yildan keyingi qiymatini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Qurilish uskunasi 2400 funt sterling narxda sotib olingan. Agar amortizatsiya normasi 15% deb belgilangan bo'lsa, uning 6 yildan keyingi qiymatini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 56,
+   "evidence": "hisoblansa, umumiy murakkab foiz to'lovini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "hisoblansa, umumiy murakkab foiz to'lovini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 56,
+   "evidence": "17. Maks 8500 AQSh dollari miqdoridagi bank depozitiga pul qo'ydi. Yillik",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Maks 8500 AQSh dollari miqdoridagi bank depozitiga pul qo'ydi. Yillik",
+   "number": 17
+  },
+  {
+   "kind": "problem",
+   "page": 57,
+   "evidence": "eskirish natijasida uning narxi 28500 AQSh dollariga teng. Uskunaning yillik amortizatsiya normasini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "eskirish natijasida uning narxi 28500 AQSh dollariga teng. Uskunaning yillik amortizatsiya normasini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 58,
+   "evidence": "1) x + 2=3 va x + 5= 6;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x + 2=3 va x + 5= 6;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 58,
+   "evidence": "A 1) Ikkala tenglama bir hil ildizga ega: x=1. Boshqa ildizlar yo'q bo'lgani uchun",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Ikkala tenglama bir hil ildizga ega: x=1. Boshqa ildizlar yo'q bo'lgani uchun",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 58,
+   "evidence": "2) Birinchi tenglama 0 ildiziga ega, ikkinchisi esa bunday ildizga ega emas.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Birinchi tenglama 0 ildiziga ega, ikkinchisi esa bunday ildizga ega emas.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 59,
+   "evidence": "Demak, (1) tenglamani yechish uchun Q(x)#0 va P(x)=0 shartlarni bir vaqtda",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tenglamani yechish uchun Q(x)#0 va P(x)=0 shartlarni bir vaqtda",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 59,
+   "evidence": "2-misol. Tenglamani yeching:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "2-misol. Tenglamani yeching:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 59,
+   "evidence": "^ 1) x2-2x+1=0 tenglama yagona x=1 ildizga ega. x=1 bo'lganda maxraj noldan",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x2-2x+1=0 tenglama yagona x=1 ildizga ega. x=1 bo'lganda maxraj noldan",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 59,
+   "evidence": "2) x2-2x+3=0 kvadrat tenglama yechimga ega emas, chunki D=1-3=-2<0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x2-2x+3=0 kvadrat tenglama yechimga ega emas, chunki D=1-3=-2<0.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 59,
+   "evidence": "3) 2x2-5x+3=0 tenglama kvadrat tenglamadir.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "2x2-5x+3=0 tenglama kvadrat tenglamadir.",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 59,
+   "evidence": "4) (x-1)(x+2)=0 tenglama 1 va -2 ikkita ildizlarga ega. Ammo 1 soni (x-1)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(x-1)(x+2)=0 tenglama 1 va -2 ikkita ildizlarga ega. Ammo 1 soni (x-1)",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 60,
+   "evidence": "tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tenglamani yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 60,
+   "evidence": "Agar x=2 bo'lsa, maxraj x(2-x) = 2(2-2) = 0. Ya'ni x=2 berilgan tenglamaning",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "= 0. Ya'ni x=2 berilgan tenglamaning",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 60,
+   "evidence": "Agar x=4 bo'lsa, maxraj x(2-x) = 4(2-4) ± 0. Ya'ni x=4 berilgan tenglamaning",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "± 0. Ya'ni x=4 berilgan tenglamaning",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 60,
+   "evidence": "△ (x-2)(x-4) = (x+2)(x+3);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "= (x+2)(x+3);",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 61,
+   "evidence": "5-misol. Tenglamani yeching:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "5-misol. Tenglamani yeching:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 61,
+   "evidence": "2) Ravshanki, x=0 soni tenglamani qanoatlantiradi. x#0 bo'lsin. Tenglamaning",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Ravshanki, x=0 soni tenglamani qanoatlantiradi. x#0 bo'lsin. Tenglamaning",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 62,
+   "evidence": "6-misol. Sistemani yeching:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "6-misol. Sistemani yeching:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 62,
+   "evidence": "Birinchi sistema (3, 2), (-3, -2) yechimlarga ega, ikkinchi sistema esa yechimga ega emas.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "yechimlarga ega, ikkinchi sistema esa yechimga ega emas.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 62,
+   "evidence": "2) a=xy, b = ≤ belgilash kiritaylik.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a=xy, b = ≤ belgilash kiritaylik.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 63,
+   "evidence": "1. Ratsional tenglamaga ta'rif bering.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Ratsional tenglamaga ta'rif bering.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 63,
+   "evidence": "2. Tengkuchli tenglamalarga ta'rif bering.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tengkuchli tenglamalarga ta'rif bering.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 63,
+   "evidence": "3. Tengkuchli tenglamalar sistemasiga misol keltiring.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tengkuchli tenglamalar sistemasiga misol keltiring.",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 63,
+   "evidence": "Tenglamalarni yeching (1-2):",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tenglamalarni yeching (1-2):",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 63,
+   "evidence": "3. Tengkuchli tenglamalarni ko'rsating:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tengkuchli tenglamalarni ko'rsating:",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 63,
+   "evidence": "Tenglamalar sistemasini yeching (4-7):",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tenglamalar sistemasini yeching (4-7):",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 64,
+   "evidence": "1-misol. 4+ 2x-x? = x-2 tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1-misol. 4+ 2x-x? = x-2 tenglamani yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 65,
+   "evidence": "2-misol. (x2 + 3x -10)/x+ 4 = 0 tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "2-misol. (x2 + 3x -10)/x+ 4 = 0 tenglamani yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 65,
+   "evidence": "3-misol. (x -3)Vx2 - 5x + 4 = 2x -6 tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "3-misol. (x -3)Vx2 - 5x + 4 = 2x -6 tenglamani yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 65,
+   "evidence": "4-misol. /x2 + 8x-8 = 3/2x-1 tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "4-misol. /x2 + 8x-8 = 3/2x-1 tenglamani yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 66,
+   "evidence": "5-misol. /x?2-2 - /x tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "5-misol. /x?2-2 - /x tenglamani yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 66,
+   "evidence": "4 tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "4 tenglamani yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 66,
+   "evidence": "7-misol. x? +3x + x? + 3x = 6 tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "7-misol. x? +3x + x? + 3x = 6 tenglamani yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 67,
+   "evidence": "tenglamalar sistemasini yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tenglamalar sistemasini yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 67,
+   "evidence": "Bu sistemadan (4; 9) va (9; 4) yechimlarni topamiz.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va (9; 4) yechimlarni topamiz.",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 67,
+   "evidence": "Bundan (l; 8) va (8; 1) yechimlarini topamiz.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va (8; 1) yechimlarini topamiz.",
+   "number": 8
+  },
+  {
+   "kind": "problem",
+   "page": 67,
+   "evidence": "Tekislikda A(3; 4) va B(-2; 5) nuqtalardan teng uzoqlikda joylashgan C(x; 0)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va B(-2; 5) nuqtalardan teng uzoqlikda joylashgan C(x; 0)",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 67,
+   "evidence": "nuqtani toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "nuqtani toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 68,
+   "evidence": "Tekislikda A(-1; 2) va B(3; -4) nuqtalardan teng uzoqlikda joylashgan va y=3x",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va B(3; -4) nuqtalardan teng uzoqlikda joylashgan va y=3x",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 68,
+   "evidence": "to'g'ri chiziqda yotuvchi nuqtani toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "to'g'ri chiziqda yotuvchi nuqtani toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 68,
+   "evidence": "1. Irratsional tenglamaga ta'rif bering va misol keltiring.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Irratsional tenglamaga ta'rif bering va misol keltiring.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 68,
+   "evidence": "2. Tengkuchli irratsional tenglamaga ta'rif bering.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tengkuchli irratsional tenglamaga ta'rif bering.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 68,
+   "evidence": "Tenglamani yeching (10-19):",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tenglamani yeching (10-19):",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 69,
+   "evidence": "Tenglamalar sistemasini yeching (20-23):",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tenglamalar sistemasini yeching (20-23):",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 69,
+   "evidence": "Tekislikda A(5; 7) va B(-3; 4) nuqtalardan teng uzoqlikda joylashgan C(x; 0)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va B(-3; 4) nuqtalardan teng uzoqlikda joylashgan C(x; 0)",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 69,
+   "evidence": "nuqtani toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "nuqtani toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 69,
+   "evidence": "Tekislikda A(5; 9) va B(-6; 7) nuqtalardan teng uzoqlikda joylashgan C(x; O)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va B(-6; 7) nuqtalardan teng uzoqlikda joylashgan C(x; O)",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 70,
+   "evidence": "tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tenglamani yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 70,
+   "evidence": "3-misol. 52x-1 + 5*+1 = 250 tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "3-misol. 52x-1 + 5*+1 = 250 tenglamani yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 70,
+   "evidence": "4-misol. 9* +6* = 2 .4* tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "4-misol. 9* +6* = 2 .4* tenglamani yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 71,
+   "evidence": "t > 0 deb, oxirgi tenglamani t? +t -2 = 0. ko'rinishga keltiramiz. Bu",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ko'rinishga keltiramiz. Bu",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 71,
+   "evidence": "(/2 + 3) = 4 tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "= 4 tenglamani yeching.",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 71,
+   "evidence": "/2+ V3) =t >0 deylik. Bundan =+t = 4, ya'ni t? - 4t +1 = 0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "=t >0 deylik. Bundan =+t = 4, ya'ni t? - 4t +1 = 0.",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 71,
+   "evidence": "6-misol. 6* + 6*+1 = 2* + 2*+1 + 2*+2 tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "6-misol. 6* + 6*+1 = 2* + 2*+1 + 2*+2 tenglamani yeching.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 72,
+   "evidence": "7-misol. Tenglamalar sistemasini yeching:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "7-misol. Tenglamalar sistemasini yeching:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 72,
+   "evidence": "8-misol. Tenglamalar sistemasini yeching: [27x+3y =8.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "8-misol. Tenglamalar sistemasini yeching: [27x+3y =8.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 72,
+   "evidence": "Chiziqli tenglamalar sistemasining 2-tenglamasini (-2) ga ko'paytirib 1-tenglamaga qo'shsak, -9x=-4 tenglamani hosil qilamiz. Bundan x=",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ga ko'paytirib 1-tenglamaga qo'shsak, -9x=-4 tenglamani hosil qilamiz. Bundan x=",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 72,
+   "evidence": "9-misol. Tenglamalar sistemasini yeching:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "9-misol. Tenglamalar sistemasini yeching:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 72,
+   "evidence": "u=4, v=5. U holda 4x=4 va 5v=5 tenglamalarni hosil qilamiz. Bu yerdan x=1,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "U holda 4x=4 va 5v=5 tenglamalarni hosil qilamiz. Bu yerdan x=1,",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 73,
+   "evidence": "Tenglamani yeching (26-35):",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tenglamani yeching (26-35):",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 73,
+   "evidence": "b) 5.23(-1) -3.25-3x +7= 0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "-3.25-3x +7= 0.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 73,
+   "evidence": "qo'yilgan ekanini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "qo'yilgan ekanini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 73,
+   "evidence": "Tenglamalar sistemasini yeching (40-43):",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tenglamalar sistemasini yeching (40-43):",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 74,
+   "evidence": "1) x=a da f(x) ifodaning f.=f(a) qiymati hisoblanadi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x=a da f(x) ifodaning f.=f(a) qiymati hisoblanadi.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 74,
+   "evidence": "2) kesma teng ikkiga bo'linadi, ya'ni x=(b-a)/2 hisoblanadi;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "kesma teng ikkiga bo'linadi, ya'ni x=(b-a)/2 hisoblanadi;",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 74,
+   "evidence": "3) f(x) ifodaning x=(b-a)/2 dagi f, qiymati hisoblanadi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "f(x) ifodaning x=(b-a)/2 dagi f, qiymati hisoblanadi.",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 74,
+   "evidence": "4) f:f>0 shart tekshiriladi;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "f:f>0 shart tekshiriladi;",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 74,
+   "evidence": "5) agar bu shart bajarilsa, yangi kesmaning chap chegarasi sifatida oldingi",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "agar bu shart bajarilsa, yangi kesmaning chap chegarasi sifatida oldingi",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 74,
+   "evidence": "6) agar bu shart bajarilmasa, yangi kesmaning o'ng chegarasi o'rtaga o'tadi,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "agar bu shart bajarilmasa, yangi kesmaning o'ng chegarasi o'rtaga o'tadi,",
+   "number": 6
+  },
+  {
+   "kind": "problem",
+   "page": 74,
+   "evidence": "7) kesmani navbatdagi bo'lishdan so'ng b-a< shart bajarilishi tekshiriladi",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "kesmani navbatdagi bo'lishdan so'ng b-a< shart bajarilishi tekshiriladi",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 74,
+   "evidence": "8) agar bu shart bajarilsa, hisoblashlar tugatiladi. Bunda taqribiy yechim",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "agar bu shart bajarilsa, hisoblashlar tugatiladi. Bunda taqribiy yechim",
+   "number": 8
+  },
+  {
+   "kind": "problem",
+   "page": 75,
+   "evidence": "1-misol. 2x3+3x2+5x+1=0 tenglama ildizi yotgan oraliqni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1-misol. 2x3+3x2+5x+1=0 tenglama ildizi yotgan oraliqni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 76,
+   "evidence": "0,5>0 tenglamaning ildizi (-l;0) oraliqda ekanini",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "oraliqda ekanini",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 76,
+   "evidence": "x3+1,5x2+2,5x+0,5=0 tenglamaning ildizini =0,1 aniqlikda toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x3+1,5x2+2,5x+0,5=0 tenglamaning ildizini =0,1 aniqlikda toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 76,
+   "evidence": "(-0,5; 0) oraliqda ekan.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "oraliqda ekan.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 76,
+   "evidence": "1. x3 +ax2+bx+c=0 tenglamaning ildizi yotgan oraliq qanday topiladi?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x3 +ax2+bx+c=0 tenglamaning ildizi yotgan oraliq qanday topiladi?",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 76,
+   "evidence": "2. Tenglamaning ildizini berilgan aniqlikda oraliqni teng 2 ga bo'lib",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tenglamaning ildizini berilgan aniqlikda oraliqni teng 2 ga bo'lib",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 76,
+   "evidence": "Tenglamaning ildizi yotgan oraliqni toping (44-47):",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tenglamaning ildizi yotgan oraliqni toping (44-47):",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 76,
+   "evidence": "1) x3+3x2+5x+1=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x3+3x2+5x+1=0;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 76,
+   "evidence": "2) x3+3x2+7x+6=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x3+3x2+7x+6=0.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 76,
+   "evidence": "1) 2x3+4x2+5x+1=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "2x3+4x2+5x+1=0;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 76,
+   "evidence": "2) x3+4x2+9x+17=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x3+4x2+9x+17=0.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 76,
+   "evidence": "2) x3+x2+x+19=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x3+x2+x+19=0.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 76,
+   "evidence": "1) 4x3+3x2+5x+7=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "4x3+3x2+5x+7=0;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 77,
+   "evidence": "1) 2x3+3x2+5x+9=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "2x3+3x2+5x+9=0;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 77,
+   "evidence": "2) x3+x2+x+19=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x3+x2+x+19=0.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 77,
+   "evidence": "Tenglamaning ildizini =0,1 aniqlikda toping (48-51):",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tenglamaning ildizini =0,1 aniqlikda toping (48-51):",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 77,
+   "evidence": "1) x3+3x2+5x+1=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x3+3x2+5x+1=0;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 77,
+   "evidence": "2) x3+3x2+7x+6=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x3+3x2+7x+6=0.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 77,
+   "evidence": "1) 2x3+4x2+5x+1=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "2x3+4x2+5x+1=0;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 77,
+   "evidence": "2) x3+4x2+9x+17=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x3+4x2+9x+17=0.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 77,
+   "evidence": "1) 4x3+3x2+5x+7=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "4x3+3x2+5x+7=0;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 77,
+   "evidence": "1-misol. Tengsizlikni yeching: 2(2x-5)(3x-8)(5-4x)<0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1-misol. Tengsizlikni yeching: 2(2x-5)(3x-8)(5-4x)<0.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 77,
+   "evidence": "Tengsizlikni yeching:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tengsizlikni yeching:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 78,
+   "evidence": "3-misol. Tengsizlikni yeching:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "3-misol. Tengsizlikni yeching:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 78,
+   "evidence": "4-misol. Tengsizliklar sistemasini yeching: [4x +3 > 5.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "4-misol. Tengsizliklar sistemasini yeching: [4x +3 > 5.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 78,
+   "evidence": "ya'ni [-4; 2) oraliqdan iborat bo'ladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "oraliqdan iborat bo'ladi.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 78,
+   "evidence": "1. Tengsizlikning yechimi nima, misollarda tushuntiring.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tengsizlikning yechimi nima, misollarda tushuntiring.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 78,
+   "evidence": "2. Tengkuchli tengsizliklarga misollar keltiring.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tengkuchli tengsizliklarga misollar keltiring.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 78,
+   "evidence": "3. Eng sodda ratsional tengsizliklar sistemasini yechishni bitta misolda",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Eng sodda ratsional tengsizliklar sistemasini yechishni bitta misolda",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 79,
+   "evidence": "Tengsizlikni yeching (52-53):",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tengsizlikni yeching (52-53):",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 79,
+   "evidence": "1) (x-6)(3-17x)(2x+8)≤0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(x-6)(3-17x)(2x+8)≤0;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 79,
+   "evidence": "2) (x2+5x-6)(7x-11)>0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(x2+5x-6)(7x-11)>0;",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 79,
+   "evidence": "3) (3+5x)(2x2-6x+4)<0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(3+5x)(2x2-6x+4)<0;",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 79,
+   "evidence": "5) (x2+6x-7)(x2+x+1)≥0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(x2+6x-7)(x2+x+1)≥0;",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 79,
+   "evidence": "1) (x-5)(3-7x)(2x+8)≤0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(x-5)(3-7x)(2x+8)≤0;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 79,
+   "evidence": "2) (x2-5x-6)(7x+11)>0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(x2-5x-6)(7x+11)>0;",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 79,
+   "evidence": "3) (3-5x)(2x2-4x+4)<0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(3-5x)(2x2-4x+4)<0;",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 79,
+   "evidence": "5) (x2-6x-7)(x2+x+1)≥0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(x2-6x-7)(x2+x+1)≥0;",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 79,
+   "evidence": "54. Tengsizliklar sistemasini yeching (54-55):",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tengsizliklar sistemasini yeching (54-55):",
+   "number": 54
+  },
+  {
+   "kind": "problem",
+   "page": 80,
+   "evidence": "1) A(x) <B(x) yoki A(x)≤B(x);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "A(x) <B(x) yoki A(x)≤B(x);",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 80,
+   "evidence": "2) A(x) >B(x) yoki A(x) ≥B(x);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "A(x) >B(x) yoki A(x) ≥B(x);",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 80,
+   "evidence": "Berilgan tengsizlikning ikkala qismi barcha joiz x lar uchun nomanfiy bo'lganligi sababli uni kvadratga ko'tarish mumkin. (3) sistemadagi birinchi tengsizlik",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "sistemadagi birinchi tengsizlik",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 80,
+   "evidence": "(1)-(3) qoidalar irratsional tengsizlikni yechishning asosiy usuli hisoblanadi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "qoidalar irratsional tengsizlikni yechishning asosiy usuli hisoblanadi.",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 81,
+   "evidence": "1-misol. Tengsizlikni yeching: /10x + 5 < -3.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1-misol. Tengsizlikni yeching: /10x + 5 < -3.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 81,
+   "evidence": "2-misol. Tengsizlikni yeching: V3x -9 > -5 .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "2-misol. Tengsizlikni yeching: V3x -9 > -5 .",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 81,
+   "evidence": "3-misol. Tengsizlikni yeching: 2x-3 <1.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "3-misol. Tengsizlikni yeching: 2x-3 <1.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 81,
+   "evidence": "△ (1) qoidaga ko'ra",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "qoidaga ko'ra",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 81,
+   "evidence": "4-misol. Tengsizlikni yeching: V4x -3 >1 .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "4-misol. Tengsizlikni yeching: V4x -3 >1 .",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 81,
+   "evidence": "Bu tengsizlik (2) qoida bo'yicha yechiladi. Bu holda B(x) =1≥ 0 shart barcha x lar uchun bajarilganligi bois mazkur tengsizlikka teng kuchli tengsizlikni",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "qoida bo'yicha yechiladi. Bu holda B(x) =1≥ 0 shart barcha x lar uchun bajarilganligi bois mazkur tengsizlikka teng kuchli tengsizlikni",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 81,
+   "evidence": "5-misol. Tengsizlikni yeching: Vx +18 < 2- x .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "5-misol. Tengsizlikni yeching: Vx +18 < 2- x .",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 81,
+   "evidence": "A Bu tengsizlik (1) qoida bo'yicha yechiladi:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "qoida bo'yicha yechiladi:",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 81,
+   "evidence": "6-misol. Tengsizlikni yeching: Vx? + x -2 > x .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "6-misol. Tengsizlikni yeching: Vx? + x -2 > x .",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 81,
+   "evidence": "Bu tengsizlik (2) qoida bo'yicha yechiladi:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "qoida bo'yicha yechiladi:",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 82,
+   "evidence": "7-misol. Tengsizlikni yeching: V2x+1 > V2-3x .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "7-misol. Tengsizlikni yeching: V2x+1 > V2-3x .",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 82,
+   "evidence": "△ Bu tengsizlik (3) qoida bo'yicha yechiladi:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "qoida bo'yicha yechiladi:",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 82,
+   "evidence": "8-misol. Tengsizlikni yeching:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "8-misol. Tengsizlikni yeching:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 82,
+   "evidence": "9-misol. Tengsizlikni yeching: -94/x + /x + 18 ≥ 0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "9-misol. Tengsizlikni yeching: -94/x + /x + 18 ≥ 0.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 83,
+   "evidence": "10-misol. Tengsizlikni yeching:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "10-misol. Tengsizlikni yeching:",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 83,
+   "evidence": "1. Irratsional tengsizlik deb nimaga aytiladi?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Irratsional tengsizlik deb nimaga aytiladi?",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 83,
+   "evidence": "2. Irratsional tengsizlikni yechish jarayonida tengkuchli almashtirishga o'tishga oid misol keltiring.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Irratsional tengsizlikni yechish jarayonida tengkuchli almashtirishga o'tishga oid misol keltiring.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 83,
+   "evidence": "3. Yechimi bo'lmagan irratsional tengsizlikka misol keltiring.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Yechimi bo'lmagan irratsional tengsizlikka misol keltiring.",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 83,
+   "evidence": "2) 4/18-2x <3.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "4/18-2x <3.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 83,
+   "evidence": "1) ~x +~2x-6 >10;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "~x +~2x-6 >10;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 83,
+   "evidence": "1) /10-x-5<27;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "/10-x-5<27;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 83,
+   "evidence": "2) /(x+3)(x-8) > x+ 2.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "/(x+3)(x-8) > x+ 2.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "1) /x-x >-x/2;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "/x-x >-x/2;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "2) /x-3 +/1-x >/8x-5",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "/x-3 +/1-x >/8x-5",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "1) /x² +3x+1<x+1;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "/x² +3x+1<x+1;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "Tengsizliklarni yeching (60-66):",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tengsizliklarni yeching (60-66):",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "2) /x2 -1 >x-2.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "/x2 -1 >x-2.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "2) /x² -x-2 ≥2x+3.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "/x² -x-2 ≥2x+3.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "1) x-3</x2+4x-5;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x-3</x2+4x-5;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "2) ~x2 -55x+ 250 <x -14.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "~x2 -55x+ 250 <x -14.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "1) /x2 +6x >x;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "/x2 +6x >x;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "2) ~22-x - /10 -x ≥2.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "~22-x - /10 -x ≥2.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "1) ~/2x+1 >~/3-x;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "~/2x+1 >~/3-x;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "2) x > /x(1 + /x(x -3)).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "x > /x(1 + /x(x -3)).",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "2) /3x - ~/2x+1 ≥1.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "/3x - ~/2x+1 ≥1.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "1) /2x+5 +/x-1 >8;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "/2x+5 +/x-1 >8;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "Tekislikda A(9; 4), B(-4; 5), C(x; y) nuqtalar berilgan. AC>BC shartni qanoatlantiruvchi sohani toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tekislikda A(9; 4), B(-4; 5), C(x; y) nuqtalar berilgan. AC>BC shartni qanoatlantiruvchi sohani toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "Tekislikda A(2; 4), B(-3; 5), C(x; y) nuqtalar berilgan. AC>BC shartni qanoatlantiruvchi sohani toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tekislikda A(2; 4), B(-3; 5), C(x; y) nuqtalar berilgan. AC>BC shartni qanoatlantiruvchi sohani toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "Tekislikda A(4; 4), B(-5; 7), C(x; y) nuqtalar berilgan. AC>BC shartni qanoatlantiruvchi sohani toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tekislikda A(4; 4), B(-5; 7), C(x; y) nuqtalar berilgan. AC>BC shartni qanoatlantiruvchi sohani toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "qanoatlantiruvchi sohani toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "qanoatlantiruvchi sohani toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "Tekislikda A(5; 4), B(-6; 5), C(x; y) nuqtalar berilgan. AC>BC shartni qanoatlantiruvchi sohani toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tekislikda A(5; 4), B(-6; 5), C(x; y) nuqtalar berilgan. AC>BC shartni qanoatlantiruvchi sohani toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 84,
+   "evidence": "Tekislikda A(8; 4), B(-7; 5), C(x; y) nuqtalar berilgan. AC>BC shartni qanoatlantiruvchi sohani toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tekislikda A(8; 4), B(-7; 5), C(x; y) nuqtalar berilgan. AC>BC shartni qanoatlantiruvchi sohani toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 85,
+   "evidence": "1) 10x=8;2) 6x-4=x; 3) x2+2x+18=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "10x=8;2) 6x-4=x; 3) x2+2x+18=0.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 85,
+   "evidence": "Tenglamaning katta ildizini toping: (x-5)(x+4)(x-11)=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tenglamaning katta ildizini toping: (x-5)(x+4)(x-11)=0.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 85,
+   "evidence": "Bikvadrat tenglamaning ildizlari yig*indisini toping: 3x4+8x2-11=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Bikvadrat tenglamaning ildizlari yig*indisini toping: 3x4+8x2-11=0.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 85,
+   "evidence": "Tenglamani yeching: V5x+ 9 = 7.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tenglamani yeching: V5x+ 9 = 7.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 85,
+   "evidence": "Tekislikda A(3; 1) va B(7; 3) nuqtalardan teng uzoqlikda joylashgan",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va B(7; 3) nuqtalardan teng uzoqlikda joylashgan",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 85,
+   "evidence": "C(5; x) nuqtani toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "C(5; x) nuqtani toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 85,
+   "evidence": "Tenglamani yeching: 3-5+3-5+2-2-5x+1=68.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tenglamani yeching: 3-5+3-5+2-2-5x+1=68.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 85,
+   "evidence": "Tengsizlikni yeching: (x2+6x-7)(x2+x+1)<0",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tengsizlikni yeching: (x2+6x-7)(x2+x+1)<0",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 85,
+   "evidence": "Tengsizlikni yeching: |4x-1| <-2.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tengsizlikni yeching: |4x-1| <-2.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "1. a) 5ED; b) 6G; c)[2, 5]≤(1,2,3,4,5,6); d) (3, 8, 6}(1,2,3,4,5,6); 2. a) i) (9)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) 5ED; b) 6G; c)[2, 5]≤(1,2,3,4,5,6); d) (3, 8, 6}(1,2,3,4,5,6); 2. a) i) (9)",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "i) (1, 2, 3, 4, 5, 6, 7, 8, 9). 3. a) 5; b) 6; c) 2; d) 9. 4. a) chekli; b) cheksiz. 5. a)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) 5; b) 6; c) 2; d) 9. 4. a) chekli; b) cheksiz. 5. a)",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "kesishmaydi; b) kesishadi. 6. a) chekli; b) cheksiz; c) cheksiz; d) cheksiz. 7. a) i)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) chekli; b) cheksiz; c) cheksiz; d) cheksiz. 7. a) i)",
+   "number": 6
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "to'plami; i) (-1, 0, 1, 2, 3, 4, 5, 6, 7) ii) 9. b) i) A to'plam -2 dan katta va 8 dan",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ii) 9. b) i) A to'plam -2 dan katta va 8 dan",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "kichik bo'lgan natural sonlar sonlar to'plami; ii) (0, 1, 2, 3, 4, 5, 6, 7) ii) 8. c) i)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ii) 8. c) i)",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "x < 3, xEQ). 9. a) i) 8 ta: 0, {a), {b), {c), {a, b), {a, c), {b, c), {a, b, c}; ii) 16",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) i) 8 ta: 0, {a), {b), {c), {a, b), {a, c), {b, c), {a, b, c}; ii) 16",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "b, d), (a, c, d), {b, c, d), (a, b, C, d); b) 2n. 10. a) Ha; b) Yo'q; c) Ha; d) Ha; e)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) Ha; b) Yo'q; c) Ha; d) Ha; e)",
+   "number": 10
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "Yo'q; f) Yo'q. 11. b) C'=N; c) C'={(x| x ≥ -4, xEZ); d) C={x| 2 < x < 8, xEQ. 12.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "b) C'=N; c) C'={(x| x ≥ -4, xEZ); d) C={x| 2 < x < 8, xEQ. 12.",
+   "number": 11
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "3, 4, 5, 6, 7, 8); g) (2, 3, 4). 13. a) 9; b) 11. 14. a) (1, 2, 10, 11, 12); b) (1, 2, 3, 4,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) 9; b) 11. 14. a) (1, 2, 10, 11, 12); b) (1, 2, 3, 4,",
+   "number": 13
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "11); g) (1, 2, 5, 6, 7, 8, 9, 10, 11, 12); h) (2, 10, 11); 15. a) P={2, 3, 5, 7, 11, 13, 17,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) P={2, 3, 5, 7, 11, 13, 17,",
+   "number": 15
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "2, 3, 4, 5, 6, 8, 10, 15, 20, 30, 40); d) 12=8+8-4 V. 17. a) P=[32, 36, 40, 44, 48,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) P=[32, 36, 40, 44, 48,",
+   "number": 17
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "9=7+4-2 V. 18. a) R={-2, -1, 0, 1, 2, 3, 4), S=0, 1, 2, 3, 4, 5, 6); b) {0, 1, 2, 3, 4);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) R={-2, -1, 0, 1, 2, 3, 4), S=0, 1, 2, 3, 4, 5, 6); b) {0, 1, 2, 3, 4);",
+   "number": 18
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "c) (-2, -1, 0, 1, 2, 3, 4, 5, 6); d) 9=7+7-5 V. 19. a) C={-4, -3, -2, -1), D={-7, -6,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) C={-4, -3, -2, -1), D={-7, -6,",
+   "number": 19
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": "V. 20. a) P=(1, 2, 3, 4, 6, 12), Q=(1, 2, 3, 5, 9, 18), R={1, 3, 9, 27). b) i) (1, 2, 3,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) P=(1, 2, 3, 4, 6, 12), Q=(1, 2, 3, 5, 9, 18), R={1, 3, 9, 27). b) i) (1, 2, 3,",
+   "number": 20
+  },
+  {
+   "kind": "problem",
+   "page": 86,
+   "evidence": ",24, 28, 30, 32, 36). d) 12=9+6+3-3-3-3+3 V. 22. a) A={6, 12, 18, 24, 30), B={1,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) A={6, 12, 18, 24, 30), B={1,",
+   "number": 22
+  },
+  {
+   "kind": "problem",
+   "page": 87,
+   "evidence": "25. a) A=(1, 2, 3, 6}",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) A=(1, 2, 3, 6}",
+   "number": 25
+  },
+  {
+   "kind": "problem",
+   "page": 87,
+   "evidence": "26. a) (b, d, e, hy; b) {e, f, h, i, j); c) (a, c, f, g, i, j, k); d) (a, b, c, d, g, k); e)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) (b, d, e, hy; b) {e, f, h, i, j); c) (a, c, f, g, i, j, k); d) (a, b, c, d, g, k); e)",
+   "number": 26
+  },
+  {
+   "kind": "problem",
+   "page": 89,
+   "evidence": "32. a) Ha, yolg'on; b) ha, rost; c) Ha, rost; d) Ha, rost; e) Ha, rost; f) Ha, rost; g)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) Ha, yolg'on; b) ha, rost; c) Ha, rost; d) Ha, rost; e) Ha, rost; f) Ha, rost; g)",
+   "number": 32
+  },
+  {
+   "kind": "problem",
+   "page": 89,
+   "evidence": "aniq emas; n) Ha, aniq emas; o) Ha, aniq emas; p) Ha, yolg'on. 33. k) -p: Ayrim",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "k) -p: Ayrim",
+   "number": 33
+  },
+  {
+   "kind": "problem",
+   "page": 89,
+   "evidence": "34. a) x≥5; b) x<3; c) y≥8; d) y>10; 35. e) Yo'q, Madinaning boyi 140 sm ham",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) x≥5; b) x<3; c) y≥8; d) y>10; 35. e) Yo'q, Madinaning boyi 140 sm ham",
+   "number": 34
+  },
+  {
+   "kind": "problem",
+   "page": 89,
+   "evidence": "bo'lishi mumkin; f) Yo'q; g) Ha. 36. f) x≥5, xEN; g) x - sigir , xE (otlar, qo'ylar,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "f) x≥5, xEN; g) x - sigir , xE (otlar, qo'ylar,",
+   "number": 36
+  },
+  {
+   "kind": "problem",
+   "page": 89,
+   "evidence": "bo'lmagan qizbola, xE (qizbolalarj. 41. e) p A q: Madina - terapevt , Munisa esa",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "e) p A q: Madina - terapevt , Munisa esa",
+   "number": 41
+  },
+  {
+   "kind": "problem",
+   "page": 89,
+   "evidence": "44. a) rost; b) yolg'on.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) rost; b) yolg'on.",
+   "number": 44
+  },
+  {
+   "kind": "problem",
+   "page": 89,
+   "evidence": "45. a) rost; b) rost.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) rost; b) rost.",
+   "number": 45
+  },
+  {
+   "kind": "problem",
+   "page": 90,
+   "evidence": "48. a) -x; b) x ^ y; c) x V y; d) -x ^ -y; e) x ^ -y. 50. a) Sardor erta turdi;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) -x; b) x ^ y; c) x V y; d) -x ^ -y; e) x ^ -y. 50. a) Sardor erta turdi;",
+   "number": 48
+  },
+  {
+   "kind": "problem",
+   "page": 90,
+   "evidence": "52. a) tavtologiya emas; b) tavtologiya; c) tavtologiya emas.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) tavtologiya emas; b) tavtologiya; c) tavtologiya emas.",
+   "number": 52
+  },
+  {
+   "kind": "problem",
+   "page": 90,
+   "evidence": "57. d) quyosh yaraqlasa, men",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "d) quyosh yaraqlasa, men",
+   "number": 57
+  },
+  {
+   "kind": "problem",
+   "page": 90,
+   "evidence": "59. a) p=q; b) q=p; c) q; d) p; e) p=q; f) p=-q; g) q=p; h) pq; 63.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) p=q; b) q=p; c) q; d) p; e) p=q; f) p=-q; g) q=p; h) pq; 63.",
+   "number": 59
+  },
+  {
+   "kind": "problem",
+   "page": 90,
+   "evidence": "bo'lmaydi. 64. a) Agar gul tikonli bo'lmasa u atirgul bo'lmaydi; b) To'g'ri qaror",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) Agar gul tikonli bo'lmasa u atirgul bo'lmaydi; b) To'g'ri qaror",
+   "number": 64
+  },
+  {
+   "kind": "problem",
+   "page": 90,
+   "evidence": "e) Agar inson muvaffaqqiyatli bo'lmasa, u halol va o'qimishli emas; 65. a) matematikani o'rganmaydigan inson 10 sinf o'quvchisi emas; b) Shavkat matematikani",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) matematikani o'rganmaydigan inson 10 sinf o'quvchisi emas; b) Shavkat matematikani",
+   "number": 65
+  },
+  {
+   "kind": "problem",
+   "page": 91,
+   "evidence": "bo'lmasa, eng ko'pi bilan 3 ta oynali bo'lmaydi; 69. a) 3x P(x); b) 日x P(x); c) Vx",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) 3x P(x); b) 日x P(x); c) Vx",
+   "number": 69
+  },
+  {
+   "kind": "problem",
+   "page": 91,
+   "evidence": "k) Vx P(x); 70. a) Sazan sut emizuvchi emas; b) Barcha qirollarda kamchiliklar",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) Sazan sut emizuvchi emas; b) Barcha qirollarda kamchiliklar",
+   "number": 70
+  },
+  {
+   "kind": "problem",
+   "page": 91,
+   "evidence": "inson kasallangan. 71. a) y x ning nevarasi; b) Har qanday insonda farzand bor;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) y x ning nevarasi; b) Har qanday insonda farzand bor;",
+   "number": 71
+  },
+  {
+   "kind": "problem",
+   "page": 91,
+   "evidence": "c) Har qanday inson kimningdur farzandi. 72. a) Barcha insonlar uchun agar biri",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) Barcha insonlar uchun agar biri",
+   "number": 72
+  },
+  {
+   "kind": "problem",
+   "page": 91,
+   "evidence": "inson borki, uni hamma do'st deb hisoblaydi. 73. a) Ixtiyoriy butun son uchun",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) Ixtiyoriy butun son uchun",
+   "number": 73
+  },
+  {
+   "kind": "problem",
+   "page": 91,
+   "evidence": "barcha butun sonlarga bo'linadi. 82. a) 7; b) 14; c) 14; d) 7; e) 5; f) 9. 83. a) 5; b)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) 7; b) 14; c) 14; d) 7; e) 5; f) 9. 83. a) 5; b)",
+   "number": 82
+  },
+  {
+   "kind": "problem",
+   "page": 91,
+   "evidence": "6; c) 17; d) 8; e) 3; f) 2. 84. a) b+c; b) c+d; c) b; d) a+b+c; e) a+c+d; f) d. 85. a)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "84. a) b+c; b) c+d; c) b; d) a+b+c; e) a+c+d; f) d. 85. a)",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 91,
+   "evidence": "15; b) 4. 86. a) 18; b) 6. 87. a) 7; b) 23.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "86. a) 18; b) 6. 87. a) 7; b) 23.",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 91,
+   "evidence": "1. a) f630; b) f630; c) ¥238333; d) 4402.46. 3. $2600. 4. f14 400. 5.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) f630; b) f630; c) ¥238333; d) 4402.46. 3. $2600. 4. f14 400. 5.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 91,
+   "evidence": "20219.78. 6. a) 6=% ; b) 9.41%. 7. 11=% . 8. 15.4%. 9. a) 4; b)7; 11. a)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) 6=% ; b) 9.41%. 7. 11=% . 8. 15.4%. 9. a) 4; b)7; 11. a)",
+   "number": 6
+  },
+  {
+   "kind": "problem",
+   "page": 91,
+   "evidence": "5512.69; b) $7293.04; c) f18938.83. 12. 787.50. 13. 1418.75. 14. f1660. 15.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "787.50. 13. 1418.75. 14. f1660. 15.",
+   "number": 12
+  },
+  {
+   "kind": "problem",
+   "page": 91,
+   "evidence": "$274.83. 16. a) 111.39; b) f763.31; c) ￥77157. 17. $9021.58. 18. 301.26. 19.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) 111.39; b) f763.31; c) ￥77157. 17. $9021.58. 18. 301.26. 19.",
+   "number": 16
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "1. a) 5; b)-2;50; c)1;-9; d) 0; e) -1; f)1;-0,5; g) -1; -4,7; i) -4;7;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) 5; b)-2;50; c)1;-9; d) 0; e) -1; f)1;-0,5; g) -1; -4,7; i) -4;7;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "2. a) 7; b) -0,25; c) ildizlari yoq; e) -1;5; f) -1.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) 7; b) -0,25; c) ildizlari yoq; e) -1;5; f) -1.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "3. a) va b); a) va d); a) va f); b) va d); b) va f); d) va f); c) va e); g) va h).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) va b); a) va d); a) va f); b) va d); b) va f); d) va f); c) va e); g) va h).",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "4. a)(81/11;-3/11); b)(4;4); c)(9;8).6. b)(1;1).7. a) 8;-33/4.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a)(81/11;-3/11); b)(4;4); c)(9;8).6. b)(1;1).7. a) 8;-33/4.",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "11. a) 19≤; b) 0; c) 32; d) 0; 13. a) 0; b)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) 19≤; b) 0; c) 32; d) 0; 13. a) 0; b)",
+   "number": 11
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "9. 48 ta qiz va 60 ta o'smir.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "48 ta qiz va 60 ta o'smir.",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "19. a) 5. 21. a) (9;4). 23. a) (-5;9). 25.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) 5. 21. a) (9;4). 23. a) (-5;9). 25.",
+   "number": 19
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "26. a) -0,25; b) -4/9; c) -2,5.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) -0,25; b) -4/9; c) -2,5.",
+   "number": 26
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "28. c) 0. d) (0;-3,5).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "c) 0. d) (0;-3,5).",
+   "number": 28
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "29. c) 0; d) 1. 31. a) 0; b) 0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "c) 0; d) 1. 31. a) 0; b) 0.",
+   "number": 29
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "37. 3 yil.39. 8 yil.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "3 yil.39. 8 yil.",
+   "number": 37
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "43. a) (1;1); b) (4/3; 2/3);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "a) (1;1); b) (4/3; 2/3);",
+   "number": 43
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "4) (-0;-0,5)U[5;+); 5) (-80;-1]U[7;+); 6)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(-0;-0,5)U[5;+); 5) (-80;-1]U[7;+); 6)",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "7) (0,25;1); 8)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(0,25;1); 8)",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "10) (0; 0,5)U(1; +0) . 55. 1)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(0; 0,5)U(1; +0) . 55. 1)",
+   "number": 10
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "; 2) 0. 57. (-00;-3]; 59. 1) 0. 2) 0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "0. 57. (-00;-3]; 59. 1) 0. 2) 0.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "61. 1)[0;1) . 63. 1) (-00;-2)U(0;3)。 65. 1) [81;+o0). 66. 2) [0,25;+ o0),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1)[0;1) . 63. 1) (-00;-2)U(0;3)。 65. 1) [81;+o0). 66. 2) [0,25;+ o0),",
+   "number": 61
+  },
+  {
+   "kind": "problem",
+   "page": 92,
+   "evidence": "68. y>5x+7.70. y<(x-2) / 9.72. y>15x-3.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "y>5x+7.70. y<(x-2) / 9.72. y>15x-3.",
+   "number": 68
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "1. Sh.A. Alimov, O.R. Xolmuhamedov, M.A. Mirzaahmedov Algebra va analiz",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Sh.A. Alimov, O.R. Xolmuhamedov, M.A. Mirzaahmedov Algebra va analiz",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "2. Mal Coad and others. Mathematics for the international students. Mathematical",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mal Coad and others. Mathematics for the international students. Mathematical",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "3. 3. CaiaMaTOB H p. AJIre6pa H ocHOBbI MaTeMaTHyecKOro aHaJIH3a.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "3. CaiaMaTOB H p. AJIre6pa H ocHOBbI MaTeMaTHyecKOro aHaJIH3a.",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "4. A.U. Abduhamidov va boshqalar. Algebra va matematik analiz asoslari,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "A.U. Abduhamidov va boshqalar. Algebra va matematik analiz asoslari,",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "6. M.HI. HcpOMJIOB XHco6Ja MeTOJapu. ToIKeHT: \"YkHTyBn\" 1988.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "M.HI. HcpOMJIOB XHco6Ja MeTOJapu. ToIKeHT: \"YkHTyBn\" 1988.",
+   "number": 6
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "7. I.K. MypaBHH AJIre6pa H HayaJIa aHaJIH3a. Yye6HHK IJI 1O KJacca. MocKBa,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "I.K. MypaBHH AJIre6pa H HayaJIa aHaJIH3a. Yye6HHK IJI 1O KJacca. MocKBa,",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "8. AJIre6pa. YyeHoe Hoco6ne IJI 9-1O KJIaccoB. IIo pe. H.J. BuJIeHKHHa.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "AJIre6pa. YyeHoe Hoco6ne IJI 9-1O KJIaccoB. IIo pe. H.J. BuJIeHKHHa.",
+   "number": 8
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "9. http://www.ams.org/mathweb/ - Internetda matematika (ingliz tilida).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http://www.ams.org/mathweb/ - Internetda matematika (ingliz tilida).",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "10. \"MaTeMaTИKa B IIKOJe\" jurnali.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "\"MaTeMaTИKa B IIKOJe\" jurnali.",
+   "number": 10
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "12. M.A. Mirzaahmedov, Sh.N. Ismailov Matematikadan qiziqarli va olimpiada",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "M.A. Mirzaahmedov, Sh.N. Ismailov Matematikadan qiziqarli va olimpiada",
+   "number": 12
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "13. Matematikadan qo'llanma, I va II qismlar. O'qituvchilar uchun qo'llanma.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Matematikadan qo'llanma, I va II qismlar. O'qituvchilar uchun qo'llanma.",
+   "number": 13
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "14. M.A. Mirzaahmedov, D.A. Sotiboldiyev O'quvchilarni matematik olimpia",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "M.A. Mirzaahmedov, D.A. Sotiboldiyev O'quvchilarni matematik olimpia",
+   "number": 14
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "15. http://www.uzedu.uz - Xalq ta'limi vazirligining axborot ta'lim portali.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http://www.uzedu.uz - Xalq ta'limi vazirligining axborot ta'lim portali.",
+   "number": 15
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "16. http:/www.eduportal.uz - Multimedia markazi axborot ta'lim portali.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http:/www.eduportal.uz - Multimedia markazi axborot ta'lim portali.",
+   "number": 16
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "17. http://www.problems.ru - Matematikadan masalalar izlash tizimi (rus tilida).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http://www.problems.ru - Matematikadan masalalar izlash tizimi (rus tilida).",
+   "number": 17
+  },
+  {
+   "kind": "problem",
+   "page": 94,
+   "evidence": "18. http:/matholymp.zn.uz - O'zbekistonda va dunyoda matematik oimpiadalar.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http:/matholymp.zn.uz - O'zbekistonda va dunyoda matematik oimpiadalar.",
+   "number": 18
+  },
+  {
+   "kind": "problem",
+   "page": 97,
+   "evidence": "1. Avval asosiy (boshlang'ich) geometrik shakllar",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Avval asosiy (boshlang'ich) geometrik shakllar",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 97,
+   "evidence": "2. Asosiy geometrik shakllarning asosiy xossalari",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Asosiy geometrik shakllarning asosiy xossalari",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 97,
+   "evidence": "3. Boshqa geometrik shakllar asosiy shakllar va",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Boshqa geometrik shakllar asosiy shakllar va",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 101,
+   "evidence": "1. Geometriya aksiomalari sistemasini bayon etgan Evklid haqida nimalarni",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Geometriya aksiomalari sistemasini bayon etgan Evklid haqida nimalarni",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 101,
+   "evidence": "2. Evklidning \"Negizlar\" asari haqida gapirib bering.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Evklidning \"Negizlar\" asari haqida gapirib bering.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 101,
+   "evidence": "3. Ta'rif nima? Tekislikda qaysi shakllar asosiy (boshlang 'ich) shakllar sifatida",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Ta'rif nima? Tekislikda qaysi shakllar asosiy (boshlang 'ich) shakllar sifatida",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 102,
+   "evidence": "4. Teorema va aksioma bir-biridan nima bilan farq qiladi?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Teorema va aksioma bir-biridan nima bilan farq qiladi?",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 102,
+   "evidence": "5. Planimetriya aksiomalarini sanang va sharhlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Planimetriya aksiomalarini sanang va sharhlang.",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 102,
+   "evidence": "6. Geometriya fani qanday tuzilgan?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Geometriya fani qanday tuzilgan?",
+   "number": 6
+  },
+  {
+   "kind": "problem",
+   "page": 102,
+   "evidence": "7. Evklidning 5-postulati nima haqda va uni nima uchun isbotlashga uringanlar?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Evklidning 5-postulati nima haqda va uni nima uchun isbotlashga uringanlar?",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 102,
+   "evidence": "8. Bu postulatni isbotlashga uringan olimlar va ularning ishlari haqida gapirib",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Bu postulatni isbotlashga uringan olimlar va ularning ishlari haqida gapirib",
+   "number": 8
+  },
+  {
+   "kind": "problem",
+   "page": 102,
+   "evidence": "9. Lobachevskiy yangi geometriyaning yaratilishida qanday hissa qo 'shgan?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Lobachevskiy yangi geometriyaning yaratilishida qanday hissa qo 'shgan?",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 102,
+   "evidence": "10. Noevklid geometriyasini yaratgan olimlar va ularning ishlari haqida gapirib",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Noevklid geometriyasini yaratgan olimlar va ularning ishlari haqida gapirib",
+   "number": 10
+  },
+  {
+   "kind": "problem",
+   "page": 103,
+   "evidence": "perimetrini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "perimetrini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 103,
+   "evidence": "1. BC // AD va AK kesuvchi bo'lgani uchun:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "BC // AD va AK kesuvchi bo'lgani uchun:",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 103,
+   "evidence": "2. AK - bissektrisa:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "AK - bissektrisa:",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 103,
+   "evidence": "3. Unda (1) va (2) ga ko'ra",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Unda (1) va (2) ga ko'ra",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 103,
+   "evidence": "4. U holda ABK teng yonli uchburchak va",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "U holda ABK teng yonli uchburchak va",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 103,
+   "evidence": "5. Bu natijadan foydalanib, hisoblashlarni amalga oshiramiz: AB = BK = 7 sm.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Bu natijadan foydalanib, hisoblashlarni amalga oshiramiz: AB = BK = 7 sm.",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 103,
+   "evidence": "uchlari bo'lishini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "uchlari bo'lishini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 103,
+   "evidence": "1. △ABC da KL o'rta chiziq: KL // AC (1);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "△ABC da KL o'rta chiziq: KL // AC (1);",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 103,
+   "evidence": "2. △ADC da PQ o'rta chiziq: AC // PQ (2);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "△ADC da PQ o'rta chiziq: AC // PQ (2);",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 103,
+   "evidence": "3. (1) va (2) dan:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(1) va (2) dan:",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 103,
+   "evidence": "4. Yuqoridagiga o'xshash:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Yuqoridagiga o'xshash:",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 103,
+   "evidence": "5. (3) va (4) dan:KLQP-parallelogramm.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "(3) va (4) dan:KLQP-parallelogramm.",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 105,
+   "evidence": "1) masala mazmunini tahlil qilish va uning chizma modelini qurish;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "masala mazmunini tahlil qilish va uning chizma modelini qurish;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 105,
+   "evidence": "2) noma'lumni harflar bialn belgilash;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "noma'lumni harflar bialn belgilash;",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 105,
+   "evidence": "3) masala shartini ifodalovchi tenglama yoki tenglamalar sistemasini",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "masala shartini ifodalovchi tenglama yoki tenglamalar sistemasini",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 105,
+   "evidence": "4) tuzilgan tenglama yoki tenglamalar sistemasini yechish;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tuzilgan tenglama yoki tenglamalar sistemasini yechish;",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 105,
+   "evidence": "5) topilgan yechimni tahlil qilish;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "topilgan yechimni tahlil qilish;",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 105,
+   "evidence": "6) javobni yozish.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "javobni yozish.",
+   "number": 6
+  },
+  {
+   "kind": "problem",
+   "page": 105,
+   "evidence": "Gipotenuzaning katetga nisbati 5:3. Uchburchak tomonlarini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Uchburchak tomonlarini toping.",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 105,
+   "evidence": "teng tomonga tushirilgan balandlikni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "teng tomonga tushirilgan balandlikni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 106,
+   "evidence": "1) masalani vektorlar tiliga o'girish, ya'ni masaladagi ba'zi kattaliklarni vektor",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "masalani vektorlar tiliga o'girish, ya'ni masaladagi ba'zi kattaliklarni vektor",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 106,
+   "evidence": "2) vektorlarning ma'lum xossalaridan foydalanib, vektorli tenglamalarning",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "vektorlarning ma'lum xossalaridan foydalanib, vektorli tenglamalarning",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 106,
+   "evidence": "3) vektorlar tilidan geometriya tiliga qaytish;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "vektorlar tilidan geometriya tiliga qaytish;",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 106,
+   "evidence": "4) javobni yozish.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "javobni yozish.",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 106,
+   "evidence": "bo'lishini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "bo'lishini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 106,
+   "evidence": "Isbot. 1. Berilgan kesmalarni mos AB, AC, BC, DC, AD, KL, PQ, BL, KB",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Berilgan kesmalarni mos AB, AC, BC, DC, AD, KL, PQ, BL, KB",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 106,
+   "evidence": "2. Vektorlani qo'shishning uchburchak qoidasidan foydalanamiz:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Vektorlani qo'shishning uchburchak qoidasidan foydalanamiz:",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 106,
+   "evidence": "3. KL-PQ, ya'ni bu vektorlar bir xil yo'nalgan va uzunliklari teng. Bu KLQP",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "KL-PQ, ya'ni bu vektorlar bir xil yo'nalgan va uzunliklari teng. Bu KLQP",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 107,
+   "evidence": "1) masala mazmunini tahlil qilish va uni koordinatalar tiliga o'girish;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "masala mazmunini tahlil qilish va uni koordinatalar tiliga o'girish;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 107,
+   "evidence": "2) ifodalarning shaklini almashtirish va qiymatini hisoblash;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ifodalarning shaklini almashtirish va qiymatini hisoblash;",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 107,
+   "evidence": "3) natijani geometriya tiliga o'girish;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "natijani geometriya tiliga o'girish;",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 107,
+   "evidence": "4) javobni yozish.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "javobni yozish.",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 107,
+   "evidence": "Lekin a > O, unda b = 0. Bu esa, o'z navbatida, B (b; c) nuqta Oy o'qida",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Bu esa, o'z navbatida, B (b; c) nuqta Oy o'qida",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "1. Matematik masala deganda nimani tushunasiz?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Matematik masala deganda nimani tushunasiz?",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "2. Geometrik masalaning qanday turlarini bilasiz?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Geometrik masalaning qanday turlarini bilasiz?",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "3. Masala yechishning qanday usullarini bilasiz?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Masala yechishning qanday usullarini bilasiz?",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "4. Geometrik masalani yechishning sintetik, analitik usullari haqida gapirib",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Geometrik masalani yechishning sintetik, analitik usullari haqida gapirib",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "5. Masala yechishning to'g'ri va teskari usullari haqida nima bilasiz?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Masala yechishning to'g'ri va teskari usullari haqida nima bilasiz?",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "6. Teskarisidan faraz qilib isbotlash usulining mohiyati nimada?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Teskarisidan faraz qilib isbotlash usulining mohiyati nimada?",
+   "number": 6
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "7. Geometrik masalani algebraik usulda yechish algoritmini tushuntirib",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Geometrik masalani algebraik usulda yechish algoritmini tushuntirib",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "8. Geometrik masalani vektor usulida yechish algoritmini tushuntirib bering.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Geometrik masalani vektor usulida yechish algoritmini tushuntirib bering.",
+   "number": 8
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "9. Vektor usuli bilan odatda qanday masalalar yechiladi?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Vektor usuli bilan odatda qanday masalalar yechiladi?",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "10. Geometrik masalani koordinatalar usuli bilan yechish algoritmini",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Geometrik masalani koordinatalar usuli bilan yechish algoritmini",
+   "number": 10
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "11. Koordinatalar usuli bilan odatda qanday masalalar yechiladi?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Koordinatalar usuli bilan odatda qanday masalalar yechiladi?",
+   "number": 11
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "12. Geometrik almashtirishlar usulini tushuntirib bering.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Geometrik almashtirishlar usulini tushuntirib bering.",
+   "number": 12
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "xulosa (1 - 5) ni mos qo'ying:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ni mos qo'ying:",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "1) Z3 = /4 = 90°;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Z3 = /4 = 90°;",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "2) 1 = /2 = /4 = 90°;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1 = /2 = /4 = 90°;",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "3) Z1 va Z4 - qo'shni;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Z1 va Z4 - qo'shni;",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "4) Z1 va Z3 - o'tkir;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Z1 va Z3 - o'tkir;",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 108,
+   "evidence": "5) Z 2 va Z4 - vertikal.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Z 2 va Z4 - vertikal.",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 109,
+   "evidence": "1.2. Quyida ba'zi burchaklarning gradus o'lchovlari (1-7) berilgan. Ulardan qaysi",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "berilgan. Ulardan qaysi",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 109,
+   "evidence": "juftlari qo'shni bo'lishi mumkinligini aniqlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "juftlari qo'shni bo'lishi mumkinligini aniqlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 109,
+   "evidence": "1) 18°;2) 72°;3)128°;4)62°; 5)28°; 6) 108°; 7)38°.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "18°;2) 72°;3)128°;4)62°; 5)28°; 6) 108°; 7)38°.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 109,
+   "evidence": "1.3. Agar 2- rasmda Z1 = Z7 bo'lsa, to'g'ri tasdiqni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1.3. Agar 2- rasmda Z1 = Z7 bo'lsa, to'g'ri tasdiqni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 109,
+   "evidence": "uchining bissektrisasi va yon tomoni orasidagi burchakni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "uchining bissektrisasi va yon tomoni orasidagi burchakni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 109,
+   "evidence": "burchakning gradus o'lchovini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "burchakning gradus o'lchovini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 109,
+   "evidence": "1.7. To'g'ri tengliklarni aniqlang (5- rasm).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1.7. To'g'ri tengliklarni aniqlang (5- rasm).",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 109,
+   "evidence": "1.8. 6-rasmdagi BOC uchburchak burchaklarini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1.8. 6-rasmdagi BOC uchburchak burchaklarini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 109,
+   "evidence": "Bu uchburchakning perimetrni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Bu uchburchakning perimetrni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 110,
+   "evidence": "radiusini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "radiusini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 110,
+   "evidence": "10 sm ga teng. Trapetsiyaning kichik asosini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "10 sm ga teng. Trapetsiyaning kichik asosini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 110,
+   "evidence": "1.12. Diagonallari 10 m va 36 m bo'lgan rombning yuzini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1.12. Diagonallari 10 m va 36 m bo'lgan rombning yuzini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 110,
+   "evidence": "chiziqlar orasidagi burchakni toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "chiziqlar orasidagi burchakni toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 110,
+   "evidence": "1.14. 9-rasmdagi uchburchak yuzini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1.14. 9-rasmdagi uchburchak yuzini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 110,
+   "evidence": "tomonini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tomonini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 110,
+   "evidence": "1.16. Yuzi 9π sm? bo'lgan doirani o'rab turgan aylana uzunligini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1.16. Yuzi 9π sm? bo'lgan doirani o'rab turgan aylana uzunligini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 110,
+   "evidence": "1.17. Tomoni 6 sm ga teng bo'lgan kvadratga ichki chizilgan doira yuzini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1.17. Tomoni 6 sm ga teng bo'lgan kvadratga ichki chizilgan doira yuzini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 110,
+   "evidence": "1.18. Kvadratga ichki chizilgan aylana radiusi 5 sm. Kvadrat diagonalini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1.18. Kvadratga ichki chizilgan aylana radiusi 5 sm. Kvadrat diagonalini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 110,
+   "evidence": "tomonlari sonini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tomonlari sonini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 110,
+   "evidence": "1.20. Diagonallari 24 sm va 18 sm bo'lgan rombning perimetrini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "1.20. Diagonallari 24 sm va 18 sm bo'lgan rombning perimetrini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 110,
+   "evidence": "ga uzun. Parallelogrammning kichik tomonini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ga uzun. Parallelogrammning kichik tomonini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 111,
+   "evidence": "va K nuqtalarda kesib o'tdi. MBC va KBA uchburchaklar tengligini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va K nuqtalarda kesib o'tdi. MBC va KBA uchburchaklar tengligini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 111,
+   "evidence": "aniqlang. Javobingizni asoslang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "aniqlang. Javobingizni asoslang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 111,
+   "evidence": "Agar uchburchakning perimetri 28 sm bo'lsa, uning tomonlarini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Agar uchburchakning perimetri 28 sm bo'lsa, uning tomonlarini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 111,
+   "evidence": "Ichki chizilgan aylana radiusini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Ichki chizilgan aylana radiusini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 111,
+   "evidence": "balandligini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "balandligini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 111,
+   "evidence": "uchburchakning yon tomonini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "uchburchakning yon tomonini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 111,
+   "evidence": "kesma uzunligini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "kesma uzunligini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 111,
+   "evidence": "aylana radiusini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "aylana radiusini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 111,
+   "evidence": "vatar o°tkazilgan. Vatar uzunligini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "vatar o°tkazilgan. Vatar uzunligini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 116,
+   "evidence": "4. Qanday prizma turlarini bilasiz?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Qanday prizma turlarini bilasiz?",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 116,
+   "evidence": "5. To 'g'ri burchakli parallelepipedga ta'rif bering.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "To 'g'ri burchakli parallelepipedga ta'rif bering.",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 116,
+   "evidence": "7. Qanday piramida turlarini bilasiz?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Qanday piramida turlarini bilasiz?",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 116,
+   "evidence": "8. Muntazam piramida xossalarini ayting.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Muntazam piramida xossalarini ayting.",
+   "number": 8
+  },
+  {
+   "kind": "problem",
+   "page": 118,
+   "evidence": "Misol. Quyidagi jismlarning yon sirtining yuzini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Misol. Quyidagi jismlarning yon sirtining yuzini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 118,
+   "evidence": "1. Aylanma jismlarga misol keltiring.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Aylanma jismlarga misol keltiring.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 119,
+   "evidence": "2.1. To'g'ri prizmaning yon yoqlari to'g'ri to'rtburchak ekanligini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "2.1. To'g'ri prizmaning yon yoqlari to'g'ri to'rtburchak ekanligini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 119,
+   "evidence": "teng ekanligini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "teng ekanligini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 119,
+   "evidence": "24 m ga teng. Parallelepipedning to'la sirtini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "24 m ga teng. Parallelepipedning to'la sirtini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 120,
+   "evidence": "sm ga teng. Prizmaning to'la sirtini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "sm ga teng. Prizmaning to'la sirtini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 120,
+   "evidence": "sirtini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "sirtini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 120,
+   "evidence": "va asosining tomonini; b) piramida yon sirtini; c) piramida to'la sirtini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "va asosining tomonini; b) piramida yon sirtini; c) piramida to'la sirtini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 120,
+   "evidence": "qirrasi va apofemasini; b) piramida yon sirtini; c) piramida to'la sirtini toping",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "qirrasi va apofemasini; b) piramida yon sirtini; c) piramida to'la sirtini toping",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 120,
+   "evidence": "qirralarini; b) piramida yon sirtini; c) piramida to'la sirtini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "qirralarini; b) piramida yon sirtini; c) piramida to'la sirtini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 120,
+   "evidence": "to'la sirtini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "to'la sirtini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 120,
+   "evidence": "esa 10 m ga teng. Piramida asosining yuzini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "esa 10 m ga teng. Piramida asosining yuzini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 120,
+   "evidence": "ko'paytmasiga teng ekanligini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ko'paytmasiga teng ekanligini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 120,
+   "evidence": "yon sirtini toping. a) 7 sm va 12 sm; b) 12 cm va 7 sm;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "yon sirtini toping. a) 7 sm va 12 sm; b) 12 cm va 7 sm;",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 120,
+   "evidence": "bo'lsa, silindr asosining yuzini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "bo'lsa, silindr asosining yuzini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 120,
+   "evidence": "bo'lsa, silindrning to'la sirti yuzini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "bo'lsa, silindrning to'la sirti yuzini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 121,
+   "evidence": "Silindr yon sirti yuzini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Silindr yon sirti yuzini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 121,
+   "evidence": "sirtining yuzi esa 128 sm?. Silindr asosining radiusi va yasovchisini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "sirtining yuzi esa 128 sm?. Silindr asosining radiusi va yasovchisini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 121,
+   "evidence": "tutashtiruvchi kesma uzunligi 35 mm ga teng. Konus yon sirtini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tutashtiruvchi kesma uzunligi 35 mm ga teng. Konus yon sirtini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 121,
+   "evidence": "tutashtiruvchi kesma uzunligi 63 sm ga teng. Konus yon sirtini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tutashtiruvchi kesma uzunligi 63 sm ga teng. Konus yon sirtini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 121,
+   "evidence": "c) I = 5 m, α = 60o bo'lsa, konus asosining yuzini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "c) I = 5 m, α = 60o bo'lsa, konus asosining yuzini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 121,
+   "evidence": "c) I = 2,4 m, α= 60o bo'lsa, konusning to'la sirtini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "c) I = 2,4 m, α= 60o bo'lsa, konusning to'la sirtini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 121,
+   "evidence": "yon sirtini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "yon sirtini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 121,
+   "evidence": "ta'mirlash uchun qancha mablag' kerakligini hisoblang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ta'mirlash uchun qancha mablag' kerakligini hisoblang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 122,
+   "evidence": "sirti formulasini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "sirti formulasini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 123,
+   "evidence": "2.33. 10- rasmda tasvirlangan aylanma jismlarning to'la sirtini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "2.33. 10- rasmda tasvirlangan aylanma jismlarning to'la sirtini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 123,
+   "evidence": "2.35. 12- rasmda tasvirlangan jismlarning to'la sirtini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "2.35. 12- rasmda tasvirlangan jismlarning to'la sirtini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 130,
+   "evidence": "1. Fazodagi asosiy geometrik shakllarni ayting.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Fazodagi asosiy geometrik shakllarni ayting.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 130,
+   "evidence": "2. S guruh aksiomalarini ayting.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "S guruh aksiomalarini ayting.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 130,
+   "evidence": "3. Tekislikda yotuvchi qanday to'g'ri chiziqlar: a) kesishuvchi; b) parallel",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tekislikda yotuvchi qanday to'g'ri chiziqlar: a) kesishuvchi; b) parallel",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 130,
+   "evidence": "5. Fazoda ikki to 'g'ri chiziq qanday joylashishi mumkin?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Fazoda ikki to 'g'ri chiziq qanday joylashishi mumkin?",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 130,
+   "evidence": "6. Qanday to 'g'ri chiziqlar: a) tekislikda yotuvchi; b) tekislikka parallel deb",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Qanday to 'g'ri chiziqlar: a) tekislikda yotuvchi; b) tekislikka parallel deb",
+   "number": 6
+  },
+  {
+   "kind": "problem",
+   "page": 130,
+   "evidence": "7. Fazoda to 'g'ri chiziq va tekislik qanday joylashishi mumkin?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Fazoda to 'g'ri chiziq va tekislik qanday joylashishi mumkin?",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 130,
+   "evidence": "9. Fazoda ikki tekislik qanday joylashishi mumkin?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Fazoda ikki tekislik qanday joylashishi mumkin?",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 130,
+   "evidence": "10. Fazoda to'g'ri chiziq va tekisliklarning xossalarini ifodalovchi",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Fazoda to'g'ri chiziq va tekisliklarning xossalarini ifodalovchi",
+   "number": 10
+  },
+  {
+   "kind": "problem",
+   "page": 130,
+   "evidence": "11. Uch nuqtadan o 'tuvchi tekislik xossasini ayting.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Uch nuqtadan o 'tuvchi tekislik xossasini ayting.",
+   "number": 11
+  },
+  {
+   "kind": "problem",
+   "page": 134,
+   "evidence": "1. Ko 'pyoqning kesimi deb nimaga aytiladi?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Ko 'pyoqning kesimi deb nimaga aytiladi?",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 134,
+   "evidence": "2. Ko 'pyoqning kesimi qanday shakl bo 'lishi mumkin?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Ko 'pyoqning kesimi qanday shakl bo 'lishi mumkin?",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 134,
+   "evidence": "3. Bir tekislikning ikkinchi tekislikdagi izi deb nimaga aytiladi?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Bir tekislikning ikkinchi tekislikdagi izi deb nimaga aytiladi?",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 134,
+   "evidence": "4. To'rtburchakli ko'pyoqlining kesimi nimalar bo 'lishi mumkin?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "To'rtburchakli ko'pyoqlining kesimi nimalar bo 'lishi mumkin?",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 137,
+   "evidence": "oldingizga keltiring va qanday o'xshashlikka ega ekanligini aniqlang. Yana",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "oldingizga keltiring va qanday o'xshashlikka ega ekanligini aniqlang. Yana",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 138,
+   "evidence": "isbotlang. Bunday tekisliklar soni nechta?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "isbotlang. Bunday tekisliklar soni nechta?",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 138,
+   "evidence": "kesishmasligini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "kesishmasligini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 138,
+   "evidence": "bir to'g'ri chiziqda yotishini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "bir to'g'ri chiziqda yotishini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 138,
+   "evidence": "3.12. To'g'ri chiziq orqali ikkita turli tekislik o'tishini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "3.12. To'g'ri chiziq orqali ikkita turli tekislik o'tishini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 138,
+   "evidence": "ham kesib o'tishini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ham kesib o'tishini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 138,
+   "evidence": "tekislik o'tkazish mumkinligini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "tekislik o'tkazish mumkinligini isbotlang.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 139,
+   "evidence": "o'tadi. A,B, kesmaning uzunligini toping. Bunda: a) AB = 15 sm , AA, : AC=",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "o'tadi. A,B, kesmaning uzunligini toping. Bunda: a) AB = 15 sm , AA, : AC=",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 139,
+   "evidence": "chiziqning uzunligini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "chiziqning uzunligini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 139,
+   "evidence": "16+4V13 ga teng bo'lsa, prizma yon sirtining yuzini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "16+4V13 ga teng bo'lsa, prizma yon sirtining yuzini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 139,
+   "evidence": "ga teng. Asosining diagonali v2 bo'lsa, yon yog'ining diagonalini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "ga teng. Asosining diagonali v2 bo'lsa, yon yog'ining diagonalini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 140,
+   "evidence": "isbotlang; c) kubning qirrasi 1 sm bo'lsa, MNL uchburchak yuzini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "isbotlang; c) kubning qirrasi 1 sm bo'lsa, MNL uchburchak yuzini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 140,
+   "evidence": "yonli uchburchak ekanligini isbotlang va bu uchburchak balandligini toping.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "yonli uchburchak ekanligini isbotlang va bu uchburchak balandligini toping.",
+   "number": 0
+  },
+  {
+   "kind": "problem",
+   "page": 141,
+   "evidence": "1. Nima sababdan biror imorat uchun o'ra (chuqur) qazishdan oldin belgilash",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Nima sababdan biror imorat uchun o'ra (chuqur) qazishdan oldin belgilash",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 141,
+   "evidence": "2. Gisht quyish jarayonida qolipga loy solinib, tekis yog'och bo'lagi qolip",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Gisht quyish jarayonida qolipga loy solinib, tekis yog'och bo'lagi qolip",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 141,
+   "evidence": "3. Yasalgan stulning oyoqlari bir tekislikda yotganligini tekshirish uchun",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Yasalgan stulning oyoqlari bir tekislikda yotganligini tekshirish uchun",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 141,
+   "evidence": "4. Bir bo'lak yogoch taxtani arralayotib, duradgor arralash sirtining tekis",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Bir bo'lak yogoch taxtani arralayotib, duradgor arralash sirtining tekis",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 141,
+   "evidence": "5. Fotoapparatni o'rnatish uchun mo'ljallangan tag moslama nima sababdan",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Fotoapparatni o'rnatish uchun mo'ljallangan tag moslama nima sababdan",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 142,
+   "evidence": "6. Duradgor ishlov berilgan taxta sirtining tekisligini qanday tekshiradi. Bu",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Duradgor ishlov berilgan taxta sirtining tekisligini qanday tekshiradi. Bu",
+   "number": 6
+  },
+  {
+   "kind": "problem",
+   "page": 142,
+   "evidence": "7. Nima sababdan uch oyoqli mototsikl ikki oyoqlisiga nizbatan ancha turg'un",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Nima sababdan uch oyoqli mototsikl ikki oyoqlisiga nizbatan ancha turg'un",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 142,
+   "evidence": "8. Nima uchun ochiq eshiklar yelvizakda o'z holicha harakatga keladi? Nima",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Nima uchun ochiq eshiklar yelvizakda o'z holicha harakatga keladi? Nima",
+   "number": 8
+  },
+  {
+   "kind": "problem",
+   "page": 142,
+   "evidence": "9. Kesimi-tomoni 7 dm bo'lgan kvadratdan iborat, balandligi 4 m bo'lgan 18",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Kesimi-tomoni 7 dm bo'lgan kvadratdan iborat, balandligi 4 m bo'lgan 18",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 142,
+   "evidence": "2.6. 256 m². 2.8. (11+v3) sm². 2.9. a) 150; 12,5 (12+v3); b) 1200; 1400;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "sm². 2.9. a) 150; 12,5 (12+v3); b) 1200; 1400;",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 142,
+   "evidence": "m²; 2.13. a) 5 m; V89 m; b) 8(5+V34 ) m²; c) 8(11+V34) m². 2.14. a) 13 sm;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "m²; c) 8(11+V34) m². 2.14. a) 13 sm;",
+   "number": 34
+  },
+  {
+   "kind": "problem",
+   "page": 142,
+   "evidence": "12 sm; b) 360 sm²; c) 30(12+5V3) sm². 2.15. 150(2V3 - 3) sm². 2.17. a) 168元",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "sm². 2.15. 150(2V3 - 3) sm². 2.17. a) 168元",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 142,
+   "evidence": "2.20. 元² m². 2.21. 4 sm; 16 sm. 2.22. 2,11 1. 2.23. 4,83 m². 2.24. 37 mm. 2.25.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "2.23. 4,83 m². 2.24. 37 mm. 2.25.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "1. A. A'zamov, B. Haydarov.<Matematika sayyorasi>. Toshkent. Oqituvchi>, 1993.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "A. A'zamov, B. Haydarov.<Matematika sayyorasi>. Toshkent. Oqituvchi>, 1993.",
+   "number": 1
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "2. Y. Saitov.<Matematika va matematiklar haqida>. Toshkent. <O'qituvchi>, 1992.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Y. Saitov.<Matematika va matematiklar haqida>. Toshkent. <O'qituvchi>, 1992.",
+   "number": 2
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "3. Yosh matematik qomusiy lug'ati. Toshkent. <O'zbekiston ensiklopediyasi>, 1991.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Yosh matematik qomusiy lug'ati. Toshkent. <O'zbekiston ensiklopediyasi>, 1991.",
+   "number": 3
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "4. S.I. Afonina. Matematika va go'zallik, Toshkent,<O'qituvchi>, 1986.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "S.I. Afonina. Matematika va go'zallik, Toshkent,<O'qituvchi>, 1986.",
+   "number": 4
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "5. R.K. Otajonov. Geometrik yasash metodlari, Toshkent, <O'qituvchi>, 1982.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "R.K. Otajonov. Geometrik yasash metodlari, Toshkent, <O'qituvchi>, 1982.",
+   "number": 5
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "6. X. Norjigitov, Ch. Mirzayev. Stereometrik masalalarni yechish.Akademik litseylar",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "X. Norjigitov, Ch. Mirzayev. Stereometrik masalalarni yechish.Akademik litseylar",
+   "number": 6
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "7. I. Israilov, Z. Pashayev. Geometriya. Akademik litseylar uchun o'quv qo'llanma.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "I. Israilov, Z. Pashayev. Geometriya. Akademik litseylar uchun o'quv qo'llanma.",
+   "number": 7
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "8. A.B. IloropeIoB.\"TeoMeTpH 10-11\", yye6HHk, MocKBa.《IIpocBeIeHHe), 2009",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "A.B. IloropeIoB.\"TeoMeTpH 10-11\", yye6HHk, MocKBa.《IIpocBeIeHHe), 2009",
+   "number": 8
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "9. C. ATaHacH. \"TeoMerpH 10-11 KJacchI\", yye6HIk, MocKBa.<IIpocBemeHHe), 2002.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "C. ATaHacH. \"TeoMerpH 10-11 KJacchI\", yye6HIk, MocKBa.<IIpocBemeHHe), 2002.",
+   "number": 9
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "10. H.HI. IepeJbMaH. KW3HkapIH reoMeTpHs, TokeHT. <ykHTyBYH), 1981.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "H.HI. IepeJbMaH. KW3HkapIH reoMeTpHs, TokeHT. <ykHTyBYH), 1981.",
+   "number": 10
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "11. E. A. KopieMckui. MaTeMaTHyecka cMekajika. MockBa. Hayka>, 1991.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "E. A. KopieMckui. MaTeMaTHyecka cMekajika. MockBa. Hayka>, 1991.",
+   "number": 11
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "12. JI. A. JIaTOTIH, E. . He6oTapeBCKHi. \"MaTeMaTHKa 10\", yye6HHK, MHcK, 2013.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "JI. A. JIaTOTIH, E. . He6oTapeBCKHi. \"MaTeMaTHKa 10\", yye6HHK, MHcK, 2013.",
+   "number": 12
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "13. HI.M. CMHpHOBa, B.A. CMHpHOB. IeoMeTpH. 10-11 KJIacc. yye6HHK, MocKBa, 2008",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "HI.M. CMHpHOBa, B.A. CMHpHOB. IeoMeTpH. 10-11 KJIacc. yye6HHK, MocKBa, 2008",
+   "number": 13
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "14. O.. EHJIHHHa H p. \"TeoMeTpHs-10\" yye6HHK, KHeB, 《FeHe3a>, 2010.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "O.. EHJIHHHa H p. \"TeoMeTpHs-10\" yye6HHK, KHeB, 《FeHe3a>, 2010.",
+   "number": 14
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "15. A.I. AJekcaHpoB.\"TeoMeTpH - 10-11\", yye6HHk, MockBa.《IIpocBeIeHHe》, 2013.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "A.I. AJekcaHpoB.\"TeoMeTpH - 10-11\", yye6HHk, MockBa.《IIpocBeIeHHe》, 2013.",
+   "number": 15
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "16. C. Daniel Alexander, Elementary geometry for college students, Canada, Brooks/Cole,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "C. Daniel Alexander, Elementary geometry for college students, Canada, Brooks/Cole,",
+   "number": 16
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "17. Mal Coad and others, Mathematics for the international students, Haese and Harris",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Mal Coad and others, Mathematics for the international students, Haese and Harris",
+   "number": 17
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "18. Jennie M. Bennett, <Pre-Algebra> Holt, Rinehart and Winston, New York, 2004",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Jennie M. Bennett, <Pre-Algebra> Holt, Rinehart and Winston, New York, 2004",
+   "number": 18
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "19. http://www.uzedu.uz - Xalq ta'limi vazirligining axborot ta'lim portali.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http://www.uzedu.uz - Xalq ta'limi vazirligining axborot ta'lim portali.",
+   "number": 19
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "20. http://www.eduportal.uz - Multimedia markazi axborot ta'lim portali.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http://www.eduportal.uz - Multimedia markazi axborot ta'lim portali.",
+   "number": 20
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "21. http:/www.school.edu.ru - Umumta'lim portali (rus tilida).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http:/www.school.edu.ru - Umumta'lim portali (rus tilida).",
+   "number": 21
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "22. http:/mathc.chat.ru - Matematik kaleydoskop (rus tilida).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http:/mathc.chat.ru - Matematik kaleydoskop (rus tilida).",
+   "number": 22
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "23. http://www.problems.ru - Matematikadan masalalar izlash tizimi (rus tilida);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http://www.problems.ru - Matematikadan masalalar izlash tizimi (rus tilida);",
+   "number": 23
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "25. http://www.pdmi.ras.ru/~olymp - Matematikadan olimpiada masalalari (rus tilida).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http://www.pdmi.ras.ru/~olymp - Matematikadan olimpiada masalalari (rus tilida).",
+   "number": 25
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "26. http://www.ixl.com - Masofadan turib o'qitish sayti (ingliz tilida).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http://www.ixl.com - Masofadan turib o'qitish sayti (ingliz tilida).",
+   "number": 26
+  },
+  {
+   "kind": "problem",
+   "page": 143,
+   "evidence": "27. http://www.mathkang.ru - \"Kenguru\" xalqaro matematik tanlov sayti (rus tilida).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "http://www.mathkang.ru - \"Kenguru\" xalqaro matematik tanlov sayti (rus tilida).",
+   "number": 27
+  },
+  {
+   "kind": "problem",
+   "page": 144,
+   "evidence": "Bog'ishamol ko'chasi, 3. Tel: 234-44-05",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "prompt": "Tel: 234-44-05",
+   "number": 3
+  }
+ ]
+}

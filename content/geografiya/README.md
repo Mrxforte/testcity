@@ -21,14 +21,14 @@ content/geografiya/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `10-sinf-geografiya` | 2017 | 160 | 36 | 0.84 | 0.84 | 13 | 563 | ✅ |
-| `5-sinf-geografiya` | 2020 | 113 | 29 | 0.82 | 0.82 | 10 | 327 | ✅ |
-| `6-sinf-geografiya` | 2017 | 160 | 70 | 0.93 | 0.94 | 14 | 565 | ✅ |
-| `7-sinf-geografiya` | 2017 | 176 | 75 | 0.85 | 0.87 | 12 | 576 | ✅ |
-| `8-sinf-ijtimoiy-iqtisodiy-geografiya` | 2019 | 176 | 42 | 0.95 | 0.95 | 10 | 561 | ✅ |
-| `9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi` | 2019 | 177 | 61 | 0.94 | 0.94 | 13 | 1179 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `10-sinf-geografiya` | 2017 | 160 | 36 | 0.84 | 0.84 | 1.00 | 12 | 512 | ✅ |
+| `5-sinf-geografiya` | 2020 | 113 | 29 | 0.82 | 0.82 | 1.00 | 10 | 327 | ✅ |
+| `6-sinf-geografiya` | 2017 | 160 | 70 | 0.93 | 0.94 | 1.00 | 13 | 564 | ✅ |
+| `7-sinf-geografiya` | 2017 | 176 | 75 | 0.85 | 0.87 | 1.00 | 12 | 576 | ✅ |
+| `8-sinf-ijtimoiy-iqtisodiy-geografiya` | 2019 | 176 | 42 | 0.95 | 0.95 | 1.00 | 10 | 561 | ✅ |
+| `9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi` | 2019 | 177 | 61 | 0.94 | 0.94 | 1.00 | 12 | 1104 | ✅ |
 
 ## Fakt turlari
 
@@ -42,7 +42,6 @@ content/geografiya/
 | `section` | 318 | chapter, marker, number, title |
 | `figure` | 246 | caption, number |
 | `application` | 144 | statement |
-| `table_row` | 127 | caption, headers, row_label, table, values |
 | `region` | 95 | name, statement |
 | `process` | 46 | name, statement |
 | `climate` | 30 | statement, zone |
@@ -51,9 +50,9 @@ content/geografiya/
 
 ## Bilim grafi
 
-- entities: 3807
-- relations: 3869
-- seeds: 1805 (climate_zone, figure_caption, history_year, process_name, section_title, statistic_value, table_caption, table_row_value, term_definition)
+- entities: 3681
+- relations: 3638
+- seeds: 1740 (climate_zone, figure_caption, history_year, process_name, section_title, statistic_value, table_caption, term_definition)
 
 ## Buyruqlar
 

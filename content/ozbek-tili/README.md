@@ -5,7 +5,7 @@ Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Ar
 
 Fan turi: til fan (lug'at, grammatika, matn, mashq).
 
-**Holat:** `graph` · **Kitoblar:** 4 (3 tayyor) · **Bet:** 595 · **Chunk:** 81
+**Holat:** `graph` · **Kitoblar:** 4 (4 tayyor) · **Bet:** 595 · **Chunk:** 75
 
 ```
 content/ozbek-tili/
@@ -21,39 +21,31 @@ content/ozbek-tili/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `5-sinf-ozbek-tili` | 2024 | 163 | 21 | 0.91 | 0.94 | 8 | 1270 | ✅ |
-| `6-sinf-ozbek-tili` | 2022 | 176 | 22 | 0.98 | 0.99 | 8 | 1869 | ✅ |
-| `8-sinf-ozbek-tili` | 2019 | 128 | 22 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `9-sinf-ozbek-tili` | 2019 | 128 | 16 | 0.98 | 0.98 | 8 | 2099 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `5-sinf-ozbek-tili` | 2024 | 163 | 21 | 0.91 | 0.94 | 1.00 | 8 | 1145 | ✅ |
+| `6-sinf-ozbek-tili` | 2022 | 176 | 22 | 0.98 | 0.99 | 1.00 | 8 | 1781 | ✅ |
+| `8-sinf-ozbek-tili` | 2019 | 128 | 16 | 0.97 | 0.97 | 1.00 | 8 | 1206 | ✅ |
+| `9-sinf-ozbek-tili` | 2019 | 128 | 16 | 0.98 | 0.98 | 1.00 | 8 | 1983 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `exercise` | 1961 | number, task |
-| `caption` | 1659 | text |
-| `vocabulary` | 1155 | translation, word |
-| `passage` | 244 | prompt |
-| `dialogue` | 108 | line |
-| `section` | 59 | number, title |
-| `figure` | 27 | caption |
-| `grammar_rule` | 25 | rule, statement |
+| `caption` | 2276 | text |
+| `exercise` | 2217 | number, task |
+| `vocabulary` | 921 | translation, word |
+| `passage` | 371 | prompt |
+| `dialogue` | 145 | line |
+| `section` | 75 | number, title |
+| `grammar_rule` | 72 | rule, statement |
+| `figure` | 38 | caption |
 
 ## Bilim grafi
 
-- entities: 4398
-- relations: 4339
+- entities: 5287
+- relations: 5932
 - seeds: 0
-
-## OCR kerak
-
-Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
-
-- `8-sinf-ozbek-tili`
-
-Tiklash: `python content/tools/ocr_pdf_book.py --pdf <pdf> --out <txt>` (RULES.md G1).
 
 ## Buyruqlar
 

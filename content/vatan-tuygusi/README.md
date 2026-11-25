@@ -21,17 +21,17 @@ content/vatan-tuygusi/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `5-sinf-vatan-tuygusi` | 2015 | 112 | 14 | 0.88 | 0.88 | 6 | 423 | ✅ |
-| `6-sinf-vatan-tuygusi` | 2015 | 120 | 15 | 0.88 | 0.88 | 7 | 557 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `5-sinf-vatan-tuygusi` | 2015 | 112 | 14 | 0.87 | 0.87 | 1.00 | 6 | 410 | ✅ |
+| `6-sinf-vatan-tuygusi` | 2015 | 120 | 15 | 0.88 | 0.88 | 1.00 | 7 | 545 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `exercise` | 515 | number, task |
-| `date` | 282 | statement, year |
+| `exercise` | 512 | number, task |
+| `date` | 260 | statement, year |
 | `concept` | 58 | name, statement |
 | `rule` | 47 | name, statement |
 | `definition` | 45 | definition, term |
@@ -40,9 +40,9 @@ content/vatan-tuygusi/
 
 ## Bilim grafi
 
-- entities: 55
-- relations: 36
-- seeds: 12 (definition_term, term_definition)
+- entities: 127
+- relations: 139
+- seeds: 48 (definition_term, term_definition)
 
 ## Buyruqlar
 

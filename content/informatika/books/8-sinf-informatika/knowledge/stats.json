@@ -6,23 +6,23 @@
  "topic_quality": "sections",
  "topics": 14,
  "pages": 105,
- "entities": 80,
+ "entities": 81,
  "entities_by_kind": {
   "command": 18,
   "figure": 29,
   "section": 14,
   "term": 3,
   "topic": 14,
-  "unit": 2
+  "unit": 3
  },
- "relations": 69,
+ "relations": 70,
  "relations_by_type": {
   "defined_in": 3,
-  "in_topic": 66
+  "in_topic": 67
  },
  "seeds": 0,
  "seeds_by_template": {},
- "quiz_items": 522,
+ "quiz_items": 519,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
  "topics_covered": 14

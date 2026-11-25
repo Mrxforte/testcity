@@ -6,140 +6,150 @@
    "subject": "huquq",
    "grade": 10,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 18,
    "pages": 137,
-   "entities": 42,
+   "entities": 139,
    "entities_by_kind": {
-    "concept": 5,
+    "concept": 4,
     "event": 4,
     "rule": 11,
-    "term": 10,
-    "topic": 12
+    "section": 18,
+    "term": 84,
+    "topic": 18
    },
-   "relations": 30,
+   "relations": 205,
    "relations_by_type": {
-    "in_topic": 30
+    "defined_in": 84,
+    "in_topic": 121
    },
-   "seeds": 14,
+   "seeds": 154,
    "seeds_by_template": {
-    "definition_term": 7,
-    "term_definition": 7
+    "definition_term": 77,
+    "term_definition": 77
    },
-   "quiz_items": 223,
+   "quiz_items": 224,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 12
+   "topics_covered": 18
   },
   "11-sinf-davlat-va-huquq": {
    "book": "11-sinf-davlat-va-huquq",
    "subject": "huquq",
    "grade": 11,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 18,
    "pages": 137,
-   "entities": 34,
+   "entities": 70,
    "entities_by_kind": {
     "concept": 5,
     "event": 1,
     "rule": 10,
-    "term": 9,
-    "topic": 9
+    "section": 18,
+    "term": 18,
+    "topic": 18
    },
-   "relations": 25,
+   "relations": 70,
    "relations_by_type": {
-    "in_topic": 25
+    "defined_in": 18,
+    "in_topic": 52
    },
-   "seeds": 18,
+   "seeds": 30,
    "seeds_by_template": {
-    "definition_term": 9,
-    "term_definition": 9
+    "definition_term": 15,
+    "term_definition": 15
    },
    "quiz_items": 207,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 9
+   "topics_covered": 18
   },
   "8-sinf-ozbekiston-davlati-va-huquqi-asoslari": {
    "book": "8-sinf-ozbekiston-davlati-va-huquqi-asoslari",
    "subject": "huquq",
    "grade": 8,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 24,
    "pages": 185,
-   "entities": 49,
+   "entities": 198,
    "entities_by_kind": {
     "concept": 7,
     "event": 1,
     "rule": 11,
-    "term": 14,
-    "topic": 16
+    "section": 24,
+    "term": 131,
+    "topic": 24
    },
-   "relations": 33,
+   "relations": 305,
    "relations_by_type": {
-    "in_topic": 33
+    "defined_in": 131,
+    "in_topic": 174
    },
-   "seeds": 28,
+   "seeds": 248,
    "seeds_by_template": {
-    "definition_term": 14,
-    "term_definition": 14
+    "definition_term": 124,
+    "term_definition": 124
    },
-   "quiz_items": 825,
+   "quiz_items": 826,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 16
+   "topics_covered": 24
   },
   "9-sinf-konstitutsiyaviy-huquq-asoslari": {
    "book": "9-sinf-konstitutsiyaviy-huquq-asoslari",
    "subject": "huquq",
    "grade": 9,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 26,
    "pages": 201,
-   "entities": 35,
+   "entities": 138,
    "entities_by_kind": {
     "concept": 7,
     "event": 3,
     "rule": 10,
-    "term": 4,
-    "topic": 11
+    "section": 26,
+    "term": 66,
+    "topic": 26
    },
-   "relations": 24,
+   "relations": 178,
    "relations_by_type": {
-    "in_topic": 24
+    "defined_in": 66,
+    "in_topic": 112
    },
-   "seeds": 8,
+   "seeds": 120,
    "seeds_by_template": {
-    "definition_term": 4,
-    "term_definition": 4
+    "definition_term": 60,
+    "term_definition": 60
    },
    "quiz_items": 655,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 11
+   "topics_covered": 26
   }
  },
  "totals": {
   "books": 4,
-  "entities": 160,
-  "relations": 112,
-  "seeds": 68,
+  "entities": 545,
+  "relations": 758,
+  "seeds": 552,
   "entities_by_kind": {
-   "concept": 24,
+   "concept": 23,
    "event": 9,
    "rule": 42,
-   "term": 37,
-   "topic": 48
+   "section": 86,
+   "term": 299,
+   "topic": 86
   },
   "relations_by_type": {
-   "in_topic": 112
+   "defined_in": 299,
+   "in_topic": 459
   },
   "seeds_by_template": {
-   "definition_term": 34,
-   "term_definition": 34
+   "definition_term": 276,
+   "term_definition": 276
   },
   "reference_elements": 0,
   "reference_seeds": 0

@@ -2,7 +2,7 @@
   "code": "jismoniy-tarbiya",
   "name": "Jismoniy-Tarbiya",
   "version": "1.0.0",
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "status": "questions",
   "category": "natural",
   "catalog_subject": "jismoniy-tarbiya",
@@ -183,9 +183,7 @@
     ]
   },
   "quality": {
-    "ocr_books": [
-      "1-sinf-jismoniy-tarbiya"
-    ],
+    "ocr_books": [],
     "notes": [
       "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-jismoniy-tarbiya. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
     ]

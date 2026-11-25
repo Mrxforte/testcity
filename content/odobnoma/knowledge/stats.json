@@ -6,121 +6,143 @@
    "subject": "odobnoma",
    "grade": 1,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 8,
    "pages": 57,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 21,
+   "entities_by_kind": {
+    "rule": 4,
+    "section": 8,
+    "term": 1,
+    "topic": 8
+   },
+   "relations": 14,
+   "relations_by_type": {
+    "defined_in": 1,
+    "in_topic": 13
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 31,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 8
   },
   "2-sinf-odobnoma": {
    "book": "2-sinf-odobnoma",
    "subject": "odobnoma",
    "grade": 2,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 10,
    "pages": 73,
-   "entities": 11,
+   "entities": 33,
    "entities_by_kind": {
     "concept": 1,
     "rule": 4,
-    "term": 1,
-    "topic": 5
+    "section": 10,
+    "term": 8,
+    "topic": 10
    },
-   "relations": 6,
+   "relations": 31,
    "relations_by_type": {
-    "in_topic": 6
+    "defined_in": 8,
+    "in_topic": 23
    },
-   "seeds": 0,
-   "seeds_by_template": {},
+   "seeds": 2,
+   "seeds_by_template": {
+    "definition_term": 1,
+    "term_definition": 1
+   },
    "quiz_items": 82,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 5
+   "topics_covered": 10
   },
   "3-sinf-odobnoma": {
    "book": "3-sinf-odobnoma",
    "subject": "odobnoma",
    "grade": 3,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 12,
    "pages": 89,
-   "entities": 19,
+   "entities": 55,
    "entities_by_kind": {
     "event": 4,
     "rule": 6,
-    "term": 1,
-    "topic": 8
+    "section": 12,
+    "term": 21,
+    "topic": 12
    },
-   "relations": 11,
+   "relations": 64,
    "relations_by_type": {
-    "in_topic": 11
+    "defined_in": 21,
+    "in_topic": 43
    },
-   "seeds": 0,
-   "seeds_by_template": {},
+   "seeds": 38,
+   "seeds_by_template": {
+    "definition_term": 19,
+    "term_definition": 19
+   },
    "quiz_items": 147,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 8
+   "topics_covered": 12
   },
   "4-sinf-odobnoma": {
    "book": "4-sinf-odobnoma",
    "subject": "odobnoma",
    "grade": 4,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 12,
    "pages": 89,
-   "entities": 27,
+   "entities": 69,
    "entities_by_kind": {
     "concept": 4,
     "event": 2,
     "rule": 8,
-    "term": 5,
-    "topic": 8
+    "section": 12,
+    "term": 31,
+    "topic": 12
    },
-   "relations": 19,
+   "relations": 88,
    "relations_by_type": {
-    "in_topic": 19
+    "defined_in": 31,
+    "in_topic": 57
    },
-   "seeds": 8,
+   "seeds": 44,
    "seeds_by_template": {
-    "definition_term": 4,
-    "term_definition": 4
+    "definition_term": 22,
+    "term_definition": 22
    },
    "quiz_items": 158,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 8
+   "topics_covered": 12
   }
  },
  "totals": {
   "books": 4,
-  "entities": 57,
-  "relations": 36,
-  "seeds": 8,
+  "entities": 178,
+  "relations": 197,
+  "seeds": 84,
   "entities_by_kind": {
    "concept": 5,
    "event": 6,
-   "rule": 18,
-   "term": 7,
-   "topic": 21
+   "rule": 22,
+   "section": 42,
+   "term": 61,
+   "topic": 42
   },
   "relations_by_type": {
-   "in_topic": 36
+   "defined_in": 61,
+   "in_topic": 136
   },
   "seeds_by_template": {
-   "definition_term": 4,
-   "term_definition": 4
+   "definition_term": 42,
+   "term_definition": 42
   },
   "reference_elements": 0,
   "reference_seeds": 0

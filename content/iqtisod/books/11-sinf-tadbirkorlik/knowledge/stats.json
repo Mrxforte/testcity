@@ -3,28 +3,30 @@
  "subject": "iqtisod",
  "grade": 11,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 18,
  "pages": 137,
- "entities": 44,
+ "entities": 211,
  "entities_by_kind": {
-  "indicator": 2,
+  "indicator": 13,
   "law": 6,
   "process": 9,
-  "term": 14,
-  "topic": 13
+  "section": 18,
+  "term": 147,
+  "topic": 18
  },
- "relations": 31,
+ "relations": 340,
  "relations_by_type": {
-  "in_topic": 31
+  "defined_in": 147,
+  "in_topic": 193
  },
- "seeds": 28,
+ "seeds": 282,
  "seeds_by_template": {
-  "definition_term": 14,
-  "term_definition": 14
+  "definition_term": 141,
+  "term_definition": 141
  },
- "quiz_items": 307,
+ "quiz_items": 310,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 13
+ "topics_covered": 18
 }

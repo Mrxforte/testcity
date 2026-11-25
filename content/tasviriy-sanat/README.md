@@ -5,7 +5,7 @@ Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Ar
 
 Fan turi: amaliy-san'at fan (asbob, material, usul, xavfsizlik).
 
-**Holat:** `questions` · **Kitoblar:** 7 (3 tayyor) · **Bet:** 771 · **Chunk:** 100
+**Holat:** `questions` · **Kitoblar:** 7 (7 tayyor) · **Bet:** 771 · **Chunk:** 100
 
 ```
 content/tasviriy-sanat/
@@ -21,44 +21,33 @@ content/tasviriy-sanat/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `1-sinf-tasviriy-sanat` | 2019 | 56 | 7 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `2-sinf-tasviriy-sanat` | 2018 | 128 | 16 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `3-sinf-tasviriy-sanat` | 2016 | 144 | 21 | 0.78 | 0.82 | 7 | 304 | ✅ |
-| `4-sinf-tasviriy-sanat` | 2020 | 115 | 15 | 0.92 | 0.94 | 7 | 392 | ✅ |
-| `5-sinf-tasviriy-sanat` | 2015 | 128 | 16 | 0.77 | 0.78 | 7 | 395 | ✅ |
-| `6-sinf-tasviriy-sanat` | 2017 | 120 | 15 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `7-sinf-tasviriy-sanat` | 2017 | 80 | 10 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `1-sinf-tasviriy-sanat` | 2019 | 56 | 7 | 0.39 | 0.53 | 1.00 | 6 | 35 | ✅ |
+| `2-sinf-tasviriy-sanat` | 2018 | 128 | 16 | 0.77 | 0.80 | 1.00 | 7 | 241 | ✅ |
+| `3-sinf-tasviriy-sanat` | 2016 | 144 | 21 | 0.78 | 0.82 | 1.00 | 7 | 302 | ✅ |
+| `4-sinf-tasviriy-sanat` | 2020 | 115 | 15 | 0.92 | 0.94 | 1.00 | 7 | 392 | ✅ |
+| `5-sinf-tasviriy-sanat` | 2015 | 128 | 16 | 0.77 | 0.78 | 1.00 | 7 | 394 | ✅ |
+| `6-sinf-tasviriy-sanat` | 2017 | 120 | 15 | 0.96 | 0.97 | 1.00 | 7 | 460 | ✅ |
+| `7-sinf-tasviriy-sanat` | 2017 | 80 | 10 | 0.96 | 0.96 | 1.00 | 7 | 253 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `exercise` | 465 | number, task |
-| `figure` | 240 | caption |
-| `technique` | 156 | name, steps |
-| `material` | 100 | name, usage |
-| `definition` | 55 | definition, term |
-| `section` | 52 | number, title |
-| `tool` | 23 | name, purpose |
+| `exercise` | 899 | number, task |
+| `figure` | 520 | caption |
+| `technique` | 301 | name, steps |
+| `material` | 156 | name, usage |
+| `section` | 100 | number, title |
+| `definition` | 66 | definition, term |
+| `tool` | 35 | name, purpose |
 
 ## Bilim grafi
 
-- entities: 120
-- relations: 83
-- seeds: 16 (definition_term, term_definition)
-
-## OCR kerak
-
-Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
-
-- `1-sinf-tasviriy-sanat`
-- `2-sinf-tasviriy-sanat`
-- `6-sinf-tasviriy-sanat`
-- `7-sinf-tasviriy-sanat`
-
-Tiklash: `python content/tools/ocr_pdf_book.py --pdf <pdf> --out <txt>` (RULES.md G1).
+- entities: 414
+- relations: 373
+- seeds: 95 (definition_term, term_definition)
 
 ## Buyruqlar
 

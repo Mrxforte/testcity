@@ -6,27 +6,30 @@
    "subject": "ozbek-tili",
    "grade": 5,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 21,
    "pages": 161,
-   "entities": 1045,
+   "entities": 978,
    "entities_by_kind": {
-    "caption": 406,
+    "caption": 396,
     "dialogue": 6,
-    "exercise": 455,
+    "exercise": 454,
     "figure": 14,
     "passage": 36,
     "rule": 1,
+    "section": 21,
     "topic": 21,
-    "vocabulary": 106
+    "vocabulary": 29
    },
-   "relations": 1024,
+   "relations": 987,
    "relations_by_type": {
-    "in_topic": 1024
+    "defined_in": 29,
+    "explains": 1,
+    "in_topic": 957
    },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 513,
+   "quiz_items": 512,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
    "topics_covered": 21
@@ -36,23 +39,26 @@
    "subject": "ozbek-tili",
    "grade": 6,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 22,
    "pages": 169,
-   "entities": 1490,
+   "entities": 1427,
    "entities_by_kind": {
-    "caption": 607,
+    "caption": 595,
     "dialogue": 25,
     "exercise": 685,
     "figure": 7,
     "passage": 27,
     "rule": 1,
+    "section": 22,
     "topic": 22,
-    "vocabulary": 116
+    "vocabulary": 43
    },
-   "relations": 1468,
+   "relations": 1449,
    "relations_by_type": {
-    "in_topic": 1468
+    "defined_in": 43,
+    "explains": 1,
+    "in_topic": 1405
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -66,42 +72,59 @@
    "subject": "ozbek-tili",
    "grade": 8,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 16,
    "pages": 121,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 1101,
+   "entities_by_kind": {
+    "caption": 605,
+    "dialogue": 37,
+    "exercise": 257,
+    "figure": 11,
+    "passage": 118,
+    "rule": 3,
+    "section": 16,
+    "topic": 16,
+    "vocabulary": 38
+   },
+   "relations": 1126,
+   "relations_by_type": {
+    "defined_in": 38,
+    "explains": 3,
+    "in_topic": 1085
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 268,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 16
   },
   "9-sinf-ozbek-tili": {
    "book": "9-sinf-ozbek-tili",
    "subject": "ozbek-tili",
    "grade": 9,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 16,
    "pages": 121,
-   "entities": 1863,
+   "entities": 1781,
    "entities_by_kind": {
-    "caption": 451,
+    "caption": 442,
     "dialogue": 73,
     "exercise": 496,
     "figure": 6,
     "passage": 127,
     "rule": 4,
+    "section": 16,
     "topic": 16,
-    "vocabulary": 690
+    "vocabulary": 601
    },
-   "relations": 1847,
+   "relations": 2370,
    "relations_by_type": {
-    "in_topic": 1847
+    "defined_in": 601,
+    "explains": 4,
+    "in_topic": 1765
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -113,21 +136,24 @@
  },
  "totals": {
   "books": 4,
-  "entities": 4398,
-  "relations": 4339,
+  "entities": 5287,
+  "relations": 5932,
   "seeds": 0,
   "entities_by_kind": {
-   "caption": 1464,
-   "dialogue": 104,
-   "exercise": 1636,
-   "figure": 27,
-   "passage": 190,
-   "rule": 6,
-   "topic": 59,
-   "vocabulary": 912
+   "caption": 2038,
+   "dialogue": 141,
+   "exercise": 1892,
+   "figure": 38,
+   "passage": 308,
+   "rule": 9,
+   "section": 75,
+   "topic": 75,
+   "vocabulary": 711
   },
   "relations_by_type": {
-   "in_topic": 4339
+   "defined_in": 711,
+   "explains": 9,
+   "in_topic": 5212
   },
   "seeds_by_template": {},
   "reference_elements": 0,

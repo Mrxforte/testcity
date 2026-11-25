@@ -2,7 +2,7 @@
   "code": "ingliz-tili",
   "name": "Ingliz tili",
   "version": "0.7.0",
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "status": "graph",
   "category": "language",
   "catalog_subject": "ingliz-tili",
@@ -189,15 +189,7 @@
     ]
   },
   "quality": {
-    "ocr_books": [
-      "11-sinf-ingliz-tili",
-      "2-sinf-ingliz-tili",
-      "2-sinf-ingliz-tili-daftar",
-      "3-sinf-ingliz-tili",
-      "3-sinf-ingliz-tili-daftar",
-      "4-sinf-ingliz-tili",
-      "5-sinf-ingliz-tili"
-    ],
+    "ocr_books": [],
     "notes": [
       "Arxetip `skill_language`: Tinglash/o'qish/yozish/gapirish. Darslik o'rniga CEFR deskriptori va grammatika sillabusi (spec).",
       "Bilim grafi 5 kitob uchun qurildi (15066 entity, 15944 relation); seedlar hali yo'q.",

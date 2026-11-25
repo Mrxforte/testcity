@@ -1,0 +1,511 @@
+{
+ "book": "10-sinf-informatika",
+ "kind": "rule",
+ "count": 56,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 88,
+   "evidence": "alifbo tartibida keltirilgan. Kerakli xossa bu oynada ko'rinmasa, o'ng",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossa",
+   "statement": "alifbo tartibida keltirilgan. Kerakli xossa bu oynada ko'rinmasa, o'ng"
+  },
+  {
+   "kind": "rule",
+   "page": 88,
+   "evidence": "xossasi yordamida 300ga tengqilib olamiz.Bu amallarni qisqacha quyidagi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "xossasi yordamida 300ga tengqilib olamiz.Bu amallarni qisqacha quyidagi"
+  },
+  {
+   "kind": "rule",
+   "page": 89,
+   "evidence": "oynasi sarlavhasini Caption xossasi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "oynasi sarlavhasini Caption xossasi"
+  },
+  {
+   "kind": "rule",
+   "page": 95,
+   "evidence": "3. Obyektlarning Caption xossasi.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "3. Obyektlarning Caption xossasi."
+  },
+  {
+   "kind": "rule",
+   "page": 95,
+   "evidence": "3. Obyektlarning Width va Height xossasi.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "3. Obyektlarning Width va Height xossasi."
+  },
+  {
+   "kind": "rule",
+   "page": 96,
+   "evidence": "Label ning asosiy xossasi Caption (Sarlavha) dir.U obyekt ekranga",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Label ning asosiy xossasi Caption (Sarlavha) dir.U obyekt ekranga"
+  },
+  {
+   "kind": "rule",
+   "page": 98,
+   "evidence": "1.2.Labellardagi yozuvlarni xossasi yordamida mos ravishda 8, 10, 12,",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "1.2.Labellardagi yozuvlarni xossasi yordamida mos ravishda 8, 10, 12,"
+  },
+  {
+   "kind": "rule",
+   "page": 98,
+   "evidence": "1. Boshqarish obyektlarining Visible xossasi.Kompyuter viruslarini",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "1. Boshqarish obyektlarining Visible xossasi.Kompyuter viruslarini"
+  },
+  {
+   "kind": "rule",
+   "page": 99,
+   "evidence": "Obyekining Visible xossasi dastlab rost bo'ladi va obyekt oynada",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Obyekining Visible xossasi dastlab rost bo'ladi va obyekt oynada"
+  },
+  {
+   "kind": "rule",
+   "page": 99,
+   "evidence": "2. Boshqarish obyektlarining Enabled xossasi.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "2. Boshqarish obyektlarining Enabled xossasi."
+  },
+  {
+   "kind": "rule",
+   "page": 99,
+   "evidence": "Boshqarish obyektlarining Enabled (faol) xossasi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Boshqarish obyektlarining Enabled (faol) xossasi"
+  },
+  {
+   "kind": "rule",
+   "page": 99,
+   "evidence": "shu maqsadga xizmat qiladi. Bu Xossa ham mantiqiy",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "Xossa",
+   "statement": "shu maqsadga xizmat qiladi. Bu Xossa ham mantiqiy"
+  },
+  {
+   "kind": "rule",
+   "page": 99,
+   "evidence": "Dastlab barcha obyektlar uchun bu xossa qiymati rost bo'lib, ular faol",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossa",
+   "statement": "Dastlab barcha obyektlar uchun bu xossa qiymati rost bo'lib, ular faol"
+  },
+  {
+   "kind": "rule",
+   "page": 101,
+   "evidence": "1. Visible xossasi qanday vazifa bajaradi?",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "1. Visible xossasi qanday vazifa bajaradi?"
+  },
+  {
+   "kind": "rule",
+   "page": 101,
+   "evidence": "2. Enabled xossasi qaysi obyektlarda uchraydi?",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "2. Enabled xossasi qaysi obyektlarda uchraydi?"
+  },
+  {
+   "kind": "rule",
+   "page": 101,
+   "evidence": "1. Visible xossasi qaysi obyektlarda uchraydi?",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "1. Visible xossasi qaysi obyektlarda uchraydi?"
+  },
+  {
+   "kind": "rule",
+   "page": 101,
+   "evidence": "2. Enabled xossasi qanday vazifa bajaradi?",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "2. Enabled xossasi qanday vazifa bajaradi?"
+  },
+  {
+   "kind": "rule",
+   "page": 102,
+   "evidence": "Unda ham Left, Top, Width, Height xossalari bor.Unda Caption xossasi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Unda ham Left, Top, Width, Height xossalari bor.Unda Caption xossasi"
+  },
+  {
+   "kind": "rule",
+   "page": 102,
+   "evidence": "asosiy xossasi Text (Matn)bo'lib,unga kiritilgan matn satri shu xossada",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "asosiy xossasi Text (Matn)bo'lib,unga kiritilgan matn satri shu xossada"
+  },
+  {
+   "kind": "rule",
+   "page": 102,
+   "evidence": "Kiritish maydonchasi obyektining yana bir muhim xossasi ReadOnly",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Kiritish maydonchasi obyektining yana bir muhim xossasi ReadOnly"
+  },
+  {
+   "kind": "rule",
+   "page": 102,
+   "evidence": "xossa qiymati False (yolg'on)deb o'rnatilgan.Shusababli, unga",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossa",
+   "statement": "xossa qiymati False (yolg'on)deb o'rnatilgan.Shusababli, unga"
+  },
+  {
+   "kind": "rule",
+   "page": 103,
+   "evidence": "Agar bu xossa qiymati True (rost) ga o'zgartirilsa, u holda unga",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossa",
+   "statement": "Agar bu xossa qiymati True (rost) ga o'zgartirilsa, u holda unga"
+  },
+  {
+   "kind": "rule",
+   "page": 103,
+   "evidence": "Edit obyektining yana birfoydali xossasi Fontbolib,uning yordamida",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Edit obyektining yana birfoydali xossasi Fontbolib,uning yordamida"
+  },
+  {
+   "kind": "rule",
+   "page": 103,
+   "evidence": "shriftning yana bir qator xossalarini o'matish mumkin.Bu xossa boshqa",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossa",
+   "statement": "shriftning yana bir qator xossalarini o'matish mumkin.Bu xossa boshqa"
+  },
+  {
+   "kind": "rule",
+   "page": 103,
+   "evidence": "bu xossa qiymatini rostdan yolg'onga o'tkazishkerak bo'ladi.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossa",
+   "statement": "bu xossa qiymatini rostdan yolg'onga o'tkazishkerak bo'ladi."
+  },
+  {
+   "kind": "rule",
+   "page": 105,
+   "evidence": "3. Edit obyektining ReadOnly xossasi qanday vazifa bajaradi?",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "3. Edit obyektining ReadOnly xossasi qanday vazifa bajaradi?"
+  },
+  {
+   "kind": "rule",
+   "page": 105,
+   "evidence": "1. Edit obyektining MaxLength xossasi qanday vazifa bajaradi?",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "1. Edit obyektining MaxLength xossasi qanday vazifa bajaradi?"
+  },
+  {
+   "kind": "rule",
+   "page": 105,
+   "evidence": "2. Edit obyektining PasswordChar Xossasi qanday vazifa bajaradi?",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "Xossasi",
+   "statement": "2. Edit obyektining PasswordChar Xossasi qanday vazifa bajaradi?"
+  },
+  {
+   "kind": "rule",
+   "page": 106,
+   "evidence": "Masalan, Buttonl obyektining eni (Width xossasi) qancha bo'lishi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Masalan, Buttonl obyektining eni (Width xossasi) qancha bo'lishi"
+  },
+  {
+   "kind": "rule",
+   "page": 111,
+   "evidence": "CheckBox obyektining asosiy xossasi Checked (o'rnatilgan) bolib, u",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "CheckBox obyektining asosiy xossasi Checked (o'rnatilgan) bolib, u"
+  },
+  {
+   "kind": "rule",
+   "page": 111,
+   "evidence": "Xossasi bizga boshqa obyektlardan tanish bo'lgan Caption (sarlavha)dir.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "Xossasi",
+   "statement": "Xossasi bizga boshqa obyektlardan tanish bo'lgan Caption (sarlavha)dir."
+  },
+  {
+   "kind": "rule",
+   "page": 114,
+   "evidence": "obyektining Caption xossasi yordamida ekranga chiqaradi.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "obyektining Caption xossasi yordamida ekranga chiqaradi."
+  },
+  {
+   "kind": "rule",
+   "page": 117,
+   "evidence": "RadioGroupning yana bir muhim xossasi Iteminxlex (variant indeksi)",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "RadioGroupning yana bir muhim xossasi Iteminxlex (variant indeksi)"
+  },
+  {
+   "kind": "rule",
+   "page": 117,
+   "evidence": "tanlanmagan bo'lsa, bu xossa qiymati -1 ga teng bo'ladi. Obyekt",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossa",
+   "statement": "tanlanmagan bo'lsa, bu xossa qiymati -1 ga teng bo'ladi. Obyekt"
+  },
+  {
+   "kind": "rule",
+   "page": 117,
+   "evidence": "xossasi bo'lib, unga obyekt inspektorida Fan degan satrni kiritamiz. Bu",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "xossasi bo'lib, unga obyekt inspektorida Fan degan satrni kiritamiz. Bu"
+  },
+  {
+   "kind": "rule",
+   "page": 120,
+   "evidence": "2.Radio tugmalar guruhi obyektining Columns xossasi qanday vazifa",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "2.Radio tugmalar guruhi obyektining Columns xossasi qanday vazifa"
+  },
+  {
+   "kind": "rule",
+   "page": 122,
+   "evidence": "xossalari bilan bir xil. Uning Items xossasi yordamida ro'yxat elementlari",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "xossalari bilan bir xil. Uning Items xossasi yordamida ro'yxat elementlari"
+  },
+  {
+   "kind": "rule",
+   "page": 122,
+   "evidence": "Columns xossasi ro'yxat ekranga nechta ustun bo'lib chiqishini",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Columns xossasi ro'yxat ekranga nechta ustun bo'lib chiqishini"
+  },
+  {
+   "kind": "rule",
+   "page": 129,
+   "evidence": "Lines aslida xossa emas, obyekt bo'lib, uning o'zi xossalarga va",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossa",
+   "statement": "Lines aslida xossa emas, obyekt bo'lib, uning o'zi xossalarga va"
+  },
+  {
+   "kind": "rule",
+   "page": 131,
+   "evidence": "1.Memo obyektining Text xossasi qanday vazifa bajaradi?",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "1.Memo obyektining Text xossasi qanday vazifa bajaradi?"
+  },
+  {
+   "kind": "rule",
+   "page": 131,
+   "evidence": "2. Memo obyektining Text xossasi.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "2. Memo obyektining Text xossasi."
+  },
+  {
+   "kind": "rule",
+   "page": 132,
+   "evidence": "2. Meino obyektining Lines xossasi.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "2. Meino obyektining Lines xossasi."
+  },
+  {
+   "kind": "rule",
+   "page": 132,
+   "evidence": "(polotno, sirt) degan xossasi bo'lib, uning o'zi obyekt hisoblanadi. Uning",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "(polotno, sirt) degan xossasi bo'lib, uning o'zi obyekt hisoblanadi. Uning"
+  },
+  {
+   "kind": "rule",
+   "page": 132,
+   "evidence": "xossa va usullaridan foydalanib, bu obyekt egallagan joyda turli shakllarni",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossa",
+   "statement": "xossa va usullaridan foydalanib, bu obyekt egallagan joyda turli shakllarni"
+  },
+  {
+   "kind": "rule",
+   "page": 133,
+   "evidence": "Camyas (polotno) obyektlarida xossa, usul va ajdod",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossa",
+   "statement": "Camyas (polotno) obyektlarida xossa, usul va ajdod"
+  },
+  {
+   "kind": "rule",
+   "page": 133,
+   "evidence": "Style xossasi chiziladigan chiziqlarning ko'rinishini o'zgartiradi. U",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Style xossasi chiziladigan chiziqlarning ko'rinishini o'zgartiradi. U"
+  },
+  {
+   "kind": "rule",
+   "page": 133,
+   "evidence": "Pen (qalam) ning Color (rang) xossasi chiziladigan chiziqning rangini",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Pen (qalam) ning Color (rang) xossasi chiziladigan chiziqning rangini"
+  },
+  {
+   "kind": "rule",
+   "page": 134,
+   "evidence": "3.Pixels (piksellar)xossasi.Canvasning Pixels xossasi yordamida",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "3.Pixels (piksellar)xossasi.Canvasning Pixels xossasi yordamida"
+  },
+  {
+   "kind": "rule",
+   "page": 139,
+   "evidence": "Timer obyektining bor-yo'gi ikkita xossasi bor. Ulardan birinchisi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Timer obyektining bor-yo'gi ikkita xossasi bor. Ulardan birinchisi"
+  },
+  {
+   "kind": "rule",
+   "page": 139,
+   "evidence": "bizga boshqa obyektlardan tanish bo'lganEnabled (faol)dir.Bu xossa rost",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossa",
+   "statement": "bizga boshqa obyektlardan tanish bo'lganEnabled (faol)dir.Bu xossa rost"
+  },
+  {
+   "kind": "rule",
+   "page": 139,
+   "evidence": "Timerning ikkinchi xossasi Interval bo'lib, unda Timer keyingi marta",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Timerning ikkinchi xossasi Interval bo'lib, unda Timer keyingi marta"
+  },
+  {
+   "kind": "rule",
+   "page": 139,
+   "evidence": "bo'lsa, interval xossasi 2000ga teng qilib o'rnatiladi.Dastlab uning qiymati",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "bo'lsa, interval xossasi 2000ga teng qilib o'rnatiladi.Dastlab uning qiymati"
+  },
+  {
+   "kind": "rule",
+   "page": 142,
+   "evidence": "Birinchi qatordagi operatorTimerlning faolligini Enabled xossasi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Birinchi qatordagi operatorTimerlning faolligini Enabled xossasi"
+  },
+  {
+   "kind": "rule",
+   "page": 143,
+   "evidence": "1.Timer obyektining nechta xossasi bor?",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "1.Timer obyektining nechta xossasi bor?"
+  },
+  {
+   "kind": "rule",
+   "page": 145,
+   "evidence": "Font (shrift) nomli xossasi belgilaydi.Masalan, shriftning o'lchamini 14",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "Font (shrift) nomli xossasi belgilaydi.Masalan, shriftning o'lchamini 14"
+  },
+  {
+   "kind": "rule",
+   "page": 149,
+   "evidence": "1.Ranglar palitrasiPiksellar xossasi yordamida qizil va yashil",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "rule": "xossasi",
+   "statement": "1.Ranglar palitrasiPiksellar xossasi yordamida qizil va yashil"
+  }
+ ]
+}

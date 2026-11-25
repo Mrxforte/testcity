@@ -3,29 +3,31 @@
  "subject": "texnologiya",
  "grade": 5,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 30,
  "pages": 233,
- "entities": 136,
+ "entities": 280,
  "entities_by_kind": {
   "material": 11,
   "rule": 61,
-  "technique": 10,
-  "term": 14,
-  "tool": 12,
-  "topic": 28
+  "section": 30,
+  "technique": 41,
+  "term": 96,
+  "tool": 11,
+  "topic": 30
  },
- "relations": 108,
+ "relations": 346,
  "relations_by_type": {
-  "in_topic": 108
+  "defined_in": 96,
+  "in_topic": 250
  },
- "seeds": 28,
+ "seeds": 180,
  "seeds_by_template": {
-  "definition_term": 14,
-  "term_definition": 14
+  "definition_term": 90,
+  "term_definition": 90
  },
  "quiz_items": 1209,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 28
+ "topics_covered": 30
 }

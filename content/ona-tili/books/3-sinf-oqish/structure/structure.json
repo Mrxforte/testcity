@@ -20,7 +20,12 @@
    "kinds_total": 4,
    "pages_with_facts": 92
   },
-  "knowledge": {}
+  "knowledge": {
+   "entities": 150,
+   "relations": 124,
+   "seeds": 0,
+   "quiz_items": 0
+  }
  },
  "chunks": {
   "unit": "page_band",
@@ -31,13 +36,15 @@
  "coverage": {
   "page_coverage": 0.3251,
   "text_page_coverage": 0.3251,
+  "section_coverage": 0.7083,
+  "chunk_page_coverage": 0.7208,
   "fact_kind_coverage": 0.5714,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 3
  },
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
-  "ready": false
+  "ready": true
  },
  "edition": {
   "year": 2019,

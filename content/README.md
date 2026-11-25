@@ -106,6 +106,12 @@ python content/tools/sync_content.py --all --force
 python content/tools/sync_profiles.py
 # README'larni haqiqiy raqamlardan qayta yozish
 python content/tools/sync_readmes.py --all
+# matn qatlami yo'q (skan) kitoblarni OCR qilib quvurga qaytarish
+python content/tools/ocr_blocked_books.py --list
+python content/tools/ocr_blocked_books.py --all --probe 4 --workers 2   # arziydimi?
+python content/tools/ocr_blocked_books.py --all --install --dpi 150 --workers 2
+# hammasini bir buyruqda yangilash: graf → struktura → profil → README → validator
+python content/tools/sync_all.py
 ```
 
 Batafsil qoidalar: [RULES.md](./RULES.md) 7.2. Bitta nashrning yangi varianti
@@ -205,7 +211,9 @@ Qoidalar:
 - Agregator sayt suv belgisi matn sifatida bosilgan bo'lsa `--drop-watermark`
   (RULES.md R6) — aks holda so'zlar `i//qtisodiyotining` kabi buziladi.
 - Skan (matn qatlamisiz) PDF uchun `content/tools/ocr_pdf_book.py` ishlatiladi —
-  `pdf_to_text` bunday sahifalar sonini ogohlantirib ko'rsatadi.
+  `pdf_to_text` bunday sahifalar sonini ogohlantirib ko'rsatadi. Butun kitobni OCR
+  qilib quvurga qaytarish uchun `content/tools/ocr_blocked_books.py --all --install`
+  (RULES.md 7.2).
 - Matnning >2% i boshqaruv belgisi bo'lsa (PDF shriftida ToUnicode xaritasi yo'q,
   glif kodlari) — `extract_structural_facts.py` ishlashdan bosh tortadi; avval
   `ocr_pdf_book.py` (RULES.md G1). Bunday kitob `structure.json` da

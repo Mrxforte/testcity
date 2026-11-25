@@ -3,23 +3,26 @@
  "subject": "ozbek-tili",
  "grade": 6,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 22,
  "pages": 169,
- "entities": 1490,
+ "entities": 1427,
  "entities_by_kind": {
-  "caption": 607,
+  "caption": 595,
   "dialogue": 25,
   "exercise": 685,
   "figure": 7,
   "passage": 27,
   "rule": 1,
+  "section": 22,
   "topic": 22,
-  "vocabulary": 116
+  "vocabulary": 43
  },
- "relations": 1468,
+ "relations": 1449,
  "relations_by_type": {
-  "in_topic": 1468
+  "defined_in": 43,
+  "explains": 1,
+  "in_topic": 1405
  },
  "seeds": 0,
  "seeds_by_template": {},

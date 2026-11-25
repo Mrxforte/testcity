@@ -2,7 +2,7 @@
   "code": "ozbek-tili",
   "name": "Ozbek-Tili",
   "version": "1.0.0",
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "status": "graph",
   "category": "language",
   "catalog_subject": "ozbek-tili",
@@ -168,9 +168,7 @@
     ]
   },
   "quality": {
-    "ocr_books": [
-      "8-sinf-ozbek-tili"
-    ],
+    "ocr_books": [],
     "notes": [
       "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 8-sinf-ozbek-tili. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
     ]

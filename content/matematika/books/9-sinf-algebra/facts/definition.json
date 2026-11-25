@@ -1,0 +1,493 @@
+{
+ "book": "9-sinf-algebra",
+ "kind": "definition",
+ "count": 54,
+ "items": [
+  {
+   "kind": "definition",
+   "page": 6,
+   "evidence": "qiymatlari kvadrat funksiyaning nollari deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "funksiyaning nollari",
+   "definition": "qiymatlari kvadrat funksiyaning nollari deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 7,
+   "evidence": "y = x² funksiyaning grafigi bo'lgan egri chiziq parabola deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "chiziq parabola",
+   "definition": "y = x² funksiyaning grafigi bo'lgan egri chiziq parabola deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 8,
+   "evidence": "Parabolaning o'z simmetriya o'qi bilan kesishish nuqtasi parabolaning uchi deyiladi. y=x² parabola uchun koordinatalar boshi",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "parabolaning uchi",
+   "definition": "Parabolaning o'z simmetriya o'qi bilan kesishish nuqtasi parabolaning uchi deyiladi. y=x² parabola uchun koordinatalar boshi"
+  },
+  {
+   "kind": "definition",
+   "page": 8,
+   "evidence": "da o'suvchi, deyiladi (l-rasm).",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "da o'suvchi",
+   "definition": "da o'suvchi, deyiladi (l-rasm)."
+  },
+  {
+   "kind": "definition",
+   "page": 8,
+   "evidence": "oraliqda kamayuvchi deyiladi (l- rasm).",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "oraliqda kamayuvchi",
+   "definition": "oraliqda kamayuvchi deyiladi (l- rasm)."
+  },
+  {
+   "kind": "definition",
+   "page": 10,
+   "evidence": "y-2x2 funksiyaning grafigi y-x2 funksiya grafigini Ox o'qidan Oy o'qi bo'yicha 2 marta cho'zish bilan hosil qilinadi,deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "y-2x2 funksiyaning grafigi y",
+   "definition": "x2 funksiya grafigini Ox o'qidan Oy o'qi bo'yicha 2 marta cho'zish bilan hosil qilinadi,deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 16,
+   "evidence": "tenglamasi deyiladi. y=ax2+bx+c parabola uchining (xo: y.)",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "tenglamasi",
+   "definition": "tenglamasi deyiladi. y=ax2+bx+c parabola uchining (xo: y.)"
+  },
+  {
+   "kind": "definition",
+   "page": 24,
+   "evidence": "o'ng qismida esa nol tursa, bunday tengsizlik kvadrat tengsizlik deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "kvadrat tengsizlik",
+   "definition": "o'ng qismida esa nol tursa, bunday tengsizlik kvadrat tengsizlik deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 33,
+   "evidence": "Qarab chiqilgan usul intervallar usuli deyiladi. Bu usuldan kvadrat",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "intervallar usuli",
+   "definition": "Qarab chiqilgan usul intervallar usuli deyiladi. Bu usuldan kvadrat"
+  },
+  {
+   "kind": "definition",
+   "page": 37,
+   "evidence": "funksiya berilgan deyiladi. Bunda x erkli o'zgaruvchi yoki",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "funksiya berilgan",
+   "definition": "funksiya berilgan deyiladi. Bunda x erkli o'zgaruvchi yoki"
+  },
+  {
+   "kind": "definition",
+   "page": 37,
+   "evidence": "argument, y esa erksiz o'zgaruvchi yoki funhsiya deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "yoki funhsiya",
+   "definition": "argument, y esa erksiz o'zgaruvchi yoki funhsiya deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 37,
+   "evidence": "siyani, ya'ni y= vx funksiyani qaraymiz. Bu funksiya uchun arguholda funksiya barcha nomanfiy sonlar to'plamida aniqlangan deyiladi va bu to'plam y= x funksiyaning aniqlanish sohasi deb ataladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "to'plamida aniqlangan",
+   "definition": "siyani, ya'ni y= vx funksiyani qaraymiz. Bu funksiya uchun arguholda funksiya barcha nomanfiy sonlar to'plamida aniqlangan deyiladi va bu to'plam y= x funksiyaning aniqlanish sohasi deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 42,
+   "evidence": "yaqinlashishlari bo'ladi. Bunday aniqlangan daraja irratsional ho'rsatkichli daraja deyiladi. Demak, x > 0 uchun daraja",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "ho'rsatkichli daraja",
+   "definition": "yaqinlashishlari bo'ladi. Bunday aniqlangan daraja irratsional ho'rsatkichli daraja deyiladi. Demak, x > 0 uchun daraja"
+  },
+  {
+   "kind": "definition",
+   "page": 42,
+   "evidence": "y(x) funksiya shu oraliqda o'suuchi funksiya deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "o'suuchi funksiya",
+   "definition": "y(x) funksiya shu oraliqda o'suuchi funksiya deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 42,
+   "evidence": "x2>x; tengsizlikdan y(x,) < y(xi) kelib chiqsa, y(x) funksiya shu oraliqda kamayuvchi funksiya deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "kamayuvchi funksiya",
+   "definition": "x2>x; tengsizlikdan y(x,) < y(xi) kelib chiqsa, y(x) funksiya shu oraliqda kamayuvchi funksiya deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 46,
+   "evidence": "Bunday funksiyalar juft funksiyalar deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "juft funksiyalar",
+   "definition": "Bunday funksiyalar juft funksiyalar deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 48,
+   "evidence": "bo'lsa, bu funksiya toq funksiya deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "toq funksiya",
+   "definition": "bo'lsa, bu funksiya toq funksiya deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 94,
+   "evidence": "fizikada keng qo'llaniladi. Bu holda burchaklar radian o'lchoularda olchanyapti deyiladi, POM, esa 1 radian (l rad) ga teng",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "o'lchoularda olchanyapti",
+   "definition": "fizikada keng qo'llaniladi. Bu holda burchaklar radian o'lchoularda olchanyapti deyiladi, POM, esa 1 radian (l rad) ga teng"
+  },
+  {
+   "kind": "definition",
+   "page": 94,
+   "evidence": "Uzunligi aylana radiusiga teng bo'lgan yoyga tiralgan markaziy burchak 1 radian burchak deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "radian burchak",
+   "definition": "Uzunligi aylana radiusiga teng bo'lgan yoyga tiralgan markaziy burchak 1 radian burchak deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 107,
+   "evidence": "y = sinx,y = cosx, y = tgx, y = ctgx funksiyalar trigonometrih funksiyalar deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "trigonometrih funksiyalar",
+   "definition": "y = sinx,y = cosx, y = tgx, y = ctgx funksiyalar trigonometrih funksiyalar deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 117,
+   "evidence": "bo'ladigan barcha qiymatlari uchun to'g'ri bo'ladi. Bu kabi tengliklar ayniyatlar deyiladi,bunday tengliklarni isbotlashga. doir masalalar ayniyatlarni isbotlashga doir masalalar deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "tengliklar ayniyatlar",
+   "definition": "bo'ladigan barcha qiymatlari uchun to'g'ri bo'ladi. Bu kabi tengliklar ayniyatlar deyiladi,bunday tengliklarni isbotlashga. doir masalalar ayniyatlarni isbotlashga doir masalalar deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 131,
+   "evidence": "qilinadi. (4) formulalar keltirish formulalari deyiladi. (3) va",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "keltirish formulalari",
+   "definition": "qilinadi. (4) formulalar keltirish formulalari deyiladi. (3) va"
+  },
+  {
+   "kind": "definition",
+   "page": 132,
+   "evidence": "formulalar isbotlangan edi,ular ham heltirish formulalari deb ataladi. Bu formulalardan foydalanib,masalan, sin = cos ， cos= sin",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "heltirish formulalari",
+   "definition": "formulalar isbotlangan edi,ular ham heltirish formulalari deb ataladi. Bu formulalardan foydalanib,masalan, sin = cos ， cos= sin"
+  },
+  {
+   "kind": "definition",
+   "page": 132,
+   "evidence": "Bu tengliklardan ko'rinadiki, argument 2 ga o'zgarganda sinus va kosinusning qiymatlari davriy takrorlanadi. Bunday funksiyalar davri 2π bo'lgan davriy funksiyalar deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "davriy funksiyalar",
+   "definition": "Bu tengliklardan ko'rinadiki, argument 2 ga o'zgarganda sinus va kosinusning qiymatlari davriy takrorlanadi. Bunday funksiyalar davri 2π bo'lgan davriy funksiyalar deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 133,
+   "evidence": "tenglik bajarilsa, f(x) davriy funksiya deb ataladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "davriy funksiya",
+   "definition": "tenglik bajarilsa, f(x) davriy funksiya deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 133,
+   "evidence": "T son f(x) funksiyaning davri deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "funksiyaning davri",
+   "definition": "T son f(x) funksiyaning davri deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 150,
+   "evidence": "kinchi hadi,a, - ketma-ketlikning uchinchi hadi deyiladi va hokazo.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "kinchi hadi,a,",
+   "definition": "ketma-ketlikning uchinchi hadi deyiladi va hokazo."
+  },
+  {
+   "kind": "definition",
+   "page": 150,
+   "evidence": "uning nomeri deb ataladi. Masalan, natural sonlar kvadratlaridan",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "uning nomeri",
+   "definition": "uning nomeri deb ataladi. Masalan, natural sonlar kvadratlaridan"
+  },
+  {
+   "kind": "definition",
+   "page": 151,
+   "evidence": "yoki bir nechta hadlari yordamida hisoblash mumkin bo'ladi. Ketma-ketlikning bunday berilish usuli rekurrent (lotincha recuroqaytish) usuli deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "recuroqaytish) usuli",
+   "definition": "yoki bir nechta hadlari yordamida hisoblash mumkin bo'ladi. Ketma-ketlikning bunday berilish usuli rekurrent (lotincha recuroqaytish) usuli deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 153,
+   "evidence": "sonlar sonli ketma-ketlik deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "sonlar sonli ketma",
+   "definition": "ketlik deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 153,
+   "evidence": "oldingi hadga ayni bir xil 5 sonini qo'shish natijasiga teng. Bunday ketma-ketlik arifmetik progressiya deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "arifmetik progressiya",
+   "definition": "oldingi hadga ayni bir xil 5 sonini qo'shish natijasiga teng. Bunday ketma-ketlik arifmetik progressiya deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 154,
+   "evidence": "lik arifinetik progressiya deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "arifinetik progressiya",
+   "definition": "lik arifinetik progressiya deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 154,
+   "evidence": "Bu formuladan ani - a, = d ekanligi kelib chiqadi. d son arifmetik progressiyaning ayirmasi deyiladi. Masalan,",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "Bu formuladan ani",
+   "definition": "a, = d ekanligi kelib chiqadi. d son arifmetik progressiyaning ayirmasi deyiladi. Masalan,"
+  },
+  {
+   "kind": "definition",
+   "page": 155,
+   "evidence": "(1) formula arifmetik progressiyaning n-hadi formulasi deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "(1) formula arifmetik progressiyaning n",
+   "definition": "hadi formulasi deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 164,
+   "evidence": "(1) formula geometrik progressiya n-hadi formulasi deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "(1) formula geometrik progressiya n",
+   "definition": "hadi formulasi deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 171,
+   "evidence": "kamayuvchi progressiyalar deyiladi. Bu",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "kamayuvchi progressiyalar",
+   "definition": "kamayuvchi progressiyalar deyiladi. Bu"
+  },
+  {
+   "kind": "definition",
+   "page": 172,
+   "evidence": "Maxrajining moduli birdan kichik bo'lgan geometrik progressiya cheksiz kamayuvchi geometrik progressiya deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "geometrik progressiya",
+   "definition": "Maxrajining moduli birdan kichik bo'lgan geometrik progressiya cheksiz kamayuvchi geometrik progressiya deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 173,
+   "evidence": "limiti a ga teng) deyiladi va bu lim an = a kabi yoziladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "ga teng)",
+   "definition": "limiti a ga teng) deyiladi va bu lim an = a kabi yoziladi."
+  },
+  {
+   "kind": "definition",
+   "page": 183,
+   "evidence": "sentni hisoblashning bu usuli sodda protsent deyiladi. Bunda, agar",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "sodda protsent",
+   "definition": "sentni hisoblashning bu usuli sodda protsent deyiladi. Bunda, agar"
+  },
+  {
+   "kind": "definition",
+   "page": 183,
+   "evidence": "Protsentni hisoblashning bu usuli murakkab protsent deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "murakkab protsent",
+   "definition": "Protsentni hisoblashning bu usuli murakkab protsent deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 187,
+   "evidence": "ikki hodisa birgalikda bo'lishi mumkin deyiladi, bir vaqtning",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "bo'lishi mumkin",
+   "definition": "ikki hodisa birgalikda bo'lishi mumkin deyiladi, bir vaqtning"
+  },
+  {
+   "kind": "definition",
+   "page": 188,
+   "evidence": "bor deb bo'lmaydi (tanga va kubiklar to'g'ri bo'lsa albatta). Bunday hodisalar teng imkonyatli hodisalar deb ataladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "imkonyatli hodisalar",
+   "definition": "bor deb bo'lmaydi (tanga va kubiklar to'g'ri bo'lsa albatta). Bunday hodisalar teng imkonyatli hodisalar deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 191,
+   "evidence": "lik tug'diruvchi imkoniyatlar deb ataladi. Mumkin bo'lgan barcha",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "tug'diruvchi imkoniyatlar",
+   "definition": "lik tug'diruvchi imkoniyatlar deb ataladi. Mumkin bo'lgan barcha"
+  },
+  {
+   "kind": "definition",
+   "page": 192,
+   "evidence": "imkoniyatlar bo'lsa, u holda m nisbat A hodisa ro'y berishining ehtimolligi deyiladi va quyidagicha yoziladi:",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "berishining ehtimolligi",
+   "definition": "imkoniyatlar bo'lsa, u holda m nisbat A hodisa ro'y berishining ehtimolligi deyiladi va quyidagicha yoziladi:"
+  },
+  {
+   "kind": "definition",
+   "page": 194,
+   "evidence": "klassik ta'rifi deyiladi. Klassik ta'rif sinov yoki tajribaning albatta",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "klassik ta'rifi",
+   "definition": "klassik ta'rifi deyiladi. Klassik ta'rif sinov yoki tajribaning albatta"
+  },
+  {
+   "kind": "definition",
+   "page": 195,
+   "evidence": "tiladi. Bunda M soni A hodisaning chaslotasi deb ataladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "hodisaning chaslotasi",
+   "definition": "tiladi. Bunda M soni A hodisaning chaslotasi deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 199,
+   "evidence": "tashlagandagi ochkolar yig'indisidan iborat bo'lgan tasodifiy miqdor X ning ehtimolliklar bo'yicha taqsimot jadvali deyiladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "taqsimot jadvali",
+   "definition": "tashlagandagi ochkolar yig'indisidan iborat bo'lgan tasodifiy miqdor X ning ehtimolliklar bo'yicha taqsimot jadvali deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 202,
+   "evidence": "qabul qilishi mumkin bo'lsa, u holda bunday miqdor uzluksiz tasodifiy miqdor deb ataladi. Uzluksiz tasodifiy miqdorlarga misol sifatida havo haroratining o'zgarishi, uydan maktabgacha borishga",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "tasodifiy miqdor",
+   "definition": "qabul qilishi mumkin bo'lsa, u holda bunday miqdor uzluksiz tasodifiy miqdor deb ataladi. Uzluksiz tasodifiy miqdorlarga misol sifatida havo haroratining o'zgarishi, uydan maktabgacha borishga"
+  },
+  {
+   "kind": "definition",
+   "page": 206,
+   "evidence": "bosh to'plam deb ataladi,ularning tanlab olingan biror qismi esa",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "bosh to'plam",
+   "definition": "bosh to'plam deb ataladi,ularning tanlab olingan biror qismi esa"
+  },
+  {
+   "kind": "definition",
+   "page": 206,
+   "evidence": "tanlanma deb ataladi. Tanlanma reprezentativ tanlanma deyiladi,",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "reprezentativ tanlanma",
+   "definition": "tanlanma deb ataladi. Tanlanma reprezentativ tanlanma deyiladi,"
+  },
+  {
+   "kind": "definition",
+   "page": 207,
+   "evidence": "eng katta bo'lgan qiymati moda deb ataladi va M, deb belgilanadi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "qiymati moda",
+   "definition": "eng katta bo'lgan qiymati moda deb ataladi va M, deb belgilanadi."
+  },
+  {
+   "kind": "definition",
+   "page": 207,
+   "evidence": "olsak,u holda tanlanmani berilganlarning soni jihatidan teng ikkiga bo'luvchi son mediana deb ataladi va M, kabi belgilanadi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "son mediana",
+   "definition": "olsak,u holda tanlanmani berilganlarning soni jihatidan teng ikkiga bo'luvchi son mediana deb ataladi va M, kabi belgilanadi."
+  },
+  {
+   "kind": "definition",
+   "page": 208,
+   "evidence": "soni X tasodifiy miqdorning matematik kutilmasi deb ataladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "matematik kutilmasi",
+   "definition": "soni X tasodifiy miqdorning matematik kutilmasi deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 209,
+   "evidence": "orasidagi ayirma o'rtachadan chetlanish deb ataladi.",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "term": "o'rtachadan chetlanish",
+   "definition": "orasidagi ayirma o'rtachadan chetlanish deb ataladi."
+  }
+ ]
+}

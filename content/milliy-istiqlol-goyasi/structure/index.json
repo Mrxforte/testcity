@@ -6,6 +6,34 @@
  "min_fact_kinds": 5,
  "books": [
   {
+   "book": "7-sinf-milliy-istiqlol-goyasi",
+   "grade": 7,
+   "year": 2015,
+   "edition": 5,
+   "pages": 120,
+   "page_coverage": 0.85,
+   "text_page_coverage": 0.85,
+   "section_coverage": 1.0,
+   "fact_kinds": 7,
+   "chunks": 15,
+   "chars": 217618,
+   "ready": true
+  },
+  {
+   "book": "8-sinf-milliy-istiqlol-goyasi",
+   "grade": 8,
+   "year": 2015,
+   "edition": 7,
+   "pages": 128,
+   "page_coverage": 0.7734,
+   "text_page_coverage": 0.7734,
+   "section_coverage": 1.0,
+   "fact_kinds": 7,
+   "chunks": 16,
+   "chars": 230658,
+   "ready": true
+  },
+  {
    "book": "9-sinf-milliy-istiqlol-goyasi",
    "grade": 9,
    "year": 2015,
@@ -13,6 +41,7 @@
    "pages": 128,
    "page_coverage": 0.8594,
    "text_page_coverage": 0.8594,
+   "section_coverage": 1.0,
    "fact_kinds": 6,
    "chunks": 16,
    "chars": 219723,
@@ -20,10 +49,10 @@
   }
  ],
  "totals": {
-  "books": 1,
-  "pages": 128,
-  "chunks": 16,
-  "chars": 219723,
-  "ready_books": 1
+  "books": 3,
+  "pages": 376,
+  "chunks": 47,
+  "chars": 667999,
+  "ready_books": 3
  }
 }

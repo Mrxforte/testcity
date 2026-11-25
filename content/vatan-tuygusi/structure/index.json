@@ -6,6 +6,20 @@
  "min_fact_kinds": 5,
  "books": [
   {
+   "book": "5-sinf-vatan-tuygusi",
+   "grade": 5,
+   "year": 2015,
+   "edition": 5,
+   "pages": 112,
+   "page_coverage": 0.8661,
+   "text_page_coverage": 0.8661,
+   "section_coverage": 1.0,
+   "fact_kinds": 6,
+   "chunks": 14,
+   "chars": 155174,
+   "ready": true
+  },
+  {
    "book": "6-sinf-vatan-tuygusi",
    "grade": 6,
    "year": 2015,
@@ -13,6 +27,7 @@
    "pages": 120,
    "page_coverage": 0.875,
    "text_page_coverage": 0.875,
+   "section_coverage": 1.0,
    "fact_kinds": 7,
    "chunks": 15,
    "chars": 158253,
@@ -20,10 +35,10 @@
   }
  ],
  "totals": {
-  "books": 1,
-  "pages": 120,
-  "chunks": 15,
-  "chars": 158253,
-  "ready_books": 1
+  "books": 2,
+  "pages": 232,
+  "chunks": 29,
+  "chars": 313427,
+  "ready_books": 2
  }
 }

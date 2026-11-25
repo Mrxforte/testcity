@@ -1,0 +1,2457 @@
+{
+ "book": "10-sinf-matematika",
+ "kind": "formula",
+ "count": 245,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 4,
+   "evidence": "uchun, n(A)=6 bo'ladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "uchun, n(A)=6 bo'ladi.",
+   "lhs": "uchun, n(A)",
+   "rhs": "6 bo'ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 5,
+   "evidence": "R=(-oo;+ oo) - haqiqiy sonlar to'plami.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "R=(-oo;+ oo) - haqiqiy sonlar to'plami.",
+   "lhs": "R",
+   "rhs": "(-oo;+ oo) - haqiqiy sonlar to'plami."
+  },
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "c) n(A) = 7.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "c) n(A) = 7.",
+   "lhs": "c) n(A)",
+   "rhs": "7."
+  },
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "a)A=(xI-l <x<7,xEZ);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a)A=(xI-l <x<7,xEZ);",
+   "lhs": "a)A",
+   "rhs": "(xI-l <x<7,xEZ);"
+  },
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "b) A= ( x/ -2<x< 8,x E N);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) A= ( x/ -2<x< 8,x E N);",
+   "lhs": "b) A",
+   "rhs": "( x/ -2<x< 8,x E N);"
+  },
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "c)A=(xI2<x<3,xER)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "c)A=(xI2<x<3,xER)",
+   "lhs": "c)A",
+   "rhs": "(xI2<x<3,xER)"
+  },
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "d)A=(x/3≤x<9,xEQ)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "d)A=(x/3≤x<9,xEQ)",
+   "lhs": "d)A",
+   "rhs": "(x/3≤x<9,xEQ)"
+  },
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "B=(x I 0<x< 10, xE R);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "B=(x I 0<x< 10, xE R);",
+   "lhs": "B",
+   "rhs": "(x I 0<x< 10, xE R);"
+  },
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "e)A = (xI -10<x< 10, x EZ)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "e)A = (xI -10<x< 10, x EZ)",
+   "lhs": "e)A",
+   "rhs": "(xI -10<x< 10, x EZ)"
+  },
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "B= (z/0<z<5, zEZ);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "B= (z/0<z<5, zEZ);",
+   "lhs": "B",
+   "rhs": "(z/0<z<5, zEZ);"
+  },
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "f)A=(xI0<x<1, xEQ)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "f)A=(xI0<x<1, xEQ)",
+   "lhs": "f)A",
+   "rhs": "(xI0<x<1, xEQ)"
+  },
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "B=(yI0<y<2,EQ).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "B=(yI0<y<2,EQ).",
+   "lhs": "B",
+   "rhs": "(yI0<y<2,EQ)."
+  },
+  {
+   "kind": "formula",
+   "page": 8,
+   "evidence": "n(A) + n(A) = n(U),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "n(A) + n(A) = n(U),",
+   "lhs": "n(A) + n(A)",
+   "rhs": "n(U),"
+  },
+  {
+   "kind": "formula",
+   "page": 8,
+   "evidence": "a) C = (barcha juft sonlar} ;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) C = (barcha juft sonlar} ;",
+   "lhs": "a) C",
+   "rhs": "(barcha juft sonlar} ;"
+  },
+  {
+   "kind": "formula",
+   "page": 8,
+   "evidence": "b)C= {xI x≥2, xEZ), U= Z.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b)C= {xI x≥2, xEZ), U= Z.",
+   "lhs": "b)C",
+   "rhs": "{xI x≥2, xEZ), U= Z."
+  },
+  {
+   "kind": "formula",
+   "page": 8,
+   "evidence": "b) B ={-3, -2, -1, 0, 1);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) B ={-3, -2, -1, 0, 1);",
+   "lhs": "b) B",
+   "rhs": "{-3, -2, -1, 0, 1);"
+  },
+  {
+   "kind": "formula",
+   "page": 8,
+   "evidence": "c) U=Z, C= (x Ix<-5,xEZ);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "c) U=Z, C= (x Ix<-5,xEZ);",
+   "lhs": "c) U",
+   "rhs": "Z, C= (x Ix<-5,xEZ);"
+  },
+  {
+   "kind": "formula",
+   "page": 8,
+   "evidence": "U=(xI0<x<8, xEZ), A= {x /2<x<7,xEZ),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "U=(xI0<x<8, xEZ), A= {x /2<x<7,xEZ),",
+   "lhs": "U",
+   "rhs": "(xI0<x<8, xEZ), A= {x /2<x<7,xEZ),"
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "U= (x I0<x<12, xEZ),A= ( xI2<x<7,xEZ),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "U= (x I0<x<12, xEZ),A= ( xI2<x<7,xEZ),",
+   "lhs": "U",
+   "rhs": "(x I0<x<12, xEZ),A= ( xI2<x<7,xEZ),"
+  },
+  {
+   "kind": "formula",
+   "page": 10,
+   "evidence": "U=(x/0<x≤12, xEZ),A= {xI2≤x<7,xEZ),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "U=(x/0<x≤12, xEZ),A= {xI2≤x<7,xEZ),",
+   "lhs": "U",
+   "rhs": "(x/0<x≤12, xEZ),A= {xI2≤x<7,xEZ),"
+  },
+  {
+   "kind": "formula",
+   "page": 10,
+   "evidence": "U= Z, C={I -4<<-1,EZ} va",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "U= Z, C={I -4<<-1,EZ} va",
+   "lhs": "U",
+   "rhs": "Z, C={I -4<<-1,EZ} va"
+  },
+  {
+   "kind": "formula",
+   "page": 10,
+   "evidence": "R = (27 ning bo'luvchilari) bo'lsin.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "R = (27 ning bo'luvchilari) bo'lsin.",
+   "lhs": "R",
+   "rhs": "(27 ning bo'luvchilari) bo'lsin."
+  },
+  {
+   "kind": "formula",
+   "page": 10,
+   "evidence": "B = {30 ning bo'luvchilari) va",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "B = {30 ning bo'luvchilari) va",
+   "lhs": "B",
+   "rhs": "{30 ning bo'luvchilari) va"
+  },
+  {
+   "kind": "formula",
+   "page": 11,
+   "evidence": "U = (2,3,5,7,8), A = {2,7,8) va",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "U = (2,3,5,7,8), A = {2,7,8) va",
+   "lhs": "U",
+   "rhs": "(2,3,5,7,8), A = {2,7,8) va"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "a) A = {1, 3, 6, 8)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) A = {1, 3, 6, 8)",
+   "lhs": "a) A",
+   "rhs": "{1, 3, 6, 8)"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "B = (2, 3, 4, 5, 8);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "B = (2, 3, 4, 5, 8);",
+   "lhs": "B",
+   "rhs": "(2, 3, 4, 5, 8);"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "b) A= (1, 3, 6, 7, 8)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) A= (1, 3, 6, 7, 8)",
+   "lhs": "b) A",
+   "rhs": "(1, 3, 6, 7, 8)"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "B = {3, 6, 8).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "B = {3, 6, 8).",
+   "lhs": "B",
+   "rhs": "{3, 6, 8)."
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "△a) A nB= (3, 8)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "△a) A nB= (3, 8)",
+   "lhs": "△a) A nB",
+   "rhs": "(3, 8)"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "b)AnB= {3, 6, 8},B≤A",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b)AnB= {3, 6, 8},B≤A",
+   "lhs": "b)AnB",
+   "rhs": "{3, 6, 8},B≤A"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "A = (2, 4, 6)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "A = (2, 4, 6)",
+   "lhs": "A",
+   "rhs": "(2, 4, 6)"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "d) U = {3, 4, 5, 7),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "d) U = {3, 4, 5, 7),",
+   "lhs": "d) U",
+   "rhs": "{3, 4, 5, 7),"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "B = {9 ning karralilari) bo'lsin.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "B = {9 ning karralilari) bo'lsin.",
+   "lhs": "B",
+   "rhs": "{9 ning karralilari) bo'lsin."
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "b) 25·8=200;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) 25·8=200;",
+   "lhs": "b) 25·8",
+   "rhs": "200;"
+  },
+  {
+   "kind": "formula",
+   "page": 16,
+   "evidence": "d) s: 23-14=12;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "d) s: 23-14=12;",
+   "lhs": "d) s: 23-14",
+   "rhs": "12;"
+  },
+  {
+   "kind": "formula",
+   "page": 16,
+   "evidence": "e) t: 52:4=13;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "e) t: 52:4=13;",
+   "lhs": "e) t: 52:4",
+   "rhs": "13;"
+  },
+  {
+   "kind": "formula",
+   "page": 17,
+   "evidence": "o'quvchilarj, O = orkestrda musiqa chaladigan o'quvchilary bo'lsa,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "o'quvchilarj, O = orkestrda musiqa chaladigan o'quvchilary bo'lsa,",
+   "lhs": "o'quvchilarj, O",
+   "rhs": "orkestrda musiqa chaladigan o'quvchilary bo'lsa,"
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "e) p: 5+8 = 12;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "e) p: 5+8 = 12;",
+   "lhs": "e) p: 5+8",
+   "rhs": "12;"
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "q: 6+9 = 15.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "q: 6+9 = 15.",
+   "lhs": "q: 6+9",
+   "rhs": "15."
+  },
+  {
+   "kind": "formula",
+   "page": 23,
+   "evidence": ":bAd = (b dL) ^ d (",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": ":bAd = (b dL) ^ d (",
+   "lhs": ":bAd",
+   "rhs": "(b dL) ^ d ("
+  },
+  {
+   "kind": "formula",
+   "page": 23,
+   "evidence": "(bAd) b = (d b)- (p",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(bAd) b = (d b)- (p",
+   "lhs": "(bAd) b",
+   "rhs": "(d b)- (p"
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "(p=q) ^ (q=p) mulohaza uchun rostlik jadvalini tuzamiz:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(p=q) ^ (q=p) mulohaza uchun rostlik jadvalini tuzamiz:",
+   "lhs": "(p",
+   "rhs": "q) ^ (q=p) mulohaza uchun rostlik jadvalini tuzamiz:"
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "(d=b) v (b≤d)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(d=b) v (b≤d)",
+   "lhs": "(d",
+   "rhs": "b) v (b≤d)"
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "pq = (p^q)v(-p^-q) ekanligini isbotlang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "pq = (p^q)v(-p^-q) ekanligini isbotlang.",
+   "lhs": "pq",
+   "rhs": "(p^q)v(-p^-q) ekanligini isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "b) pq = pVq;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) pq = pVq;",
+   "lhs": "b) pq",
+   "rhs": "pVq;"
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "p=q mulohazani va uning konversiyasini tabiy tilda ifodalang.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "p=q mulohazani va uning konversiyasini tabiy tilda ifodalang.",
+   "lhs": "p",
+   "rhs": "q mulohazani va uning konversiyasini tabiy tilda ifodalang."
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "Bu jadval q=p mulohazaning rostlik jadvali",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Bu jadval q=p mulohazaning rostlik jadvali",
+   "lhs": "Bu jadval q",
+   "rhs": "p mulohazaning rostlik jadvali"
+  },
+  {
+   "kind": "formula",
+   "page": 27,
+   "evidence": "q=→-p mulohazaga aytiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "q=→-p mulohazaga aytiladi.",
+   "lhs": "q",
+   "rhs": "→-p mulohazaga aytiladi."
+  },
+  {
+   "kind": "formula",
+   "page": 27,
+   "evidence": "Bu jadval p=q mulohazaning rostlik jadvali",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Bu jadval p=q mulohazaning rostlik jadvali",
+   "lhs": "Bu jadval p",
+   "rhs": "q mulohazaning rostlik jadvali"
+  },
+  {
+   "kind": "formula",
+   "page": 27,
+   "evidence": "Bu darak gap p=q shaklga ega, bu yerda:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Bu darak gap p=q shaklga ega, bu yerda:",
+   "lhs": "Bu darak gap p",
+   "rhs": "q shaklga ega, bu yerda:"
+  },
+  {
+   "kind": "formula",
+   "page": 27,
+   "evidence": "q=p kontrapozitsiya quyidagicha ifodalanadi:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "q=p kontrapozitsiya quyidagicha ifodalanadi:",
+   "lhs": "q",
+   "rhs": "p kontrapozitsiya quyidagicha ifodalanadi:"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "bolganda ()=1 > boladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "bolganda ()=1 > boladi.",
+   "lhs": "bolganda ()",
+   "rhs": "1 > boladi."
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "-(日xP(x)= Vx(-P(x),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "-(日xP(x)= Vx(-P(x),",
+   "lhs": "-(日xP(x)",
+   "rhs": "Vx(-P(x),"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "(VxP(x)= 3x(-P(x).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(VxP(x)= 3x(-P(x).",
+   "lhs": "(VxP(x)",
+   "rhs": "3x(-P(x)."
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "Umumiy holda hukm S=R mantiqiy shaklida ifoda etiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Umumiy holda hukm S=R mantiqiy shaklida ifoda etiladi.",
+   "lhs": "Umumiy holda hukm S",
+   "rhs": "R mantiqiy shaklida ifoda etiladi."
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "(p=q)^p=→q mantiqiy shaklga ega.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(p=q)^p=→q mantiqiy shaklga ega.",
+   "lhs": "(p",
+   "rhs": "q)^p=→q mantiqiy shaklga ega."
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "(p=q) p(p=q) p=",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(p=q) p(p=q) p=",
+   "lhs": "(p",
+   "rhs": "q) p(p=q) p="
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "(p=q)^q=p mantiqiy shaklga ega.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(p=q)^q=p mantiqiy shaklga ega.",
+   "lhs": "(p",
+   "rhs": "q)^q=p mantiqiy shaklga ega."
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "(p=q) (p=g) =p",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(p=q) (p=g) =p",
+   "lhs": "(p",
+   "rhs": "q) (p=g) =p"
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "d) (p-q) = (-pVp).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "d) (p-q) = (-pVp).",
+   "lhs": "d) (p-q)",
+   "rhs": "(-pVp)."
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "-s ,, -=-9- :fos= -",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "-s ,, -=-9- :fos= -",
+   "lhs": "-s ,, -",
+   "rhs": "-9- :fos= -"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "qisqartirib, 2-2=5 tenglikni hosil qilamiz.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "qisqartirib, 2-2=5 tenglikni hosil qilamiz.",
+   "lhs": "qisqartirib, 2-2",
+   "rhs": "5 tenglikni hosil qilamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "b) n(Q)=7+4=11;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) n(Q)=7+4=11;",
+   "lhs": "b) n(Q)",
+   "rhs": "7+4=11;"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "d) n(P, ammo Q emas)=7;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "d) n(P, ammo Q emas)=7;",
+   "lhs": "d) n(P, ammo Q emas)",
+   "rhs": "7;"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "c) n(P U Q)=7+3+4=21;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "c) n(P U Q)=7+3+4=21;",
+   "lhs": "c) n(P U Q)",
+   "rhs": "7+3+4=21;"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "e) n(Q, ammo P emas)=11.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "e) n(Q, ammo P emas)=11.",
+   "lhs": "e) n(Q, ammo P emas)",
+   "rhs": "11."
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "a) n(A U B)=a+b+c=25;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) n(A U B)=a+b+c=25;",
+   "lhs": "a) n(A U B)",
+   "rhs": "a+b+c=25;"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "n(Qs n Qk)=8+11+3=22 ta;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "n(Qs n Qk)=8+11+3=22 ta;",
+   "lhs": "n(Qs n Qk)",
+   "rhs": "8+11+3=22 ta;"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "n(Qs n Qk)=8 ta.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "n(Qs n Qk)=8 ta.",
+   "lhs": "n(Qs n Qk)",
+   "rhs": "8 ta."
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "n(A nB)= n(A)-n(A N B),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "n(A nB)= n(A)-n(A N B),",
+   "lhs": "n(A nB)",
+   "rhs": "n(A)-n(A N B),"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "n(A'nB)= n(B)-n(A n B)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "n(A'nB)= n(B)-n(A n B)",
+   "lhs": "n(A'nB)",
+   "rhs": "n(B)-n(A n B)"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "n(A U B) = n(A)+n(B)-n(A n B)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "n(A U B) = n(A)+n(B)-n(A n B)",
+   "lhs": "n(A U B)",
+   "rhs": "n(A)+n(B)-n(A n B)"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "a=l, chunki shahar aholisining 1 foizi barcha",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a=l, chunki shahar aholisining 1 foizi barcha",
+   "lhs": "a",
+   "rhs": "l, chunki shahar aholisining 1 foizi barcha"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "a+d=4, chunki shahar aholisining 4 foizi ham",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a+d=4, chunki shahar aholisining 4 foizi ham",
+   "lhs": "a+d",
+   "rhs": "4, chunki shahar aholisining 4 foizi ham"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "a+b=6, chunki shahar aholisining 6 foizi ham",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a+b=6, chunki shahar aholisining 6 foizi ham",
+   "lhs": "a+b",
+   "rhs": "6, chunki shahar aholisining 6 foizi ham"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "a+c=5, chunki shahar aholisining 5 foizi ham",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a+c=5, chunki shahar aholisining 5 foizi ham",
+   "lhs": "a+c",
+   "rhs": "5, chunki shahar aholisining 5 foizi ham"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "jamoaga muxlislik qilgani uchun g+1+4+3=20,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "jamoaga muxlislik qilgani uchun g+1+4+3=20,",
+   "lhs": "jamoaga muxlislik qilgani uchun g+1+4+3",
+   "rhs": "20,"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "jamoaga muxlislik qilgani uchun e+1+5+3=24,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "jamoaga muxlislik qilgani uchun e+1+5+3=24,",
+   "lhs": "jamoaga muxlislik qilgani uchun e+1+5+3",
+   "rhs": "24,"
+  },
+  {
+   "kind": "formula",
+   "page": 43,
+   "evidence": "topamiz: g=20-4-3-1=12.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "topamiz: g=20-4-3-1=12.",
+   "lhs": "topamiz: g",
+   "rhs": "20-4-3-1=12."
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "f) (p q) (q p) (p=q) (p).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "f) (p q) (q p) (p=q) (p).",
+   "lhs": "f) (p q) (q p) (p",
+   "rhs": "q) (p)."
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "U= x / 0<x< 10, xEZ),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "U= x / 0<x< 10, xEZ),",
+   "lhs": "U",
+   "rhs": "x / 0<x< 10, xEZ),"
+  },
+  {
+   "kind": "formula",
+   "page": 49,
+   "evidence": "AC = 8000000, r=7%,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "AC = 8000000, r=7%,",
+   "lhs": "AC",
+   "rhs": "8000000, r=7%,"
+  },
+  {
+   "kind": "formula",
+   "page": 49,
+   "evidence": "Bundan, C=5000 (AQSh dollari).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Bundan, C=5000 (AQSh dollari).",
+   "lhs": "Bundan, C",
+   "rhs": "5000 (AQSh dollari)."
+  },
+  {
+   "kind": "formula",
+   "page": 49,
+   "evidence": "Bundan, r=15%.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Bundan, r=15%.",
+   "lhs": "Bundan, r",
+   "rhs": "15%."
+  },
+  {
+   "kind": "formula",
+   "page": 50,
+   "evidence": "Kreditor 3000-2000=1000 (AQSh dollari) miqdorida daromad olgan.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Kreditor 3000-2000=1000 (AQSh dollari) miqdorida daromad olgan.",
+   "lhs": "Kreditor 3000-2000",
+   "rhs": "1000 (AQSh dollari) miqdorida daromad olgan."
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "miqdor A = C(1+ _",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "miqdor A = C(1+ _",
+   "lhs": "miqdor A",
+   "rhs": "C(1+ _"
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "C=10000, r=6, n=1, k=4.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "C=10000, r=6, n=1, k=4.",
+   "lhs": "C",
+   "rhs": "10000, r=6, n=1, k=4."
+  },
+  {
+   "kind": "formula",
+   "page": 52,
+   "evidence": "bank mijozga b,=C(1+,\"",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "bank mijozga b,=C(1+,\"",
+   "lhs": "bank mijozga b,",
+   "rhs": "C(1+,\""
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "C=23 000, r=8%, n=6 bo'lgani uchun",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "C=23 000, r=8%, n=6 bo'lgani uchun",
+   "lhs": "C",
+   "rhs": "23 000, r=8%, n=6 bo'lgani uchun"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "C+I= $23000 + $11040 = $34040.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "C+I= $23000 + $11040 = $34040.",
+   "lhs": "C+I",
+   "rhs": "$23000 + $11040 = $34040."
+  },
+  {
+   "kind": "formula",
+   "page": 54,
+   "evidence": "6×12=72 oy.,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "6×12=72 oy.,",
+   "lhs": "6×12",
+   "rhs": "72 oy.,"
+  },
+  {
+   "kind": "formula",
+   "page": 54,
+   "evidence": "△ C=8800, r=4,5%, n=3,5, k=12x3",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "△ C=8800, r=4,5%, n=3,5, k=12x3",
+   "lhs": "△ C",
+   "rhs": "8800, r=4,5%, n=3,5, k=12x3"
+  },
+  {
+   "kind": "formula",
+   "page": 54,
+   "evidence": "I=A-C=10298,08-8800=1498,08",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "I=A-C=10298,08-8800=1498,08",
+   "lhs": "I",
+   "rhs": "A-C=10298,08-8800=1498,08"
+  },
+  {
+   "kind": "formula",
+   "page": 54,
+   "evidence": "△ A=50000, r=5,2%， n=3， kn=4x3=12",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "△ A=50000, r=5,2%， n=3， kn=4x3=12",
+   "lhs": "△ A",
+   "rhs": "50000, r=5,2%， n=3， kn=4x3=12"
+  },
+  {
+   "kind": "formula",
+   "page": 54,
+   "evidence": "C=42820,99. Bankka 3 yilda $42821 to'lanadi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "C=42820,99. Bankka 3 yilda $42821 to'lanadi.",
+   "lhs": "C",
+   "rhs": "42820,99. Bankka 3 yilda $42821 to'lanadi."
+  },
+  {
+   "kind": "formula",
+   "page": 55,
+   "evidence": "△4=Cx(1-10o )\", by yerda C=2400, r=15, n=6.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "△4=Cx(1-10o )\", by yerda C=2400, r=15, n=6.",
+   "lhs": "△4",
+   "rhs": "Cx(1-10o )\", by yerda C=2400, r=15, n=6."
+  },
+  {
+   "kind": "formula",
+   "page": 55,
+   "evidence": "A=2400×(1-0,15),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "A=2400×(1-0,15),",
+   "lhs": "A",
+   "rhs": "2400×(1-0,15),"
+  },
+  {
+   "kind": "formula",
+   "page": 55,
+   "evidence": "A=2400×(0,85)6.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "A=2400×(0,85)6.",
+   "lhs": "A",
+   "rhs": "2400×(0,85)6."
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "3) 2x2-5x+3=0 tenglama kvadrat tenglamadir.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "3) 2x2-5x+3=0 tenglama kvadrat tenglamadir.",
+   "lhs": "3) 2x2-5x+3",
+   "rhs": "0 tenglama kvadrat tenglamadir."
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "x=-2 ildizga ega.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "x=-2 ildizga ega.",
+   "lhs": "x",
+   "rhs": "-2 ildizga ega."
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "kvadrat tenglamaga kelamiz: x2-6x+8=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "kvadrat tenglamaga kelamiz: x2-6x+8=0;",
+   "lhs": "kvadrat tenglamaga kelamiz: x2-6x+8",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "I-qadam. f(x)q(x)= p(x)g(x) tenglama ildizlari topiladi;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "I-qadam. f(x)q(x)= p(x)g(x) tenglama ildizlari topiladi;",
+   "lhs": "I-qadam. f(x)q(x)",
+   "rhs": "p(x)g(x) tenglama ildizlari topiladi;"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "△ (x-2)(x-4) = (x+2)(x+3);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "△ (x-2)(x-4) = (x+2)(x+3);",
+   "lhs": "△ (x-2)(x-4)",
+   "rhs": "(x+2)(x+3);"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "x2=4x-2x+8 = x2+3x+2x+6;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "x2=4x-2x+8 = x2+3x+2x+6;",
+   "lhs": "x2",
+   "rhs": "4x-2x+8 = x2+3x+2x+6;"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "-6x+8-5x-6 = 0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "-6x+8-5x-6 = 0;",
+   "lhs": "-6x+8-5x-6",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "x=-0,5 yechimga ega.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "x=-0,5 yechimga ega.",
+   "lhs": "x",
+   "rhs": "-0,5 yechimga ega."
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "0 < 5x²-3x+10= 0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "0 < 5x²-3x+10= 0.",
+   "lhs": "0 < 5x²-3x+10",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "5x2-9x+10=0 kvadrat tenglamaning diskriminanti manfiy bo'lgani bois, u",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "5x2-9x+10=0 kvadrat tenglamaning diskriminanti manfiy bo'lgani bois, u",
+   "lhs": "5x2-9x+10",
+   "rhs": "0 kvadrat tenglamaning diskriminanti manfiy bo'lgani bois, u"
+  },
+  {
+   "kind": "formula",
+   "page": 62,
+   "evidence": "2) a=xy, b = ≤ belgilash kiritaylik.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "2) a=xy, b = ≤ belgilash kiritaylik.",
+   "lhs": "2) a",
+   "rhs": "xy, b = ≤ belgilash kiritaylik."
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "(x-5) = -24 .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(x-5) = -24 .",
+   "lhs": "(x-5)",
+   "rhs": "-24 ."
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "c) (5x-4)(x+1)=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "c) (5x-4)(x+1)=0;",
+   "lhs": "c) (5x-4)(x+1)",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "g) x2+2x+18=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "g) x2+2x+18=0;",
+   "lhs": "g) x2+2x+18",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "h) 2x2+2x+11=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "h) 2x2+2x+11=0.",
+   "lhs": "h) 2x2+2x+11",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "4x² -11y+7= 0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "4x² -11y+7= 0;",
+   "lhs": "4x² -11y+7",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "(x + 1)(x -8) = 0,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(x + 1)(x -8) = 0,",
+   "lhs": "(x + 1)(x -8)",
+   "rhs": "0,"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "f(x)=g(x)≥0 bo'lgani uchun f(x) ifoda nomanfiy bo'ladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "f(x)=g(x)≥0 bo'lgani uchun f(x) ifoda nomanfiy bo'ladi.",
+   "lhs": "f(x)",
+   "rhs": "g(x)≥0 bo'lgani uchun f(x) ifoda nomanfiy bo'ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "f(x) = g(x)台",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "f(x) = g(x)台",
+   "lhs": "f(x)",
+   "rhs": "g(x)台"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "f(x) = h2n(x),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "f(x) = h2n(x),",
+   "lhs": "f(x)",
+   "rhs": "h2n(x),"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "Xuddi shunday 2 f(x) = h(x) ko'rinishdagi tenglama",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Xuddi shunday 2 f(x) = h(x) ko'rinishdagi tenglama",
+   "lhs": "Xuddi shunday 2 f(x)",
+   "rhs": "h(x) ko'rinishdagi tenglama"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "qilamiz. x>2 bo'lgani uchun x=3 berilgan tenglamaning yechimi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "qilamiz. x>2 bo'lgani uchun x=3 berilgan tenglamaning yechimi.",
+   "lhs": "qilamiz. x>2 bo'lgani uchun x",
+   "rhs": "3 berilgan tenglamaning yechimi."
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "II f(x) - g(x) = 0 ko'rinishdagi tenglama.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "II f(x) - g(x) = 0 ko'rinishdagi tenglama.",
+   "lhs": "II f(x) - g(x)",
+   "rhs": "0 ko'rinishdagi tenglama."
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "[ f(x) = 0, kabi yoziladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "[ f(x) = 0, kabi yoziladi.",
+   "lhs": "[ f(x)",
+   "rhs": "0, kabi yoziladi."
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "△ (x² +3x-10)/x+4=0",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "△ (x² +3x-10)/x+4=0",
+   "lhs": "△ (x² +3x-10)/x+4",
+   "rhs": "0"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "ABerilgan tenglama (x-3)(Vx2 -5x+4 -2)= 0 shaklga keltiriladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "ABerilgan tenglama (x-3)(Vx2 -5x+4 -2)= 0 shaklga keltiriladi.",
+   "lhs": "ABerilgan tenglama (x-3)(Vx2 -5x+4 -2)",
+   "rhs": "0 shaklga keltiriladi."
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "III / f(x) = /g(x) ko'rinishdagi tenglama.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "III / f(x) = /g(x) ko'rinishdagi tenglama.",
+   "lhs": "III / f(x)",
+   "rhs": "/g(x) ko'rinishdagi tenglama."
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "/x2 +8x-8= 3/2x-1x² +8x-8=2x-1",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "/x2 +8x-8= 3/2x-1x² +8x-8=2x-1",
+   "lhs": "/x2 +8x-8",
+   "rhs": "3/2x-1x² +8x-8=2x-1"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "(f(x) =g(x),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(f(x) =g(x),",
+   "lhs": "(f(x)",
+   "rhs": "g(x),"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "yoki 2/ (x) = 2/g(x)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "yoki 2/ (x) = 2/g(x)",
+   "lhs": "yoki 2/ (x)",
+   "rhs": "2/g(x)"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "[ f(x) = g(x),",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "[ f(x) = g(x),",
+   "lhs": "[ f(x)",
+   "rhs": "g(x),"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "24/ f(x) = 2g(x)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "24/ f(x) = 2g(x)",
+   "lhs": "24/ f(x)",
+   "rhs": "2g(x)"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "△ z = x2 +3x almashtirish kiritamiz:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "△ z = x2 +3x almashtirish kiritamiz:",
+   "lhs": "△ z",
+   "rhs": "x2 +3x almashtirish kiritamiz:"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": ">Lz= 2, >z= 2.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": ">Lz= 2, >z= 2.",
+   "lhs": ">Lz",
+   "rhs": "2, >z= 2."
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "x2 +3x = 2x² +3x = 4",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "x2 +3x = 2x² +3x = 4",
+   "lhs": "x2 +3x",
+   "rhs": "2x² +3x = 4"
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "[x+ +2/xy =25,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "[x+ +2/xy =25,",
+   "lhs": "[x+ +2/xy",
+   "rhs": "25,"
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "[x2 -13x+ 36 = 0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "[x2 -13x+ 36 = 0.",
+   "lhs": "[x2 -13x+ 36",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "x(13-x) = 36",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "x(13-x) = 36",
+   "lhs": "x(13-x)",
+   "rhs": "36"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "yoki -28x=20 tenglamaga kelamiz. Oxirgi tenglamaning ildizi x=-",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "yoki -28x=20 tenglamaga kelamiz. Oxirgi tenglamaning ildizi x=-",
+   "lhs": "yoki -28x",
+   "rhs": "20 tenglamaga kelamiz. Oxirgi tenglamaning ildizi x=-"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "c)V5x+9=17;d)/13x+5=-17.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "c)V5x+9=17;d)/13x+5=-17.",
+   "lhs": "c)V5x+9",
+   "rhs": "17;d)/13x+5=-17."
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "a) /12x-11=15；b) ~23x+5=-7; c)/23x-7=27;d) /6x+13 =-2 .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) /12x-11=15；b) ~23x+5=-7; c)/23x-7=27;d) /6x+13 =-2 .",
+   "lhs": "a) /12x-11",
+   "rhs": "15；b) ~23x+5=-7; c)/23x-7=27;d) /6x+13 =-2 ."
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "b) x2+5x+2=x+4 .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) x2+5x+2=x+4 .",
+   "lhs": "b) x2+5x+2",
+   "rhs": "x+4 ."
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "x2 +7x+1=x-1 ;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "x2 +7x+1=x-1 ;",
+   "lhs": "x2 +7x+1",
+   "rhs": "x-1 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "b) Vx2-6x+2=x+5.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) Vx2-6x+2=x+5.",
+   "lhs": "b) Vx2-6x+2",
+   "rhs": "x+5."
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "b) V-2x2 -3x-2 = Vx+1 .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) V-2x2 -3x-2 = Vx+1 .",
+   "lhs": "b) V-2x2 -3x-2",
+   "rhs": "Vx+1 ."
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": ") Vx2+3x-2=V-2x-1 ;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": ") Vx2+3x-2=V-2x-1 ;",
+   "lhs": ") Vx2+3x-2",
+   "rhs": "V-2x-1 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "a) Vx2+8x-7= /-x-1 ;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) Vx2+8x-7= /-x-1 ;",
+   "lhs": "a) Vx2+8x-7",
+   "rhs": "/-x-1 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "b) V-x2+3x+5 = /x+10 .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) V-x2+3x+5 = /x+10 .",
+   "lhs": "b) V-x2+3x+5",
+   "rhs": "/x+10 ."
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "a) x2+3x-1+Vx2+3x-9=0 ;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) x2+3x-1+Vx2+3x-9=0 ;",
+   "lhs": "a) x2+3x-1+Vx2+3x-9",
+   "rhs": "0 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "b) x2-x-7+Vx2 -x-9=0 .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) x2-x-7+Vx2 -x-9=0 .",
+   "lhs": "b) x2-x-7+Vx2 -x-9",
+   "rhs": "0 ."
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "a) x2+2x-11+ V/2+2x-1 =0 ;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) x2+2x-11+ V/2+2x-1 =0 ;",
+   "lhs": "a) x2+2x-11+ V/2+2x-1",
+   "rhs": "0 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "b) x2 -8x+3+Vx2 -8x-7 =0 .",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) x2 -8x+3+Vx2 -8x-7 =0 .",
+   "lhs": "b) x2 -8x+3+Vx2 -8x-7",
+   "rhs": "0 ."
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "a) /x-1+/x+2=3;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) /x-1+/x+2=3;",
+   "lhs": "a) /x-1+/x+2",
+   "rhs": "3;"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "b) ~x+5+x=5.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) ~x+5+x=5.",
+   "lhs": "b) ~x+5+x",
+   "rhs": "5."
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "a) Vx-4+Vx+11=5;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) Vx-4+Vx+11=5;",
+   "lhs": "a) Vx-4+Vx+11",
+   "rhs": "5;"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "b) /x+/x+4=3.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) /x+/x+4=3.",
+   "lhs": "b) /x+/x+4",
+   "rhs": "3."
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "y2 + 2/x = 4;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "y2 + 2/x = 4;",
+   "lhs": "y2 + 2/x",
+   "rhs": "4;"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "1y2 +5/x = 5.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "1y2 +5/x = 5.",
+   "lhs": "1y2 +5/x",
+   "rhs": "5."
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "(/x - 5)(/-3) = 0,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(/x - 5)(/-3) = 0,",
+   "lhs": "(/x - 5)(/-3)",
+   "rhs": "0,"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "(x -2)(/-3)= 0,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(x -2)(/-3)= 0,",
+   "lhs": "(x -2)(/-3)",
+   "rhs": "0,"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "3x + 5y = 60;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "3x + 5y = 60;",
+   "lhs": "3x + 5y",
+   "rhs": "60;"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "5x-3/j =-34,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "5x-3/j =-34,",
+   "lhs": "5x-3/j",
+   "rhs": "-34,"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "6x-5/ = -37,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "6x-5/ = -37,",
+   "lhs": "6x-5/",
+   "rhs": "-37,"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "5x +3/j =-16;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "5x +3/j =-16;",
+   "lhs": "5x +3/j",
+   "rhs": "-16;"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "6x+ 5/y =13.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "6x+ 5/y =13.",
+   "lhs": "6x+ 5/y",
+   "rhs": "13."
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "Bundan f (x)=g(x) bo'ladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Bundan f (x)=g(x) bo'ladi.",
+   "lhs": "Bundan f (x)",
+   "rhs": "g(x) bo'ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "~ yoki 24x-19 = 22.5x.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "~ yoki 24x-19 = 22.5x.",
+   "lhs": "~ yoki 24x-19",
+   "rhs": "22.5x."
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "Oxirgi tenglama 4x -19 = 2,5x",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Oxirgi tenglama 4x -19 = 2,5x",
+   "lhs": "Oxirgi tenglama 4x -19",
+   "rhs": "2,5x"
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "tenglamaning yechimlarini topamiz: t,=-2, t,=1.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "tenglamaning yechimlarini topamiz: t,=-2, t,=1.",
+   "lhs": "tenglamaning yechimlarini topamiz: t,",
+   "rhs": "-2, t,=1."
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "(图) =1 (图)-()",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(图) =1 (图)-()",
+   "lhs": "(图)",
+   "rhs": "1 (图)-()"
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "(/2 + 3) = 4 tenglamani yeching.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(/2 + 3) = 4 tenglamani yeching.",
+   "lhs": "(/2 + 3)",
+   "rhs": "4 tenglamani yeching."
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": ")=1 bo'lgani bois V/2-V3",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": ")=1 bo'lgani bois V/2-V3",
+   "lhs": ")",
+   "rhs": "1 bo'lgani bois V/2-V3"
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "Oxirgi tenglama ti2 = 2± V3 ildizlarga ega.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Oxirgi tenglama ti2 = 2± V3 ildizlarga ega.",
+   "lhs": "Oxirgi tenglama ti2",
+   "rhs": "2± V3 ildizlarga ega."
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "(2+V3)2 = 2+ /3,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(2+V3)2 = 2+ /3,",
+   "lhs": "(2+V3)2",
+   "rhs": "2+ /3,"
+  },
+  {
+   "kind": "formula",
+   "page": 72,
+   "evidence": "Uning yechimlari x=1, y=2 ekani ravshan.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Uning yechimlari x=1, y=2 ekani ravshan.",
+   "lhs": "Uning yechimlari x",
+   "rhs": "1, y=2 ekani ravshan."
+  },
+  {
+   "kind": "formula",
+   "page": 72,
+   "evidence": "[35x+6y = 32,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "[35x+6y = 32,",
+   "lhs": "[35x+6y",
+   "rhs": "32,"
+  },
+  {
+   "kind": "formula",
+   "page": 72,
+   "evidence": "[27x+3y = 23.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "[27x+3y = 23.",
+   "lhs": "[27x+3y",
+   "rhs": "23."
+  },
+  {
+   "kind": "formula",
+   "page": 72,
+   "evidence": "y=1 yechimlarni topamiz.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "y=1 yechimlarni topamiz.",
+   "lhs": "y",
+   "rhs": "1 yechimlarni topamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "a) 43x+5=43-5x;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) 43x+5=43-5x;",
+   "lhs": "a) 43x+5",
+   "rhs": "43-5x;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "b) 74x+5=79-5x:",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) 74x+5=79-5x:",
+   "lhs": "b) 74x+5",
+   "rhs": "79-5x:"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "d) 8x+5=82-5x;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "d) 8x+5=82-5x;",
+   "lhs": "d) 8x+5",
+   "rhs": "82-5x;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "e) 11x=112+5x;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "e) 11x=112+5x;",
+   "lhs": "e) 11x",
+   "rhs": "112+5x;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "f) 2x-5=225x.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "f) 2x-5=225x.",
+   "lhs": "f) 2x-5",
+   "rhs": "225x."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "a) 2·2+2-3-2x+1-5-2×=-6;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) 2·2+2-3-2x+1-5-2×=-6;",
+   "lhs": "a) 2·2+2-3-2x+1-5-2×",
+   "rhs": "-6;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "b)3·5+3-5+2-2-5x+1=68;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b)3·5+3-5+2-2-5x+1=68;",
+   "lhs": "b)3·5+3-5+2-2-5x+1",
+   "rhs": "68;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "d)2·7x+2-2·7+1-14·7x=10.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "d)2·7x+2-2·7+1-14·7x=10.",
+   "lhs": "d)2·7x+2-2·7+1-14·7x",
+   "rhs": "10."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "a) 1132+46=11++25x ;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) 1132+46=11++25x ;",
+   "lhs": "a) 1132+46",
+   "rhs": "11++25x ;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "a) 9+3x-6=84;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) 9+3x-6=84;",
+   "lhs": "a) 9+3x-6",
+   "rhs": "84;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "b) 25*+5*-30=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) 25*+5*-30=0;",
+   "lhs": "b) 25*+5*-30",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "c) 5·4*+2x-6=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "c) 5·4*+2x-6=0;",
+   "lhs": "c) 5·4*+2x-6",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "d) 9*+3x-12=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "d) 9*+3x-12=0.",
+   "lhs": "d) 9*+3x-12",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "a) 9·25x-7-15x-16·9r=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) 9·25x-7-15x-16·9r=0;",
+   "lhs": "a) 9·25x-7-15x-16·9r",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "b) 7-16*+9·12x-16·9=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) 7-16*+9·12x-16·9=0.",
+   "lhs": "b) 7-16*+9·12x-16·9",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "a) 4*+7.6x-8.9*=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) 4*+7.6x-8.9*=0;",
+   "lhs": "a) 4*+7.6x-8.9*",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "b) 9·16*+7-12x-16.9x=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) 9·16*+7-12x-16.9x=0.",
+   "lhs": "b) 9·16*+7-12x-16.9x",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "a) (0,125)*-1 = V25-4x ;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) (0,125)*-1 = V25-4x ;",
+   "lhs": "a) (0,125)*-1",
+   "rhs": "V25-4x ;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "b) 4* -10. 2x-l = 24.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) 4* -10. 2x-l = 24.",
+   "lhs": "b) 4* -10. 2x-l",
+   "rhs": "24."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "a) 4Vx-2 +16 =10.2/x-2 ;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) 4Vx-2 +16 =10.2/x-2 ;",
+   "lhs": "a) 4Vx-2 +16",
+   "rhs": "10.2/x-2 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "b) 5.23(-1) -3.25-3x +7= 0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) 5.23(-1) -3.25-3x +7= 0.",
+   "lhs": "b) 5.23(-1) -3.25-3x +7",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "b) 8* +18* = 2.27×.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) 8* +18* = 2.27×.",
+   "lhs": "b) 8* +18*",
+   "rhs": "2.27×."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "[3x+16y =81,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "[3x+16y =81,",
+   "lhs": "[3x+16y",
+   "rhs": "81,"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "35x-y = 243,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "35x-y = 243,",
+   "lhs": "35x-y",
+   "rhs": "243,"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "27x+11y =16;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "27x+11y =16;",
+   "lhs": "27x+11y",
+   "rhs": "16;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "f(x)=x3+ax2+bx+c=0 tenglama ildizi yotgan oraliqni topish uchun",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "f(x)=x3+ax2+bx+c=0 tenglama ildizi yotgan oraliqni topish uchun",
+   "lhs": "f(x)",
+   "rhs": "x3+ax2+bx+c=0 tenglama ildizi yotgan oraliqni topish uchun"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "Agar ly3+ay?+by+cl< bo'lsa, x= son - tenglamaning aniqlikdagi",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Agar ly3+ay?+by+cl< bo'lsa, x= son - tenglamaning aniqlikdagi",
+   "lhs": "Agar ly3+ay?+by+cl< bo'lsa, x",
+   "rhs": "son - tenglamaning aniqlikdagi"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "(-0,5)3+1,5(-0,5)2+2,5(-0,5)+0,5=-0,5<0 ekanidan tenglamaning ildizi",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(-0,5)3+1,5(-0,5)2+2,5(-0,5)+0,5=-0,5<0 ekanidan tenglamaning ildizi",
+   "lhs": "(-0,5)3+1,5(-0,5)2+2,5(-0,5)+0,5",
+   "rhs": "-0,5<0 ekanidan tenglamaning ildizi"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "bo'lgani uchun tenglamaning 0,1 aniqlikdagi yechimi x=-0,25 bo'ladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "bo'lgani uchun tenglamaning 0,1 aniqlikdagi yechimi x=-0,25 bo'ladi.",
+   "lhs": "bo'lgani uchun tenglamaning 0,1 aniqlikdagi yechimi x",
+   "rhs": "-0,25 bo'ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "1) x3+3x2+5x+1=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "1) x3+3x2+5x+1=0;",
+   "lhs": "1) x3+3x2+5x+1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "2) x3+3x2+7x+6=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "2) x3+3x2+7x+6=0.",
+   "lhs": "2) x3+3x2+7x+6",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "1) 2x3+4x2+5x+1=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "1) 2x3+4x2+5x+1=0;",
+   "lhs": "1) 2x3+4x2+5x+1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "2) x3+4x2+9x+17=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "2) x3+4x2+9x+17=0.",
+   "lhs": "2) x3+4x2+9x+17",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "2) x3+x2+x+19=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "2) x3+x2+x+19=0.",
+   "lhs": "2) x3+x2+x+19",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "1) 4x3+3x2+5x+7=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "1) 4x3+3x2+5x+7=0;",
+   "lhs": "1) 4x3+3x2+5x+7",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "1) 2x3+3x2+5x+9=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "1) 2x3+3x2+5x+9=0;",
+   "lhs": "1) 2x3+3x2+5x+9",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "2) x3+x2+x+19=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "2) x3+x2+x+19=0.",
+   "lhs": "2) x3+x2+x+19",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "1) x3+3x2+5x+1=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "1) x3+3x2+5x+1=0;",
+   "lhs": "1) x3+3x2+5x+1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "2) x3+3x2+7x+6=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "2) x3+3x2+7x+6=0.",
+   "lhs": "2) x3+3x2+7x+6",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "1) 2x3+4x2+5x+1=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "1) 2x3+4x2+5x+1=0;",
+   "lhs": "1) 2x3+4x2+5x+1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "2) x3+4x2+9x+17=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "2) x3+4x2+9x+17=0.",
+   "lhs": "2) x3+4x2+9x+17",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "1) 4x3+3x2+5x+7=0;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "1) 4x3+3x2+5x+7=0;",
+   "lhs": "1) 4x3+3x2+5x+7",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "1) 10x=8;2) 6x-4=x; 3) x2+2x+18=0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "1) 10x=8;2) 6x-4=x; 3) x2+2x+18=0.",
+   "lhs": "1) 10x",
+   "rhs": "8;2) 6x-4=x; 3) x2+2x+18=0."
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "Tenglamani yeching: V5x+ 9 = 7.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Tenglamani yeching: V5x+ 9 = 7.",
+   "lhs": "Tenglamani yeching: V5x+ 9",
+   "rhs": "7."
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "Tenglamani yeching: 3-5+3-5+2-2-5x+1=68.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Tenglamani yeching: 3-5+3-5+2-2-5x+1=68.",
+   "lhs": "Tenglamani yeching: 3-5+3-5+2-2-5x+1",
+   "rhs": "68."
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "18=5+8+10-2-3-0+0 V.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "18=5+8+10-2-3-0+0 V.",
+   "lhs": "18",
+   "rhs": "5+8+10-2-3-0+0 V."
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "a) A={1, 3, 5, 7, 9)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "a) A={1, 3, 5, 7, 9)",
+   "lhs": "a) A",
+   "rhs": "{1, 3, 5, 7, 9)"
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "B=(2, 3, 5, 7);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "B=(2, 3, 5, 7);",
+   "lhs": "B",
+   "rhs": "(2, 3, 5, 7);"
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "b) A n B={3, 5, 7)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) A n B={3, 5, 7)",
+   "lhs": "b) A n B",
+   "rhs": "{3, 5, 7)"
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "A U B={1, 2, 3, 5, 7, 9);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "A U B={1, 2, 3, 5, 7, 9);",
+   "lhs": "A U B",
+   "rhs": "{1, 2, 3, 5, 7, 9);"
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "25. a) A=(1, 2, 3, 6}",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "25. a) A=(1, 2, 3, 6}",
+   "lhs": "25. a) A",
+   "rhs": "(1, 2, 3, 6}"
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "b) A n B={1, 3)",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "b) A n B={1, 3)",
+   "lhs": "b) A n B",
+   "rhs": "{1, 3)"
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "A U B={1, 2, 3, 6, 9);",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "A U B={1, 2, 3, 6, 9);",
+   "lhs": "A U B",
+   "rhs": "{1, 2, 3, 6, 9);"
+  },
+  {
+   "kind": "formula",
+   "page": 103,
+   "evidence": "AP = PD bo'lsin.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "AP = PD bo'lsin.",
+   "lhs": "AP",
+   "rhs": "PD bo'lsin."
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "Bundan, BC = N25K2 - 9k2 = 4k;",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Bundan, BC = N25K2 - 9k2 = 4k;",
+   "lhs": "Bundan, BC",
+   "rhs": "N25K2 - 9k2 = 4k;"
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "P= AB + AC + BC.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "P= AB + AC + BC.",
+   "lhs": "P",
+   "rhs": "AB + AC + BC."
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "AB=5k=15 sm, AC=3k=9 sm,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "AB=5k=15 sm, AC=3k=9 sm,",
+   "lhs": "AB",
+   "rhs": "5k=15 sm, AC=3k=9 sm,"
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "BC = 4k=12 sm.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "BC = 4k=12 sm.",
+   "lhs": "BC",
+   "rhs": "4k=12 sm."
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "h, = 12 (sm).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "h, = 12 (sm).",
+   "lhs": "h,",
+   "rhs": "12 (sm)."
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "CQ= QD, AP = PD bo'lsin (4- rasm).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "CQ= QD, AP = PD bo'lsin (4- rasm).",
+   "lhs": "CQ",
+   "rhs": "QD, AP = PD bo'lsin (4- rasm)."
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "AB va BL= BCekanligidan",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "AB va BL= BCekanligidan",
+   "lhs": "AB va BL",
+   "rhs": "BCekanligidan"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "foydalanib, KL= KB + BL= AB + BC=",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "foydalanib, KL= KB + BL= AB + BC=",
+   "lhs": "foydalanib, KL",
+   "rhs": "KB + BL= AB + BC="
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "(AB+BC) = AC ekanini topamiz.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "(AB+BC) = AC ekanini topamiz.",
+   "lhs": "(AB+BC)",
+   "rhs": "AC ekanini topamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "Bundan, 4ab = 0.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "Bundan, 4ab = 0.",
+   "lhs": "Bundan, 4ab",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 115,
+   "evidence": "bo\"ladi: QA1 = QA,= ...=QAn",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "bo\"ladi: QA1 = QA,= ...=QAn",
+   "lhs": "bo\"ladi: QA1",
+   "rhs": "QA,= ...=QAn"
+  },
+  {
+   "kind": "formula",
+   "page": 115,
+   "evidence": "QE,= QE2= ... = QEn",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "QE,= QE2= ... = QEn",
+   "lhs": "QE,",
+   "rhs": "QE2= ... = QEn"
+  },
+  {
+   "kind": "formula",
+   "page": 118,
+   "evidence": "S yon = 2 πrl",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "S yon = 2 πrl",
+   "lhs": "S yon",
+   "rhs": "2 πrl"
+  },
+  {
+   "kind": "formula",
+   "page": 118,
+   "evidence": "S.=2元rh=2·3,14·6·5=",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "S.=2元rh=2·3,14·6·5=",
+   "lhs": "S.",
+   "rhs": "2元rh=2·3,14·6·5="
+  },
+  {
+   "kind": "formula",
+   "page": 118,
+   "evidence": "S=4πr2=4·3,14-82=",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "expression": "S=4πr2=4·3,14-82=",
+   "lhs": "S",
+   "rhs": "4πr2=4·3,14-82="
+  }
+ ]
+}

@@ -3,24 +3,29 @@
  "subject": "odobnoma",
  "grade": 3,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 12,
  "pages": 89,
- "entities": 19,
+ "entities": 55,
  "entities_by_kind": {
   "event": 4,
   "rule": 6,
-  "term": 1,
-  "topic": 8
+  "section": 12,
+  "term": 21,
+  "topic": 12
  },
- "relations": 11,
+ "relations": 64,
  "relations_by_type": {
-  "in_topic": 11
+  "defined_in": 21,
+  "in_topic": 43
  },
- "seeds": 0,
- "seeds_by_template": {},
+ "seeds": 38,
+ "seeds_by_template": {
+  "definition_term": 19,
+  "term_definition": 19
+ },
  "quiz_items": 147,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 8
+ "topics_covered": 12
 }

@@ -3,17 +3,32 @@
  "subject": "matematika",
  "grade": 10,
  "quality": "text",
- "topic_quality": "pages",
+ "topic_quality": "sections",
  "topics": 18,
  "pages": 137,
- "entities": 0,
- "entities_by_kind": {},
- "relations": 0,
- "relations_by_type": {},
- "seeds": 0,
- "seeds_by_template": {},
- "quiz_items": 0,
+ "entities": 453,
+ "entities_by_kind": {
+  "figure": 59,
+  "formula": 221,
+  "rule": 28,
+  "section": 18,
+  "term": 49,
+  "theorem": 16,
+  "topic": 18,
+  "unit": 44
+ },
+ "relations": 484,
+ "relations_by_type": {
+  "defined_in": 49,
+  "in_topic": 435
+ },
+ "seeds": 82,
+ "seeds_by_template": {
+  "definition_term": 41,
+  "term_definition": 41
+ },
+ "quiz_items": 638,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 0
+ "topics_covered": 18
 }

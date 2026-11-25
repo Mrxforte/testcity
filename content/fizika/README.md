@@ -21,15 +21,15 @@ content/fizika/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `10-sinf_Fizika` | 2017 | 178 | 45 | 0.86 | 0.87 | 18 | 441 | ✅ |
-| `11-sinf_Fizika` | 2018 | 193 | 45 | 0.90 | 0.91 | 17 | 628 | ✅ |
-| `6-sinf-fizika-afudm` | 2019 | 194 | 64 | 0.78 | 0.79 | 19 | 496 | ✅ |
-| `6-sinf_Fizika` | 2017 | 194 | 53 | 0.74 | 0.74 | 19 | 417 | ✅ |
-| `7-sinf_Fizika` | 2017 | 170 | 35 | 0.81 | 0.81 | 16 | 388 | ✅ |
-| `8-sinf_Fizika` | 2019 | 176 | 54 | 0.93 | 0.93 | 19 | 583 | ✅ |
-| `9-sinf_Fizika` | 2019 | 176 | 54 | 0.89 | 0.89 | 17 | 587 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `10-sinf_Fizika` | 2017 | 178 | 45 | 0.86 | 0.87 | 1.00 | 18 | 441 | ✅ |
+| `11-sinf_Fizika` | 2018 | 193 | 45 | 0.90 | 0.91 | 1.00 | 17 | 628 | ✅ |
+| `6-sinf-fizika-afudm` | 2019 | 194 | 64 | 0.78 | 0.79 | 0.98 | 19 | 495 | ✅ |
+| `6-sinf_Fizika` | 2017 | 194 | 53 | 0.74 | 0.75 | 0.96 | 19 | 417 | ✅ |
+| `7-sinf_Fizika` | 2017 | 170 | 35 | 0.81 | 0.81 | 0.94 | 16 | 388 | ✅ |
+| `8-sinf_Fizika` | 2019 | 176 | 54 | 0.93 | 0.93 | 0.81 | 19 | 583 | ✅ |
+| `9-sinf_Fizika` | 2019 | 176 | 54 | 0.89 | 0.89 | 0.96 | 17 | 587 | ✅ |
 
 ## Fakt turlari
 
@@ -46,7 +46,7 @@ content/fizika/
 | `device` | 85 | name, usage |
 | `constant` | 83 | symbol, unit, value |
 | `application` | 82 | statement |
-| `unit` | 76 | equivalence, name, symbol |
+| `unit` | 75 | equivalence, name, symbol |
 | `experiment` | 70 | description |
 | `phenomenon` | 67 | description, name |
 | `quantity` | 62 | description, name, unit |
@@ -58,8 +58,8 @@ content/fizika/
 
 ## Bilim grafi
 
-- entities: 2166
-- relations: 3019
+- entities: 2165
+- relations: 3018
 - seeds: 609 (book_mcq, constant_value, law_scientist, quantity_unit, term_definition)
 
 ## Buyruqlar

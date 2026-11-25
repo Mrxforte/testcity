@@ -21,26 +21,26 @@ content/rus-tili/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `10-sinf-rus-tili` | 2017 | 192 | 24 | 0.97 | 0.97 | 7 | 1651 | ✅ |
-| `11-sinf-rus-tili` | 2018 | 192 | 24 | 0.95 | 0.95 | 8 | 1236 | ✅ |
-| `2-sinf-rus-tili` | 2018 | 128 | 16 | 0.67 | 0.70 | 6 | 366 | ✅ |
-| `3-sinf-rus-tili` | 2019 | 144 | 24 | 0.99 | 0.99 | 7 | 815 | ✅ |
-| `4-sinf-rus-tili` | 2016 | 160 | 20 | 0.96 | 0.97 | 7 | 1454 | ✅ |
-| `5-sinf-rus-tili` | 2020 | 225 | 34 | 0.96 | 0.96 | 8 | 1371 | ✅ |
-| `6-sinf-rus-tili` | 2017 | 176 | 19 | 0.94 | 0.95 | 8 | 1024 | ✅ |
-| `7-sinf-rus-tili` | 2017 | 176 | 22 | 0.97 | 0.97 | 7 | 1341 | ✅ |
-| `8-sinf-rus-tili-uz` | 2022 | 144 | 18 | 0.82 | 0.82 | 5 | 1188 | ✅ |
-| `9-sinf-rus-tili` | 2019 | 160 | 20 | 0.99 | 0.99 | 8 | 1215 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `10-sinf-rus-tili` | 2017 | 192 | 24 | 0.95 | 0.95 | 1.00 | 7 | 1557 | ✅ |
+| `11-sinf-rus-tili` | 2018 | 192 | 24 | 0.91 | 0.91 | 1.00 | 8 | 1165 | ✅ |
+| `2-sinf-rus-tili` | 2018 | 128 | 16 | 0.67 | 0.70 | 1.00 | 5 | 364 | ✅ |
+| `3-sinf-rus-tili` | 2019 | 144 | 24 | 0.99 | 0.99 | 1.00 | 7 | 808 | ✅ |
+| `4-sinf-rus-tili` | 2016 | 160 | 20 | 0.96 | 0.97 | 1.00 | 7 | 1425 | ✅ |
+| `5-sinf-rus-tili` | 2020 | 225 | 34 | 0.96 | 0.96 | 1.00 | 8 | 1303 | ✅ |
+| `6-sinf-rus-tili` | 2017 | 176 | 19 | 0.91 | 0.92 | 1.00 | 8 | 932 | ✅ |
+| `7-sinf-rus-tili` | 2017 | 176 | 22 | 0.97 | 0.97 | 1.00 | 6 | 1325 | ✅ |
+| `8-sinf-rus-tili-uz` | 2022 | 144 | 18 | 0.78 | 0.78 | 1.00 | 5 | 1129 | ✅ |
+| `9-sinf-rus-tili` | 2019 | 160 | 20 | 0.99 | 0.99 | 1.00 | 8 | 1138 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
 | `exercise` | 5232 | number, task |
-| `vocabulary` | 3673 | translation, word |
-| `caption` | 1340 | text |
+| `vocabulary` | 3175 | translation, word |
+| `caption` | 1323 | text |
 | `dialogue` | 573 | line |
 | `passage` | 539 | prompt |
 | `section` | 221 | number, title |
@@ -49,8 +49,8 @@ content/rus-tili/
 
 ## Bilim grafi
 
-- entities: 10430
-- relations: 12827
+- entities: 9971
+- relations: 11934
 - seeds: 9 (rule_topic)
 
 ## Buyruqlar

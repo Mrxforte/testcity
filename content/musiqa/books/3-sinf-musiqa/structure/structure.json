@@ -6,14 +6,22 @@
  "source": {
   "file": "source/Musiqa.txt",
   "pages": 108,
-  "chars": 7413
+  "chars": 48045
  },
  "layers": {
   "facts": {
-   "records": 0,
-   "kinds": {},
-   "kinds_total": 0,
-   "pages_with_facts": 0
+   "records": 109,
+   "kinds": {
+    "definition": 8,
+    "exercise": 84,
+    "figure": 2,
+    "material": 2,
+    "safety": 2,
+    "technique": 10,
+    "tool": 1
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 36
   },
   "knowledge": {
    "entities": 0,
@@ -23,24 +31,24 @@
   }
  },
  "chunks": {
-  "unit": "page_band",
+  "unit": "section",
   "count": 14,
   "file": "structure/chunks.jsonl",
-  "with_text": false
+  "with_text": true
  },
  "coverage": {
-  "page_coverage": 0.0,
-  "text_page_coverage": 0.0,
-  "fact_kind_coverage": 0.0,
+  "page_coverage": 0.3333,
+  "text_page_coverage": 0.4045,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 1.0,
+  "fact_kind_coverage": 0.875,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5
  },
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
-  "ready": false,
-  "blocked": "no_text_layer"
+  "ready": true
  },
- "quality": "no_text_layer",
  "edition": {
   "year": 2019,
   "edition": 11,

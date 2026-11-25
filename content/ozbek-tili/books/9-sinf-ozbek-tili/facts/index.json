@@ -3,7 +3,7 @@
  "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\ozbek-tili\\books\\9-sinf-ozbek-tili\\source\\Ozbek-tili.txt",
  "pages": 128,
  "kinds": {
-  "caption": 537,
+  "caption": 525,
   "dialogue": 77,
   "exercise": 498,
   "figure": 6,
@@ -11,7 +11,7 @@
   "passage": 167,
   "phrase": 0,
   "section": 16,
-  "vocabulary": 783
+  "vocabulary": 679
  },
  "extractor": "content/tools/extract_structural_facts.py",
  "subject": "ozbek-tili",

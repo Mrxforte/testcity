@@ -21,12 +21,12 @@ content/tabiatshunoslik/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `1-sinf-atrofimizdagi-olam` | 2019 | 63 | 31 | 0.68 | 0.70 | 5 | 68 | ✅ |
-| `2-sinf-atrofimizdagi-olam` | 2018 | 104 | 13 | 0.94 | 0.94 | 8 | 284 | ✅ |
-| `3-sinf-tabiatshunoslik` | 2019 | 128 | 16 | 0.92 | 0.92 | 8 | 459 | ✅ |
-| `4-sinf-tabiatshunoslik` | 2020 | 120 | 15 | 0.83 | 0.83 | 8 | 331 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `1-sinf-atrofimizdagi-olam` | 2019 | 63 | 31 | 0.68 | 0.70 | 1.00 | 5 | 67 | ✅ |
+| `2-sinf-atrofimizdagi-olam` | 2018 | 104 | 13 | 0.94 | 0.94 | 1.00 | 8 | 284 | ✅ |
+| `3-sinf-tabiatshunoslik` | 2019 | 128 | 16 | 0.92 | 0.92 | 1.00 | 8 | 459 | ✅ |
+| `4-sinf-tabiatshunoslik` | 2020 | 120 | 15 | 0.83 | 0.83 | 1.00 | 8 | 331 | ✅ |
 
 ## Fakt turlari
 
@@ -35,7 +35,7 @@ content/tabiatshunoslik/
 | `exercise` | 516 | number, task |
 | `figure` | 414 | caption |
 | `section` | 75 | number, title |
-| `definition` | 58 | definition, term |
+| `definition` | 57 | definition, term |
 | `quantity` | 29 | name, unit, value |
 | `process` | 24 | name, statement |
 | `experiment` | 19 | description, tool |
@@ -43,9 +43,9 @@ content/tabiatshunoslik/
 
 ## Bilim grafi
 
-- entities: 173
-- relations: 113
-- seeds: 58 (definition_term, term_definition)
+- entities: 244
+- relations: 222
+- seeds: 82 (definition_term, term_definition)
 
 ## Buyruqlar
 

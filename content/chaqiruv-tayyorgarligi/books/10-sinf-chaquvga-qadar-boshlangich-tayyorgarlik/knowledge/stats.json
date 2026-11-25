@@ -3,21 +3,23 @@
  "subject": "chaqiruv-tayyorgarligi",
  "grade": 10,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 20,
  "pages": 153,
- "entities": 118,
+ "entities": 161,
  "entities_by_kind": {
   "material": 6,
   "rule": 63,
-  "technique": 6,
+  "section": 20,
+  "technique": 28,
   "term": 20,
   "tool": 4,
-  "topic": 19
+  "topic": 20
  },
- "relations": 99,
+ "relations": 161,
  "relations_by_type": {
-  "in_topic": 99
+  "defined_in": 20,
+  "in_topic": 141
  },
  "seeds": 40,
  "seeds_by_template": {
@@ -27,5 +29,5 @@
  "quiz_items": 282,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 19
+ "topics_covered": 20
 }

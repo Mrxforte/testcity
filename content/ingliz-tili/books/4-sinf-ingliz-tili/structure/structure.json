@@ -6,36 +6,48 @@
  "source": {
   "file": "source/Ingliz-tili.txt",
   "pages": 82,
-  "chars": 3763
+  "chars": 44600
  },
  "layers": {
   "facts": {
-   "records": 0,
-   "kinds": {},
-   "kinds_total": 0,
-   "pages_with_facts": 0
+   "records": 617,
+   "kinds": {
+    "caption": 286,
+    "exercise": 256,
+    "figure": 37,
+    "passage": 11,
+    "section": 11,
+    "vocabulary": 16
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 81
   },
-  "knowledge": {}
+  "knowledge": {
+   "entities": 524,
+   "relations": 524,
+   "seeds": 0,
+   "quiz_items": 293
+  }
  },
  "chunks": {
-  "unit": "page_band",
-  "count": 14,
+  "unit": "section",
+  "count": 11,
   "file": "structure/chunks.jsonl",
-  "with_text": false
+  "with_text": true
  },
  "coverage": {
-  "page_coverage": 0.0,
-  "text_page_coverage": 0.0,
-  "fact_kind_coverage": 0.0,
+  "page_coverage": 0.9878,
+  "text_page_coverage": 1.0,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 1.0,
+  "fact_kind_coverage": 0.6667,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 3
  },
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
-  "ready": false,
-  "blocked": "no_text_layer"
+  "ready": true
  },
- "quality": "no_text_layer",
  "edition": {
   "year": 2018,
   "file": "ingliz-tili/4-sinf/4-sinf-ingliz-tili.pdf",

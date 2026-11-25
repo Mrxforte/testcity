@@ -1,0 +1,18 @@
+{
+ "book": "8-sinf-chizmachilik",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\chizmachilik\\books\\8-sinf-chizmachilik\\source\\Chizmachilik.clean.txt",
+ "pages": 96,
+ "kinds": {
+  "definition": 55,
+  "exercise": 309,
+  "figure": 434,
+  "material": 10,
+  "safety": 8,
+  "section": 12,
+  "technique": 170,
+  "tool": 33
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "chizmachilik",
+ "archetype": "fact_extraction"
+}

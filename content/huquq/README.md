@@ -21,30 +21,30 @@ content/huquq/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `10-sinf-davlat-va-huquq` | 2017 | 144 | 18 | 0.89 | 0.89 | 7 | 707 | ✅ |
-| `11-sinf-davlat-va-huquq` | 2018 | 144 | 18 | 0.92 | 0.92 | 7 | 567 | ✅ |
-| `8-sinf-ozbekiston-davlati-va-huquqi-asoslari` | 2019 | 192 | 24 | 0.97 | 0.97 | 7 | 1586 | ✅ |
-| `9-sinf-konstitutsiyaviy-huquq-asoslari` | 2019 | 201 | 26 | 0.98 | 0.98 | 7 | 1537 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `10-sinf-davlat-va-huquq` | 2017 | 144 | 18 | 0.89 | 0.89 | 1.00 | 7 | 697 | ✅ |
+| `11-sinf-davlat-va-huquq` | 2018 | 144 | 18 | 0.92 | 0.92 | 1.00 | 7 | 560 | ✅ |
+| `8-sinf-ozbekiston-davlati-va-huquqi-asoslari` | 2019 | 192 | 24 | 0.97 | 0.97 | 1.00 | 7 | 1573 | ✅ |
+| `9-sinf-konstitutsiyaviy-huquq-asoslari` | 2019 | 201 | 26 | 0.98 | 0.98 | 1.00 | 7 | 1528 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
 | `exercise` | 1912 | number, task |
-| `rule` | 1581 | name, statement |
-| `date` | 410 | statement, year |
-| `definition` | 330 | definition, term |
+| `rule` | 1569 | name, statement |
+| `date` | 385 | statement, year |
+| `definition` | 328 | definition, term |
 | `section` | 86 | number, title |
 | `concept` | 69 | name, statement |
 | `event` | 9 | statement, year |
 
 ## Bilim grafi
 
-- entities: 160
-- relations: 112
-- seeds: 68 (definition_term, term_definition)
+- entities: 545
+- relations: 758
+- seeds: 552 (definition_term, term_definition)
 
 ## Buyruqlar
 

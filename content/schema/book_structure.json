@@ -69,15 +69,19 @@
     "coverage_fields": [
       "page_coverage",
       "text_page_coverage",
+      "section_coverage",
+      "chunk_page_coverage",
       "fact_kind_coverage"
     ],
-    "ready_rule": "max(page_coverage, text_page_coverage) >= min_page_coverage va facts.kinds_total >= min_fact_kinds va training.blocked yo'q",
+    "ready_rule": "max(page_coverage, text_page_coverage, section_coverage) >= min_page_coverage va facts.kinds_total >= min_fact_kinds va training.blocked yo'q",
     "edition_field": "`edition` (ixtiyoriy) - source/metadata.json dan nashr yili va raqami: {year, edition, edition_text, file, source}. Manba: content/library/books.json.",
     "text_page_coverage_note": "`text_page_coverage` - faktlar matni bor sahifalarning qanchasini qamragani: rasmli kitob (boshlang'ich sinf, san'at, musiqa) to'g'ri baholanadi. Suv belgisi/URL qatorlari matn sahifasi hisoblanmaydi (kamida 100 belgi va 40 harf talab qilinadi).",
     "blocked_rules": {
       "glyph_cipher": "boshqaruv belgilari > 2% (PDF shriftida ToUnicode yo'q): OCR kerak",
-      "no_text_layer": "o'qiladigan sahifa 3 tadan yoki 5% dan kam: skanerlangan kitob, OCR kerak"
-    }
+      "no_text_layer": "o'qiladigan sahifa 3 tadan yoki 5% dan kam: skanerlangan kitob, OCR kerak",
+      "image_only_workbook": "faqat rasm, raqam va mashq kataklari: o'qiladigan matn yo'q, OCR ham bermaydi (300 dpi da tekshirilgan) - daftar savol manbasi emas"
+    },
+    "coverage_note": "`page_coverage` - fakt `page` tegi turgan sahifalar ulushi (qat'iy). `text_page_coverage` - faqat matni bor sahifalar ichida (suv belgisi/URL hisoblanmaydi: kamida 100 belgi va 40 harf). `section_coverage` - fakt teggan chunk (bo'lim/mavzu) ulushi: `chapter_files` kitoblarda fakt mavzuning birinchi beti bilan teglanadi, shuning uchun bet hisobi kam ko'rsatadi. `chunk_page_coverage` - faktli chunklar qamragan betlar ulushi (ma'lumot uchun)."
   },
   "chunk_record": {
     "required": [

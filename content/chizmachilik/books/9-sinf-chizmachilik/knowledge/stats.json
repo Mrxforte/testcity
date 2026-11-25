@@ -3,29 +3,31 @@
  "subject": "chizmachilik",
  "grade": 9,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 14,
  "pages": 105,
- "entities": 49,
+ "entities": 95,
  "entities_by_kind": {
   "material": 5,
   "rule": 3,
-  "technique": 5,
-  "term": 22,
+  "section": 14,
+  "technique": 18,
+  "term": 39,
   "tool": 2,
-  "topic": 12
+  "topic": 14
  },
- "relations": 37,
+ "relations": 120,
  "relations_by_type": {
-  "in_topic": 37
+  "defined_in": 39,
+  "in_topic": 81
  },
- "seeds": 38,
+ "seeds": 66,
  "seeds_by_template": {
-  "definition_term": 19,
-  "term_definition": 19
+  "definition_term": 33,
+  "term_definition": 33
  },
- "quiz_items": 641,
+ "quiz_items": 639,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 12
+ "topics_covered": 14
 }

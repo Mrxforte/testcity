@@ -5,7 +5,7 @@ Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Ar
 
 Fan turi: gumanitar fan (voqea, shaxs, sana, qoida, tushuncha).
 
-**Holat:** `questions` · **Kitoblar:** 10 (2 tayyor) · **Bet:** 2277 · **Chunk:** 285
+**Holat:** `questions` · **Kitoblar:** 10 (10 tayyor) · **Bet:** 2277 · **Chunk:** 285
 
 ```
 content/adabiyot/
@@ -21,18 +21,18 @@ content/adabiyot/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `10-sinf-adabiyot-1-qism` | 2017 | 184 | 17 | 0.40 | 0.40 | 9 | 178 | — |
-| `10-sinf-adabiyot-2-qism` | 2017 | 184 | 23 | 0.30 | 0.31 | 11 | 192 | — |
-| `11-sinf-adabiyot` | 2018 | 200 | 25 | 0.49 | 0.49 | 11 | 351 | — |
-| `5-sinf-adabiyot` | 2020 | 272 | 58 | 0.47 | 0.48 | 10 | 332 | — |
-| `6-sinf-adabiyot-1-qism` | 2017 | 160 | 16 | 0.33 | 0.34 | 11 | 166 | — |
-| `6-sinf-adabiyot-2-qism` | 2017 | 160 | 29 | 0.45 | 0.45 | 11 | 163 | — |
-| `7-sinf-adabiyot` | 2017 | 369 | 48 | 0.38 | 0.38 | 10 | 317 | — |
-| `8-sinf-adabiyot` | 2019 | 180 | 26 | 0.58 | 0.58 | 14 | 490 | ✅ |
-| `9-sinf-adabiyot` | 2019 | 368 | 37 | 0.51 | 0.51 | 11 | 660 | ✅ |
-| `adabiyot-11-sinf-2-qism` | 2018 | 200 | 6 | 0.31 | 0.31 | 12 | 220 | — |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `10-sinf-adabiyot-1-qism` | 2017 | 184 | 17 | 0.40 | 0.41 | 1.00 | 9 | 178 | ✅ |
+| `10-sinf-adabiyot-2-qism` | 2017 | 184 | 23 | 0.30 | 0.31 | 1.00 | 11 | 192 | ✅ |
+| `11-sinf-adabiyot` | 2018 | 200 | 25 | 0.49 | 0.50 | 1.00 | 11 | 351 | ✅ |
+| `5-sinf-adabiyot` | 2020 | 272 | 58 | 0.47 | 0.48 | 1.00 | 10 | 332 | ✅ |
+| `6-sinf-adabiyot-1-qism` | 2017 | 160 | 16 | 0.33 | 0.34 | 1.00 | 11 | 166 | ✅ |
+| `6-sinf-adabiyot-2-qism` | 2017 | 160 | 29 | 0.45 | 0.45 | 1.00 | 11 | 163 | ✅ |
+| `7-sinf-adabiyot` | 2017 | 369 | 48 | 0.38 | 0.38 | 1.00 | 10 | 317 | ✅ |
+| `8-sinf-adabiyot` | 2019 | 180 | 26 | 0.58 | 0.58 | 1.00 | 14 | 490 | ✅ |
+| `9-sinf-adabiyot` | 2019 | 368 | 37 | 0.51 | 0.51 | 1.00 | 11 | 660 | ✅ |
+| `adabiyot-11-sinf-2-qism` | 2018 | 200 | 6 | 0.31 | 0.31 | 1.00 | 12 | 220 | ✅ |
 
 ## Fakt turlari
 

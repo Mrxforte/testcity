@@ -5,7 +5,7 @@ Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Ar
 
 Fan turi: hisoblash fan (formula, masala, teorema, birlik).
 
-**Holat:** `questions` · **Kitoblar:** 17 (12 tayyor) · **Bet:** 3073 · **Chunk:** 442
+**Holat:** `questions` · **Kitoblar:** 17 (16 tayyor) · **Bet:** 3073 · **Chunk:** 451
 
 ```
 content/matematika/
@@ -21,56 +21,52 @@ content/matematika/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `1-sinf-matematika` | 2019 | 160 | 20 | 0.85 | 0.98 | 8 | 743 | ✅ |
-| `1-sinf-matematika-daftari` | 2019 | 72 | 0 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `10-sinf-matematika` | 2015 | 144 | 18 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `11-sinf-matematika-1-qism` | 2017 | 192 | 24 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `11-sinf-matematika-2-qism` | 2018 | 192 | 8 | 0.96 | 0.96 | 8 | 1965 | ✅ |
-| `2-sinf-matematika` | 2018 | 208 | 26 | 0.98 | 0.99 | 7 | 1629 | ✅ |
-| `3-sinf-matematika` | 2019 | 213 | 27 | 0.96 | 0.97 | 8 | 1462 | ✅ |
-| `4-sinf-matematika` | 2020 | 212 | 27 | 0.95 | 0.97 | 7 | 1776 | ✅ |
-| `5-sinf-matematika-1-qism` | 2020 | 144 | 34 | 0.97 | 0.97 | 8 | 1888 | ✅ |
-| `5-sinf-matematika-2-qism` | 2020 | 144 | 24 | 0.97 | 0.97 | 8 | 1831 | ✅ |
-| `6-sinf-matematika` | 2017 | 240 | 30 | 0.70 | 0.70 | 6 | 4092 | ✅ |
-| `7-sinf-algebra` | 2017 | 192 | 24 | 0.98 | 0.98 | 8 | 2699 | ✅ |
-| `7-sinf-geometriya` | 2017 | 160 | 55 | 0.91 | 0.95 | 8 | 2157 | ✅ |
-| `8-sinf-algebra` | 2019 | 240 | 30 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `8-sinf-geometriya` | 2014 | 160 | 20 | 0.99 | 0.99 | 4 | 3219 | ✅ |
-| `9-sinf-algebra` | 2019 | 240 | 30 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `9-sinf-geometriya` | 2019 | 160 | 45 | 0.94 | 0.94 | 8 | 1737 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `1-sinf-matematika` | 2019 | 160 | 20 | 0.85 | 0.98 | 1.00 | 8 | 743 | ✅ |
+| `1-sinf-matematika-daftari` | 2019 | 72 | 9 | 0.12 | 0.00 | 1.00 | 1 | 9 | ⛔ no_text_layer |
+| `10-sinf-matematika` | 2015 | 144 | 18 | 0.94 | 0.95 | 1.00 | 8 | 1079 | ✅ |
+| `11-sinf-matematika-1-qism` | 2017 | 192 | 24 | 0.97 | 0.97 | 1.00 | 8 | 2499 | ✅ |
+| `11-sinf-matematika-2-qism` | 2018 | 192 | 8 | 0.96 | 0.96 | 1.00 | 8 | 1965 | ✅ |
+| `2-sinf-matematika` | 2018 | 208 | 26 | 0.98 | 0.99 | 1.00 | 7 | 1629 | ✅ |
+| `3-sinf-matematika` | 2019 | 213 | 27 | 0.96 | 0.97 | 1.00 | 8 | 1462 | ✅ |
+| `4-sinf-matematika` | 2020 | 212 | 27 | 0.95 | 0.97 | 1.00 | 7 | 1776 | ✅ |
+| `5-sinf-matematika-1-qism` | 2020 | 144 | 34 | 0.97 | 0.97 | 1.00 | 8 | 1888 | ✅ |
+| `5-sinf-matematika-2-qism` | 2020 | 144 | 24 | 0.97 | 0.97 | 1.00 | 8 | 1831 | ✅ |
+| `6-sinf-matematika` | 2017 | 240 | 30 | 0.70 | 0.70 | 1.00 | 6 | 4092 | ✅ |
+| `7-sinf-algebra` | 2017 | 192 | 24 | 0.97 | 0.97 | 1.00 | 8 | 2698 | ✅ |
+| `7-sinf-geometriya` | 2017 | 160 | 55 | 0.91 | 0.95 | 1.00 | 8 | 2157 | ✅ |
+| `8-sinf-algebra` | 2019 | 240 | 30 | 0.97 | 0.97 | 1.00 | 8 | 2301 | ✅ |
+| `8-sinf-geometriya` | 2014 | 160 | 20 | 0.99 | 0.99 | 1.00 | 4 | 3219 | ✅ |
+| `9-sinf-algebra` | 2019 | 240 | 30 | 0.98 | 0.98 | 1.00 | 8 | 2748 | ✅ |
+| `9-sinf-geometriya` | 2019 | 160 | 45 | 0.94 | 0.94 | 1.00 | 8 | 1736 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `problem` | 20006 | number, prompt |
-| `unit` | 1929 | unit, value |
-| `formula` | 1263 | expression, lhs, rhs |
-| `figure` | 1051 | caption |
-| `section` | 297 | chapter, number, title |
-| `definition` | 270 | definition, term |
-| `rule` | 221 | rule, statement |
-| `theorem` | 170 | name, statement |
+| `problem` | 25589 | number, prompt |
+| `formula` | 3171 | expression, lhs, rhs |
+| `unit` | 2256 | unit, value |
+| `figure` | 1391 | caption |
+| `definition` | 481 | definition, term |
+| `section` | 399 | chapter, number, title |
+| `rule` | 317 | rule, statement |
+| `theorem` | 228 | name, statement |
 
 ## Bilim grafi
 
-- entities: 0
-- relations: 0
-- seeds: 0 (definition_term, rule_topic, term_definition)
+- entities: 7407
+- relations: 7104
+- seeds: 828 (definition_term, rule_topic, term_definition)
 
 ## OCR kerak
 
 Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
 
-- `1-sinf-matematika-daftari`
-- `10-sinf-matematika`
-- `11-sinf-matematika-1-qism`
-- `8-sinf-algebra`
-- `9-sinf-algebra`
+- `1-sinf-matematika-daftari` (no_text_layer)
 
-Tiklash: `python content/tools/ocr_pdf_book.py --pdf <pdf> --out <txt>` (RULES.md G1).
+Tiklash: `python content/tools/ocr_blocked_books.py --subject matematika --install --dpi 150` (RULES.md 7.2).
 
 ## Buyruqlar
 

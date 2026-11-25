@@ -6,41 +6,49 @@
  "source": {
   "file": "source/Tarbiya.txt",
   "pages": 128,
-  "chars": 1940
+  "chars": 194686
  },
  "layers": {
   "facts": {
-   "records": 0,
-   "kinds": {},
-   "kinds_total": 0,
-   "pages_with_facts": 0
+   "records": 433,
+   "kinds": {
+    "concept": 24,
+    "date": 85,
+    "definition": 2,
+    "event": 3,
+    "exercise": 280,
+    "rule": 23,
+    "section": 16
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 99
   },
   "knowledge": {
-   "entities": 0,
-   "relations": 0,
+   "entities": 48,
+   "relations": 34,
    "seeds": 0,
-   "quiz_items": 0
+   "quiz_items": 280
   }
  },
  "chunks": {
-  "unit": "page_band",
+  "unit": "section",
   "count": 16,
   "file": "structure/chunks.jsonl",
-  "with_text": false
+  "with_text": true
  },
  "coverage": {
-  "page_coverage": 0.0,
-  "text_page_coverage": 0.0,
-  "fact_kind_coverage": 0.0,
+  "page_coverage": 0.7734,
+  "text_page_coverage": 0.7734,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 1.0,
+  "fact_kind_coverage": 0.875,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5
  },
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
-  "ready": false,
-  "blocked": "no_text_layer"
+  "ready": true
  },
- "quality": "no_text_layer",
  "edition": {
   "year": 2020,
   "file": "tarbiya/9-sinf/9-sinf-tarbiya.pdf",

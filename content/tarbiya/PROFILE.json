@@ -2,8 +2,8 @@
   "code": "tarbiya",
   "name": "Tarbiya",
   "version": "1.0.0",
-  "updated": "2026-11-25",
-  "status": "graph",
+  "updated": "2026-11-26",
+  "status": "questions",
   "category": "natural",
   "catalog_subject": "tarbiya",
   "archetype": "fact_extraction",
@@ -165,7 +165,10 @@
       "seeds.jsonl",
       "stats.json"
     ],
-    "seed_templates": []
+    "seed_templates": [
+      "definition_term",
+      "term_definition"
+    ]
   },
   "references": [],
   "certificates": [],
@@ -180,9 +183,7 @@
     ]
   },
   "quality": {
-    "ocr_books": [
-      "9-sinf-tarbiya"
-    ],
+    "ocr_books": [],
     "notes": [
       "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 9-sinf-tarbiya. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
     ]

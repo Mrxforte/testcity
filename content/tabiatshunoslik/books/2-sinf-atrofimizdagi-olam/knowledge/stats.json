@@ -3,28 +3,30 @@
  "subject": "tabiatshunoslik",
  "grade": 2,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 13,
  "pages": 97,
- "entities": 25,
+ "entities": 47,
  "entities_by_kind": {
   "experiment": 5,
   "process": 1,
   "quantity": 2,
-  "term": 8,
-  "topic": 9
+  "section": 13,
+  "term": 13,
+  "topic": 13
  },
- "relations": 16,
+ "relations": 47,
  "relations_by_type": {
-  "in_topic": 16
+  "defined_in": 13,
+  "in_topic": 34
  },
- "seeds": 14,
+ "seeds": 22,
  "seeds_by_template": {
-  "definition_term": 7,
-  "term_definition": 7
+  "definition_term": 11,
+  "term_definition": 11
  },
  "quiz_items": 247,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 9
+ "topics_covered": 13
 }

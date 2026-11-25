@@ -6,103 +6,117 @@
    "subject": "milliy-istiqlol-goyasi",
    "grade": 7,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 15,
    "pages": 113,
-   "entities": 32,
+   "entities": 84,
    "entities_by_kind": {
     "concept": 9,
     "event": 1,
     "rule": 6,
-    "term": 8,
-    "topic": 8
+    "section": 15,
+    "term": 38,
+    "topic": 15
    },
-   "relations": 24,
+   "relations": 107,
    "relations_by_type": {
-    "in_topic": 24
+    "defined_in": 38,
+    "in_topic": 69
    },
-   "seeds": 12,
+   "seeds": 54,
    "seeds_by_template": {
-    "definition_term": 6,
-    "term_definition": 6
+    "definition_term": 27,
+    "term_definition": 27
    },
-   "quiz_items": 132,
+   "quiz_items": 133,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 8
+   "topics_covered": 15
   },
   "8-sinf-milliy-istiqlol-goyasi": {
    "book": "8-sinf-milliy-istiqlol-goyasi",
    "subject": "milliy-istiqlol-goyasi",
    "grade": 8,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 16,
    "pages": 121,
-   "entities": 33,
+   "entities": 84,
    "entities_by_kind": {
     "concept": 9,
     "event": 2,
     "rule": 10,
-    "term": 1,
-    "topic": 11
+    "section": 16,
+    "term": 31,
+    "topic": 16
    },
-   "relations": 22,
+   "relations": 99,
    "relations_by_type": {
-    "in_topic": 22
+    "defined_in": 31,
+    "in_topic": 68
    },
-   "seeds": 0,
-   "seeds_by_template": {},
+   "seeds": 38,
+   "seeds_by_template": {
+    "definition_term": 19,
+    "term_definition": 19
+   },
    "quiz_items": 143,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 11
+   "topics_covered": 16
   },
   "9-sinf-milliy-istiqlol-goyasi": {
    "book": "9-sinf-milliy-istiqlol-goyasi",
    "subject": "milliy-istiqlol-goyasi",
    "grade": 9,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 16,
    "pages": 121,
-   "entities": 32,
+   "entities": 82,
    "entities_by_kind": {
     "concept": 8,
     "rule": 10,
-    "term": 3,
-    "topic": 11
+    "section": 16,
+    "term": 32,
+    "topic": 16
    },
-   "relations": 21,
+   "relations": 98,
    "relations_by_type": {
-    "in_topic": 21
+    "defined_in": 32,
+    "in_topic": 66
    },
-   "seeds": 0,
-   "seeds_by_template": {},
+   "seeds": 46,
+   "seeds_by_template": {
+    "definition_term": 23,
+    "term_definition": 23
+   },
    "quiz_items": 118,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 11
+   "topics_covered": 16
   }
  },
  "totals": {
   "books": 3,
-  "entities": 97,
-  "relations": 67,
-  "seeds": 12,
+  "entities": 250,
+  "relations": 304,
+  "seeds": 138,
   "entities_by_kind": {
    "concept": 26,
    "event": 3,
    "rule": 26,
-   "term": 12,
-   "topic": 30
+   "section": 47,
+   "term": 101,
+   "topic": 47
   },
   "relations_by_type": {
-   "in_topic": 67
+   "defined_in": 101,
+   "in_topic": 203
   },
   "seeds_by_template": {
-   "definition_term": 6,
-   "term_definition": 6
+   "definition_term": 69,
+   "term_definition": 69
   },
   "reference_elements": 0,
   "reference_seeds": 0

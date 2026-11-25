@@ -1,0 +1,25 @@
+{
+ "book": "2-sinf-fransuz-tili-daftar",
+ "kind": "grammar_rule",
+ "count": 2,
+ "items": [
+  {
+   "kind": "grammar_rule",
+   "page": 35,
+   "evidence": "So'zlarni ko'plik shaklida yoz!",
+   "book": "2-sinf-fransuz-tili-daftar",
+   "grade": 2,
+   "rule": "ko'plik",
+   "statement": "So'zlarni ko'plik shaklida yoz!"
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 75,
+   "evidence": "2. Entre I'article ou I'adjectif et le nom:",
+   "book": "2-sinf-fransuz-tili-daftar",
+   "grade": 2,
+   "rule": "article",
+   "statement": "2. Entre I'article ou I'adjectif et le nom:"
+  }
+ ]
+}

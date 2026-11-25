@@ -10,7 +10,7 @@
  },
  "layers": {
   "facts": {
-   "records": 496,
+   "records": 495,
    "kinds": {
     "application": 9,
     "classification": 1,
@@ -30,12 +30,17 @@
     "scientist": 81,
     "table": 6,
     "task": 22,
-    "unit": 15
+    "unit": 14
    },
    "kinds_total": 19,
    "pages_with_facts": 152
   },
-  "knowledge": {}
+  "knowledge": {
+   "entities": 258,
+   "relations": 294,
+   "seeds": 98,
+   "quiz_items": 174
+  }
  },
  "chunks": {
   "unit": "section",
@@ -46,6 +51,8 @@
  "coverage": {
   "page_coverage": 0.7835,
   "text_page_coverage": 0.7917,
+  "section_coverage": 0.9844,
+  "chunk_page_coverage": 0.9794,
   "fact_kind_coverage": 0.95,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5

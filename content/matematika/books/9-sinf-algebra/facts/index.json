@@ -1,0 +1,18 @@
+{
+ "book": "9-sinf-algebra",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\matematika\\books\\9-sinf-algebra\\source\\Matematika.clean.txt",
+ "pages": 240,
+ "kinds": {
+  "definition": 54,
+  "figure": 101,
+  "formula": 631,
+  "problem": 1868,
+  "rule": 3,
+  "section": 30,
+  "theorem": 10,
+  "unit": 51
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "matematika",
+ "archetype": "problem_solving"
+}

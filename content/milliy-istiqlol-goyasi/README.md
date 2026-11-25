@@ -21,11 +21,11 @@ content/milliy-istiqlol-goyasi/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `7-sinf-milliy-istiqlol-goyasi` | 2015 | 120 | 15 | 0.85 | 0.85 | 7 | 404 | ✅ |
-| `8-sinf-milliy-istiqlol-goyasi` | 2015 | 128 | 16 | 0.77 | 0.77 | 7 | 409 | ✅ |
-| `9-sinf-milliy-istiqlol-goyasi` | 2015 | 128 | 16 | 0.86 | 0.86 | 6 | 389 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `7-sinf-milliy-istiqlol-goyasi` | 2015 | 120 | 15 | 0.85 | 0.85 | 1.00 | 7 | 399 | ✅ |
+| `8-sinf-milliy-istiqlol-goyasi` | 2015 | 128 | 16 | 0.77 | 0.77 | 1.00 | 7 | 404 | ✅ |
+| `9-sinf-milliy-istiqlol-goyasi` | 2015 | 128 | 16 | 0.86 | 0.86 | 1.00 | 6 | 384 | ✅ |
 
 ## Fakt turlari
 
@@ -33,7 +33,7 @@ content/milliy-istiqlol-goyasi/
 |---|---|---|
 | `exercise` | 394 | number, task |
 | `concept` | 266 | name, statement |
-| `date` | 259 | statement, year |
+| `date` | 244 | statement, year |
 | `rule` | 123 | name, statement |
 | `definition` | 110 | definition, term |
 | `section` | 47 | number, title |
@@ -41,9 +41,9 @@ content/milliy-istiqlol-goyasi/
 
 ## Bilim grafi
 
-- entities: 97
-- relations: 67
-- seeds: 12 (definition_term, term_definition)
+- entities: 250
+- relations: 304
+- seeds: 138 (definition_term, term_definition)
 
 ## Buyruqlar
 

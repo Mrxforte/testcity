@@ -6,6 +6,34 @@
  "min_fact_kinds": 5,
  "books": [
   {
+   "book": "10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+   "grade": 10,
+   "year": 2024,
+   "edition": null,
+   "pages": 158,
+   "page_coverage": 0.7405,
+   "text_page_coverage": 0.7532,
+   "section_coverage": 1.0,
+   "fact_kinds": 8,
+   "chunks": 20,
+   "chars": 233724,
+   "ready": true
+  },
+  {
+   "book": "10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik-2017-1nashr",
+   "grade": 10,
+   "year": 2017,
+   "edition": 1,
+   "pages": 192,
+   "page_coverage": 0.9167,
+   "text_page_coverage": 0.9215,
+   "section_coverage": 1.0,
+   "fact_kinds": 8,
+   "chunks": 24,
+   "chars": 359933,
+   "ready": true
+  },
+  {
    "book": "11-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
    "grade": 11,
    "year": 2018,
@@ -13,6 +41,7 @@
    "pages": 200,
    "page_coverage": 0.445,
    "text_page_coverage": 0.881,
+   "section_coverage": 1.0,
    "fact_kinds": 8,
    "chunks": 25,
    "chars": 158562,
@@ -20,10 +49,10 @@
   }
  ],
  "totals": {
-  "books": 1,
-  "pages": 200,
-  "chunks": 25,
-  "chars": 158562,
-  "ready_books": 1
+  "books": 3,
+  "pages": 550,
+  "chunks": 69,
+  "chars": 752219,
+  "ready_books": 3
  }
 }

@@ -6,191 +6,232 @@
    "subject": "tarbiya",
    "grade": 1,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 8,
    "pages": 57,
-   "entities": 4,
+   "entities": 19,
    "entities_by_kind": {
     "rule": 2,
-    "topic": 2
+    "section": 8,
+    "term": 1,
+    "topic": 8
    },
-   "relations": 2,
+   "relations": 12,
    "relations_by_type": {
-    "in_topic": 2
+    "defined_in": 1,
+    "in_topic": 11
    },
    "seeds": 0,
    "seeds_by_template": {},
    "quiz_items": 60,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 2
+   "topics_covered": 8
   },
   "10-sinf-tarbiya": {
    "book": "10-sinf-tarbiya",
    "subject": "tarbiya",
    "grade": 10,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 16,
    "pages": 121,
-   "entities": 30,
+   "entities": 72,
    "entities_by_kind": {
     "concept": 7,
     "event": 1,
     "rule": 9,
-    "term": 3,
-    "topic": 10
+    "section": 16,
+    "term": 23,
+    "topic": 16
    },
-   "relations": 20,
+   "relations": 79,
    "relations_by_type": {
-    "in_topic": 20
+    "defined_in": 23,
+    "in_topic": 56
    },
-   "seeds": 0,
-   "seeds_by_template": {},
+   "seeds": 32,
+   "seeds_by_template": {
+    "definition_term": 16,
+    "term_definition": 16
+   },
    "quiz_items": 480,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 10
+   "topics_covered": 16
   },
   "2-sinf-tarbiya": {
    "book": "2-sinf-tarbiya",
    "subject": "tarbiya",
    "grade": 2,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 10,
    "pages": 73,
-   "entities": 7,
+   "entities": 26,
    "entities_by_kind": {
     "concept": 1,
     "rule": 3,
-    "topic": 3
+    "section": 10,
+    "term": 2,
+    "topic": 10
    },
-   "relations": 4,
+   "relations": 18,
    "relations_by_type": {
-    "in_topic": 4
+    "defined_in": 2,
+    "in_topic": 16
    },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 202,
+   "quiz_items": 204,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 3
+   "topics_covered": 10
   },
   "3-sinf-tarbiya": {
    "book": "3-sinf-tarbiya",
    "subject": "tarbiya",
    "grade": 3,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 12,
    "pages": 89,
-   "entities": 8,
+   "entities": 36,
    "entities_by_kind": {
-    "concept": 1,
     "rule": 3,
-    "topic": 4
+    "section": 12,
+    "term": 9,
+    "topic": 12
    },
-   "relations": 4,
+   "relations": 33,
    "relations_by_type": {
-    "in_topic": 4
+    "defined_in": 9,
+    "in_topic": 24
    },
-   "seeds": 0,
-   "seeds_by_template": {},
+   "seeds": 14,
+   "seeds_by_template": {
+    "definition_term": 7,
+    "term_definition": 7
+   },
    "quiz_items": 295,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 4
+   "topics_covered": 12
   },
   "7-sinf-tarbiya": {
    "book": "7-sinf-tarbiya",
    "subject": "tarbiya",
    "grade": 7,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 15,
    "pages": 113,
-   "entities": 20,
+   "entities": 64,
    "entities_by_kind": {
     "concept": 3,
     "rule": 6,
-    "term": 3,
-    "topic": 8
+    "section": 15,
+    "term": 25,
+    "topic": 15
    },
-   "relations": 12,
+   "relations": 74,
    "relations_by_type": {
-    "in_topic": 12
+    "defined_in": 25,
+    "in_topic": 49
    },
-   "seeds": 0,
-   "seeds_by_template": {},
-   "quiz_items": 345,
+   "seeds": 44,
+   "seeds_by_template": {
+    "definition_term": 22,
+    "term_definition": 22
+   },
+   "quiz_items": 346,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 8
+   "topics_covered": 15
   },
   "8-sinf-tarbiya": {
    "book": "8-sinf-tarbiya",
    "subject": "tarbiya",
    "grade": 8,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 15,
    "pages": 113,
-   "entities": 23,
+   "entities": 85,
    "entities_by_kind": {
     "concept": 6,
     "event": 2,
     "rule": 7,
-    "term": 1,
-    "topic": 7
+    "section": 15,
+    "term": 40,
+    "topic": 15
    },
-   "relations": 16,
+   "relations": 110,
    "relations_by_type": {
-    "in_topic": 16
+    "defined_in": 40,
+    "in_topic": 70
    },
-   "seeds": 0,
-   "seeds_by_template": {},
+   "seeds": 70,
+   "seeds_by_template": {
+    "definition_term": 35,
+    "term_definition": 35
+   },
    "quiz_items": 326,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 7
+   "topics_covered": 15
   },
   "9-sinf-tarbiya": {
    "book": "9-sinf-tarbiya",
    "subject": "tarbiya",
    "grade": 9,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 16,
    "pages": 121,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 48,
+   "entities_by_kind": {
+    "concept": 5,
+    "event": 3,
+    "rule": 6,
+    "section": 16,
+    "term": 2,
+    "topic": 16
+   },
+   "relations": 34,
+   "relations_by_type": {
+    "defined_in": 2,
+    "in_topic": 32
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 280,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 16
   }
  },
  "totals": {
   "books": 7,
-  "entities": 92,
-  "relations": 58,
-  "seeds": 0,
+  "entities": 350,
+  "relations": 360,
+  "seeds": 160,
   "entities_by_kind": {
-   "concept": 18,
-   "event": 3,
-   "rule": 30,
-   "term": 7,
-   "topic": 34
+   "concept": 22,
+   "event": 6,
+   "rule": 36,
+   "section": 92,
+   "term": 102,
+   "topic": 92
   },
   "relations_by_type": {
-   "in_topic": 58
+   "defined_in": 102,
+   "in_topic": 258
   },
-  "seeds_by_template": {},
+  "seeds_by_template": {
+   "definition_term": 80,
+   "term_definition": 80
+  },
   "reference_elements": 0,
   "reference_seeds": 0
  }

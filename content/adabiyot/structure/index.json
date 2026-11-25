@@ -12,11 +12,12 @@
    "edition": 1,
    "pages": 184,
    "page_coverage": 0.3967,
-   "text_page_coverage": 0.4033,
+   "text_page_coverage": 0.4056,
+   "section_coverage": 1.0,
    "fact_kinds": 9,
    "chunks": 17,
    "chars": 309260,
-   "ready": false
+   "ready": true
   },
   {
    "book": "10-sinf-adabiyot-2-qism",
@@ -26,10 +27,11 @@
    "pages": 184,
    "page_coverage": 0.3043,
    "text_page_coverage": 0.306,
+   "section_coverage": 1.0,
    "fact_kinds": 11,
    "chunks": 23,
    "chars": 326061,
-   "ready": false
+   "ready": true
   },
   {
    "book": "11-sinf-adabiyot",
@@ -38,11 +40,12 @@
    "edition": 1,
    "pages": 200,
    "page_coverage": 0.49,
-   "text_page_coverage": 0.4899,
+   "text_page_coverage": 0.4974,
+   "section_coverage": 1.0,
    "fact_kinds": 11,
    "chunks": 25,
    "chars": 313830,
-   "ready": false
+   "ready": true
   },
   {
    "book": "5-sinf-adabiyot",
@@ -52,10 +55,11 @@
    "pages": 272,
    "page_coverage": 0.4706,
    "text_page_coverage": 0.4794,
+   "section_coverage": 1.0,
    "fact_kinds": 10,
    "chunks": 58,
    "chars": 385734,
-   "ready": false
+   "ready": true
   },
   {
    "book": "6-sinf-adabiyot-1-qism",
@@ -65,10 +69,11 @@
    "pages": 160,
    "page_coverage": 0.3312,
    "text_page_coverage": 0.3354,
+   "section_coverage": 1.0,
    "fact_kinds": 11,
    "chunks": 16,
    "chars": 266917,
-   "ready": false
+   "ready": true
   },
   {
    "book": "6-sinf-adabiyot-2-qism",
@@ -78,10 +83,11 @@
    "pages": 160,
    "page_coverage": 0.45,
    "text_page_coverage": 0.4528,
+   "section_coverage": 1.0,
    "fact_kinds": 11,
    "chunks": 29,
    "chars": 257791,
-   "ready": false
+   "ready": true
   },
   {
    "book": "7-sinf-adabiyot",
@@ -91,10 +97,11 @@
    "pages": 369,
    "page_coverage": 0.3794,
    "text_page_coverage": 0.3836,
+   "section_coverage": 1.0,
    "fact_kinds": 10,
    "chunks": 48,
    "chars": 556330,
-   "ready": false
+   "ready": true
   },
   {
    "book": "8-sinf-adabiyot",
@@ -104,6 +111,7 @@
    "pages": 180,
    "page_coverage": 0.5778,
    "text_page_coverage": 0.5778,
+   "section_coverage": 1.0,
    "fact_kinds": 14,
    "chunks": 26,
    "chars": 263862,
@@ -117,6 +125,7 @@
    "pages": 368,
    "page_coverage": 0.5109,
    "text_page_coverage": 0.5109,
+   "section_coverage": 1.0,
    "fact_kinds": 11,
    "chunks": 37,
    "chars": 689724,
@@ -130,10 +139,11 @@
    "pages": 200,
    "page_coverage": 0.31,
    "text_page_coverage": 0.31,
+   "section_coverage": 1.0,
    "fact_kinds": 12,
    "chunks": 6,
    "chars": 357141,
-   "ready": false
+   "ready": true
   }
  ],
  "totals": {
@@ -141,6 +151,6 @@
   "pages": 2277,
   "chunks": 285,
   "chars": 3726650,
-  "ready_books": 2
+  "ready_books": 10
  }
 }

@@ -276,8 +276,14 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
     # meaningful gate is how much of the *readable* text is covered by facts.
     body_by_page = page_bodies(source_text)
     text_pages = readable_pages(body_by_page)
+    # `source/metadata.json` can decide once and for all that OCR cannot help
+    # (a workbook of numbers and boxes): that verdict survives every rebuild.
+    book_meta = load_json(book_dir / "source" / "metadata.json", {})
+    image_only = isinstance(book_meta, dict) and book_meta.get("text_layer") == "image_only"
     blocked_reason = ""
-    if glyph_control_ratio(source_text) > GLYPH_CONTROL_RATIO:
+    if image_only:
+        blocked_reason = "image_only_workbook"
+    elif glyph_control_ratio(source_text) > GLYPH_CONTROL_RATIO:
         blocked_reason = "glyph_cipher"
     elif total_pages >= 8 and (len(text_pages) < 3
                                or len(text_pages) / total_pages < MIN_TEXT_PAGE_RATIO):
@@ -296,7 +302,6 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
     spec = archetype_spec(schema, archetype)
     spine, unit = section_spine(book_dir, records, pages, spec["band_pages"])
     knowledge = knowledge_counts(book_dir / "knowledge")
-    book_meta = load_json(book_dir / "source" / "metadata.json", {})
     book_slug = book_dir.name
     grade_match = re.search(r"(\d{1,2})-sinf", book_slug) or re.match(r"(\d{1,2})", book_slug)
     grade = int(grade_match.group(1)) if grade_match else 0
@@ -354,6 +359,17 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
     coverage = covered / total_pages if total_pages else 0.0
     covered_text = len(pages_with_facts & text_pages)
     text_coverage = covered_text / len(text_pages) if text_pages else 0.0
+    # Chapter-layout books (`chapter_files`) tag a fact with its topic's first
+    # page, so page counts understate the structure: a section-level contract is
+    # "every chunk carries facts", and those chunks span real page ranges.
+    fact_chunks = [chunk for chunk in chunks if chunk.get("fact_total")]
+    section_coverage = len(fact_chunks) / len(chunks) if chunks else 0.0
+    chunk_pages: set[int] = set()
+    for chunk in fact_chunks:
+        chunk_pages.update(range(int(chunk["page_start"]), int(chunk["page_end"]) + 1))
+    known_pages = {page for page, _s, _b in pages}
+    chunk_page_coverage = (len(chunk_pages & known_pages) / total_pages
+                           if total_pages else 0.0)
     declared_kinds = set((load_json(book_dir.parent.parent / "PROFILE.json", {})
                           .get("fact_kinds") or {}))
     kind_coverage = (len(set(kinds) & declared_kinds) / len(declared_kinds)) if declared_kinds else 1.0
@@ -385,13 +401,16 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
         "coverage": {
             "page_coverage": round(coverage, 4),
             "text_page_coverage": round(text_coverage, 4),
+            "section_coverage": round(section_coverage, 4),
+            "chunk_page_coverage": round(chunk_page_coverage, 4),
             "fact_kind_coverage": round(kind_coverage, 4),
             "min_page_coverage": spec["min_page_coverage"],
             "min_fact_kinds": spec["min_fact_kinds"],
         },
         "training": {
             "schema": "content/schema/book_structure.json#chunk_record",
-            "ready": max(coverage, text_coverage) >= spec["min_page_coverage"]
+            "ready": max(coverage, text_coverage, section_coverage) \
+                     >= spec["min_page_coverage"]
                      and len(kinds) >= spec["min_fact_kinds"]
                      and not blocked,
         },
@@ -399,6 +418,9 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
     if blocked:
         structure["quality"] = blocked_reason
         structure["training"]["blocked"] = blocked_reason
+        note = book_meta.get("text_layer_note") if isinstance(book_meta, dict) else ""
+        if note:
+            structure["training"]["note"] = note
     if isinstance(book_meta, dict) and (book_meta.get("year") or book_meta.get("edition")):
         structure["edition"] = {key: book_meta.get(key) for key in
                                 ("year", "edition", "edition_text", "file")
@@ -463,6 +485,7 @@ def main(argv: list[str] | None = None) -> int:
             "pages": structure["source"]["pages"],
             "page_coverage": structure["coverage"]["page_coverage"],
             "text_page_coverage": structure["coverage"]["text_page_coverage"],
+            "section_coverage": structure["coverage"]["section_coverage"],
             "fact_kinds": structure["layers"]["facts"]["kinds_total"],
             "chunks": structure["chunks"]["count"],
             "chars": structure["source"]["chars"],

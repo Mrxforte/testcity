@@ -1,0 +1,43 @@
+{
+ "book": "3-sinf-ingliz-tili",
+ "kind": "grammar_rule",
+ "count": 4,
+ "items": [
+  {
+   "kind": "grammar_rule",
+   "page": 80,
+   "evidence": "one sentence to each story.",
+   "book": "3-sinf-ingliz-tili",
+   "grade": 3,
+   "rule": "sentence",
+   "statement": "one sentence to each story."
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 86,
+   "evidence": "[u:] rule [ru:]]",
+   "book": "3-sinf-ingliz-tili",
+   "grade": 3,
+   "rule": "rule",
+   "statement": "[u:] rule [ru:]]"
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 101,
+   "evidence": "adj - adjective - sifat",
+   "book": "3-sinf-ingliz-tili",
+   "grade": 3,
+   "rule": "adjective",
+   "statement": "adj - adjective - sifat"
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 101,
+   "evidence": "bo'Imoq (ko'plik shaxslar",
+   "book": "3-sinf-ingliz-tili",
+   "grade": 3,
+   "rule": "ko'plik",
+   "statement": "bo'Imoq (ko'plik shaxslar"
+  }
+ ]
+}

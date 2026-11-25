@@ -83,10 +83,12 @@ Profil `structure` bloki shu registrga tayanadi: `build_book_structure.py` shu y
 | `chunk_record` | Chunkning majburiy maydonlari va `text`/`research` izohi. |
 | `training_record` | AI training uchun `input` / `context` / `labels` / `provenance` tavsifi. |
 
-`structure_record.ready_rule` — `max(page_coverage, text_page_coverage) >= min_page_coverage`
-**va** fakt turlari yetarli **va** `training.blocked` yo'q. `text_page_coverage` faqat
-matni bor sahifalarni hisobga oladi (suv belgisi/URL qatorlari matn sahifasi emas:
-kamida 100 belgi va 40 harf), shuning uchun rasmli kitob adolatli baholanadi.
+`structure_record.ready_rule` — `max(page_coverage, text_page_coverage, section_coverage) >=
+min_page_coverage` **va** fakt turlari yetarli **va** `training.blocked` yo'q.
+`text_page_coverage` faqat matni bor sahifalarni hisobga oladi (suv belgisi/URL qatorlari
+matn sahifasi emas: kamida 100 belgi va 40 harf), shuning uchun rasmli kitob adolatli
+baholanadi. `section_coverage` — fakt teggan chunk ulushi: `chapter_files` kitoblarda
+fakt mavzuning birinchi beti bilan teglanadi, shuning uchun bet hisobi kam ko'rsatadi.
 
 Matn qatlami yaroqsiz bo'lsa `build_book_structure.py` kitobni bloklaydi va matnni
 chunkdan olib tashlaydi; validator qamrov talabini qo'ymaydi, faqat sifat
@@ -96,6 +98,7 @@ ogohlantirishi yoziladi (RULES G1):
 |---|---|---|
 | `glyph_cipher` | boshqaruv belgilari > 2% (shriftda ToUnicode yo'q) | `ocr_pdf_book.py` |
 | `no_text_layer` | o'qiladigan sahifa 3 tadan yoki 5% dan kam (skan kitob) | `ocr_pdf_book.py` |
+| `image_only_workbook` | faqat rasm/raqam/mashq kataklari — o'qiladigan matn yo'q, OCR ham bermaydi | hech narsa: manba emas |
 
 `structure_record.edition_field` — `source/metadata.json` bo'lsa manifestga
 `edition{year, edition, edition_text}` qo'shiladi (manba: `content/library/books.json`,

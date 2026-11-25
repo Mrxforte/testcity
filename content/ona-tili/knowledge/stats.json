@@ -84,19 +84,27 @@
    "subject": "ona-tili",
    "grade": 1,
    "quality": "text",
-   "topic_quality": "pages",
-   "topics": 16,
-   "pages": 121,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "topic_quality": "sections",
+   "topics": 6,
+   "pages": 94,
+   "entities": 63,
+   "entities_by_kind": {
+    "question": 50,
+    "section": 6,
+    "term": 1,
+    "topic": 6
+   },
+   "relations": 43,
+   "relations_by_type": {
+    "defined_in": 1,
+    "in_topic": 42
+   },
    "seeds": 0,
    "seeds_by_template": {},
    "quiz_items": 0,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 6
   },
   "1-sinf-yozuv-daftari": {
    "book": "1-sinf-yozuv-daftari",
@@ -288,19 +296,35 @@
    "subject": "ona-tili",
    "grade": 3,
    "quality": "text",
-   "topic_quality": "pages",
-   "topics": 19,
-   "pages": 145,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
-   "seeds": 0,
-   "seeds_by_template": {},
-   "quiz_items": 0,
+   "topic_quality": "sections",
+   "topics": 11,
+   "pages": 140,
+   "entities": 201,
+   "entities_by_kind": {
+    "example": 45,
+    "exercise": 79,
+    "question": 34,
+    "rule": 9,
+    "section": 11,
+    "term": 12,
+    "topic": 11
+   },
+   "relations": 164,
+   "relations_by_type": {
+    "defined_in": 12,
+    "explains": 8,
+    "in_topic": 144
+   },
+   "seeds": 28,
+   "seeds_by_template": {
+    "definition_term": 10,
+    "rule_topic": 8,
+    "term_definition": 10
+   },
+   "quiz_items": 83,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 11
   },
   "3-sinf-oqish": {
    "book": "3-sinf-oqish",
@@ -638,28 +662,28 @@
  },
  "totals": {
   "books": 21,
-  "entities": 6193,
-  "relations": 6667,
-  "seeds": 704,
+  "entities": 6457,
+  "relations": 6874,
+  "seeds": 732,
   "entities_by_kind": {
-   "example": 118,
-   "exercise": 952,
-   "question": 1848,
-   "rule": 1102,
-   "section": 678,
+   "example": 163,
+   "exercise": 1031,
+   "question": 1932,
+   "rule": 1111,
+   "section": 695,
    "task": 664,
-   "term": 224,
-   "topic": 607
+   "term": 237,
+   "topic": 624
   },
   "relations_by_type": {
-   "defined_in": 220,
-   "explains": 1088,
-   "in_topic": 5359
+   "defined_in": 233,
+   "explains": 1096,
+   "in_topic": 5545
   },
   "seeds_by_template": {
-   "definition_term": 194,
-   "rule_topic": 316,
-   "term_definition": 194
+   "definition_term": 204,
+   "rule_topic": 324,
+   "term_definition": 204
   },
   "reference_elements": 0,
   "reference_seeds": 0

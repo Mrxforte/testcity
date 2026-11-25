@@ -3,27 +3,29 @@
  "subject": "manaviyat-asoslari",
  "grade": 11,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 18,
  "pages": 137,
- "entities": 30,
+ "entities": 78,
  "entities_by_kind": {
-  "concept": 8,
+  "concept": 7,
   "rule": 8,
-  "term": 5,
-  "topic": 9
+  "section": 18,
+  "term": 27,
+  "topic": 18
  },
- "relations": 21,
+ "relations": 87,
  "relations_by_type": {
-  "in_topic": 21
+  "defined_in": 27,
+  "in_topic": 60
  },
- "seeds": 8,
+ "seeds": 44,
  "seeds_by_template": {
-  "definition_term": 4,
-  "term_definition": 4
+  "definition_term": 22,
+  "term_definition": 22
  },
- "quiz_items": 313,
+ "quiz_items": 314,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 9
+ "topics_covered": 18
 }

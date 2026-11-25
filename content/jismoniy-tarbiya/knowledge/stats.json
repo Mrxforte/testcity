@@ -6,46 +6,61 @@
    "subject": "jismoniy-tarbiya",
    "grade": 1,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 8,
    "pages": 57,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 24,
+   "entities_by_kind": {
+    "rule": 1,
+    "section": 8,
+    "technique": 4,
+    "term": 2,
+    "tool": 1,
+    "topic": 8
+   },
+   "relations": 18,
+   "relations_by_type": {
+    "defined_in": 2,
+    "in_topic": 16
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 65,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 8
   },
   "2-sinf-jismoniy-tarbiya": {
    "book": "2-sinf-jismoniy-tarbiya",
    "subject": "jismoniy-tarbiya",
    "grade": 2,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 17,
    "pages": 129,
-   "entities": 18,
+   "entities": 56,
    "entities_by_kind": {
     "rule": 2,
-    "technique": 4,
-    "term": 1,
+    "section": 17,
+    "technique": 11,
+    "term": 5,
     "tool": 4,
-    "topic": 7
+    "topic": 17
    },
-   "relations": 11,
+   "relations": 44,
    "relations_by_type": {
-    "in_topic": 11
+    "defined_in": 5,
+    "in_topic": 39
    },
-   "seeds": 0,
-   "seeds_by_template": {},
-   "quiz_items": 323,
+   "seeds": 6,
+   "seeds_by_template": {
+    "definition_term": 3,
+    "term_definition": 3
+   },
+   "quiz_items": 322,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 7
+   "topics_covered": 17
   },
   "3-sinf-jismoniy-tarbiya": {
    "book": "3-sinf-jismoniy-tarbiya",
@@ -55,24 +70,24 @@
    "topic_quality": "sections",
    "topics": 23,
    "pages": 164,
-   "entities": 54,
+   "entities": 82,
    "entities_by_kind": {
     "rule": 3,
     "section": 23,
-    "technique": 5,
-    "term": 4,
+    "technique": 24,
+    "term": 13,
     "tool": 3,
     "topic": 16
    },
-   "relations": 42,
+   "relations": 76,
    "relations_by_type": {
-    "defined_in": 4,
-    "in_topic": 38
+    "defined_in": 12,
+    "in_topic": 64
    },
-   "seeds": 8,
+   "seeds": 22,
    "seeds_by_template": {
-    "definition_term": 4,
-    "term_definition": 4
+    "definition_term": 11,
+    "term_definition": 11
    },
    "quiz_items": 544,
    "elements_mentioned": 0,
@@ -84,170 +99,187 @@
    "subject": "jismoniy-tarbiya",
    "grade": 4,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 22,
    "pages": 169,
-   "entities": 32,
+   "entities": 103,
    "entities_by_kind": {
     "rule": 9,
-    "technique": 5,
-    "term": 4,
+    "section": 22,
+    "technique": 33,
+    "term": 13,
     "tool": 4,
-    "topic": 10
+    "topic": 22
    },
-   "relations": 22,
+   "relations": 94,
    "relations_by_type": {
-    "in_topic": 22
+    "defined_in": 13,
+    "in_topic": 81
    },
-   "seeds": 3,
+   "seeds": 20,
    "seeds_by_template": {
-    "term_definition": 3
+    "definition_term": 10,
+    "term_definition": 10
    },
    "quiz_items": 358,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 10
+   "topics_covered": 22
   },
   "5-sinf-jismoniy-tarbiya-5-6": {
    "book": "5-sinf-jismoniy-tarbiya-5-6",
    "subject": "jismoniy-tarbiya",
    "grade": 5,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 53,
+   "entities": 124,
    "entities_by_kind": {
     "material": 1,
     "rule": 16,
-    "technique": 7,
-    "term": 10,
+    "section": 20,
+    "technique": 35,
+    "term": 28,
     "tool": 4,
-    "topic": 15
+    "topic": 20
    },
-   "relations": 38,
+   "relations": 132,
    "relations_by_type": {
-    "in_topic": 38
+    "defined_in": 28,
+    "in_topic": 104
    },
-   "seeds": 14,
+   "seeds": 48,
    "seeds_by_template": {
-    "definition_term": 7,
-    "term_definition": 7
+    "definition_term": 24,
+    "term_definition": 24
    },
    "quiz_items": 435,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 15
+   "topics_covered": 20
   },
   "6-sinf-jismoniy-tarbiya": {
    "book": "6-sinf-jismoniy-tarbiya",
    "subject": "jismoniy-tarbiya",
    "grade": 6,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 53,
+   "entities": 124,
    "entities_by_kind": {
     "material": 1,
     "rule": 16,
-    "technique": 7,
-    "term": 10,
+    "section": 20,
+    "technique": 35,
+    "term": 28,
     "tool": 4,
-    "topic": 15
+    "topic": 20
    },
-   "relations": 38,
+   "relations": 132,
    "relations_by_type": {
-    "in_topic": 38
+    "defined_in": 28,
+    "in_topic": 104
    },
-   "seeds": 14,
+   "seeds": 48,
    "seeds_by_template": {
-    "definition_term": 7,
-    "term_definition": 7
+    "definition_term": 24,
+    "term_definition": 24
    },
    "quiz_items": 435,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 15
+   "topics_covered": 20
   },
   "7-sinf-jismoniy-tarbiya": {
    "book": "7-sinf-jismoniy-tarbiya",
    "subject": "jismoniy-tarbiya",
    "grade": 7,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 19,
    "pages": 145,
-   "entities": 33,
+   "entities": 89,
    "entities_by_kind": {
     "material": 1,
     "rule": 11,
-    "technique": 5,
-    "term": 3,
+    "section": 19,
+    "technique": 23,
+    "term": 13,
     "tool": 3,
-    "topic": 10
+    "topic": 19
    },
-   "relations": 23,
+   "relations": 83,
    "relations_by_type": {
-    "in_topic": 23
+    "defined_in": 13,
+    "in_topic": 70
    },
-   "seeds": 0,
-   "seeds_by_template": {},
+   "seeds": 26,
+   "seeds_by_template": {
+    "definition_term": 13,
+    "term_definition": 13
+   },
    "quiz_items": 446,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 10
+   "topics_covered": 19
   },
   "8-sinf-jismoniy-tarbiya": {
    "book": "8-sinf-jismoniy-tarbiya",
    "subject": "jismoniy-tarbiya",
    "grade": 8,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 19,
    "pages": 145,
-   "entities": 33,
+   "entities": 89,
    "entities_by_kind": {
     "material": 1,
     "rule": 11,
-    "technique": 5,
-    "term": 3,
+    "section": 19,
+    "technique": 23,
+    "term": 13,
     "tool": 3,
-    "topic": 10
+    "topic": 19
    },
-   "relations": 23,
+   "relations": 83,
    "relations_by_type": {
-    "in_topic": 23
+    "defined_in": 13,
+    "in_topic": 70
    },
-   "seeds": 0,
-   "seeds_by_template": {},
+   "seeds": 26,
+   "seeds_by_template": {
+    "definition_term": 13,
+    "term_definition": 13
+   },
    "quiz_items": 446,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 10
+   "topics_covered": 19
   }
  },
  "totals": {
   "books": 8,
-  "entities": 276,
-  "relations": 197,
-  "seeds": 39,
+  "entities": 691,
+  "relations": 662,
+  "seeds": 196,
   "entities_by_kind": {
    "material": 4,
-   "rule": 68,
-   "section": 23,
-   "technique": 38,
-   "term": 35,
-   "tool": 25,
-   "topic": 83
+   "rule": 69,
+   "section": 148,
+   "technique": 188,
+   "term": 115,
+   "tool": 26,
+   "topic": 141
   },
   "relations_by_type": {
-   "defined_in": 4,
-   "in_topic": 193
+   "defined_in": 114,
+   "in_topic": 548
   },
   "seeds_by_template": {
-   "definition_term": 18,
-   "term_definition": 21
+   "definition_term": 98,
+   "term_definition": 98
   },
   "reference_elements": 0,
   "reference_seeds": 0

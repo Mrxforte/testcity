@@ -5,7 +5,7 @@ Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Ar
 
 Fan turi: gumanitar fan (voqea, shaxs, sana, qoida, tushuncha).
 
-**Holat:** `graph` · **Kitoblar:** 7 (5 tayyor) · **Bet:** 730 · **Chunk:** 92
+**Holat:** `questions` · **Kitoblar:** 7 (7 tayyor) · **Bet:** 730 · **Chunk:** 92
 
 ```
 content/tarbiya/
@@ -21,41 +21,33 @@ content/tarbiya/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `1-sinf-tarbiya` | 2020 | 64 | 8 | 0.44 | 0.43 | 5 | 80 | — |
-| `10-sinf-tarbiya` | 2021 | 128 | 16 | 0.94 | 0.94 | 7 | 661 | ✅ |
-| `2-sinf-tarbiya` | 2020 | 80 | 10 | 0.88 | 0.89 | 6 | 271 | ✅ |
-| `3-sinf-tarbiya` | 2013 | 96 | 12 | 0.88 | 0.88 | 5 | 382 | ✅ |
-| `7-sinf-tarbiya` | 2020 | 120 | 15 | 0.91 | 0.91 | 6 | 464 | ✅ |
-| `8-sinf-tarbiya` | 2020 | 114 | 15 | 0.90 | 0.91 | 7 | 471 | ✅ |
-| `9-sinf-tarbiya` | 2020 | 128 | 16 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `1-sinf-tarbiya` | 2020 | 64 | 8 | 0.44 | 0.43 | 1.00 | 5 | 74 | ✅ |
+| `10-sinf-tarbiya` | 2021 | 128 | 16 | 0.94 | 0.94 | 1.00 | 7 | 655 | ✅ |
+| `2-sinf-tarbiya` | 2020 | 80 | 10 | 0.88 | 0.89 | 1.00 | 6 | 265 | ✅ |
+| `3-sinf-tarbiya` | 2013 | 96 | 12 | 0.88 | 0.88 | 1.00 | 5 | 379 | ✅ |
+| `7-sinf-tarbiya` | 2020 | 120 | 15 | 0.91 | 0.91 | 1.00 | 6 | 459 | ✅ |
+| `8-sinf-tarbiya` | 2020 | 114 | 15 | 0.89 | 0.90 | 1.00 | 7 | 467 | ✅ |
+| `9-sinf-tarbiya` | 2020 | 128 | 16 | 0.77 | 0.77 | 1.00 | 7 | 433 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `exercise` | 1711 | number, task |
-| `date` | 220 | statement, year |
-| `rule` | 161 | name, statement |
-| `definition` | 118 | definition, term |
-| `section` | 76 | number, title |
-| `concept` | 40 | name, statement |
-| `event` | 3 | statement, year |
+| `exercise` | 1991 | number, task |
+| `date` | 275 | statement, year |
+| `rule` | 184 | name, statement |
+| `definition` | 120 | definition, term |
+| `section` | 92 | number, title |
+| `concept` | 64 | name, statement |
+| `event` | 6 | statement, year |
 
 ## Bilim grafi
 
-- entities: 92
-- relations: 58
-- seeds: 0
-
-## OCR kerak
-
-Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
-
-- `9-sinf-tarbiya`
-
-Tiklash: `python content/tools/ocr_pdf_book.py --pdf <pdf> --out <txt>` (RULES.md G1).
+- entities: 350
+- relations: 360
+- seeds: 160 (definition_term, term_definition)
 
 ## Buyruqlar
 

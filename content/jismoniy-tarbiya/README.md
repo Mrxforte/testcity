@@ -5,7 +5,7 @@ Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Ar
 
 Fan turi: amaliy-san'at fan (asbob, material, usul, xavfsizlik).
 
-**Holat:** `questions` · **Kitoblar:** 8 (7 tayyor) · **Bet:** 1168 · **Chunk:** 148
+**Holat:** `questions` · **Kitoblar:** 8 (8 tayyor) · **Bet:** 1168 · **Chunk:** 148
 
 ```
 content/jismoniy-tarbiya/
@@ -21,43 +21,35 @@ content/jismoniy-tarbiya/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `1-sinf-jismoniy-tarbiya` | 2018 | 64 | 8 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `2-sinf-jismoniy-tarbiya` | 2018 | 136 | 17 | 0.80 | 0.83 | 7 | 393 | ✅ |
-| `3-sinf-jismoniy-tarbiya` | 2016 | 168 | 23 | 0.90 | 0.90 | 7 | 731 | ✅ |
-| `4-sinf-jismoniy-tarbiya` | 2017 | 176 | 22 | 0.83 | 0.87 | 7 | 660 | ✅ |
-| `5-sinf-jismoniy-tarbiya-5-6` | 2015 | 160 | 20 | 0.87 | 0.87 | 8 | 950 | ✅ |
-| `6-sinf-jismoniy-tarbiya` | 2015 | 160 | 20 | 0.87 | 0.87 | 8 | 950 | ✅ |
-| `7-sinf-jismoniy-tarbiya` | 2017 | 152 | 19 | 0.87 | 0.89 | 8 | 711 | ✅ |
-| `8-sinf-jismoniy-tarbiya` | 2017 | 152 | 19 | 0.87 | 0.89 | 8 | 711 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `1-sinf-jismoniy-tarbiya` | 2018 | 64 | 8 | 0.50 | 0.50 | 1.00 | 6 | 84 | ✅ |
+| `2-sinf-jismoniy-tarbiya` | 2018 | 136 | 17 | 0.80 | 0.83 | 1.00 | 7 | 393 | ✅ |
+| `3-sinf-jismoniy-tarbiya` | 2016 | 168 | 23 | 0.90 | 0.90 | 1.00 | 7 | 731 | ✅ |
+| `4-sinf-jismoniy-tarbiya` | 2017 | 176 | 22 | 0.83 | 0.87 | 1.00 | 7 | 660 | ✅ |
+| `5-sinf-jismoniy-tarbiya-5-6` | 2015 | 160 | 20 | 0.87 | 0.87 | 1.00 | 8 | 950 | ✅ |
+| `6-sinf-jismoniy-tarbiya` | 2015 | 160 | 20 | 0.87 | 0.87 | 1.00 | 8 | 950 | ✅ |
+| `7-sinf-jismoniy-tarbiya` | 2017 | 152 | 19 | 0.87 | 0.89 | 1.00 | 8 | 711 | ✅ |
+| `8-sinf-jismoniy-tarbiya` | 2017 | 152 | 19 | 0.87 | 0.89 | 1.00 | 8 | 711 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `exercise` | 2204 | number, task |
-| `technique` | 986 | name, steps |
-| `tool` | 787 | name, purpose |
+| `exercise` | 2269 | number, task |
+| `technique` | 993 | name, steps |
+| `tool` | 788 | name, purpose |
 | `figure` | 782 | caption |
-| `section` | 140 | number, title |
-| `definition` | 131 | definition, term |
-| `safety` | 68 | keyword, rule |
+| `section` | 148 | number, title |
+| `definition` | 133 | definition, term |
+| `safety` | 69 | keyword, rule |
 | `material` | 8 | name, usage |
 
 ## Bilim grafi
 
-- entities: 276
-- relations: 197
-- seeds: 39 (definition_term, term_definition)
-
-## OCR kerak
-
-Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
-
-- `1-sinf-jismoniy-tarbiya`
-
-Tiklash: `python content/tools/ocr_pdf_book.py --pdf <pdf> --out <txt>` (RULES.md G1).
+- entities: 691
+- relations: 662
+- seeds: 196 (definition_term, term_definition)
 
 ## Buyruqlar
 

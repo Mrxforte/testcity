@@ -2,7 +2,7 @@
   "code": "dunyo-dinlari-tarixi",
   "name": "Dunyo-Dinlari-Tarixi",
   "version": "1.0.0",
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "status": "questions",
   "category": "natural",
   "catalog_subject": "dunyo-dinlari-tarixi",
@@ -163,6 +163,7 @@
       "stats.json"
     ],
     "seed_templates": [
+      "definition_term",
       "term_definition"
     ]
   },

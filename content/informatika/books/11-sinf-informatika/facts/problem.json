@@ -1,17 +1,8 @@
 {
  "book": "11-sinf-informatika",
  "kind": "problem",
- "count": 948,
+ "count": 935,
  "items": [
-  {
-   "kind": "problem",
-   "page": 2,
-   "evidence": "O(cid:1154)(cid:29)(cid:5)EK(cid:521)STON (cid:5)(cid:4)RK(cid:4)MOLL(cid:521)K UCHUN T(cid:4)(cid:1155)L(cid:521)M D(cid:4)STUR(cid:521) UO'K 004(075.3)",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "UO'K 004(075.3)",
-   "number": 521
-  },
   {
    "kind": "problem",
    "page": 4,
@@ -1112,15 +1103,6 @@
   },
   {
    "kind": "problem",
-   "page": 57,
-   "evidence": "15. Buyurtma dasturiy ta'minotning ikkita",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "Buyurtma dasturiy ta'minotning ikkita",
-   "number": 15
-  },
-  {
-   "kind": "problem",
    "page": 58,
    "evidence": "16. Kompilyatorning funksiyasini tasvirlab bering.",
    "book": "11-sinf-informatika",
@@ -1181,15 +1163,6 @@
    "grade": 11,
    "prompt": "So'rovnomalar natijalarini kiritish uchun nega belgini optik o'quvchi qurilma",
    "number": 4
-  },
-  {
-   "kind": "problem",
-   "page": 59,
-   "evidence": "5. Ushbu maqsadni amalga oshirish uchun buyurtma dasturiy ta'minotdan",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "Ushbu maqsadni amalga oshirish uchun buyurtma dasturiy ta'minotdan",
-   "number": 5
   },
   {
    "kind": "problem",
@@ -1478,15 +1451,6 @@
    "grade": 11,
    "prompt": "U vaqti-vaqti bilan paketli qayta ishlash tizimida yozuvlar hisoblab chiqiladi. Ushbu misolda asosiy",
    "number": 0
-  },
-  {
-   "kind": "problem",
-   "page": 105,
-   "evidence": "Xaridor har qanday mahsulotga buyurtma berganda asosiy fayldagi Jami(cid:538)Sarflangan (cid:539)(cid:24)(cid:29)S(cid:540) maydonidagi",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "maydonidagi",
-   "number": 540
   },
   {
    "kind": "problem",
@@ -3920,15 +3884,6 @@
   },
   {
    "kind": "problem",
-   "page": 153,
-   "evidence": "2. (cid:1156)Buyurtma(cid:1157) va (cid:1156)Savdo vakili(cid:1157) o'rtasida",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "(cid:1156)Buyurtma(cid:1157) va (cid:1156)Savdo vakili(cid:1157) o'rtasida",
-   "number": 2
-  },
-  {
-   "kind": "problem",
    "page": 154,
    "evidence": "1. (cid:1156)Savdo vakili(cid:1157) va (cid:1156)(cid:27)odim(cid:1157) o'rtasida birga-bir",
    "book": "11-sinf-informatika",
@@ -4119,15 +4074,6 @@
   {
    "kind": "problem",
    "page": 162,
-   "evidence": "1. Buyurtma jadvalini oching va yozuvlarga 4-, esa (cid:1156)(cid:27)odim(cid:1157) jadvalini oching.",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "Buyurtma jadvalini oching va yozuvlarga 4-, esa (cid:1156)(cid:27)odim(cid:1157) jadvalini oching.",
-   "number": 1
-  },
-  {
-   "kind": "problem",
-   "page": 162,
    "evidence": "5-, 8-, 11- va 15-sotuvchi identifi katorlarini 1. Mamlakatni tanlashda faqat (cid:1156)Buyuk Britaniya(cid:1157)",
    "book": "11-sinf-informatika",
    "grade": 11,
@@ -4205,24 +4151,6 @@
    "grade": 11,
    "prompt": "Aksiyalarda birliklar ijobiy raqam bo'lishini 1-bobda validatsiyadan o'tgan ma'lumotlar har doim",
    "number": 4
-  },
-  {
-   "kind": "problem",
-   "page": 163,
-   "evidence": "5. Qayta buyurtma miqdori 1000 dan kam bo'lishini olish uchun verifi katsiya qo'llanadi. MBga kiritilgan",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "Qayta buyurtma miqdori 1000 dan kam bo'lishini olish uchun verifi katsiya qo'llanadi. MBga kiritilgan",
-   "number": 5
-  },
-  {
-   "kind": "problem",
-   "page": 163,
-   "evidence": "6. Qayta buyurtma darajasi kamida 0 va 100 dan solishtirish orqali verifi katsiya qilinadi.",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "Qayta buyurtma darajasi kamida 0 va 100 dan solishtirish orqali verifi katsiya qilinadi.",
-   "number": 6
   },
   {
    "kind": "problem",
@@ -4397,15 +4325,6 @@
   },
   {
    "kind": "problem",
-   "page": 165,
-   "evidence": "CategoryName maydoni Category jadvalidan 11. (cid:1156)Ombordagi soni(cid:1157) (cid:1167) (cid:1156)Qayta buyurtma(cid:1157)",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "(cid:1156)Ombordagi soni(cid:1157) (cid:1167) (cid:1156)Qayta buyurtma(cid:1157)",
-   "number": 11
-  },
-  {
-   "kind": "problem",
    "page": 166,
    "evidence": "9.02 Sales processing 2.mdb faylini oching, qaysi query eng mos kelishini aniqlang va quyidagilar uchun query",
    "book": "11-sinf-informatika",
@@ -4457,15 +4376,6 @@
    "grade": 11,
    "prompt": "Daniyalik yoki shved kompaniyalari tomonidan (cid:1704)30 dan yuqori narxda ta'minlanadigan barcha mahsulotlar.",
    "number": 5
-  },
-  {
-   "kind": "problem",
-   "page": 167,
-   "evidence": "6. (cid:1156)Ombordagi soni(cid:1157) (cid:1167) (cid:1156)Qayta buyurtma(cid:1157) soniga teng yoki kamroq va buyurtma soni nolga teng mahsulotlar",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "(cid:1156)Ombordagi soni(cid:1157) (cid:1167) (cid:1156)Qayta buyurtma(cid:1157) soniga teng yoki kamroq va buyurtma soni nolga teng mahsulotlar",
-   "number": 6
   },
   {
    "kind": "problem",
@@ -4565,15 +4475,6 @@
    "grade": 11,
    "prompt": "Foydalanuvchi kiritgan narxdan pastroq",
    "number": 2
-  },
-  {
-   "kind": "problem",
-   "page": 169,
-   "evidence": "9.02 Sales processing 2.mdb 3. Qayta buyurtma miqdori foydalanuvchi",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "Qayta buyurtma miqdori foydalanuvchi",
-   "number": 3
   },
   {
    "kind": "problem",
@@ -6540,15 +6441,6 @@
   {
    "kind": "problem",
    "page": 312,
-   "evidence": "2. Firma keyingi oy uchun xizmat buyurtma qilgan mijozlargagina xat yuborish",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "Firma keyingi oy uchun xizmat buyurtma qilgan mijozlargagina xat yuborish",
-   "number": 2
-  },
-  {
-   "kind": "problem",
-   "page": 312,
    "evidence": "3. Firma har bir mijozga alohida xat yozish o'rniga elektron xatlarni birlashtirish",
    "book": "11-sinf-informatika",
    "grade": 11,
@@ -8264,15 +8156,6 @@
    "grade": 11,
    "prompt": "Agar foydalanuvchilar ko'p bo'lsa, sinov variantini 4a) (cid:1156)Oq quti(cid:1157) uslubli sinovida sinalayotgan modul",
    "number": 13
-  },
-  {
-   "kind": "problem",
-   "page": 367,
-   "evidence": "14. Muqova, mundarija, kirish, texnik/dasturiy",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "prompt": "Muqova, mundarija, kirish, texnik/dasturiy",
-   "number": 14
   },
   {
    "kind": "problem",

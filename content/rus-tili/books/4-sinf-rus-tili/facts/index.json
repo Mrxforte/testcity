@@ -3,7 +3,7 @@
  "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\rus-tili\\books\\4-sinf-rus-tili\\source\\Rus-tili.txt",
  "pages": 160,
  "kinds": {
-  "caption": 22,
+  "caption": 21,
   "dialogue": 33,
   "exercise": 664,
   "figure": 5,
@@ -11,7 +11,7 @@
   "passage": 112,
   "phrase": 0,
   "section": 20,
-  "vocabulary": 598
+  "vocabulary": 570
  },
  "extractor": "content/tools/extract_structural_facts.py",
  "subject": "rus-tili",

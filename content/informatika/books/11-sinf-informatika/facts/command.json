@@ -1,7 +1,7 @@
 {
  "book": "11-sinf-informatika",
  "kind": "command",
- "count": 661,
+ "count": 658,
  "items": [
   {
    "kind": "command",
@@ -5738,24 +5738,6 @@
   },
   {
    "kind": "command",
-   "page": 353,
-   "evidence": "dastur buyurtma qilishdan avval ommabop",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "name": "dastur",
-   "statement": "dastur buyurtma qilishdan avval ommabop"
-  },
-  {
-   "kind": "command",
-   "page": 357,
-   "evidence": "• IF-THEN qoidalar asosida fikrlash aloqasini buyurtma berish uchun ishlatiladi, ya'ni",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "name": "IF",
-   "statement": "• IF-THEN qoidalar asosida fikrlash aloqasini buyurtma berish uchun ishlatiladi, ya'ni"
-  },
-  {
-   "kind": "command",
    "page": 359,
    "evidence": "9-bob. Ma'lumotlar bazasi va fayl",
    "book": "11-sinf-informatika",
@@ -5879,15 +5861,6 @@
    "grade": 11,
    "name": "fayl",
    "statement": "algoritm, 13-14, 19-20, 120, bufer, 225-6, 230 fayl serveri, 224-5"
-  },
-  {
-   "kind": "command",
-   "page": 371,
-   "evidence": "aloqa dasturlari, 87 buyurtma dastur, 23 faylni o'chirish, 50-1",
-   "book": "11-sinf-informatika",
-   "grade": 11,
-   "name": "dastur",
-   "statement": "aloqa dasturlari, 87 buyurtma dastur, 23 faylni o'chirish, 50-1"
   },
   {
    "kind": "command",

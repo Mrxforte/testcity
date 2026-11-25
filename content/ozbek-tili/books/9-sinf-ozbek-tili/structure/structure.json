@@ -10,23 +10,23 @@
  },
  "layers": {
   "facts": {
-   "records": 2099,
+   "records": 1983,
    "kinds": {
-    "caption": 537,
+    "caption": 525,
     "dialogue": 77,
     "exercise": 498,
     "figure": 6,
     "grammar_rule": 15,
     "passage": 167,
     "section": 16,
-    "vocabulary": 783
+    "vocabulary": 679
    },
    "kinds_total": 8,
    "pages_with_facts": 126
   },
   "knowledge": {
-   "entities": 1863,
-   "relations": 1847,
+   "entities": 1781,
+   "relations": 2370,
    "seeds": 0,
    "quiz_items": 504
   }
@@ -40,6 +40,8 @@
  "coverage": {
   "page_coverage": 0.9844,
   "text_page_coverage": 0.9844,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 1.0,
   "fact_kind_coverage": 0.8889,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 3

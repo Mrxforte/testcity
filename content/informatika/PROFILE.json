@@ -2,7 +2,7 @@
   "code": "informatika",
   "name": "Informatika",
   "version": "0.7.0",
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "status": "questions",
   "category": "exact",
   "catalog_subject": "informatika",
@@ -183,9 +183,7 @@
     ]
   },
   "quality": {
-    "ocr_books": [
-      "10-sinf-informatika"
-    ],
+    "ocr_books": [],
     "notes": [
       "Arxetip `problem_solving`: Formula/qoida -> parametrli masala. Matematika, informatika, fizika hisob qismi.",
       "Bilim grafi qurildi: 3236 entity, 3244 relation, 165 seed (G4).",

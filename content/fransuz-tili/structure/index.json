@@ -6,24 +6,25 @@
  "min_fact_kinds": 3,
  "books": [
   {
-   "book": "9-sinf-fransuz-tili",
-   "grade": 9,
-   "year": 2014,
-   "edition": 3,
-   "pages": 160,
-   "page_coverage": 0.9812,
-   "text_page_coverage": 0.9873,
-   "fact_kinds": 8,
-   "chunks": 20,
-   "chars": 300587,
+   "book": "6-sinf-fransuz-tili-metodika",
+   "grade": 6,
+   "year": 2018,
+   "edition": null,
+   "pages": 192,
+   "page_coverage": 0.974,
+   "text_page_coverage": 0.974,
+   "section_coverage": 1.0,
+   "fact_kinds": 7,
+   "chunks": 24,
+   "chars": 238516,
    "ready": true
   }
  ],
  "totals": {
   "books": 1,
-  "pages": 160,
-  "chunks": 20,
-  "chars": 300587,
+  "pages": 192,
+  "chunks": 24,
+  "chars": 238516,
   "ready_books": 1
  }
 }

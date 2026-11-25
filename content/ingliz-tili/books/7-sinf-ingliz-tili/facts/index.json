@@ -3,7 +3,7 @@
  "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\ingliz-tili\\books\\7-sinf-ingliz-tili\\source\\Ingliz-tili.txt",
  "pages": 160,
  "kinds": {
-  "caption": 1417,
+  "caption": 1412,
   "dialogue": 4,
   "exercise": 835,
   "figure": 149,
@@ -11,7 +11,7 @@
   "passage": 12,
   "phrase": 21,
   "section": 20,
-  "vocabulary": 449
+  "vocabulary": 308
  },
  "extractor": "content/tools/extract_structural_facts.py",
  "subject": "ingliz-tili",

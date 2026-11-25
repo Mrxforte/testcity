@@ -59,10 +59,12 @@ def book_rows(subject_dir: Path) -> list[dict]:
             "chunks": (manifest.get("chunks") or {}).get("count", 0),
             "coverage": coverage.get("page_coverage", 0),
             "text_coverage": coverage.get("text_page_coverage", coverage.get("page_coverage", 0)),
+            "section_coverage": coverage.get("section_coverage", 0),
             "kinds": ((manifest.get("layers") or {}).get("facts") or {}).get("kinds_total", 0),
             "records": ((manifest.get("layers") or {}).get("facts") or {}).get("records", 0),
             "ready": bool(training.get("ready")),
             "blocked": training.get("blocked", ""),
+            "blocked_note": training.get("note", ""),
         })
     return rows
 
@@ -149,17 +151,19 @@ def render(subject_dir: Path) -> str:
         "",
         "## Kitoblar",
         "",
-        "| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |",
-        "|---|---|---|---|---|---|---|---|---|",
+        "| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | "
+        "Fakt turi | Yozuv | Tayyor |",
+        "|---|---|---|---|---|---|---|---|---|---|",
     ]
     for row in rows:
         flag = "⛔ " + row["blocked"] if row["blocked"] else ("✅" if row["ready"] else "—")
         lines.append(
             f"| `{row['book']}` | {row['year']} | {row['pages']} | {row['chunks']} | "
-            f"{row['coverage']:.2f} | {row['text_coverage']:.2f} | {row['kinds']} | "
+            f"{row['coverage']:.2f} | {row['text_coverage']:.2f} | "
+            f"{row['section_coverage']:.2f} | {row['kinds']} | "
             f"{row['records']} | {flag} |")
     if not rows:
-        lines.append("| — | — | — | — | — | — | — | — | — |")
+        lines.append("| — | — | — | — | — | — | — | — | — | — |")
 
     lines += ["", "## Fakt turlari", ""]
     if kinds:
@@ -187,16 +191,31 @@ def render(subject_dir: Path) -> str:
         lines.append("")
 
     if blocked:
-        lines += [
-            "## OCR kerak",
-            "",
-            "Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:",
-            "",
-        ]
-        for book in blocked:
-            lines.append(f"- `{book}`")
-        lines += ["", "Tiklash: `python content/tools/ocr_pdf_book.py --pdf <pdf> --out <txt>` "
-                      "(RULES.md G1).", ""]
+        image_only = [row for row in rows if row["blocked"] == "image_only_workbook"]
+        needs_ocr = [row for row in rows if row["blocked"] and row not in image_only]
+        if needs_ocr:
+            lines += [
+                "## OCR kerak",
+                "",
+                "Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:",
+                "",
+            ]
+            for row in needs_ocr:
+                lines.append(f"- `{row['book']}` ({row['blocked']})")
+            lines += ["", "Tiklash: `python content/tools/ocr_blocked_books.py "
+                          f"--subject {subject} --install --dpi 150` (RULES.md 7.2).", ""]
+        if image_only:
+            lines += [
+                "## Manba emas (o'qiladigan matn yo'q)",
+                "",
+                "Bu kitoblarda faqat rasm, raqam va mashq kataklari bor — OCR ham matn "
+                "bermaydi, shuning uchun savol manbasi sifatida ishlatilmaydi:",
+                "",
+            ]
+            for row in image_only:
+                lines.append(f"- `{row['book']}`" + (f" — {row['blocked_note']}"
+                                                     if row["blocked_note"] else ""))
+            lines.append("")
 
     lines += [
         "## Buyruqlar",

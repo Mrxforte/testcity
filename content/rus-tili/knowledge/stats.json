@@ -9,22 +9,22 @@
    "topic_quality": "sections",
    "topics": 24,
    "pages": 185,
-   "entities": 1423,
+   "entities": 1337,
    "entities_by_kind": {
-    "caption": 23,
+    "caption": 21,
     "dialogue": 9,
     "exercise": 470,
     "passage": 82,
     "rule": 3,
     "section": 24,
     "topic": 24,
-    "vocabulary": 788
+    "vocabulary": 704
    },
-   "relations": 2190,
+   "relations": 2020,
    "relations_by_type": {
-    "defined_in": 788,
+    "defined_in": 704,
     "explains": 3,
-    "in_topic": 1399
+    "in_topic": 1313
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -41,9 +41,9 @@
    "topic_quality": "sections",
    "topics": 24,
    "pages": 185,
-   "entities": 1155,
+   "entities": 1086,
    "entities_by_kind": {
-    "caption": 46,
+    "caption": 45,
     "dialogue": 24,
     "exercise": 687,
     "figure": 2,
@@ -51,13 +51,13 @@
     "rule": 2,
     "section": 24,
     "topic": 24,
-    "vocabulary": 263
+    "vocabulary": 195
    },
-   "relations": 1396,
+   "relations": 1259,
    "relations_by_type": {
-    "defined_in": 263,
+    "defined_in": 195,
     "explains": 2,
-    "in_topic": 1131
+    "in_topic": 1062
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -74,19 +74,17 @@
    "topic_quality": "sections",
    "topics": 16,
    "pages": 121,
-   "entities": 371,
+   "entities": 369,
    "entities_by_kind": {
-    "caption": 193,
+    "caption": 192,
     "dialogue": 144,
     "figure": 1,
     "section": 16,
-    "topic": 16,
-    "vocabulary": 1
+    "topic": 16
    },
-   "relations": 356,
+   "relations": 353,
    "relations_by_type": {
-    "defined_in": 1,
-    "in_topic": 355
+    "in_topic": 353
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -103,21 +101,21 @@
    "topic_quality": "sections",
    "topics": 24,
    "pages": 119,
-   "entities": 591,
+   "entities": 584,
    "entities_by_kind": {
-    "caption": 13,
+    "caption": 12,
     "dialogue": 49,
     "exercise": 419,
     "figure": 4,
     "passage": 1,
     "section": 24,
     "topic": 23,
-    "vocabulary": 58
+    "vocabulary": 52
    },
-   "relations": 614,
+   "relations": 604,
    "relations_by_type": {
-    "defined_in": 53,
-    "in_topic": 561
+    "defined_in": 48,
+    "in_topic": 556
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -134,21 +132,21 @@
    "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 1318,
+   "entities": 1289,
    "entities_by_kind": {
-    "caption": 21,
+    "caption": 20,
     "dialogue": 33,
     "exercise": 634,
     "figure": 5,
     "passage": 96,
     "section": 20,
     "topic": 20,
-    "vocabulary": 489
+    "vocabulary": 461
    },
-   "relations": 1787,
+   "relations": 1730,
    "relations_by_type": {
-    "defined_in": 489,
-    "in_topic": 1298
+    "defined_in": 461,
+    "in_topic": 1269
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -165,9 +163,9 @@
    "topic_quality": "sections",
    "topics": 34,
    "pages": 141,
-   "entities": 1211,
+   "entities": 1153,
    "entities_by_kind": {
-    "caption": 37,
+    "caption": 35,
     "dialogue": 139,
     "exercise": 490,
     "figure": 3,
@@ -175,13 +173,13 @@
     "rule": 5,
     "section": 34,
     "topic": 30,
-    "vocabulary": 333
+    "vocabulary": 277
    },
-   "relations": 1509,
+   "relations": 1400,
    "relations_by_type": {
-    "defined_in": 329,
+    "defined_in": 275,
     "explains": 5,
-    "in_topic": 1175
+    "in_topic": 1120
    },
    "seeds": 5,
    "seeds_by_template": {
@@ -200,9 +198,9 @@
    "topic_quality": "sections",
    "topics": 19,
    "pages": 96,
-   "entities": 929,
+   "entities": 843,
    "entities_by_kind": {
-    "caption": 62,
+    "caption": 61,
     "dialogue": 77,
     "exercise": 392,
     "figure": 1,
@@ -210,13 +208,13 @@
     "rule": 4,
     "section": 19,
     "topic": 19,
-    "vocabulary": 331
+    "vocabulary": 246
    },
-   "relations": 1233,
+   "relations": 1067,
    "relations_by_type": {
-    "defined_in": 328,
+    "defined_in": 245,
     "explains": 4,
-    "in_topic": 901
+    "in_topic": 818
    },
    "seeds": 4,
    "seeds_by_template": {
@@ -235,22 +233,20 @@
    "topic_quality": "sections",
    "topics": 22,
    "pages": 169,
-   "entities": 1288,
+   "entities": 1280,
    "entities_by_kind": {
-    "caption": 722,
+    "caption": 721,
     "dialogue": 48,
     "exercise": 462,
     "figure": 3,
     "rule": 2,
     "section": 22,
-    "topic": 22,
-    "vocabulary": 7
+    "topic": 22
    },
-   "relations": 1275,
+   "relations": 1260,
    "relations_by_type": {
-    "defined_in": 7,
     "explains": 2,
-    "in_topic": 1266
+    "in_topic": 1258
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -267,19 +263,19 @@
    "topic_quality": "sections",
    "topics": 18,
    "pages": 137,
-   "entities": 1116,
+   "entities": 1066,
    "entities_by_kind": {
-    "caption": 94,
+    "caption": 93,
     "dialogue": 22,
     "exercise": 872,
     "section": 18,
     "topic": 18,
-    "vocabulary": 92
+    "vocabulary": 43
    },
-   "relations": 1190,
+   "relations": 1091,
    "relations_by_type": {
-    "defined_in": 92,
-    "in_topic": 1098
+    "defined_in": 43,
+    "in_topic": 1048
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -296,9 +292,9 @@
    "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 1028,
+   "entities": 964,
    "entities_by_kind": {
-    "caption": 59,
+    "caption": 58,
     "dialogue": 18,
     "exercise": 579,
     "figure": 1,
@@ -306,13 +302,13 @@
     "rule": 1,
     "section": 20,
     "topic": 20,
-    "vocabulary": 268
+    "vocabulary": 205
    },
-   "relations": 1277,
+   "relations": 1150,
    "relations_by_type": {
-    "defined_in": 268,
+    "defined_in": 205,
     "explains": 1,
-    "in_topic": 1008
+    "in_topic": 944
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -324,11 +320,11 @@
  },
  "totals": {
   "books": 10,
-  "entities": 10430,
-  "relations": 12827,
+  "entities": 9971,
+  "relations": 11934,
   "seeds": 9,
   "entities_by_kind": {
-   "caption": 1270,
+   "caption": 1258,
    "dialogue": 563,
    "exercise": 5005,
    "figure": 20,
@@ -336,12 +332,12 @@
    "rule": 17,
    "section": 221,
    "topic": 216,
-   "vocabulary": 2630
+   "vocabulary": 2183
   },
   "relations_by_type": {
-   "defined_in": 2618,
+   "defined_in": 2176,
    "explains": 17,
-   "in_topic": 10192
+   "in_topic": 9741
   },
   "seeds_by_template": {
    "rule_topic": 9

@@ -21,10 +21,10 @@ content/manaviyat-asoslari/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `10-sinf-manaviyat-asoslari` | 2018 | 144 | 18 | 0.93 | 0.94 | 6 | 538 | ✅ |
-| `11-sinf-manaviyat-asoslari` | 2018 | 144 | 18 | 0.93 | 0.94 | 6 | 538 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `10-sinf-manaviyat-asoslari` | 2018 | 144 | 18 | 0.93 | 0.94 | 1.00 | 6 | 533 | ✅ |
+| `11-sinf-manaviyat-asoslari` | 2018 | 144 | 18 | 0.93 | 0.94 | 1.00 | 6 | 533 | ✅ |
 
 ## Fakt turlari
 
@@ -33,15 +33,15 @@ content/manaviyat-asoslari/
 | `exercise` | 628 | number, task |
 | `rule` | 144 | name, statement |
 | `concept` | 106 | name, statement |
-| `date` | 100 | statement, year |
-| `definition` | 62 | definition, term |
+| `date` | 92 | statement, year |
+| `definition` | 60 | definition, term |
 | `section` | 36 | number, title |
 
 ## Bilim grafi
 
-- entities: 60
-- relations: 42
-- seeds: 16 (definition_term, term_definition)
+- entities: 156
+- relations: 174
+- seeds: 88 (definition_term, term_definition)
 
 ## Buyruqlar
 

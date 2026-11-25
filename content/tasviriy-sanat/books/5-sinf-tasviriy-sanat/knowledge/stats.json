@@ -3,28 +3,30 @@
  "subject": "tasviriy-sanat",
  "grade": 5,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 16,
  "pages": 121,
- "entities": 44,
+ "entities": 105,
  "entities_by_kind": {
   "material": 11,
-  "technique": 8,
-  "term": 10,
+  "section": 16,
+  "technique": 23,
+  "term": 36,
   "tool": 3,
-  "topic": 12
+  "topic": 16
  },
- "relations": 32,
+ "relations": 125,
  "relations_by_type": {
-  "in_topic": 32
+  "defined_in": 36,
+  "in_topic": 89
  },
- "seeds": 16,
+ "seeds": 64,
  "seeds_by_template": {
-  "definition_term": 8,
-  "term_definition": 8
+  "definition_term": 32,
+  "term_definition": 32
  },
- "quiz_items": 194,
+ "quiz_items": 193,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 12
+ "topics_covered": 16
 }

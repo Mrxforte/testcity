@@ -5,7 +5,7 @@ Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Ar
 
 Fan turi: gumanitar fan (voqea, shaxs, sana, qoida, tushuncha).
 
-**Holat:** `questions` · **Kitoblar:** 4 (3 tayyor) · **Bet:** 336 · **Chunk:** 42
+**Holat:** `questions` · **Kitoblar:** 4 (4 tayyor) · **Bet:** 336 · **Chunk:** 42
 
 ```
 content/odobnoma/
@@ -21,38 +21,30 @@ content/odobnoma/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `1-sinf-odobnoma` | 2019 | 64 | 8 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `2-sinf-odobnoma` | 2018 | 80 | 10 | 0.59 | 0.59 | 6 | 128 | ✅ |
-| `3-sinf-odobnoma` | 2019 | 96 | 12 | 0.68 | 0.68 | 6 | 226 | ✅ |
-| `4-sinf-odobnoma` | 2017 | 96 | 12 | 0.76 | 0.78 | 7 | 301 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `1-sinf-odobnoma` | 2019 | 64 | 8 | 0.42 | 0.43 | 1.00 | 5 | 56 | ✅ |
+| `2-sinf-odobnoma` | 2018 | 80 | 10 | 0.59 | 0.59 | 1.00 | 6 | 121 | ✅ |
+| `3-sinf-odobnoma` | 2019 | 96 | 12 | 0.68 | 0.68 | 1.00 | 6 | 220 | ✅ |
+| `4-sinf-odobnoma` | 2017 | 96 | 12 | 0.76 | 0.78 | 1.00 | 7 | 291 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `exercise` | 387 | number, task |
-| `rule` | 80 | name, statement |
-| `definition` | 76 | definition, term |
-| `date` | 63 | statement, year |
-| `section` | 34 | number, title |
+| `exercise` | 418 | number, task |
+| `rule` | 90 | name, statement |
+| `definition` | 70 | definition, term |
+| `date` | 53 | statement, year |
+| `section` | 42 | number, title |
 | `concept` | 9 | name, statement |
 | `event` | 6 | statement, year |
 
 ## Bilim grafi
 
-- entities: 57
-- relations: 36
-- seeds: 8 (definition_term, term_definition)
-
-## OCR kerak
-
-Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
-
-- `1-sinf-odobnoma`
-
-Tiklash: `python content/tools/ocr_pdf_book.py --pdf <pdf> --out <txt>` (RULES.md G1).
+- entities: 178
+- relations: 197
+- seeds: 84 (definition_term, term_definition)
 
 ## Buyruqlar
 

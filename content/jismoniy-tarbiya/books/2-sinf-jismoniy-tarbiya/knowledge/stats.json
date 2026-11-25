@@ -3,25 +3,30 @@
  "subject": "jismoniy-tarbiya",
  "grade": 2,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 17,
  "pages": 129,
- "entities": 18,
+ "entities": 56,
  "entities_by_kind": {
   "rule": 2,
-  "technique": 4,
-  "term": 1,
+  "section": 17,
+  "technique": 11,
+  "term": 5,
   "tool": 4,
-  "topic": 7
+  "topic": 17
  },
- "relations": 11,
+ "relations": 44,
  "relations_by_type": {
-  "in_topic": 11
+  "defined_in": 5,
+  "in_topic": 39
  },
- "seeds": 0,
- "seeds_by_template": {},
- "quiz_items": 323,
+ "seeds": 6,
+ "seeds_by_template": {
+  "definition_term": 3,
+  "term_definition": 3
+ },
+ "quiz_items": 322,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 7
+ "topics_covered": 17
 }

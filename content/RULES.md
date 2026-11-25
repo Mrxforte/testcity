@@ -299,18 +299,26 @@ Qoidalar:
 
 - **Birlik arxetipdan** (`content/schema/book_structure.json`): hozir hamma
   arxetipda `section`; sarlavha yo'q kitobda `page_band` (standart 8 bet).
-- **Qamrov chegarasi:** `max(page_coverage, text_page_coverage) ≥ min_page_coverage` va
-  `layers.facts.kinds_total ≥ min_fact_kinds`. Past bo'lsa `training.ready=false` va
-  validator sifat qarzi (gate) yozadi — `status: active` bo'lsa xatoga aylanadi.
-  `text_page_coverage` — faktlar **matni bor** sahifalarning qanchasini qamragani:
-  rasmli kitob (boshlang'ich sinf, san'at, musiqa) 200 betdan 40 tasida matn bo'lsa ham
-  to'g'ri baholanadi.
+- **Qamrov chegarasi:** `max(page_coverage, text_page_coverage, section_coverage) ≥
+  min_page_coverage` va `layers.facts.kinds_total ≥ min_fact_kinds`. Past bo'lsa
+  `training.ready=false` va validator sifat qarzi (gate) yozadi — `status: active`
+  bo'lsa xatoga aylanadi. To'rt ko'rsatkich:
+  - `page_coverage` — fakt `page` tegi turgan sahifalar / barcha sahifa (qat'iy);
+  - `text_page_coverage` — o'sha, faqat **matni bor** sahifalar ichida: rasmli kitob
+    (boshlang'ich sinf, san'at, musiqa) 200 betdan 40 tasida matn bo'lsa ham to'g'ri
+    baholanadi;
+  - `section_coverage` — fakt teggan chunk (bo'lim/mavzu) ulushi: `chapter_files`
+    kitoblarda fakt **mavzuning birinchi beti** bilan teglanadi, shuning uchun bet
+    hisobi kam ko'rsatadi (masalan tarix: 37 mavzuning hammasida fakt bor = 1.00);
+  - `chunk_page_coverage` — faktli chunklar qamragan betlar ulushi (ma'lumot uchun).
 - **Matni yo'q kitob bloklanadi:** suv belgisi/URL qatorlari matn hisoblanmaydi
   (`build_book_structure.page_text`); bet `< 100` belgi yoki `< 40` harf bo'lsa matn
   sahifasi emas. Skanerlangan kitobda o'qiladigan sahifa 3 tadan yoki 5% dan kam
   bo'lsa → `training.blocked=no_text_layer`, glif kodlari 2% dan ko'p bo'lsa →
-  `training.blocked=glyph_cipher`. Bloklangan kitobdan validator U10 talab qilmaydi,
-  faqat `quality` ogohlantirishi yoziladi (`RULES.md` G1: OCR kerak).
+  `training.blocked=glyph_cipher`, faqat rasm/raqam bo'lsa (1-sinf daftarlari) →
+  `training.blocked=image_only_workbook`. Bloklangan kitobdan validator U10 talab
+  qilmaydi, faqat `quality` ogohlantirishi yoziladi; birinchi ikkisi OCR bilan
+  tiklanadi (7.2), uchinchisi esa savol manbasi emas.
 - **Bog'lanish uzilmaydi:** har chunk sahifa oralig'i, manba belgilar oralig'i va
   fakt turlari bilan bog'langan — shuning uchun deep-research javobi iqtibosga
   qaytadi (U1). `char_start..char_end` `source` bilan aynan mos bo'lishi shart.
@@ -477,6 +485,11 @@ python content/tools/sync_content.py --all --force        # matn ham qayta olina
 python content/tools/sync_profiles.py
 # 4) README'larni haqiqiy raqamlardan qayta yozish (qo'lda yozilganlari tegilmaydi)
 python content/tools/sync_readmes.py --all
+# 5) matn qatlami yaroqsiz (skan) kitoblarni OCR qilib quvurga qaytarish
+python content/tools/ocr_blocked_books.py --list
+python content/tools/ocr_blocked_books.py --all --install --dpi 150 --workers 2
+# 6) hammasini bir buyruqda yangilash: graf -> struktura -> profil -> README -> validator
+python content/tools/sync_all.py
 ```
 
 Qoidalar:
@@ -488,9 +501,22 @@ Qoidalar:
   (`fizika/11-sinf-astronomiya.pdf` → `astronomiya`); qisqaroq kod to'qnashuv
   hisoblanmaydi (`jismoniy-tarbiya` ≠ `tarbiya`).
 - Matn qatlami yaroqsiz kitob **bloklanadi**, bo'sh struktura yozilmaydi:
-  `training.blocked = no_text_layer | glyph_cipher` (3.8). Bunday kitob ro'yxati
-  profilning `quality.ocr_books` ida turadi va `content/README.md` da ko'rinadi —
-  OCR (`ocr_pdf_book.py`) dan keyin `sync_content.py --force` bilan qayta yig'iladi.
+  `training.blocked = no_text_layer | glyph_cipher` (3.8). Bunday kitobni
+  `ocr_blocked_books.py` tiklaydi: `ocr_pdf_book.py` bilan sahifama-sahifa OCR
+  (`.ocr.txt`, `--resume` bilan davom etadi) → `clean_ocr.py` tozalaydi → tozalangan
+  matn kitobning `source/<Nomi>.txt` i bo'ladi (eskisi `<Nomi>.raw.txt` ga o'tadi) →
+  faktlar/struktura qayta yig'iladi. OCR — eng sekin qadam (sahifasiga ~2–8 s),
+  shuning uchun kitoblar `--workers` bilan parallel olinadi, tartib esa
+  **avval app katalogi fanlari, keyin eng qisqa kitoblar** (yarim qolgan ish emas,
+  tugagan kitob ko'p bo'lsin), uzilishdan keyin `--resume` o'sha joydan davom etadi.
+- **Avval sinab ko'rish:** `--probe 4` har kitobdan 4 betni OCR qilib `belgi/bet`
+  hisoblaydi (`yaroqli` ≥200, `o'rtacha` ≥80, `yaroqsiz` <80) — 42 kitobdan 38 tasi
+  1000+ belgi/bet berdi, ya'ni to'liq OCR arziydi. Faqat raqam/harf yoziladigan
+  daftarlar tiklanmaydi: 300 dpi da ham matn chiqmadi
+  (`matematika/1-sinf-matematika-daftari` 48 belgi/bet,
+  `ona-tili/1-sinf-yozuv-daftari` 34 belgi/bet), shuning uchun ular
+  `training.blocked=image_only_workbook` deb belgilanadi (3.8) va vosita ularni
+  `--include-image-only` berilmaguncha o'tkazib yuboradi.
 - App katalogida yo'q fanlar `PROFILE.json` da `catalog: false` bilan yoziladi:
   struktura va faktlar tayyor bo'ladi, lekin `catalog` testlari ulardan savol
   generatsiyasini talab qilmaydi.

@@ -10,13 +10,13 @@
  "entities_by_kind": {
   "algorithm": 13,
   "command": 125,
-  "figure": 84,
+  "figure": 83,
   "formula": 11,
   "rule": 24,
   "section": 15,
   "term": 18,
   "topic": 15,
-  "unit": 16
+  "unit": 17
  },
  "relations": 324,
  "relations_by_type": {
@@ -28,7 +28,7 @@
   "definition_term": 14,
   "term_definition": 14
  },
- "quiz_items": 531,
+ "quiz_items": 529,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
  "topics_covered": 15

@@ -1,0 +1,871 @@
+{
+ "book": "10-sinf-informatika",
+ "kind": "command",
+ "count": 96,
+ "items": [
+  {
+   "kind": "command",
+   "page": 7,
+   "evidence": "-#yMCJIO!-formulada funksiya o'zgaruvchisi yoki qiymat",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "funksiya",
+   "statement": "-#yMCJIO!-formulada funksiya o'zgaruvchisi yoki qiymat"
+  },
+  {
+   "kind": "command",
+   "page": 14,
+   "evidence": "MS Excel 2010 da funksiya grafiklarini hosil qilish BcTaBHTb",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "funksiya",
+   "statement": "MS Excel 2010 da funksiya grafiklarini hosil qilish BcTaBHTb"
+  },
+  {
+   "kind": "command",
+   "page": 14,
+   "evidence": "2.Funksiya grafiklarini silliqlash uchun qanday usuldan foydalaniladi?",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "Funksiya",
+   "statement": "2.Funksiya grafiklarini silliqlash uchun qanday usuldan foydalaniladi?"
+  },
+  {
+   "kind": "command",
+   "page": 20,
+   "evidence": "7-DARS.FUNKSIYA ARGUMENTI OYNASI",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "FUNKSIYA",
+   "statement": "7-DARS.FUNKSIYA ARGUMENTI OYNASI"
+  },
+  {
+   "kind": "command",
+   "page": 24,
+   "evidence": "paiua qatoriga fayl nomini, masalan \"comras.xlsx\"ni kiritamiz va",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "fayl",
+   "statement": "paiua qatoriga fayl nomini, masalan \"comras.xlsx\"ni kiritamiz va"
+  },
+  {
+   "kind": "command",
+   "page": 34,
+   "evidence": "Funksiya grafiklarini hosil qilish uchun MS Excel 2010 ning",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "Funksiya",
+   "statement": "Funksiya grafiklarini hosil qilish uchun MS Excel 2010 ning"
+  },
+  {
+   "kind": "command",
+   "page": 34,
+   "evidence": "kataklariga funksiya qiymatlarikiritilib,BeraBkabo'liminingTpapHk",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "funksiya",
+   "statement": "kataklariga funksiya qiymatlarikiritilib,BeraBkabo'liminingTpapHk"
+  },
+  {
+   "kind": "command",
+   "page": 35,
+   "evidence": "Funksiya grafigini hosil qilish ketma-ketligini tushuntirib bering.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "Funksiya",
+   "statement": "Funksiya grafigini hosil qilish ketma-ketligini tushuntirib bering."
+  },
+  {
+   "kind": "command",
+   "page": 40,
+   "evidence": "funksiya grafikni qaraymiz: Jy-(x-1)/2",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "funksiya",
+   "statement": "funksiya grafikni qaraymiz: Jy-(x-1)/2"
+  },
+  {
+   "kind": "command",
+   "page": 49,
+   "evidence": "bir muhitdaliqidir, Bu dastur ilovalarida yaratilgan ma'lumotlar bir ilovadan",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "bir muhitdaliqidir, Bu dastur ilovalarida yaratilgan ma'lumotlar bir ilovadan"
+  },
+  {
+   "kind": "command",
+   "page": 62,
+   "evidence": "5.Xizmatchi dasturlar haqida MOni yarating.Yaratilgan MO dastur",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "5.Xizmatchi dasturlar haqida MOni yarating.Yaratilgan MO dastur"
+  },
+  {
+   "kind": "command",
+   "page": 62,
+   "evidence": "6.Antivirus dasturlari haqida MOni yarating. MO dastur nomlari,",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "6.Antivirus dasturlari haqida MOni yarating. MO dastur nomlari,"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "PekM popMs bandi tanlanadi.Natijada yaratilgan dastur ishchi holatga",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "PekM popMs bandi tanlanadi.Natijada yaratilgan dastur ishchi holatga"
+  },
+  {
+   "kind": "command",
+   "page": 75,
+   "evidence": "beruvchi dastur yarating.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "beruvchi dastur yarating."
+  },
+  {
+   "kind": "command",
+   "page": 79,
+   "evidence": "mikroprotsessor buyruqlari uchun qisqa nomlar kiritilgan va maxsus dastur",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "mikroprotsessor buyruqlari uchun qisqa nomlar kiritilgan va maxsus dastur"
+  },
+  {
+   "kind": "command",
+   "page": 80,
+   "evidence": "holday-ln(x) kabi jumlalardan foydalanish mumkin bo'lgan.Dastur",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "Dastur",
+   "statement": "holday-ln(x) kabi jumlalardan foydalanish mumkin bo'lgan.Dastur"
+  },
+  {
+   "kind": "command",
+   "page": 80,
+   "evidence": "chiqilgan va translyator deb ataluvchi dastur bajargan,Natijada dasturlash",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "chiqilgan va translyator deb ataluvchi dastur bajargan,Natijada dasturlash"
+  },
+  {
+   "kind": "command",
+   "page": 80,
+   "evidence": "yanada osonroq bo'lib qoldi.Bu esa bitta dastur ustida o'nlab, yuzlab va",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "yanada osonroq bo'lib qoldi.Bu esa bitta dastur ustida o'nlab, yuzlab va"
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "mumkin. Masalan, har bir dasturning o'z oynasi bo'ladi.Dastur oynasining",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "Dastur",
+   "statement": "mumkin. Masalan, har bir dasturning o'z oynasi bo'ladi.Dastur oynasining"
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "obyekti usullari) yordamida dastur oynasi bilan ishlashni osonlashtirish",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "obyekti usullari) yordamida dastur oynasi bilan ishlashni osonlashtirish"
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "Agar oyna degan obyekt yaratilgan bo'lsa, dastur oynasi bilan ishlash",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "Agar oyna degan obyekt yaratilgan bo'lsa, dastur oynasi bilan ishlash"
+  },
+  {
+   "kind": "command",
+   "page": 82,
+   "evidence": "oxirgi variantlarida Java da,ba'zi versiyalarida hatto PHPda ham dastur",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "oxirgi variantlarida Java da,ba'zi versiyalarida hatto PHPda ham dastur"
+  },
+  {
+   "kind": "command",
+   "page": 83,
+   "evidence": "4. Turbo Pascal da a) tarmoqlanuvchi operator, b) sikl operatori",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "operator",
+   "statement": "4. Turbo Pascal da a) tarmoqlanuvchi operator, b) sikl operatori"
+  },
+  {
+   "kind": "command",
+   "page": 84,
+   "evidence": "1. File (Fayl).",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "Fayl",
+   "statement": "1. File (Fayl)."
+  },
+  {
+   "kind": "command",
+   "page": 84,
+   "evidence": "Ikkinchi muhimoynabudasturkodi(aslida dastur matni)oynasi bo'lib,",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "Ikkinchi muhimoynabudasturkodi(aslida dastur matni)oynasi bo'lib,"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "Dastur kodi oynasida dasturchi qiladigan asosiy ish boshqarish",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "Dastur",
+   "statement": "Dastur kodi oynasida dasturchi qiladigan asosiy ish boshqarish"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "berganida dastur unga qanday javob berishi kerakliginiko'rsatib berishdir.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "berganida dastur unga qanday javob berishi kerakliginiko'rsatib berishdir."
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "Pascal da yaratilgan dasturni saqlash uchun bitta fayl yetarli va unda",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "fayl",
+   "statement": "Pascal da yaratilgan dasturni saqlash uchun bitta fayl yetarli va unda"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "4. Turbo Pascal da standart funksiya va protsedura qatnashgan ikkita",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "funksiya",
+   "statement": "4. Turbo Pascal da standart funksiya va protsedura qatnashgan ikkita"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "dastur tuzing.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "5. Turbo Pascal da yangi funksiya va protsedura qatnashgan ikkita",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "funksiya",
+   "statement": "5. Turbo Pascal da yangi funksiya va protsedura qatnashgan ikkita"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "(Fayl)bo'limining New (Yangi)bandini va hosil bo'lgan yangi menyuning",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "Fayl",
+   "statement": "(Fayl)bo'limining New (Yangi)bandini va hosil bo'lgan yangi menyuning"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "File (fayl)bo'limida joylashgan,Ular",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "fayl",
+   "statement": "File (fayl)bo'limida joylashgan,Ular"
+  },
+  {
+   "kind": "command",
+   "page": 89,
+   "evidence": "Ilovaniasosiy menyuningFile(Fayl)",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "Fayl",
+   "statement": "Ilovaniasosiy menyuningFile(Fayl)"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "1.3. Asosiy menyuning fayl bo'limidagi Close all (barchasini yop)",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "fayl",
+   "statement": "1.3. Asosiy menyuning fayl bo'limidagi Close all (barchasini yop)"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "Natijada ekranda dastur kodi oynasi paydo bo'ladi.Uning kursor turgan",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "Natijada ekranda dastur kodi oynasi paydo bo'ladi.Uning kursor turgan"
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "If Fornl.Width<6oo then begin",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "If",
+   "statement": "If Fornl.Width<6oo then begin"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "Buttonl tugmasini ikki marta bosib, dastur kodi oynasini chaqiramiz va",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "Buttonl tugmasini ikki marta bosib, dastur kodi oynasini chaqiramiz va"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "If Forml.Width<600 then begin",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "If",
+   "statement": "If Forml.Width<600 then begin"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "Forml.Height:=Forml.Height+9; End else",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "else",
+   "statement": "Forml.Height:=Forml.Height+9; End else"
+  },
+  {
+   "kind": "command",
+   "page": 97,
+   "evidence": "dastur kodi oynasining kursor turgan joyiga quyidagi operatorlarni",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "dastur kodi oynasining kursor turgan joyiga quyidagi operatorlarni"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "If Forml.Width<6oo then",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "If",
+   "statement": "If Forml.Width<6oo then"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "Forml.Height:-Forml.Height+9;End else",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "else",
+   "statement": "Forml.Height:-Forml.Height+9;End else"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "If Forml.width>4o0 then",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "If",
+   "statement": "If Forml.width>4o0 then"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "if Forml.Width<6oo then Buttonl.Enabled:-True;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "if Forml.Width<6oo then Buttonl.Enabled:-True;"
+  },
+  {
+   "kind": "command",
+   "page": 104,
+   "evidence": "Buttonl.Visible:-Falseiend else",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "else",
+   "statement": "Buttonl.Visible:-Falseiend else"
+  },
+  {
+   "kind": "command",
+   "page": 104,
+   "evidence": "to'g'ri bo'lsa, u holda uchinchi satrdagi operator uchinchi maydonchaga",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "operator",
+   "statement": "to'g'ri bo'lsa, u holda uchinchi satrdagi operator uchinchi maydonchaga"
+  },
+  {
+   "kind": "command",
+   "page": 105,
+   "evidence": "1.1. Delphini ishga tushiring va asosiy menyuning fayl bo'limidagi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "fayl",
+   "statement": "1.1. Delphini ishga tushiring va asosiy menyuning fayl bo'limidagi"
+  },
+  {
+   "kind": "command",
+   "page": 107,
+   "evidence": "Ilova oynasidagi Buttonlni ikki marta bosib, hosil bo'lgan dastur kodi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "Ilova oynasidagi Buttonlni ikki marta bosib, hosil bo'lgan dastur kodi"
+  },
+  {
+   "kind": "command",
+   "page": 108,
+   "evidence": "O'zgaruvchilar dastur matniga qanday kiritilishini eslash uchun dastur kodi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "O'zgaruvchilar dastur matniga qanday kiritilishini eslash uchun dastur kodi"
+  },
+  {
+   "kind": "command",
+   "page": 108,
+   "evidence": "oynasi va undagi dastur matni bilan yaqindan tanishib chiqamiz.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "oynasi va undagi dastur matni bilan yaqindan tanishib chiqamiz."
+  },
+  {
+   "kind": "command",
+   "page": 108,
+   "evidence": "ekranda dastur matni oynasi paydo bo'ladi. Undagi yozuvlar bilan",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "ekranda dastur matni oynasi paydo bo'ladi. Undagi yozuvlar bilan"
+  },
+  {
+   "kind": "command",
+   "page": 109,
+   "evidence": "s:=o;for i:-mton dos:=s+i;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "for",
+   "statement": "s:=o;for i:-mton dos:=s+i;"
+  },
+  {
+   "kind": "command",
+   "page": 109,
+   "evidence": "qiymat: 0 beriladi. Yettinchi satrdagi sikl kerakli yigindini topadi.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "sikl",
+   "statement": "qiymat: 0 beriladi. Yettinchi satrdagi sikl kerakli yigindini topadi."
+  },
+  {
+   "kind": "command",
+   "page": 109,
+   "evidence": "oynasiga chiqariladi. To'qqizinchi satrdagi operator protsedura tugaganini",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "operator",
+   "statement": "oynasiga chiqariladi. To'qqizinchi satrdagi operator protsedura tugaganini"
+  },
+  {
+   "kind": "command",
+   "page": 112,
+   "evidence": "lar dastur (ilova) boshida",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "lar dastur (ilova) boshida"
+  },
+  {
+   "kind": "command",
+   "page": 113,
+   "evidence": "Natijada ekranda dastur ilovasi oynasi va undaTFormlFormCreate",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "Natijada ekranda dastur ilovasi oynasi va undaTFormlFormCreate"
+  },
+  {
+   "kind": "command",
+   "page": 113,
+   "evidence": "tavsiflash operatorini,undan keyin for i:-0to 4do n[i]:-0; sikl operatorini",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "for",
+   "statement": "tavsiflash operatorini,undan keyin for i:-0to 4do n[i]:-0; sikl operatorini"
+  },
+  {
+   "kind": "command",
+   "page": 113,
+   "evidence": "if Checkbox4.Checked then n[4]-n[4]+1;Checkbox4.Cbecked-False;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "if Checkbox4.Checked then n[4]-n[4]+1;Checkbox4.Cbecked-False;"
+  },
+  {
+   "kind": "command",
+   "page": 114,
+   "evidence": "Keyingi to'rtta if operatorining har biri CheckBox larda bayroqchalar",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "Keyingi to'rtta if operatorining har biri CheckBox larda bayroqchalar"
+  },
+  {
+   "kind": "command",
+   "page": 119,
+   "evidence": "I: Radiogrouplanteindexr if i>io then nlifll:-m(i+ilfi:",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "I: Radiogrouplanteindexr if i>io then nlifll:-m(i+ilfi:"
+  },
+  {
+   "kind": "command",
+   "page": 119,
+   "evidence": "bosilganda) ikkinchi qatordagi operator yordamida yangi o'zgaruvchi: j ni",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "operator",
+   "statement": "bosilganda) ikkinchi qatordagi operator yordamida yangi o'zgaruvchi: j ni"
+  },
+  {
+   "kind": "command",
+   "page": 124,
+   "evidence": "Buttonl obyektini ikki marta bosib, dastur kodi oynasini chaqiramiz va",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "Buttonl obyektini ikki marta bosib, dastur kodi oynasini chaqiramiz va"
+  },
+  {
+   "kind": "command",
+   "page": 124,
+   "evidence": "if i>-0 then begin",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "if i>-0 then begin"
+  },
+  {
+   "kind": "command",
+   "page": 130,
+   "evidence": "for. in to n+k do. begin",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "for",
+   "statement": "for. in to n+k do. begin"
+  },
+  {
+   "kind": "command",
+   "page": 130,
+   "evidence": "if i mod lo then",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "if i mod lo then"
+  },
+  {
+   "kind": "command",
+   "page": 130,
+   "evidence": "If b then Memol-rines add(intnostr(l) l:",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "If",
+   "statement": "If b then Memol-rines add(intnostr(l) l:"
+  },
+  {
+   "kind": "command",
+   "page": 133,
+   "evidence": "Qalam stilini o'zgartiruvchi operator",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "operator",
+   "statement": "Qalam stilini o'zgartiruvchi operator"
+  },
+  {
+   "kind": "command",
+   "page": 135,
+   "evidence": "kiritamiz.Bunday buyruq hozircha yo'q, shuning uchun shu nomdagi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "buyruq",
+   "statement": "kiritamiz.Bunday buyruq hozircha yo'q, shuning uchun shu nomdagi"
+  },
+  {
+   "kind": "command",
+   "page": 136,
+   "evidence": "for i:=l ton do begin",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "for",
+   "statement": "for i:=l ton do begin"
+  },
+  {
+   "kind": "command",
+   "page": 136,
+   "evidence": "for i:=l to n-l do for j:=i+l to n do begin",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "for",
+   "statement": "for i:=l to n-l do for j:=i+l to n do begin"
+  },
+  {
+   "kind": "command",
+   "page": 136,
+   "evidence": "Birinchi qismda to'rtta operator bo'lib, ulardan birinchisi aylana radiusini",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "operator",
+   "statement": "Birinchi qismda to'rtta operator bo'lib, ulardan birinchisi aylana radiusini"
+  },
+  {
+   "kind": "command",
+   "page": 136,
+   "evidence": "rasm balandligining yarmiga teng qilib oladi. Ikkinchi operator chiziqlar",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "operator",
+   "statement": "rasm balandligining yarmiga teng qilib oladi. Ikkinchi operator chiziqlar"
+  },
+  {
+   "kind": "command",
+   "page": 136,
+   "evidence": "qizil rangda chizilishini ta'minlaydi.Uchinchi operator chizishdan oldin",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "operator",
+   "statement": "qizil rangda chizilishini ta'minlaydi.Uchinchi operator chizishdan oldin"
+  },
+  {
+   "kind": "command",
+   "page": 136,
+   "evidence": "rasmni tozalab tashlaydi. To'rtinchi operator ko'pburchakning nechta",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "operator",
+   "statement": "rasmni tozalab tashlaydi. To'rtinchi operator ko'pburchakning nechta"
+  },
+  {
+   "kind": "command",
+   "page": 136,
+   "evidence": "Ikkinchi qismda faqat bitta sikl operatori bor. Unda ko'pburchak",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "sikl",
+   "statement": "Ikkinchi qismda faqat bitta sikl operatori bor. Unda ko'pburchak"
+  },
+  {
+   "kind": "command",
+   "page": 136,
+   "evidence": "Uchinchi qismda hambitta ichma-ich joylashgan sikl operatori bo'lib,u",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "sikl",
+   "statement": "Uchinchi qismda hambitta ichma-ich joylashgan sikl operatori bo'lib,u"
+  },
+  {
+   "kind": "command",
+   "page": 140,
+   "evidence": "bo'lib, uning qiymati kompyuterning soati bu funksiya ishga tushgandagi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "funksiya",
+   "statement": "bo'lib, uning qiymati kompyuterning soati bu funksiya ishga tushgandagi"
+  },
+  {
+   "kind": "command",
+   "page": 140,
+   "evidence": "Ikkinchi funksiya TimeToStr (Time to String vaqt turidan matn satri",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "funksiya",
+   "statement": "Ikkinchi funksiya TimeToStr (Time to String vaqt turidan matn satri"
+  },
+  {
+   "kind": "command",
+   "page": 141,
+   "evidence": "TF orml.TimerlTimer protsedurasiga quyidagi dastur kodini kiritamiz:",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "TF orml.TimerlTimer protsedurasiga quyidagi dastur kodini kiritamiz:"
+  },
+  {
+   "kind": "command",
+   "page": 141,
+   "evidence": "bo'lsa, to'rtinchi satrdagi operator Tirmer ishini to'xtatadi, beshinchi satrda",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "operator",
+   "statement": "bo'lsa, to'rtinchi satrdagi operator Tirmer ishini to'xtatadi, beshinchi satrda"
+  },
+  {
+   "kind": "command",
+   "page": 141,
+   "evidence": "satrdagi operator ilova oynasini yopadi va ilova o'z ishini tugatadi.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "operator",
+   "statement": "satrdagi operator ilova oynasini yopadi va ilova o'z ishini tugatadi."
+  },
+  {
+   "kind": "command",
+   "page": 142,
+   "evidence": "if Forml. Timerl.Enabled =True then",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "if Forml. Timerl.Enabled =True then"
+  },
+  {
+   "kind": "command",
+   "page": 142,
+   "evidence": "Forml.Buttonl.Caption:-'stop'else",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "else",
+   "statement": "Forml.Buttonl.Caption:-'stop'else"
+  },
+  {
+   "kind": "command",
+   "page": 142,
+   "evidence": "if Forml.SpinEditl.Value>4o",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "if Forml.SpinEditl.Value>4o"
+  },
+  {
+   "kind": "command",
+   "page": 144,
+   "evidence": "If 1mod 12 -7 then",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "If",
+   "statement": "If 1mod 12 -7 then"
+  },
+  {
+   "kind": "command",
+   "page": 148,
+   "evidence": "for if-lo downto 1 do",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "for",
+   "statement": "for if-lo downto 1 do"
+  },
+  {
+   "kind": "command",
+   "page": 149,
+   "evidence": "tugmasini ikki marta bosib, dastur kodiga quyidagi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "tugmasini ikki marta bosib, dastur kodiga quyidagi"
+  },
+  {
+   "kind": "command",
+   "page": 150,
+   "evidence": "operatorini dastur kodi oynasida var Forml:TForml; dan keyinga",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "dastur",
+   "statement": "operatorini dastur kodi oynasida var Forml:TForml; dan keyinga"
+  },
+  {
+   "kind": "command",
+   "page": 150,
+   "evidence": "ning boshqa obyektlardan bo'sh qismini ikki marta bosamiz. Dastur",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "Dastur",
+   "statement": "ning boshqa obyektlardan bo'sh qismini ikki marta bosamiz. Dastur"
+  },
+  {
+   "kind": "command",
+   "page": 151,
+   "evidence": "if not CheckBoxl.Checked then",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "if not CheckBoxl.Checked then"
+  },
+  {
+   "kind": "command",
+   "page": 151,
+   "evidence": "if x>Imagel.Width then",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "if x>Imagel.Width then"
+  },
+  {
+   "kind": "command",
+   "page": 151,
+   "evidence": "if x<o thenbegin x:=-x,dx:=-dxiend;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "if x<o thenbegin x:=-x,dx:=-dxiend;"
+  },
+  {
+   "kind": "command",
+   "page": 151,
+   "evidence": "if y>Imagel,Height then",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "if y>Imagel,Height then"
+  },
+  {
+   "kind": "command",
+   "page": 151,
+   "evidence": "if yo thenbegin y:--yidy:=-dyiendi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "if",
+   "statement": "if yo thenbegin y:--yidy:=-dyiendi"
+  },
+  {
+   "kind": "command",
+   "page": 157,
+   "evidence": "7-dars.Funksiya argumenti oynasi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "name": "Funksiya",
+   "statement": "7-dars.Funksiya argumenti oynasi"
+  }
+ ]
+}

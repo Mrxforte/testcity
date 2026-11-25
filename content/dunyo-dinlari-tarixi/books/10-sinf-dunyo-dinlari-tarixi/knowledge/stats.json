@@ -3,28 +3,31 @@
  "subject": "dunyo-dinlari-tarixi",
  "grade": 10,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 18,
  "pages": 137,
- "entities": 53,
+ "entities": 121,
  "entities_by_kind": {
   "concept": 8,
   "event": 7,
   "person": 7,
   "rule": 10,
-  "term": 6,
-  "topic": 15
+  "section": 18,
+  "term": 53,
+  "topic": 18
  },
- "relations": 38,
+ "relations": 156,
  "relations_by_type": {
-  "in_topic": 38
+  "defined_in": 53,
+  "in_topic": 103
  },
- "seeds": 2,
+ "seeds": 84,
  "seeds_by_template": {
-  "term_definition": 2
+  "definition_term": 42,
+  "term_definition": 42
  },
- "quiz_items": 243,
+ "quiz_items": 247,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 15
+ "topics_covered": 18
 }

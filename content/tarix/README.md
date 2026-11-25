@@ -5,7 +5,7 @@ Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Ar
 
 Fan turi: gumanitar fan (voqea, shaxs, sana, qoida, tushuncha).
 
-**Holat:** `questions` · **Kitoblar:** 11 (0 tayyor) · **Bet:** 1730 · **Chunk:** 381
+**Holat:** `questions` · **Kitoblar:** 11 (11 tayyor) · **Bet:** 1730 · **Chunk:** 381
 
 ```
 content/tarix/
@@ -21,19 +21,19 @@ content/tarix/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `10-sinf_Jahon_tarixi` | 2017 | 144 | 22 | 0.15 | 0.15 | 6 | 516 | — |
-| `10-sinf_Ozbekiston_tarixi` | 2017 | 144 | 28 | 0.19 | 0.19 | 6 | 654 | — |
-| `11-sinf_Jahon_tarixi` | 2018 | 144 | 29 | 0.20 | 0.20 | 6 | 678 | — |
-| `11-sinf_Ozbekiston_tarixi` | 2018 | 144 | 22 | 0.15 | 0.15 | 6 | 524 | — |
-| `6-sinf_Qadimgi_dunyo_tarixi` | 2017 | 192 | 44 | 0.23 | 0.23 | 6 | 988 | — |
-| `7-sinf_Jahon_tarixi` | 2017 | 161 | 44 | 0.27 | 0.27 | 6 | 1049 | — |
-| `7-sinf_Ozbekiston_tarixi` | 2017 | 161 | 42 | 0.26 | 0.26 | 6 | 1000 | — |
-| `8-sinf_Jahon_tarixi` | 2019 | 160 | 32 | 0.20 | 0.20 | 6 | 768 | — |
-| `8-sinf_Ozbekiston_tarixi` | 2023 | 160 | 40 | 0.25 | 0.25 | 6 | 941 | — |
-| `9-sinf_Jahon_tarixi` | 2019 | 160 | 41 | 0.26 | 0.26 | 6 | 966 | — |
-| `9-sinf_Ozbekiston_tarixi` | 2019 | 160 | 37 | 0.23 | 0.23 | 6 | 850 | — |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `10-sinf_Jahon_tarixi` | 2017 | 144 | 22 | 0.15 | 0.15 | 1.00 | 6 | 516 | ✅ |
+| `10-sinf_Ozbekiston_tarixi` | 2017 | 144 | 28 | 0.19 | 0.19 | 1.00 | 6 | 654 | ✅ |
+| `11-sinf_Jahon_tarixi` | 2018 | 144 | 29 | 0.20 | 0.20 | 1.00 | 6 | 678 | ✅ |
+| `11-sinf_Ozbekiston_tarixi` | 2018 | 144 | 22 | 0.15 | 0.15 | 1.00 | 6 | 524 | ✅ |
+| `6-sinf_Qadimgi_dunyo_tarixi` | 2017 | 192 | 44 | 0.23 | 0.23 | 0.95 | 6 | 988 | ✅ |
+| `7-sinf_Jahon_tarixi` | 2017 | 161 | 44 | 0.27 | 0.27 | 1.00 | 6 | 1049 | ✅ |
+| `7-sinf_Ozbekiston_tarixi` | 2017 | 161 | 42 | 0.26 | 0.26 | 1.00 | 6 | 1000 | ✅ |
+| `8-sinf_Jahon_tarixi` | 2019 | 160 | 32 | 0.20 | 0.20 | 1.00 | 6 | 768 | ✅ |
+| `8-sinf_Ozbekiston_tarixi` | 2023 | 160 | 40 | 0.25 | 0.25 | 1.00 | 6 | 941 | ✅ |
+| `9-sinf_Jahon_tarixi` | 2019 | 160 | 41 | 0.26 | 0.26 | 1.00 | 6 | 966 | ✅ |
+| `9-sinf_Ozbekiston_tarixi` | 2019 | 160 | 37 | 0.23 | 0.23 | 1.00 | 6 | 850 | ✅ |
 
 ## Fakt turlari
 

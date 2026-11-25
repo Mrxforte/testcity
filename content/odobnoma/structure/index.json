@@ -6,6 +6,48 @@
  "min_fact_kinds": 5,
  "books": [
   {
+   "book": "1-sinf-odobnoma",
+   "grade": 1,
+   "year": 2019,
+   "edition": null,
+   "pages": 64,
+   "page_coverage": 0.4219,
+   "text_page_coverage": 0.4262,
+   "section_coverage": 1.0,
+   "fact_kinds": 5,
+   "chunks": 8,
+   "chars": 23586,
+   "ready": true
+  },
+  {
+   "book": "2-sinf-odobnoma",
+   "grade": 2,
+   "year": 2018,
+   "edition": 4,
+   "pages": 80,
+   "page_coverage": 0.5875,
+   "text_page_coverage": 0.5875,
+   "section_coverage": 1.0,
+   "fact_kinds": 6,
+   "chunks": 10,
+   "chars": 46172,
+   "ready": true
+  },
+  {
+   "book": "3-sinf-odobnoma",
+   "grade": 3,
+   "year": 2019,
+   "edition": 4,
+   "pages": 96,
+   "page_coverage": 0.6771,
+   "text_page_coverage": 0.6842,
+   "section_coverage": 1.0,
+   "fact_kinds": 6,
+   "chunks": 12,
+   "chars": 74609,
+   "ready": true
+  },
+  {
    "book": "4-sinf-odobnoma",
    "grade": 4,
    "year": 2017,
@@ -13,6 +55,7 @@
    "pages": 96,
    "page_coverage": 0.7604,
    "text_page_coverage": 0.7766,
+   "section_coverage": 1.0,
    "fact_kinds": 7,
    "chunks": 12,
    "chars": 102935,
@@ -20,10 +63,10 @@
   }
  ],
  "totals": {
-  "books": 1,
-  "pages": 96,
-  "chunks": 12,
-  "chars": 102935,
-  "ready_books": 1
+  "books": 4,
+  "pages": 336,
+  "chunks": 42,
+  "chars": 247302,
+  "ready_books": 4
  }
 }

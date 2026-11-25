@@ -6,41 +6,49 @@
  "source": {
   "file": "source/Tasviriy-sanat.txt",
   "pages": 80,
-  "chars": 3671
+  "chars": 107713
  },
  "layers": {
   "facts": {
-   "records": 0,
-   "kinds": {},
-   "kinds_total": 0,
-   "pages_with_facts": 0
+   "records": 253,
+   "kinds": {
+    "definition": 6,
+    "exercise": 70,
+    "figure": 105,
+    "material": 23,
+    "section": 10,
+    "technique": 35,
+    "tool": 4
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 77
   },
   "knowledge": {
-   "entities": 0,
-   "relations": 0,
-   "seeds": 0,
-   "quiz_items": 0
+   "entities": 56,
+   "relations": 52,
+   "seeds": 3,
+   "quiz_items": 175
   }
  },
  "chunks": {
-  "unit": "page_band",
+  "unit": "section",
   "count": 10,
   "file": "structure/chunks.jsonl",
-  "with_text": false
+  "with_text": true
  },
  "coverage": {
-  "page_coverage": 0.0,
-  "text_page_coverage": 0.0,
-  "fact_kind_coverage": 0.0,
+  "page_coverage": 0.9625,
+  "text_page_coverage": 0.961,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 1.0,
+  "fact_kind_coverage": 0.875,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5
  },
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
-  "ready": false,
-  "blocked": "no_text_layer"
+  "ready": true
  },
- "quality": "no_text_layer",
  "edition": {
   "year": 2017,
   "edition": 3,

@@ -21,18 +21,18 @@ content/iqtisod/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `11-sinf-tadbirkorlik` | 2018 | 144 | 18 | 0.96 | 0.96 | 7 | 819 | ✅ |
-| `8-sinf-iqtisodiy-bilim-asoslari` | 2019 | 160 | 20 | 0.95 | 0.95 | 7 | 1359 | ✅ |
-| `9-sinf-iqtisodiy-bilimlar` | 2019 | 160 | 20 | 0.93 | 0.93 | 7 | 1184 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `11-sinf-tadbirkorlik` | 2018 | 144 | 18 | 0.96 | 0.96 | 1.00 | 7 | 817 | ✅ |
+| `8-sinf-iqtisodiy-bilim-asoslari` | 2019 | 160 | 20 | 0.95 | 0.95 | 1.00 | 7 | 1358 | ✅ |
+| `9-sinf-iqtisodiy-bilimlar` | 2019 | 160 | 20 | 0.93 | 0.93 | 1.00 | 7 | 1183 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
 | `exercise` | 1631 | number, task |
-| `process` | 997 | name, statement |
+| `process` | 993 | name, statement |
 | `definition` | 490 | definition, term |
 | `law` | 118 | name, statement |
 | `section` | 58 | number, title |
@@ -41,9 +41,9 @@ content/iqtisod/
 
 ## Bilim grafi
 
-- entities: 189
-- relations: 140
-- seeds: 146 (definition_term, term_definition)
+- entities: 629
+- relations: 1003
+- seeds: 810 (definition_term, term_definition)
 
 ## Buyruqlar
 

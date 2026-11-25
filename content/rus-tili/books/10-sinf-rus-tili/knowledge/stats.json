@@ -6,22 +6,22 @@
  "topic_quality": "sections",
  "topics": 24,
  "pages": 185,
- "entities": 1423,
+ "entities": 1337,
  "entities_by_kind": {
-  "caption": 23,
+  "caption": 21,
   "dialogue": 9,
   "exercise": 470,
   "passage": 82,
   "rule": 3,
   "section": 24,
   "topic": 24,
-  "vocabulary": 788
+  "vocabulary": 704
  },
- "relations": 2190,
+ "relations": 2020,
  "relations_by_type": {
-  "defined_in": 788,
+  "defined_in": 704,
   "explains": 3,
-  "in_topic": 1399
+  "in_topic": 1313
  },
  "seeds": 0,
  "seeds_by_template": {},

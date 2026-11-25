@@ -6,71 +6,89 @@
    "subject": "chizmachilik",
    "grade": 8,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 12,
    "pages": 89,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
-   "seeds": 0,
-   "seeds_by_template": {},
-   "quiz_items": 0,
+   "entities": 114,
+   "entities_by_kind": {
+    "material": 4,
+    "rule": 8,
+    "section": 12,
+    "technique": 22,
+    "term": 51,
+    "tool": 5,
+    "topic": 12
+   },
+   "relations": 153,
+   "relations_by_type": {
+    "defined_in": 51,
+    "in_topic": 102
+   },
+   "seeds": 72,
+   "seeds_by_template": {
+    "definition_term": 36,
+    "term_definition": 36
+   },
+   "quiz_items": 743,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 12
   },
   "9-sinf-chizmachilik": {
    "book": "9-sinf-chizmachilik",
    "subject": "chizmachilik",
    "grade": 9,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 14,
    "pages": 105,
-   "entities": 49,
+   "entities": 95,
    "entities_by_kind": {
     "material": 5,
     "rule": 3,
-    "technique": 5,
-    "term": 22,
+    "section": 14,
+    "technique": 18,
+    "term": 39,
     "tool": 2,
-    "topic": 12
+    "topic": 14
    },
-   "relations": 37,
+   "relations": 120,
    "relations_by_type": {
-    "in_topic": 37
+    "defined_in": 39,
+    "in_topic": 81
    },
-   "seeds": 38,
+   "seeds": 66,
    "seeds_by_template": {
-    "definition_term": 19,
-    "term_definition": 19
+    "definition_term": 33,
+    "term_definition": 33
    },
-   "quiz_items": 641,
+   "quiz_items": 639,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 12
+   "topics_covered": 14
   }
  },
  "totals": {
   "books": 2,
-  "entities": 49,
-  "relations": 37,
-  "seeds": 38,
+  "entities": 209,
+  "relations": 273,
+  "seeds": 138,
   "entities_by_kind": {
-   "material": 5,
-   "rule": 3,
-   "technique": 5,
-   "term": 22,
-   "tool": 2,
-   "topic": 12
+   "material": 9,
+   "rule": 11,
+   "section": 26,
+   "technique": 40,
+   "term": 90,
+   "tool": 7,
+   "topic": 26
   },
   "relations_by_type": {
-   "in_topic": 37
+   "defined_in": 90,
+   "in_topic": 183
   },
   "seeds_by_template": {
-   "definition_term": 19,
-   "term_definition": 19
+   "definition_term": 69,
+   "term_definition": 69
   },
   "reference_elements": 0,
   "reference_seeds": 0

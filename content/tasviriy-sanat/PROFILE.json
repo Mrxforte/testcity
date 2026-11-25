@@ -2,7 +2,7 @@
   "code": "tasviriy-sanat",
   "name": "Tasviriy-Sanat",
   "version": "1.0.0",
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "status": "questions",
   "category": "natural",
   "catalog_subject": "tasviriy-sanat",
@@ -184,12 +184,7 @@
     ]
   },
   "quality": {
-    "ocr_books": [
-      "1-sinf-tasviriy-sanat",
-      "2-sinf-tasviriy-sanat",
-      "6-sinf-tasviriy-sanat",
-      "7-sinf-tasviriy-sanat"
-    ],
+    "ocr_books": [],
     "notes": [
       "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-tasviriy-sanat, 2-sinf-tasviriy-sanat, 6-sinf-tasviriy-sanat, 7-sinf-tasviriy-sanat. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
     ]

@@ -1,0 +1,4497 @@
+{
+ "book": "8-sinf-algebra",
+ "kind": "formula",
+ "count": 449,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 2,
+   "evidence": "UO*K512(075.3)=512.133",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "UO*K512(075.3)=512.133",
+   "lhs": "UO*K512(075.3)",
+   "rhs": "512.133"
+  },
+  {
+   "kind": "formula",
+   "page": 3,
+   "evidence": "1)S=2(ab+ac+bc),bunda a=5,h=4, c=10;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1)S=2(ab+ac+bc),bunda a=5,h=4, c=10;",
+   "lhs": "1)S",
+   "rhs": "2(ab+ac+bc),bunda a=5,h=4, c=10;"
+  },
+  {
+   "kind": "formula",
+   "page": 3,
+   "evidence": "1) 2x+15= 3x -11;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) 2x+15= 3x -11;",
+   "lhs": "1) 2x+15",
+   "rhs": "3x -11;"
+  },
+  {
+   "kind": "formula",
+   "page": 3,
+   "evidence": "2) 7-5x= x-2;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 7-5x= x-2;",
+   "lhs": "2) 7-5x",
+   "rhs": "x-2;"
+  },
+  {
+   "kind": "formula",
+   "page": 3,
+   "evidence": "3) 2(x -3) = 3(2 - x);",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 2(x -3) = 3(2 - x);",
+   "lhs": "3) 2(x -3)",
+   "rhs": "3(2 - x);"
+  },
+  {
+   "kind": "formula",
+   "page": 3,
+   "evidence": "4) -3(4 - x) = 2(x- 5).",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) -3(4 - x) = 2(x- 5).",
+   "lhs": "4) -3(4 - x)",
+   "rhs": "2(x- 5)."
+  },
+  {
+   "kind": "formula",
+   "page": 3,
+   "evidence": "6. 1) 3,2x+1,8x=6x-3,5;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6. 1) 3,2x+1,8x=6x-3,5;",
+   "lhs": "6. 1) 3,2x+1,8x",
+   "rhs": "6x-3,5;"
+  },
+  {
+   "kind": "formula",
+   "page": 3,
+   "evidence": "2) 7,5x-2,5x= 7x-10;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 7,5x-2,5x= 7x-10;",
+   "lhs": "2) 7,5x-2,5x",
+   "rhs": "7x-10;"
+  },
+  {
+   "kind": "formula",
+   "page": 3,
+   "evidence": "3) 0.5 (0,4x -8)= 5 (0,2x -1):",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 0.5 (0,4x -8)= 5 (0,2x -1):",
+   "lhs": "3) 0.5 (0,4x -8)",
+   "rhs": "5 (0,2x -1):"
+  },
+  {
+   "kind": "formula",
+   "page": 4,
+   "evidence": "x\"y,bunda x=3, y=",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x\"y,bunda x=3, y=",
+   "lhs": "x\"y,bunda x",
+   "rhs": "3, y="
+  },
+  {
+   "kind": "formula",
+   "page": 7,
+   "evidence": "(α·3+6):3-α=α+2-α=2.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(α·3+6):3-α=α+2-α=2.",
+   "lhs": "(α·3+6):3-α",
+   "rhs": "α+2-α=2."
+  },
+  {
+   "kind": "formula",
+   "page": 8,
+   "evidence": "ifodaning qiymatini α=10, b=5 bo'lganda to-",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "ifodaning qiymatini α=10, b=5 bo'lganda to-",
+   "lhs": "ifodaning qiymatini α",
+   "rhs": "10, b=5 bo'lganda to-"
+  },
+  {
+   "kind": "formula",
+   "page": 8,
+   "evidence": "P(a,b)=30α3b?-30a*b-ab-5ab-a+12α\"b+2α=",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "P(a,b)=30α3b?-30a*b-ab-5ab-a+12α\"b+2α=",
+   "lhs": "P(a,b)",
+   "rhs": "30α3b?-30a*b-ab-5ab-a+12α\"b+2α="
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "1)3a 2b, bunda α=,b=1;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1)3a 2b, bunda α=,b=1;",
+   "lhs": "1)3a 2b, bunda α",
+   "rhs": ",b=1;"
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "3) 0,25a 4c², bunda =4,c=3;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 0,25a 4c², bunda =4,c=3;",
+   "lhs": "3) 0,25a 4c², bunda",
+   "rhs": "4,c=3;"
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "2)2a+3b,bunda a=3, b=-2;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2)2a+3b,bunda a=3, b=-2;",
+   "lhs": "2)2a+3b,bunda a",
+   "rhs": "3, b=-2;"
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "bunda a=2,b=9.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bunda a=2,b=9.",
+   "lhs": "bunda a",
+   "rhs": "2,b=9."
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "y,bunda x=8,J=-14;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "y,bunda x=8,J=-14;",
+   "lhs": "y,bunda x",
+   "rhs": "8,J=-14;"
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "y, bunda x=9, y=-10;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "y, bunda x=9, y=-10;",
+   "lhs": "y, bunda x",
+   "rhs": "9, y=-10;"
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "bunda a=4, b=-2;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bunda a=4, b=-2;",
+   "lhs": "bunda a",
+   "rhs": "4, b=-2;"
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "bunda a=3, c=-1.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bunda a=3, c=-1.",
+   "lhs": "bunda a",
+   "rhs": "3, c=-1."
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "1) x=- 0,37, =- 0,42;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x=- 0,37, =- 0,42;",
+   "lhs": "1) x",
+   "rhs": "- 0,37, =- 0,42;"
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "2) x=-2,98, J=-4,48;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x=-2,98, J=-4,48;",
+   "lhs": "2) x",
+   "rhs": "-2,98, J=-4,48;"
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "4)x=1,32,=-1,28",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4)x=1,32,=-1,28",
+   "lhs": "4)x",
+   "rhs": "1,32,=-1,28"
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "3) x=0,15, =-0,75;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x=0,15, =-0,75;",
+   "lhs": "3) x",
+   "rhs": "0,15, =-0,75;"
+  },
+  {
+   "kind": "formula",
+   "page": 10,
+   "evidence": "Toq son formulasi n=2k-1dan foydalanib.k=0,k=1,k=7,k=10",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Toq son formulasi n=2k-1dan foydalanib.k=0,k=1,k=7,k=10",
+   "lhs": "Toq son formulasi n",
+   "rhs": "2k-1dan foydalanib.k=0,k=1,k=7,k=10"
+  },
+  {
+   "kind": "formula",
+   "page": 11,
+   "evidence": "a) (a+b)(x+ y)=ax -bx+ ay+hy;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "a) (a+b)(x+ y)=ax -bx+ ay+hy;",
+   "lhs": "a) (a+b)(x+ y)",
+   "rhs": "ax -bx+ ay+hy;"
+  },
+  {
+   "kind": "formula",
+   "page": 11,
+   "evidence": "b) α(c+d)=ac-ad;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "b) α(c+d)=ac-ad;",
+   "lhs": "b) α(c+d)",
+   "rhs": "ac-ad;"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "d) a.(k+l+n)=ak+al +an",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "d) a.(k+l+n)=ak+al +an",
+   "lhs": "d) a.(k+l+n)",
+   "rhs": "ak+al +an"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "1) =, bunda α=2",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) =, bunda α=2",
+   "lhs": "1)",
+   "rhs": ", bunda α=2"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "bunda a =16, b=-3;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bunda a =16, b=-3;",
+   "lhs": "bunda a",
+   "rhs": "16, b=-3;"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "bunda b=1,5;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bunda b=1,5;",
+   "lhs": "bunda b",
+   "rhs": "1,5;"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "bunda α =2, b = 8;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bunda α =2, b = 8;",
+   "lhs": "bunda α",
+   "rhs": "2, b = 8;"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "a+l,bunda a=-3;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "a+l,bunda a=-3;",
+   "lhs": "a+l,bunda a",
+   "rhs": "-3;"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "26. 1) S=vt formuladan v ni;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "26. 1) S=vt formuladan v ni;",
+   "lhs": "26. 1) S",
+   "rhs": "vt formuladan v ni;"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "3)C=2元R formuladan R ni;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3)C=2元R formuladan R ni;",
+   "lhs": "3)C",
+   "rhs": "2元R formuladan R ni;"
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "x²-y²=(x-) (x+y);",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x²-y²=(x-) (x+y);",
+   "lhs": "x²-y²",
+   "rhs": "(x-) (x+y);"
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "2x2 -4xy+22 =2(x2 -2xy+ y2)=2 (x-y) ;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2x2 -4xy+22 =2(x2 -2xy+ y2)=2 (x-y) ;",
+   "lhs": "2x2 -4xy+22",
+   "rhs": "2(x2 -2xy+ y2)=2 (x-y) ;"
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "3x2 +6.xy+3y² =3 (x² + 2xy-y2)=3 (x+) .",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3x2 +6.xy+3y² =3 (x² + 2xy-y2)=3 (x+) .",
+   "lhs": "3x2 +6.xy+3y²",
+   "rhs": "3 (x² + 2xy-y2)=3 (x+) ."
+  },
+  {
+   "kind": "formula",
+   "page": 23,
+   "evidence": "x2 -x=x(x-1), t² -1=(×-1) (x+1).",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2 -x=x(x-1), t² -1=(×-1) (x+1).",
+   "lhs": "x2 -x",
+   "rhs": "x(x-1), t² -1=(×-1) (x+1)."
+  },
+  {
+   "kind": "formula",
+   "page": 27,
+   "evidence": "bunda α = 2;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bunda α = 2;",
+   "lhs": "bunda α",
+   "rhs": "2;"
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "y--2 funksiyaning qiymatlari y=2 funksiya qiymatlaridan faqat",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "y--2 funksiyaning qiymatlari y=2 funksiya qiymatlaridan faqat",
+   "lhs": "y--2 funksiyaning qiymatlari y",
+   "rhs": "2 funksiya qiymatlaridan faqat"
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "y- (bunda k > 0) funksiya y=I",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "y- (bunda k > 0) funksiya y=I",
+   "lhs": "y- (bunda k > 0) funksiya y",
+   "rhs": "I"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "t= 27,3-24-3600 s, r 3,84- 108.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "t= 27,3-24-3600 s, r 3,84- 108.",
+   "lhs": "t",
+   "rhs": "27,3-24-3600 s, r 3,84- 108."
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "Bitta koordinatalar tekisligida y=1 va y=x funksiyalar grafiklarini",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Bitta koordinatalar tekisligida y=1 va y=x funksiyalar grafiklarini",
+   "lhs": "Bitta koordinatalar tekisligida y",
+   "rhs": "1 va y=x funksiyalar grafiklarini"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "x2-9=(x-3)(x +3)=0, x,=3, x2= -3.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2-9=(x-3)(x +3)=0, x,=3, x2= -3.",
+   "lhs": "x2-9",
+   "rhs": "(x-3)(x +3)=0, x,=3, x2= -3."
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "2-m a s al a. x3=-8 tenglamani yeching.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2-m a s al a. x3=-8 tenglamani yeching.",
+   "lhs": "2-m a s al a. x3",
+   "rhs": "-8 tenglamani yeching."
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "x3=-8 tenglama ham faqat bitta ildizga ega: x=-y=-2.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x3=-8 tenglama ham faqat bitta ildizga ega: x=-y=-2.",
+   "lhs": "x3",
+   "rhs": "-8 tenglama ham faqat bitta ildizga ega: x=-y=-2."
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "2k Va=_2k -a=-2k Vlal",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2k Va=_2k -a=-2k Vlal",
+   "lhs": "2k Va",
+   "rhs": "_2k -a=-2k Vlal"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "3) 5x5 = -160;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 5x5 = -160;",
+   "lhs": "3) 5x5",
+   "rhs": "-160;"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "4) 2x° = 128.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 2x° = 128.",
+   "lhs": "4) 2x°",
+   "rhs": "128."
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "1) αP .α = αp-l;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) αP .α = αp-l;",
+   "lhs": "1) αP .α",
+   "rhs": "αp-l;"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "4) (ab)P = aPbp;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) (ab)P = aPbp;",
+   "lhs": "4) (ab)P",
+   "rhs": "aPbp;"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "3) (αP) =αp;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) (αP) =αp;",
+   "lhs": "3) (αP)",
+   "rhs": "αp;"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "Naml.ar =aml kn",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Naml.ar =aml kn",
+   "lhs": "Naml.ar",
+   "rhs": "aml kn"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "1) a=0,09 bo'lganda Va. a ning qiymatini;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) a=0,09 bo'lganda Va. a ning qiymatini;",
+   "lhs": "1) a",
+   "rhs": "0,09 bo'lganda Va. a ning qiymatini;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "3) b= 1,3 bo'lganda",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) b= 1,3 bo'lganda",
+   "lhs": "3) b",
+   "rhs": "1,3 bo'lganda"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "4) a=2,7 bo'lganda a.va.as",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) a=2,7 bo'lganda a.va.as",
+   "lhs": "4) a",
+   "rhs": "2,7 bo'lganda a.va.as"
+  },
+  {
+   "kind": "formula",
+   "page": 50,
+   "evidence": "4) u holda (Vx-%)=;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) u holda (Vx-%)=;",
+   "lhs": "4) u holda (Vx-%)",
+   "rhs": ";"
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "0,9 = 0,36 ga tcng.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "0,9 = 0,36 ga tcng.",
+   "lhs": "0,9",
+   "rhs": "0,36 ga tcng."
+  },
+  {
+   "kind": "formula",
+   "page": 55,
+   "evidence": "bunda a = 0,1.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bunda a = 0,1.",
+   "lhs": "bunda a",
+   "rhs": "0,1."
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "2) 2bc+2c(α-2c)= 2ac+2c(b-2c)",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 2bc+2c(α-2c)= 2ac+2c(b-2c)",
+   "lhs": "2) 2bc+2c(α-2c)",
+   "rhs": "2ac+2c(b-2c)"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "sifatida tasvirlang. Bundan foydalanib, ab-(b-2c)(a -2c)= 2ac +",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "sifatida tasvirlang. Bundan foydalanib, ab-(b-2c)(a -2c)= 2ac +",
+   "lhs": "sifatida tasvirlang. Bundan foydalanib, ab-(b-2c)(a -2c)",
+   "rhs": "2ac +"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "2) (α +b)(c-d)= ac +bc-ad -bd ;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) (α +b)(c-d)= ac +bc-ad -bd ;",
+   "lhs": "2) (α +b)(c-d)",
+   "rhs": "ac +bc-ad -bd ;"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "c²+b(α-c)+(b+d-c)c+d(a-c)=a(b+d)",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "c²+b(α-c)+(b+d-c)c+d(a-c)=a(b+d)",
+   "lhs": "c²+b(α-c)+(b+d-c)c+d(a-c)",
+   "rhs": "a(b+d)"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": "3. Ifodani soddalashtiring va uning x=2=",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3. Ifodani soddalashtiring va uning x=2=",
+   "lhs": "3. Ifodani soddalashtiring va uning x",
+   "rhs": "2="
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "/2-/3. /7 +4/3. Ko'7satma: /a.9/b=/a..b.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "/2-/3. /7 +4/3. Ko'7satma: /a.9/b=/a..b.",
+   "lhs": "/2-/3. /7 +4/3. Ko'7satma: /a.9/b",
+   "rhs": "/a..b."
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "Ko'rsatina: a.b= a-b3",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Ko'rsatina: a.b= a-b3",
+   "lhs": "Ko'rsatina: a.b",
+   "rhs": "a-b3"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "AAI= 9,74M+172,9P-4,737B+667,051,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "AAI= 9,74M+172,9P-4,737B+667,051,",
+   "lhs": "AAI",
+   "rhs": "9,74M+172,9P-4,737B+667,051,"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "360 .2 =144 (km).",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "360 .2 =144 (km).",
+   "lhs": "360 .2",
+   "rhs": "144 (km)."
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "Tekshirish:1)90+60+45=195",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Tekshirish:1)90+60+45=195",
+   "lhs": "Tekshirish:1)90+60+45",
+   "rhs": "195"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "a>b,a=b,a<b.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "a>b,a=b,a<b.",
+   "lhs": "a>b,a",
+   "rhs": "b,a<b."
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "3) a-b=(-5)4;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) a-b=(-5)4;",
+   "lhs": "3) a-b",
+   "rhs": "(-5)4;"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "6) b-α=(-2)3",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) b-α=(-2)3",
+   "lhs": "6) b-α",
+   "rhs": "(-2)3"
+  },
+  {
+   "kind": "formula",
+   "page": 72,
+   "evidence": "(a-c)-(b+c)=α+c-bc=a-b",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(a-c)-(b+c)=α+c-bc=a-b",
+   "lhs": "(a-c)-(b+c)",
+   "rhs": "α+c-bc=a-b"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "(a+c)-(b+d)=a+c-b-d =(a-b)+(c-d).",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(a+c)-(b+d)=a+c-b-d =(a-b)+(c-d).",
+   "lhs": "(a+c)-(b+d)",
+   "rhs": "a+c-b-d =(a-b)+(c-d)."
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": "()eog(q)=q- eebbezeo",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "()eog(q)=q- eebbezeo",
+   "lhs": "()eog(q)",
+   "rhs": "q- eebbezeo"
+  },
+  {
+   "kind": "formula",
+   "page": 81,
+   "evidence": "hol uchun, r = \" bo'lganda to'g'riligini isbotlaymiz.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "hol uchun, r = \" bo'lganda to'g'riligini isbotlaymiz.",
+   "lhs": "hol uchun, r",
+   "rhs": "\" bo'lganda to'g'riligini isbotlaymiz."
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "3-m as ala. Tenglamani yeching: 10* = 1.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3-m as ala. Tenglamani yeching: 10* = 1.",
+   "lhs": "3-m as ala. Tenglamani yeching: 10*",
+   "rhs": "1."
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "Berilgan tenglamani 10* = 1* ko'rinishida yozamiz.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Berilgan tenglamani 10* = 1* ko'rinishida yozamiz.",
+   "lhs": "Berilgan tenglamani 10*",
+   "rhs": "1* ko'rinishida yozamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "4- m as ala. 32 I=9 tenglamani yeching.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4- m as ala. 32 I=9 tenglamani yeching.",
+   "lhs": "4- m as ala. 32 I",
+   "rhs": "9 tenglamani yeching."
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "2) 35-2x = 1,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 35-2x = 1,",
+   "lhs": "2) 35-2x",
+   "rhs": "1,"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "214. 1) 32-y = 27;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "214. 1) 32-y = 27;",
+   "lhs": "214. 1) 32-y",
+   "rhs": "27;"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "1) 75x: 1= 49;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) 75x: 1= 49;",
+   "lhs": "1) 75x: 1",
+   "rhs": "49;"
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "Agar masalada hosil qilingan 2x+2x≥200 tengsizlikka x=50, x=51,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Agar masalada hosil qilingan 2x+2x≥200 tengsizlikka x=50, x=51,",
+   "lhs": "Agar masalada hosil qilingan 2x+2x≥200 tengsizlikka x",
+   "rhs": "50, x=51,"
+  },
+  {
+   "kind": "formula",
+   "page": 92,
+   "evidence": "4) y=-3x + 6.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) y=-3x + 6.",
+   "lhs": "4) y",
+   "rhs": "-3x + 6."
+  },
+  {
+   "kind": "formula",
+   "page": 102,
+   "evidence": "250. Bir koordinata tekisligida y=-2x-2 va y= 2-",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "250. Bir koordinata tekisligida y=-2x-2 va y= 2-",
+   "lhs": "250. Bir koordinata tekisligida y",
+   "rhs": "-2x-2 va y= 2-"
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "(- )= , I-1,5 =-(-1,5) = 1,5.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(- )= , I-1,5 =-(-1,5) = 1,5.",
+   "lhs": "(- )",
+   "rhs": ", I-1,5 =-(-1,5) = 1,5."
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "I a| =- a, agar u< 0 bo'lsu.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "I a| =- a, agar u< 0 bo'lsu.",
+   "lhs": "I a|",
+   "rhs": "- a, agar u< 0 bo'lsu."
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "bundan x= -7 - berilgan tenglamaning ildizi.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bundan x= -7 - berilgan tenglamaning ildizi.",
+   "lhs": "bundan x",
+   "rhs": "-7 - berilgan tenglamaning ildizi."
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "2)3x+2<0 bolsin.Bu holda 3x+2=-1,3x=-3,x=-1.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2)3x+2<0 bolsin.Bu holda 3x+2=-1,3x=-3,x=-1.",
+   "lhs": "2)3x+2<0 bolsin.Bu holda 3x+2",
+   "rhs": "-1,3x=-3,x=-1."
+  },
+  {
+   "kind": "formula",
+   "page": 109,
+   "evidence": "6) Ix - 4| = 4.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) Ix - 4| = 4.",
+   "lhs": "6) Ix - 4|",
+   "rhs": "4."
+  },
+  {
+   "kind": "formula",
+   "page": 109,
+   "evidence": "6) [0,5 2x= 2,5.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) [0,5 2x= 2,5.",
+   "lhs": "6) [0,5 2x",
+   "rhs": "2,5."
+  },
+  {
+   "kind": "formula",
+   "page": 113,
+   "evidence": "2) x = 4,82, a = 4,9;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x = 4,82, a = 4,9;",
+   "lhs": "2) x",
+   "rhs": "4,82, a = 4,9;"
+  },
+  {
+   "kind": "formula",
+   "page": 113,
+   "evidence": "1) x = 5,346, = 5,3;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x = 5,346, = 5,3;",
+   "lhs": "1) x",
+   "rhs": "5,346, = 5,3;"
+  },
+  {
+   "kind": "formula",
+   "page": 113,
+   "evidence": "3) x = 15,9, α = 16;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x = 15,9, α = 16;",
+   "lhs": "3) x",
+   "rhs": "15,9, α = 16;"
+  },
+  {
+   "kind": "formula",
+   "page": 113,
+   "evidence": "4) x = 25,08, α = 25",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x = 25,08, α = 25",
+   "lhs": "4) x",
+   "rhs": "25,08, α = 25"
+  },
+  {
+   "kind": "formula",
+   "page": 114,
+   "evidence": "t=21,5 ± 0,5.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "t=21,5 ± 0,5.",
+   "lhs": "t",
+   "rhs": "21,5 ± 0,5."
+  },
+  {
+   "kind": "formula",
+   "page": 116,
+   "evidence": "3) x=-0,61 0,12;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x=-0,61 0,12;",
+   "lhs": "3) x",
+   "rhs": "-0,61 0,12;"
+  },
+  {
+   "kind": "formula",
+   "page": 116,
+   "evidence": "4) x=-5,9 -0,2",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x=-5,9 -0,2",
+   "lhs": "4) x",
+   "rhs": "-5,9 -0,2"
+  },
+  {
+   "kind": "formula",
+   "page": 121,
+   "evidence": "312. 1)x(2x + 5) = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "312. 1)x(2x + 5) = 0;",
+   "lhs": "312. 1)x(2x + 5)",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 121,
+   "evidence": "2) x(3x - 4) = 0:",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x(3x - 4) = 0:",
+   "lhs": "2) x(3x - 4)",
+   "rhs": "0:"
+  },
+  {
+   "kind": "formula",
+   "page": 126,
+   "evidence": "18. Qo'sh tengsizlik ko'rinishida yozing: a=-1,8±0,2.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "18. Qo'sh tengsizlik ko'rinishida yozing: a=-1,8±0,2.",
+   "lhs": "18. Qo'sh tengsizlik ko'rinishida yozing: a",
+   "rhs": "-1,8±0,2."
+  },
+  {
+   "kind": "formula",
+   "page": 126,
+   "evidence": "19. Qo'sh tengsizlik ko'rinishida yozing: a=2,71 ±0,01.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "19. Qo'sh tengsizlik ko'rinishida yozing: a=2,71 ±0,01.",
+   "lhs": "19. Qo'sh tengsizlik ko'rinishida yozing: a",
+   "rhs": "2,71 ±0,01."
+  },
+  {
+   "kind": "formula",
+   "page": 127,
+   "evidence": "Bernulli tengsizligini n=2, 3 bo'lgan hol uchun isbotlang.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Bernulli tengsizligini n=2, 3 bo'lgan hol uchun isbotlang.",
+   "lhs": "Bernulli tengsizligini n",
+   "rhs": "2, 3 bo'lgan hol uchun isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 132,
+   "evidence": "x=24 ekani ravshan.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x=24 ekani ravshan.",
+   "lhs": "x",
+   "rhs": "24 ekani ravshan."
+  },
+  {
+   "kind": "formula",
+   "page": 135,
+   "evidence": "x2+ 10x-24= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2+ 10x-24= 0.",
+   "lhs": "x2+ 10x-24",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 135,
+   "evidence": "x2+10x-24=x2+12x-2x-24=",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2+10x-24=x2+12x-2x-24=",
+   "lhs": "x2+10x-24",
+   "rhs": "x2+12x-2x-24="
+  },
+  {
+   "kind": "formula",
+   "page": 135,
+   "evidence": "Bu tenglama x, =-12 va x,=2 ildizlarga ega.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Bu tenglama x, =-12 va x,=2 ildizlarga ega.",
+   "lhs": "Bu tenglama x,",
+   "rhs": "-12 va x,=2 ildizlarga ega."
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "2x2+x-1=0,5t2-10t+3=0,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2x2+x-1=0,5t2-10t+3=0,",
+   "lhs": "2x2+x-1",
+   "rhs": "0,5t2-10t+3=0,"
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "x2-25=0, 2x2=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2-25=0, 2x2=0.",
+   "lhs": "x2-25",
+   "rhs": "0, 2x2=0."
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "(x -8)(x +8) = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(x -8)(x +8) = 0.",
+   "lhs": "(x -8)(x +8)",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "xi = /64, x2 = -V64.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "xi = /64, x2 = -V64.",
+   "lhs": "xi",
+   "rhs": "/64, x2 = -V64."
+  },
+  {
+   "kind": "formula",
+   "page": 137,
+   "evidence": "2-masalaga javobni Xi,2 = ±8 kabi yozish mumkin.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2-masalaga javobni Xi,2 = ±8 kabi yozish mumkin.",
+   "lhs": "2-masalaga javobni Xi,2",
+   "rhs": "±8 kabi yozish mumkin."
+  },
+  {
+   "kind": "formula",
+   "page": 137,
+   "evidence": "x. = Va, x, =- Va.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x. = Va, x, =- Va.",
+   "lhs": "x.",
+   "rhs": "Va, x, =- Va."
+  },
+  {
+   "kind": "formula",
+   "page": 137,
+   "evidence": "x-Va)(x+Va)= 0,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x-Va)(x+Va)= 0,",
+   "lhs": "x-Va)(x+Va)",
+   "rhs": "0,"
+  },
+  {
+   "kind": "formula",
+   "page": 137,
+   "evidence": "bundan, x, = Vd, x, =-Va.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bundan, x, = Vd, x, =-Va.",
+   "lhs": "bundan, x,",
+   "rhs": "Vd, x, =-Va."
+  },
+  {
+   "kind": "formula",
+   "page": 137,
+   "evidence": "deyiladi: X1,2=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "deyiladi: X1,2=0.",
+   "lhs": "deyiladi: X1,2",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "1) 5x2-14x 1 17=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) 5x2-14x 1 17=0;",
+   "lhs": "1) 5x2-14x 1 17",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "5)-13x4-26=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5)-13x4-26=0;",
+   "lhs": "5)-13x4-26",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "4) x2+25x=0,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x2+25x=0,",
+   "lhs": "4) x2+25x",
+   "rhs": "0,"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "6) -x²-x= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) -x²-x= 0.",
+   "lhs": "6) -x²-x",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "1) = 2, b =3. c= 4;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) = 2, b =3. c= 4;",
+   "lhs": "1)",
+   "rhs": "2, b =3. c= 4;"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "3) a=1,b=-5, c= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) a=1,b=-5, c= 0;",
+   "lhs": "3) a",
+   "rhs": "1,b=-5, c= 0;"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "4) a=l,b= 0,c=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) a=l,b= 0,c=0.",
+   "lhs": "4) a",
+   "rhs": "l,b= 0,c=0."
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "1) x(x-3) = 4;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x(x-3) = 4;",
+   "lhs": "1) x(x-3)",
+   "rhs": "4;"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "2) (x -3)(α-1) = 12;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) (x -3)(α-1) = 12;",
+   "lhs": "2) (x -3)(α-1)",
+   "rhs": "12;"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "3) 3(a5)=x(x / 1) ×2;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 3(a5)=x(x / 1) ×2;",
+   "lhs": "3) 3(a5)",
+   "rhs": "x(x / 1) ×2;"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "2) x2 -x= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x2 -x= 0;",
+   "lhs": "2) x2 -x",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "4) x²-5x + 4= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x²-5x + 4= 0;",
+   "lhs": "4) x²-5x + 4",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "5) (x 1)(x / 2)=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) (x 1)(x / 2)=0;",
+   "lhs": "5) (x 1)(x / 2)",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 138,
+   "evidence": "6) (x+1)(x-3) =x?",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) (x+1)(x-3) =x?",
+   "lhs": "6) (x+1)(x-3)",
+   "rhs": "x?"
+  },
+  {
+   "kind": "formula",
+   "page": 139,
+   "evidence": "1) x²-49= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x²-49= 0;",
+   "lhs": "1) x²-49",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 139,
+   "evidence": "2) x²-121= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x²-121= 0;",
+   "lhs": "2) x²-121",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 139,
+   "evidence": "2) x² +2x=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x² +2x=0;",
+   "lhs": "2) x² +2x",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 139,
+   "evidence": "3) 3x² + 5.x = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 3x² + 5.x = 0;",
+   "lhs": "3) 3x² + 5.x",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 139,
+   "evidence": "4) 5x² =3x = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 5x² =3x = 0;",
+   "lhs": "4) 5x²",
+   "rhs": "3x = 0;"
+  },
+  {
+   "kind": "formula",
+   "page": 139,
+   "evidence": "5) x²-4x+4=0; 6) x² +6x+9=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) x²-4x+4=0; 6) x² +6x+9=0.",
+   "lhs": "5) x²-4x+4",
+   "rhs": "0; 6) x² +6x+9=0."
+  },
+  {
+   "kind": "formula",
+   "page": 139,
+   "evidence": "ax? + br = 0, b ± 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "ax? + br = 0, b ± 0.",
+   "lhs": "ax? + br",
+   "rhs": "0, b ± 0."
+  },
+  {
+   "kind": "formula",
+   "page": 140,
+   "evidence": "tcnglamani hosil qilamiz, bundan x=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "tcnglamani hosil qilamiz, bundan x=0.",
+   "lhs": "tcnglamani hosil qilamiz, bundan x",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 140,
+   "evidence": "bundan Xi,2 =±3.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bundan Xi,2 =±3.",
+   "lhs": "bundan Xi,2",
+   "rhs": "±3."
+  },
+  {
+   "kind": "formula",
+   "page": 140,
+   "evidence": "x (-3x + 5)=0",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x (-3x + 5)=0",
+   "lhs": "x (-3x + 5)",
+   "rhs": "0"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "3) 5x² =125;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 5x² =125;",
+   "lhs": "3) 5x²",
+   "rhs": "125;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "5) 4x2 - 64 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) 4x2 - 64 = 0;",
+   "lhs": "5) 4x2 - 64",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "6) x2- 27 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) x2- 27 = 0;",
+   "lhs": "6) x2- 27",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "8) 0,01x2 = 4;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "8) 0,01x2 = 4;",
+   "lhs": "8) 0,01x2",
+   "rhs": "4;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "3) 5x2 = 3x;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 5x2 = 3x;",
+   "lhs": "3) 5x2",
+   "rhs": "3x;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "4) 4x² = 0,16x;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 4x² = 0,16x;",
+   "lhs": "4) 4x²",
+   "rhs": "0,16x;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "5) 9x2 - x= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) 9x2 - x= 0;",
+   "lhs": "5) 9x2 - x",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "9) 16x² +3 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "9) 16x² +3 = 0.",
+   "lhs": "9) 16x² +3",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "8) 0,1x2 -x=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "8) 0,1x2 -x=0;",
+   "lhs": "8) 0,1x2 -x",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "355. 1) 4x² -169= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "355. 1) 4x² -169= 0;",
+   "lhs": "355. 1) 4x² -169",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "2) 25-16.r² = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 25-16.r² = 0;",
+   "lhs": "2) 25-16.r²",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "3) 2x² -16 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 2x² -16 = 0;",
+   "lhs": "3) 2x² -16",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "7) 3x² = 27;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "7) 3x² = 27;",
+   "lhs": "7) 3x²",
+   "rhs": "27;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "8) 4x² = 64;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "8) 4x² = 64;",
+   "lhs": "8) 4x²",
+   "rhs": "64;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "4) 3= 9x2-4,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 3= 9x2-4,",
+   "lhs": "4) 3",
+   "rhs": "9x2-4,"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "357. 1) 3x² + 6x = 8x2-15x;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "357. 1) 3x² + 6x = 8x2-15x;",
+   "lhs": "357. 1) 3x² + 6x",
+   "rhs": "8x2-15x;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "2) 17x² -5x=14x2 + 7x;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 17x² -5x=14x2 + 7x;",
+   "lhs": "2) 17x² -5x",
+   "rhs": "14x2 + 7x;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "3) 10x +7x² = 2x² +8x;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 10x +7x² = 2x² +8x;",
+   "lhs": "3) 10x +7x²",
+   "rhs": "2x² +8x;"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "x2 + 2x -3= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2 + 2x -3= 0.",
+   "lhs": "x2 + 2x -3",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "x² + 2x = 3,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x² + 2x = 3,",
+   "lhs": "x² + 2x",
+   "rhs": "3,"
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "x² +2x+1=3+1,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x² +2x+1=3+1,",
+   "lhs": "x² +2x+1",
+   "rhs": "3+1,"
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "(x + 1) = 4.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(x + 1) = 4.",
+   "lhs": "(x + 1)",
+   "rhs": "4."
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "x² + 6x -7= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x² + 6x -7= 0.",
+   "lhs": "x² + 6x -7",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "x2 + 6x = 7,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2 + 6x = 7,",
+   "lhs": "x2 + 6x",
+   "rhs": "7,"
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "x2 + 2·3r = 7,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2 + 2·3r = 7,",
+   "lhs": "x2 + 2·3r",
+   "rhs": "7,"
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "(x +3)2 = 16.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(x +3)2 = 16.",
+   "lhs": "(x +3)2",
+   "rhs": "16."
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "bundan x,=1, x2=-7.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bundan x,=1, x2=-7.",
+   "lhs": "bundan x,",
+   "rhs": "1, x2=-7."
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "△ 4x² -8x=-3,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "△ 4x² -8x=-3,",
+   "lhs": "△ 4x² -8x",
+   "rhs": "-3,"
+  },
+  {
+   "kind": "formula",
+   "page": 143,
+   "evidence": "△ x2 + 5x=14,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "△ x2 + 5x=14,",
+   "lhs": "△ x2 + 5x",
+   "rhs": "14,"
+  },
+  {
+   "kind": "formula",
+   "page": 143,
+   "evidence": "ax² +bx+c= 0, bunda a0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "ax² +bx+c= 0, bunda a0.",
+   "lhs": "ax² +bx+c",
+   "rhs": "0, bunda a0."
+  },
+  {
+   "kind": "formula",
+   "page": 144,
+   "evidence": "6.x² - x 2 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6.x² - x 2 = 0.",
+   "lhs": "6.x² - x 2",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "D= b2-4ac<0 bo'lsa,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "D= b2-4ac<0 bo'lsa,",
+   "lhs": "D",
+   "rhs": "b2-4ac<0 bo'lsa,"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "ax2 + bx +c= 0",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "ax2 + bx +c= 0",
+   "lhs": "ax2 + bx +c",
+   "rhs": "0"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "Bu misolda D= b2-4ac=-23<0: haqiqiy ildizlar yo'qligiga diskriminantni",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Bu misolda D= b2-4ac=-23<0: haqiqiy ildizlar yo'qligiga diskriminantni",
+   "lhs": "Bu misolda D",
+   "rhs": "b2-4ac=-23<0: haqiqiy ildizlar yo'qligiga diskriminantni"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "1) x² + 4x - 5= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x² + 4x - 5= 0;",
+   "lhs": "1) x² + 4x - 5",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "2) x2 + 4x -12 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x2 + 4x -12 = 0;",
+   "lhs": "2) x2 + 4x -12",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "3) x2 + 2x -15 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x2 + 2x -15 = 0;",
+   "lhs": "3) x2 + 2x -15",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "5) x2 -6x+3 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) x2 -6x+3 = 0;",
+   "lhs": "5) x2 -6x+3",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "6) x2 +8x - 7 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) x2 +8x - 7 = 0.",
+   "lhs": "6) x2 +8x - 7",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "361. 1) 9x²-6x-8= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "361. 1) 9x²-6x-8= 0;",
+   "lhs": "361. 1) 9x²-6x-8",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "2) 25x²-10x-3=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 25x²-10x-3=0.",
+   "lhs": "2) 25x²-10x-3",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "362. 1)x²-5x + 4= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "362. 1)x²-5x + 4= 0;",
+   "lhs": "362. 1)x²-5x + 4",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "2)x²-3x-10= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2)x²-3x-10= 0.",
+   "lhs": "2)x²-3x-10",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "2) 5x²-7x-6=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 5x²-7x-6=0.",
+   "lhs": "2) 5x²-7x-6",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "1) α=3,b=1,c=-4;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) α=3,b=1,c=-4;",
+   "lhs": "1) α",
+   "rhs": "3,b=1,c=-4;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "2) α=3,b=-0,2,c=-0,01;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) α=3,b=-0,2,c=-0,01;",
+   "lhs": "2) α",
+   "rhs": "3,b=-0,2,c=-0,01;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "3) a=7, b=-6, c=-45;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) a=7, b=-6, c=-45;",
+   "lhs": "3) a",
+   "rhs": "7, b=-6, c=-45;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "4) α=-1,b=5,c=1800",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) α=-1,b=5,c=1800",
+   "lhs": "4) α",
+   "rhs": "-1,b=5,c=1800"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "2) 2x2 - 3x +1= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 2x2 - 3x +1= 0;",
+   "lhs": "2) 2x2 - 3x +1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "4) 2x² 7x+3= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 2x² 7x+3= 0;",
+   "lhs": "4) 2x² 7x+3",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "3) 2x² + 5x -2 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 2x² + 5x -2 = 0;",
+   "lhs": "3) 2x² + 5x -2",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "5) 3x2 +11x + 6 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) 3x2 +11x + 6 = 0;",
+   "lhs": "5) 3x2 +11x + 6",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "6) 4x2 -11x + 6 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) 4x2 -11x + 6 = 0.",
+   "lhs": "6) 4x2 -11x + 6",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "367. 1) 9x²6x-1=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "367. 1) 9x²6x-1=0;",
+   "lhs": "367. 1) 9x²6x-1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "2) 16x² -8x +1 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 16x² -8x +1 = 0;",
+   "lhs": "2) 16x² -8x +1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "3) 49x² + 28x + 4 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 49x² + 28x + 4 = 0;",
+   "lhs": "3) 49x² + 28x + 4",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "4) 36x² +12x +1= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 36x² +12x +1= 0.",
+   "lhs": "4) 36x² +12x +1",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "1) 2x² -x+1=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) 2x² -x+1=0;",
+   "lhs": "1) 2x² -x+1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "2) 3x² - x+2=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 3x² - x+2=0;",
+   "lhs": "2) 3x² - x+2",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "3) 5x² + 2x +3 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 5x² + 2x +3 = 0;",
+   "lhs": "3) 5x² + 2x +3",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "4) x²- 2x+10= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x²- 2x+10= 0.",
+   "lhs": "4) x²- 2x+10",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "1) 2x² +5x-7= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) 2x² +5x-7= 0;",
+   "lhs": "1) 2x² +5x-7",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "4) 9x² -6x + 2= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 9x² -6x + 2= 0.",
+   "lhs": "4) 9x² -6x + 2",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "370. 1) 7x2-6x +2 =0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "370. 1) 7x2-6x +2 =0;",
+   "lhs": "370. 1) 7x2-6x +2",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "2) 3x²-5x + 4= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 3x²-5x + 4= 0;",
+   "lhs": "2) 3x²-5x + 4",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "3) 9x²+12x+4=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 9x²+12x+4=0;",
+   "lhs": "3) 9x²+12x+4",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "4) 4x²-20x +25= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 4x²-20x +25= 0;",
+   "lhs": "4) 4x²-20x +25",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "5) 4x² +12x+9=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) 4x² +12x+9=0;",
+   "lhs": "5) 4x² +12x+9",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "371. 1) 6x2 = 5x +1;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "371. 1) 6x2 = 5x +1;",
+   "lhs": "371. 1) 6x2",
+   "rhs": "5x +1;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "2) 5x² +1= 6x;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 5x² +1= 6x;",
+   "lhs": "2) 5x² +1",
+   "rhs": "6x;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "3) x(x-1)= 72;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x(x-1)= 72;",
+   "lhs": "3) x(x-1)",
+   "rhs": "72;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "4) x(x +1) = 56;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x(x +1) = 56;",
+   "lhs": "4) x(x +1)",
+   "rhs": "56;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "5) 2x(x + 2)=8x +3;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) 2x(x + 2)=8x +3;",
+   "lhs": "5) 2x(x + 2)",
+   "rhs": "8x +3;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "1) 5x² -8x - 4 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) 5x² -8x - 4 = 0;",
+   "lhs": "1) 5x² -8x - 4",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "2) 4x² + 4x-3= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 4x² + 4x-3= 0;",
+   "lhs": "2) 4x² + 4x-3",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "3) 8x2 - 6x +1 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 8x2 - 6x +1 = 0;",
+   "lhs": "3) 8x2 - 6x +1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "4) 5x² - 26x + 5 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 5x² - 26x + 5 = 0.",
+   "lhs": "4) 5x² - 26x + 5",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "1) x2 -16x + 48 = 0:",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x2 -16x + 48 = 0:",
+   "lhs": "1) x2 -16x + 48",
+   "rhs": "0:"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "2) x2 7x -18 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x2 7x -18 = 0;",
+   "lhs": "2) x2 7x -18",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "4) x2 +12x + 27 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x2 +12x + 27 = 0;",
+   "lhs": "4) x2 +12x + 27",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "3) x2 -15x + 56 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x2 -15x + 56 = 0;",
+   "lhs": "3) x2 -15x + 56",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "6) x2 -11x+18 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) x2 -11x+18 = 0;",
+   "lhs": "6) x2 -11x+18",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "9) x2 - 21x + 20 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "9) x2 - 21x + 20 = 0;",
+   "lhs": "9) x2 - 21x + 20",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "10)x2 - 6x - 55 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "10)x2 - 6x - 55 = 0;",
+   "lhs": "10)x2 - 6x - 55",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "12) x2100x I 99=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "12) x2100x I 99=0.",
+   "lhs": "12) x2100x I 99",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "(2ax)² +2.2ax·b +b? + 4ac -b2 =0,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(2ax)² +2.2ax·b +b? + 4ac -b2 =0,",
+   "lhs": "(2ax)² +2.2ax·b +b? + 4ac -b2",
+   "rhs": "0,"
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "(2ax +b)2 =b2_ 4ac, bundan, 2ax+b-±/b2 - 4ac.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(2ax +b)2 =b2_ 4ac, bundan, 2ax+b-±/b2 - 4ac.",
+   "lhs": "(2ax +b)2",
+   "rhs": "b2_ 4ac, bundan, 2ax+b-±/b2 - 4ac."
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "△10x² 113x3=0, 40.10x2 1 40.13x",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "△10x² 113x3=0, 40.10x2 1 40.13x",
+   "lhs": "△10x² 113x3",
+   "rhs": "0, 40.10x2 1 40.13x"
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "(20x+13) =169+120, (20x-13) =(17);20x+13-±17;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(20x+13) =169+120, (20x-13) =(17);20x+13-±17;",
+   "lhs": "(20x+13)",
+   "rhs": "169+120, (20x-13) =(17);20x+13-±17;"
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "1)12x2 - 7x +1= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1)12x2 - 7x +1= 0;",
+   "lhs": "1)12x2 - 7x +1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "2)6x2 + 5x +1 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2)6x2 + 5x +1 = 0;",
+   "lhs": "2)6x2 + 5x +1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "3) 8x2 + 7x -1= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 8x2 + 7x -1= 0;",
+   "lhs": "3) 8x2 + 7x -1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 149,
+   "evidence": "x² + px +q=0",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x² + px +q=0",
+   "lhs": "x² + px +q",
+   "rhs": "0"
+  },
+  {
+   "kind": "formula",
+   "page": 149,
+   "evidence": "x² + px +g= 0",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x² + px +g= 0",
+   "lhs": "x² + px +g",
+   "rhs": "0"
+  },
+  {
+   "kind": "formula",
+   "page": 151,
+   "evidence": "ularning yig'indisi x, I X,=6, ko'paytmasi x, X,=9.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "ularning yig'indisi x, I X,=6, ko'paytmasi x, X,=9.",
+   "lhs": "ularning yig'indisi x, I X,",
+   "rhs": "6, ko'paytmasi x, X,=9."
+  },
+  {
+   "kind": "formula",
+   "page": 151,
+   "evidence": "x x, = -12, x - xz =-p.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x x, = -12, x - xz =-p.",
+   "lhs": "x x,",
+   "rhs": "-12, x - xz =-p."
+  },
+  {
+   "kind": "formula",
+   "page": 151,
+   "evidence": "x,=4 bo'lgani uchun 4x,=- 12, bundan x,= -3,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x,=4 bo'lgani uchun 4x,=- 12, bundan x,= -3,",
+   "lhs": "x,",
+   "rhs": "4 bo'lgani uchun 4x,=- 12, bundan x,= -3,"
+  },
+  {
+   "kind": "formula",
+   "page": 151,
+   "evidence": "p= -(x, + x, )= -(4 -3)= -1.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "p= -(x, + x, )= -(4 -3)= -1.",
+   "lhs": "p",
+   "rhs": "-(x, + x, )= -(4 -3)= -1."
+  },
+  {
+   "kind": "formula",
+   "page": 152,
+   "evidence": "x, +x, =-P, x, x, =q",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x, +x, =-P, x, x, =q",
+   "lhs": "x, +x,",
+   "rhs": "-P, x, x, =q"
+  },
+  {
+   "kind": "formula",
+   "page": 152,
+   "evidence": "x2+ px I q= 0",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2+ px I q= 0",
+   "lhs": "x2+ px I q",
+   "rhs": "0"
+  },
+  {
+   "kind": "formula",
+   "page": 152,
+   "evidence": "x2 + px +q=(x-x)(x -x2)",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2 + px +q=(x-x)(x -x2)",
+   "lhs": "x2 + px +q",
+   "rhs": "(x-x)(x -x2)"
+  },
+  {
+   "kind": "formula",
+   "page": 153,
+   "evidence": "+x = 5, X = 6",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "+x = 5, X = 6",
+   "lhs": "+x",
+   "rhs": "5, X = 6"
+  },
+  {
+   "kind": "formula",
+   "page": 153,
+   "evidence": "x²-x-12= x2 - 4x +3x-12 =",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x²-x-12= x2 - 4x +3x-12 =",
+   "lhs": "x²-x-12",
+   "rhs": "x2 - 4x +3x-12 ="
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "bundan a(x, +x,)=-b, axx2 =c.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bundan a(x, +x,)=-b, axx2 =c.",
+   "lhs": "bundan a(x, +x,)",
+   "rhs": "-b, axx2 =c."
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "1) 2x2+5x-3=0 tenglama ikkita ildizga ega:",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) 2x2+5x-3=0 tenglama ikkita ildizga ega:",
+   "lhs": "1) 2x2+5x-3",
+   "rhs": "0 tenglama ikkita ildizga ega:"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "2x² + 5x-3= 2(x-号)",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2x² + 5x-3= 2(x-号)",
+   "lhs": "2x² + 5x-3",
+   "rhs": "2(x-号)"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": ")(x + 3)=(2x -1)(x + 3).",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": ")(x + 3)=(2x -1)(x + 3).",
+   "lhs": ")(x + 3)",
+   "rhs": "(2x -1)(x + 3)."
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "1) x² + 4x - 5 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x² + 4x - 5 = 0;",
+   "lhs": "1) x² + 4x - 5",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "2) x² -6x- 7 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x² -6x- 7 = 0;",
+   "lhs": "2) x² -6x- 7",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "3) x² 8x-9= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x² 8x-9= 0;",
+   "lhs": "3) x² 8x-9",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "4) x² + 6x - 40 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x² + 6x - 40 = 0;",
+   "lhs": "4) x² + 6x - 40",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "6) x² - x - 2 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) x² - x - 2 = 0.",
+   "lhs": "6) x² - x - 2",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "1) ² x-2= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) ² x-2= 0;",
+   "lhs": "1) ² x-2",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "2) x² - 5x -6= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x² - 5x -6= 0;",
+   "lhs": "2) x² - 5x -6",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "3) x² + 3x + 2 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x² + 3x + 2 = 0;",
+   "lhs": "3) x² + 3x + 2",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "4) x² + 3x - 4 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x² + 3x - 4 = 0;",
+   "lhs": "4) x² + 3x - 4",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "1) x² + 4x- 5= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x² + 4x- 5= 0;",
+   "lhs": "1) x² + 4x- 5",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "2) x² +5x+3= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x² +5x+3= 0;",
+   "lhs": "2) x² +5x+3",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "3) x² - 5x +3= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x² - 5x +3= 0;",
+   "lhs": "3) x² - 5x +3",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "4) x² - 8x - 7 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x² - 8x - 7 = 0.",
+   "lhs": "4) x² - 8x - 7",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "1) x, =3, x = -1;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x, =3, x = -1;",
+   "lhs": "1) x,",
+   "rhs": "3, x = -1;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "2) x = 2, x² = 3;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x = 2, x² = 3;",
+   "lhs": "2) x",
+   "rhs": "2, x² = 3;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "3) x, = -4, x2 =5;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x, = -4, x2 =5;",
+   "lhs": "3) x,",
+   "rhs": "-4, x2 =5;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "4) x = -3, xz = 6.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x = -3, xz = 6.",
+   "lhs": "4) x",
+   "rhs": "-3, xz = 6."
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "1) x² +5x +6= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x² +5x +6= 0;",
+   "lhs": "1) x² +5x +6",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "2)x²7x+12=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2)x²7x+12=0;",
+   "lhs": "2)x²7x+12",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "3) x2 -6x +5= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x2 -6x +5= 0;",
+   "lhs": "3) x2 -6x +5",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "4) x² +8x+7= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x² +8x+7= 0;",
+   "lhs": "4) x² +8x+7",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "5)r²-8x +15= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5)r²-8x +15= 0;",
+   "lhs": "5)r²-8x +15",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 155,
+   "evidence": "6) x2 + 2x -15 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) x2 + 2x -15 = 0.",
+   "lhs": "6) x2 + 2x -15",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "1) x2 - 2/3x-1= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x2 - 2/3x-1= 0;",
+   "lhs": "1) x2 - 2/3x-1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "2) ² - 2/5x +1= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) ² - 2/5x +1= 0;",
+   "lhs": "2) ² - 2/5x +1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "3) x² + /2x- 4 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x² + /2x- 4 = 0;",
+   "lhs": "3) x² + /2x- 4",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "4) r² - 4/7x - 4= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) r² - 4/7x - 4= 0.",
+   "lhs": "4) r² - 4/7x - 4",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "x*- 7x2 +12= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x*- 7x2 +12= 0.",
+   "lhs": "x*- 7x2 +12",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 157,
+   "evidence": "Xi.2 = ±2, X3,4 = ±V3.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Xi.2 = ±2, X3,4 = ±V3.",
+   "lhs": "Xi.2",
+   "rhs": "±2, X3,4 = ±V3."
+  },
+  {
+   "kind": "formula",
+   "page": 157,
+   "evidence": "Javo b: xi. =±2, x3.4 =±/3.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Javo b: xi. =±2, x3.4 =±/3.",
+   "lhs": "Javo b: xi.",
+   "rhs": "±2, x3.4 =±/3."
+  },
+  {
+   "kind": "formula",
+   "page": 157,
+   "evidence": "ax*+bx² +c= 0",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "ax*+bx² +c= 0",
+   "lhs": "ax*+bx² +c",
+   "rhs": "0"
+  },
+  {
+   "kind": "formula",
+   "page": 157,
+   "evidence": "x2=t belgilash bilan bu tenglama kvadrat tenglamaga keltiriladi",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2=t belgilash bilan bu tenglama kvadrat tenglamaga keltiriladi",
+   "lhs": "x2",
+   "rhs": "t belgilash bilan bu tenglama kvadrat tenglamaga keltiriladi"
+  },
+  {
+   "kind": "formula",
+   "page": 157,
+   "evidence": "9x*+5x² - 4= 0",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "9x*+5x² - 4= 0",
+   "lhs": "9x*+5x² - 4",
+   "rhs": "0"
+  },
+  {
+   "kind": "formula",
+   "page": 157,
+   "evidence": "9t² + 5t - 4 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "9t² + 5t - 4 = 0.",
+   "lhs": "9t² + 5t - 4",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 157,
+   "evidence": "ildizlarga cga, x=-1 tenglama csa haqiqiy",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "ildizlarga cga, x=-1 tenglama csa haqiqiy",
+   "lhs": "ildizlarga cga, x",
+   "rhs": "-1 tenglama csa haqiqiy"
+  },
+  {
+   "kind": "formula",
+   "page": 158,
+   "evidence": "3x-9- 4x-8= 3(x² - x-6),",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3x-9- 4x-8= 3(x² - x-6),",
+   "lhs": "3x-9- 4x-8",
+   "rhs": "3(x² - x-6),"
+  },
+  {
+   "kind": "formula",
+   "page": 158,
+   "evidence": "-x -17 = 3x2 - 3x -18,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "-x -17 = 3x2 - 3x -18,",
+   "lhs": "-x -17",
+   "rhs": "3x2 - 3x -18,"
+  },
+  {
+   "kind": "formula",
+   "page": 158,
+   "evidence": "3x² - 2x -1 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3x² - 2x -1 = 0.",
+   "lhs": "3x² - 2x -1",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 158,
+   "evidence": "bo'lganda berilgan kasrlarning maxrajlari nolga aylanx=1 va x=",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bo'lganda berilgan kasrlarning maxrajlari nolga aylanx=1 va x=",
+   "lhs": "bo'lganda berilgan kasrlarning maxrajlari nolga aylanx",
+   "rhs": "1 va x="
+  },
+  {
+   "kind": "formula",
+   "page": 158,
+   "evidence": "1 +3x - 6=-x2 + 4x -3,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1 +3x - 6=-x2 + 4x -3,",
+   "lhs": "1 +3x - 6",
+   "rhs": "-x2 + 4x -3,"
+  },
+  {
+   "kind": "formula",
+   "page": 158,
+   "evidence": "x2 - x- 2= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2 - x- 2= 0.",
+   "lhs": "x2 - x- 2",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 159,
+   "evidence": "X,=-1, x2=2.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "X,=-1, x2=2.",
+   "lhs": "X,",
+   "rhs": "-1, x2=2."
+  },
+  {
+   "kind": "formula",
+   "page": 159,
+   "evidence": "x² +7x +12= (x +3)(x + 4).",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x² +7x +12= (x +3)(x + 4).",
+   "lhs": "x² +7x +12",
+   "rhs": "(x +3)(x + 4)."
+  },
+  {
+   "kind": "formula",
+   "page": 159,
+   "evidence": "² 110x121 4 11=0,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "² 110x121 4 11=0,",
+   "lhs": "² 110x121 4 11",
+   "rhs": "0,"
+  },
+  {
+   "kind": "formula",
+   "page": 159,
+   "evidence": "x2 +9x +18= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x2 +9x +18= 0.",
+   "lhs": "x2 +9x +18",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 159,
+   "evidence": "x = -3, x2 = - 6.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x = -3, x2 = - 6.",
+   "lhs": "x",
+   "rhs": "-3, x2 = - 6."
+  },
+  {
+   "kind": "formula",
+   "page": 159,
+   "evidence": "Endi ildizlarni tekshiramiz. x=-3 bo'lganda berilgan tenglama ikkinchi",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Endi ildizlarni tekshiramiz. x=-3 bo'lganda berilgan tenglama ikkinchi",
+   "lhs": "Endi ildizlarni tekshiramiz. x",
+   "rhs": "-3 bo'lganda berilgan tenglama ikkinchi"
+  },
+  {
+   "kind": "formula",
+   "page": 160,
+   "evidence": "389. 1) x4 -10x² +9= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "389. 1) x4 -10x² +9= 0;",
+   "lhs": "389. 1) x4 -10x² +9",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 160,
+   "evidence": "390. 1) x4 3x² 4 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "390. 1) x4 3x² 4 = 0;",
+   "lhs": "390. 1) x4 3x² 4",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 160,
+   "evidence": "2) x4 +3r² - 4= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x4 +3r² - 4= 0;",
+   "lhs": "2) x4 +3r² - 4",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 160,
+   "evidence": "3) x +x2 = 20 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x +x2 = 20 = 0;",
+   "lhs": "3) x +x2",
+   "rhs": "20 = 0;"
+  },
+  {
+   "kind": "formula",
+   "page": 160,
+   "evidence": "4) x*- 4x² -5= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x*- 4x² -5= 0.",
+   "lhs": "4) x*- 4x² -5",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 160,
+   "evidence": "1) x4 -5x² +7= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x4 -5x² +7= 0;",
+   "lhs": "1) x4 -5x² +7",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "395. 1) x45x² 1 4= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "395. 1) x45x² 1 4= 0;",
+   "lhs": "395. 1) x45x² 1 4",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "2) x1 8x² 9=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x1 8x² 9=0;",
+   "lhs": "2) x1 8x² 9",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "3) 9x^ | 23.r²12= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 9x^ | 23.r²12= 0;",
+   "lhs": "3) 9x^ | 23.r²12",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "4) 16x4 - 409x2 + 225 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 16x4 - 409x2 + 225 = 0;",
+   "lhs": "4) 16x4 - 409x2 + 225",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "5) 4x4 5x2 +1= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) 4x4 5x2 +1= 0;",
+   "lhs": "5) 4x4 5x2 +1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "6) 4x*=17x2 + 4 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) 4x*=17x2 + 4 = 0;",
+   "lhs": "6) 4x*",
+   "rhs": "17x2 + 4 = 0;"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "7) 4x4-9x2 +2=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "7) 4x4-9x2 +2=0;",
+   "lhs": "7) 4x4-9x2 +2",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "8) 6x4 - 5x² +1 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "8) 6x4 - 5x² +1 = 0.",
+   "lhs": "8) 6x4 - 5x² +1",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "Belgilash: (x + 3)2 = t",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Belgilash: (x + 3)2 = t",
+   "lhs": "Belgilash: (x + 3)2",
+   "rhs": "t"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "4) (x -2)4- 2x2 -8.r -16 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) (x -2)4- 2x2 -8.r -16 = 0;",
+   "lhs": "4) (x -2)4- 2x2 -8.r -16",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "(x + 2)2 = (",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(x + 2)2 = (",
+   "lhs": "(x + 2)2",
+   "rhs": "("
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "5) (x² +6x)2 +8(x2 +6x)-9 =0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) (x² +6x)2 +8(x2 +6x)-9 =0;",
+   "lhs": "5) (x² +6x)2 +8(x2 +6x)-9",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "(x2 + 6x) = I",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(x2 + 6x) = I",
+   "lhs": "(x2 + 6x)",
+   "rhs": "I"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "(x2 - 16x) = 1",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(x2 - 16x) = 1",
+   "lhs": "(x2 - 16x)",
+   "rhs": "1"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "397. 1) (x-1)2 (x2 +2x)=12;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "397. 1) (x-1)2 (x2 +2x)=12;",
+   "lhs": "397. 1) (x-1)2 (x2 +2x)",
+   "rhs": "12;"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "3) (x2 + 3x +1)(x2 +3x+3)+1=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) (x2 + 3x +1)(x2 +3x+3)+1=0;",
+   "lhs": "3) (x2 + 3x +1)(x2 +3x+3)+1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 161,
+   "evidence": "4) (x2 -5x+2)(x²2 - 5x-1)=28;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) (x2 -5x+2)(x²2 - 5x-1)=28;",
+   "lhs": "4) (x2 -5x+2)(x²2 - 5x-1)",
+   "rhs": "28;"
+  },
+  {
+   "kind": "formula",
+   "page": 162,
+   "evidence": "2) x4 -13x² + 36 = 0 ;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x4 -13x² + 36 = 0 ;",
+   "lhs": "2) x4 -13x² + 36",
+   "rhs": "0 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 162,
+   "evidence": "4) x4- 5x² +6= 0:",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x4- 5x² +6= 0:",
+   "lhs": "4) x4- 5x² +6",
+   "rhs": "0:"
+  },
+  {
+   "kind": "formula",
+   "page": 162,
+   "evidence": "3) x+-10x² +9= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x+-10x² +9= 0;",
+   "lhs": "3) x+-10x² +9",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 162,
+   "evidence": "5) x4 -19x2 +90=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) x4 -19x2 +90=0;",
+   "lhs": "5) x4 -19x2 +90",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 162,
+   "evidence": "6) x4 -11x² +28= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) x4 -11x² +28= 0.",
+   "lhs": "6) x4 -11x² +28",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 162,
+   "evidence": "(x2 -8) +4(x2 -8)=5;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(x2 -8) +4(x2 -8)=5;",
+   "lhs": "(x2 -8) +4(x2 -8)",
+   "rhs": "5;"
+  },
+  {
+   "kind": "formula",
+   "page": 162,
+   "evidence": "4) 5x4 + 20x3 40x -17= 0 ;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 5x4 + 20x3 40x -17= 0 ;",
+   "lhs": "4) 5x4 + 20x3 40x -17",
+   "rhs": "0 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 163,
+   "evidence": "5t2=320(9—t) tenglamani hosil qilamiz. Bu tenglamani yechamiz:",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5t2=320(9—t) tenglamani hosil qilamiz. Bu tenglamani yechamiz:",
+   "lhs": "5t2",
+   "rhs": "320(9—t) tenglamani hosil qilamiz. Bu tenglamani yechamiz:"
+  },
+  {
+   "kind": "formula",
+   "page": 163,
+   "evidence": "t - 64(9 -t) = 0,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "t - 64(9 -t) = 0,",
+   "lhs": "t - 64(9 -t)",
+   "rhs": "0,"
+  },
+  {
+   "kind": "formula",
+   "page": 163,
+   "evidence": "t +64t - 64. 9 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "t +64t - 64. 9 = 0.",
+   "lhs": "t +64t - 64. 9",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 163,
+   "evidence": "t = 8, t2 = -72.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "t = 8, t2 = -72.",
+   "lhs": "t",
+   "rhs": "8, t2 = -72."
+  },
+  {
+   "kind": "formula",
+   "page": 163,
+   "evidence": "5t² = 5 82 = 320(m).",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5t² = 5 82 = 320(m).",
+   "lhs": "5t²",
+   "rhs": "5 82 = 320(m)."
+  },
+  {
+   "kind": "formula",
+   "page": 164,
+   "evidence": "40-6-(α 1 20) 40-6x= x(x 1 20),",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "40-6-(α 1 20) 40-6x= x(x 1 20),",
+   "lhs": "40-6-(α 1 20) 40-6x",
+   "rhs": "x(x 1 20),"
+  },
+  {
+   "kind": "formula",
+   "page": 164,
+   "evidence": "x² + 20x - 4800 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x² + 20x - 4800 = 0.",
+   "lhs": "x² + 20x - 4800",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 164,
+   "evidence": "x,= 60, x2= - 80.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x,= 60, x2= - 80.",
+   "lhs": "x,",
+   "rhs": "60, x2= - 80."
+  },
+  {
+   "kind": "formula",
+   "page": 165,
+   "evidence": "40x + 60 = 3x² + 9x,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "40x + 60 = 3x² + 9x,",
+   "lhs": "40x + 60",
+   "rhs": "3x² + 9x,"
+  },
+  {
+   "kind": "formula",
+   "page": 165,
+   "evidence": "3x2 - 31x - 60 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3x2 - 31x - 60 = 0.",
+   "lhs": "3x2 - 31x - 60",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 167,
+   "evidence": "414. 1) 2 + 4x-45= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "414. 1) 2 + 4x-45= 0;",
+   "lhs": "414. 1) 2 + 4x-45",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 167,
+   "evidence": "3) 3x² 7x- 40 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 3x² 7x- 40 = 0;",
+   "lhs": "3) 3x² 7x- 40",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 167,
+   "evidence": "4) 5x² +17x-126=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 5x² +17x-126=0.",
+   "lhs": "4) 5x² +17x-126",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 167,
+   "evidence": "415. 1)4x²=2x-3=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "415. 1)4x²=2x-3=0;",
+   "lhs": "415. 1)4x²",
+   "rhs": "2x-3=0;"
+  },
+  {
+   "kind": "formula",
+   "page": 167,
+   "evidence": "2) 9x2 -3x-4 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 9x2 -3x-4 = 0;",
+   "lhs": "2) 9x2 -3x-4",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 167,
+   "evidence": "3) 4x2 -8 -1= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 4x2 -8 -1= 0;",
+   "lhs": "3) 4x2 -8 -1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 167,
+   "evidence": "4) 3x² 4x -1= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 3x² 4x -1= 0.",
+   "lhs": "4) 3x² 4x -1",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 167,
+   "evidence": "1) x²-5x+6= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) x²-5x+6= 0;",
+   "lhs": "1) x²-5x+6",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 167,
+   "evidence": "2) 5x² +7x-8= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 5x² +7x-8= 0;",
+   "lhs": "2) 5x² +7x-8",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 167,
+   "evidence": "3) 25x2 -10x1= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 25x2 -10x1= 0;",
+   "lhs": "3) 25x2 -10x1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 167,
+   "evidence": "4) 9x² +30x+ 25= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 9x² +30x+ 25= 0.",
+   "lhs": "4) 9x² +30x+ 25",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "2) x4-11x² +18=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) x4-11x² +18=0;",
+   "lhs": "2) x4-11x² +18",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "419. 1) x4- 9x² + 20 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "419. 1) x4- 9x² + 20 = 0;",
+   "lhs": "419. 1) x4- 9x² + 20",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "3) 2xt - 5x² +2 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 2xt - 5x² +2 = 0;",
+   "lhs": "3) 2xt - 5x² +2",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "4) 5x4-16x2 +3= 0 .",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 5x4-16x2 +3= 0 .",
+   "lhs": "4) 5x4-16x2 +3",
+   "rhs": "0 ."
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "2) (x +1)(x - 2) = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) (x +1)(x - 2) = 0;",
+   "lhs": "2) (x +1)(x - 2)",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "3) 4x² -1 = 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 4x² -1 = 0;",
+   "lhs": "3) 4x² -1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "4) 3x² = 5x;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) 3x² = 5x;",
+   "lhs": "4) 3x²",
+   "rhs": "5x;"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "5) 4x² 4x +1= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) 4x² 4x +1= 0;",
+   "lhs": "5) 4x² 4x +1",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "6) x2 -16x-17= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6) x2 -16x-17= 0;",
+   "lhs": "6) x2 -16x-17",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "7) 3x² + 5x= 2;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "7) 3x² + 5x= 2;",
+   "lhs": "7) 3x² + 5x",
+   "rhs": "2;"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "8) x²= 4x +5= 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "8) x²= 4x +5= 0.",
+   "lhs": "8) x²",
+   "rhs": "4x +5= 0."
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "424. 1) 3r(x-2) = x - 4;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "424. 1) 3r(x-2) = x - 4;",
+   "lhs": "424. 1) 3r(x-2)",
+   "rhs": "x - 4;"
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "2) 5x(x - 4) =(x-8)265;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 5x(x - 4) =(x-8)265;",
+   "lhs": "2) 5x(x - 4)",
+   "rhs": "(x-8)265;"
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "426. 1) (x- 5)(x-6)= 30;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "426. 1) (x- 5)(x-6)= 30;",
+   "lhs": "426. 1) (x- 5)(x-6)",
+   "rhs": "30;"
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "2) (x + 2)(x +3) = 6;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) (x + 2)(x +3) = 6;",
+   "lhs": "2) (x + 2)(x +3)",
+   "rhs": "6;"
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "4) (x - 2)(x + 8) = 6x.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) (x - 2)(x + 8) = 6x.",
+   "lhs": "4) (x - 2)(x + 8)",
+   "rhs": "6x."
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "1) α=3,b=1,c=-4;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) α=3,b=1,c=-4;",
+   "lhs": "1) α",
+   "rhs": "3,b=1,c=-4;"
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "2) a=5,b=2, c= 3;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) a=5,b=2, c= 3;",
+   "lhs": "2) a",
+   "rhs": "5,b=2, c= 3;"
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "3) a= 25,b=-10,c=1;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) a= 25,b=-10,c=1;",
+   "lhs": "3) a",
+   "rhs": "25,b=-10,c=1;"
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "4) α=1, b=0,c=-25",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) α=1, b=0,c=-25",
+   "lhs": "4) α",
+   "rhs": "1, b=0,c=-25"
+  },
+  {
+   "kind": "formula",
+   "page": 170,
+   "evidence": "1. Tenglamani yeching: x?=64.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1. Tenglamani yeching: x?=64.",
+   "lhs": "1. Tenglamani yeching: x?",
+   "rhs": "64."
+  },
+  {
+   "kind": "formula",
+   "page": 170,
+   "evidence": "2. Tenglamani ycching: x²-11=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2. Tenglamani ycching: x²-11=0.",
+   "lhs": "2. Tenglamani ycching: x²-11",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 170,
+   "evidence": "3. Tenglamani yeching: 3x?=48.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3. Tenglamani yeching: 3x?=48.",
+   "lhs": "3. Tenglamani yeching: 3x?",
+   "rhs": "48."
+  },
+  {
+   "kind": "formula",
+   "page": 170,
+   "evidence": "C) Xi,2 = +4;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "C) Xi,2 = +4;",
+   "lhs": "C) Xi,2",
+   "rhs": "+4;"
+  },
+  {
+   "kind": "formula",
+   "page": 170,
+   "evidence": "4. Tenglamani yeching: x2= 5x.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4. Tenglamani yeching: x2= 5x.",
+   "lhs": "4. Tenglamani yeching: x2",
+   "rhs": "5x."
+  },
+  {
+   "kind": "formula",
+   "page": 170,
+   "evidence": "D) x, =0, X,=5.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "D) x, =0, X,=5.",
+   "lhs": "D) x,",
+   "rhs": "0, X,=5."
+  },
+  {
+   "kind": "formula",
+   "page": 170,
+   "evidence": "5. Tenglamani yeching: x2+9x=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5. Tenglamani yeching: x2+9x=0.",
+   "lhs": "5. Tenglamani yeching: x2+9x",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 170,
+   "evidence": "A) x,=0, X,=-9;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "A) x,=0, X,=-9;",
+   "lhs": "A) x,",
+   "rhs": "0, X,=-9;"
+  },
+  {
+   "kind": "formula",
+   "page": 170,
+   "evidence": "B) xi,2= I 3;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "B) xi,2= I 3;",
+   "lhs": "B) xi,2",
+   "rhs": "I 3;"
+  },
+  {
+   "kind": "formula",
+   "page": 170,
+   "evidence": "D) x,=9, x,=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "D) x,=9, x,=0.",
+   "lhs": "D) x,",
+   "rhs": "9, x,=0."
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "6. Kvadrat tenglamani yeching: x?+x-6=0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6. Kvadrat tenglamani yeching: x?+x-6=0.",
+   "lhs": "6. Kvadrat tenglamani yeching: x?+x-6",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "A) x, =-3, x,=2;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "A) x, =-3, x,=2;",
+   "lhs": "A) x,",
+   "rhs": "-3, x,=2;"
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "B) X,=3, X,=-2;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "B) X,=3, X,=-2;",
+   "lhs": "B) X,",
+   "rhs": "3, X,=-2;"
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "C) Xi = -7,X2 = -6;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "C) Xi = -7,X2 = -6;",
+   "lhs": "C) Xi",
+   "rhs": "-7,X2 = -6;"
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "B) x, =-6,x2 = -1;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "B) x, =-6,x2 = -1;",
+   "lhs": "B) x,",
+   "rhs": "-6,x2 = -1;"
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "D) Xi =-1,x2 =-5.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "D) Xi =-1,x2 =-5.",
+   "lhs": "D) Xi",
+   "rhs": "-1,x2 =-5."
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "A) X = 0, x =l;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "A) X = 0, x =l;",
+   "lhs": "A) X",
+   "rhs": "0, x =l;"
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "D) Xi,2 = +-3.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "D) Xi,2 = +-3.",
+   "lhs": "D) Xi,2",
+   "rhs": "+-3."
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "C) X = 5,t2 =1;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "C) X = 5,t2 =1;",
+   "lhs": "C) X",
+   "rhs": "5,t2 =1;"
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "A) X =-2, X2 = 2;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "A) X =-2, X2 = 2;",
+   "lhs": "A) X",
+   "rhs": "-2, X2 = 2;"
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "D) = 2, X2 = 5.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "D) = 2, X2 = 5.",
+   "lhs": "D)",
+   "rhs": "2, X2 = 5."
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "B) x = -5,x2 = 2;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "B) x = -5,x2 = 2;",
+   "lhs": "B) x",
+   "rhs": "-5,x2 = 2;"
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "A) X1.2 =二4, X3,4 = 1;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "A) X1.2 =二4, X3,4 = 1;",
+   "lhs": "A) X1.2",
+   "rhs": "二4, X3,4 = 1;"
+  },
+  {
+   "kind": "formula",
+   "page": 171,
+   "evidence": "D) Xi.2 =±1.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "D) Xi.2 =±1.",
+   "lhs": "D) Xi.2",
+   "rhs": "±1."
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "A) X1,2 = -/5, x3.4 = 1;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "A) X1,2 = -/5, x3.4 = 1;",
+   "lhs": "A) X1,2",
+   "rhs": "-/5, x3.4 = 1;"
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "B) Xi,2 = 5;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "B) Xi,2 = 5;",
+   "lhs": "B) Xi,2",
+   "rhs": "5;"
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "1. x2 10x=39.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1. x2 10x=39.",
+   "lhs": "1. x2 10x",
+   "rhs": "39."
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "2. x2 1 5x= 24.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2. x2 1 5x= 24.",
+   "lhs": "2. x2 1 5x",
+   "rhs": "24."
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "3. x2 + 10x=56.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3. x2 + 10x=56.",
+   "lhs": "3. x2 + 10x",
+   "rhs": "56."
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "4. x2+(10-x)2=58.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4. x2+(10-x)2=58.",
+   "lhs": "4. x2+(10-x)2",
+   "rhs": "58."
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "6. 4x(10-x)=x2.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6. 4x(10-x)=x2.",
+   "lhs": "6. 4x(10-x)",
+   "rhs": "x2."
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "12.100+x*-20x=81x.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "12.100+x*-20x=81x.",
+   "lhs": "12.100+x*-20x",
+   "rhs": "81x."
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "13. 30x=100 +x2.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "13. 30x=100 +x2.",
+   "lhs": "13. 30x",
+   "rhs": "100 +x2."
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "14.4x -5x=2x²+36.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "14.4x -5x=2x²+36.",
+   "lhs": "14.4x -5x",
+   "rhs": "2x²+36."
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "16. Vx2 - x +x= 2.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "16. Vx2 - x +x= 2.",
+   "lhs": "16. Vx2 - x +x",
+   "rhs": "2."
+  },
+  {
+   "kind": "formula",
+   "page": 172,
+   "evidence": "19. (10 -x)2x2 I (10 -x) -x=54.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "19. (10 -x)2x2 I (10 -x) -x=54.",
+   "lhs": "19. (10 -x)2x2 I (10 -x) -x",
+   "rhs": "54."
+  },
+  {
+   "kind": "formula",
+   "page": 173,
+   "evidence": "28. (x2-3x)2=x2.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "28. (x2-3x)2=x2.",
+   "lhs": "28. (x2-3x)2",
+   "rhs": "x2."
+  },
+  {
+   "kind": "formula",
+   "page": 174,
+   "evidence": "(Al-Xorazmiy ikkinchi ildiz x =- 13 ni qaramaydi.)",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "(Al-Xorazmiy ikkinchi ildiz x =- 13 ni qaramaydi.)",
+   "lhs": "(Al-Xorazmiy ikkinchi ildiz x",
+   "rhs": "- 13 ni qaramaydi.)"
+  },
+  {
+   "kind": "formula",
+   "page": 176,
+   "evidence": "-= 330(4-t). Bu tenglamadan (~3,78 s; 4-[=0,22 s;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "-= 330(4-t). Bu tenglamadan (~3,78 s; 4-[=0,22 s;",
+   "lhs": "-",
+   "rhs": "330(4-t). Bu tenglamadan (~3,78 s; 4-[=0,22 s;"
+  },
+  {
+   "kind": "formula",
+   "page": 177,
+   "evidence": "nihoyat, x² - 30x + 200 = 0.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "nihoyat, x² - 30x + 200 = 0.",
+   "lhs": "nihoyat, x² - 30x + 200",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 178,
+   "evidence": "+3=v, bundan",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "+3=v, bundan",
+   "lhs": "+3",
+   "rhs": "v, bundan"
+  },
+  {
+   "kind": "formula",
+   "page": 179,
+   "evidence": "Bu tenglamadagi y o'rniga y=12 -x ni",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Bu tenglamadagi y o'rniga y=12 -x ni",
+   "lhs": "Bu tenglamadagi y o'rniga y",
+   "rhs": "12 -x ni"
+  },
+  {
+   "kind": "formula",
+   "page": 179,
+   "evidence": "bundan 3x? +124x-960=0",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bundan 3x? +124x-960=0",
+   "lhs": "bundan 3x? +124x-960",
+   "rhs": "0"
+  },
+  {
+   "kind": "formula",
+   "page": 180,
+   "evidence": "mani yechsak, x = 21 soat ekanini topamiz.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "mani yechsak, x = 21 soat ekanini topamiz.",
+   "lhs": "mani yechsak, x",
+   "rhs": "21 soat ekanini topamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 180,
+   "evidence": "Tenglamani yechsak, x=40 km/h;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Tenglamani yechsak, x=40 km/h;",
+   "lhs": "Tenglamani yechsak, x",
+   "rhs": "40 km/h;"
+  },
+  {
+   "kind": "formula",
+   "page": 182,
+   "evidence": "0,6-100% =10 % ini tashkil etadi:",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "0,6-100% =10 % ini tashkil etadi:",
+   "lhs": "0,6-100%",
+   "rhs": "10 % ini tashkil etadi:"
+  },
+  {
+   "kind": "formula",
+   "page": 182,
+   "evidence": "yoki 5d2 -16d -429 = 0,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "yoki 5d2 -16d -429 = 0,",
+   "lhs": "yoki 5d2 -16d -429",
+   "rhs": "0,"
+  },
+  {
+   "kind": "formula",
+   "page": 183,
+   "evidence": "csa 7,8 +1=8,8 (g/cm²).",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "csa 7,8 +1=8,8 (g/cm²).",
+   "lhs": "csa 7,8 +1",
+   "rhs": "8,8 (g/cm²)."
+  },
+  {
+   "kind": "formula",
+   "page": 190,
+   "evidence": "Ravshanki, n, +n +...+ nx =n.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Ravshanki, n, +n +...+ nx =n.",
+   "lhs": "Ravshanki, n, +n +...+ nx",
+   "rhs": "n."
+  },
+  {
+   "kind": "formula",
+   "page": 195,
+   "evidence": "x=(2,1+2·1,97+ 2,44 +1.85+1,96 +2,06): 7=14,35:7=2,05 (m).",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x=(2,1+2·1,97+ 2,44 +1.85+1,96 +2,06): 7=14,35:7=2,05 (m).",
+   "lhs": "x",
+   "rhs": "(2,1+2·1,97+ 2,44 +1.85+1,96 +2,06): 7=14,35:7=2,05 (m)."
+  },
+  {
+   "kind": "formula",
+   "page": 196,
+   "evidence": "Bu masalada M, =X= 4.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Bu masalada M, =X= 4.",
+   "lhs": "Bu masalada M,",
+   "rhs": "X= 4."
+  },
+  {
+   "kind": "formula",
+   "page": 205,
+   "evidence": "boshqa ixtiyoriy raqam turishi mumkin. 1-o'rinni egallashning 10-2=8",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "boshqa ixtiyoriy raqam turishi mumkin. 1-o'rinni egallashning 10-2=8",
+   "lhs": "boshqa ixtiyoriy raqam turishi mumkin. 1-o'rinni egallashning 10-2",
+   "rhs": "8"
+  },
+  {
+   "kind": "formula",
+   "page": 205,
+   "evidence": "bolishimiz kcrak: 20 : 2 = 10.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bolishimiz kcrak: 20 : 2 = 10.",
+   "lhs": "bolishimiz kcrak: 20 : 2",
+   "rhs": "10."
+  },
+  {
+   "kind": "formula",
+   "page": 206,
+   "evidence": "3+2-1+0=10ta.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3+2-1+0=10ta.",
+   "lhs": "3+2-1+0",
+   "rhs": "10ta."
+  },
+  {
+   "kind": "formula",
+   "page": 206,
+   "evidence": "6:6:6- 63 = 216 ta boladi.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "6:6:6- 63 = 216 ta boladi.",
+   "lhs": "6:6:6- 63",
+   "rhs": "216 ta boladi."
+  },
+  {
+   "kind": "formula",
+   "page": 207,
+   "evidence": "5.5.5.5-5.5-56=15625ta.Jami6xonalisonlaresa900000",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5.5.5.5-5.5-56=15625ta.Jami6xonalisonlaresa900000",
+   "lhs": "5.5.5.5-5.5-56",
+   "rhs": "15625ta.Jami6xonalisonlaresa900000"
+  },
+  {
+   "kind": "formula",
+   "page": 207,
+   "evidence": "900000-15625=884375 ta.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "900000-15625=884375 ta.",
+   "lhs": "900000-15625",
+   "rhs": "884375 ta."
+  },
+  {
+   "kind": "formula",
+   "page": 209,
+   "evidence": "5+2,4+4,3+4,8=16,5 (km).",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5+2,4+4,3+4,8=16,5 (km).",
+   "lhs": "5+2,4+4,3+4,8",
+   "rhs": "16,5 (km)."
+  },
+  {
+   "kind": "formula",
+   "page": 212,
+   "evidence": "Jami 4 1 3 1 2 11= 10.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "Jami 4 1 3 1 2 11= 10.",
+   "lhs": "Jami 4 1 3 1 2 11",
+   "rhs": "10."
+  },
+  {
+   "kind": "formula",
+   "page": 223,
+   "evidence": "bunda m = 5, n= 20.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bunda m = 5, n= 20.",
+   "lhs": "bunda m",
+   "rhs": "5, n= 20."
+  },
+  {
+   "kind": "formula",
+   "page": 223,
+   "evidence": "5) x 3 = 27.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "5) x 3 = 27.",
+   "lhs": "5) x 3",
+   "rhs": "27."
+  },
+  {
+   "kind": "formula",
+   "page": 224,
+   "evidence": "576. 1) x2=7;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "576. 1) x2=7;",
+   "lhs": "576. 1) x2",
+   "rhs": "7;"
+  },
+  {
+   "kind": "formula",
+   "page": 224,
+   "evidence": "3) x2+6x= 0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) x2+6x= 0;",
+   "lhs": "3) x2+6x",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 224,
+   "evidence": "4) x2- 5x=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x2- 5x=0;",
+   "lhs": "4) x2- 5x",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 224,
+   "evidence": "2) 11y-15=(v-5)(y-3);",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 11y-15=(v-5)(y-3);",
+   "lhs": "2) 11y-15",
+   "rhs": "(v-5)(y-3);"
+  },
+  {
+   "kind": "formula",
+   "page": 224,
+   "evidence": "577. 1) 1,5x-4x2=6,3x-x2;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "577. 1) 1,5x-4x2=6,3x-x2;",
+   "lhs": "577. 1) 1,5x-4x2",
+   "rhs": "6,3x-x2;"
+  },
+  {
+   "kind": "formula",
+   "page": 224,
+   "evidence": "3) 3x(x 1 2)=2x(x -2);",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "3) 3x(x 1 2)=2x(x -2);",
+   "lhs": "3) 3x(x 1 2)",
+   "rhs": "2x(x -2);"
+  },
+  {
+   "kind": "formula",
+   "page": 224,
+   "evidence": "bo'lsa, u holda x +y+=<a+b+c",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "bo'lsa, u holda x +y+=<a+b+c",
+   "lhs": "bo'lsa, u holda x +y+",
+   "rhs": "<a+b+c"
+  },
+  {
+   "kind": "formula",
+   "page": 225,
+   "evidence": "1) 3x2+8x +5=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "1) 3x2+8x +5=0;",
+   "lhs": "1) 3x2+8x +5",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 225,
+   "evidence": "2) 5x2+4x-12=0;",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "2) 5x2+4x-12=0;",
+   "lhs": "2) 5x2+4x-12",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 227,
+   "evidence": "x = 3. 28. t = -",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x = 3. 28. t = -",
+   "lhs": "x",
+   "rhs": "3. 28. t = -"
+  },
+  {
+   "kind": "formula",
+   "page": 229,
+   "evidence": "97. 2) x=-4 da y:",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "97. 2) x=-4 da y:",
+   "lhs": "97. 2) x",
+   "rhs": "-4 da y:"
+  },
+  {
+   "kind": "formula",
+   "page": 229,
+   "evidence": "; 4) x, = -2; x,= 2. 110.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "; 4) x, = -2; x,= 2. 110.",
+   "lhs": "; 4) x,",
+   "rhs": "-2; x,= 2. 110."
+  },
+  {
+   "kind": "formula",
+   "page": 232,
+   "evidence": "x,=-0,25, x,=-1,25; 4) x,=1, x2 =",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "x,=-0,25, x,=-1,25; 4) x,=1, x2 =",
+   "lhs": "x,",
+   "rhs": "-0,25, x,=-1,25; 4) x,=1, x2 ="
+  },
+  {
+   "kind": "formula",
+   "page": 233,
+   "evidence": "362. 1) x,=1,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "362. 1) x,=1,",
+   "lhs": "362. 1) x,",
+   "rhs": "1,"
+  },
+  {
+   "kind": "formula",
+   "page": 233,
+   "evidence": "8) x,=1, x2 =",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "8) x,=1, x2 =",
+   "lhs": "8) x,",
+   "rhs": "1, x2 ="
+  },
+  {
+   "kind": "formula",
+   "page": 233,
+   "evidence": "385. 2) xi,2 = /5 = 2; 4)",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "385. 2) xi,2 = /5 = 2; 4)",
+   "lhs": "385. 2) xi,2",
+   "rhs": "/5 = 2; 4)"
+  },
+  {
+   "kind": "formula",
+   "page": 234,
+   "evidence": "389. 2) X,=1, X3,4=±2; 4)",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "389. 2) X,=1, X3,4=±2; 4)",
+   "lhs": "389. 2) X,",
+   "rhs": "1, X3,4=±2; 4)"
+  },
+  {
+   "kind": "formula",
+   "page": 234,
+   "evidence": "4) x,=40, x2=-20, 6) x, =6, x2 =",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4) x,=40, x2=-20, 6) x, =6, x2 =",
+   "lhs": "4) x,",
+   "rhs": "40, x2=-20, 6) x, =6, x2 ="
+  },
+  {
+   "kind": "formula",
+   "page": 235,
+   "evidence": "4)x,=0, x,=9; 6) xi,=±1,5. 582. k>",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "4)x,=0, x,=9; 6) xi,=±1,5. 582. k>",
+   "lhs": "4)x,",
+   "rhs": "0, x,=9; 6) xi,=±1,5. 582. k>"
+  },
+  {
+   "kind": "formula",
+   "page": 235,
+   "evidence": "583. k, =3, k,=-1. 584. 2) x,=1,2,",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "583. k, =3, k,=-1. 584. 2) x,=1,2,",
+   "lhs": "583. k,",
+   "rhs": "3, k,=-1. 584. 2) x,=1,2,"
+  },
+  {
+   "kind": "formula",
+   "page": 236,
+   "evidence": "IV.bob.1.18 .17=306.2.12 :11 .10.9-8=87480.3.5-4-3=60.4.",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "expression": "IV.bob.1.18 .17=306.2.12 :11 .10.9-8=87480.3.5-4-3=60.4.",
+   "lhs": "IV.bob.1.18 .17",
+   "rhs": "306.2.12 :11 .10.9-8=87480.3.5-4-3=60.4."
+  }
+ ]
+}

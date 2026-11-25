@@ -1,7 +1,7 @@
 {
  "book": "10-sinf-dunyo-dinlari-tarixi",
  "kind": "date",
- "count": 167,
+ "count": 162,
  "items": [
   {
    "kind": "date",
@@ -42,15 +42,6 @@
   {
    "kind": "date",
    "page": 2,
-   "evidence": "UO'K: 17=512.133(075.2)",
-   "book": "10-sinf-dunyo-dinlari-tarixi",
-   "grade": 10,
-   "year": 512,
-   "statement": "UO'K: 17=512.133(075.2)"
-  },
-  {
-   "kind": "date",
-   "page": 2,
    "evidence": "KBK: 71.04ya721",
    "book": "10-sinf-dunyo-dinlari-tarixi",
    "grade": 10,
@@ -65,24 +56,6 @@
    "grade": 10,
    "year": 2017,
    "statement": "kent.: «Yangiyo'l poligraf servis», 2017. - 144 b."
-  },
-  {
-   "kind": "date",
-   "page": 2,
-   "evidence": "ISBN 978-9943-4936-1-2 KBK: 71.04ya721",
-   "book": "10-sinf-dunyo-dinlari-tarixi",
-   "grade": 10,
-   "year": 978,
-   "statement": "ISBN 978-9943-4936-1-2 KBK: 71.04ya721"
-  },
-  {
-   "kind": "date",
-   "page": 2,
-   "evidence": "ISBN 978-9943-4936-1-2",
-   "book": "10-sinf-dunyo-dinlari-tarixi",
-   "grade": 10,
-   "year": 978,
-   "statement": "ISBN 978-9943-4936-1-2"
   },
   {
    "kind": "date",
@@ -1482,29 +1455,11 @@
   {
    "kind": "date",
    "page": 143,
-   "evidence": "Nashriyot litsenziyasi AI №185, 10.05.2011.",
-   "book": "10-sinf-dunyo-dinlari-tarixi",
-   "grade": 10,
-   "year": 185,
-   "statement": "Nashriyot litsenziyasi AI №185, 10.05.2011."
-  },
-  {
-   "kind": "date",
-   "page": 143,
    "evidence": "Original-maketdan bosishga ruxsat etildi 26.10.2017.",
    "book": "10-sinf-dunyo-dinlari-tarixi",
    "grade": 10,
    "year": 2017,
    "statement": "Original-maketdan bosishga ruxsat etildi 26.10.2017."
-  },
-  {
-   "kind": "date",
-   "page": 143,
-   "evidence": "Buyurtma № 4740.",
-   "book": "10-sinf-dunyo-dinlari-tarixi",
-   "grade": 10,
-   "year": 4740,
-   "statement": "Buyurtma № 4740."
   }
  ]
 }

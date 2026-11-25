@@ -1,0 +1,18 @@
+{
+ "book": "10-sinf-matematika",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\matematika\\books\\10-sinf-matematika\\source\\Matematika.clean.txt",
+ "pages": 144,
+ "kinds": {
+  "definition": 52,
+  "figure": 59,
+  "formula": 245,
+  "problem": 579,
+  "rule": 30,
+  "section": 18,
+  "theorem": 18,
+  "unit": 78
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "matematika",
+ "archetype": "problem_solving"
+}

@@ -10,7 +10,7 @@
  },
  "layers": {
   "facts": {
-   "records": 1179,
+   "records": 1104,
    "kinds": {
     "application": 26,
     "climate": 7,
@@ -23,16 +23,15 @@
     "section": 61,
     "statistic": 335,
     "table": 9,
-    "table_row": 75,
     "task": 90
    },
-   "kinds_total": 13,
+   "kinds_total": 12,
    "pages_with_facts": 166
   },
   "knowledge": {
-   "entities": 1111,
-   "relations": 1203,
-   "seeds": 509,
+   "entities": 1036,
+   "relations": 1074,
+   "seeds": 465,
    "quiz_items": 163
   }
  },
@@ -45,7 +44,9 @@
  "coverage": {
   "page_coverage": 0.9379,
   "text_page_coverage": 0.9432,
-  "fact_kind_coverage": 0.9286,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 0.9831,
+  "fact_kind_coverage": 0.8571,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5
  },

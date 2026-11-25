@@ -5,7 +5,7 @@ Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Ar
 
 Fan turi: amaliy-san'at fan (asbob, material, usul, xavfsizlik).
 
-**Holat:** `questions` · **Kitoblar:** 2 (1 tayyor) · **Bet:** 201 · **Chunk:** 26
+**Holat:** `questions` · **Kitoblar:** 2 (2 tayyor) · **Bet:** 201 · **Chunk:** 26
 
 ```
 content/chizmachilik/
@@ -21,37 +21,29 @@ content/chizmachilik/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `8-sinf-chizmachilik` | 2019 | 96 | 12 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `9-sinf-chizmachilik` | 2019 | 105 | 14 | 0.86 | 0.95 | 8 | 818 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `8-sinf-chizmachilik` | 2019 | 96 | 12 | 0.99 | 0.99 | 1.00 | 8 | 1031 | ✅ |
+| `9-sinf-chizmachilik` | 2019 | 105 | 14 | 0.86 | 0.95 | 1.00 | 8 | 817 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `figure` | 329 | caption |
-| `exercise` | 310 | number, task |
-| `technique` | 107 | name, steps |
-| `definition` | 43 | definition, term |
-| `section` | 14 | number, title |
-| `material` | 9 | name, usage |
-| `safety` | 3 | keyword, rule |
-| `tool` | 3 | name, purpose |
+| `figure` | 763 | caption |
+| `exercise` | 619 | number, task |
+| `technique` | 277 | name, steps |
+| `definition` | 97 | definition, term |
+| `tool` | 36 | name, purpose |
+| `section` | 26 | number, title |
+| `material` | 19 | name, usage |
+| `safety` | 11 | keyword, rule |
 
 ## Bilim grafi
 
-- entities: 49
-- relations: 37
-- seeds: 38 (definition_term, term_definition)
-
-## OCR kerak
-
-Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
-
-- `8-sinf-chizmachilik`
-
-Tiklash: `python content/tools/ocr_pdf_book.py --pdf <pdf> --out <txt>` (RULES.md G1).
+- entities: 209
+- relations: 273
+- seeds: 138 (definition_term, term_definition)
 
 ## Buyruqlar
 

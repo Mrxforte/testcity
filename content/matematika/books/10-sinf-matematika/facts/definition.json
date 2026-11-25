@@ -1,0 +1,475 @@
+{
+ "book": "10-sinf-matematika",
+ "kind": "definition",
+ "count": 52,
+ "items": [
+  {
+   "kind": "definition",
+   "page": 3,
+   "evidence": "To'plamni tashkil etgan obyektlar uning elementlari deyiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "uning elementlari",
+   "definition": "To'plamni tashkil etgan obyektlar uning elementlari deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 4,
+   "evidence": "chekli to'plam, aks holda cheksiz to'plam deyiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "cheksiz to'plam",
+   "definition": "chekli to'plam, aks holda cheksiz to'plam deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 4,
+   "evidence": "Birorta ham elementga ega bo'lmagan to'plam bo'sh to'plam deyiladi va",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "bo'sh to'plam",
+   "definition": "Birorta ham elementga ega bo'lmagan to'plam bo'sh to'plam deyiladi va"
+  },
+  {
+   "kind": "definition",
+   "page": 4,
+   "evidence": "to'plam B to'plamning qism to'plami deyiladi va A B kabi yoziladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "qism to'plami",
+   "definition": "to'plam B to'plamning qism to'plami deyiladi va A B kabi yoziladi."
+  },
+  {
+   "kind": "definition",
+   "page": 4,
+   "evidence": "bo'lib, ular teng (ustma-ust tushuvchi) to'plamlar deyiladi hamda bu A = B",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "bo'lib, ular teng (ustma",
+   "definition": "ust tushuvchi) to'plamlar deyiladi hamda bu A = B"
+  },
+  {
+   "kind": "definition",
+   "page": 7,
+   "evidence": "Odatda, bu holda U = x I 1 < x < 8, x E N} to'plam kiritiladi va u universal to'plam deb yuritiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "universal to'plam",
+   "definition": "Odatda, bu holda U = x I 1 < x < 8, x E N} to'plam kiritiladi va u universal to'plam deb yuritiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 14,
+   "evidence": "Rost yoki yolg'on bo'lgan darak gap mulohaza deyiladi",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "gap mulohaza",
+   "definition": "Rost yoki yolg'on bo'lgan darak gap mulohaza deyiladi"
+  },
+  {
+   "kind": "definition",
+   "page": 15,
+   "evidence": "inkori deyiladi va -p kabi belgilanadi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "inkori deyiladi va",
+   "definition": "p kabi belgilanadi."
+  },
+  {
+   "kind": "definition",
+   "page": 18,
+   "evidence": "berilgan mulohazalar konyunksiyasi deyiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "mulohazalar konyunksiyasi",
+   "definition": "berilgan mulohazalar konyunksiyasi deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 19,
+   "evidence": "mulohaza berilgan mulohazalar dizyunksiyasi deyiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "mulohazalar dizyunksiyasi",
+   "definition": "mulohaza berilgan mulohazalar dizyunksiyasi deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 22,
+   "evidence": "Har doim rost bo'lgan mulohaza mantiqiy qonun yoki tavtologiya deyiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "yoki tavtologiya",
+   "definition": "Har doim rost bo'lgan mulohaza mantiqiy qonun yoki tavtologiya deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 22,
+   "evidence": "mulohazalar mantiqiy tengkuchli deyiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "mantiqiy tengkuchli",
+   "definition": "mulohazalar mantiqiy tengkuchli deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 24,
+   "evidence": "(p=q) ^ (q=p) ko'rinishdagi mulohaza p va q mulohazalarning ekvivalensiyasi deyiladi va pq kabi belgilanadi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "mulohazalarning ekvivalensiyasi",
+   "definition": "(p=q) ^ (q=p) ko'rinishdagi mulohaza p va q mulohazalarning ekvivalensiyasi deyiladi va pq kabi belgilanadi."
+  },
+  {
+   "kind": "definition",
+   "page": 29,
+   "evidence": "Bunday mulohaza predikat deyiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "mulohaza predikat",
+   "definition": "Bunday mulohaza predikat deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 50,
+   "evidence": "daromad umumiy murakkab foiz to'lovi (ustama foiz) deb yuritiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "(ustama foiz)",
+   "definition": "daromad umumiy murakkab foiz to'lovi (ustama foiz) deb yuritiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 58,
+   "evidence": "Agar bir tenglamaning barcha yechimlari ikkinchi tenglamaning ham yechimlari bo'lsa, u holda ikkinchi tenglama birinchisining natijasi deyiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "birinchisining natijasi",
+   "definition": "Agar bir tenglamaning barcha yechimlari ikkinchi tenglamaning ham yechimlari bo'lsa, u holda ikkinchi tenglama birinchisining natijasi deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 58,
+   "evidence": "ko'rinishdagi ifoda ratsional ifoda deyiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "ratsional ifoda",
+   "definition": "ko'rinishdagi ifoda ratsional ifoda deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 58,
+   "evidence": "ko'rinishdagi tenglama ratsional tenglama deyiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "ratsional tenglama",
+   "definition": "ko'rinishdagi tenglama ratsional tenglama deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 64,
+   "evidence": "O'zgaruvchisi ildiz ostida qatnashgan tenglama irratsional tenglama deyiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "irratsional tenglama",
+   "definition": "O'zgaruvchisi ildiz ostida qatnashgan tenglama irratsional tenglama deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 69,
+   "evidence": "O'zgaruvchisi darajada qatnashgan tenglama ko 'rsatkichli tenglama deyiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "'rsatkichli tenglama",
+   "definition": "O'zgaruvchisi darajada qatnashgan tenglama ko 'rsatkichli tenglama deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 77,
+   "evidence": "A(x)<B(x) munosabatlarga x o'zgaruvchili tengsizliklar deyiladi. x ning tengsizlikni to'g'ri sonli tengsizlikka aylantiruvchi har qanday qiymati tengsizlikning",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "o'zgaruvchili tengsizliklar",
+   "definition": "A(x)<B(x) munosabatlarga x o'zgaruvchili tengsizliklar deyiladi. x ning tengsizlikni to'g'ri sonli tengsizlikka aylantiruvchi har qanday qiymati tengsizlikning"
+  },
+  {
+   "kind": "definition",
+   "page": 79,
+   "evidence": "Irratsional tengsizlik deyilganda noma'lum ildiz belgisi ostida bo'lgan tengsizlik tushuniladi",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "bo'lgan tengsizlik",
+   "definition": "Irratsional tengsizlik deyilganda noma'lum ildiz belgisi ostida bo'lgan tengsizlik tushuniladi"
+  },
+  {
+   "kind": "definition",
+   "page": 98,
+   "evidence": "chiqarish isbot deb ataladi. To'g'riligi isbotlash yo'li bilan asoslanadigan tasdiq",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "chiqarish isbot",
+   "definition": "chiqarish isbot deb ataladi. To'g'riligi isbotlash yo'li bilan asoslanadigan tasdiq"
+  },
+  {
+   "kind": "definition",
+   "page": 99,
+   "evidence": "esa teorema deb ataladi. Teorema, odatda, shart",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "esa teorema",
+   "definition": "esa teorema deb ataladi. Teorema, odatda, shart"
+  },
+  {
+   "kind": "definition",
+   "page": 104,
+   "evidence": "kelganmiz. U \"teskarisini faraz qilib isbotlash usuli\" deb ataladi. Bu usulni",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "isbotlash usuli\"",
+   "definition": "kelganmiz. U \"teskarisini faraz qilib isbotlash usuli\" deb ataladi. Bu usulni"
+  },
+  {
+   "kind": "definition",
+   "page": 113,
+   "evidence": "Ko'pyoqning chegarasi uning sirti deb ataladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "uning sirti",
+   "definition": "Ko'pyoqning chegarasi uning sirti deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 113,
+   "evidence": "qismi esa ko 'pyoqning ichki sohasi deb ataladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "ichki sohasi",
+   "definition": "qismi esa ko 'pyoqning ichki sohasi deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 113,
+   "evidence": "deyiladi. Masalan, kub - qavariq ko'pyoqdir.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "deyiladi. Masalan, kub",
+   "definition": "qavariq ko'pyoqdir."
+  },
+  {
+   "kind": "definition",
+   "page": 113,
+   "evidence": "to'rtburchakli va hokazo n-burchakli prizmalar deb yuritiladi. 5.a- rasmda uchburchakli ABCA,B,C, prizma, 5.b- rasmda esa tortburchakli MNLOM,N,L,O,",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "to'rtburchakli va hokazo n",
+   "definition": "burchakli prizmalar deb yuritiladi. 5.a- rasmda uchburchakli ABCA,B,C, prizma, 5.b- rasmda esa tortburchakli MNLOM,N,L,O,"
+  },
+  {
+   "kind": "definition",
+   "page": 114,
+   "evidence": "qarab to 'g'ri prizma (6 - rasm) yoki og'ma prizma (7 - rasm) deb ataladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "qarab to 'g'ri prizma (6",
+   "definition": "rasm) yoki og'ma prizma (7 - rasm) deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 114,
+   "evidence": "parallelepiped deb ataladi (10- rasm). Ravshanki, to'g'ri burchakli parallelepipedning barcha yoqlari to'g'ri to'rtburchaklardan iborat bo'ladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "parallelepiped deb ataladi (10",
+   "definition": "rasm). Ravshanki, to'g'ri burchakli parallelepipedning barcha yoqlari to'g'ri to'rtburchaklardan iborat bo'ladi."
+  },
+  {
+   "kind": "definition",
+   "page": 115,
+   "evidence": "Asosining tomonlari soniga qarab piramidalar uchburchakli, to'rtburchakli va hokazo n-burchakli piramidalar deb yuritiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "n-burchakli piramidalar",
+   "definition": "Asosining tomonlari soniga qarab piramidalar uchburchakli, to'rtburchakli va hokazo n-burchakli piramidalar deb yuritiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 115,
+   "evidence": "qarab to 'g'ri piramida yoki og'ma piramida deb ataladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "og'ma piramida",
+   "definition": "qarab to 'g'ri piramida yoki og'ma piramida deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 115,
+   "evidence": "uning apofemasi deb yuritiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "uning apofemasi",
+   "definition": "uning apofemasi deb yuritiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 116,
+   "evidence": "2. Qanday jism ko 'pyog deb ataladi? Uning elementlariga ta'rif bering.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "ko 'pyog",
+   "definition": "2. Qanday jism ko 'pyog deb ataladi? Uning elementlariga ta'rif bering."
+  },
+  {
+   "kind": "definition",
+   "page": 116,
+   "evidence": "3. Qanday jism prizma deb ataladi? Uning elementlariga ta'rif bering.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "jism prizma",
+   "definition": "3. Qanday jism prizma deb ataladi? Uning elementlariga ta'rif bering."
+  },
+  {
+   "kind": "definition",
+   "page": 116,
+   "evidence": "6. Qanday jism piramida deb ataladi? Uning elementlariga ta'rif bering",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "jism piramida",
+   "definition": "6. Qanday jism piramida deb ataladi? Uning elementlariga ta'rif bering"
+  },
+  {
+   "kind": "definition",
+   "page": 116,
+   "evidence": "yon sirti deb, tomonning o'zi esa silindrning yasovchisi deb yuritiladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "silindrning yasovchisi",
+   "definition": "yon sirti deb, tomonning o'zi esa silindrning yasovchisi deb yuritiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 116,
+   "evidence": "ko'rinishidagi sirtni hosil qiladi. Bu doiralar silindrning asoslari deb ataladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "silindrning asoslari",
+   "definition": "ko'rinishidagi sirtni hosil qiladi. Bu doiralar silindrning asoslari deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 117,
+   "evidence": "yasovchisi deb yuritiladi. Shuningdek, bu aylanishda qozg'almasdan qolgan",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "yasovchisi",
+   "definition": "yasovchisi deb yuritiladi. Shuningdek, bu aylanishda qozg'almasdan qolgan"
+  },
+  {
+   "kind": "definition",
+   "page": 117,
+   "evidence": "uchburchak uchi konusning uchi deb yuritiladi (20 - rasm).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "konusning uchi",
+   "definition": "uchburchak uchi konusning uchi deb yuritiladi (20 - rasm)."
+  },
+  {
+   "kind": "definition",
+   "page": 117,
+   "evidence": "aytiladi (24- rasm). Bu aylantirishda aylana hosil qilgan sirt sfera deb ataladi",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "aytiladi (24",
+   "definition": "rasm). Bu aylantirishda aylana hosil qilgan sirt sfera deb ataladi"
+  },
+  {
+   "kind": "definition",
+   "page": 118,
+   "evidence": "2. Qanday jism silindr deb ataladi? Uning elementlariga ta'rif bering.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "jism silindr",
+   "definition": "2. Qanday jism silindr deb ataladi? Uning elementlariga ta'rif bering."
+  },
+  {
+   "kind": "definition",
+   "page": 118,
+   "evidence": "3. Qanday jism konus deb ataladi? Uning elementlariga ta'rif bering",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "jism konus",
+   "definition": "3. Qanday jism konus deb ataladi? Uning elementlariga ta'rif bering"
+  },
+  {
+   "kind": "definition",
+   "page": 118,
+   "evidence": "4. Qanday jism shar deb ataladi? Uning elementlariga ta'rif bering",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "jism shar",
+   "definition": "4. Qanday jism shar deb ataladi? Uning elementlariga ta'rif bering"
+  },
+  {
+   "kind": "definition",
+   "page": 126,
+   "evidence": "chiziqlar kesishuvchi to g'ri chiziqlar deb ataladi (2.b - rasm).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "g'ri chiziqlar",
+   "definition": "chiziqlar kesishuvchi to g'ri chiziqlar deb ataladi (2.b - rasm)."
+  },
+  {
+   "kind": "definition",
+   "page": 126,
+   "evidence": "to 'g'ri chiziqlar deb ataladi (2.c - rasm).",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "'g'ri chiziqlar",
+   "definition": "to 'g'ri chiziqlar deb ataladi (2.c - rasm)."
+  },
+  {
+   "kind": "definition",
+   "page": 127,
+   "evidence": "Oxirgi holatda to 'g 'ri chiziq tekislikka parallel deb ataladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "tekislikka parallel",
+   "definition": "Oxirgi holatda to 'g 'ri chiziq tekislikka parallel deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 128,
+   "evidence": "tekisliklar, mos ravishda, kesishuvchi yoki parallel tekisliklar deb ataladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "parallel tekisliklar",
+   "definition": "tekisliklar, mos ravishda, kesishuvchi yoki parallel tekisliklar deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 130,
+   "evidence": "4. Qanday to 'g'ri chiziqlar ayqash deb ataladi? Misollar keltiring.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "chiziqlar ayqash",
+   "definition": "4. Qanday to 'g'ri chiziqlar ayqash deb ataladi? Misollar keltiring."
+  },
+  {
+   "kind": "definition",
+   "page": 130,
+   "evidence": "8. Fazoda qanday tekisliklar: a) kesishuvchi; b) parallel deb ataladi?",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "8. Fazoda qanday tekisliklar",
+   "definition": "a) kesishuvchi; b) parallel deb ataladi?"
+  },
+  {
+   "kind": "definition",
+   "page": 133,
+   "evidence": "KL va KN kesmalar α tekislikning ABQ va ABC yoqlardagi izlari deb ataladi.",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "term": "yoqlardagi izlari",
+   "definition": "KL va KN kesmalar α tekislikning ABQ va ABC yoqlardagi izlari deb ataladi."
+  }
+ ]
+}

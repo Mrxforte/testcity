@@ -213,6 +213,57 @@ class StructureCoverageTests(SimpleTestCase):
         self.assertEqual("no_text_layer", structure["training"]["blocked"])
         self.assertFalse(structure["training"]["ready"])
 
+    def test_image_only_verdict_survives_rebuild(self):
+        # `source/metadata.json` marks a numbers-only workbook: OCR cannot help,
+        # so every rebuild keeps `image_only_workbook` instead of `no_text_layer`.
+        with TemporaryDirectory() as tmp:
+            book = Path(tmp) / "1-sinf-daftar"
+            (book / "source").mkdir(parents=True)
+            (book / "facts").mkdir()
+            text = "".join(f"<<<PAGE {page}>>>\n5 + 3 =\n{page}\n" for page in range(1, 13))
+            (book / "source" / "Daftar.txt").write_text(text, encoding="utf-8")
+            (book / "source" / "metadata.json").write_text(json.dumps({
+                "text_layer": "image_only",
+                "text_layer_note": "faqat raqam va mashq kataklari"}), encoding="utf-8")
+            structure, _chunks = STRUCTURE.build_book(
+                book, "demo", "fact_extraction", STRUCTURE.load_schema())
+
+        self.assertEqual("image_only_workbook", structure["training"]["blocked"])
+        self.assertEqual("faqat raqam va mashq kataklari", structure["training"]["note"])
+        self.assertFalse(structure["training"]["ready"])
+
+    def test_chapter_layout_is_judged_by_section_coverage(self):
+        # `chapter_files` books tag a fact with its topic's first page, so page
+        # coverage stays low even though every section carries facts.
+        body = "Darslik matni. " * 12
+        with TemporaryDirectory() as tmp:
+            book = Path(tmp) / "9-sinf-demo"
+            (book / "source").mkdir(parents=True)
+            (book / "facts").mkdir()
+            text = "".join(f"<<<PAGE {page}>>>\n{body}\n" for page in range(1, 13))
+            (book / "source" / "Demo.txt").write_text(text, encoding="utf-8")
+            topics = [{"number": number, "title": title, "book_page": page, "chapter": "I BOB",
+                       "text": body}
+                      for number, (title, page) in enumerate(
+                          [("Birinchi mavzu", 1), ("Ikkinchi mavzu", 5),
+                           ("Uchinchi mavzu", 9)], start=1)]
+            (book / "source" / "topics.json").write_text(
+                json.dumps(topics, ensure_ascii=False), encoding="utf-8")
+            kinds = ["date_event", "person", "rule", "cause", "term"]
+            chapter = {"chapter": "I BOB", "topics": [
+                {"number": topic["number"], "title": topic["title"], "page": topic["book_page"],
+                 "items": [{"kind": kind, "evidence": "Darslik matnidan olingan iqtibos.",
+                            "statement": "Fakt matni darslikdan olingan."} for kind in kinds]}
+                for topic in topics]}
+            (book / "facts" / "chA1.json").write_text(
+                json.dumps(chapter, ensure_ascii=False), encoding="utf-8")
+            structure, _chunks = STRUCTURE.build_book(
+                book, "demo", "fact_extraction", STRUCTURE.load_schema())
+
+        self.assertLess(structure["coverage"]["page_coverage"], 0.5)
+        self.assertEqual(1.0, structure["coverage"]["section_coverage"])
+        self.assertTrue(structure["training"]["ready"])
+
     def test_low_coverage_is_quality_debt_not_error(self):
         with TemporaryDirectory() as tmp:
             subject = Path(tmp) / "demo"

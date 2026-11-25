@@ -15,7 +15,12 @@
    "kinds_total": 0,
    "pages_with_facts": 0
   },
-  "knowledge": {}
+  "knowledge": {
+   "entities": 0,
+   "relations": 0,
+   "seeds": 0,
+   "quiz_items": 0
+  }
  },
  "chunks": {
   "unit": "page_band",
@@ -26,6 +31,8 @@
  "coverage": {
   "page_coverage": 0.0,
   "text_page_coverage": 0.0,
+  "section_coverage": 0.0,
+  "chunk_page_coverage": 0.0,
   "fact_kind_coverage": 0.0,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 3
@@ -33,9 +40,10 @@
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
   "ready": false,
-  "blocked": "no_text_layer"
+  "blocked": "image_only_workbook",
+  "note": "1-sinf yozuv daftari: harflarni chizish mashqlari, o'qiladigan matn yo'q. 300 dpi OCR ham matn bermadi (34 belgi/bet) — savol manbasi sifatida ishlatilmaydi."
  },
- "quality": "no_text_layer",
+ "quality": "image_only_workbook",
  "edition": {
   "year": 2020,
   "edition": 18,

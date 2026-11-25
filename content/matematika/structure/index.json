@@ -6,24 +6,25 @@
  "min_fact_kinds": 4,
  "books": [
   {
-   "book": "9-sinf-geometriya",
-   "grade": 9,
+   "book": "1-sinf-matematika-daftari",
+   "grade": 1,
    "year": 2019,
-   "edition": 4,
-   "pages": 160,
-   "page_coverage": 0.9437,
-   "text_page_coverage": 0.9437,
-   "fact_kinds": 8,
-   "chunks": 45,
-   "chars": 480528,
-   "ready": true
+   "edition": 13,
+   "pages": 72,
+   "page_coverage": 0.125,
+   "text_page_coverage": 0.0,
+   "section_coverage": 1.0,
+   "fact_kinds": 1,
+   "chunks": 9,
+   "chars": 6465,
+   "ready": false
   }
  ],
  "totals": {
   "books": 1,
-  "pages": 160,
-  "chunks": 45,
-  "chars": 480528,
-  "ready_books": 1
+  "pages": 72,
+  "chunks": 9,
+  "chars": 6465,
+  "ready_books": 0
  }
 }

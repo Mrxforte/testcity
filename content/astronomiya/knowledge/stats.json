@@ -6,28 +6,30 @@
    "subject": "astronomiya",
    "grade": 11,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 22,
    "pages": 169,
-   "entities": 230,
+   "entities": 270,
    "entities_by_kind": {
     "experiment": 58,
     "law": 2,
     "process": 11,
     "quantity": 60,
-    "term": 77,
+    "section": 22,
+    "term": 95,
     "topic": 22
    },
-   "relations": 208,
+   "relations": 343,
    "relations_by_type": {
-    "in_topic": 208
+    "defined_in": 95,
+    "in_topic": 248
    },
-   "seeds": 104,
+   "seeds": 126,
    "seeds_by_template": {
-    "definition_term": 52,
-    "term_definition": 52
+    "definition_term": 63,
+    "term_definition": 63
    },
-   "quiz_items": 464,
+   "quiz_items": 471,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
    "topics_covered": 22
@@ -35,23 +37,25 @@
  },
  "totals": {
   "books": 1,
-  "entities": 230,
-  "relations": 208,
-  "seeds": 104,
+  "entities": 270,
+  "relations": 343,
+  "seeds": 126,
   "entities_by_kind": {
    "experiment": 58,
    "law": 2,
    "process": 11,
    "quantity": 60,
-   "term": 77,
+   "section": 22,
+   "term": 95,
    "topic": 22
   },
   "relations_by_type": {
-   "in_topic": 208
+   "defined_in": 95,
+   "in_topic": 248
   },
   "seeds_by_template": {
-   "definition_term": 52,
-   "term_definition": 52
+   "definition_term": 63,
+   "term_definition": 63
   },
   "reference_elements": 0,
   "reference_seeds": 0

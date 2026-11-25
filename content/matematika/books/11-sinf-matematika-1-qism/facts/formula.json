@@ -1,0 +1,5837 @@
+{
+ "book": "11-sinf-matematika-1-qism",
+ "kind": "formula",
+ "count": 583,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 10,
+   "evidence": "f(a+h)-f(a) kasr suratiniy =f(x)funksiyaning argumenti xning",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(a+h)-f(a) kasr suratiniy =f(x)funksiyaning argumenti xning",
+   "lhs": "f(a+h)-f(a) kasr suratiniy",
+   "rhs": "f(x)funksiyaning argumenti xning"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "f(x)=x? funksiyaning qiymatlari jadvalini qaraylik:",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(x)=x? funksiyaning qiymatlari jadvalini qaraylik:",
+   "lhs": "f(x)",
+   "rhs": "x? funksiyaning qiymatlari jadvalini qaraylik:"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "lim f(x)= A.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "lim f(x)= A.",
+   "lhs": "lim f(x)",
+   "rhs": "A."
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "aniqlanmagan, agar x = O bo'lsa,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "aniqlanmagan, agar x = O bo'lsa,",
+   "lhs": "aniqlanmagan, agar x",
+   "rhs": "O bo'lsa,"
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "y=x + 5 to'g'ri chiziq ko'rinishida bo'ladi (11-rasm):",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "y=x + 5 to'g'ri chiziq ko'rinishida bo'ladi (11-rasm):",
+   "lhs": "y",
+   "rhs": "x + 5 to'g'ri chiziq ko'rinishida bo'ladi (11-rasm):"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "lim(x +3)= 3.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "lim(x +3)= 3.",
+   "lhs": "lim(x +3)",
+   "rhs": "3."
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "lim(x +3)=6. ^",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "lim(x +3)=6. ^",
+   "lhs": "lim(x +3)",
+   "rhs": "6. ^"
+  },
+  {
+   "kind": "formula",
+   "page": 17,
+   "evidence": "( o e es = (",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "( o e es = (",
+   "lhs": "( o e es",
+   "rhs": "("
+  },
+  {
+   "kind": "formula",
+   "page": 17,
+   "evidence": "lim(x +1)=2.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "lim(x +1)=2.",
+   "lhs": "lim(x +1)",
+   "rhs": "2."
+  },
+  {
+   "kind": "formula",
+   "page": 17,
+   "evidence": "Shunday qilib, k = 2. ^",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Shunday qilib, k = 2. ^",
+   "lhs": "Shunday qilib, k",
+   "rhs": "2. ^"
+  },
+  {
+   "kind": "formula",
+   "page": 18,
+   "evidence": "Odatda y=f (x) funksiyaning hosilasi f'(x) kabi belgilanadi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Odatda y=f (x) funksiyaning hosilasi f'(x) kabi belgilanadi.",
+   "lhs": "Odatda y",
+   "rhs": "f (x) funksiyaning hosilasi f'(x) kabi belgilanadi."
+  },
+  {
+   "kind": "formula",
+   "page": 18,
+   "evidence": "rasm): f'(x)= lim",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "rasm): f'(x)= lim",
+   "lhs": "rasm): f'(x)",
+   "rhs": "lim"
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "v(t) = lim =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "v(t) = lim =",
+   "lhs": "v(t)",
+   "rhs": "lim ="
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "3. f(x)=x3-7x+5;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3. f(x)=x3-7x+5;",
+   "lhs": "3. f(x)",
+   "rhs": "x3-7x+5;"
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "lim(2x + h) = 2x.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "lim(2x + h) = 2x.",
+   "lhs": "lim(2x + h)",
+   "rhs": "2x."
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "( )( + )()= , n d, s",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "( )( + )()= , n d, s",
+   "lhs": "( )( + )()",
+   "rhs": ", n d, s"
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "(x+h)4 - x4=(x+h-x)(x+h+x)(x+h)2+x2)=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "(x+h)4 - x4=(x+h-x)(x+h+x)(x+h)2+x2)=",
+   "lhs": "(x+h)4 - x4",
+   "rhs": "(x+h-x)(x+h+x)(x+h)2+x2)="
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "(+xz):4+(+x)(+xz)xyz=(z+yx+zxz)(+xz)=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "(+xz):4+(+x)(+xz)xyz=(z+yx+zxz)(+xz)=",
+   "lhs": "(+xz):4+(+x)(+xz)xyz",
+   "rhs": "(z+yx+zxz)(+xz)="
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "5. f(x)=1,x≠0 bo'lsin,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5. f(x)=1,x≠0 bo'lsin,",
+   "lhs": "5. f(x)",
+   "rhs": "1,x≠0 bo'lsin,"
+  },
+  {
+   "kind": "formula",
+   "page": 21,
+   "evidence": "6. f(x)=Vx, x>0, x+h>0 bo'lsin, f(x+h)-f(x)_Vx+h-Vx",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6. f(x)=Vx, x>0, x+h>0 bo'lsin, f(x+h)-f(x)_Vx+h-Vx",
+   "lhs": "6. f(x)",
+   "rhs": "Vx, x>0, x+h>0 bo'lsin, f(x+h)-f(x)_Vx+h-Vx"
+  },
+  {
+   "kind": "formula",
+   "page": 22,
+   "evidence": "ifoda y=f (x) miqdor o'zgarishining",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "ifoda y=f (x) miqdor o'zgarishining",
+   "lhs": "ifoda y",
+   "rhs": "f (x) miqdor o'zgarishining"
+  },
+  {
+   "kind": "formula",
+   "page": 22,
+   "evidence": "b) f(x)=x-1;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "b) f(x)=x-1;",
+   "lhs": "b) f(x)",
+   "rhs": "x-1;"
+  },
+  {
+   "kind": "formula",
+   "page": 22,
+   "evidence": "a) f(x)=ax + b uchunf'(x) = ...;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "a) f(x)=ax + b uchunf'(x) = ...;",
+   "lhs": "a) f(x)",
+   "rhs": "ax + b uchunf'(x) = ...;"
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "(f(x) + g(x))' = f'(x) + g'(x)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "(f(x) + g(x))' = f'(x) + g'(x)",
+   "lhs": "(f(x) + g(x))'",
+   "rhs": "f'(x) + g'(x)"
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "1)f(x)=x3+x2-x+10; 2) f(x)= Vx--",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1)f(x)=x3+x2-x+10; 2) f(x)= Vx--",
+   "lhs": "1)f(x)",
+   "rhs": "x3+x2-x+10; 2) f(x)= Vx--"
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "1) f'(x)=(x)+(x2)-(x)+10=3x2 +2x-1;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f'(x)=(x)+(x2)-(x)+10=3x2 +2x-1;",
+   "lhs": "1) f'(x)",
+   "rhs": "(x)+(x2)-(x)+10=3x2 +2x-1;"
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "(cf(x)'=c:f' (x), c - o'zgarmas son.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "(cf(x)'=c:f' (x), c - o'zgarmas son.",
+   "lhs": "(cf(x)'",
+   "rhs": "c:f' (x), c - o'zgarmas son."
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "1)(x) = 7x3-5x2+4; 2) F(x)=3Vx+=-x",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1)(x) = 7x3-5x2+4; 2) F(x)=3Vx+=-x",
+   "lhs": "1)(x)",
+   "rhs": "7x3-5x2+4; 2) F(x)=3Vx+=-x"
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "2) (x)=[3/x+-x3)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) (x)=[3/x+-x3)",
+   "lhs": "2) (x)",
+   "rhs": "[3/x+-x3)"
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "(f(x)g(x)'=f '(x)g(x)+f(x)g'(x).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "(f(x)g(x)'=f '(x)g(x)+f(x)g'(x).",
+   "lhs": "(f(x)g(x)'",
+   "rhs": "f '(x)g(x)+f(x)g'(x)."
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "+(9+xz)(I+x+ x) = (9+x)(I+x+ x)=(x), f (z",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "+(9+xz)(I+x+ x) = (9+x)(I+x+ x)=(x), f (z",
+   "lhs": "+(9+xz)(I+x+ x)",
+   "rhs": "(9+x)(I+x+ x)=(x), f (z"
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "3) F(x)=(3/x (x2 -5x) =(3x) (x2 -5x)+3/x(x2 -5x)=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) F(x)=(3/x (x2 -5x) =(3x) (x2 -5x)+3/x(x2 -5x)=",
+   "lhs": "3) F(x)",
+   "rhs": "(3/x (x2 -5x) =(3x) (x2 -5x)+3/x(x2 -5x)="
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "1)f(x) = sinx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1)f(x) = sinx;",
+   "lhs": "1)f(x)",
+   "rhs": "sinx;"
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "2)f(x) = cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2)f(x) = cosx;",
+   "lhs": "2)f(x)",
+   "rhs": "cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "3)f(x) = tgx .",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3)f(x) = tgx .",
+   "lhs": "3)f(x)",
+   "rhs": "tgx ."
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "javoblaridan foydalanib, f(x) = tgx :",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "javoblaridan foydalanib, f(x) = tgx :",
+   "lhs": "javoblaridan foydalanib, f(x)",
+   "rhs": "tgx :"
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "f'(x) =(tgx)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f'(x) =(tgx)",
+   "lhs": "f'(x)",
+   "rhs": "(tgx)"
+  },
+  {
+   "kind": "formula",
+   "page": 27,
+   "evidence": "loga x, a>0, a=1",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "loga x, a>0, a=1",
+   "lhs": "loga x, a>0, a",
+   "rhs": "1"
+  },
+  {
+   "kind": "formula",
+   "page": 27,
+   "evidence": "3. Funksiyaning x=xo nuqtadagi hosilasi nima-yu, hosilaviy funksiya",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3. Funksiyaning x=xo nuqtadagi hosilasi nima-yu, hosilaviy funksiya",
+   "lhs": "3. Funksiyaning x",
+   "rhs": "xo nuqtadagi hosilasi nima-yu, hosilaviy funksiya"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "20. 1) y = x4;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "20. 1) y = x4;",
+   "lhs": "20. 1) y",
+   "rhs": "x4;"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "21. 1) y = x4-x2+x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "21. 1) y = x4-x2+x;",
+   "lhs": "21. 1) y",
+   "rhs": "x4-x2+x;"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "4)y = x4+x +x? - x",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4)y = x4+x +x? - x",
+   "lhs": "4)y",
+   "rhs": "x4+x +x? - x"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "22. 1) y = (x- 1)(x2-5);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "22. 1) y = (x- 1)(x2-5);",
+   "lhs": "22. 1) y",
+   "rhs": "(x- 1)(x2-5);"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "3) y=(x4 -/x)(x? +x);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) y=(x4 -/x)(x? +x);",
+   "lhs": "3) y",
+   "rhs": "(x4 -/x)(x? +x);"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "2) f(x)=4-3x， xo =-2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=4-3x， xo =-2;",
+   "lhs": "2) f(x)",
+   "rhs": "4-3x， xo =-2;"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "4)f(x) = x2+lg2, Xo =1.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4)f(x) = x2+lg2, Xo =1.",
+   "lhs": "4)f(x)",
+   "rhs": "x2+lg2, Xo =1."
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "25. 1) y= 2x3-4x2+5;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "25. 1) y= 2x3-4x2+5;",
+   "lhs": "25. 1) y",
+   "rhs": "2x3-4x2+5;"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "2)y= 7x² - 2x+/7;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2)y= 7x² - 2x+/7;",
+   "lhs": "2)y",
+   "rhs": "7x² - 2x+/7;"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "26. 1) y=(x-2) (x+2);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "26. 1) y=(x-2) (x+2);",
+   "lhs": "26. 1) y",
+   "rhs": "(x-2) (x+2);"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "2) y=(x+2)3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) y=(x+2)3;",
+   "lhs": "2) y",
+   "rhs": "(x+2)3;"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "4) =x2+lg7+ sin=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) =x2+lg7+ sin=",
+   "lhs": "4)",
+   "rhs": "x2+lg7+ sin="
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "27. 1) y = x8+ 7x2 + 5x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "27. 1) y = x8+ 7x2 + 5x;",
+   "lhs": "27. 1) y",
+   "rhs": "x8+ 7x2 + 5x;"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "2) y=2x8+ x6;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) y=2x8+ x6;",
+   "lhs": "2) y",
+   "rhs": "2x8+ x6;"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "6) = x4- 4x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) = x4- 4x;",
+   "lhs": "6)",
+   "rhs": "x4- 4x;"
+  },
+  {
+   "kind": "formula",
+   "page": 28,
+   "evidence": "8) = (x5 + x-5)(x2 + x-2).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) = (x5 + x-5)(x2 + x-2).",
+   "lhs": "8)",
+   "rhs": "(x5 + x-5)(x2 + x-2)."
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "4) f(x)=tgx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x)=tgx;",
+   "lhs": "4) f(x)",
+   "rhs": "tgx;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "8) y = xlnx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) y = xlnx;",
+   "lhs": "8) y",
+   "rhs": "xlnx;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "6) y= log2 x+ log2 3 ;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) y= log2 x+ log2 3 ;",
+   "lhs": "6) y",
+   "rhs": "log2 x+ log2 3 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "9) y=e*cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9) y=e*cosx;",
+   "lhs": "9) y",
+   "rhs": "e*cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "10) = 2e*-lnx+-",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "10) = 2e*-lnx+-",
+   "lhs": "10)",
+   "rhs": "2e*-lnx+-"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "29. 1) y=2*sinx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "29. 1) y=2*sinx;",
+   "lhs": "29. 1) y",
+   "rhs": "2*sinx;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "2) y=e*(cosx+sinx);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) y=e*(cosx+sinx);",
+   "lhs": "2) y",
+   "rhs": "e*(cosx+sinx);"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "3) y = xtgx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) y = xtgx;",
+   "lhs": "3) y",
+   "rhs": "xtgx;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "6) y=5x+/x+/;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) y=5x+/x+/;",
+   "lhs": "6) y",
+   "rhs": "5x+/x+/;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "7) y=(x+1)(lnx+1); 8) y=(2+x)3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) y=(x+1)(lnx+1); 8) y=(2+x)3;",
+   "lhs": "7) y",
+   "rhs": "(x+1)(lnx+1); 8) y=(2+x)3;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "9) y=(3x+5)6+2019.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9) y=(3x+5)6+2019.",
+   "lhs": "9) y",
+   "rhs": "(3x+5)6+2019."
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "1) s(t) = t² +5t+1, to =1;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) s(t) = t² +5t+1, to =1;",
+   "lhs": "1) s(t)",
+   "rhs": "t² +5t+1, to =1;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "2) f(x)=sinx， Xo=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=sinx， Xo=",
+   "lhs": "2) f(x)",
+   "rhs": "sinx， Xo="
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "1) f(x)=(x+1)3， xo=-l;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=(x+1)3， xo=-l;",
+   "lhs": "1) f(x)",
+   "rhs": "(x+1)3， xo=-l;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "2)=/3-tgx;3)y=-3cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2)=/3-tgx;3)y=-3cosx;",
+   "lhs": "2)",
+   "rhs": "/3-tgx;3)y=-3cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "4) y=tgx-ctgx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) y=tgx-ctgx;",
+   "lhs": "4) y",
+   "rhs": "tgx-ctgx;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "8) y=xsinx+cosx .",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) y=xsinx+cosx .",
+   "lhs": "8) y",
+   "rhs": "xsinx+cosx ."
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "2) f(x)= tgx-x + 2, xo",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)= tgx-x + 2, xo",
+   "lhs": "2) f(x)",
+   "rhs": "tgx-x + 2, xo"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "3) f(x)= x(lgx-1)， xo=10;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)= x(lgx-1)， xo=10;",
+   "lhs": "3) f(x)",
+   "rhs": "x(lgx-1)， xo=10;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "4) (x) = tgx -",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) (x) = tgx -",
+   "lhs": "4) (x)",
+   "rhs": "tgx -"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "1) f(x)= x4-4x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)= x4-4x;",
+   "lhs": "1) f(x)",
+   "rhs": "x4-4x;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "2) f(x) =tgx-x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x) =tgx-x;",
+   "lhs": "2) f(x)",
+   "rhs": "tgx-x;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "3) f(x) = x8 -2x4 +3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x) = x8 -2x4 +3;",
+   "lhs": "3) f(x)",
+   "rhs": "x8 -2x4 +3;"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "4) f(x)=log2 xln 2",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x)=log2 xln 2",
+   "lhs": "4) f(x)",
+   "rhs": "log2 xln 2"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "f(0) = 02 = 0 ;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(0) = 02 = 0 ;",
+   "lhs": "f(0)",
+   "rhs": "02 = 0 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "1) f(g(x))=,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(g(x))=,",
+   "lhs": "1) f(g(x))",
+   "rhs": ","
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "f(6) = 62 = 36 ;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(6) = 62 = 36 ;",
+   "lhs": "f(6)",
+   "rhs": "62 = 36 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "g(f(1) = g(12) =g(1)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "g(f(1) = g(12) =g(1)",
+   "lhs": "g(f(1)",
+   "rhs": "g(12) =g(1)"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "g(f(-4)) = g((-4))= g(16)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "g(f(-4)) = g((-4))= g(16)",
+   "lhs": "g(f(-4))",
+   "rhs": "g((-4))= g(16)"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "5) f(f(1)= f(12)= f(1)=1² =1;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(f(1)= f(12)= f(1)=1² =1;",
+   "lhs": "5) f(f(1)",
+   "rhs": "f(12)= f(1)=1² =1;"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "(f (g(x))=f'(g(x)):g'(x)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "(f (g(x))=f'(g(x)):g'(x)",
+   "lhs": "(f (g(x))",
+   "rhs": "f'(g(x)):g'(x)"
+  },
+  {
+   "kind": "formula",
+   "page": 31,
+   "evidence": "1) f(x) = (kx + b)\";",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x) = (kx + b)\";",
+   "lhs": "1) f(x)",
+   "rhs": "(kx + b)\";"
+  },
+  {
+   "kind": "formula",
+   "page": 31,
+   "evidence": "2) f(x) = sin(kx + b);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x) = sin(kx + b);",
+   "lhs": "2) f(x)",
+   "rhs": "sin(kx + b);"
+  },
+  {
+   "kind": "formula",
+   "page": 31,
+   "evidence": "3) f(x) = cos(kx + b);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x) = cos(kx + b);",
+   "lhs": "3) f(x)",
+   "rhs": "cos(kx + b);"
+  },
+  {
+   "kind": "formula",
+   "page": 31,
+   "evidence": "4) f(x) = tg(kx + b).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x) = tg(kx + b).",
+   "lhs": "4) f(x)",
+   "rhs": "tg(kx + b)."
+  },
+  {
+   "kind": "formula",
+   "page": 31,
+   "evidence": "t(I+x)zxsI =zxEt(I+x)s ='(I+x)t(I+x)s = (x),y",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "t(I+x)zxsI =zxEt(I+x)s ='(I+x)t(I+x)s = (x),y",
+   "lhs": "t(I+x)zxsI",
+   "rhs": "zxEt(I+x)s ='(I+x)t(I+x)s = (x),y"
+  },
+  {
+   "kind": "formula",
+   "page": 31,
+   "evidence": "f'(x)=2cosx In2 (cosx)' = -sinx 2cosxIn2.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f'(x)=2cosx In2 (cosx)' = -sinx 2cosxIn2.",
+   "lhs": "f'(x)",
+   "rhs": "2cosx In2 (cosx)' = -sinx 2cosxIn2."
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "f'(x)=5tg*x(tgx)'= 5tg*x",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f'(x)=5tg*x(tgx)'= 5tg*x",
+   "lhs": "f'(x)",
+   "rhs": "5tg*x(tgx)'= 5tg*x"
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "f'(x)=(3cosr)'=3cosxln3 ·(cosx)'=-3cosxln3 ·sinx,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f'(x)=(3cosr)'=3cosxln3 ·(cosx)'=-3cosxln3 ·sinx,",
+   "lhs": "f'(x)",
+   "rhs": "(3cosr)'=3cosxln3 ·(cosx)'=-3cosxln3 ·sinx,"
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "g'(x)=(log(x3+2x))=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "g'(x)=(log(x3+2x))=",
+   "lhs": "g'(x)",
+   "rhs": "(log(x3+2x))="
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "h'(x) = (3cosx.log(x3+2x))' = (3cosx)'-1og(x3+2x) +",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "h'(x) = (3cosx.log(x3+2x))' = (3cosx)'-1og(x3+2x) +",
+   "lhs": "h'(x)",
+   "rhs": "(3cosx.log(x3+2x))' = (3cosx)'-1og(x3+2x) +"
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "37. Agar f(x) = x2,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "37. Agar f(x) = x2,",
+   "lhs": "37. Agar f(x)",
+   "rhs": "x2,"
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "40*. (x)+3 f(一)=1.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "40*. (x)+3 f(一)=1.",
+   "lhs": "40*. (x)+3 f(一)",
+   "rhs": "1."
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "39. f(x+1) = x² -1.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "39. f(x+1) = x² -1.",
+   "lhs": "39. f(x+1)",
+   "rhs": "x² -1."
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "41. f(x+3) = x2² - 4 .",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "41. f(x+3) = x2² - 4 .",
+   "lhs": "41. f(x+3)",
+   "rhs": "x2² - 4 ."
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "42*. 2f(x)+ f(一)= x .",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "42*. 2f(x)+ f(一)= x .",
+   "lhs": "42*. 2f(x)+ f(一)",
+   "rhs": "x ."
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "2) f(x)=esinx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=esinx;",
+   "lhs": "2) f(x)",
+   "rhs": "esinx;"
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "43. 1) f(x) =(3x-2) ;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "43. 1) f(x) =(3x-2) ;",
+   "lhs": "43. 1) f(x)",
+   "rhs": "(3x-2) ;"
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "3) f(x) =(4-3x)7 ;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x) =(4-3x)7 ;",
+   "lhs": "3) f(x)",
+   "rhs": "(4-3x)7 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "4) f(x)= sin² x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x)= sin² x;",
+   "lhs": "4) f(x)",
+   "rhs": "sin² x;"
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "6) f(x) = ln(4x-1) ;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) f(x) = ln(4x-1) ;",
+   "lhs": "6) f(x)",
+   "rhs": "ln(4x-1) ;"
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "9) f(x)=cos8 x .",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9) f(x)=cos8 x .",
+   "lhs": "9) f(x)",
+   "rhs": "cos8 x ."
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "8) (x)=(2x-1)10;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) (x)=(2x-1)10;",
+   "lhs": "8) (x)",
+   "rhs": "(2x-1)10;"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "o'tgani uchun f(xo)=f'(xo)xo+b bo'ladi, bundan b=f(xo)-f'(xo)xo.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "o'tgani uchun f(xo)=f'(xo)xo+b bo'ladi, bundan b=f(xo)-f'(xo)xo.",
+   "lhs": "o'tgani uchun f(xo)",
+   "rhs": "f'(xo)xo+b bo'ladi, bundan b=f(xo)-f'(xo)xo."
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "y=f'(xo)x+f(xo)-f'(xo)xo yoki",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "y=f'(xo)x+f(xo)-f'(xo)xo yoki",
+   "lhs": "y",
+   "rhs": "f'(xo)x+f(xo)-f'(xo)xo yoki"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "-f(xo) = f'(xo)(x -xo)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "-f(xo) = f'(xo)(x -xo)",
+   "lhs": "-f(xo)",
+   "rhs": "f'(xo)(x -xo)"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "(x-x)(x),f=(x)--",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "(x-x)(x),f=(x)--",
+   "lhs": "(x-x)(x),f",
+   "rhs": "(x)--"
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "f(xo)=f(1)=13-2·12=-1,f(x)=3x2-4x, f(1)=3·12-4·-1= -1.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(xo)=f(1)=13-2·12=-1,f(x)=3x2-4x, f(1)=3·12-4·-1= -1.",
+   "lhs": "f(xo)",
+   "rhs": "f(1)=13-2·12=-1,f(x)=3x2-4x, f(1)=3·12-4·-1= -1."
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "y-(-1)=-l(x-1) yoki y = -x.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "y-(-1)=-l(x-1) yoki y = -x.",
+   "lhs": "y-(-1)",
+   "rhs": "-l(x-1) yoki y = -x."
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "Agar y=f(x) funksiya grafigining xXo abssissali nuqtasida o'tkazilgan",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Agar y=f(x) funksiya grafigining xXo abssissali nuqtasida o'tkazilgan",
+   "lhs": "Agar y",
+   "rhs": "f(x) funksiya grafigining xXo abssissali nuqtasida o'tkazilgan"
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "f(xo)=2 yoki 2xo-3=2 tenglamani hosil qilamiz. Bu tenglamada",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(xo)=2 yoki 2xo-3=2 tenglamani hosil qilamiz. Bu tenglamada",
+   "lhs": "f(xo)",
+   "rhs": "2 yoki 2xo-3=2 tenglamani hosil qilamiz. Bu tenglamada"
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "Xo=2,5 bo'lgani uchun urinma abssissasi xo=2,5 bo'lgan nuqtadan",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Xo=2,5 bo'lgani uchun urinma abssissasi xo=2,5 bo'lgan nuqtadan",
+   "lhs": "Xo",
+   "rhs": "2,5 bo'lgani uchun urinma abssissasi xo=2,5 bo'lgan nuqtadan"
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "f'(xo)=f(2,5) = 2.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f'(xo)=f(2,5) = 2.",
+   "lhs": "f'(xo)",
+   "rhs": "f(2,5) = 2."
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "y -2,75=2(x-2,5) yoki y=2x-2,25.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "y -2,75=2(x-2,5) yoki y=2x-2,25.",
+   "lhs": "y -2,75",
+   "rhs": "2(x-2,5) yoki y=2x-2,25."
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "f(xo)=f(4)=3·43-2·42+3·4-2=170, f '(x)=3x2-4x+3,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(xo)=f(4)=3·43-2·42+3·4-2=170, f '(x)=3x2-4x+3,",
+   "lhs": "f(xo)",
+   "rhs": "f(4)=3·43-2·42+3·4-2=170, f '(x)=3x2-4x+3,"
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "f '(4)=3·42-4·4+3= 35.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f '(4)=3·42-4·4+3= 35.",
+   "lhs": "f '(4)",
+   "rhs": "3·42-4·4+3= 35."
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "△f'(x)=2x, f(xo)=x, f'(xo)=2xo.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "△f'(x)=2x, f(xo)=x, f'(xo)=2xo.",
+   "lhs": "△f'(x)",
+   "rhs": "2x, f(xo)=x, f'(xo)=2xo."
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "ekani ravshan. Bundan y=x2 parabolaga",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "ekani ravshan. Bundan y=x2 parabolaga",
+   "lhs": "ekani ravshan. Bundan y",
+   "rhs": "x2 parabolaga"
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "nuqta orqali o'tuvchi to'g'ri chiziq y=x?",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "nuqta orqali o'tuvchi to'g'ri chiziq y=x?",
+   "lhs": "nuqta orqali o'tuvchi to'g'ri chiziq y",
+   "rhs": "x?"
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "x += tenglamani hosil qilamiz.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "x += tenglamani hosil qilamiz.",
+   "lhs": "x +",
+   "rhs": "tenglamani hosil qilamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "Eslatma: f(x)=xs funksiya grafigiga xXo=l abssissali nuqtada",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Eslatma: f(x)=xs funksiya grafigiga xXo=l abssissali nuqtada",
+   "lhs": "Eslatma: f(x)",
+   "rhs": "xs funksiya grafigiga xXo=l abssissali nuqtada"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "o'tkazilgan urinma tenglamasi y= 5x-4 bo'ladi (isbotlang!). Urinma",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "o'tkazilgan urinma tenglamasi y= 5x-4 bo'ladi (isbotlang!). Urinma",
+   "lhs": "o'tkazilgan urinma tenglamasi y",
+   "rhs": "5x-4 bo'ladi (isbotlang!). Urinma"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "va normalning burchak koeffitsiyenti ko'paytmasi 5·(-=)= -1 ekaniga",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "va normalning burchak koeffitsiyenti ko'paytmasi 5·(-=)= -1 ekaniga",
+   "lhs": "va normalning burchak koeffitsiyenti ko'paytmasi 5·(-",
+   "rhs": ")= -1 ekaniga"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "1) f(x)=2x2-5x+1; | 2) f(x)=3x-4;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=2x2-5x+1; | 2) f(x)=3x-4;",
+   "lhs": "1) f(x)",
+   "rhs": "2x2-5x+1; | 2) f(x)=3x-4;"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "4) f(x)=x3-4x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x)=x3-4x;",
+   "lhs": "4) f(x)",
+   "rhs": "x3-4x;"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "9) f(x)=cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9) f(x)=cosx;",
+   "lhs": "9) f(x)",
+   "rhs": "cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "10) f(x)=cosx-sinx; | 11) f(x)=e*x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "10) f(x)=cosx-sinx; | 11) f(x)=e*x;",
+   "lhs": "10) f(x)",
+   "rhs": "cosx-sinx; | 11) f(x)=e*x;"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "I12) f(x)=x'sinx.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "I12) f(x)=x'sinx.",
+   "lhs": "I12) f(x)",
+   "rhs": "x'sinx."
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "1) f(x)=x3-2x2+6;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=x3-2x2+6;",
+   "lhs": "1) f(x)",
+   "rhs": "x3-2x2+6;"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "2) f(x)=4x2-5x+3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=4x2-5x+3;",
+   "lhs": "2) f(x)",
+   "rhs": "4x2-5x+3;"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "3) f(x)=8x-4 .",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)=8x-4 .",
+   "lhs": "3) f(x)",
+   "rhs": "8x-4 ."
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "1) f(x)=3x2 -5x+4,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=3x2 -5x+4,",
+   "lhs": "1) f(x)",
+   "rhs": "3x2 -5x+4,"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "g(x) = 4x - 5;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "g(x) = 4x - 5;",
+   "lhs": "g(x)",
+   "rhs": "4x - 5;"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "2) f(x)=8x+9,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=8x+9,",
+   "lhs": "2) f(x)",
+   "rhs": "8x+9,"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "g(x)= -5x+8;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "g(x)= -5x+8;",
+   "lhs": "g(x)",
+   "rhs": "-5x+8;"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "3) f(x)=7x+11,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)=7x+11,",
+   "lhs": "3) f(x)",
+   "rhs": "7x+11,"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "4) J(x)=x3-8,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) J(x)=x3-8,",
+   "lhs": "4) J(x)",
+   "rhs": "x3-8,"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "5) J(x)=x +x2,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) J(x)=x +x2,",
+   "lhs": "5) J(x)",
+   "rhs": "x +x2,"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "g(x) = 5x-7;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "g(x) = 5x-7;",
+   "lhs": "g(x)",
+   "rhs": "5x-7;"
+  },
+  {
+   "kind": "formula",
+   "page": 37,
+   "evidence": "g(x) = x3+10.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "g(x) = x3+10.",
+   "lhs": "g(x)",
+   "rhs": "x3+10."
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "1) f(x)=3x2-5x+1;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=3x2-5x+1;",
+   "lhs": "1) f(x)",
+   "rhs": "3x2-5x+1;"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "2) f(x)=3x-40;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=3x-40;",
+   "lhs": "2) f(x)",
+   "rhs": "3x-40;"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "4) f(x)=x3-10x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x)=x3-10x;",
+   "lhs": "4) f(x)",
+   "rhs": "x3-10x;"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "6) f(x)=12*;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) f(x)=12*;",
+   "lhs": "6) f(x)",
+   "rhs": "12*;"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "7) f(x)= sinx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) f(x)= sinx;",
+   "lhs": "7) f(x)",
+   "rhs": "sinx;"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "8) f(x)=cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) f(x)=cosx;",
+   "lhs": "8) f(x)",
+   "rhs": "cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "9) f(x)=cosx - sinx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9) f(x)=cosx - sinx;",
+   "lhs": "9) f(x)",
+   "rhs": "cosx - sinx;"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "10) f(x)=er;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "10) f(x)=er;",
+   "lhs": "10) f(x)",
+   "rhs": "er;"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "11) f(x)=x:cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "11) f(x)=x:cosx;",
+   "lhs": "11) f(x)",
+   "rhs": "x:cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "12) f(x)=x sinx.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "12) f(x)=x sinx.",
+   "lhs": "12) f(x)",
+   "rhs": "x sinx."
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "1. f(x)=x3+2x2-5x+3 funksiya uchun xo=2 va △x=0,1 bo'lganda",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1. f(x)=x3+2x2-5x+3 funksiya uchun xo=2 va △x=0,1 bo'lganda",
+   "lhs": "1. f(x)",
+   "rhs": "x3+2x2-5x+3 funksiya uchun xo=2 va △x=0,1 bo'lganda"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "3. f(x)=x3-7x2+8x-5 funksiya grafigiga xo=-4 abssissali nuqtada",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3. f(x)=x3-7x2+8x-5 funksiya grafigiga xo=-4 abssissali nuqtada",
+   "lhs": "3. f(x)",
+   "rhs": "x3-7x2+8x-5 funksiya grafigiga xo=-4 abssissali nuqtada"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "4. Moddiy nuqta s(t)=8t2-5t+6 qonuniyat bilan harakatlanmoqda.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4. Moddiy nuqta s(t)=8t2-5t+6 qonuniyat bilan harakatlanmoqda.",
+   "lhs": "4. Moddiy nuqta s(t)",
+   "rhs": "8t2-5t+6 qonuniyat bilan harakatlanmoqda."
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "3. f(x)= Vx/x funksiyaning Xo =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3. f(x)= Vx/x funksiyaning Xo =",
+   "lhs": "3. f(x)",
+   "rhs": "Vx/x funksiyaning Xo ="
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "1)f(x)=4x2-3x+2, xo=1, x=1,01; 「 2)f(x)=(x+1)3, xo=0, x=0,1.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1)f(x)=4x2-3x+2, xo=1, x=1,01; 「 2)f(x)=(x+1)3, xo=0, x=0,1.",
+   "lhs": "1)f(x)",
+   "rhs": "4x2-3x+2, xo=1, x=1,01; 「 2)f(x)=(x+1)3, xo=0, x=0,1."
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "'x+gx=(x)f( :+ex=(x)f( :x-zx=(x)f( : -x=(x)(I",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "'x+gx=(x)f( :+ex=(x)f( :x-zx=(x)f( : -x=(x)(I",
+   "lhs": "'x+gx",
+   "rhs": "(x)f( :+ex=(x)f( :x-zx=(x)f( : -x=(x)(I"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "0I-sx=(x)f( | :x01+x=(x)f( '8-=(x)f( =+x-=(x)f(I",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "0I-sx=(x)f( | :x01+x=(x)f( '8-=(x)f( =+x-=(x)f(I",
+   "lhs": "0I-sx",
+   "rhs": "(x)f( | :x01+x=(x)f( '8-=(x)f( =+x-=(x)f(I"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "1) f(x)=x3-2x2+3x+4;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=x3-2x2+3x+4;",
+   "lhs": "1) f(x)",
+   "rhs": "x3-2x2+3x+4;"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "2) f(x)=x5-6x4+8x-7;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=x5-6x4+8x-7;",
+   "lhs": "2) f(x)",
+   "rhs": "x5-6x4+8x-7;"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "3) f(x)=(x2-5x+1)(x3-7x2-11x+6);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)=(x2-5x+1)(x3-7x2-11x+6);",
+   "lhs": "3) f(x)",
+   "rhs": "(x2-5x+1)(x3-7x2-11x+6);"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "4) y=16x2-3x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) y=16x2-3x;",
+   "lhs": "4) y",
+   "rhs": "16x2-3x;"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "5) y=-5x+40;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) y=-5x+40;",
+   "lhs": "5) y",
+   "rhs": "-5x+40;"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "6) y=18x-x2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) y=18x-x2;",
+   "lhs": "6) y",
+   "rhs": "18x-x2;"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "7) y=x2+15x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) y=x2+15x;",
+   "lhs": "7) y",
+   "rhs": "x2+15x;"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "8)y=16x3+5x2-2x+14;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8)y=16x3+5x2-2x+14;",
+   "lhs": "8)y",
+   "rhs": "16x3+5x2-2x+14;"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "9) y=3x3+2x2+x.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9) y=3x3+2x2+x.",
+   "lhs": "9) y",
+   "rhs": "3x3+2x2+x."
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "5) y=-8x+4；6) y=8x-x²；",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) y=-8x+4；6) y=8x-x²；",
+   "lhs": "5) y",
+   "rhs": "-8x+4；6) y=8x-x²；"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "7) y=x2+25x; | 8) y=x3+5x2-2x+4.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) y=x2+25x; | 8) y=x3+5x2-2x+4.",
+   "lhs": "7) y",
+   "rhs": "x2+25x; | 8) y=x3+5x2-2x+4."
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "1) f(x)= 2x² +3x+5;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)= 2x² +3x+5;",
+   "lhs": "1) f(x)",
+   "rhs": "2x² +3x+5;"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "2) f(x)=(x+2);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=(x+2);",
+   "lhs": "2) f(x)",
+   "rhs": "(x+2);"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "1) f(x)=4x3+3x2+2x+1, Xo=1;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=4x3+3x2+2x+1, Xo=1;",
+   "lhs": "1) f(x)",
+   "rhs": "4x3+3x2+2x+1, Xo=1;"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "3) f(x)=(2x+1)(Vx-1), xo=4;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)=(2x+1)(Vx-1), xo=4;",
+   "lhs": "3) f(x)",
+   "rhs": "(2x+1)(Vx-1), xo=4;"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "57. Moddiy nuqta s(t)==",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "57. Moddiy nuqta s(t)==",
+   "lhs": "57. Moddiy nuqta s(t)",
+   "rhs": "="
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "3*) y= /x +x·tgx-logsx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3*) y= /x +x·tgx-logsx;",
+   "lhs": "3*) y",
+   "rhs": "/x +x·tgx-logsx;"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "5*) = x·lnx-(x+1);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5*) = x·lnx-(x+1);",
+   "lhs": "5*)",
+   "rhs": "x·lnx-(x+1);"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "6) =(x+/x)(-2);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) =(x+/x)(-2);",
+   "lhs": "6)",
+   "rhs": "(x+/x)(-2);"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "8)y=10+log25+c0s15°;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8)y=10+log25+c0s15°;",
+   "lhs": "8)y",
+   "rhs": "10+log25+c0s15°;"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "9) y=3-x.sinx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9) y=3-x.sinx;",
+   "lhs": "9) y",
+   "rhs": "3-x.sinx;"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "10*)y=tgx:cosx+7x.x7;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "10*)y=tgx:cosx+7x.x7;",
+   "lhs": "10*)y",
+   "rhs": "tgx:cosx+7x.x7;"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "13) f(x)=xlo -80x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "13) f(x)=xlo -80x;",
+   "lhs": "13) f(x)",
+   "rhs": "xlo -80x;"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "2) (x)=(x2+3x)lnx,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) (x)=(x2+3x)lnx,",
+   "lhs": "2) (x)",
+   "rhs": "(x2+3x)lnx,"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "4) (x)=e(x-ln2),",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) (x)=e(x-ln2),",
+   "lhs": "4) (x)",
+   "rhs": "e(x-ln2),"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "1) (x) = x-ln27-3x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) (x) = x-ln27-3x;",
+   "lhs": "1) (x)",
+   "rhs": "x-ln27-3x;"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "2) f(x)= sinx-2x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)= sinx-2x;",
+   "lhs": "2) f(x)",
+   "rhs": "sinx-2x;"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "64. 1)y = (x+2)(x2-5x); | 2) y",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "64. 1)y = (x+2)(x2-5x); | 2) y",
+   "lhs": "64. 1)y",
+   "rhs": "(x+2)(x2-5x); | 2) y"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "3) =(x4 +~x)(x3 -5x) ;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) =(x4 +~x)(x3 -5x) ;",
+   "lhs": "3)",
+   "rhs": "(x4 +~x)(x3 -5x) ;"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "4) y = 2x3+4x2+5x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) y = 2x3+4x2+5x;",
+   "lhs": "4) y",
+   "rhs": "2x3+4x2+5x;"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "6) y= 7x2 +12x+ /2019",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) y= 7x2 +12x+ /2019",
+   "lhs": "6) y",
+   "rhs": "7x2 +12x+ /2019"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "3) J=(x10+x-10)(x8+x-8)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) J=(x10+x-10)(x8+x-8)",
+   "lhs": "3) J",
+   "rhs": "(x10+x-10)(x8+x-8)"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "2) y =e5x(cosx-sin x);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) y =e5x(cosx-sin x);",
+   "lhs": "2) y",
+   "rhs": "e5x(cosx-sin x);"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "13x-5, Xo=-2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "13x-5, Xo=-2;",
+   "lhs": "13x-5, Xo",
+   "rhs": "-2;"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "4) f(x)=ctgx",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x)=ctgx",
+   "lhs": "4) f(x)",
+   "rhs": "ctgx"
+  },
+  {
+   "kind": "formula",
+   "page": 42,
+   "evidence": "f(x)= 2x3 -3x2 -12x +3 .",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(x)= 2x3 -3x2 -12x +3 .",
+   "lhs": "f(x)",
+   "rhs": "2x3 -3x2 -12x +3 ."
+  },
+  {
+   "kind": "formula",
+   "page": 43,
+   "evidence": "Xi= -1 , X2=2 ekanini topamiz.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Xi= -1 , X2=2 ekanini topamiz.",
+   "lhs": "Xi",
+   "rhs": "-1 , X2=2 ekanini topamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "△ Funksiyaning hosilasini topamiz: f'(x)=3x2+9x. Hosilani nolga",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "△ Funksiyaning hosilasini topamiz: f'(x)=3x2+9x. Hosilani nolga",
+   "lhs": "△ Funksiyaning hosilasini topamiz: f'(x)",
+   "rhs": "3x2+9x. Hosilani nolga"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "b=2 nuqtalardagi qiymatlarini topamiz:",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "b=2 nuqtalardagi qiymatlarini topamiz:",
+   "lhs": "b",
+   "rhs": "2 nuqtalardagi qiymatlarini topamiz:"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "f(0)=03+4,5·02-9=-9,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(0)=03+4,5·02-9=-9,",
+   "lhs": "f(0)",
+   "rhs": "03+4,5·02-9=-9,"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "f(-3)=(3)3+4,5·(-3)2-9=4,5,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(-3)=(3)3+4,5·(-3)2-9=4,5,",
+   "lhs": "f(-3)",
+   "rhs": "(3)3+4,5·(-3)2-9=4,5,"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "f(-4)=(-4)3+4,5·42-9=-1,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(-4)=(-4)3+4,5·42-9=-1,",
+   "lhs": "f(-4)",
+   "rhs": "(-4)3+4,5·42-9=-1,"
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "f(2)=23+4,5 ·22-9=17.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(2)=23+4,5 ·22-9=17.",
+   "lhs": "f(2)",
+   "rhs": "23+4,5 ·22-9=17."
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "f '(x)=(x3-3x)'= 3x2-3=0. x;=1 va x2=-1 statsionar nuqtalardir.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f '(x)=(x3-3x)'= 3x2-3=0. x;=1 va x2=-1 statsionar nuqtalardir.",
+   "lhs": "f '(x)",
+   "rhs": "(x3-3x)'= 3x2-3=0. x;=1 va x2=-1 statsionar nuqtalardir."
+  },
+  {
+   "kind": "formula",
+   "page": 45,
+   "evidence": "f(x)=x3-3x funks iya (-1; 1) oraliqda kamayadi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(x)=x3-3x funks iya (-1; 1) oraliqda kamayadi.",
+   "lhs": "f(x)",
+   "rhs": "x3-3x funks iya (-1; 1) oraliqda kamayadi."
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "1) f(x)=2-9x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=2-9x;",
+   "lhs": "1) f(x)",
+   "rhs": "2-9x;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "3) f(x)=x3-27x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)=x3-27x;",
+   "lhs": "3) f(x)",
+   "rhs": "x3-27x;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "5) f(x)=x² -2x+4; 6) (x)=x(x² -6);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(x)=x² -2x+4; 6) (x)=x(x² -6);",
+   "lhs": "5) f(x)",
+   "rhs": "x² -2x+4; 6) (x)=x(x² -6);"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "7) f(x)=-x² +2x-3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) f(x)=-x² +2x-3;",
+   "lhs": "7) f(x)",
+   "rhs": "-x² +2x-3;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "9) f(x)=x4 -2x²;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9) f(x)=x4 -2x²;",
+   "lhs": "9) f(x)",
+   "rhs": "x4 -2x²;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "10) f(x)=3x4-8x3 +16; 11) f(x)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "10) f(x)=3x4-8x3 +16; 11) f(x)",
+   "lhs": "10) f(x)",
+   "rhs": "3x4-8x3 +16; 11) f(x)"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "12) f(x)=sinx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "12) f(x)=sinx;",
+   "lhs": "12) f(x)",
+   "rhs": "sinx;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "13) f(x) = cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "13) f(x) = cosx;",
+   "lhs": "13) f(x)",
+   "rhs": "cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "14) f(x)=tgx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "14) f(x)=tgx;",
+   "lhs": "14) f(x)",
+   "rhs": "tgx;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "15*) f(x)= sin2x + cos2x .",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "15*) f(x)= sin2x + cos2x .",
+   "lhs": "15*) f(x)",
+   "rhs": "sin2x + cos2x ."
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "5) f(x)=8x3 +5x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(x)=8x3 +5x;",
+   "lhs": "5) f(x)",
+   "rhs": "8x3 +5x;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "6) f(x)=3x-4;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) f(x)=3x-4;",
+   "lhs": "6) f(x)",
+   "rhs": "3x-4;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "8) (x)=2x3 +3x² -6;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) (x)=2x3 +3x² -6;",
+   "lhs": "8) (x)",
+   "rhs": "2x3 +3x² -6;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "9) f(x)=3+8x2 -x4.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9) f(x)=3+8x2 -x4.",
+   "lhs": "9) f(x)",
+   "rhs": "3+8x2 -x4."
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "3) f(x)= 4-3x² -2x3 ;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)= 4-3x² -2x3 ;",
+   "lhs": "3) f(x)",
+   "rhs": "4-3x² -2x3 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "5) f(x)=x4-2x3 +x²-3; 6) f(x)=3tgx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(x)=x4-2x3 +x²-3; 6) f(x)=3tgx;",
+   "lhs": "5) f(x)",
+   "rhs": "x4-2x3 +x²-3; 6) f(x)=3tgx;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "9)f(x)=x4-x3 +4.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9)f(x)=x4-x3 +4.",
+   "lhs": "9)f(x)",
+   "rhs": "x4-x3 +4."
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "7) f(x) = 2sinx + 3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) f(x) = 2sinx + 3;",
+   "lhs": "7) f(x)",
+   "rhs": "2sinx + 3;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "8) f(x) = -5cosx-7;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) f(x) = -5cosx-7;",
+   "lhs": "8) f(x)",
+   "rhs": "-5cosx-7;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "1) f(x)=x3-27x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=x3-27x;",
+   "lhs": "1) f(x)",
+   "rhs": "x3-27x;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "3*) f(x)=x+-",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3*) f(x)=x+-",
+   "lhs": "3*) f(x)",
+   "rhs": "x+-"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "4) f(x)=5 sinx+13;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x)=5 sinx+13;",
+   "lhs": "4) f(x)",
+   "rhs": "5 sinx+13;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "5) f(x)=15cosx-7;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(x)=15cosx-7;",
+   "lhs": "5) f(x)",
+   "rhs": "15cosx-7;"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "6) f(x)= -3tgx.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) f(x)= -3tgx.",
+   "lhs": "6) f(x)",
+   "rhs": "-3tgx."
+  },
+  {
+   "kind": "formula",
+   "page": 48,
+   "evidence": "1) = x3 - 6x² +9x-2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) = x3 - 6x² +9x-2;",
+   "lhs": "1)",
+   "rhs": "x3 - 6x² +9x-2;"
+  },
+  {
+   "kind": "formula",
+   "page": 48,
+   "evidence": "3) y= x4= 4x3 +15.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) y= x4= 4x3 +15.",
+   "lhs": "3) y",
+   "rhs": "x4= 4x3 +15."
+  },
+  {
+   "kind": "formula",
+   "page": 49,
+   "evidence": "5. f(x)= /1-3x bo'lsa",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5. f(x)= /1-3x bo'lsa",
+   "lhs": "5. f(x)",
+   "rhs": "/1-3x bo'lsa"
+  },
+  {
+   "kind": "formula",
+   "page": 49,
+   "evidence": "5. f(x) = /1-2x bo'lsa,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5. f(x) = /1-2x bo'lsa,",
+   "lhs": "5. f(x)",
+   "rhs": "/1-2x bo'lsa,"
+  },
+  {
+   "kind": "formula",
+   "page": 50,
+   "evidence": "y = 50-x. Yer maydonining yuzi",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "y = 50-x. Yer maydonining yuzi",
+   "lhs": "y",
+   "rhs": "50-x. Yer maydonining yuzi"
+  },
+  {
+   "kind": "formula",
+   "page": 50,
+   "evidence": "S(x) = xy =x(50-x)=50x-x². Ma- xm",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "S(x) = xy =x(50-x)=50x-x². Ma- xm",
+   "lhs": "S(x)",
+   "rhs": "xy =x(50-x)=50x-x². Ma- xm"
+  },
+  {
+   "kind": "formula",
+   "page": 50,
+   "evidence": "pamiz: S(x)=50-2x=0, bundan x=25.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "pamiz: S(x)=50-2x=0, bundan x=25.",
+   "lhs": "pamiz: S(x)",
+   "rhs": "50-2x=0, bundan x=25."
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "Bu yerdan x, =O,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Bu yerdan x, =O,",
+   "lhs": "Bu yerdan x,",
+   "rhs": "O,"
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "v(t)=s'(t) =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "v(t)=s'(t) =",
+   "lhs": "v(t)",
+   "rhs": "s'(t) ="
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "a(t) = v' (t) = - t2+ 6t.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "a(t) = v' (t) = - t2+ 6t.",
+   "lhs": "a(t)",
+   "rhs": "v' (t) = - t2+ 6t."
+  },
+  {
+   "kind": "formula",
+   "page": 51,
+   "evidence": "a(t)=v' (t)= -t?+6t funksiyani maksimumga tekshiramiz. Avval",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "a(t)=v' (t)= -t?+6t funksiyani maksimumga tekshiramiz. Avval",
+   "lhs": "a(t)",
+   "rhs": "v' (t)= -t?+6t funksiyani maksimumga tekshiramiz. Avval"
+  },
+  {
+   "kind": "formula",
+   "page": 52,
+   "evidence": "formulaga to=3 ni",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "formulaga to=3 ni",
+   "lhs": "formulaga to",
+   "rhs": "3 ni"
+  },
+  {
+   "kind": "formula",
+   "page": 52,
+   "evidence": "v(t)=s'(t) =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "v(t)=s'(t) =",
+   "lhs": "v(t)",
+   "rhs": "s'(t) ="
+  },
+  {
+   "kind": "formula",
+   "page": 52,
+   "evidence": "a(t)=v(t)=(t2 -2t+4) =2t -2.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "a(t)=v(t)=(t2 -2t+4) =2t -2.",
+   "lhs": "a(t)",
+   "rhs": "v(t)=(t2 -2t+4) =2t -2."
+  },
+  {
+   "kind": "formula",
+   "page": 52,
+   "evidence": "v' (t)=(t2-2t+4)'= 2t-2 =0, bundan to=1.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "v' (t)=(t2-2t+4)'= 2t-2 =0, bundan to=1.",
+   "lhs": "v' (t)",
+   "rhs": "(t2-2t+4)'= 2t-2 =0, bundan to=1."
+  },
+  {
+   "kind": "formula",
+   "page": 52,
+   "evidence": "to=1 da v (t) eng kichik qiymatga erishadi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "to=1 da v (t) eng kichik qiymatga erishadi.",
+   "lhs": "to",
+   "rhs": "1 da v (t) eng kichik qiymatga erishadi."
+  },
+  {
+   "kind": "formula",
+   "page": 52,
+   "evidence": "+4.1+50=53=m.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "+4.1+50=53=m.",
+   "lhs": "+4.1+50",
+   "rhs": "53=m."
+  },
+  {
+   "kind": "formula",
+   "page": 52,
+   "evidence": "2) t = 8 minutdagi havo hajmini;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) t = 8 minutdagi havo hajmini;",
+   "lhs": "2) t",
+   "rhs": "8 minutdagi havo hajmini;"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "3) t= 4 minutdagi havo purkash tezligini;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) t= 4 minutdagi havo purkash tezligini;",
+   "lhs": "3) t",
+   "rhs": "4 minutdagi havo purkash tezligini;"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "1) boshlang'ich vaqtdagi havo hajmini topish uchun V(t)=2t3.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) boshlang'ich vaqtdagi havo hajmini topish uchun V(t)=2t3.",
+   "lhs": "1) boshlang'ich vaqtdagi havo hajmini topish uchun V(t)",
+   "rhs": "2t3."
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "formulaga t = 8 qo'yiladi:",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "formulaga t = 8 qo'yiladi:",
+   "lhs": "formulaga t",
+   "rhs": "8 qo'yiladi:"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "16 =+08+61-201 = +8 .01+z8.-8-=(8)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "16 =+08+61-201 = +8 .01+z8.-8-=(8)",
+   "lhs": "16",
+   "rhs": "+08+61-201 = +8 .01+z8.-8-=(8)"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "v'(t)=(2t3 -3t2 +10 +2) = 6t? -6t +10",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "v'(t)=(2t3 -3t2 +10 +2) = 6t? -6t +10",
+   "lhs": "v'(t)",
+   "rhs": "(2t3 -3t2 +10 +2) = 6t? -6t +10"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "1) p(x)= - x2+100x funksiyani maksimumga tekshiramiz:",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) p(x)= - x2+100x funksiyani maksimumga tekshiramiz:",
+   "lhs": "1) p(x)",
+   "rhs": "- x2+100x funksiyani maksimumga tekshiramiz:"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "p'(x)=(-x2 +100x)'=-2x+100=0, bundan xo=50. (0; 50) kesmada",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "p'(x)=(-x2 +100x)'=-2x+100=0, bundan xo=50. (0; 50) kesmada",
+   "lhs": "p'(x)",
+   "rhs": "(-x2 +100x)'=-2x+100=0, bundan xo=50. (0; 50) kesmada"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "ifodaga xo=50 ni qo'yamiz:",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "ifodaga xo=50 ni qo'yamiz:",
+   "lhs": "ifodaga xo",
+   "rhs": "50 ni qo'yamiz:"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "p(50)=-502+100·50=-2500+ 5000=2500(ming so°m)=2500000 so'm.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "p(50)=-502+100·50=-2500+ 5000=2500(ming so°m)=2500000 so'm.",
+   "lhs": "p(50)",
+   "rhs": "-502+100·50=-2500+ 5000=2500(ming so°m)=2500000 so'm."
+  },
+  {
+   "kind": "formula",
+   "page": 54,
+   "evidence": "84. Moddiy nuqta s(t) = -",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "84. Moddiy nuqta s(t) = -",
+   "lhs": "84. Moddiy nuqta s(t)",
+   "rhs": "-"
+  },
+  {
+   "kind": "formula",
+   "page": 55,
+   "evidence": "2) t =10 minutdagi havo hajmini;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) t =10 minutdagi havo hajmini;",
+   "lhs": "2) t",
+   "rhs": "10 minutdagi havo hajmini;"
+  },
+  {
+   "kind": "formula",
+   "page": 55,
+   "evidence": "2) t= 15 minutdagi havo hajmini;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) t= 15 minutdagi havo hajmini;",
+   "lhs": "2) t",
+   "rhs": "15 minutdagi havo hajmini;"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "Xo abssissali nuqtada y=f(x) funksiya grafigiga o'tkazilgan urinma",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Xo abssissali nuqtada y=f(x) funksiya grafigiga o'tkazilgan urinma",
+   "lhs": "Xo abssissali nuqtada y",
+   "rhs": "f(x) funksiya grafigiga o'tkazilgan urinma"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "tenglamasi y-f(xo)=f '(xo)(x-xo) kabi yozilishini bilamiz.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "tenglamasi y-f(xo)=f '(xo)(x-xo) kabi yozilishini bilamiz.",
+   "lhs": "tenglamasi y-f(xo)",
+   "rhs": "f '(xo)(x-xo) kabi yozilishini bilamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "Xo nuqta yaqinida y=f(x) funksiya grafigini urinmaning mos",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Xo nuqta yaqinida y=f(x) funksiya grafigini urinmaning mos",
+   "lhs": "Xo nuqta yaqinida y",
+   "rhs": "f(x) funksiya grafigini urinmaning mos"
+  },
+  {
+   "kind": "formula",
+   "page": 56,
+   "evidence": "-(xo)=f'(xo)(x-xo)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "-(xo)=f'(xo)(x-xo)",
+   "lhs": "-(xo)",
+   "rhs": "f'(xo)(x-xo)"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": "f'(x)= f(1)=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f'(x)= f(1)=",
+   "lhs": "f'(x)",
+   "rhs": "f(1)="
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": "f (x)= /x funksiyani qaraymiz. Uning hosilasini topamiz:",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f (x)= /x funksiyani qaraymiz. Uning hosilasini topamiz:",
+   "lhs": "f (x)",
+   "rhs": "/x funksiyani qaraymiz. Uning hosilasini topamiz:"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": "f(xo) = f'(8) =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(xo) = f'(8) =",
+   "lhs": "f(xo)",
+   "rhs": "f'(8) ="
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": "Ax = 7,997- 8 = -0,003 bo'ladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Ax = 7,997- 8 = -0,003 bo'ladi.",
+   "lhs": "Ax",
+   "rhs": "7,997- 8 = -0,003 bo'ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 58,
+   "evidence": "f(x)=f(0)+f '(0)x",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(x)=f(0)+f '(0)x",
+   "lhs": "f(x)",
+   "rhs": "f(0)+f '(0)x"
+  },
+  {
+   "kind": "formula",
+   "page": 58,
+   "evidence": "sinx=x, tgx=x, e~1+x,(1+x)\"~1+mx, jumladan, /1+ x ~1+=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "sinx=x, tgx=x, e~1+x,(1+x)\"~1+mx, jumladan, /1+ x ~1+=",
+   "lhs": "sinx",
+   "rhs": "x, tgx=x, e~1+x,(1+x)\"~1+mx, jumladan, /1+ x ~1+="
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "△ (1+x)\" = 1+mx formuladan foydalanamiz:",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "△ (1+x)\" = 1+mx formuladan foydalanamiz:",
+   "lhs": "△ (1+x)\"",
+   "rhs": "1+mx formuladan foydalanamiz:"
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "(1+x)m = 1+mx taqribiy formuladan foydalanib ildizlarni tezkor",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "(1+x)m = 1+mx taqribiy formuladan foydalanib ildizlarni tezkor",
+   "lhs": "(1+x)m",
+   "rhs": "1+mx taqribiy formuladan foydalanib ildizlarni tezkor"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "△ cos(x-y)=cosxcosy+sinxsiny bo'lganiuchun",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "△ cos(x-y)=cosxcosy+sinxsiny bo'lganiuchun",
+   "lhs": "△ cos(x-y)",
+   "rhs": "cosxcosy+sinxsiny bo'lganiuchun"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "cos 44° = cos(",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "cos 44° = cos(",
+   "lhs": "cos 44°",
+   "rhs": "cos("
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "cos 44 °=0, 7193339... qiymatni hosil qilamiz.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "cos 44 °=0, 7193339... qiymatni hosil qilamiz.",
+   "lhs": "cos 44 °",
+   "rhs": "0, 7193339... qiymatni hosil qilamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "a) f(x)=x4+2x,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "a) f(x)=x4+2x,",
+   "lhs": "a) f(x)",
+   "rhs": "x4+2x,"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "b) f(x)=x5-x2,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "b) f(x)=x5-x2,",
+   "lhs": "b) f(x)",
+   "rhs": "x5-x2,"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "d) f(x)=x3-x,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "d) f(x)=x3-x,",
+   "lhs": "d) f(x)",
+   "rhs": "x3-x,"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "e) f(x)=x2+3x,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "e) f(x)=x2+3x,",
+   "lhs": "e) f(x)",
+   "rhs": "x2+3x,"
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "98. y= /x3 + 7x,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "98. y= /x3 + 7x,",
+   "lhs": "98. y",
+   "rhs": "/x3 + 7x,"
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "99. y = ~x2 + x + 3,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "99. y = ~x2 + x + 3,",
+   "lhs": "99. y",
+   "rhs": "~x2 + x + 3,"
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "105*. y= 3/3x + cos x,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "105*. y= 3/3x + cos x,",
+   "lhs": "105*. y",
+   "rhs": "3/3x + cos x,"
+  },
+  {
+   "kind": "formula",
+   "page": 62,
+   "evidence": "Ravshanki, b(t)=boek funksiya (1) ni qanoatlantiradi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Ravshanki, b(t)=boek funksiya (1) ni qanoatlantiradi.",
+   "lhs": "Ravshanki, b(t)",
+   "rhs": "boek funksiya (1) ni qanoatlantiradi."
+  },
+  {
+   "kind": "formula",
+   "page": 62,
+   "evidence": "Chindan ham, b'(t)=(boekt)'=kboekt=kb(t).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Chindan ham, b'(t)=(boekt)'=kboekt=kb(t).",
+   "lhs": "Chindan ham, b'(t)",
+   "rhs": "(boekt)'=kboekt=kb(t)."
+  },
+  {
+   "kind": "formula",
+   "page": 62,
+   "evidence": "ek=2. Bundan k=ln 2 ga ega bo'lamiz.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "ek=2. Bundan k=ln 2 ga ega bo'lamiz.",
+   "lhs": "ek",
+   "rhs": "2. Bundan k=ln 2 ga ega bo'lamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 62,
+   "evidence": "b(t)=10e(n2)t=10·2' (mln).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "b(t)=10e(n2)t=10·2' (mln).",
+   "lhs": "b(t)",
+   "rhs": "10e(n2)t=10·2' (mln)."
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "No=N(to) - boshlang'ich to vaqtdagi aholi soni bo'lsin.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "No=N(to) - boshlang'ich to vaqtdagi aholi soni bo'lsin.",
+   "lhs": "No",
+   "rhs": "N(to) - boshlang'ich to vaqtdagi aholi soni bo'lsin."
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "Chindan ham, N'(t)= No(ek(t-to)'=kNoek(t-t0)=kN(t).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Chindan ham, N'(t)= No(ek(t-to)'=kNoek(t-t0)=kN(t).",
+   "lhs": "Chindan ham, N'(t)",
+   "rhs": "No(ek(t-to)'=kNoek(t-t0)=kN(t)."
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "N'(t) =(a-b)N(t)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "N'(t) =(a-b)N(t)",
+   "lhs": "N'(t)",
+   "rhs": "(a-b)N(t)"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "N=N(to) - boshlang'ich to vaqtdagi populatsiya soni bo'lsin.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "N=N(to) - boshlang'ich to vaqtdagi populatsiya soni bo'lsin.",
+   "lhs": "N",
+   "rhs": "N(to) - boshlang'ich to vaqtdagi populatsiya soni bo'lsin."
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "b) A=aN(t), B=bN 2(t) hol ham uchraydi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "b) A=aN(t), B=bN 2(t) hol ham uchraydi.",
+   "lhs": "b) A",
+   "rhs": "aN(t), B=bN 2(t) hol ham uchraydi."
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "N'(t)=aN(t) - bN 2(t)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "N'(t)=aN(t) - bN 2(t)",
+   "lhs": "N'(t)",
+   "rhs": "aN(t) - bN 2(t)"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "ko'rinishdagi differensial tenglamaning y(xo)=yo boshlangich shartni",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "ko'rinishdagi differensial tenglamaning y(xo)=yo boshlangich shartni",
+   "lhs": "ko'rinishdagi differensial tenglamaning y(xo)",
+   "rhs": "yo boshlangich shartni"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "Q'(t)=-k(T-t)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Q'(t)=-k(T-t)",
+   "lhs": "Q'(t)",
+   "rhs": "-k(T-t)"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "temperaturagacha soviganda beradigan issiqlik miqdori Q=mc(T(t)-t) ga",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "temperaturagacha soviganda beradigan issiqlik miqdori Q=mc(T(t)-t) ga",
+   "lhs": "temperaturagacha soviganda beradigan issiqlik miqdori Q",
+   "rhs": "mc(T(t)-t) ga"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "Q'(t) uchun topilgan har ikkala ifodani taqqoslab, mcT'(t)=-k(T-t)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Q'(t) uchun topilgan har ikkala ifodani taqqoslab, mcT'(t)=-k(T-t)",
+   "lhs": "Q'(t) uchun topilgan har ikkala ifodani taqqoslab, mcT'(t)",
+   "rhs": "-k(T-t)"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "T(t)=t+Ce mc",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "T(t)=t+Ce mc",
+   "lhs": "T(t)",
+   "rhs": "t+Ce mc"
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "T(t)= t+(T。 - t)ée me.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "T(t)= t+(T。 - t)ée me.",
+   "lhs": "T(t)",
+   "rhs": "t+(T。 - t)ée me."
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "T(20) = 25 + 75e20a = 60,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "T(20) = 25 + 75e20a = 60,",
+   "lhs": "T(20)",
+   "rhs": "25 + 75e20a = 60,"
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "75e20a = 35,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "75e20a = 35,",
+   "lhs": "75e20a",
+   "rhs": "35,"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "Bundan mv '(t) = - kv.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Bundan mv '(t) = - kv.",
+   "lhs": "Bundan mv '(t)",
+   "rhs": "- kv."
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "Bundan v(t)= 20e m. t= 40",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Bundan v(t)= 20e m. t= 40",
+   "lhs": "Bundan v(t)",
+   "rhs": "20e m. t= 40"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "soat bo'lganidan v= 20",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "soat bo'lganidan v= 20",
+   "lhs": "soat bo'lganidan v",
+   "rhs": "20"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "m(t) = - α m(t)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "m(t) = - α m(t)",
+   "lhs": "m(t)",
+   "rhs": "- α m(t)"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "m(to) = mo boshlangich shartdan m(t)=moe-α (-0o)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "m(to) = mo boshlangich shartdan m(t)=moe-α (-0o)",
+   "lhs": "m(to)",
+   "rhs": "mo boshlangich shartdan m(t)=moe-α (-0o)"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "Bu, tenglikdan p'=-P",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Bu, tenglikdan p'=-P",
+   "lhs": "Bu, tenglikdan p'",
+   "rhs": "-P"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "I(t) = mpQ(t) ,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "I(t) = mpQ(t) ,",
+   "lhs": "I(t)",
+   "rhs": "mpQ(t) ,"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "Q' = I · I(t),",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Q' = I · I(t),",
+   "lhs": "Q'",
+   "rhs": "I · I(t),"
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "Oo = Ceto , bundan C= Qoe-ko.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Oo = Ceto , bundan C= Qoe-ko.",
+   "lhs": "Oo",
+   "rhs": "Ceto , bundan C= Qoe-ko."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "5) s=2t3+5t2+6t+3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) s=2t3+5t2+6t+3;",
+   "lhs": "5) s",
+   "rhs": "2t3+5t2+6t+3;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "/ 6) s=13t3+2t2; / 7) s=t3+t2+3.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "/ 6) s=13t3+2t2; / 7) s=t3+t2+3.",
+   "lhs": "/ 6) s",
+   "rhs": "13t3+2t2; / 7) s=t3+t2+3."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "1) f(x)=5x3-2x2+16; | 2) f(x)=-4x2+5x+3; 1 3)f(x)=-8x+5.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=5x3-2x2+16; | 2) f(x)=-4x2+5x+3; 1 3)f(x)=-8x+5.",
+   "lhs": "1) f(x)",
+   "rhs": "5x3-2x2+16; | 2) f(x)=-4x2+5x+3; 1 3)f(x)=-8x+5."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "1) f(x)= 2x2-3x+4,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)= 2x2-3x+4,",
+   "lhs": "1) f(x)",
+   "rhs": "2x2-3x+4,"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "2) f(x) = 18x+19,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x) = 18x+19,",
+   "lhs": "2) f(x)",
+   "rhs": "18x+19,"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "g(x)=-15x+18;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "g(x)=-15x+18;",
+   "lhs": "g(x)",
+   "rhs": "-15x+18;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "3) f(x) = 2x+13,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x) = 2x+13,",
+   "lhs": "3) f(x)",
+   "rhs": "2x+13,"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "4) f(x) = 2x3,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x) = 2x3,",
+   "lhs": "4) f(x)",
+   "rhs": "2x3,"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "5) f(x) = 2x3+3x²,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(x) = 2x3+3x²,",
+   "lhs": "5) f(x)",
+   "rhs": "2x3+3x²,"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "g(x)=15x-17;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "g(x)=15x-17;",
+   "lhs": "g(x)",
+   "rhs": "15x-17;"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "6) f(x) = 2x4,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) f(x) = 2x4,",
+   "lhs": "6) f(x)",
+   "rhs": "2x4,"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "1)f(x)=x2-15， Xo=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1)f(x)=x2-15， Xo=",
+   "lhs": "1)f(x)",
+   "rhs": "x2-15， Xo="
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "2) f(x)=3cosx，Xo =-π;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=3cosx，Xo =-π;",
+   "lhs": "2) f(x)",
+   "rhs": "3cosx，Xo =-π;"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "4) f(x)=-sinx, Xo",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x)=-sinx, Xo",
+   "lhs": "4) f(x)",
+   "rhs": "-sinx, Xo"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "5) f(x)= x3 -4, xo = 5;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(x)= x3 -4, xo = 5;",
+   "lhs": "5) f(x)",
+   "rhs": "x3 -4, xo = 5;"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "6) f(x) = sinx, Xo",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) f(x) = sinx, Xo",
+   "lhs": "6) f(x)",
+   "rhs": "sinx, Xo"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "8) f(x)= cos5x, xo =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) f(x)= cos5x, xo =",
+   "lhs": "8) f(x)",
+   "rhs": "cos5x, xo ="
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "9) f(x)=-cos2x， Xo =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9) f(x)=-cos2x， Xo =",
+   "lhs": "9) f(x)",
+   "rhs": "-cos2x， Xo ="
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "1) s(t)= 5t2 -t+50 to =2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) s(t)= 5t2 -t+50 to =2;",
+   "lhs": "1) s(t)",
+   "rhs": "5t2 -t+50 to =2;"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "2) s(t)=t3 +12t2 +1, to =1;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) s(t)=t3 +12t2 +1, to =1;",
+   "lhs": "2) s(t)",
+   "rhs": "t3 +12t2 +1, to =1;"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "3) s(t)=2t+t3, to = 5;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) s(t)=2t+t3, to = 5;",
+   "lhs": "3) s(t)",
+   "rhs": "2t+t3, to = 5;"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "4) s(t)=8sint, to =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) s(t)=8sint, to =",
+   "lhs": "4) s(t)",
+   "rhs": "8sint, to ="
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "1) f(x)=x²-15，",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=x²-15，",
+   "lhs": "1) f(x)",
+   "rhs": "x²-15，"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "2) f(x)=3cosx， Xo=π;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=3cosx， Xo=π;",
+   "lhs": "2) f(x)",
+   "rhs": "3cosx， Xo=π;"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "4) f(x)=-sinx， Xo",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x)=-sinx， Xo",
+   "lhs": "4) f(x)",
+   "rhs": "-sinx， Xo"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "5) f(x)=x3 -4， x =-5;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(x)=x3 -4， x =-5;",
+   "lhs": "5) f(x)",
+   "rhs": "x3 -4， x =-5;"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "6) f(x)=sinx，",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) f(x)=sinx，",
+   "lhs": "6) f(x)",
+   "rhs": "sinx，"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "8) f(x)=cos5x, Xo",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) f(x)=cos5x, Xo",
+   "lhs": "8) f(x)",
+   "rhs": "cos5x, Xo"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "9) f(x)=-cos2x, Xo=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9) f(x)=-cos2x, Xo=",
+   "lhs": "9) f(x)",
+   "rhs": "-cos2x, Xo="
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "10)f(x)=sin2x, Xo =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "10)f(x)=sin2x, Xo =",
+   "lhs": "10)f(x)",
+   "rhs": "sin2x, Xo ="
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "1) s(t)=3t2-2t+10, to=2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) s(t)=3t2-2t+10, to=2;",
+   "lhs": "1) s(t)",
+   "rhs": "3t2-2t+10, to=2;"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "2) s(t)=t3-6t2+1, to=1;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) s(t)=t3-6t2+1, to=1;",
+   "lhs": "2) s(t)",
+   "rhs": "t3-6t2+1, to=1;"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "3) s(t)=5t+2t3, to=5;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) s(t)=5t+2t3, to=5;",
+   "lhs": "3) s(t)",
+   "rhs": "5t+2t3, to=5;"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "4) s(t)=8cost, to =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) s(t)=8cost, to =",
+   "lhs": "4) s(t)",
+   "rhs": "8cost, to ="
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "121. 1) f(x) =-x2+x+30;2) f(x)= sinx-cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "121. 1) f(x) =-x2+x+30;2) f(x)= sinx-cosx;",
+   "lhs": "121. 1) f(x)",
+   "rhs": "-x2+x+30;2) f(x)= sinx-cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "3) f(x)= /x-",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)= /x-",
+   "lhs": "3) f(x)",
+   "rhs": "/x-"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "4) f(x)=4*-sinx; 5) f(x)=8cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x)=4*-sinx; 5) f(x)=8cosx;",
+   "lhs": "4) f(x)",
+   "rhs": "4*-sinx; 5) f(x)=8cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "I 6) f(x)=lnx-10x2+x-1.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "I 6) f(x)=lnx-10x2+x-1.",
+   "lhs": "I 6) f(x)",
+   "rhs": "lnx-10x2+x-1."
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "122. 1) y= x4;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "122. 1) y= x4;",
+   "lhs": "122. 1) y",
+   "rhs": "x4;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "4) y=x2 lnx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) y=x2 lnx;",
+   "lhs": "4) y",
+   "rhs": "x2 lnx;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "8) y= 2(10x-1)sin x.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) y= 2(10x-1)sin x.",
+   "lhs": "8) y",
+   "rhs": "2(10x-1)sin x."
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "1) f(x)=e* cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=e* cosx;",
+   "lhs": "1) f(x)",
+   "rhs": "e* cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "2) f(x)=3x+1;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=3x+1;",
+   "lhs": "2) f(x)",
+   "rhs": "3x+1;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "5) f(x) =sin x+cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(x) =sin x+cosx;",
+   "lhs": "5) f(x)",
+   "rhs": "sin x+cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "6) f(x)=sinx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) f(x)=sinx;",
+   "lhs": "6) f(x)",
+   "rhs": "sinx;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "7) f(x)= cosx+x*;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) f(x)= cosx+x*;",
+   "lhs": "7) f(x)",
+   "rhs": "cosx+x*;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "8) f(x) = sin 3x + cos3x.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) f(x) = sin 3x + cos3x.",
+   "lhs": "8) f(x)",
+   "rhs": "sin 3x + cos3x."
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "1) f(x)=3+7x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=3+7x;",
+   "lhs": "1) f(x)",
+   "rhs": "3+7x;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "2) f(x)=x3+17x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=x3+17x;",
+   "lhs": "2) f(x)",
+   "rhs": "x3+17x;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "5) (x)=x2+5x-14;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) (x)=x2+5x-14;",
+   "lhs": "5) (x)",
+   "rhs": "x2+5x-14;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "6) f(x)= x(x2 +8);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) f(x)= x(x2 +8);",
+   "lhs": "6) f(x)",
+   "rhs": "x(x2 +8);"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "7) f(x)=-x² -4x+6;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) f(x)=-x² -4x+6;",
+   "lhs": "7) f(x)",
+   "rhs": "-x² -4x+6;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "9) f(x)=x3 -12x2 -17x-23;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9) f(x)=x3 -12x2 -17x-23;",
+   "lhs": "9) f(x)",
+   "rhs": "x3 -12x2 -17x-23;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "10) f(x)=3x4+18x3 -6;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "10) f(x)=3x4+18x3 -6;",
+   "lhs": "10) f(x)",
+   "rhs": "3x4+18x3 -6;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "11) f(x)=x3 -5x2 +19x+22;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "11) f(x)=x3 -5x2 +19x+22;",
+   "lhs": "11) f(x)",
+   "rhs": "x3 -5x2 +19x+22;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "12) f(x)= x4 + 7x2.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "12) f(x)= x4 + 7x2.",
+   "lhs": "12) f(x)",
+   "rhs": "x4 + 7x2."
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "1) (x)=3x² -7x+9; 2) f(x)=19x-",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) (x)=3x² -7x+9; 2) f(x)=19x-",
+   "lhs": "1) (x)",
+   "rhs": "3x² -7x+9; 2) f(x)=19x-"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "3) f(x)= 5x3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)= 5x3;",
+   "lhs": "3) f(x)",
+   "rhs": "5x3;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "5) f(x)=7x-14;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(x)=7x-14;",
+   "lhs": "5) f(x)",
+   "rhs": "7x-14;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "6) f(x)=27-x3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) f(x)=27-x3;",
+   "lhs": "6) f(x)",
+   "rhs": "27-x3;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "7) (x)=12x3 +13x2 -16;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) (x)=12x3 +13x2 -16;",
+   "lhs": "7) (x)",
+   "rhs": "12x3 +13x2 -16;"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "8) f(x)=x3-6x2+9.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) f(x)=x3-6x2+9.",
+   "lhs": "8) f(x)",
+   "rhs": "x3-6x2+9."
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "2) f(x)=14+13x2 -12x3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=14+13x2 -12x3;",
+   "lhs": "2) f(x)",
+   "rhs": "14+13x2 -12x3;"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "3) f(x)= x4 -3x3 +x2 +9;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)= x4 -3x3 +x2 +9;",
+   "lhs": "3) f(x)",
+   "rhs": "x4 -3x3 +x2 +9;"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "4) f(x)= 2x4 -x3 +7.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x)= 2x4 -x3 +7.",
+   "lhs": "4) f(x)",
+   "rhs": "2x4 -x3 +7."
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "1) f(x)=x3-64x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=x3-64x;",
+   "lhs": "1) f(x)",
+   "rhs": "x3-64x;"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "2) f(x)=2x3-24;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=2x3-24;",
+   "lhs": "2) f(x)",
+   "rhs": "2x3-24;"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "3) f(x)=4x3-108x.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)=4x3-108x.",
+   "lhs": "3) f(x)",
+   "rhs": "4x3-108x."
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "1) = x3 -2x²+3x-2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) = x3 -2x²+3x-2;",
+   "lhs": "1)",
+   "rhs": "x3 -2x²+3x-2;"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": "3) y= x4 +4x3 .",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) y= x4 +4x3 .",
+   "lhs": "3) y",
+   "rhs": "x4 +4x3 ."
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "2) t = 10 minutdagi havo hajmini;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) t = 10 minutdagi havo hajmini;",
+   "lhs": "2) t",
+   "rhs": "10 minutdagi havo hajmini;"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "p(x) =-2x2+240x (ming so'm) daromad qiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "p(x) =-2x2+240x (ming so'm) daromad qiladi.",
+   "lhs": "p(x)",
+   "rhs": "-2x2+240x (ming so'm) daromad qiladi."
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "8) y=x? .cosx.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) y=x? .cosx.",
+   "lhs": "8) y",
+   "rhs": "x? .cosx."
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "7) y= arctg2x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) y= arctg2x;",
+   "lhs": "7) y",
+   "rhs": "arctg2x;"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "144. f(x)=e2x va g(x)=4x+2 funksiyalar uchun",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "144. f(x)=e2x va g(x)=4x+2 funksiyalar uchun",
+   "lhs": "144. f(x)",
+   "rhs": "e2x va g(x)=4x+2 funksiyalar uchun"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "1) F(x)= f(g(x);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) F(x)= f(g(x);",
+   "lhs": "1) F(x)",
+   "rhs": "f(g(x);"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "2) F(x)= f(x)g();",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) F(x)= f(x)g();",
+   "lhs": "2) F(x)",
+   "rhs": "f(x)g();"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "3) F(x)=g(f(x);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) F(x)=g(f(x);",
+   "lhs": "3) F(x)",
+   "rhs": "g(f(x);"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "4) F(x)=/g(g(x) .",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) F(x)=/g(g(x) .",
+   "lhs": "4) F(x)",
+   "rhs": "/g(g(x) ."
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "2) y=lncosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) y=lncosx;",
+   "lhs": "2) y",
+   "rhs": "lncosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "4) y= /tg(2x-3);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) y= /tg(2x-3);",
+   "lhs": "4) y",
+   "rhs": "/tg(2x-3);"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "5) y=arctg(3x-4);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) y=arctg(3x-4);",
+   "lhs": "5) y",
+   "rhs": "arctg(3x-4);"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "6*) y=sin(arctg2x);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6*) y=sin(arctg2x);",
+   "lhs": "6*) y",
+   "rhs": "sin(arctg2x);"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "8*) y=esin(cosx).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8*) y=esin(cosx).",
+   "lhs": "8*) y",
+   "rhs": "esin(cosx)."
+  },
+  {
+   "kind": "formula",
+   "page": 78,
+   "evidence": "4) y=2x-sinx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) y=2x-sinx;",
+   "lhs": "4) y",
+   "rhs": "2x-sinx;"
+  },
+  {
+   "kind": "formula",
+   "page": 78,
+   "evidence": "8) y=(x-1)4.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) y=(x-1)4.",
+   "lhs": "8) y",
+   "rhs": "(x-1)4."
+  },
+  {
+   "kind": "formula",
+   "page": 78,
+   "evidence": "1) =x3 -6x² +9x-4;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) =x3 -6x² +9x-4;",
+   "lhs": "1)",
+   "rhs": "x3 -6x² +9x-4;"
+  },
+  {
+   "kind": "formula",
+   "page": 78,
+   "evidence": "5) f(x)= cosx,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(x)= cosx,",
+   "lhs": "5) f(x)",
+   "rhs": "cosx,"
+  },
+  {
+   "kind": "formula",
+   "page": 78,
+   "evidence": "7) f(x)=sinx,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) f(x)=sinx,",
+   "lhs": "7) f(x)",
+   "rhs": "sinx,"
+  },
+  {
+   "kind": "formula",
+   "page": 78,
+   "evidence": "3) =(x+1)(x-2) ;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) =(x+1)(x-2) ;",
+   "lhs": "3)",
+   "rhs": "(x+1)(x-2) ;"
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": "v(t) funksiyaning boshlang'ichidir, chunki s'(t) = (",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "v(t) funksiyaning boshlang'ichidir, chunki s'(t) = (",
+   "lhs": "v(t) funksiyaning boshlang'ichidir, chunki s'(t)",
+   "rhs": "("
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": ")' = at = v(t).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": ")' = at = v(t).",
+   "lhs": ")'",
+   "rhs": "at = v(t)."
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": ".3x² = x2 = f(x).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": ".3x² = x2 = f(x).",
+   "lhs": ".3x²",
+   "rhs": "x2 = f(x)."
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": ",x>0, bo'lsa, F(x)=lnx funksiya -ning boshlang'ich",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": ",x>0, bo'lsa, F(x)=lnx funksiya -ning boshlang'ich",
+   "lhs": ",x>0, bo'lsa, F(x)",
+   "rhs": "lnx funksiya -ning boshlang'ich"
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "funksiyasi bo'ladi, chunki F '(x)=(lnx)' =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "funksiyasi bo'ladi, chunki F '(x)=(lnx)' =",
+   "lhs": "funksiyasi bo'ladi, chunki F '(x)",
+   "rhs": "(lnx)' ="
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "bir f(x)=x3 funksiyaning boshlang'ich funksiyalari ekanini isbotlang.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "bir f(x)=x3 funksiyaning boshlang'ich funksiyalari ekanini isbotlang.",
+   "lhs": "bir f(x)",
+   "rhs": "x3 funksiyaning boshlang'ich funksiyalari ekanini isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "+ 0+ x3 =x3=f(x);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "+ 0+ x3 =x3=f(x);",
+   "lhs": "+ 0+ x3",
+   "rhs": "x3=f(x);"
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "3) F'(x) = (",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) F'(x) = (",
+   "lhs": "3) F'(x)",
+   "rhs": "("
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "0 = x3 = f(x).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "0 = x3 = f(x).",
+   "lhs": "0",
+   "rhs": "x3 = f(x)."
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "bo'la oladi. Chindan ham, F'(x) = (",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "bo'la oladi. Chindan ham, F'(x) = (",
+   "lhs": "bo'la oladi. Chindan ham, F'(x)",
+   "rhs": "("
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "+0=x3 = f(x) . ^",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "+0=x3 = f(x) . ^",
+   "lhs": "+0",
+   "rhs": "x3 = f(x) . ^"
+  },
+  {
+   "kind": "formula",
+   "page": 81,
+   "evidence": "y=F(x)+C funksiyaning grafigi y=F(x) funksiya grafigini Oy o'q",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "y=F(x)+C funksiyaning grafigi y=F(x) funksiya grafigini Oy o'q",
+   "lhs": "y",
+   "rhs": "F(x)+C funksiyaning grafigi y=F(x) funksiya grafigini Oy o'q"
+  },
+  {
+   "kind": "formula",
+   "page": 81,
+   "evidence": "f(x)=x2 funksiyaning barcha boshlang'ich funksiyalari F(x) -",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(x)=x2 funksiyaning barcha boshlang'ich funksiyalari F(x) -",
+   "lhs": "f(x)",
+   "rhs": "x2 funksiyaning barcha boshlang'ich funksiyalari F(x) -"
+  },
+  {
+   "kind": "formula",
+   "page": 81,
+   "evidence": "3x² + C'= x² +0 = x².",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3x² + C'= x² +0 = x².",
+   "lhs": "3x² + C'",
+   "rhs": "x² +0 = x²."
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "3 +C'= x3 + 0= 3/x.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3 +C'= x3 + 0= 3/x.",
+   "lhs": "3 +C'",
+   "rhs": "x3 + 0= 3/x."
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "[= In(-x)+C, chunki (ln(-x)+C)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "[= In(-x)+C, chunki (ln(-x)+C)",
+   "lhs": "[",
+   "rhs": "In(-x)+C, chunki (ln(-x)+C)"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "f(x)=2x-2cos2x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(x)=2x-2cos2x;",
+   "lhs": "f(x)",
+   "rhs": "2x-2cos2x;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "1) F(x)=x2-sin2x+2018,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) F(x)=x2-sin2x+2018,",
+   "lhs": "1) F(x)",
+   "rhs": "x2-sin2x+2018,"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "3) F(x)=2x4+cos2x+3x,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) F(x)=2x4+cos2x+3x,",
+   "lhs": "3) F(x)",
+   "rhs": "2x4+cos2x+3x,"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "f (x)=8x3-sin2x+3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f (x)=8x3-sin2x+3;",
+   "lhs": "f (x)",
+   "rhs": "8x3-sin2x+3;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "4) F(x)=3x5+sin2x-7x,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) F(x)=3x5+sin2x-7x,",
+   "lhs": "4) F(x)",
+   "rhs": "3x5+sin2x-7x,"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "f(x)=15x4+sin2x-7.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(x)=15x4+sin2x-7.",
+   "lhs": "f(x)",
+   "rhs": "15x4+sin2x-7."
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "3) f(x)=x10;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)=x10;",
+   "lhs": "3) f(x)",
+   "rhs": "x10;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "2. 1) f(x)=x2 .Vx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2. 1) f(x)=x2 .Vx;",
+   "lhs": "2. 1) f(x)",
+   "rhs": "x2 .Vx;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "2) f(x)=6x5;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=6x5;",
+   "lhs": "2) f(x)",
+   "rhs": "6x5;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "5) f(x)=sinx; / 6)f(x)=cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(x)=sinx; / 6)f(x)=cosx;",
+   "lhs": "5) f(x)",
+   "rhs": "sinx; / 6)f(x)=cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "/7)f(x)=sin2x;8) f(x)=cos2x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "/7)f(x)=sin2x;8) f(x)=cos2x;",
+   "lhs": "/7)f(x)",
+   "rhs": "sin2x;8) f(x)=cos2x;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "3. 1) f(x)=4*;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3. 1) f(x)=4*;",
+   "lhs": "3. 1) f(x)",
+   "rhs": "4*;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "5) f(x)=α2x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f(x)=α2x;",
+   "lhs": "5) f(x)",
+   "rhs": "α2x;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "8) f(x)=e2x+3.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) f(x)=e2x+3.",
+   "lhs": "8) f(x)",
+   "rhs": "e2x+3."
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "7) f (x)=103x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) f (x)=103x;",
+   "lhs": "7) f (x)",
+   "rhs": "103x;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "5. 1) f(x)=sin3x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5. 1) f(x)=sin3x;",
+   "lhs": "5. 1) f(x)",
+   "rhs": "sin3x;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "2) f(x)=sin(2x+5);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=sin(2x+5);",
+   "lhs": "2) f(x)",
+   "rhs": "sin(2x+5);"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "3) f(x)=sin(4x+元);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)=sin(4x+元);",
+   "lhs": "3) f(x)",
+   "rhs": "sin(4x+元);"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "6) f(x) = cos(2x+ ).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) f(x) = cos(2x+ ).",
+   "lhs": "6) f(x)",
+   "rhs": "cos(2x+ )."
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "4) f (x)=cos5x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f (x)=cos5x;",
+   "lhs": "4) f (x)",
+   "rhs": "cos5x;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "5) f (x)=cos(3x-2);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) f (x)=cos(3x-2);",
+   "lhs": "5) f (x)",
+   "rhs": "cos(3x-2);"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "I 3) f(x) =(3x+2)'; | 4) f(x)=(2x-1)3.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "I 3) f(x) =(3x+2)'; | 4) f(x)=(2x-1)3.",
+   "lhs": "I 3) f(x)",
+   "rhs": "(3x+2)'; | 4) f(x)=(2x-1)3."
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "1) f (x)=2x+3,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f (x)=2x+3,",
+   "lhs": "1) f (x)",
+   "rhs": "2x+3,"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "2) f(x)=-x2+2x+5, A(0; 2);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=-x2+2x+5, A(0; 2);",
+   "lhs": "2) f(x)",
+   "rhs": "-x2+2x+5, A(0; 2);"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "4) f(x)=cosx,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x)=cosx,",
+   "lhs": "4) f(x)",
+   "rhs": "cosx,"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "3) f(x)=sinx,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)=sinx,",
+   "lhs": "3) f(x)",
+   "rhs": "sinx,"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "8. 1)f(x)=4x+8, y=3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8. 1)f(x)=4x+8, y=3;",
+   "lhs": "8. 1)f(x)",
+   "rhs": "4x+8, y=3;"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "2) f(x)=3-x, =7,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=3-x, =7,",
+   "lhs": "2) f(x)",
+   "rhs": "3-x, =7,"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "3)f(x)=4,5x+9, y=6,8;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3)f(x)=4,5x+9, y=6,8;",
+   "lhs": "3)f(x)",
+   "rhs": "4,5x+9, y=6,8;"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "4)f (x)=2x-6, y=1.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4)f (x)=2x-6, y=1.",
+   "lhs": "4)f (x)",
+   "rhs": "2x-6, y=1."
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "9*. f(x)=ax+b, y=k.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "9*. f(x)=ax+b, y=k.",
+   "lhs": "9*. f(x)",
+   "rhs": "ax+b, y=k."
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "3) f'(x)=6x,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f'(x)=6x,",
+   "lhs": "3) f'(x)",
+   "rhs": "6x,"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "uchun boshlang'ich funksiyasi F(x)=J f(x)dx+Cx+C topiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "uchun boshlang'ich funksiyasi F(x)=J f(x)dx+Cx+C topiladi.",
+   "lhs": "uchun boshlang'ich funksiyasi F(x)",
+   "rhs": "J f(x)dx+Cx+C topiladi."
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "1) f(x) =(3x-2)3, Xo =1;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x) =(3x-2)3, Xo =1;",
+   "lhs": "1) f(x)",
+   "rhs": "(3x-2)3, Xo =1;"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "2) f(x)=(4x+5)4, Xo =-1 ;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=(4x+5)4, Xo =-1 ;",
+   "lhs": "2) f(x)",
+   "rhs": "(4x+5)4, Xo =-1 ;"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "3) f(x) =(7x-5)7, xo =1;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x) =(7x-5)7, xo =1;",
+   "lhs": "3) f(x)",
+   "rhs": "(7x-5)7, xo =1;"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "4) f(x) =(kx+b), xo =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x) =(kx+b), xo =",
+   "lhs": "4) f(x)",
+   "rhs": "(kx+b), xo ="
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "3) f(x)= cos x,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)= cos x,",
+   "lhs": "3) f(x)",
+   "rhs": "cos x,"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "4) f(x) = sin x, A(π; 10).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x) = sin x, A(π; 10).",
+   "lhs": "4) f(x)",
+   "rhs": "sin x, A(π; 10)."
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "1) F(x) =k-ek,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) F(x) =k-ek,",
+   "lhs": "1) F(x)",
+   "rhs": "k-ek,"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "2) F(x)=C+sinkx,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) F(x)=C+sinkx,",
+   "lhs": "2) F(x)",
+   "rhs": "C+sinkx,"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "f(x)=k·coskx,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(x)=k·coskx,",
+   "lhs": "f(x)",
+   "rhs": "k·coskx,"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "3) F(x)=C+coskx,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) F(x)=C+coskx,",
+   "lhs": "3) F(x)",
+   "rhs": "C+coskx,"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "f(x)=-k·sinkx,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(x)=-k·sinkx,",
+   "lhs": "f(x)",
+   "rhs": "-k·sinkx,"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "4) F(x) ==sin(5x+12),",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) F(x) ==sin(5x+12),",
+   "lhs": "4) F(x)",
+   "rhs": "=sin(5x+12),"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "f(x) = cos(5x +12).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(x) = cos(5x +12).",
+   "lhs": "f(x)",
+   "rhs": "cos(5x +12)."
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "1) f(x)=sin3x，",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)=sin3x，",
+   "lhs": "1) f(x)",
+   "rhs": "sin3x，"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "2) f(x) = cos 5x,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x) = cos 5x,",
+   "lhs": "2) f(x)",
+   "rhs": "cos 5x,"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "3) f(x)= cos=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)= cos=",
+   "lhs": "3) f(x)",
+   "rhs": "cos="
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "[log2 x + log2 y = 3,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "[log2 x + log2 y = 3,",
+   "lhs": "[log2 x + log2 y",
+   "rhs": "3,"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "1)f(x) = 3x2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1)f(x) = 3x2;",
+   "lhs": "1)f(x)",
+   "rhs": "3x2;"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "4log2 x-log2 J= 2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4log2 x-log2 J= 2;",
+   "lhs": "4log2 x-log2 J",
+   "rhs": "2;"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "2) f(x)=4x3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) f(x)=4x3;",
+   "lhs": "2) f(x)",
+   "rhs": "4x3;"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "3) f (x)=cosx;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f (x)=cosx;",
+   "lhs": "3) f (x)",
+   "rhs": "cosx;"
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "J a· f(x)dx = a·F(x)+C.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "J a· f(x)dx = a·F(x)+C.",
+   "lhs": "J a· f(x)dx",
+   "rhs": "a·F(x)+C."
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "[ sin(3x + 2)dx = -",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "[ sin(3x + 2)dx = -",
+   "lhs": "[ sin(3x + 2)dx",
+   "rhs": "-"
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "+2.=sin 2x+C= x° +sin 2x+C.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "+2.=sin 2x+C= x° +sin 2x+C.",
+   "lhs": "+2.",
+   "rhs": "sin 2x+C= x° +sin 2x+C."
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "Agar x2+8=u deyilsa, du= 2xdx, xdx =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Agar x2+8=u deyilsa, du= 2xdx, xdx =",
+   "lhs": "Agar x2+8",
+   "rhs": "u deyilsa, du= 2xdx, xdx ="
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "-lnlul + C ==ln(x² +8)+C.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "-lnlul + C ==ln(x² +8)+C.",
+   "lhs": "-lnlul + C",
+   "rhs": "=ln(x² +8)+C."
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "sinx=t almashtirish bajaramiz. U holda dt=cosxdx va berilgan",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "sinx=t almashtirish bajaramiz. U holda dt=cosxdx va berilgan",
+   "lhs": "sinx",
+   "rhs": "t almashtirish bajaramiz. U holda dt=cosxdx va berilgan"
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "xus=(s)s=(sa) = (sa)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "xus=(s)s=(sa) = (sa)",
+   "lhs": "xus",
+   "rhs": "(s)s=(sa) = (sa)"
+  },
+  {
+   "kind": "formula",
+   "page": 90,
+   "evidence": "Tekshirish: (tg=+C)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Tekshirish: (tg=+C)",
+   "lhs": "Tekshirish: (tg",
+   "rhs": "+C)"
+  },
+  {
+   "kind": "formula",
+   "page": 90,
+   "evidence": "sin² 2xdx = [",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "sin² 2xdx = [",
+   "lhs": "sin² 2xdx",
+   "rhs": "["
+  },
+  {
+   "kind": "formula",
+   "page": 91,
+   "evidence": "1) f(x)= sin 4x, A(兰; 7);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1) f(x)= sin 4x, A(兰; 7);",
+   "lhs": "1) f(x)",
+   "rhs": "sin 4x, A(兰; 7);"
+  },
+  {
+   "kind": "formula",
+   "page": 91,
+   "evidence": "3) f(x) = 3x2",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x) = 3x2",
+   "lhs": "3) f(x)",
+   "rhs": "3x2"
+  },
+  {
+   "kind": "formula",
+   "page": 91,
+   "evidence": "4) f(x) = 4x3",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) f(x) = 4x3",
+   "lhs": "4) f(x)",
+   "rhs": "4x3"
+  },
+  {
+   "kind": "formula",
+   "page": 92,
+   "evidence": "6) f(x) = tgx:ctgx - 2 cos -",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) f(x) = tgx:ctgx - 2 cos -",
+   "lhs": "6) f(x)",
+   "rhs": "tgx:ctgx - 2 cos -"
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "3) f(x)= 2sin 5x+2cos=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x)= 2sin 5x+2cos=",
+   "lhs": "3) f(x)",
+   "rhs": "2sin 5x+2cos="
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "30. 1)f(x)=3x2-2x+8, A(1; 9);",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "30. 1)f(x)=3x2-2x+8, A(1; 9);",
+   "lhs": "30. 1)f(x)",
+   "rhs": "3x2-2x+8, A(1; 9);"
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "3) f(x) = 5x4 +3x² +2, A(-2; 1).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) f(x) = 5x4 +3x² +2, A(-2; 1).",
+   "lhs": "3) f(x)",
+   "rhs": "5x4 +3x² +2, A(-2; 1)."
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "(arctg(x+2)+C)'=(arctg(x+2))'+C':",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "(arctg(x+2)+C)'=(arctg(x+2))'+C':",
+   "lhs": "(arctg(x+2)+C)'",
+   "rhs": "(arctg(x+2))'+C':"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "[ f(x)g(x)dx = f(x)g(x)-J g(x)f(x)dx",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "[ f(x)g(x)dx = f(x)g(x)-J g(x)f(x)dx",
+   "lhs": "[ f(x)g(x)dx",
+   "rhs": "f(x)g(x)-J g(x)f(x)dx"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "g(x)=Jg(x)dx=Je*dx=e\", f'(x)=1. U holda (1) ga asosan,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "g(x)=Jg(x)dx=Je*dx=e\", f'(x)=1. U holda (1) ga asosan,",
+   "lhs": "g(x)",
+   "rhs": "Jg(x)dx=Je*dx=e\", f'(x)=1. U holda (1) ga asosan,"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "U holda f'(x)==, g(x)= J1.dx = x+ C.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "U holda f'(x)==, g(x)= J1.dx = x+ C.",
+   "lhs": "U holda f'(x)",
+   "rhs": "=, g(x)= J1.dx = x+ C."
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "[ ln xdx = x ln x -",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "[ ln xdx = x ln x -",
+   "lhs": "[ ln xdx",
+   "rhs": "x ln x -"
+  },
+  {
+   "kind": "formula",
+   "page": 95,
+   "evidence": "0+()x+x=+(叫x)=(+[x)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "0+()x+x=+(叫x)=(+[x)",
+   "lhs": "0+()x+x",
+   "rhs": "+(叫x)=(+[x)"
+  },
+  {
+   "kind": "formula",
+   "page": 95,
+   "evidence": "lnx-lne+1=lnx-1+1=lnx.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "lnx-lne+1=lnx-1+1=lnx.",
+   "lhs": "lnx-lne+1",
+   "rhs": "lnx-1+1=lnx."
+  },
+  {
+   "kind": "formula",
+   "page": 96,
+   "evidence": "S'(x) = f (x) ekanini ko'rsatamiz.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "S'(x) = f (x) ekanini ko'rsatamiz.",
+   "lhs": "S'(x)",
+   "rhs": "f (x) ekanini ko'rsatamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "F(x)=S(x)+C.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "F(x)=S(x)+C.",
+   "lhs": "F(x)",
+   "rhs": "S(x)+C."
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "C=F(a). U holda (1) tenglikni quyidagicha yozish mumkin:",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "C=F(a). U holda (1) tenglikni quyidagicha yozish mumkin:",
+   "lhs": "C",
+   "rhs": "F(a). U holda (1) tenglikni quyidagicha yozish mumkin:"
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "S(x)=F(x)-F(a). Bundan x=b da S(b)=F(b)-F(a) ekaninitopamiz",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "S(x)=F(x)-F(a). Bundan x=b da S(b)=F(b)-F(a) ekaninitopamiz",
+   "lhs": "S(x)",
+   "rhs": "F(x)-F(a). Bundan x=b da S(b)=F(b)-F(a) ekaninitopamiz"
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "S=F(b)-F(a),",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "S=F(b)-F(a),",
+   "lhs": "S",
+   "rhs": "F(b)-F(a),"
+  },
+  {
+   "kind": "formula",
+   "page": 98,
+   "evidence": "[ f(x)dx = F(b) - F(a).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "[ f(x)dx = F(b) - F(a).",
+   "lhs": "[ f(x)dx",
+   "rhs": "F(b) - F(a)."
+  },
+  {
+   "kind": "formula",
+   "page": 98,
+   "evidence": "S ={ f(x)dx.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "S ={ f(x)dx.",
+   "lhs": "S",
+   "rhs": "{ f(x)dx."
+  },
+  {
+   "kind": "formula",
+   "page": 98,
+   "evidence": "S =J f(x)dx = F(x)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "S =J f(x)dx = F(x)",
+   "lhs": "S",
+   "rhs": "J f(x)dx = F(x)"
+  },
+  {
+   "kind": "formula",
+   "page": 98,
+   "evidence": "S,=f (o)Axo+f (E1)△x,+...+f (Ek-1)An-1",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "S,=f (o)Axo+f (E1)△x,+...+f (Ek-1)An-1",
+   "lhs": "S,",
+   "rhs": "f (o)Axo+f (E1)△x,+...+f (Ek-1)An-1"
+  },
+  {
+   "kind": "formula",
+   "page": 99,
+   "evidence": ".63 = 21 (kv. birlik).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": ".63 = 21 (kv. birlik).",
+   "lhs": ".63",
+   "rhs": "21 (kv. birlik)."
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": ") =1-(-1) =1 +1 = 2 (kv. birlik).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": ") =1-(-1) =1 +1 = 2 (kv. birlik).",
+   "lhs": ")",
+   "rhs": "1-(-1) =1 +1 = 2 (kv. birlik)."
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "2 cos xdx = sinx",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2 cos xdx = sinx",
+   "lhs": "2 cos xdx",
+   "rhs": "sinx"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "cos xdx = sin x",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "cos xdx = sin x",
+   "lhs": "cos xdx",
+   "rhs": "sin x"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "(2x² -3x + 4)dx = (",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "(2x² -3x + 4)dx = (",
+   "lhs": "(2x² -3x + 4)dx",
+   "rhs": "("
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "(+x9)S)=xp(+)s J",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "(+x9)S)=xp(+)s J",
+   "lhs": "(+x9)S)",
+   "rhs": "xp(+)s J"
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "2. J f(x)dx = -J",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2. J f(x)dx = -J",
+   "lhs": "2. J f(x)dx",
+   "rhs": "-J"
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "[ f(x)dx = F(b)- F(a) =",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "[ f(x)dx = F(b)- F(a) =",
+   "lhs": "[ f(x)dx",
+   "rhs": "F(b)- F(a) ="
+  },
+  {
+   "kind": "formula",
+   "page": 102,
+   "evidence": "J f(x)dx=J f(x)dx+J f(x)dx (aniq",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "J f(x)dx=J f(x)dx+J f(x)dx (aniq",
+   "lhs": "J f(x)dx",
+   "rhs": "J f(x)dx+J f(x)dx (aniq"
+  },
+  {
+   "kind": "formula",
+   "page": 102,
+   "evidence": "T f(x)dx = 2. { f(x)dx.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "T f(x)dx = 2. { f(x)dx.",
+   "lhs": "T f(x)dx",
+   "rhs": "2. { f(x)dx."
+  },
+  {
+   "kind": "formula",
+   "page": 103,
+   "evidence": "f(x)dx = 7 shartlarni qanoatlantirsin.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(x)dx = 7 shartlarni qanoatlantirsin.",
+   "lhs": "f(x)dx",
+   "rhs": "7 shartlarni qanoatlantirsin."
+  },
+  {
+   "kind": "formula",
+   "page": 103,
+   "evidence": "4) 「 f(x)dx =α² +a+ sina.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) 「 f(x)dx =α² +a+ sina.",
+   "lhs": "4) 「 f(x)dx",
+   "rhs": "α² +a+ sina."
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "1)a=l, b=2, f(x)=x3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "1)a=l, b=2, f(x)=x3;",
+   "lhs": "1)a",
+   "rhs": "l, b=2, f(x)=x3;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "2)a=2,b=4,f (x)=x2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2)a=2,b=4,f (x)=x2;",
+   "lhs": "2)a",
+   "rhs": "2,b=4,f (x)=x2;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "3)a=-2,b=l,f(x)=x2+2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3)a=-2,b=l,f(x)=x2+2;",
+   "lhs": "3)a",
+   "rhs": "-2,b=l,f(x)=x2+2;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "4)a=1, b=2, f(x)=x3+2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4)a=1, b=2, f(x)=x3+2;",
+   "lhs": "4)a",
+   "rhs": "1, b=2, f(x)=x3+2;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": ", f(x) = cos x.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": ", f(x) = cos x.",
+   "lhs": ", f(x)",
+   "rhs": "cos x."
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "f(x) = sin x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "f(x) = sin x;",
+   "lhs": "f(x)",
+   "rhs": "sin x;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "3) =-x² +5x -6;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) =-x² +5x -6;",
+   "lhs": "3)",
+   "rhs": "-x² +5x -6;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "4) = -x² + 7x-10;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) = -x² + 7x-10;",
+   "lhs": "4)",
+   "rhs": "-x² + 7x-10;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "5) =-x² +4x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "5) =-x² +4x;",
+   "lhs": "5)",
+   "rhs": "-x² +4x;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "6) y= -x? -3x.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) y= -x? -3x.",
+   "lhs": "6) y",
+   "rhs": "-x? -3x."
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "49. 1) y=-x² + 2x, = 0;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "49. 1) y=-x² + 2x, = 0;",
+   "lhs": "49. 1) y",
+   "rhs": "-x² + 2x, = 0;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "2) y=-x² +3x +18, y= 0;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) y=-x² +3x +18, y= 0;",
+   "lhs": "2) y",
+   "rhs": "-x² +3x +18, y= 0;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "3) = 2x² +1, = 0, x=-1, x=1;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3) = 2x² +1, = 0, x=-1, x=1;",
+   "lhs": "3)",
+   "rhs": "2x² +1, = 0, x=-1, x=1;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "4) y= -x² +2x, y= x.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) y= -x² +2x, y= x.",
+   "lhs": "4) y",
+   "rhs": "-x² +2x, y= x."
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "50. 1) =-2x? +7x, =3,5-x;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "50. 1) =-2x? +7x, =3,5-x;",
+   "lhs": "50. 1)",
+   "rhs": "-2x? +7x, =3,5-x;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "2) =x², =0, x= 3;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2) =x², =0, x= 3;",
+   "lhs": "2)",
+   "rhs": "x², =0, x= 3;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "3)=x², =0, =-x+2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "3)=x², =0, =-x+2;",
+   "lhs": "3)",
+   "rhs": "x², =0, =-x+2;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "4) y= 2/x, y=0, x=1, x= 4.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) y= 2/x, y=0, x=1, x= 4.",
+   "lhs": "4) y",
+   "rhs": "2/x, y=0, x=1, x= 4."
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "7) y=|lgx,= 0,y= 2,x=0.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "7) y=|lgx,= 0,y= 2,x=0.",
+   "lhs": "7) y",
+   "rhs": "|lgx,= 0,y= 2,x=0."
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "2. Agar F()=1 bo'lsa, f(x)=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2. Agar F()=1 bo'lsa, f(x)=",
+   "lhs": "2. Agar F()",
+   "rhs": "1 bo'lsa, f(x)="
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "Sifat ortdi; b) = 0,15. 3. Ma'ruf unumliroq",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Sifat ortdi; b) = 0,15. 3. Ma'ruf unumliroq",
+   "lhs": "Sifat ortdi; b)",
+   "rhs": "0,15. 3. Ma'ruf unumliroq"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "45. 2) y=3x-4; y=3x-4; J=3x-4.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "45. 2) y=3x-4; y=3x-4; J=3x-4.",
+   "lhs": "45. 2) y",
+   "rhs": "3x-4; y=3x-4; J=3x-4."
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": ". 48. 1)y=x-2;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": ". 48. 1)y=x-2;",
+   "lhs": ". 48. 1)y",
+   "rhs": "x-2;"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "71. 2) lokal minimum x=4;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "71. 2) lokal minimum x=4;",
+   "lhs": "71. 2) lokal minimum x",
+   "rhs": "4;"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "4) lokal minimum x=5;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "4) lokal minimum x=5;",
+   "lhs": "4) lokal minimum x",
+   "rhs": "5;"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "lokal maksimum x=-5.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "lokal maksimum x=-5.",
+   "lhs": "lokal maksimum x",
+   "rhs": "-5."
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "6) lokal minimum x=0,75;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6) lokal minimum x=0,75;",
+   "lhs": "6) lokal minimum x",
+   "rhs": "0,75;"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "8) lokal minimum x= 2nT, neZ;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "8) lokal minimum x= 2nT, neZ;",
+   "lhs": "8) lokal minimum x",
+   "rhs": "2nT, neZ;"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "lokal maksimum x= Tπt+2nT, ne Z.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "lokal maksimum x= Tπt+2nT, ne Z.",
+   "lhs": "lokal maksimum x",
+   "rhs": "Tπt+2nT, ne Z."
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "b= 7(ln2 2-1).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "b= 7(ln2 2-1).",
+   "lhs": "b",
+   "rhs": "7(ln2 2-1)."
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "2)(x)=4-2x; 3)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2)(x)=4-2x; 3)",
+   "lhs": "2)(x)",
+   "rhs": "4-2x; 3)"
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "J(x)=x2-3x; 4)f(x)=1 +2x + cosx. 45. 2)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "J(x)=x2-3x; 4)f(x)=1 +2x + cosx. 45. 2)",
+   "lhs": "J(x)",
+   "rhs": "x2-3x; 4)f(x)=1 +2x + cosx. 45. 2)"
+  },
+  {
+   "kind": "formula",
+   "page": 115,
+   "evidence": "AB = /(x2 -x)? +(y2 -i)? +(z2 -z,)2",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "AB = /(x2 -x)? +(y2 -i)? +(z2 -z,)2",
+   "lhs": "AB",
+   "rhs": "/(x2 -x)? +(y2 -i)? +(z2 -z,)2"
+  },
+  {
+   "kind": "formula",
+   "page": 116,
+   "evidence": "Yechish: ABC uchburchakning perimetri P =AB+AC+BC. Ikki nuqta",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Yechish: ABC uchburchakning perimetri P =AB+AC+BC. Ikki nuqta",
+   "lhs": "Yechish: ABC uchburchakning perimetri P",
+   "rhs": "AB+AC+BC. Ikki nuqta"
+  },
+  {
+   "kind": "formula",
+   "page": 118,
+   "evidence": "z=O, x va y koordinatalar noldan farqli",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "z=O, x va y koordinatalar noldan farqli",
+   "lhs": "z",
+   "rhs": "O, x va y koordinatalar noldan farqli"
+  },
+  {
+   "kind": "formula",
+   "page": 124,
+   "evidence": "AB+BC+ CD +DE =AE bo'ladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "AB+BC+ CD +DE =AE bo'ladi.",
+   "lhs": "AB+BC+ CD +DE",
+   "rhs": "AE bo'ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 124,
+   "evidence": "AB + AD + AA,= AC bo'ladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "AB + AD + AA,= AC bo'ladi.",
+   "lhs": "AB + AD + AA,",
+   "rhs": "AC bo'ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 124,
+   "evidence": "a) 2(a + b)=a +b;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "a) 2(a + b)=a +b;",
+   "lhs": "a) 2(a + b)",
+   "rhs": "a +b;"
+  },
+  {
+   "kind": "formula",
+   "page": 124,
+   "evidence": "b) (α+μ)a= a +μa;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "b) (α+μ)a= a +μa;",
+   "lhs": "b) (α+μ)a",
+   "rhs": "a +μa;"
+  },
+  {
+   "kind": "formula",
+   "page": 126,
+   "evidence": "nuqtadan chiquvchi OA=a va OB= b vektorlarning yo'naltiruvchi",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "nuqtadan chiquvchi OA=a va OB= b vektorlarning yo'naltiruvchi",
+   "lhs": "nuqtadan chiquvchi OA",
+   "rhs": "a va OB= b vektorlarning yo'naltiruvchi"
+  },
+  {
+   "kind": "formula",
+   "page": 126,
+   "evidence": "A=(F, s)=IFI·IsIcos.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "A=(F, s)=IFI·IsIcos.",
+   "lhs": "A",
+   "rhs": "(F, s)=IFI·IsIcos."
+  },
+  {
+   "kind": "formula",
+   "page": 127,
+   "evidence": "OB? = b + b2 + b3.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "OB? = b + b2 + b3.",
+   "lhs": "OB?",
+   "rhs": "b + b2 + b3."
+  },
+  {
+   "kind": "formula",
+   "page": 127,
+   "evidence": "2 va AB2 =(bi -αj)2+(b2 -α2) +(b3 -α3)2.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2 va AB2 =(bi -αj)2+(b2 -α2) +(b3 -α3)2.",
+   "lhs": "2 va AB2",
+   "rhs": "(bi -αj)2+(b2 -α2) +(b3 -α3)2."
+  },
+  {
+   "kind": "formula",
+   "page": 127,
+   "evidence": "cos180o =-1.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "cos180o =-1.",
+   "lhs": "cos180o",
+   "rhs": "-1."
+  },
+  {
+   "kind": "formula",
+   "page": 128,
+   "evidence": "a,b,+azb,+a,bs=0.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "a,b,+azb,+a,bs=0.",
+   "lhs": "a,b,+azb,+a,bs",
+   "rhs": "0."
+  },
+  {
+   "kind": "formula",
+   "page": 128,
+   "evidence": "CD|= V(-1)2 +(-4)2 +12 = /18.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "CD|= V(-1)2 +(-4)2 +12 = /18.",
+   "lhs": "CD|",
+   "rhs": "V(-1)2 +(-4)2 +12 = /18."
+  },
+  {
+   "kind": "formula",
+   "page": 128,
+   "evidence": "Yechish: [a+=(a+)=2+2(a-b)+ =+2cos+=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Yechish: [a+=(a+)=2+2(a-b)+ =+2cos+=",
+   "lhs": "Yechish: [a+",
+   "rhs": "(a+)=2+2(a-b)+ =+2cos+="
+  },
+  {
+   "kind": "formula",
+   "page": 128,
+   "evidence": "2)d= 2a-b= 2(2i+3j-4k)-(-i-j+2k)= 4i +6j-8k+i+j2k=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "2)d= 2a-b= 2(2i+3j-4k)-(-i-j+2k)= 4i +6j-8k+i+j2k=",
+   "lhs": "2)d",
+   "rhs": "2a-b= 2(2i+3j-4k)-(-i-j+2k)= 4i +6j-8k+i+j2k="
+  },
+  {
+   "kind": "formula",
+   "page": 129,
+   "evidence": "a2-|al2=9, b-|b|2=4, (a, b)-3 ekanligini hisobga olsak, izlanayotgan",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "a2-|al2=9, b-|b|2=4, (a, b)-3 ekanligini hisobga olsak, izlanayotgan",
+   "lhs": "a2-|al2",
+   "rhs": "9, b-|b|2=4, (a, b)-3 ekanligini hisobga olsak, izlanayotgan"
+  },
+  {
+   "kind": "formula",
+   "page": 129,
+   "evidence": "ko°paytma (2a+3b)(-2a+b)=-4·9-4·3+3·4=-36.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "ko°paytma (2a+3b)(-2a+b)=-4·9-4·3+3·4=-36.",
+   "lhs": "ko°paytma (2a+3b)(-2a+b)",
+   "rhs": "-4·9-4·3+3·4=-36."
+  },
+  {
+   "kind": "formula",
+   "page": 131,
+   "evidence": "PC = c vektorlar orqali ifodalang.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "PC = c vektorlar orqali ifodalang.",
+   "lhs": "PC",
+   "rhs": "c vektorlar orqali ifodalang."
+  },
+  {
+   "kind": "formula",
+   "page": 134,
+   "evidence": "Xi-x=a, i-y=b, zi-z= c yoki xi=x+a, yi=y+b, z,=z+c.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Xi-x=a, i-y=b, zi-z= c yoki xi=x+a, yi=y+b, z,=z+c.",
+   "lhs": "Xi-x",
+   "rhs": "a, i-y=b, zi-z= c yoki xi=x+a, yi=y+b, z,=z+c."
+  },
+  {
+   "kind": "formula",
+   "page": 143,
+   "evidence": "C) =1;D) 0,5.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "C) =1;D) 0,5.",
+   "lhs": "C)",
+   "rhs": "1;D) 0,5."
+  },
+  {
+   "kind": "formula",
+   "page": 144,
+   "evidence": "A) (BA) = i+ 9j - k;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "A) (BA) = i+ 9j - k;",
+   "lhs": "A) (BA)",
+   "rhs": "i+ 9j - k;"
+  },
+  {
+   "kind": "formula",
+   "page": 144,
+   "evidence": "B) (BA) =i- 9j+ k;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "B) (BA) =i- 9j+ k;",
+   "lhs": "B) (BA)",
+   "rhs": "i- 9j+ k;"
+  },
+  {
+   "kind": "formula",
+   "page": 144,
+   "evidence": "C) (BA) =-i - 9j - 4k;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "C) (BA) =-i - 9j - 4k;",
+   "lhs": "C) (BA)",
+   "rhs": "-i - 9j - 4k;"
+  },
+  {
+   "kind": "formula",
+   "page": 144,
+   "evidence": "D)(BA)=i + 9j- 4k",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "D)(BA)=i + 9j- 4k",
+   "lhs": "D)(BA)",
+   "rhs": "i + 9j- 4k"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "SABc=p(p-a)(p-b)(p-c)，p=",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "SABc=p(p-a)(p-b)(p-c)，p=",
+   "lhs": "SABc",
+   "rhs": "p(p-a)(p-b)(p-c)，p="
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "yoki BD = 4,2 cm.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "yoki BD = 4,2 cm.",
+   "lhs": "yoki BD",
+   "rhs": "4,2 cm."
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "Stola = Syon + 2Sasos*",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Stola = Syon + 2Sasos*",
+   "lhs": "Stola",
+   "rhs": "Syon + 2Sasos*"
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "Svon = Pasos · h.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Svon = Pasos · h.",
+   "lhs": "Svon",
+   "rhs": "Pasos · h."
+  },
+  {
+   "kind": "formula",
+   "page": 157,
+   "evidence": "Syon = P. I.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Syon = P. I.",
+   "lhs": "Syon",
+   "rhs": "P. I."
+  },
+  {
+   "kind": "formula",
+   "page": 164,
+   "evidence": "S = (2a+2b) h yoki h :",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "S = (2a+2b) h yoki h :",
+   "lhs": "S",
+   "rhs": "(2a+2b) h yoki h :"
+  },
+  {
+   "kind": "formula",
+   "page": 174,
+   "evidence": "Syon = 2元rl.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Syon = 2元rl.",
+   "lhs": "Syon",
+   "rhs": "2元rl."
+  },
+  {
+   "kind": "formula",
+   "page": 175,
+   "evidence": "Sto la = Syon + 2Sasos",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "Sto la = Syon + 2Sasos",
+   "lhs": "Sto la",
+   "rhs": "Syon + 2Sasos"
+  },
+  {
+   "kind": "formula",
+   "page": 175,
+   "evidence": "V= Sasos · l.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "V= Sasos · l.",
+   "lhs": "V",
+   "rhs": "Sasos · l."
+  },
+  {
+   "kind": "formula",
+   "page": 179,
+   "evidence": "(Eslatma: 1 in. (dyuym) = 2,54 cm.)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "(Eslatma: 1 in. (dyuym) = 2,54 cm.)",
+   "lhs": "(Eslatma: 1 in. (dyuym)",
+   "rhs": "2,54 cm.)"
+  },
+  {
+   "kind": "formula",
+   "page": 186,
+   "evidence": "333. ABCDA,B,C,D, muntazam prizma (117-rasm) ZC,DC = 60°,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "333. ABCDA,B,C,D, muntazam prizma (117-rasm) ZC,DC = 60°,",
+   "lhs": "333. ABCDA,B,C,D, muntazam prizma (117-rasm) ZC,DC",
+   "rhs": "60°,"
+  },
+  {
+   "kind": "formula",
+   "page": 189,
+   "evidence": "6(-z)+(-)+z(1-x) :6=z(-z)+z(-)+2(1-x) ' 'S≥+z+zx '$=z+z+zx'",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "expression": "6(-z)+(-)+z(1-x) :6=z(-z)+z(-)+2(1-x) ' 'S≥+z+zx '$=z+z+zx'",
+   "lhs": "6(-z)+(-)+z(1-x) :6",
+   "rhs": "z(-z)+z(-)+2(1-x) ' 'S≥+z+zx '$=z+z+zx'"
+  }
+ ]
+}

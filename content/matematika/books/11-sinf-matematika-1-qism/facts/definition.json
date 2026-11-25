@@ -1,0 +1,520 @@
+{
+ "book": "11-sinf-matematika-1-qism",
+ "kind": "definition",
+ "count": 57,
+ "items": [
+  {
+   "kind": "definition",
+   "page": 12,
+   "evidence": "f(x) funksiyaning limiti deyiladi va bunday belgilanadi:",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "funksiyaning limiti",
+   "definition": "f(x) funksiyaning limiti deyiladi va bunday belgilanadi:"
+  },
+  {
+   "kind": "definition",
+   "page": 13,
+   "evidence": "(O; 5) koordinatali nuqta y = f(x) funksiyaning uzilish nuqtasi deyiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "uzilish nuqtasi",
+   "definition": "(O; 5) koordinatali nuqta y = f(x) funksiyaning uzilish nuqtasi deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 18,
+   "evidence": "sodda qilib hosilasi deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "qilib hosilasi",
+   "definition": "sodda qilib hosilasi deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 18,
+   "evidence": "Hosilani topish amali differensiallash deyiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "amali differensiallash",
+   "definition": "Hosilani topish amali differensiallash deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 36,
+   "evidence": "o'tkazilgan normal deyiladi (19- rasm).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "o'tkazilgan normal",
+   "definition": "o'tkazilgan normal deyiladi (19- rasm)."
+  },
+  {
+   "kind": "definition",
+   "page": 65,
+   "evidence": "ko'rinishdagi munosabat differensial tenglama deyiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "differensial tenglama",
+   "definition": "ko'rinishdagi munosabat differensial tenglama deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 79,
+   "evidence": "funksiyasi deyiladi. Umuman, shunday ta'rif kiritish mumkin:",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "funksiyasi",
+   "definition": "funksiyasi deyiladi. Umuman, shunday ta'rif kiritish mumkin:"
+  },
+  {
+   "kind": "definition",
+   "page": 79,
+   "evidence": "funksiya (a; b) oraliqda f (x) ning boshlang 'ich funksiyasi deyiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "'ich funksiyasi",
+   "definition": "funksiya (a; b) oraliqda f (x) ning boshlang 'ich funksiyasi deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 94,
+   "evidence": "formula o'rinlidir. Bu formula bo laklab integrallash formulasi deyiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "integrallash formulasi",
+   "definition": "formula o'rinlidir. Bu formula bo laklab integrallash formulasi deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 96,
+   "evidence": "2-rasmda tasvirlangan shakl egri chiziqli trapetsiya deyiladi. Bu",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "chiziqli trapetsiya",
+   "definition": "2-rasmda tasvirlangan shakl egri chiziqli trapetsiya deyiladi. Bu"
+  },
+  {
+   "kind": "definition",
+   "page": 98,
+   "evidence": "(3)formula Nyuton-Leybnis formulasi deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "(3)formula Nyuton",
+   "definition": "Leybnis formulasi deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 99,
+   "evidence": "son f(x) funksiyaning [a; b] kesmadagi integrali deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "kesmadagi integrali",
+   "definition": "son f(x) funksiyaning [a; b] kesmadagi integrali deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 113,
+   "evidence": "Oxy, Oyz va Oxz tekisliklar - koordinatalar tekisliklari deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "Oxy, Oyz va Oxz tekisliklar",
+   "definition": "koordinatalar tekisliklari deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 113,
+   "evidence": "yoki abssissasi deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "yoki abssissasi",
+   "definition": "yoki abssissasi deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 122,
+   "evidence": "Koordinatalari nollardan iborat vektor nol vektor deb ataladi va (o; O; 0)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "nol vektor",
+   "definition": "Koordinatalari nollardan iborat vektor nol vektor deb ataladi va (o; O; 0)"
+  },
+  {
+   "kind": "definition",
+   "page": 125,
+   "evidence": "i (1; 0; 0), é2 (0; 1; 0) va é3 (0; 0; 1) vektorlar ortlar deb ataladi (28-",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "vektorlar ortlar",
+   "definition": "i (1; 0; 0), é2 (0; 1; 0) va é3 (0; 0; 1) vektorlar ortlar deb ataladi (28-"
+  },
+  {
+   "kind": "definition",
+   "page": 126,
+   "evidence": "vektorlar bo yicha yoyish deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "yicha yoyish",
+   "definition": "vektorlar bo yicha yoyish deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 133,
+   "evidence": "bu ko'chishga geometrik shakl almashtirish deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "shakl almashtirish",
+   "definition": "bu ko'chishga geometrik shakl almashtirish deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 133,
+   "evidence": "bo'lgan shakllar teng shakllar deyiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "teng shakllar",
+   "definition": "bo'lgan shakllar teng shakllar deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 134,
+   "evidence": "KP vektor bo'ylab parallel ko 'chirilgan deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "ko 'chirilgan",
+   "definition": "KP vektor bo'ylab parallel ko 'chirilgan deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 134,
+   "evidence": "F, shaklga parallel ko'chirilgan deyiladi. Parallel ko'chirishda F shaklning",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "parallel ko'chirilgan",
+   "definition": "F, shaklga parallel ko'chirilgan deyiladi. Parallel ko'chirishda F shaklning"
+  },
+  {
+   "kind": "definition",
+   "page": 134,
+   "evidence": "Bu tengliklar parallel ko 'chirish formulalari deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "'chirish formulalari",
+   "definition": "Bu tengliklar parallel ko 'chirish formulalari deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 134,
+   "evidence": "Fazoda berilgan A va A, nuqtalar O nuqtaga nisbatan simmetrik deyiladi,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "nisbatan simmetrik",
+   "definition": "Fazoda berilgan A va A, nuqtalar O nuqtaga nisbatan simmetrik deyiladi,"
+  },
+  {
+   "kind": "definition",
+   "page": 134,
+   "evidence": "nisbatan simmetriya deb ataladi. 48, 49- rasmlarda O nuqtaga nisbatan simmetrik shakllar tasvirlangan.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "nisbatan simmetriya deb ataladi. 48, 49",
+   "definition": "rasmlarda O nuqtaga nisbatan simmetrik shakllar tasvirlangan."
+  },
+  {
+   "kind": "definition",
+   "page": 134,
+   "evidence": "ko'chsa, bunday shaklga markaziy simmetrik shakl deb ataladi",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "simmetrik shakl",
+   "definition": "ko'chsa, bunday shaklga markaziy simmetrik shakl deb ataladi"
+  },
+  {
+   "kind": "definition",
+   "page": 135,
+   "evidence": "Fazoda berilgan A va A, nuqtalar tekislikka nisbatan simmetrik deyiladi, agar tekislik AA, kesmaga perpendikular bo'lib, uni teng ikkiga bo'lsa",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "nisbatan simmetrik",
+   "definition": "Fazoda berilgan A va A, nuqtalar tekislikka nisbatan simmetrik deyiladi, agar tekislik AA, kesmaga perpendikular bo'lib, uni teng ikkiga bo'lsa"
+  },
+  {
+   "kind": "definition",
+   "page": 136,
+   "evidence": "ko'chsa, bunday shaklga tekislikka nisbatan simmetrik shakl deyiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "simmetrik shakl",
+   "definition": "ko'chsa, bunday shaklga tekislikka nisbatan simmetrik shakl deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 136,
+   "evidence": "nuqta A, nuqtaga o'tdi deyiladi (55- rasm).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "nuqtaga o'tdi",
+   "definition": "nuqta A, nuqtaga o'tdi deyiladi (55- rasm)."
+  },
+  {
+   "kind": "definition",
+   "page": 136,
+   "evidence": "to'g'ri chiziqqa nisbatan burchakka burishda F, shaklga o'tdi deyiladi. 56-",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "shaklga o'tdi",
+   "definition": "to'g'ri chiziqqa nisbatan burchakka burishda F, shaklga o'tdi deyiladi. 56-"
+  },
+  {
+   "kind": "definition",
+   "page": 136,
+   "evidence": "I to'g'ri chiziqqa nisbatan 180° burchakka burish I to 'g'ri chiziqqa nisbatan simmetriya deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "nisbatan simmetriya",
+   "definition": "I to'g'ri chiziqqa nisbatan 180° burchakka burish I to 'g'ri chiziqqa nisbatan simmetriya deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 136,
+   "evidence": "Shaklning simmetriya markazi, o'qi, tekisligi uning simmetriya elementlari deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "simmetriya elementlari",
+   "definition": "Shaklning simmetriya markazi, o'qi, tekisligi uning simmetriya elementlari deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 138,
+   "evidence": "bu almashtirish o 'xshashlik almashtirishi deb ataladi (59- rasm).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "'xshashlik almashtirishi",
+   "definition": "bu almashtirish o 'xshashlik almashtirishi deb ataladi (59- rasm)."
+  },
+  {
+   "kind": "definition",
+   "page": 138,
+   "evidence": "Fazoda berilgan ikki shaklning biri ikkinchisiga o'xshashlik almashtirishi orqali akslansa, ular o 'xshash shakllar deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "'xshash shakllar",
+   "definition": "Fazoda berilgan ikki shaklning biri ikkinchisiga o'xshashlik almashtirishi orqali akslansa, ular o 'xshash shakllar deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 138,
+   "evidence": "gomotetiya deb ataladi (61-rasm). O nuqtaga gomotetiya markazi, k soniga",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "gomotetiya deb ataladi (61",
+   "definition": "rasm). O nuqtaga gomotetiya markazi, k soniga"
+  },
+  {
+   "kind": "definition",
+   "page": 138,
+   "evidence": "esa gomotetiya koeffitsiyenti deyiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "gomotetiya koeffitsiyenti",
+   "definition": "esa gomotetiya koeffitsiyenti deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 138,
+   "evidence": "hosil bo'ladi va bu gomotetiyada F shakl F, shaklga akslanadi deyiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "shaklga akslanadi",
+   "definition": "hosil bo'ladi va bu gomotetiyada F shakl F, shaklga akslanadi deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 146,
+   "evidence": "deb ataladi (1- rasm) hamda (α β) tarzda belgilanadi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "deb ataladi (1",
+   "definition": "rasm) hamda (α β) tarzda belgilanadi."
+  },
+  {
+   "kind": "definition",
+   "page": 146,
+   "evidence": "ZQPR - ikkiyoqli burchakning chiziqli burchagi deb ataladi (2- rasm).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "ZQPR",
+   "definition": "ikkiyoqli burchakning chiziqli burchagi deb ataladi (2- rasm)."
+  },
+  {
+   "kind": "definition",
+   "page": 146,
+   "evidence": "Ikkiyoqli burchakni teng ikkiga bo'luvchi yarimtekislik uning bissektori deb ataladi (5- rasm),",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "uning bissektori",
+   "definition": "Ikkiyoqli burchakni teng ikkiga bo'luvchi yarimtekislik uning bissektori deb ataladi (5- rasm),"
+  },
+  {
+   "kind": "definition",
+   "page": 147,
+   "evidence": "topgan (abc) shaklga uchyoqli burchak deyiladi. Yassi burchaklarga",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "uchyoqli burchak",
+   "definition": "topgan (abc) shaklga uchyoqli burchak deyiladi. Yassi burchaklarga"
+  },
+  {
+   "kind": "definition",
+   "page": 147,
+   "evidence": "qirralari, umumiy uchiga esa uchyoqli burchakning uchi deyiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "burchakning uchi",
+   "definition": "qirralari, umumiy uchiga esa uchyoqli burchakning uchi deyiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 147,
+   "evidence": "uchyoqli burchakning ikkiyoqli burchaklari deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "ikkiyoqli burchaklari",
+   "definition": "uchyoqli burchakning ikkiyoqli burchaklari deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 148,
+   "evidence": "ko'pyoq qavariq ko'pyoq deyiladi. 10- rasmda qavariq, 11- rasmda esa",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "ko'pyoq qavariq ko'pyoq deyiladi. 10",
+   "definition": "rasmda qavariq, 11- rasmda esa"
+  },
+  {
+   "kind": "definition",
+   "page": 150,
+   "evidence": "ko 'pincha Platon jismlari deb ataladi. Qadimgi Yunonistonning buyuk olimi Platon (miloddan oldingi 427-347- yillar)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "Platon jismlari",
+   "definition": "ko 'pincha Platon jismlari deb ataladi. Qadimgi Yunonistonning buyuk olimi Platon (miloddan oldingi 427-347- yillar)"
+  },
+  {
+   "kind": "definition",
+   "page": 153,
+   "evidence": "Asosi muntazam ko'pburchakdan iborat to' g'ri prizma muntazam prizma deb ataladi (24- rasm). Muntazam prizmaning yon yoqlari bir-biriga",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "muntazam prizma",
+   "definition": "Asosi muntazam ko'pburchakdan iborat to' g'ri prizma muntazam prizma deb ataladi (24- rasm). Muntazam prizmaning yon yoqlari bir-biriga"
+  },
+  {
+   "kind": "definition",
+   "page": 153,
+   "evidence": "Prizma asosining biror nuqtasidan ikkinchi asosiga tushirilgan perpendikular prizmaning balandligi deb ataladi (23.b- rasm).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "prizmaning balandligi",
+   "definition": "Prizma asosining biror nuqtasidan ikkinchi asosiga tushirilgan perpendikular prizmaning balandligi deb ataladi (23.b- rasm)."
+  },
+  {
+   "kind": "definition",
+   "page": 154,
+   "evidence": "Asoslari parallelogrammdan iborat prizma parallelepiped deb ataladi",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "prizma parallelepiped",
+   "definition": "Asoslari parallelogrammdan iborat prizma parallelepiped deb ataladi"
+  },
+  {
+   "kind": "definition",
+   "page": 154,
+   "evidence": "Parallelepipedning umumiy uchga ega bo'lmagan yoqlari qaramaqarshi yoqlari deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "qaramaqarshi yoqlari",
+   "definition": "Parallelepipedning umumiy uchga ega bo'lmagan yoqlari qaramaqarshi yoqlari deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 155,
+   "evidence": "burchakli parallelepiped deb ataladi (29- rasm).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "burchakli parallelepiped",
+   "definition": "burchakli parallelepiped deb ataladi (29- rasm)."
+  },
+  {
+   "kind": "definition",
+   "page": 156,
+   "evidence": "O'lchamlari teng bo'lgan to' g'ri burchakli parallelepiped kub deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "parallelepiped kub",
+   "definition": "O'lchamlari teng bo'lgan to' g'ri burchakli parallelepiped kub deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 172,
+   "evidence": "tomonning o' zi esa silindrning yasovchisi deb ataladi. Tog'ri to'rtburchakni",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "silindrning yasovchisi",
+   "definition": "tomonning o' zi esa silindrning yasovchisi deb ataladi. Tog'ri to'rtburchakni"
+  },
+  {
+   "kind": "definition",
+   "page": 172,
+   "evidence": "bo'lgan jism aslida to 'g 'ri doiraviy silindr deb yuritiladi. Silindr tushunchasi",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "doiraviy silindr",
+   "definition": "bo'lgan jism aslida to 'g 'ri doiraviy silindr deb yuritiladi. Silindr tushunchasi"
+  },
+  {
+   "kind": "definition",
+   "page": 172,
+   "evidence": "tutashtiruvchi kesmalardan iborat jismga silindr deb ataladi (77- rasm).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "jismga silindr",
+   "definition": "tutashtiruvchi kesmalardan iborat jismga silindr deb ataladi (77- rasm)."
+  },
+  {
+   "kind": "definition",
+   "page": 173,
+   "evidence": "(78.b- rasm) deb yuritiladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "(78.b",
+   "definition": "rasm) deb yuritiladi."
+  },
+  {
+   "kind": "definition",
+   "page": 173,
+   "evidence": "tekisligiga tushirilgan perpendikular uning balandligi deb ataladi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "uning balandligi",
+   "definition": "tekisligiga tushirilgan perpendikular uning balandligi deb ataladi."
+  },
+  {
+   "kind": "definition",
+   "page": 175,
+   "evidence": "silindrga ichki chizilgan prizma deb ataladi. Silindr esa prizmaga tashqi",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "chizilgan prizma",
+   "definition": "silindrga ichki chizilgan prizma deb ataladi. Silindr esa prizmaga tashqi"
+  },
+  {
+   "kind": "definition",
+   "page": 175,
+   "evidence": "chizilgan silindr deb yuritiladi. Agar prizma silindrga ichki chizilgan bo'lsa,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "term": "chizilgan silindr",
+   "definition": "chizilgan silindr deb yuritiladi. Agar prizma silindrga ichki chizilgan bo'lsa,"
+  }
+ ]
+}

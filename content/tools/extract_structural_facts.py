@@ -200,7 +200,8 @@ UNIT_RE = re.compile(
     r"(?i)(\d{1,3}(?:[ \u00a0\u202f]\d{3})+|\d+(?:[.,]\d+)?)\s*"
     r"(mm|sm|dm|km|kg|gramm|tonna|soat|minut|sekund|bayt|bit|kb|mb|gb|%|foiz\w*|gradus|litr|m²|m³)\b"
 )
-VOCAB_RE = re.compile(r"^([A-Za-zÀ-ÿ‘'ʻ\u0400-\u04FF][\w‘'ʻ\u0400-\u04FF -]{1,28}?)\s*[—–:-]\s*(.{2,60})$")
+# A plain "-" is a hyphen inside a word ("kasb-hunar"), not a word/translation split.
+VOCAB_RE = re.compile(r"^([A-Za-zÀ-ÿ‘'ʻ\u0400-\u04FF][\w‘'ʻ\u0400-\u04FF ]{1,28}?)\s*[—–:]\s*(.{2,60})$")
 EXERCISE_RE = re.compile(
     r"(?i)^\s*(\d{1,3}\s*[.)]|exercise\s*\d*|mashq\s*\d*|topshiriq\s*\d*|задание\s*\d*|упражнение\s*\d*)"
 )
@@ -294,6 +295,33 @@ def norm(text: str) -> str:
     text = text.replace("\u2018", "'").replace("\u2019", "'").replace("\u02bb", "'").replace("\u02bc", "'")
     text = text.replace("\u201c", '"').replace("\u201d", '"')
     return re.sub(r"\s+", " ", text).strip()
+
+
+# Imprint / colophon markers: never a fact, but only obvious ones — a real sentence
+# like "1992-yilda O'zbekiston Respublikasi Konstitutsiyasi qabul qilingan" stays.
+IMPRINT_RE = re.compile(
+    r"(?i)\b(isbn|bbk|udk|uo'k|shartli bosma|bosma taboq|adadi|buyurtma|nashriyot|"
+    r"matbaa|korrektor|muharrir|muqova)\b")
+IMPRINT_SHORT_RE = re.compile(r"(?i)^(toshkent|o'zbekiston)\b.{0,40}$")
+VOCAB_NOISE = {"isbn", "bbk", "udk", "toshkent", "o'zbekiston", "darslik", "o'qituvchi"}
+
+
+def is_imprint(line: str) -> bool:
+    if IMPRINT_RE.search(line):
+        return True
+    # "TOSHKENT - 2018", "O'ZBEKISTON" — a title-page line, not a sentence.
+    return bool(IMPRINT_SHORT_RE.match(line)) and not line.endswith((".", "?", "!"))
+
+
+def plausible_word(word: str) -> bool:
+    """A vocabulary entry must look like a word: no digits, not an all-caps imprint."""
+    if any(char.isdigit() for char in word):
+        return False
+    if sum(1 for char in word if char.isalpha()) < 2:
+        return False
+    if word.isupper() and len(word) > 3:
+        return False
+    return word.lower() not in VOCAB_NOISE
 
 
 def split_pages(raw: str) -> list[tuple[int, str]]:
@@ -515,7 +543,7 @@ def extract_science_facts(pages, book: str, subject: str) -> dict[str, list[dict
             continue
         for raw_line in body.splitlines():
             line = norm(raw_line)
-            if len(line) < MIN_EVIDENCE:
+            if len(line) < MIN_EVIDENCE or is_imprint(line):
                 continue
             pair = family_definition(line)
             if pair:
@@ -566,7 +594,7 @@ def extract_humanities_facts(pages, book: str, subject: str) -> dict[str, list[d
             continue
         for raw_line in body.splitlines():
             line = norm(raw_line)
-            if len(line) < MIN_EVIDENCE:
+            if len(line) < MIN_EVIDENCE or is_imprint(line):
                 continue
             pair = family_definition(line)
             if pair:
@@ -611,7 +639,7 @@ def extract_arts_facts(pages, book: str, subject: str) -> dict[str, list[dict]]:
             continue
         for raw_line in body.splitlines():
             line = norm(raw_line)
-            if len(line) < MIN_EVIDENCE:
+            if len(line) < MIN_EVIDENCE or is_imprint(line):
                 continue
             pair = family_definition(line)
             if pair:
@@ -654,7 +682,7 @@ def extract_economics_facts(pages, book: str, subject: str) -> dict[str, list[di
             continue
         for raw_line in body.splitlines():
             line = norm(raw_line)
-            if len(line) < MIN_EVIDENCE:
+            if len(line) < MIN_EVIDENCE or is_imprint(line):
                 continue
             pair = family_definition(line)
             if pair:
@@ -708,7 +736,7 @@ def extract_problem_facts(pages, book: str, subject: str) -> dict[str, list[dict
             continue
         for raw_line in body.splitlines():
             line = norm(raw_line)
-            if len(line) < MIN_EVIDENCE:
+            if len(line) < MIN_EVIDENCE or is_imprint(line):
                 continue
             if DEFINITION_RE.search(line) and is_definition(line):
                 pair = term_definition(line)
@@ -768,10 +796,12 @@ def extract_language_facts(pages, book: str, subject: str) -> dict[str, list[dic
             continue
         for raw_line in body.splitlines():
             line = norm(raw_line)
-            if len(line) < MIN_EVIDENCE:
+            if len(line) < MIN_EVIDENCE or is_imprint(line):
                 continue
             vocab = VOCAB_RE.match(line)
-            if vocab and re.search(r"[A-Za-z\u0400-\u04FF]{3}", vocab.group(1)):
+            if vocab and plausible_word(vocab.group(1).strip()) \
+                    and vocab.group(2).strip()[:1] not in "\"'" \
+                    and re.search(r"[A-Za-z\u0400-\u04FF]{3}", vocab.group(1)):
                 add("vocabulary", page, sentence_of(line), word=vocab.group(1).strip(),
                     translation=vocab.group(2).strip())
             if GRAMMAR_RE.search(line):

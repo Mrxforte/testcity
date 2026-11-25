@@ -6,77 +6,83 @@
    "subject": "manaviyat-asoslari",
    "grade": 10,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 18,
    "pages": 137,
-   "entities": 30,
+   "entities": 78,
    "entities_by_kind": {
-    "concept": 8,
+    "concept": 7,
     "rule": 8,
-    "term": 5,
-    "topic": 9
+    "section": 18,
+    "term": 27,
+    "topic": 18
    },
-   "relations": 21,
+   "relations": 87,
    "relations_by_type": {
-    "in_topic": 21
+    "defined_in": 27,
+    "in_topic": 60
    },
-   "seeds": 8,
+   "seeds": 44,
    "seeds_by_template": {
-    "definition_term": 4,
-    "term_definition": 4
+    "definition_term": 22,
+    "term_definition": 22
    },
-   "quiz_items": 313,
+   "quiz_items": 314,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 9
+   "topics_covered": 18
   },
   "11-sinf-manaviyat-asoslari": {
    "book": "11-sinf-manaviyat-asoslari",
    "subject": "manaviyat-asoslari",
    "grade": 11,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 18,
    "pages": 137,
-   "entities": 30,
+   "entities": 78,
    "entities_by_kind": {
-    "concept": 8,
+    "concept": 7,
     "rule": 8,
-    "term": 5,
-    "topic": 9
+    "section": 18,
+    "term": 27,
+    "topic": 18
    },
-   "relations": 21,
+   "relations": 87,
    "relations_by_type": {
-    "in_topic": 21
+    "defined_in": 27,
+    "in_topic": 60
    },
-   "seeds": 8,
+   "seeds": 44,
    "seeds_by_template": {
-    "definition_term": 4,
-    "term_definition": 4
+    "definition_term": 22,
+    "term_definition": 22
    },
-   "quiz_items": 313,
+   "quiz_items": 314,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 9
+   "topics_covered": 18
   }
  },
  "totals": {
   "books": 2,
-  "entities": 60,
-  "relations": 42,
-  "seeds": 16,
+  "entities": 156,
+  "relations": 174,
+  "seeds": 88,
   "entities_by_kind": {
-   "concept": 16,
+   "concept": 14,
    "rule": 16,
-   "term": 10,
-   "topic": 18
+   "section": 36,
+   "term": 54,
+   "topic": 36
   },
   "relations_by_type": {
-   "in_topic": 42
+   "defined_in": 54,
+   "in_topic": 120
   },
   "seeds_by_template": {
-   "definition_term": 8,
-   "term_definition": 8
+   "definition_term": 44,
+   "term_definition": 44
   },
   "reference_elements": 0,
   "reference_seeds": 0

@@ -3,17 +3,31 @@
  "subject": "chizmachilik",
  "grade": 8,
  "quality": "text",
- "topic_quality": "pages",
+ "topic_quality": "sections",
  "topics": 12,
  "pages": 89,
- "entities": 0,
- "entities_by_kind": {},
- "relations": 0,
- "relations_by_type": {},
- "seeds": 0,
- "seeds_by_template": {},
- "quiz_items": 0,
+ "entities": 114,
+ "entities_by_kind": {
+  "material": 4,
+  "rule": 8,
+  "section": 12,
+  "technique": 22,
+  "term": 51,
+  "tool": 5,
+  "topic": 12
+ },
+ "relations": 153,
+ "relations_by_type": {
+  "defined_in": 51,
+  "in_topic": 102
+ },
+ "seeds": 72,
+ "seeds_by_template": {
+  "definition_term": 36,
+  "term_definition": 36
+ },
+ "quiz_items": 743,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 0
+ "topics_covered": 12
 }

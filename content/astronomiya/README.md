@@ -21,9 +21,9 @@ content/astronomiya/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `11-sinf-astronomiya` | 2018 | 176 | 22 | 0.94 | 0.94 | 9 | 952 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `11-sinf-astronomiya` | 2018 | 176 | 22 | 0.94 | 0.94 | 1.00 | 9 | 952 | ✅ |
 
 ## Fakt turlari
 
@@ -41,9 +41,9 @@ content/astronomiya/
 
 ## Bilim grafi
 
-- entities: 230
-- relations: 208
-- seeds: 104 (definition_term, term_definition)
+- entities: 270
+- relations: 343
+- seeds: 126 (definition_term, term_definition)
 
 ## Buyruqlar
 

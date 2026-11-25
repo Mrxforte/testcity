@@ -9,7 +9,7 @@
    "topic_quality": "sections",
    "topics": 36,
    "pages": 158,
-   "entities": 581,
+   "entities": 530,
    "entities_by_kind": {
     "application": 27,
     "climate": 6,
@@ -21,19 +21,17 @@
     "section": 35,
     "statistic": 137,
     "table": 8,
-    "table_row": 51,
     "task": 68,
     "term": 69,
     "topic": 36
    },
-   "relations": 675,
+   "relations": 573,
    "relations_by_type": {
     "about_region": 77,
     "application_of": 2,
-    "in_topic": 545,
-    "row_of": 51
+    "in_topic": 494
    },
-   "seeds": 297,
+   "seeds": 276,
    "seeds_by_template": {
     "climate_zone": 2,
     "figure_caption": 18,
@@ -42,7 +40,6 @@
     "section_title": 36,
     "statistic_value": 122,
     "table_caption": 8,
-    "table_row_value": 21,
     "term_definition": 26
    },
    "quiz_items": 94,
@@ -225,7 +222,7 @@
    "topic_quality": "sections",
    "topics": 61,
    "pages": 174,
-   "entities": 1111,
+   "entities": 1036,
    "entities_by_kind": {
     "application": 26,
     "climate": 7,
@@ -237,19 +234,17 @@
     "section": 59,
     "statistic": 264,
     "table": 9,
-    "table_row": 75,
     "task": 90,
     "term": 55,
     "topic": 60
    },
-   "relations": 1203,
+   "relations": 1074,
    "relations_by_type": {
     "about_region": 98,
     "application_of": 1,
-    "in_topic": 1050,
-    "row_of": 54
+    "in_topic": 975
    },
-   "seeds": 509,
+   "seeds": 465,
    "seeds_by_template": {
     "climate_zone": 1,
     "figure_caption": 64,
@@ -258,7 +253,6 @@
     "section_title": 61,
     "statistic_value": 244,
     "table_caption": 9,
-    "table_row_value": 44,
     "term_definition": 42
    },
    "quiz_items": 163,
@@ -269,9 +263,9 @@
  },
  "totals": {
   "books": 6,
-  "entities": 3807,
-  "relations": 3869,
-  "seeds": 1805,
+  "entities": 3681,
+  "relations": 3638,
+  "seeds": 1740,
   "entities_by_kind": {
    "application": 144,
    "climate": 30,
@@ -284,7 +278,6 @@
    "section": 291,
    "statistic": 766,
    "table": 19,
-   "table_row": 126,
    "task": 618,
    "term": 380,
    "topic": 292
@@ -292,8 +285,7 @@
   "relations_by_type": {
    "about_region": 236,
    "application_of": 15,
-   "in_topic": 3513,
-   "row_of": 105
+   "in_topic": 3387
   },
   "seeds_by_template": {
    "climate_zone": 6,
@@ -303,7 +295,6 @@
    "section_title": 274,
    "statistic_value": 674,
    "table_caption": 17,
-   "table_row_value": 65,
    "term_definition": 265
   },
   "reference_elements": 0,

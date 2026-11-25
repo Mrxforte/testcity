@@ -1,0 +1,17 @@
+{
+ "book": "7-sinf-musiqa",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\musiqa\\books\\7-sinf-musiqa\\source\\Musiqa.clean.txt",
+ "pages": 160,
+ "kinds": {
+  "definition": 5,
+  "exercise": 176,
+  "figure": 0,
+  "material": 2,
+  "safety": 0,
+  "technique": 56,
+  "tool": 71
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "musiqa",
+ "archetype": "fact_extraction"
+}

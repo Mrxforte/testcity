@@ -2,7 +2,7 @@
   "code": "ona-tili",
   "name": "Ona tili",
   "version": "1.0.0",
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "status": "questions",
   "category": "language",
   "catalog_subject": "ona-tili",
@@ -199,15 +199,13 @@
   },
   "quality": {
     "ocr_books": [
-      "1-sinf-oqish",
-      "1-sinf-yozuv-daftari",
-      "3-sinf-ona-tili"
+      "1-sinf-yozuv-daftari"
     ],
     "notes": [
       "7 darslik (5-11-sinf) matnga aylantirilgan; false-bold sarlavhalar va ligatura bo'shliqlari `pdf_to_text.py --repair-glyphs` bilan tuzatilgan.",
       "6-9-sinf kitoblarida shrift ToUnicode xatosi bor (qo‘shimñhalari, gaðlar, NISBAÒI) — ekstraktor yuklashda tuzatadi.",
       "`definition` faqat tilshunoslik markeri bor va kitobda kamida ikki marta uchraydigan atamalar uchun yoziladi (R1/R4).",
-      "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-oqish, 1-sinf-yozuv-daftari, 3-sinf-ona-tili. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
+      "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-yozuv-daftari. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
     ]
   },
   "change_log": [

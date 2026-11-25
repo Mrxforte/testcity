@@ -1,0 +1,439 @@
+{
+ "book": "11-sinf-matematika-1-qism",
+ "kind": "rule",
+ "count": 48,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 10,
+   "evidence": "Kasrning o'zi esa ayirmali nisbat deb atashadi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "nisbat",
+   "statement": "Kasrning o'zi esa ayirmali nisbat deb atashadi."
+  },
+  {
+   "kind": "rule",
+   "page": 26,
+   "evidence": "3) Hosilani topishning 5-qoidasi hamda shu misolning 1-, 2-qism",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "3) Hosilani topishning 5-qoidasi hamda shu misolning 1-, 2-qism"
+  },
+  {
+   "kind": "rule",
+   "page": 31,
+   "evidence": "Hosilani topishning 4-qoidasi hamda (1) formulani qo'llab hosilani",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "Hosilani topishning 4-qoidasi hamda (1) formulani qo'llab hosilani"
+  },
+  {
+   "kind": "rule",
+   "page": 38,
+   "evidence": "4. Moddiy nuqta s(t)=8t2-5t+6 qonuniyat bilan harakatlanmoqda.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "4. Moddiy nuqta s(t)=8t2-5t+6 qonuniyat bilan harakatlanmoqda."
+  },
+  {
+   "kind": "rule",
+   "page": 40,
+   "evidence": "qonuniyat bilan harakatlanmoqda",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "qonuniyat bilan harakatlanmoqda"
+  },
+  {
+   "kind": "rule",
+   "page": 40,
+   "evidence": "2 + 2t qonuniyat bilan harakatlanmoqda.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "2 + 2t qonuniyat bilan harakatlanmoqda."
+  },
+  {
+   "kind": "rule",
+   "page": 42,
+   "evidence": "2-teorema. y = f(x) funksiya (a; b) oraliqda aniqlangan va hosilasi",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "teorema",
+   "statement": "2-teorema. y = f(x) funksiya (a; b) oraliqda aniqlangan va hosilasi"
+  },
+  {
+   "kind": "rule",
+   "page": 43,
+   "evidence": "3-teorema. f(x) funksiya (a; b) oraliqda aniqlangan va f'(x) mavjud;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "teorema",
+   "statement": "3-teorema. f(x) funksiya (a; b) oraliqda aniqlangan va f'(x) mavjud;"
+  },
+  {
+   "kind": "rule",
+   "page": 44,
+   "evidence": "4-teorema. f(x) funksiya (a; b)oraliqda aniqlangan va f'(x) mavjud;",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "teorema",
+   "statement": "4-teorema. f(x) funksiya (a; b)oraliqda aniqlangan va f'(x) mavjud;"
+  },
+  {
+   "kind": "rule",
+   "page": 44,
+   "evidence": "bo'lsin. Uning eng katta qiymatini topish qoidasi shunday:",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "bo'lsin. Uning eng katta qiymatini topish qoidasi shunday:"
+  },
+  {
+   "kind": "rule",
+   "page": 51,
+   "evidence": "qonuniyat bilan harakatlanmoq",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "qonuniyat bilan harakatlanmoq"
+  },
+  {
+   "kind": "rule",
+   "page": 52,
+   "evidence": "+ 4t + 50 qonuniyat bilan harakatlanmoqda (s(t) masofa metrda, vaqt t sekundda o'lchanadi). Quyidagilarni",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "+ 4t + 50 qonuniyat bilan harakatlanmoqda (s(t) masofa metrda, vaqt t sekundda o'lchanadi). Quyidagilarni"
+  },
+  {
+   "kind": "rule",
+   "page": 54,
+   "evidence": "qonuniyat bilan harakatlanmoqda (s(t)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "qonuniyat bilan harakatlanmoqda (s(t)"
+  },
+  {
+   "kind": "rule",
+   "page": 54,
+   "evidence": "+ 12t3 qonuniyat bilan harakatlanmoqda (s(t) m",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "+ 12t3 qonuniyat bilan harakatlanmoqda (s(t) m"
+  },
+  {
+   "kind": "rule",
+   "page": 55,
+   "evidence": "--2t? + 40t +50 qonuniyat bilan harakatlanmoqda (s(t) metrda, vaqt t sekundda o'lchanadi).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "--2t? + 40t +50 qonuniyat bilan harakatlanmoqda (s(t) metrda, vaqt t sekundda o'lchanadi)."
+  },
+  {
+   "kind": "rule",
+   "page": 55,
+   "evidence": "--3t? + 8t + 5 qonuniyat bilan harakatlanmoqda",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "--3t? + 8t + 5 qonuniyat bilan harakatlanmoqda"
+  },
+  {
+   "kind": "rule",
+   "page": 63,
+   "evidence": "N(t)=Noek(t-to) qonuniyat aholining eksponensial o'sishini, ya'ni",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "N(t)=Noek(t-to) qonuniyat aholining eksponensial o'sishini, ya'ni"
+  },
+  {
+   "kind": "rule",
+   "page": 70,
+   "evidence": "p =( Po -10)e io +10 qonuniyat bilan o'zgarishini hosil qilamiz. ^",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "p =( Po -10)e io +10 qonuniyat bilan o'zgarishini hosil qilamiz. ^"
+  },
+  {
+   "kind": "rule",
+   "page": 71,
+   "evidence": "Natijada ishlab chiqarish hajmi Q = Qoe*(-0) qonuniyat bilan o'zgarishini",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "Natijada ishlab chiqarish hajmi Q = Qoe*(-0) qonuniyat bilan o'zgarishini"
+  },
+  {
+   "kind": "rule",
+   "page": 72,
+   "evidence": "qonuniyat bilan harakatlanmoqda",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "qonuniyat bilan harakatlanmoqda"
+  },
+  {
+   "kind": "rule",
+   "page": 73,
+   "evidence": "+ 3 qonuniyat bilan harakatlanmoqda",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "+ 3 qonuniyat bilan harakatlanmoqda"
+  },
+  {
+   "kind": "rule",
+   "page": 75,
+   "evidence": "-+ 6t? +15 qonuniyat bilan harakatlanmoqda.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "-+ 6t? +15 qonuniyat bilan harakatlanmoqda."
+  },
+  {
+   "kind": "rule",
+   "page": 77,
+   "evidence": "+10t3 qonuniyat bilan harakatlanmoqda",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qonuniyat",
+   "statement": "+10t3 qonuniyat bilan harakatlanmoqda"
+  },
+  {
+   "kind": "rule",
+   "page": 87,
+   "evidence": "2-qoida: F(x)±G(x) funksiya f(x)±g(x) funksiyaning boshlang\"ich",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "2-qoida: F(x)±G(x) funksiya f(x)±g(x) funksiyaning boshlang\"ich"
+  },
+  {
+   "kind": "rule",
+   "page": 87,
+   "evidence": "Bu funksiyaning integralini 1-qoida va integrallar jadvalining",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "Bu funksiyaning integralini 1-qoida va integrallar jadvalining"
+  },
+  {
+   "kind": "rule",
+   "page": 94,
+   "evidence": "3-qoida*. Agar biror X oraliqda f (x) va g(x) funksiyalar uzluksiz f (x)",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "3-qoida*. Agar biror X oraliqda f (x) va g(x) funksiyalar uzluksiz f (x)"
+  },
+  {
+   "kind": "rule",
+   "page": 94,
+   "evidence": "Bu formulaning isboti f (x) va g(x) funksiyalar ko'paytmasini differensiallash qoidasi (f(x)g(x)=f(x)g(x)+f(x)g(x) va [ f(x)dx=(x)+C ekanidan",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "Bu formulaning isboti f (x) va g(x) funksiyalar ko'paytmasini differensiallash qoidasi (f(x)g(x)=f(x)g(x)+f(x)g(x) va [ f(x)dx=(x)+C ekanidan"
+  },
+  {
+   "kind": "rule",
+   "page": 102,
+   "evidence": "integralning additivlik xossasi).",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "xossasi",
+   "statement": "integralning additivlik xossasi)."
+  },
+  {
+   "kind": "rule",
+   "page": 124,
+   "evidence": "Vektorlarni qo 'shishning uchburchak qoidasi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "Vektorlarni qo 'shishning uchburchak qoidasi."
+  },
+  {
+   "kind": "rule",
+   "page": 124,
+   "evidence": "Vektorlarni qo 'shishning parallelogramm qoidasi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "Vektorlarni qo 'shishning parallelogramm qoidasi."
+  },
+  {
+   "kind": "rule",
+   "page": 124,
+   "evidence": "Vektorlarni qo 'shishning ko 'pburchak qoidasi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "Vektorlarni qo 'shishning ko 'pburchak qoidasi."
+  },
+  {
+   "kind": "rule",
+   "page": 124,
+   "evidence": "qoidasi. Agar ABCDA,B,C,D, parallelepiped (24- rasm) bo'lsa,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "qoidasi. Agar ABCDA,B,C,D, parallelepiped (24- rasm) bo'lsa,"
+  },
+  {
+   "kind": "rule",
+   "page": 125,
+   "evidence": "1- xossa. a va b vektorlar uchun a = ab (α ± O) tenglik o'rinli bo'lsa,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "xossa",
+   "statement": "1- xossa. a va b vektorlar uchun a = ab (α ± O) tenglik o'rinli bo'lsa,"
+  },
+  {
+   "kind": "rule",
+   "page": 125,
+   "evidence": "2- xossa. a(ar; a2; as) va b (br; b2; b3) vektorlar o'zaro kollinear bo'lsa,",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "xossa",
+   "statement": "2- xossa. a(ar; a2; as) va b (br; b2; b3) vektorlar o'zaro kollinear bo'lsa,"
+  },
+  {
+   "kind": "rule",
+   "page": 127,
+   "evidence": "Xossa. a(ai; a2; as) va b(bi; b2; b3) vektorlaruchun(a ; b )= a,b,+azb2+asb3",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "Xossa",
+   "statement": "Xossa. a(ai; a2; as) va b(bi; b2; b3) vektorlaruchun(a ; b )= a,b,+azb2+asb3"
+  },
+  {
+   "kind": "rule",
+   "page": 127,
+   "evidence": "1. a . b = b a - o'rin almashtirish xossasi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "xossasi",
+   "statement": "1. a . b = b a - o'rin almashtirish xossasi."
+  },
+  {
+   "kind": "rule",
+   "page": 127,
+   "evidence": "2.(a+b)· c = a - c + b· c -taqsimot xossasi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "xossasi",
+   "statement": "2.(a+b)· c = a - c + b· c -taqsimot xossasi."
+  },
+  {
+   "kind": "rule",
+   "page": 127,
+   "evidence": "3. a .(a.b) = (α .a) .b = a.(a .b) - guruhlash xossasi.",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "xossasi",
+   "statement": "3. a .(a.b) = (α .a) .b = a.(a .b) - guruhlash xossasi."
+  },
+  {
+   "kind": "rule",
+   "page": 156,
+   "evidence": "Xossa: To' g' ri burchakli parallelepiped d diagonalining kvadrati uning",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "Xossa",
+   "statement": "Xossa: To' g' ri burchakli parallelepiped d diagonalining kvadrati uning"
+  },
+  {
+   "kind": "rule",
+   "page": 156,
+   "evidence": "Teorema. To'g'ri prizmaning yon sirti asosining perimetri bilan",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "Teorema",
+   "statement": "Teorema. To'g'ri prizmaning yon sirti asosining perimetri bilan"
+  },
+  {
+   "kind": "rule",
+   "page": 157,
+   "evidence": "Teorema. Ihtiyority prizmaning yon sirti uning perpendikular kesimi",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "Teorema",
+   "statement": "Teorema. Ihtiyority prizmaning yon sirti uning perpendikular kesimi"
+  },
+  {
+   "kind": "rule",
+   "page": 162,
+   "evidence": "Teorema. To'g'ri burchakli parallelepipedning hajmi uning uchta",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "Teorema",
+   "statement": "Teorema. To'g'ri burchakli parallelepipedning hajmi uning uchta"
+  },
+  {
+   "kind": "rule",
+   "page": 162,
+   "evidence": "Teorema. Ixtiyoriy parallelepipedning hajmi asosining yuzi bilan",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "Teorema",
+   "statement": "Teorema. Ixtiyoriy parallelepipedning hajmi asosining yuzi bilan"
+  },
+  {
+   "kind": "rule",
+   "page": 162,
+   "evidence": "Mazkur xossa yuqoridagi natijadan kelib chiqadi. Quyidagi",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "xossa",
+   "statement": "Mazkur xossa yuqoridagi natijadan kelib chiqadi. Quyidagi"
+  },
+  {
+   "kind": "rule",
+   "page": 162,
+   "evidence": "Teorema. To'g'ri prizmaning hajmi asosining yuzi bilan balandligining",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "Teorema",
+   "statement": "Teorema. To'g'ri prizmaning hajmi asosining yuzi bilan balandligining"
+  },
+  {
+   "kind": "rule",
+   "page": 163,
+   "evidence": "Teorema. Ixtiyoriy prizmaning hajmi",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "Teorema",
+   "statement": "Teorema. Ixtiyoriy prizmaning hajmi"
+  },
+  {
+   "kind": "rule",
+   "page": 174,
+   "evidence": "Teorema. Silindrning yon sirti asosining aylana uzunligi bilan yasovchisi",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "Teorema",
+   "statement": "Teorema. Silindrning yon sirti asosining aylana uzunligi bilan yasovchisi"
+  },
+  {
+   "kind": "rule",
+   "page": 175,
+   "evidence": "Teorema. Silindrning",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "rule": "Teorema",
+   "statement": "Teorema. Silindrning"
+  }
+ ]
+}

@@ -6,5 +6,7 @@
  "file": "ona-tili/1-sinf/1-sinf-yozuv-daftari.pdf",
  "year_source": "ocr_title_page",
  "year_confidence": "high",
- "source": "content/library/books.json"
+ "source": "content/library/books.json",
+ "text_layer": "image_only",
+ "text_layer_note": "1-sinf yozuv daftari: harflarni chizish mashqlari, o'qiladigan matn yo'q. 300 dpi OCR ham matn bermadi (34 belgi/bet) — savol manbasi sifatida ishlatilmaydi."
 }

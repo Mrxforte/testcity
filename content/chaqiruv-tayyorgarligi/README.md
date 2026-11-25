@@ -21,11 +21,11 @@ content/chaqiruv-tayyorgarligi/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik` | 2024 | 158 | 20 | 0.74 | 0.75 | 8 | 479 | ✅ |
-| `10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik-2017-1nashr` | 2017 | 192 | 24 | 0.92 | 0.92 | 8 | 674 | ✅ |
-| `11-sinf-chaquvga-qadar-boshlangich-tayyorgarlik` | 2018 | 200 | 25 | 0.45 | 0.88 | 8 | 257 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik` | 2024 | 158 | 20 | 0.74 | 0.75 | 1.00 | 8 | 479 | ✅ |
+| `10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik-2017-1nashr` | 2017 | 192 | 24 | 0.92 | 0.92 | 1.00 | 8 | 674 | ✅ |
+| `11-sinf-chaquvga-qadar-boshlangich-tayyorgarlik` | 2018 | 200 | 25 | 0.45 | 0.88 | 1.00 | 8 | 257 | ✅ |
 
 ## Fakt turlari
 
@@ -42,9 +42,9 @@ content/chaqiruv-tayyorgarligi/
 
 ## Bilim grafi
 
-- entities: 270
-- relations: 222
-- seeds: 86 (definition_term, term_definition)
+- entities: 496
+- relations: 551
+- seeds: 230 (definition_term, term_definition)
 
 ## Buyruqlar
 

@@ -6,38 +6,56 @@
    "subject": "tasviriy-sanat",
    "grade": 1,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 7,
    "pages": 49,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 21,
+   "entities_by_kind": {
+    "material": 1,
+    "section": 7,
+    "technique": 5,
+    "tool": 1,
+    "topic": 7
+   },
+   "relations": 14,
+   "relations_by_type": {
+    "in_topic": 14
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 12,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 7
   },
   "2-sinf-tasviriy-sanat": {
    "book": "2-sinf-tasviriy-sanat",
    "subject": "tasviriy-sanat",
    "grade": 2,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 16,
    "pages": 121,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 46,
+   "entities_by_kind": {
+    "material": 4,
+    "section": 16,
+    "technique": 6,
+    "term": 3,
+    "tool": 1,
+    "topic": 16
+   },
+   "relations": 33,
+   "relations_by_type": {
+    "defined_in": 3,
+    "in_topic": 30
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 172,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 16
   },
   "3-sinf-tasviriy-sanat": {
    "book": "3-sinf-tasviriy-sanat",
@@ -47,22 +65,25 @@
    "topic_quality": "sections",
    "topics": 21,
    "pages": 125,
-   "entities": 51,
+   "entities": 66,
    "entities_by_kind": {
     "material": 6,
     "section": 19,
-    "technique": 2,
-    "term": 3,
+    "technique": 8,
+    "term": 12,
     "tool": 2,
     "topic": 19
    },
-   "relations": 34,
+   "relations": 52,
    "relations_by_type": {
-    "defined_in": 3,
-    "in_topic": 31
+    "defined_in": 9,
+    "in_topic": 43
    },
-   "seeds": 0,
-   "seeds_by_template": {},
+   "seeds": 20,
+   "seeds_by_template": {
+    "definition_term": 10,
+    "term_definition": 10
+   },
    "quiz_items": 217,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
@@ -73,117 +94,146 @@
    "subject": "tasviriy-sanat",
    "grade": 4,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 15,
    "pages": 113,
-   "entities": 25,
+   "entities": 61,
    "entities_by_kind": {
     "material": 7,
-    "technique": 4,
+    "section": 15,
+    "technique": 18,
     "term": 3,
     "tool": 3,
-    "topic": 8
+    "topic": 15
    },
-   "relations": 17,
+   "relations": 49,
    "relations_by_type": {
-    "in_topic": 17
+    "defined_in": 3,
+    "in_topic": 46
    },
    "seeds": 0,
    "seeds_by_template": {},
    "quiz_items": 294,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 8
+   "topics_covered": 15
   },
   "5-sinf-tasviriy-sanat": {
    "book": "5-sinf-tasviriy-sanat",
    "subject": "tasviriy-sanat",
    "grade": 5,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 16,
    "pages": 121,
-   "entities": 44,
+   "entities": 105,
    "entities_by_kind": {
     "material": 11,
-    "technique": 8,
-    "term": 10,
+    "section": 16,
+    "technique": 23,
+    "term": 36,
     "tool": 3,
-    "topic": 12
+    "topic": 16
    },
-   "relations": 32,
+   "relations": 125,
    "relations_by_type": {
-    "in_topic": 32
+    "defined_in": 36,
+    "in_topic": 89
    },
-   "seeds": 16,
+   "seeds": 64,
    "seeds_by_template": {
-    "definition_term": 8,
-    "term_definition": 8
+    "definition_term": 32,
+    "term_definition": 32
    },
-   "quiz_items": 194,
+   "quiz_items": 193,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 12
+   "topics_covered": 16
   },
   "6-sinf-tasviriy-sanat": {
    "book": "6-sinf-tasviriy-sanat",
    "subject": "tasviriy-sanat",
    "grade": 6,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 15,
    "pages": 113,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
-   "seeds": 0,
-   "seeds_by_template": {},
-   "quiz_items": 0,
+   "entities": 59,
+   "entities_by_kind": {
+    "material": 7,
+    "section": 15,
+    "technique": 16,
+    "term": 4,
+    "tool": 2,
+    "topic": 15
+   },
+   "relations": 48,
+   "relations_by_type": {
+    "defined_in": 4,
+    "in_topic": 44
+   },
+   "seeds": 8,
+   "seeds_by_template": {
+    "definition_term": 4,
+    "term_definition": 4
+   },
+   "quiz_items": 356,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 15
   },
   "7-sinf-tasviriy-sanat": {
    "book": "7-sinf-tasviriy-sanat",
    "subject": "tasviriy-sanat",
    "grade": 7,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 10,
    "pages": 73,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
-   "seeds": 0,
-   "seeds_by_template": {},
-   "quiz_items": 0,
+   "entities": 56,
+   "entities_by_kind": {
+    "material": 6,
+    "section": 10,
+    "technique": 21,
+    "term": 6,
+    "tool": 3,
+    "topic": 10
+   },
+   "relations": 52,
+   "relations_by_type": {
+    "defined_in": 6,
+    "in_topic": 46
+   },
+   "seeds": 3,
+   "seeds_by_template": {
+    "term_definition": 3
+   },
+   "quiz_items": 175,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 10
   }
  },
  "totals": {
   "books": 7,
-  "entities": 120,
-  "relations": 83,
-  "seeds": 16,
+  "entities": 414,
+  "relations": 373,
+  "seeds": 95,
   "entities_by_kind": {
-   "material": 24,
-   "section": 19,
-   "technique": 14,
-   "term": 16,
-   "tool": 8,
-   "topic": 39
+   "material": 42,
+   "section": 98,
+   "technique": 97,
+   "term": 64,
+   "tool": 15,
+   "topic": 98
   },
   "relations_by_type": {
-   "defined_in": 3,
-   "in_topic": 80
+   "defined_in": 61,
+   "in_topic": 312
   },
   "seeds_by_template": {
-   "definition_term": 8,
-   "term_definition": 8
+   "definition_term": 46,
+   "term_definition": 49
   },
   "reference_elements": 0,
   "reference_seeds": 0

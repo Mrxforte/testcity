@@ -9,20 +9,20 @@
    "topic_quality": "sections",
    "topics": 13,
    "pages": 97,
-   "entities": 250,
+   "entities": 243,
    "entities_by_kind": {
-    "caption": 100,
+    "caption": 99,
     "exercise": 73,
     "figure": 29,
     "phrase": 5,
     "section": 13,
     "topic": 13,
-    "vocabulary": 17
+    "vocabulary": 11
    },
-   "relations": 254,
+   "relations": 241,
    "relations_by_type": {
-    "defined_in": 17,
-    "in_topic": 237
+    "defined_in": 11,
+    "in_topic": 230
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -39,9 +39,9 @@
    "topic_quality": "sections",
    "topics": 28,
    "pages": 217,
-   "entities": 3212,
+   "entities": 3135,
    "entities_by_kind": {
-    "caption": 1135,
+    "caption": 1134,
     "dialogue": 11,
     "exercise": 1710,
     "figure": 100,
@@ -50,13 +50,13 @@
     "rule": 13,
     "section": 28,
     "topic": 28,
-    "vocabulary": 141
+    "vocabulary": 65
    },
-   "relations": 3338,
+   "relations": 3185,
    "relations_by_type": {
-    "defined_in": 141,
+    "defined_in": 65,
     "explains": 13,
-    "in_topic": 3184
+    "in_topic": 3107
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -70,114 +70,192 @@
    "subject": "ingliz-tili",
    "grade": 11,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 28,
    "pages": 217,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 3211,
+   "entities_by_kind": {
+    "caption": 1406,
+    "dialogue": 6,
+    "exercise": 1535,
+    "figure": 113,
+    "passage": 16,
+    "phrase": 18,
+    "rule": 11,
+    "section": 28,
+    "topic": 28,
+    "vocabulary": 50
+   },
+   "relations": 3244,
+   "relations_by_type": {
+    "defined_in": 50,
+    "explains": 11,
+    "in_topic": 3183
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 1697,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 28
   },
   "2-sinf-ingliz-tili": {
    "book": "2-sinf-ingliz-tili",
    "subject": "ingliz-tili",
    "grade": 2,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 16,
    "pages": 121,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 299,
+   "entities_by_kind": {
+    "caption": 181,
+    "exercise": 64,
+    "figure": 8,
+    "passage": 1,
+    "phrase": 1,
+    "rule": 2,
+    "section": 16,
+    "topic": 16,
+    "vocabulary": 10
+   },
+   "relations": 295,
+   "relations_by_type": {
+    "defined_in": 10,
+    "explains": 2,
+    "in_topic": 283
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 82,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 16
   },
   "2-sinf-ingliz-tili-daftar": {
    "book": "2-sinf-ingliz-tili-daftar",
    "subject": "ingliz-tili",
    "grade": 2,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 10,
    "pages": 73,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 114,
+   "entities_by_kind": {
+    "caption": 54,
+    "exercise": 27,
+    "figure": 3,
+    "passage": 3,
+    "phrase": 1,
+    "section": 10,
+    "topic": 10,
+    "vocabulary": 6
+   },
+   "relations": 110,
+   "relations_by_type": {
+    "defined_in": 6,
+    "in_topic": 104
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 33,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 10
   },
   "3-sinf-ingliz-tili": {
    "book": "3-sinf-ingliz-tili",
    "subject": "ingliz-tili",
    "grade": 3,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 15,
    "pages": 113,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 641,
+   "entities_by_kind": {
+    "caption": 294,
+    "exercise": 222,
+    "figure": 65,
+    "passage": 3,
+    "phrase": 6,
+    "rule": 2,
+    "section": 15,
+    "topic": 15,
+    "vocabulary": 19
+   },
+   "relations": 647,
+   "relations_by_type": {
+    "defined_in": 19,
+    "explains": 2,
+    "in_topic": 626
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 448,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 15
   },
   "3-sinf-ingliz-tili-daftar": {
    "book": "3-sinf-ingliz-tili-daftar",
    "subject": "ingliz-tili",
    "grade": 3,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 11,
    "pages": 81,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 390,
+   "entities_by_kind": {
+    "caption": 191,
+    "exercise": 126,
+    "figure": 24,
+    "passage": 12,
+    "phrase": 2,
+    "section": 11,
+    "topic": 11,
+    "vocabulary": 13
+   },
+   "relations": 392,
+   "relations_by_type": {
+    "defined_in": 13,
+    "in_topic": 379
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 201,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 11
   },
   "4-sinf-ingliz-tili": {
    "book": "4-sinf-ingliz-tili",
    "subject": "ingliz-tili",
    "grade": 4,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 11,
    "pages": 81,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 524,
+   "entities_by_kind": {
+    "caption": 233,
+    "exercise": 216,
+    "figure": 31,
+    "passage": 11,
+    "section": 11,
+    "topic": 11,
+    "vocabulary": 11
+   },
+   "relations": 524,
+   "relations_by_type": {
+    "defined_in": 11,
+    "in_topic": 513
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 293,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 11
   },
   "4-sinf-ingliz-tili-daftar": {
    "book": "4-sinf-ingliz-tili-daftar",
@@ -187,20 +265,20 @@
    "topic_quality": "sections",
    "topics": 11,
    "pages": 81,
-   "entities": 649,
+   "entities": 627,
    "entities_by_kind": {
-    "caption": 232,
+    "caption": 231,
     "exercise": 321,
     "figure": 31,
     "passage": 11,
     "section": 11,
     "topic": 11,
-    "vocabulary": 32
+    "vocabulary": 11
    },
-   "relations": 670,
+   "relations": 627,
    "relations_by_type": {
-    "defined_in": 32,
-    "in_topic": 638
+    "defined_in": 11,
+    "in_topic": 616
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -208,6 +286,40 @@
    "elements_mentioned": 0,
    "mentioned_symbols": [],
    "topics_covered": 11
+  },
+  "5-sinf-ingliz-tili": {
+   "book": "5-sinf-ingliz-tili",
+   "subject": "ingliz-tili",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 20,
+   "pages": 153,
+   "entities": 1705,
+   "entities_by_kind": {
+    "caption": 732,
+    "dialogue": 6,
+    "exercise": 732,
+    "figure": 105,
+    "passage": 26,
+    "phrase": 10,
+    "rule": 14,
+    "section": 20,
+    "topic": 20,
+    "vocabulary": 40
+   },
+   "relations": 1739,
+   "relations_by_type": {
+    "defined_in": 40,
+    "explains": 14,
+    "in_topic": 1685
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 970,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 20
   },
   "5-sinf-ingliz-tili-metodika": {
    "book": "5-sinf-ingliz-tili-metodika",
@@ -217,9 +329,9 @@
    "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 3129,
+   "entities": 3075,
    "entities_by_kind": {
-    "caption": 733,
+    "caption": 730,
     "exercise": 1602,
     "figure": 413,
     "passage": 54,
@@ -227,13 +339,13 @@
     "rule": 11,
     "section": 20,
     "topic": 20,
-    "vocabulary": 142
+    "vocabulary": 91
    },
-   "relations": 3262,
+   "relations": 3157,
    "relations_by_type": {
-    "defined_in": 142,
+    "defined_in": 91,
     "explains": 11,
-    "in_topic": 3109
+    "in_topic": 3055
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -250,9 +362,9 @@
    "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 2503,
+   "entities": 2445,
    "entities_by_kind": {
-    "caption": 1038,
+    "caption": 1034,
     "dialogue": 6,
     "exercise": 1039,
     "figure": 142,
@@ -261,13 +373,13 @@
     "rule": 15,
     "section": 20,
     "topic": 20,
-    "vocabulary": 179
+    "vocabulary": 125
    },
-   "relations": 2677,
+   "relations": 2565,
    "relations_by_type": {
-    "defined_in": 179,
+    "defined_in": 125,
     "explains": 15,
-    "in_topic": 2483
+    "in_topic": 2425
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -284,9 +396,9 @@
    "topic_quality": "sections",
    "topics": 24,
    "pages": 185,
-   "entities": 3982,
+   "entities": 3932,
    "entities_by_kind": {
-    "caption": 1189,
+    "caption": 1187,
     "exercise": 1933,
     "figure": 470,
     "passage": 69,
@@ -294,13 +406,13 @@
     "rule": 9,
     "section": 24,
     "topic": 24,
-    "vocabulary": 145
+    "vocabulary": 97
    },
-   "relations": 4112,
+   "relations": 4014,
    "relations_by_type": {
-    "defined_in": 145,
+    "defined_in": 97,
     "explains": 9,
-    "in_topic": 3958
+    "in_topic": 3908
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -317,9 +429,9 @@
    "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 2481,
+   "entities": 2361,
    "entities_by_kind": {
-    "caption": 1270,
+    "caption": 1266,
     "dialogue": 4,
     "exercise": 768,
     "figure": 128,
@@ -328,13 +440,13 @@
     "rule": 15,
     "section": 20,
     "topic": 20,
-    "vocabulary": 224
+    "vocabulary": 108
    },
-   "relations": 2700,
+   "relations": 2464,
    "relations_by_type": {
-    "defined_in": 224,
+    "defined_in": 108,
     "explains": 15,
-    "in_topic": 2461
+    "in_topic": 2341
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -351,27 +463,27 @@
    "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 3957,
+   "entities": 3825,
    "entities_by_kind": {
-    "caption": 1604,
-    "exercise": 1799,
+    "caption": 1598,
+    "exercise": 1798,
     "figure": 237,
     "passage": 22,
     "phrase": 28,
     "rule": 16,
     "section": 20,
     "topic": 20,
-    "vocabulary": 211
+    "vocabulary": 86
    },
-   "relations": 4164,
+   "relations": 3907,
    "relations_by_type": {
-    "defined_in": 211,
+    "defined_in": 86,
     "explains": 16,
-    "in_topic": 3937
+    "in_topic": 3805
    },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 2131,
+   "quiz_items": 2130,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
    "topics_covered": 20
@@ -384,9 +496,9 @@
    "topic_quality": "sections",
    "topics": 22,
    "pages": 169,
-   "entities": 2913,
+   "entities": 2803,
    "entities_by_kind": {
-    "caption": 1186,
+    "caption": 1180,
     "exercise": 1344,
     "figure": 148,
     "passage": 10,
@@ -394,13 +506,13 @@
     "rule": 13,
     "section": 22,
     "topic": 22,
-    "vocabulary": 161
+    "vocabulary": 57
    },
-   "relations": 3065,
+   "relations": 2851,
    "relations_by_type": {
-    "defined_in": 161,
+    "defined_in": 57,
     "explains": 13,
-    "in_topic": 2891
+    "in_topic": 2781
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -411,26 +523,26 @@
   }
  },
  "totals": {
-  "books": 15,
-  "entities": 23076,
-  "relations": 24242,
+  "books": 16,
+  "entities": 29330,
+  "relations": 29962,
   "seeds": 0,
   "entities_by_kind": {
-   "caption": 8487,
-   "dialogue": 21,
-   "exercise": 10589,
-   "figure": 1698,
-   "passage": 219,
-   "phrase": 362,
-   "rule": 92,
-   "section": 178,
-   "topic": 178,
-   "vocabulary": 1252
+   "caption": 11550,
+   "dialogue": 33,
+   "exercise": 13510,
+   "figure": 2047,
+   "passage": 291,
+   "phrase": 400,
+   "rule": 121,
+   "section": 289,
+   "topic": 289,
+   "vocabulary": 800
   },
   "relations_by_type": {
-   "defined_in": 1252,
-   "explains": 92,
-   "in_topic": 22898
+   "defined_in": 800,
+   "explains": 121,
+   "in_topic": 29041
   },
   "seeds_by_template": {},
   "reference_elements": 0,

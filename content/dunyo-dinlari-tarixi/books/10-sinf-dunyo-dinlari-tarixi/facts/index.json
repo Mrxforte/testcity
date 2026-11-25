@@ -4,12 +4,12 @@
  "pages": 144,
  "kinds": {
   "concept": 82,
-  "date": 167,
-  "definition": 58,
+  "date": 162,
+  "definition": 57,
   "event": 7,
   "exercise": 247,
   "person": 7,
-  "rule": 57,
+  "rule": 55,
   "section": 18
  },
  "extractor": "content/tools/extract_structural_facts.py",

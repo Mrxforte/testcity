@@ -21,15 +21,15 @@ content/biologiya/
 
 ## Kitoblar
 
-| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Fakt turi | Yozuv | Tayyor |
-|---|---|---|---|---|---|---|---|---|
-| `10-sinf-biologiya` | 2017 | 240 | 61 | 0.89 | 0.89 | 20 | 1190 | ✅ |
-| `11-sinf-biologiya` | 2018 | 240 | 46 | 0.66 | 0.66 | 15 | 272 | ✅ |
-| `5-sinf-biologiya` | 2020 | 97 | 17 | 0.75 | 0.75 | 15 | 163 | ✅ |
-| `6-sinf-botanika` | 2017 | 144 | 118 | 0.81 | 0.81 | 14 | 285 | ✅ |
-| `8-sinf-odam-va-uning-salomatligi` | 2019 | 192 | 140 | 0.74 | 0.74 | 16 | 405 | ✅ |
-| `9-sinf-biologiya` | 2019 | 192 | 83 | 0.87 | 0.87 | 19 | 520 | ✅ |
-| `biologiya-7-sinf` | 2017 | 208 | 93 | 0.76 | 0.76 | 13 | 300 | ✅ |
+| Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
+|---|---|---|---|---|---|---|---|---|---|
+| `10-sinf-biologiya` | 2017 | 240 | 61 | 0.89 | 0.89 | 1.00 | 20 | 1190 | ✅ |
+| `11-sinf-biologiya` | 2018 | 240 | 46 | 0.66 | 0.66 | 1.00 | 15 | 272 | ✅ |
+| `5-sinf-biologiya` | 2020 | 97 | 17 | 0.75 | 0.75 | 1.00 | 15 | 163 | ✅ |
+| `6-sinf-botanika` | 2017 | 144 | 118 | 0.81 | 0.81 | 1.00 | 14 | 285 | ✅ |
+| `8-sinf-odam-va-uning-salomatligi` | 2019 | 192 | 140 | 0.74 | 0.74 | 1.00 | 16 | 405 | ✅ |
+| `9-sinf-biologiya` | 2019 | 192 | 83 | 0.87 | 0.87 | 1.00 | 19 | 520 | ✅ |
+| `biologiya-7-sinf` | 2017 | 208 | 93 | 0.76 | 0.76 | 1.00 | 13 | 300 | ✅ |
 
 ## Fakt turlari
 

@@ -1,0 +1,34 @@
+{
+ "book": "9-sinf-algebra",
+ "kind": "rule",
+ "count": 3,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 66,
+   "evidence": "qonuniyat bilan oshib borgan bo'lsa:",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "rule": "qonuniyat",
+   "statement": "qonuniyat bilan oshib borgan bo'lsa:"
+  },
+  {
+   "kind": "rule",
+   "page": 122,
+   "evidence": "Teorema. Ixtiyoriy α va β uchun quyidagi tenglik",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. Ixtiyoriy α va β uchun quyidagi tenglik"
+  },
+  {
+   "kind": "rule",
+   "page": 167,
+   "evidence": "Teorema. Maxraji q + 1 bo'lgan geometrik progressiyaning dastlabki n ta hadining yig'indisi quyidagiga",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. Maxraji q + 1 bo'lgan geometrik progressiyaning dastlabki n ta hadining yig'indisi quyidagiga"
+  }
+ ]
+}

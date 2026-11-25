@@ -6,41 +6,49 @@
  "source": {
   "file": "source/Texnologiya.txt",
   "pages": 80,
-  "chars": 5271
+  "chars": 19807
  },
  "layers": {
   "facts": {
-   "records": 0,
-   "kinds": {},
-   "kinds_total": 0,
-   "pages_with_facts": 0
+   "records": 51,
+   "kinds": {
+    "definition": 3,
+    "exercise": 2,
+    "material": 15,
+    "safety": 1,
+    "section": 10,
+    "technique": 10,
+    "tool": 10
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 30
   },
   "knowledge": {
-   "entities": 0,
-   "relations": 0,
+   "entities": 35,
+   "relations": 28,
    "seeds": 0,
-   "quiz_items": 0
+   "quiz_items": 2
   }
  },
  "chunks": {
-  "unit": "page_band",
+  "unit": "section",
   "count": 10,
   "file": "structure/chunks.jsonl",
-  "with_text": false
+  "with_text": true
  },
  "coverage": {
-  "page_coverage": 0.0,
-  "text_page_coverage": 0.0,
-  "fact_kind_coverage": 0.0,
+  "page_coverage": 0.375,
+  "text_page_coverage": 0.5476,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 1.0,
+  "fact_kind_coverage": 0.875,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5
  },
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
-  "ready": false,
-  "blocked": "no_text_layer"
+  "ready": true
  },
- "quality": "no_text_layer",
  "edition": {
   "year": 2019,
   "edition": 5,

@@ -3,22 +3,25 @@
  "subject": "tarbiya",
  "grade": 1,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 8,
  "pages": 57,
- "entities": 4,
+ "entities": 19,
  "entities_by_kind": {
   "rule": 2,
-  "topic": 2
+  "section": 8,
+  "term": 1,
+  "topic": 8
  },
- "relations": 2,
+ "relations": 12,
  "relations_by_type": {
-  "in_topic": 2
+  "defined_in": 1,
+  "in_topic": 11
  },
  "seeds": 0,
  "seeds_by_template": {},
  "quiz_items": 60,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 2
+ "topics_covered": 8
 }

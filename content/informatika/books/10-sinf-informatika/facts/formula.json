@@ -1,0 +1,657 @@
+{
+ "book": "10-sinf-informatika",
+ "kind": "formula",
+ "count": 65,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "da=SA1*A2*A2+$B1*A2*A4+$C1*A4*A4qaralayotganformulaning",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "da=SA1*A2*A2+$B1*A2*A4+$C1*A4*A4qaralayotganformulaning",
+   "lhs": "da",
+   "rhs": "SA1*A2*A2+$B1*A2*A4+$C1*A4*A4qaralayotganformulaning"
+  },
+  {
+   "kind": "formula",
+   "page": 15,
+   "evidence": "B3 da\"=\"belgisidan so'ng 1-varaqdagi B3katagida sichqonchaning",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "B3 da\"=\"belgisidan so'ng 1-varaqdagi B3katagida sichqonchaning",
+   "lhs": "B3 da\"",
+   "rhs": "\"belgisidan so'ng 1-varaqdagi B3katagida sichqonchaning"
+  },
+  {
+   "kind": "formula",
+   "page": 17,
+   "evidence": "f=|Matematika.xisxJMatematikaic2",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "f=|Matematika.xisxJMatematikaic2",
+   "lhs": "f",
+   "rhs": "|Matematika.xisxJMatematikaic2"
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "C4 katakka quyidagi formulani kiritamiz: =HOA(A1:B2)",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "C4 katakka quyidagi formulani kiritamiz: =HOA(A1:B2)",
+   "lhs": "C4 katakka quyidagi formulani kiritamiz:",
+   "rhs": "HOA(A1:B2)"
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "-G2katakka quyidagiformulanikiritamiz:=(2*C2+D2*E2)*F2",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "-G2katakka quyidagiformulanikiritamiz:=(2*C2+D2*E2)*F2",
+   "lhs": "-G2katakka quyidagiformulanikiritamiz:",
+   "rhs": "(2*C2+D2*E2)*F2"
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "3.Birinchivaraqda formulalar satriga=(2*C3+D4*E2)*JIncr2!F2",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "3.Birinchivaraqda formulalar satriga=(2*C3+D4*E2)*JIncr2!F2",
+   "lhs": "3.Birinchivaraqda formulalar satriga",
+   "rhs": "(2*C3+D4*E2)*JIncr2!F2"
+  },
+  {
+   "kind": "formula",
+   "page": 25,
+   "evidence": "2, Formulalar satridan foydalanib =A3-B2*D4+(C3/D2) formulani",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "2, Formulalar satridan foydalanib =A3-B2*D4+(C3/D2) formulani",
+   "lhs": "2, Formulalar satridan foydalanib",
+   "rhs": "A3-B2*D4+(C3/D2) formulani"
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "uchunistalgankatakkaushbuformula=CIlEIIMTb(JIucrl!B1;\"",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "uchunistalgankatakkaushbuformula=CIlEIIMTb(JIucrl!B1;\"",
+   "lhs": "uchunistalgankatakkaushbuformula",
+   "rhs": "CIlEIIMTb(JIucrl!B1;\""
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "3-mashq.z=cosxcosy,funksiyagamostasvirnihosil qilish.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "3-mashq.z=cosxcosy,funksiyagamostasvirnihosil qilish.",
+   "lhs": "3-mashq.z",
+   "rhs": "cosxcosy,funksiyagamostasvirnihosil qilish."
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "B2katagiga=COS(SAS1)*COS(B1)ifodayoziladi;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "B2katagiga=COS(SAS1)*COS(B1)ifodayoziladi;",
+   "lhs": "B2katagiga",
+   "rhs": "COS(SAS1)*COS(B1)ifodayoziladi;"
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "1-usul. Katakka = belgi qo'yilib kerakli ifodalar ko'paytiriladi;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "1-usul. Katakka = belgi qo'yilib kerakli ifodalar ko'paytiriladi;",
+   "lhs": "1-usul. Katakka",
+   "rhs": "belgi qo'yilib kerakli ifodalar ko'paytiriladi;"
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "- C1 katagida A1:B1 blokining = IPOH3BEJ(A1:B1) ko'paytmasi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "- C1 katagida A1:B1 blokining = IPOH3BEJ(A1:B1) ko'paytmasi",
+   "lhs": "- C1 katagida A1:B1 blokining",
+   "rhs": "IPOH3BEJ(A1:B1) ko'paytmasi"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "kattasinitopishformulasi):=-MAKC(A1:C5);",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "kattasinitopishformulasi):=-MAKC(A1:C5);",
+   "lhs": "kattasinitopishformulasi):",
+   "rhs": "-MAKC(A1:C5);"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "kichigini topish formulasi):=MH(A1:C5);",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "kichigini topish formulasi):=MH(A1:C5);",
+   "lhs": "kichigini topish formulasi):",
+   "rhs": "MH(A1:C5);"
+  },
+  {
+   "kind": "formula",
+   "page": 38,
+   "evidence": "arifmetiginihisoblashformulasini):=CP3HAY(D6:D7);",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "arifmetiginihisoblashformulasini):=CP3HAY(D6:D7);",
+   "lhs": "arifmetiginihisoblashformulasini):",
+   "rhs": "CP3HAY(D6:D7);"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "1-mashq.x-2x -3x+1=0 tenglama yechimlar yotgan oraligini",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "1-mashq.x-2x -3x+1=0 tenglama yechimlar yotgan oraligini",
+   "lhs": "1-mashq.x-2x -3x+1",
+   "rhs": "0 tenglama yechimlar yotgan oraligini"
+  },
+  {
+   "kind": "formula",
+   "page": 40,
+   "evidence": "B2quyidagiformulanikiritamiz:=B1^4-2*B1^3-3*B1^2+1;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "B2quyidagiformulanikiritamiz:=B1^4-2*B1^3-3*B1^2+1;",
+   "lhs": "B2quyidagiformulanikiritamiz:",
+   "rhs": "B1^4-2*B1^3-3*B1^2+1;"
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "Forml.Width:=400;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Forml.Width:=400;",
+   "lhs": "Forml.Width:",
+   "rhs": "400;"
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "Forml.Top:=50",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Forml.Top:=50",
+   "lhs": "Forml.Top:",
+   "rhs": "50"
+  },
+  {
+   "kind": "formula",
+   "page": 91,
+   "evidence": "Forml.width:=Forml.width+16;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Forml.width:=Forml.width+16;",
+   "lhs": "Forml.width:",
+   "rhs": "Forml.width+16;"
+  },
+  {
+   "kind": "formula",
+   "page": 92,
+   "evidence": "TForml.Top:=TForml.Top+lo end;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "TForml.Top:=TForml.Top+lo end;",
+   "lhs": "TForml.Top:",
+   "rhs": "TForml.Top+lo end;"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "Forml.Caption:='Uchinchi ilova'+ Forml.Caption;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Forml.Caption:='Uchinchi ilova'+ Forml.Caption;",
+   "lhs": "Forml.Caption:",
+   "rhs": "'Uchinchi ilova'+ Forml.Caption;"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "Forml.Height:=Forml.Height+9; End else",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Forml.Height:=Forml.Height+9; End else",
+   "lhs": "Forml.Height:",
+   "rhs": "Forml.Height+9; End else"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "Forml.Caption:='('+IntTostr(Forml.Height)+**'+IntTo",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Forml.Caption:='('+IntTostr(Forml.Height)+**'+IntTo",
+   "lhs": "Forml.Caption:",
+   "rhs": "'('+IntTostr(Forml.Height)+**'+IntTo"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "Forml.Caption:='Uchinchi ilova '+ Forml.Caption;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Forml.Caption:='Uchinchi ilova '+ Forml.Caption;",
+   "lhs": "Forml.Caption:",
+   "rhs": "'Uchinchi ilova '+ Forml.Caption;"
+  },
+  {
+   "kind": "formula",
+   "page": 96,
+   "evidence": "Buttonl.Caption:=++;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Buttonl.Caption:=++;",
+   "lhs": "Buttonl.Caption:",
+   "rhs": "++;"
+  },
+  {
+   "kind": "formula",
+   "page": 96,
+   "evidence": "Button2.Caption:=--",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Button2.Caption:=--",
+   "lhs": "Button2.Caption:",
+   "rhs": "--"
+  },
+  {
+   "kind": "formula",
+   "page": 99,
+   "evidence": "(Button2.Visible=False).",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "(Button2.Visible=False).",
+   "lhs": "(Button2.Visible",
+   "rhs": "False)."
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "(Button2.Visible:=True)",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "(Button2.Visible:=True)",
+   "lhs": "(Button2.Visible:",
+   "rhs": "True)"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "Button2.Visible!=Truei",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Button2.Visible!=Truei",
+   "lhs": "Button2.Visible!",
+   "rhs": "Truei"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "Buttonl.Enabled:=False;end;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Buttonl.Enabled:=False;end;",
+   "lhs": "Buttonl.Enabled:",
+   "rhs": "False;end;"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "Forml.Height:=-Forml,Height-9;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Forml.Height:=-Forml,Height-9;",
+   "lhs": "Forml.Height:",
+   "rhs": "-Forml,Height-9;"
+  },
+  {
+   "kind": "formula",
+   "page": 102,
+   "evidence": "Button4,Enabled:=not Button4.Enabled;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Button4,Enabled:=not Button4.Enabled;",
+   "lhs": "Button4,Enabled:",
+   "rhs": "not Button4.Enabled;"
+  },
+  {
+   "kind": "formula",
+   "page": 102,
+   "evidence": "Button4.Visible:=not Button4.Visible;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Button4.Visible:=not Button4.Visible;",
+   "lhs": "Button4.Visible:",
+   "rhs": "not Button4.Visible;"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "Forml.Caption:='oltinchiilova';",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Forml.Caption:='oltinchiilova';",
+   "lhs": "Forml.Caption:",
+   "rhs": "'oltinchiilova';"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "Edit2Passwordchar:=#42:",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Edit2Passwordchar:=#42:",
+   "lhs": "Edit2Passwordchar:",
+   "rhs": "#42:"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "ifEdit2.Text=12345then begin",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "ifEdit2.Text=12345then begin",
+   "lhs": "ifEdit2.Text",
+   "rhs": "12345then begin"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "LabellVisible:-False,Label2.visible:=False;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "LabellVisible:-False,Label2.visible:=False;",
+   "lhs": "LabellVisible:-False,Label2.visible:",
+   "rhs": "False;"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "Label2.Caption:=/sharhajmi:/+FloatTostr(4/3*pi*sqr",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Label2.Caption:=/sharhajmi:/+FloatTostr(4/3*pi*sqr",
+   "lhs": "Label2.Caption:",
+   "rhs": "/sharhajmi:/+FloatTostr(4/3*pi*sqr"
+  },
+  {
+   "kind": "formula",
+   "page": 109,
+   "evidence": "m:=strtoint(Editl.Text);",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "m:=strtoint(Editl.Text);",
+   "lhs": "m:",
+   "rhs": "strtoint(Editl.Text);"
+  },
+  {
+   "kind": "formula",
+   "page": 109,
+   "evidence": "s:=o;for i:-mton dos:=s+i;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "s:=o;for i:-mton dos:=s+i;",
+   "lhs": "s:",
+   "rhs": "o;for i:-mton dos:=s+i;"
+  },
+  {
+   "kind": "formula",
+   "page": 114,
+   "evidence": "Label1.Caption:=Label1.caption+/,Mat:/+Inttostr(n[l]);",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Label1.Caption:=Label1.caption+/,Mat:/+Inttostr(n[l]);",
+   "lhs": "Label1.Caption:",
+   "rhs": "Label1.caption+/,Mat:/+Inttostr(n[l]);"
+  },
+  {
+   "kind": "formula",
+   "page": 114,
+   "evidence": "Labeli.Captioni=Labell.Caption+/,Fiz:+Inttostr(n[2]);",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Labeli.Captioni=Labell.Caption+/,Fiz:+Inttostr(n[2]);",
+   "lhs": "Labeli.Captioni",
+   "rhs": "Labell.Caption+/,Fiz:+Inttostr(n[2]);"
+  },
+  {
+   "kind": "formula",
+   "page": 115,
+   "evidence": "2.Berilganoraliqday=sinxfunksiyaning",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "2.Berilganoraliqday=sinxfunksiyaning",
+   "lhs": "2.Berilganoraliqday",
+   "rhs": "sinxfunksiyaning"
+  },
+  {
+   "kind": "formula",
+   "page": 129,
+   "evidence": "n:=strToInt(Editl Text);",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "n:=strToInt(Editl Text);",
+   "lhs": "n:",
+   "rhs": "strToInt(Editl Text);"
+  },
+  {
+   "kind": "formula",
+   "page": 129,
+   "evidence": "Memol.Text:=Memol.Text+IntToStr(i)+/ningkvatrat",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Memol.Text:=Memol.Text+IntToStr(i)+/ningkvatrat",
+   "lhs": "Memol.Text:",
+   "rhs": "Memol.Text+IntToStr(i)+/ningkvatrat"
+  },
+  {
+   "kind": "formula",
+   "page": 135,
+   "evidence": "Pc:=Image1.canvas.Pixels[100,50i",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Pc:=Image1.canvas.Pixels[100,50i",
+   "lhs": "Pc:",
+   "rhs": "Image1.canvas.Pixels[100,50i"
+  },
+  {
+   "kind": "formula",
+   "page": 135,
+   "evidence": "n:=formlSpinEditlValue;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "n:=formlSpinEditlValue;",
+   "lhs": "n:",
+   "rhs": "formlSpinEditlValue;"
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "for i:=l ton do begin",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "for i:=l ton do begin",
+   "lhs": "for i:",
+   "rhs": "l ton do begin"
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "y[il:=round(r-r*cos(2*pi/n*i));",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "y[il:=round(r-r*cos(2*pi/n*i));",
+   "lhs": "y[il:",
+   "rhs": "round(r-r*cos(2*pi/n*i));"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "SpinBditlMaxValue:=1oo:",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "SpinBditlMaxValue:=1oo:",
+   "lhs": "SpinBditlMaxValue:",
+   "rhs": "1oo:"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "Spihdltl Value:=30;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Spihdltl Value:=30;",
+   "lhs": "Spihdltl Value:",
+   "rhs": "30;"
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "Forml.Timerl.Enabled:=not Forml.Timerl.Enabled;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Forml.Timerl.Enabled:=not Forml.Timerl.Enabled;",
+   "lhs": "Forml.Timerl.Enabled:",
+   "rhs": "not Forml.Timerl.Enabled;"
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "if Forml. Timerl.Enabled =True then",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "if Forml. Timerl.Enabled =True then",
+   "lhs": "if Forml. Timerl.Enabled",
+   "rhs": "True then"
+  },
+  {
+   "kind": "formula",
+   "page": 142,
+   "evidence": "then Forml.SpinEditl.Value:=-3; diagonallar;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "then Forml.SpinEditl.Value:=-3; diagonallar;",
+   "lhs": "then Forml.SpinEditl.Value:",
+   "rhs": "-3; diagonallar;"
+  },
+  {
+   "kind": "formula",
+   "page": 143,
+   "evidence": "canvas.brush Color:=clRed;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "canvas.brush Color:=clRed;",
+   "lhs": "canvas.brush Color:",
+   "rhs": "clRed;"
+  },
+  {
+   "kind": "formula",
+   "page": 143,
+   "evidence": "ifimod6=0then",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "ifimod6=0then",
+   "lhs": "ifimod6",
+   "rhs": "0then"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "ImagelCanvas.Font.size:=8;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "ImagelCanvas.Font.size:=8;",
+   "lhs": "ImagelCanvas.Font.size:",
+   "rhs": "8;"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "Imagel.Canvas.Font.Size:=20;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Imagel.Canvas.Font.Size:=20;",
+   "lhs": "Imagel.Canvas.Font.Size:",
+   "rhs": "20;"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "Imagel Canvas.Font Size:=40;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Imagel Canvas.Font Size:=40;",
+   "lhs": "Imagel Canvas.Font Size:",
+   "rhs": "40;"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "Imagel.Canvas.Font.Color:=RGB(255,0,255)",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "Imagel.Canvas.Font.Color:=RGB(255,0,255)",
+   "lhs": "Imagel.Canvas.Font.Color:",
+   "rhs": "RGB(255,0,255)"
+  },
+  {
+   "kind": "formula",
+   "page": 150,
+   "evidence": "x:-0,y:=0;dx:-2;dy:-l;operatorlarinikiritamiz.",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "x:-0,y:=0;dx:-2;dy:-l;operatorlarinikiritamiz.",
+   "lhs": "x:-0,y:",
+   "rhs": "0;dx:-2;dy:-l;operatorlarinikiritamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 151,
+   "evidence": "3,Imagel.width+3,Imagel.Height+3)x:=x+dx*n;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "3,Imagel.width+3,Imagel.Height+3)x:=x+dx*n;",
+   "lhs": "3,Imagel.width+3,Imagel.Height+3)x:",
+   "rhs": "x+dx*n;"
+  },
+  {
+   "kind": "formula",
+   "page": 151,
+   "evidence": "if x<o thenbegin x:=-x,dx:=-dxiend;",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "if x<o thenbegin x:=-x,dx:=-dxiend;",
+   "lhs": "if x<o thenbegin x:",
+   "rhs": "-x,dx:=-dxiend;"
+  },
+  {
+   "kind": "formula",
+   "page": 151,
+   "evidence": "if yo thenbegin y:--yidy:=-dyiendi",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "expression": "if yo thenbegin y:--yidy:=-dyiendi",
+   "lhs": "if yo thenbegin y:--yidy:",
+   "rhs": "-dyiendi"
+  }
+ ]
+}
