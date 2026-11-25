@@ -3,18 +3,48 @@
  "subject": "biologiya",
  "grade": 8,
  "quality": "ocr",
- "topic_quality": "pages",
- "topics": 24,
- "pages": 185,
- "entities": 0,
- "entities_by_kind": {},
- "relations": 0,
- "relations_by_type": {},
- "seeds": 0,
- "seeds_by_template": {},
- "quiz_items": 0,
+ "topic_quality": "sections",
+ "topics": 140,
+ "pages": 190,
+ "entities": 228,
+ "entities_by_kind": {
+  "application": 17,
+  "biomolecule": 12,
+  "disease": 21,
+  "enzyme": 2,
+  "event": 6,
+  "experiment": 13,
+  "figure": 30,
+  "function": 1,
+  "hormone": 4,
+  "organelle": 12,
+  "process": 5,
+  "role": 21,
+  "scientist": 1,
+  "term": 28,
+  "topic": 50,
+  "vitamin": 5
+ },
+ "relations": 181,
+ "relations_by_type": {
+  "in_topic": 177,
+  "used_in": 4
+ },
+ "seeds": 192,
+ "seeds_by_template": {
+  "figure_caption": 30,
+  "section_title": 140,
+  "term_definition": 22
+ },
+ "quiz_items": 30,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 0,
- "mentioned_vitamins": []
+ "topics_covered": 50,
+ "mentioned_vitamins": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "k"
+ ]
 }

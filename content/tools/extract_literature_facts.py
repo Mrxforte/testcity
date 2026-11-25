@@ -55,7 +55,10 @@ AUTHOR_RE = re.compile(
     r"(?P<name>[A-Z\u0400-\u04ff\u2018][\w\u2018\u2019'.-]+(?:\s+[A-Z\u0400-\u04ff\u2018][\w\u2018\u2019'.-]+){0,3})\s*"
     r"\((?P<born>1[6-9]\d{2})\s*[\u2013\u2014-]\s*(?P<died>1[6-9]\d{2}|20\d{2})\)"
 )
-WORK_RE = re.compile(r"[\u00ab\u201c](?P<title>[^\u00bb\u201d\n]{2,80})[\u00bb\u201d]")
+WORK_RE = re.compile(
+    r"[\u00ab\u201c](?P<title>[^\u00bb\u201d\n]{2,80})[\u00bb\u201d]"
+    r"|<(?P<title2>[^<>\n]{2,80})>"  # OCR skanlarida « » o'rniga < > chiqadi
+)
 WORK_GENRE_RE = re.compile(
     r"(?m)^[ \t]*(?P<title>[A-Z\u0400-\u04ff\u2018\u2019][A-Z\u0400-\u04ff\u2018\u2019\s'-]{2,70})"
     r"\s*\((?P<genre>doston|hikoya|qissa|roman|she'r|g'azal|ruboiy|masnaviy|qasida|hikmat|"
@@ -288,9 +291,11 @@ def extract_works(pages, records: list[dict]) -> None:
     counts: Counter = Counter()
     display: dict[str, str] = {}
     first_page: dict[str, int] = {}
+    evidence: dict[str, str] = {}
     for page, body in pages:
-        for match in WORK_RE.finditer(clean(body)):
-            title = clean(match.group("title")).strip(" .,;:")
+        flat = clean(body)
+        for match in WORK_RE.finditer(flat):
+            title = clean(match.group("title") or match.group("title2") or "").strip(" .,;:")
             low = title.lower()
             if not 3 <= len(title) <= 55 or len(title.split()) > 6:
                 continue
@@ -303,10 +308,14 @@ def extract_works(pages, records: list[dict]) -> None:
             counts[low] += 1
             display.setdefault(low, title)
             first_page.setdefault(low, page)
+            context = clean(flat[max(0, match.start() - 80): match.end() + 80])
+            if len(context) > len(evidence.get(low, "")):
+                evidence[low] = context
     for low, count in counts.items():
         if count < 2:
             continue
-        add(records, "work", first_page[low], display[low], title=display[low], mentions=count)
+        add(records, "work", first_page[low], evidence[low] or display[low],
+            title=display[low], mentions=count)
 
 
 def extract_work_genres(pages, records: list[dict]) -> None:

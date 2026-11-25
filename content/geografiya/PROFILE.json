@@ -1,9 +1,9 @@
 {
   "code": "geografiya",
   "name": "Geografiya",
-  "version": "0.1.0",
-  "updated": "2026-11-21",
-  "status": "planned",
+  "version": "1.2.0",
+  "updated": "2026-11-22",
+  "status": "questions",
   "category": "natural",
   "catalog_subject": "geografiya",
   "archetype": "data_interpretation",
@@ -14,46 +14,255 @@
     7,
     8,
     9,
-    10,
-    11
+    10
   ],
   "facts_layout": "kind_files",
-  "books": [],
+  "books": [
+    "10-sinf-geografiya",
+    "5-sinf-geografiya",
+    "6-sinf-geografiya",
+    "7-sinf-geografiya",
+    "8-sinf-ijtimoiy-iqtisodiy-geografiya",
+    "9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi"
+  ],
   "source_requirements": {
     "text": true,
-    "topics": true,
-    "note": "Kontent hali yo'q — G0 (PDF -> matn) bosqichi kutilmoqda."
+    "topics": false,
+    "note": "topics.json yo'q: mavzu tarmog'i `facts/section.json` dan quriladi (biologiya kabi). 8-sinfda § raqami bosilgan emas, shuning uchun bo'limlar tartib raqami bilan yoziladi."
   },
   "record_contract": {
     "required": [
       "kind",
-      "evidence"
+      "page",
+      "evidence",
+      "book"
     ],
     "evidence_min_chars": 12,
-    "blocked_quality": [
-      "ocr"
-    ]
+    "blocked_quality": []
   },
-  "fact_kinds": {},
-  "directions": [],
+  "fact_kinds": {
+    "application": {
+      "required": [
+        "statement"
+      ],
+      "questionable": true
+    },
+    "climate": {
+      "required": [
+        "zone",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "definition": {
+      "required": [
+        "term",
+        "definition"
+      ],
+      "questionable": true
+    },
+    "figure": {
+      "required": [
+        "number",
+        "caption"
+      ],
+      "questionable": true
+    },
+    "history": {
+      "required": [
+        "year",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "key_term": {
+      "required": [
+        "term",
+        "topic_terms"
+      ],
+      "questionable": true
+    },
+    "map": {
+      "required": [
+        "number",
+        "caption"
+      ],
+      "questionable": true
+    },
+    "process": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "region": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "section": {
+      "required": [
+        "number",
+        "title"
+      ],
+      "questionable": false
+    },
+    "statistic": {
+      "required": [
+        "subject",
+        "value",
+        "unit"
+      ],
+      "questionable": true
+    },
+    "table": {
+      "required": [
+        "number",
+        "caption"
+      ],
+      "questionable": true
+    },
+    "table_row": {
+      "required": [
+        "table",
+        "row_label",
+        "headers",
+        "values"
+      ],
+      "questionable": true
+    },
+    "task": {
+      "required": [
+        "task",
+        "number"
+      ],
+      "questionable": true
+    }
+  },
+  "directions": [
+    {
+      "code": "MAP",
+      "name": "Xarita, atlas va jadval",
+      "source_kinds": [
+        "map",
+        "figure",
+        "table",
+        "table_row"
+      ]
+    },
+    {
+      "code": "STAT",
+      "name": "Statistika va ko'rsatkichlar",
+      "source_kinds": [
+        "statistic",
+        "table_row"
+      ]
+    },
+    {
+      "code": "CLIMATE",
+      "name": "Iqlim va tabiat",
+      "source_kinds": [
+        "climate",
+        "region"
+      ]
+    },
+    {
+      "code": "REGION",
+      "name": "Mintaqalar va mamlakatlar",
+      "source_kinds": [
+        "region",
+        "statistic"
+      ]
+    },
+    {
+      "code": "PROCESS",
+      "name": "Jarayonlar va amaliyot",
+      "source_kinds": [
+        "process",
+        "application"
+      ]
+    },
+    {
+      "code": "HISTORY",
+      "name": "Kashfiyotlar va tarix",
+      "source_kinds": [
+        "history",
+        "definition"
+      ]
+    },
+    {
+      "code": "TERM",
+      "name": "Tushunchalar",
+      "source_kinds": [
+        "definition",
+        "key_term",
+        "section"
+      ]
+    }
+  ],
   "generators": [
     "map_table",
     "seed_templates"
   ],
   "knowledge": {
-    "layout": "none"
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": [
+      "climate_zone",
+      "figure_caption",
+      "history_year",
+      "process_name",
+      "section_title",
+      "statistic_value",
+      "table_caption",
+      "table_row_value",
+      "term_definition"
+    ]
   },
   "references": [],
+  "structure": {
+    "required": true,
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.5,
+    "min_fact_kinds": 5
+  },
   "certificates": [],
   "sources": {
-    "extractor": "",
+    "extractor": "content/tools/extract_geography_facts.py",
     "graph": "content/tools/build_knowledge_graph.py",
-    "commands": []
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject geografiya --book <kitob> --drop-watermark",
+      "python content/tools/extract_geography_facts.py --book <kitob> --pdf <pdf>",
+      "python content/tools/build_knowledge_graph.py --subject geografiya"
+    ]
   },
   "quality": {
     "ocr_books": [],
     "notes": [
-      "Arxetip `data_interpretation`: Geografiya: xarita/jadval/diagramma -> hukm chiqarish savoli."
+      "Barcha 6 darslik raqamli matn qatlamiga ega; PDF `--drop-watermark` bilan o'qildi — sayt suv belgisi so'z ichiga tushib `i//qtisodiyotining` kabi buzilish beradi.",
+      "8-sinf faylida `i` harfi shriftda yo'q (`(cid:3444)`), ekstraktor uni `i` ga tiklaydi; 6-sinfda `(cid:39)` — `→` belgisi.",
+      "8-sinfda § raqami bosilgan emas: bo'limlar tartib raqami bilan yoziladi va ulardan `section_title` savoli qurilmaydi.",
+      "9-sinf va 10-sinfda rasm izohlari ikki ustunli sahifada uzilib qolishi mumkin — izoh faqat aniq matnli qismdan olinadi.",
+      "5-sinfda rasm izohi bosilgan emas (faqat matn ichida `(N-rasm)` havolasi), shu sababli 5-sinfda `figure`/`map` fayllari yo'q.",
+      "`table_row` faqat PDF jadvalining haqiqiy qiymatlaridan quriladi (`--pdf`), shuning uchun jadval savoli matn emas, jadval bilan tekshiriladi."
     ]
   },
   "change_log": [
@@ -61,6 +270,21 @@
       "version": "0.1.0",
       "date": "2026-11-21",
       "change": "Skelet yaratildi (arxetip: data_interpretation)."
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-11-22",
+      "change": "6 darslik quvurga ulandi (5–10-sinf): G0 matn + suv belgisini tozalash, G3 `extract_geography_facts.py` (14 fakt turi, PDF jadval qatorlari), G4 graf va savollar, G5 tekshiruv. 7 yo'nalish va 8 savol shabloni e'lon qilindi."
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-22",
+      "change": "`climate_zone` va `process_name` shablonlari qo'shildi — endi barcha 7 yo'nalish (CLIMATE va PROCESS ham) savol beradi. Savollar: 1 783 → 1 805."
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-22",
+      "change": "U10 / 3.8: `structure/` qatlami qo'shildi ? har bir kitob uchun structure.json (qamrov manifesti) va chunks.jsonl (313 bo'lak), fan indeksi structure/index.json. AI training/deep research uchun tayyor."
     }
   ]
 }

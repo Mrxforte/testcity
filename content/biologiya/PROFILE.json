@@ -1,7 +1,7 @@
 {
   "code": "biologiya",
   "name": "Biologiya",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "updated": "2026-11-21",
   "status": "questions",
   "category": "natural",
@@ -39,9 +39,7 @@
       "book"
     ],
     "evidence_min_chars": 12,
-    "blocked_quality": [
-      "ocr"
-    ]
+    "blocked_quality": []
   },
   "fact_kinds": {
     "application": {
@@ -137,6 +135,12 @@
       ],
       "questionable": true
     },
+    "lab_work": {
+      "required": [
+        "title"
+      ],
+      "questionable": true
+    },
     "law": {
       "required": [
         "name",
@@ -179,6 +183,13 @@
       ],
       "questionable": false
     },
+    "table": {
+      "required": [
+        "number",
+        "caption"
+      ],
+      "questionable": true
+    },
     "task": {
       "required": [
         "task",
@@ -190,13 +201,6 @@
       "required": [
         "letter",
         "statement"
-      ],
-      "questionable": true
-    },
-    "table": {
-      "required": [
-        "number",
-        "caption"
       ],
       "questionable": true
     }
@@ -309,10 +313,14 @@
     ]
   },
   "quality": {
-    "ocr_books": [],
+    "ocr_books": [
+      "6-sinf-botanika",
+      "8-sinf-odam-va-uning-salomatligi"
+    ],
     "notes": [
       "`genetics_problem` va `vitamin` yozuvlari reference bilan solishtiriladi.",
-      "Ba'zi `book_mcq` yozuvlarida javob kaliti yo'q — ular `quiz_items` manbasi, seed emas (R3)."
+      "Ba'zi `book_mcq` yozuvlarida javob kaliti yo'q — ular `quiz_items` manbasi, seed emas (R3).",
+      "OCR kitoblar (6-sinf botanika, 8-sinf odam va salomatligi) 150 dpi RapidOCR bilan o'qildi; matn nasriy bo'lgani uchun savollar quriladi (R2)."
     ]
   },
   "change_log": [
@@ -330,6 +338,11 @@
       "version": "1.1.0",
       "date": "2026-11-21",
       "change": "Arxetip `fact_extraction` va generatorlar registrga bog'landi (RULES.md 3.5-3.6)."
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-21",
+      "change": "`lab_work` fakt turi qo'shildi; OCR kitoblar ulandi (botanika, odam va salomatligi)."
     }
   ]
 }

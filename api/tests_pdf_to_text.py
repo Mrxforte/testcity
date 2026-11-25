@@ -57,6 +57,28 @@ class PdfToTextTests(SimpleTestCase):
     def test_clean_page_keeps_indent_and_drops_outer_blank_lines(self):
         self.assertEqual(self.tool.clean_page("\n\n  sarlavha   \n    matn\n\n"), "  sarlavha\n    matn")
 
+    def test_drop_watermark_removes_large_glyphs_and_site_footer(self):
+        doc = pymupdf.open()
+        page = doc.new_page()
+        page.insert_text((72, 72), "Asosiy matn shu yerda", fontsize=12)
+        page.insert_text((300, 300), "W", fontsize=60)
+        page.insert_text((72, 760), "testmakon.uz · bepul darsliklar", fontsize=7)
+        path = Path(self.tmp.name) / "watermarked.pdf"
+        doc.save(path)
+        doc.close()
+
+        plain = self.tool.extract_text(path)
+        cleaned = self.tool.extract_text(path, drop_watermark=True)
+
+        self.assertIn("testmakon.uz", plain)
+        self.assertNotIn("testmakon.uz", cleaned)
+        self.assertIn("Asosiy matn shu yerda", cleaned)
+        self.assertNotIn("W", cleaned)
+
+    def test_clean_page_drops_footer_only_on_request(self):
+        self.assertIn("testmakon", self.tool.clean_page("testmakon.uz · bepul darsliklar"))
+        self.assertEqual(self.tool.clean_page("testmakon.uz · bepul darsliklar", drop_footer=True), "")
+
     def test_resolve_out_builds_subject_folder(self):
         path = self.tool.resolve_out(self.pdf, subject="kimyo", book="9-sinf_Kimyo", name="Kimyo")
 
@@ -86,4 +108,33 @@ class PdfToTextTests(SimpleTestCase):
         written = out.read_text(encoding="utf-8")
         normalized = " ".join(written.split())
         self.assertIn("<<<PAGE 1>>> Birinchi bet matni", normalized)
+        self.assertEqual(written.count("<<<PAGE "), 3)
+
+    def test_repair_glyph_artifacts_drops_duplicates_and_overlapping_spaces(self):
+        chars = [
+            {"text": "2", "x0": 10.0, "x1": 15.0, "top": 5.0, "size": 10.0, "fontname": "A"},
+            {"text": "2", "x0": 10.0, "x1": 15.0, "top": 5.0, "size": 10.0, "fontname": "A"},
+            {"text": "u", "x0": 15.0, "x1": 20.0, "top": 5.0, "size": 10.0, "fontname": "A"},
+            {"text": " ", "x0": 16.0, "x1": 17.0, "top": 5.0, "size": 10.0, "fontname": "A"},
+            {"text": "n", "x0": 20.0, "x1": 24.0, "top": 5.0, "size": 10.0, "fontname": "A"},
+        ]
+
+        class FakePage:
+            def __init__(self, items):
+                self.chars = items
+
+            def filter(self, predicate):
+                return FakePage([item for item in self.chars if predicate(item)])
+
+        fixed = self.tool.repair_glyph_artifacts(FakePage(chars))
+
+        self.assertEqual("2un", "".join(char["text"] for char in fixed.chars))
+
+    def test_management_command_accepts_repair_glyphs(self):
+        out = Path(self.tmp.name) / "repaired.txt"
+
+        call_command("pdf_to_text", str(self.pdf), out=str(out), repair_glyphs=True,
+                     stdout=io.StringIO())
+
+        written = out.read_text(encoding="utf-8")
         self.assertEqual(written.count("<<<PAGE "), 3)

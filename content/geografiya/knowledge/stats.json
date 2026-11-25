@@ -1,0 +1,312 @@
+{
+ "subject": "geografiya",
+ "books": {
+  "10-sinf-geografiya": {
+   "book": "10-sinf-geografiya",
+   "subject": "geografiya",
+   "grade": 10,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 36,
+   "pages": 158,
+   "entities": 581,
+   "entities_by_kind": {
+    "application": 27,
+    "climate": 6,
+    "event": 81,
+    "figure": 18,
+    "key_term": 3,
+    "process": 19,
+    "region": 23,
+    "section": 35,
+    "statistic": 137,
+    "table": 8,
+    "table_row": 51,
+    "task": 68,
+    "term": 69,
+    "topic": 36
+   },
+   "relations": 675,
+   "relations_by_type": {
+    "about_region": 77,
+    "application_of": 2,
+    "in_topic": 545,
+    "row_of": 51
+   },
+   "seeds": 297,
+   "seeds_by_template": {
+    "climate_zone": 2,
+    "figure_caption": 18,
+    "history_year": 53,
+    "process_name": 11,
+    "section_title": 36,
+    "statistic_value": 122,
+    "table_caption": 8,
+    "table_row_value": 21,
+    "term_definition": 26
+   },
+   "quiz_items": 94,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 36
+  },
+  "5-sinf-geografiya": {
+   "book": "5-sinf-geografiya",
+   "subject": "geografiya",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 29,
+   "pages": 100,
+   "entities": 348,
+   "entities_by_kind": {
+    "application": 13,
+    "climate": 2,
+    "event": 15,
+    "figure": 2,
+    "key_term": 19,
+    "region": 13,
+    "section": 26,
+    "statistic": 46,
+    "task": 68,
+    "term": 117,
+    "topic": 27
+   },
+   "relations": 326,
+   "relations_by_type": {
+    "about_region": 5,
+    "in_topic": 321
+   },
+   "seeds": 169,
+   "seeds_by_template": {
+    "history_year": 10,
+    "section_title": 28,
+    "statistic_value": 39,
+    "term_definition": 92
+   },
+   "quiz_items": 70,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 27
+  },
+  "6-sinf-geografiya": {
+   "book": "6-sinf-geografiya",
+   "subject": "geografiya",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 70,
+   "pages": 158,
+   "entities": 587,
+   "entities_by_kind": {
+    "application": 4,
+    "climate": 10,
+    "event": 56,
+    "figure": 16,
+    "key_term": 39,
+    "map": 3,
+    "process": 2,
+    "region": 22,
+    "section": 62,
+    "statistic": 129,
+    "table": 2,
+    "task": 133,
+    "term": 44,
+    "topic": 65
+   },
+   "relations": 567,
+   "relations_by_type": {
+    "about_region": 46,
+    "in_topic": 521
+   },
+   "seeds": 278,
+   "seeds_by_template": {
+    "climate_zone": 3,
+    "figure_caption": 16,
+    "history_year": 38,
+    "section_title": 72,
+    "statistic_value": 114,
+    "term_definition": 35
+   },
+   "quiz_items": 151,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 65
+  },
+  "7-sinf-geografiya": {
+   "book": "7-sinf-geografiya",
+   "subject": "geografiya",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 75,
+   "pages": 174,
+   "entities": 591,
+   "entities_by_kind": {
+    "application": 22,
+    "climate": 3,
+    "event": 41,
+    "figure": 33,
+    "key_term": 38,
+    "map": 3,
+    "process": 4,
+    "region": 8,
+    "section": 67,
+    "statistic": 81,
+    "task": 187,
+    "term": 42,
+    "topic": 62
+   },
+   "relations": 543,
+   "relations_by_type": {
+    "about_region": 10,
+    "application_of": 4,
+    "in_topic": 529
+   },
+   "seeds": 243,
+   "seeds_by_template": {
+    "figure_caption": 33,
+    "history_year": 28,
+    "process_name": 1,
+    "section_title": 77,
+    "statistic_value": 71,
+    "term_definition": 33
+   },
+   "quiz_items": 221,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 62
+  },
+  "8-sinf-ijtimoiy-iqtisodiy-geografiya": {
+   "book": "8-sinf-ijtimoiy-iqtisodiy-geografiya",
+   "subject": "geografiya",
+   "grade": 8,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 42,
+   "pages": 175,
+   "entities": 589,
+   "entities_by_kind": {
+    "application": 52,
+    "climate": 2,
+    "event": 91,
+    "figure": 112,
+    "process": 8,
+    "region": 6,
+    "section": 42,
+    "statistic": 109,
+    "task": 72,
+    "term": 53,
+    "topic": 42
+   },
+   "relations": 555,
+   "relations_by_type": {
+    "application_of": 8,
+    "in_topic": 547
+   },
+   "seeds": 309,
+   "seeds_by_template": {
+    "figure_caption": 112,
+    "history_year": 71,
+    "process_name": 5,
+    "statistic_value": 84,
+    "term_definition": 37
+   },
+   "quiz_items": 185,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 42
+  },
+  "9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi": {
+   "book": "9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi",
+   "subject": "geografiya",
+   "grade": 9,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 61,
+   "pages": 174,
+   "entities": 1111,
+   "entities_by_kind": {
+    "application": 26,
+    "climate": 7,
+    "event": 52,
+    "figure": 64,
+    "key_term": 314,
+    "process": 13,
+    "region": 23,
+    "section": 59,
+    "statistic": 264,
+    "table": 9,
+    "table_row": 75,
+    "task": 90,
+    "term": 55,
+    "topic": 60
+   },
+   "relations": 1203,
+   "relations_by_type": {
+    "about_region": 98,
+    "application_of": 1,
+    "in_topic": 1050,
+    "row_of": 54
+   },
+   "seeds": 509,
+   "seeds_by_template": {
+    "climate_zone": 1,
+    "figure_caption": 64,
+    "history_year": 39,
+    "process_name": 5,
+    "section_title": 61,
+    "statistic_value": 244,
+    "table_caption": 9,
+    "table_row_value": 44,
+    "term_definition": 42
+   },
+   "quiz_items": 163,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 60
+  }
+ },
+ "totals": {
+  "books": 6,
+  "entities": 3807,
+  "relations": 3869,
+  "seeds": 1805,
+  "entities_by_kind": {
+   "application": 144,
+   "climate": 30,
+   "event": 336,
+   "figure": 245,
+   "key_term": 413,
+   "map": 6,
+   "process": 46,
+   "region": 95,
+   "section": 291,
+   "statistic": 766,
+   "table": 19,
+   "table_row": 126,
+   "task": 618,
+   "term": 380,
+   "topic": 292
+  },
+  "relations_by_type": {
+   "about_region": 236,
+   "application_of": 15,
+   "in_topic": 3513,
+   "row_of": 105
+  },
+  "seeds_by_template": {
+   "climate_zone": 6,
+   "figure_caption": 243,
+   "history_year": 239,
+   "process_name": 22,
+   "section_title": 274,
+   "statistic_value": 674,
+   "table_caption": 17,
+   "table_row_value": 65,
+   "term_definition": 265
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "book": "9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi",
+ "subject": "geografiya",
+ "grade": 9,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 61,
+ "pages": 174,
+ "entities": 1111,
+ "entities_by_kind": {
+  "application": 26,
+  "climate": 7,
+  "event": 52,
+  "figure": 64,
+  "key_term": 314,
+  "process": 13,
+  "region": 23,
+  "section": 59,
+  "statistic": 264,
+  "table": 9,
+  "table_row": 75,
+  "task": 90,
+  "term": 55,
+  "topic": 60
+ },
+ "relations": 1203,
+ "relations_by_type": {
+  "about_region": 98,
+  "application_of": 1,
+  "in_topic": 1050,
+  "row_of": 54
+ },
+ "seeds": 509,
+ "seeds_by_template": {
+  "climate_zone": 1,
+  "figure_caption": 64,
+  "history_year": 39,
+  "process_name": 5,
+  "section_title": 61,
+  "statistic_value": 244,
+  "table_caption": 9,
+  "table_row_value": 44,
+  "term_definition": 42
+ },
+ "quiz_items": 163,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 60
+}

@@ -10,6 +10,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from pathlib import Path
 
@@ -60,22 +61,33 @@ def main() -> int:
     parser.add_argument("--out", required=True)
     parser.add_argument("--dpi", type=int, default=200)
     parser.add_argument("--pages", default="")
+    parser.add_argument("--resume", action="store_true",
+                        help="keep the pages already in --out and continue after them")
     args = parser.parse_args()
 
     doc = pymupdf.open(args.pdf)
     first, last = parse_pages(args.pages, len(doc))
-    engine = RapidOCR()
-
-    blocks: list[str] = []
-    for number in range(first, last + 1):
-        page = doc[number - 1]
-        text = page_text(engine, render(page, args.dpi))
-        blocks.append(f"<<<PAGE {number}>>>\n{text}")
-        print(f"page {number}/{last}: {len(text)} chars", flush=True)
-
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text("\n".join(blocks), encoding="utf-8")
+
+    done: set[int] = set()
+    if args.resume and out.exists():
+        raw = out.read_text(encoding="utf-8")
+        done = {int(m.group(1)) for m in re.finditer(r"(?m)^<<<PAGE (\d+)>>>", raw)}
+        if done:
+            print(f"resuming after {max(done)} (already done: {len(done)})", flush=True)
+
+    engine = RapidOCR()
+    with out.open("a" if done else "w", encoding="utf-8") as handle:
+        for number in range(first, last + 1):
+            if number in done:
+                continue
+            page = doc[number - 1]
+            text = page_text(engine, render(page, args.dpi))
+            handle.write(f"<<<PAGE {number}>>>\n{text}\n")
+            handle.flush()
+            print(f"page {number}/{last}: {len(text)} chars", flush=True)
+
     print(f"wrote {out} ({out.stat().st_size} bytes)")
     return 0
 

@@ -1,0 +1,285 @@
+{
+ "subject": "ona-tili",
+ "books": {
+  "10-sinf-ona-tili": {
+   "book": "10-sinf-ona-tili",
+   "subject": "ona-tili",
+   "grade": 10,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 42,
+   "pages": 93,
+   "entities": 308,
+   "entities_by_kind": {
+    "example": 28,
+    "exercise": 103,
+    "question": 33,
+    "rule": 8,
+    "section": 42,
+    "task": 54,
+    "term": 12,
+    "topic": 28
+   },
+   "relations": 300,
+   "relations_by_type": {
+    "defined_in": 12,
+    "explains": 8,
+    "in_topic": 280
+   },
+   "seeds": 28,
+   "seeds_by_template": {
+    "definition_term": 11,
+    "rule_topic": 6,
+    "term_definition": 11
+   },
+   "quiz_items": 157,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 28
+  },
+  "11-sinf-ona-tili-2-qism": {
+   "book": "11-sinf-ona-tili-2-qism",
+   "subject": "ona-tili",
+   "grade": 11,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 33,
+   "pages": 91,
+   "entities": 292,
+   "entities_by_kind": {
+    "example": 6,
+    "exercise": 115,
+    "question": 38,
+    "rule": 14,
+    "section": 33,
+    "task": 58,
+    "term": 4,
+    "topic": 24
+   },
+   "relations": 286,
+   "relations_by_type": {
+    "defined_in": 4,
+    "explains": 14,
+    "in_topic": 268
+   },
+   "seeds": 20,
+   "seeds_by_template": {
+    "definition_term": 4,
+    "rule_topic": 12,
+    "term_definition": 4
+   },
+   "quiz_items": 174,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 24
+  },
+  "5-sinf-ona-tili": {
+   "book": "5-sinf-ona-tili",
+   "subject": "ona-tili",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 67,
+   "pages": 188,
+   "entities": 522,
+   "entities_by_kind": {
+    "example": 13,
+    "exercise": 87,
+    "question": 149,
+    "rule": 74,
+    "section": 67,
+    "task": 29,
+    "term": 40,
+    "topic": 63
+   },
+   "relations": 573,
+   "relations_by_type": {
+    "defined_in": 40,
+    "explains": 74,
+    "in_topic": 459
+   },
+   "seeds": 113,
+   "seeds_by_template": {
+    "definition_term": 40,
+    "rule_topic": 33,
+    "term_definition": 40
+   },
+   "quiz_items": 116,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 63
+  },
+  "6-sinf-ona-tili": {
+   "book": "6-sinf-ona-tili",
+   "subject": "ona-tili",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 82,
+   "pages": 202,
+   "entities": 1042,
+   "entities_by_kind": {
+    "example": 18,
+    "exercise": 96,
+    "question": 60,
+    "rule": 508,
+    "section": 82,
+    "task": 168,
+    "term": 30,
+    "topic": 80
+   },
+   "relations": 1490,
+   "relations_by_type": {
+    "defined_in": 30,
+    "explains": 508,
+    "in_topic": 952
+   },
+   "seeds": 140,
+   "seeds_by_template": {
+    "definition_term": 26,
+    "rule_topic": 88,
+    "term_definition": 26
+   },
+   "quiz_items": 267,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 80
+  },
+  "7-sinf-ona-tili": {
+   "book": "7-sinf-ona-tili",
+   "subject": "ona-tili",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 49,
+   "pages": 155,
+   "entities": 563,
+   "entities_by_kind": {
+    "example": 8,
+    "exercise": 97,
+    "question": 142,
+    "rule": 41,
+    "section": 49,
+    "task": 145,
+    "term": 34,
+    "topic": 47
+   },
+   "relations": 577,
+   "relations_by_type": {
+    "defined_in": 34,
+    "explains": 41,
+    "in_topic": 502
+   },
+   "seeds": 90,
+   "seeds_by_template": {
+    "definition_term": 30,
+    "rule_topic": 30,
+    "term_definition": 30
+   },
+   "quiz_items": 243,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 47
+  },
+  "8-sinf-ona-tili": {
+   "book": "8-sinf-ona-tili",
+   "subject": "ona-tili",
+   "grade": 8,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 93,
+   "pages": 139,
+   "entities": 790,
+   "entities_by_kind": {
+    "example": 9,
+    "exercise": 96,
+    "question": 166,
+    "rule": 223,
+    "section": 93,
+    "task": 89,
+    "term": 39,
+    "topic": 75
+   },
+   "relations": 977,
+   "relations_by_type": {
+    "defined_in": 39,
+    "explains": 223,
+    "in_topic": 715
+   },
+   "seeds": 119,
+   "seeds_by_template": {
+    "definition_term": 33,
+    "rule_topic": 53,
+    "term_definition": 33
+   },
+   "quiz_items": 185,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 75
+  },
+  "9-sinf-ona-tili": {
+   "book": "9-sinf-ona-tili",
+   "subject": "ona-tili",
+   "grade": 9,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 46,
+   "pages": 122,
+   "entities": 539,
+   "entities_by_kind": {
+    "example": 12,
+    "exercise": 94,
+    "question": 36,
+    "rule": 154,
+    "section": 46,
+    "task": 119,
+    "term": 39,
+    "topic": 39
+   },
+   "relations": 693,
+   "relations_by_type": {
+    "defined_in": 39,
+    "explains": 154,
+    "in_topic": 500
+   },
+   "seeds": 104,
+   "seeds_by_template": {
+    "definition_term": 32,
+    "rule_topic": 40,
+    "term_definition": 32
+   },
+   "quiz_items": 217,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 39
+  }
+ },
+ "totals": {
+  "books": 7,
+  "entities": 4056,
+  "relations": 4896,
+  "seeds": 614,
+  "entities_by_kind": {
+   "example": 94,
+   "exercise": 688,
+   "question": 624,
+   "rule": 1022,
+   "section": 412,
+   "task": 662,
+   "term": 198,
+   "topic": 356
+  },
+  "relations_by_type": {
+   "defined_in": 198,
+   "explains": 1022,
+   "in_topic": 3676
+  },
+  "seeds_by_template": {
+   "definition_term": 176,
+   "rule_topic": 262,
+   "term_definition": 176
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

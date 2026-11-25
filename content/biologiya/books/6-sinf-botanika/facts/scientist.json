@@ -1,0 +1,25 @@
+{
+ "book": "6-sinf-botanika",
+ "kind": "scientist",
+ "count": 2,
+ "items": [
+  {
+   "kind": "scientist",
+   "page": 12,
+   "evidence": "Hujayra ingliz fizigi Robert Guk tomonidan 1665-yilda kashf etilgan.",
+   "name": "Guk",
+   "statement": "Hujayra ingliz fizigi Robert Guk tomonidan 1665-yilda kashf etilgan.",
+   "book": "6-sinf-botanika",
+   "grade": 6
+  },
+  {
+   "kind": "scientist",
+   "page": 93,
+   "evidence": "Turni ikki nom bilan atashni birinchi bo'lib shved tabiatshunosi Karl Linney (1707-1778) fanga kiritgan.",
+   "name": "Linney",
+   "statement": "Turni ikki nom bilan atashni birinchi bo'lib shved tabiatshunosi Karl Linney (1707-1778) fanga kiritgan.",
+   "book": "6-sinf-botanika",
+   "grade": 6
+  }
+ ]
+}

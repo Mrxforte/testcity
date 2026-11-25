@@ -1,0 +1,56 @@
+{
+ "book": "6-sinf-geografiya",
+ "subject": "geografiya",
+ "archetype": "data_interpretation",
+ "grade": 6,
+ "source": {
+  "file": "source/Geografiya.txt",
+  "pages": 160,
+  "chars": 320539
+ },
+ "layers": {
+  "facts": {
+   "records": 565,
+   "kinds": {
+    "application": 4,
+    "climate": 10,
+    "definition": 44,
+    "figure": 16,
+    "history": 56,
+    "key_term": 50,
+    "map": 3,
+    "process": 2,
+    "region": 22,
+    "section": 72,
+    "statistic": 150,
+    "table": 2,
+    "table_row": 1,
+    "task": 133
+   },
+   "kinds_total": 14,
+   "pages_with_facts": 148
+  },
+  "knowledge": {
+   "entities": 587,
+   "relations": 567,
+   "seeds": 278,
+   "quiz_items": 151
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 70,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.925,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "book": "8-sinf-ijtimoiy-iqtisodiy-geografiya",
+ "subject": "geografiya",
+ "archetype": "data_interpretation",
+ "grade": 8,
+ "source": {
+  "file": "source/Geografiya.txt",
+  "pages": 176,
+  "chars": 613531
+ },
+ "layers": {
+  "facts": {
+   "records": 561,
+   "kinds": {
+    "application": 52,
+    "climate": 2,
+    "definition": 53,
+    "figure": 112,
+    "history": 91,
+    "process": 8,
+    "region": 6,
+    "section": 42,
+    "statistic": 122,
+    "task": 73
+   },
+   "kinds_total": 10,
+   "pages_with_facts": 168
+  },
+  "knowledge": {
+   "entities": 589,
+   "relations": 555,
+   "seeds": 309,
+   "quiz_items": 185
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 42,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9545,
+  "fact_kind_coverage": 0.7143,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ }
+}

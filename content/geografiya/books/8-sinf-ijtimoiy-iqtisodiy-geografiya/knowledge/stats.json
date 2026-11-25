@@ -1,0 +1,40 @@
+{
+ "book": "8-sinf-ijtimoiy-iqtisodiy-geografiya",
+ "subject": "geografiya",
+ "grade": 8,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 42,
+ "pages": 175,
+ "entities": 589,
+ "entities_by_kind": {
+  "application": 52,
+  "climate": 2,
+  "event": 91,
+  "figure": 112,
+  "process": 8,
+  "region": 6,
+  "section": 42,
+  "statistic": 109,
+  "task": 72,
+  "term": 53,
+  "topic": 42
+ },
+ "relations": 555,
+ "relations_by_type": {
+  "application_of": 8,
+  "in_topic": 547
+ },
+ "seeds": 309,
+ "seeds_by_template": {
+  "figure_caption": 112,
+  "history_year": 71,
+  "process_name": 5,
+  "statistic_value": 84,
+  "term_definition": 37
+ },
+ "quiz_items": 185,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 42
+}

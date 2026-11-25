@@ -34,6 +34,8 @@ DEFAULT_SUBJECT = "fizika"
 DEFAULT_CHEM_SUBJECT = "kimyo"
 DEFAULT_BIO_SUBJECT = "biologiya"
 DEFAULT_LIT_SUBJECT = "adabiyot"
+DEFAULT_GEO_SUBJECT = "geografiya"
+DEFAULT_ONA_SUBJECT = "ona-tili"
 OCR_BOOKS = (
     "8-sinf_Fizika", "9-sinf_Fizika", "10-sinf_Kimyo", "11-sinf_Kimyo",
     "8-sinf-adabiyot", "6-sinf-botanika", "8-sinf-odam-va-uning-salomatligi",
@@ -43,8 +45,13 @@ SOURCE_NAMES = {
     "kimyo": "Kimyo.txt",
     "biologiya": "Biologiya.txt",
     "adabiyot": "Adabiyot.txt",
+    "geografiya": "Geografiya.txt",
+    "ona-tili": "Ona_tili.txt",
 }
 INCLUDE_OCR_SEEDS = False
+# OCR corrupts formulas and symbols, so formula subjects never build questions
+# from scanned books; prose subjects (biology, literature) keep them (RULES.md R2).
+OCR_SEED_BLOCKED_SUBJECTS = ("fizika", "kimyo")
 
 # Physical symbol -> quantity name. Only unambiguous symbols take part in
 # formula relations; `N`/`T`/`E` are kept for display but flagged ambiguous.
@@ -283,7 +290,7 @@ def topics_from_facts(facts: dict[str, list[dict]], book: str) -> list[dict]:
             "number": len(topics) + 1,
             "title": title,
             "book_page": int(item["page"]),
-            "chapter": "",
+            "chapter": clean(item.get("chapter", "")),
             "text": "",
             "heading_number": clean(item.get("number", "")),
         })
@@ -1264,9 +1271,9 @@ def build_biology_seeds(graph: Graph, facts: dict[str, list[dict]],
              scientist["name"], [scientist["name"]] + distract(others, scientist["name"], None),
              law)
 
-    # 7) darslikning o'z savollari
+    # 7) darslikning o'z test savollari (javob kaliti bo'lmagan masalalar quiz_items da qoladi)
     for item in quiz_items:
-        if item["kind"] not in ("mcq", "genetics_problem"):
+        if item["kind"] != "mcq":
             continue
         seeds.append({
             "id": f"{item['kind']}:{slug(item['book'], 20)}:{item['page']}:{item.get('number') or slug(item['evidence'], 12)}",
@@ -1275,8 +1282,7 @@ def build_biology_seeds(graph: Graph, facts: dict[str, list[dict]],
             "options": [clean(o) for o in item.get("options", [])],
             "answer": clean(item.get("answer", "")),
             "answer_index": None,
-            "explanation": "Darslikning o\u2018z savoli." if item["kind"] != "genetics_problem"
-                           else "Darslikdagi genetika masalasi.",
+            "explanation": "Darslikning o\u2018z test savoli.",
             "evidence": item["evidence"],
             "page": item["page"],
             "topic": None,
@@ -1285,7 +1291,7 @@ def build_biology_seeds(graph: Graph, facts: dict[str, list[dict]],
             "book": item["book"],
             "grade": item.get("grade", 0),
             "quality": "ocr" if item["book"] in OCR_BOOKS else "text",
-            "difficulty": "HARD" if item["kind"] == "genetics_problem" else "MEDIUM",
+            "difficulty": "MEDIUM",
             "entity": "",
         })
     return seeds
@@ -1546,6 +1552,532 @@ def build_literature_seeds(graph: Graph, quiz_items: list[dict]) -> list[dict]:
 # Ma'lumotnoma (reference) fayllar
 # ---------------------------------------------------------------------------
 
+# ---------------------------------------------------------------------------
+# Geografiya (data_interpretation: xarita / jadval / statistika)
+# ---------------------------------------------------------------------------
+
+GEO_ENTITY_SPECS = (
+    ("definition", "term", "term", ("definition",)),
+    ("figure", "figure", "caption", ("number",)),
+    ("map", "map", "caption", ("number",)),
+    ("table", "table", "caption", ("number",)),
+    ("statistic", "statistic", "subject", ("value", "unit")),
+    ("climate", "climate", "zone", ("statement",)),
+    ("region", "region", "name", ("statement",)),
+    ("process", "process", "name", ("statement",)),
+    ("history", "event", "statement", ("year",)),
+    ("application", "application", "statement", ()),
+    ("key_term", "key_term", "term", ("topic_terms",)),
+    ("task", "task", "task", ("number",)),
+)
+
+GEO_NUMBER = re.compile(r"^\d{1,3}(?:[ \u00a0]\d{3})*(?:[.,]\d+)?$|^\d+(?:[.,]\d+)?$")
+GEO_LABEL_HEADER = re.compile(r"(?i)davlat|mamlakat|hudud|mintaqa|orol|tuman|viloyat")
+GEO_CLIMATE_ZONES = (
+    "subekvatorial", "ekvatorial", "subtropik", "tropik", "subarktik", "arktik",
+    "antarktik", "mo\u2018tadil", "yarim cho\u2018l", "cho\u2018l", "musson", "kontinental",
+)
+# Only nominalised process names make a usable "which process is this?" question;
+# "borish", "chiqarish", "tarqalish" are verb fragments, not geography terms.
+GEO_PROCESS_OK = re.compile(r"(?:lanish|lashish|lashuv|lashtirish|siya|tsiya|atsiya)$")
+GEO_PROCESS_EXTRA = {"sug\u2018orish", "eroziya"}
+
+
+def blank_words(text: str, words) -> str:
+    for word in sorted(words, key=len, reverse=True):
+        text = re.sub(rf"\b{re.escape(word)}\b", "____", text, flags=re.IGNORECASE)
+    return text
+
+
+def geo_numeric(text: str) -> bool:
+    return bool(GEO_NUMBER.match(clean(str(text))))
+
+
+def build_geography_entities(graph: Graph, facts: dict[str, list[dict]],
+                             page_map: list[tuple[int, dict]]) -> dict[str, list[str]]:
+    ids: dict[str, list[str]] = defaultdict(list)
+    for fact_kind, entity_kind, name_field, data_fields in GEO_ENTITY_SPECS:
+        for item in facts.get(fact_kind, []):
+            name = clean(item.get(name_field, ""))
+            if len(name) < 3:
+                continue
+            topic = topic_for(item["page"], page_map)
+            data = {field: item.get(field, "") for field in data_fields}
+            ids[entity_kind].append(graph.add_entity(
+                entity_kind, name, item["page"], item["evidence"], topic,
+                source_kind=fact_kind, **data,
+            ))
+
+    for item in facts.get("table_row", []):
+        label = clean(item.get("row_label", ""))
+        if len(label) < 2:
+            continue
+        number = clean(item.get("table", ""))
+        name = f"{number}-jadval: {label}" if number else label
+        graph.add_entity(
+            "table_row", name, item["page"], item["evidence"],
+            topic_for(item["page"], page_map),
+            source_kind="table_row", table=number, caption=clean(item.get("caption", "")),
+            row_label=label, headers=item.get("headers", []), values=item.get("values", []),
+        )
+
+    for item in facts.get("section", []):
+        title = clean(item.get("title", ""))
+        if len(title) < 3:
+            continue
+        graph.add_entity("section", title, item["page"], item["evidence"],
+                         topic_for(item["page"], page_map), source_kind="section",
+                         number=clean(item.get("number", "")),
+                         chapter=clean(item.get("chapter", "")))
+    return ids
+
+
+def build_geography_relations(graph: Graph, facts: dict[str, list[dict]]) -> None:
+    regions = [n for n in graph.entities.values() if n["kind"] == "region"]
+    processes = [n for n in graph.entities.values() if n["kind"] == "process"]
+    tables = {n["data"].get("number"): n["id"]
+              for n in graph.entities.values() if n["kind"] == "table"}
+
+    for node in graph.entities.values():
+        text = (node["evidence"][0] if node["evidence"] else node["name"]).lower()
+        if node["kind"] == "table_row":
+            table_id = tables.get(node["data"].get("table"))
+            if table_id:
+                graph.relate("row_of", node["id"], table_id)
+        elif node["kind"] in ("climate", "statistic", "map"):
+            for region in regions:
+                if region["name"].lower() in text:
+                    graph.relate("about_region", node["id"], region["id"])
+        elif node["kind"] == "application":
+            for process in processes:
+                if process["name"].lower() in text:
+                    graph.relate("application_of", node["id"], process["id"])
+
+
+def build_geography_seeds(graph: Graph, facts: dict[str, list[dict]],
+                          quiz_items: list[dict]) -> list[dict]:
+    seeds: list[dict] = []
+
+    def pool(kind: str) -> list[dict]:
+        return [n for n in graph.entities.values() if n["kind"] == kind]
+
+    def emit(template: str, question: str, answer: str, options: list[str], node: dict,
+             difficulty: str = "MEDIUM") -> None:
+        if not node["evidence"] or len(clean(node["evidence"][0])) < 12:
+            return  # R1: a question without a citable source is not emitted
+        answer = clean(answer)
+        cleaned: list[str] = []
+        for option in options:
+            option = clean(option)
+            if option and option not in cleaned:
+                cleaned.append(option)
+        if answer not in cleaned or len(cleaned) < 4:
+            return
+        cleaned.remove(answer)
+        seeds.append({
+            "id": f"{template}:{node['id']}",
+            "template": template,
+            "question": clean(question),
+            "options": [answer] + cleaned[:3],
+            "answer": answer,
+            "answer_index": 0,
+            "explanation": f"Manba: {node['book']}, {node['page']}-bet.",
+            "evidence": node["evidence"][0],
+            "page": node["page"],
+            "topic": node["topic"],
+            "topic_title": node["topic_title"],
+            "chapter": node["chapter"],
+            "book": node["book"],
+            "grade": node["grade"],
+            "quality": node["quality"],
+            "difficulty": difficulty,
+            "entity": node["id"],
+        })
+
+    def others(values: list[str], answer: str, limit: int = 3) -> list[str]:
+        picked: list[str] = []
+        for value in values:
+            value = clean(value)
+            if value and value != answer and value not in picked:
+                picked.append(value)
+            if len(picked) == limit:
+                break
+        return picked
+
+    def nearby(nodes: list[dict], node: dict, limit: int = 3) -> list[dict]:
+        """Same book first, closest pages first, so options differ per question."""
+        same_book = [n for n in nodes
+                     if n["id"] != node["id"] and n["book"] == node["book"]]
+        return sorted(same_book, key=lambda n: (abs(n["page"] - node["page"]), n["id"]))[:limit]
+
+    # 1) atama -> ta'rif
+    for node in pool("term"):
+        definition = node["data"].get("definition", "")
+        if not clear_definition(definition) or not good_name(node["name"]):
+            continue
+        related = nearby(pool("term"), node, 6)
+        pool_defs = [n["data"].get("definition", "") for n in related
+                     if clear_definition(n["data"].get("definition", ""))]
+        emit("term_definition", f"\u00ab{node['name']}\u00bb nima?", definition,
+             [definition] + others(pool_defs, definition), node)
+
+    # 2) N-§ -> mavzu nomi
+    sections = [item for item in facts.get("section", [])
+                if item.get("number") and item.get("title") and item.get("marker", "\u00a7") == "\u00a7"]
+    for item in sections:
+        number, title = item["number"], item["title"]
+        node = {
+            "id": f"section:{slug(item['book'], 20)}:{number}",
+            "kind": "section",
+            "name": title,
+            "book": item["book"],
+            "grade": item.get("grade", 0),
+            "quality": "text",
+            "page": item["page"],
+            "topic": None,
+            "topic_title": "",
+            "chapter": item.get("chapter", ""),
+            "evidence": [item["evidence"]],
+        }
+        titles = [other["title"] for other in sections if other["title"] != title]
+        emit("section_title", f"{number}-§ qanday mavzuga bag\u2018ishlangan?", title,
+             [title] + others(titles, title), node, "EASY")
+
+    # 3) rasm / xarita izohi
+    for kind, template, prompt in (
+        ("figure", "figure_caption", "{number}-rasmda nima tasvirlangan?"),
+        ("map", "map_caption", "{number}-rasmda qaysi xarita ko\u2018rsatilgan?"),
+    ):
+        nodes = pool(kind)
+        for node in nodes:
+            number = node["data"].get("number", "")
+            caption = node["name"]
+            if not number or len(caption) < 8:
+                continue
+            captions = [n["name"] for n in nearby(nodes, node, 6) if len(n["name"]) >= 8]
+            emit(template, prompt.format(number=number), caption,
+                 [caption] + others(captions, caption), node, "EASY")
+
+    # 4) N-jadval -> izoh
+    tables = pool("table")
+    for node in tables:
+        number = node["data"].get("number", "")
+        caption = node["name"]
+        if not number or len(caption) < 8:
+            continue
+        captions = [n["name"] for n in nearby(tables, node, 6) if len(n["name"]) >= 8]
+        emit("table_caption", f"{number}-jadvalda nima berilgan?", caption,
+             [caption] + others(captions, caption), node, "EASY")
+
+    # 5) darslik statistikasi: bir xil birlikdagi qiymatlar chalg'ituvchi bo'ladi
+    by_unit: dict[str, list[dict]] = defaultdict(list)
+    for node in pool("statistic"):
+        by_unit[node["data"].get("unit", "")].append(node)
+    for node in pool("statistic"):
+        unit = node["data"].get("unit", "")
+        answer = node["data"].get("value", "")
+        if not unit or not answer:
+            continue
+        values = [n["data"].get("value", "") for n in by_unit[unit] if n["id"] != node["id"]]
+        options = [answer] + others(values, answer)
+        if len(options) < 4:
+            continue
+        prompt = f"Darslikka ko\u2018ra, \u00ab{node['name']}\u00bb bo\u2018yicha ko\u2018rsatkich qancha ({unit})?"
+        emit("statistic_value", prompt, answer, options, node)
+
+    # 6) jadval qatori: ustun sarlavhasi bo'yicha qiymat
+    rows = pool("table_row")
+    by_table: dict[tuple, list[dict]] = defaultdict(list)
+    for node in rows:
+        key = (node["book"], node["page"], node["data"].get("table", ""),
+               node["data"].get("caption", ""))
+        by_table[key].append(node)
+    for node in rows:
+        headers = node["data"].get("headers") or []
+        values = node["data"].get("values") or []
+        table = node["data"].get("table", "")
+        caption = node["data"].get("caption", "")
+        row_label = node["data"].get("row_label", "")
+        if not headers or len(headers) != len(values) or not row_label:
+            continue
+        if not table and not caption:
+            continue  # unnamed table: the question could not point at it
+        key = (node["book"], node["page"], table, caption)
+        if len(by_table[key]) < 4:
+            continue  # too few rows to build three comparable distractors
+        table_label = f"{table}-jadval" if table else "Jadval"
+        label_cols = [i for i, header in enumerate(headers) if GEO_LABEL_HEADER.search(header)]
+        for index, value in enumerate(values):
+            if index in label_cols or not geo_numeric(value):
+                continue
+            header = clean(headers[index])
+            if len(header) < 3 or header in ("\u2116", "-"):
+                continue
+            label_index = max((i for i in label_cols if i < index), default=None)
+            label = clean(values[label_index]) if label_index is not None else row_label
+            if len(label) < 2 or geo_numeric(label):
+                continue
+            column = [row["data"]["values"][index] for row in by_table[key]
+                      if row["id"] != node["id"] and len(row["data"].get("values") or []) > index]
+            options = [value] + others([v for v in column if geo_numeric(v)], value)
+            if len(options) < 4:
+                continue
+            prompt = (f"{table_label}ga ko\u2018ra, \u00ab{label}\u00bb uchun "
+                      f"\u00ab{header}\u00bb qancha?")
+            emit("table_row_value", prompt, value, options, node, "HARD")
+
+    # 7) voqea -> yil
+    events = pool("event")
+    years = [n["data"].get("year", "") for n in events]
+    for node in events:
+        year = node["data"].get("year", "")
+        statement = node["data"].get("statement", "") or node["name"]
+        if not year or len(statement) < 40:
+            continue
+        distinct_years = set(re.findall(r"(?<!\d)(?:1\d{3}|20[0-2]\d)(?!\d)", statement))
+        if len(distinct_years) > 1:
+            continue  # a range or two events in one sentence: ambiguous question
+        prompt = re.sub(r"(?<!\d)(?:1\d{3}|20[0-2]\d)(?!\d)", "____", statement)
+        if len(prompt) > 150:
+            prompt = prompt[:150].rsplit(" ", 1)[0] + "\u2026"
+        if "____" not in prompt:
+            continue  # the year fell outside the visible part of the sentence
+        emit("history_year",
+             f"Darslikka ko\u2018ra, quyidagi voqea qaysi yilda sodir bo\u2018lgan? \u00ab{prompt.strip()}\u00bb",
+             year, [year] + others(years, year), node, "HARD")
+
+    # 8) iqlim mintaqasi: gapdagi mintaqa nomi yashiriladi
+    climate_nodes = pool("climate")
+    zones = [n["name"].lower() for n in climate_nodes]
+    for node in climate_nodes:
+        zone = node["name"].lower()
+        statement = node["data"].get("statement", "") or node["name"]
+        mentioned = [name for name in GEO_CLIMATE_ZONES
+                     if re.search(rf"\b{re.escape(name)}\b", statement, re.IGNORECASE)]
+        if mentioned != [zone]:
+            continue  # none or several zones — the answer would be ambiguous
+        prompt = blank_words(statement, GEO_CLIMATE_ZONES)
+        if len(prompt) > 150:
+            prompt = prompt[:150].rsplit(" ", 1)[0] + "\u2026"
+        if len(prompt) < 60 or len(prompt.split()) < 8 or "____" not in prompt:
+            continue
+        answer = zone[:1].upper() + zone[1:]
+        pool_zones = [name[:1].upper() + name[1:] for name in zones if name != zone]
+        emit("climate_zone",
+             f"Darslikka ko\u2018ra, quyidagi ma\u2019lumot qaysi iqlim mintaqasiga tegishli? "
+             f"\u00ab{prompt.strip()}\u00bb",
+             answer, [answer] + others(pool_zones, answer), node, "MEDIUM")
+
+    # 9) jarayon: ta'rifdagi jarayon nomi yashiriladi
+    process_nodes = pool("process")
+    process_names = [n["name"] for n in process_nodes]
+    for node in process_nodes:
+        name = node["name"]
+        statement = node["data"].get("statement", "") or node["name"]
+        if not GEO_PROCESS_OK.search(name.lower()) and name.lower() not in GEO_PROCESS_EXTRA:
+            continue
+        if not re.search(rf"\b{re.escape(name)}\w*", statement, re.IGNORECASE):
+            continue
+        prompt = re.sub(rf"\b{re.escape(name)}\w*", "____", statement, flags=re.IGNORECASE)
+        if len(prompt) > 150:
+            prompt = prompt[:150].rsplit(" ", 1)[0] + "\u2026"
+        if len(prompt) < 60 or len(prompt.split()) < 8 \
+                or prompt.count("____") != 1:
+            continue
+        answer = name[:1].upper() + name[1:]
+        distractors = [other[:1].upper() + other[1:] for other in process_names
+                       if other.lower() != name.lower()]
+        emit("process_name",
+             f"Darslikka ko\u2018ra, quyidagi ta\u2019rif qaysi jarayonga tegishli? "
+             f"\u00ab{prompt.strip()}\u00bb",
+             answer, [answer] + others(distractors, answer), node, "HARD")
+
+    # 10) darslikning o'z test savollari (agar kitobda bo'lsa)
+    for item in quiz_items:
+        if item["kind"] != "mcq":
+            continue
+        seeds.append({
+            "id": f"book_{item['kind']}:{slug(item['book'], 20)}:{item['page']}:"
+                  f"{item.get('number') or slug(item['evidence'], 12)}",
+            "template": "book_mcq",
+            "question": clean(item.get("question") or item.get("statement", "")),
+            "options": [clean(o) for o in item.get("options", [])],
+            "answer": clean(item.get("answer", "")),
+            "answer_index": None,
+            "explanation": f"Manba: {item.get('book', '')}, {item['page']}-bet.",
+            "evidence": item["evidence"],
+            "page": item["page"],
+            "topic": None,
+            "topic_title": "",
+            "chapter": "",
+            "book": item.get("book", ""),
+            "grade": item.get("grade", 0),
+            "quality": "text",
+            "difficulty": "MEDIUM",
+            "entity": "",
+        })
+    return seeds
+
+
+# ---------------------------------------------------------------------------
+# Ona tili
+# ---------------------------------------------------------------------------
+
+ONA_ENTITY_SPECS = (
+    ("definition", "term", "term", ("definition",)),
+    ("rule", "rule", "statement", ("statement", "box")),
+)
+
+
+def build_ona_tili_entities(graph: Graph, facts: dict[str, list[dict]],
+                            page_map: list[tuple[int, dict]]) -> dict[str, list[str]]:
+    ids: dict[str, list[str]] = defaultdict(list)
+    for fact_kind, entity_kind, name_field, data_fields in ONA_ENTITY_SPECS:
+        for item in facts.get(fact_kind, []):
+            name = clean(item.get(name_field, ""))
+            if len(name) < 4:
+                continue
+            topic = topic_for(item["page"], page_map)
+            data = {field: item.get(field, "") for field in data_fields}
+            ids[entity_kind].append(graph.add_entity(
+                entity_kind, name, item["page"], item["evidence"], topic,
+                source_kind=fact_kind, **data,
+            ))
+
+    for item in facts.get("section", []):
+        title = clean(item.get("title", ""))
+        if len(title) < 3:
+            continue
+        graph.add_entity("section", title, item["page"], item["evidence"],
+                         topic_for(item["page"], page_map), source_kind="section",
+                         number=clean(item.get("number", "")),
+                         marker=clean(item.get("marker", "")),
+                         chapter=clean(item.get("chapter", "")))
+
+    for fact_kind, entity_kind, name_field in (
+        ("exercise", "exercise", "task"),
+        ("task", "task", "task"),
+        ("question", "question", "question"),
+        ("example", "example", "text"),
+    ):
+        for item in facts.get(fact_kind, []):
+            name = clean(item.get(name_field, ""))
+            if len(name) < 8:
+                continue
+            graph.add_entity(entity_kind, name[:90], item["page"], item["evidence"],
+                             topic_for(item["page"], page_map), source_kind=fact_kind,
+                             number=clean(item.get("number", "")))
+    return ids
+
+
+def build_ona_tili_relations(graph: Graph, facts: dict[str, list[dict]]) -> None:
+    """A rule explains the section it sits in; a term is defined in its section."""
+    sections = [n for n in graph.entities.values() if n["kind"] == "section"]
+    for node in graph.entities.values():
+        if node["kind"] not in ("rule", "term") or node["topic"] is None:
+            continue
+        for section in sections:
+            if section["topic"] == node["topic"] and section["page"] <= node["page"]:
+                graph.relate("explains" if node["kind"] == "rule" else "defined_in",
+                             node["id"], section["id"])
+                break
+
+
+def build_ona_tili_seeds(graph: Graph, facts: dict[str, list[dict]]) -> list[dict]:
+    seeds: list[dict] = []
+
+    def pool(kind: str) -> list[dict]:
+        return [n for n in graph.entities.values() if n["kind"] == kind]
+
+    def emit(template: str, question: str, answer: str, options: list[str], node: dict,
+             difficulty: str = "MEDIUM") -> None:
+        if not node["evidence"] or len(clean(node["evidence"][0])) < 12:
+            return  # R1: a question without a citable source is not emitted
+        answer = clean(answer)
+        cleaned: list[str] = []
+        for option in options:
+            option = clean(option)
+            if option and option not in cleaned:
+                cleaned.append(option)
+        if answer not in cleaned or len(cleaned) < 4:
+            return
+        cleaned.remove(answer)
+        seeds.append({
+            "id": f"{template}:{node['id']}",
+            "template": template,
+            "question": clean(question),
+            "options": [answer] + cleaned[:3],
+            "answer": answer,
+            "answer_index": 0,
+            "explanation": f"Manba: {node['book']}, {node['page']}-bet.",
+            "evidence": node["evidence"][0],
+            "page": node["page"],
+            "topic": node["topic"],
+            "topic_title": node["topic_title"],
+            "chapter": node["chapter"],
+            "book": node["book"],
+            "grade": node["grade"],
+            "quality": node["quality"],
+            "difficulty": difficulty,
+            "entity": node["id"],
+        })
+
+    def others(values: list[str], answer: str, limit: int = 3) -> list[str]:
+        picked: list[str] = []
+        for value in values:
+            value = clean(value)
+            if value and value != answer and value not in picked:
+                picked.append(value)
+            if len(picked) == limit:
+                break
+        return picked
+
+    def nearby(nodes: list[dict], node: dict, limit: int = 8) -> list[dict]:
+        same_book = [n for n in nodes if n["id"] != node["id"] and n["book"] == node["book"]]
+        return sorted(same_book, key=lambda n: (abs(n["page"] - node["page"]), n["id"]))[:limit]
+
+    terms = pool("term")
+    for node in terms:
+        definition = clean(node["data"].get("definition", ""))
+        if not 25 <= len(definition) <= 170 or not good_name(node["name"]):
+            continue
+        related = nearby(terms, node)
+        alternatives = [n["data"].get("definition", "") for n in related
+                        if 25 <= len(clean(n["data"].get("definition", ""))) <= 170]
+        emit("term_definition", f"\u00ab{node['name']}\u00bb nima?", definition,
+             [definition] + others(alternatives, definition), node)
+
+        names = [n["name"] for n in related if good_name(n["name"])]
+        emit("definition_term",
+             f"Quyidagi ta\u2019rif qaysi tushunchaga tegishli: \u00ab{definition[:130]}\u00bb?",
+             node["name"], [node["name"]] + others(names, node["name"]), node, "HARD")
+
+    # qoida -> u o'rganiladigan mavzu
+    sections = [n for n in pool("section") if 6 <= len(n["name"]) <= 90]
+    seen_pages: set[tuple[str, int]] = set()
+    for node in pool("rule"):
+        statement = clean(node["data"].get("statement", ""))
+        if not 60 <= len(statement) <= 220 or node["topic"] is None:
+            continue
+        key = (node["book"], node["page"])
+        if key in seen_pages:
+            continue  # one "which topic?" question per page keeps the set varied
+        same_topic = [s["name"] for s in sections
+                      if s["topic"] == node["topic"] and s["name"] != node["topic_title"]]
+        candidates = same_topic + [s["name"] for s in nearby(sections, node, 12)
+                                   if s["name"] not in same_topic]
+        if node["topic_title"] and node["topic_title"] not in candidates:
+            candidates = [node["topic_title"]] + candidates
+        options = [node["topic_title"]] + others(candidates, node["topic_title"])
+        if len(options) < 4:
+            continue
+        seen_pages.add(key)
+        emit("rule_topic",
+             f"Quyidagi qoida qaysi mavzuda o\u2018rganiladi: \u00ab{statement[:150]}\u00bb?",
+             node["topic_title"], options, node)
+    return seeds
+
+
 def load_reference_items(path: Path) -> list[dict]:
     if not path.exists():
         return []
@@ -1719,7 +2251,8 @@ def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], 
         source_path = candidates[0] if candidates else source_path
     source_text = source_path.read_text(encoding="utf-8") if source_path.exists() else ""
 
-    if subject in (DEFAULT_BIO_SUBJECT, DEFAULT_LIT_SUBJECT):
+    if subject in (DEFAULT_BIO_SUBJECT, DEFAULT_LIT_SUBJECT, DEFAULT_GEO_SUBJECT,
+                   DEFAULT_ONA_SUBJECT):
         topics, topic_quality = topics_from_facts(facts, book), "sections"
         if not topics:  # scanned book without headings: fall back to page bands
             topics, topic_quality = prepare_topics([], source_text)
@@ -1739,6 +2272,12 @@ def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], 
     elif subject == DEFAULT_LIT_SUBJECT:
         build_literature_entities(graph, facts, page_map)
         build_literature_relations(graph, facts)
+    elif subject == DEFAULT_GEO_SUBJECT:
+        build_geography_entities(graph, facts, page_map)
+        build_geography_relations(graph, facts)
+    elif subject == DEFAULT_ONA_SUBJECT:
+        build_ona_tili_entities(graph, facts, page_map)
+        build_ona_tili_relations(graph, facts)
     else:
         ids = build_entities(graph, facts, page_map)
         add_application_nodes(graph, facts, page_map)
@@ -1755,12 +2294,16 @@ def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], 
             graph.relate("in_topic", node_id, topic_id)
 
     quiz_items = build_quiz_items(facts, book, grade)
-    if quality == "ocr" and not INCLUDE_OCR_SEEDS:
-        seeds = []  # OCR text mangles formulas and names; keep facts, skip questions
+    if quality == "ocr" and not INCLUDE_OCR_SEEDS and subject in OCR_SEED_BLOCKED_SUBJECTS:
+        seeds = []  # OCR mangles formulas and symbols; keep facts, skip questions
     elif subject == DEFAULT_BIO_SUBJECT:
         seeds = build_biology_seeds(graph, facts, quiz_items)
     elif subject == DEFAULT_LIT_SUBJECT:
         seeds = build_literature_seeds(graph, quiz_items)
+    elif subject == DEFAULT_GEO_SUBJECT:
+        seeds = build_geography_seeds(graph, facts, quiz_items)
+    elif subject == DEFAULT_ONA_SUBJECT:
+        seeds = build_ona_tili_seeds(graph, facts)
     elif subject == DEFAULT_CHEM_SUBJECT:
         seeds = build_chem_seeds(graph, quiz_items)
     else:

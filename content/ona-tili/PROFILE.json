@@ -1,13 +1,13 @@
 {
   "code": "ona-tili",
   "name": "Ona tili",
-  "version": "0.1.0",
-  "updated": "2026-11-21",
-  "status": "planned",
+  "version": "1.0.0",
+  "updated": "2026-11-22",
+  "status": "questions",
   "category": "language",
   "catalog_subject": "ona-tili",
   "archetype": "skill_language",
-  "evidence_policy": "spec",
+  "evidence_policy": "textbook",
   "grades": [
     5,
     6,
@@ -18,43 +18,176 @@
     11
   ],
   "facts_layout": "kind_files",
-  "books": [],
+  "books": [
+    "10-sinf-ona-tili",
+    "11-sinf-ona-tili-2-qism",
+    "5-sinf-ona-tili",
+    "6-sinf-ona-tili",
+    "7-sinf-ona-tili",
+    "8-sinf-ona-tili",
+    "9-sinf-ona-tili"
+  ],
   "source_requirements": {
     "text": true,
-    "topics": true,
-    "note": "Kontent hali yo'q — G0 (PDF -> matn) bosqichi kutilmoqda."
+    "topics": false,
+    "note": "topics.json yo'q: mavzular `facts/section.json` dan quriladi (kind_files + topics_from_facts)."
   },
+  "deviations": [
+    {
+      "code": "evidence_policy",
+      "value": "textbook",
+      "reason": "Fan uchun darsliklar mavjud: har bir fakt va savol darslik sahifasidan olingan iqtibos bilan tasdiqlanadi (arxetip standarti `spec`)."
+    },
+    {
+      "code": "generator",
+      "value": "passage_comprehension",
+      "reason": "Darsliklarda matn bo'yicha tushunish topshiriqlari ochiq javobli; 4 variantli savollar definition/rule faktlaridan quriladi."
+    },
+    {
+      "code": "generator",
+      "value": "skill_task",
+      "reason": "Yozish/gapirish topshiriqlari `facts/exercise.json` va `facts/task.json` da inventar sifatida saqlanadi, baholash mezoni hali yo'q."
+    }
+  ],
   "record_contract": {
     "required": [
       "kind",
+      "page",
       "evidence",
-      "spec_ref"
+      "book"
     ],
     "evidence_min_chars": 12,
-    "blocked_quality": [
-      "ocr"
-    ]
+    "blocked_quality": []
   },
-  "fact_kinds": {},
-  "directions": [],
+  "fact_kinds": {
+    "section": {
+      "required": [
+        "title"
+      ],
+      "questionable": false
+    },
+    "definition": {
+      "required": [
+        "term",
+        "definition"
+      ],
+      "questionable": true
+    },
+    "rule": {
+      "required": [
+        "statement"
+      ],
+      "questionable": true
+    },
+    "exercise": {
+      "required": [
+        "task",
+        "number"
+      ],
+      "questionable": false
+    },
+    "task": {
+      "required": [
+        "task",
+        "number"
+      ],
+      "questionable": false
+    },
+    "question": {
+      "required": [
+        "question",
+        "number"
+      ],
+      "questionable": false
+    },
+    "example": {
+      "required": [
+        "marker",
+        "text"
+      ],
+      "questionable": false
+    }
+  },
+  "directions": [
+    {
+      "code": "TERM",
+      "name": "Tilshunoslik atamalari",
+      "source_kinds": [
+        "definition"
+      ]
+    },
+    {
+      "code": "RULE",
+      "name": "Qoidalar",
+      "source_kinds": [
+        "rule"
+      ]
+    },
+    {
+      "code": "TOPIC",
+      "name": "Mavzular",
+      "source_kinds": [
+        "section"
+      ]
+    },
+    {
+      "code": "PRACTICE",
+      "name": "Mashq va topshiriqlar",
+      "source_kinds": [
+        "exercise",
+        "task",
+        "question"
+      ]
+    },
+    {
+      "code": "EXAMPLE",
+      "name": "Namunalar",
+      "source_kinds": [
+        "example"
+      ]
+    }
+  ],
   "generators": [
-    "passage_comprehension",
-    "skill_task"
+    "seed_templates"
   ],
   "knowledge": {
-    "layout": "none"
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": [
+      "term_definition",
+      "definition_term",
+      "rule_topic"
+    ]
   },
   "references": [],
   "certificates": [],
   "sources": {
-    "extractor": "",
+    "extractor": "content/tools/extract_ona_tili_facts.py",
     "graph": "content/tools/build_knowledge_graph.py",
-    "commands": []
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject ona-tili --book <kitob> --drop-watermark --repair-glyphs",
+      "python content/tools/extract_ona_tili_facts.py --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject ona-tili"
+    ]
   },
   "quality": {
     "ocr_books": [],
     "notes": [
-      "Arxetip `skill_language`: Tinglash/o'qish/yozish/gapirish. Darslik o'rniga CEFR deskriptori va grammatika sillabusi (spec)."
+      "7 darslik (5-11-sinf) matnga aylantirilgan; false-bold sarlavhalar va ligatura bo'shliqlari `pdf_to_text.py --repair-glyphs` bilan tuzatilgan.",
+      "6-9-sinf kitoblarida shrift ToUnicode xatosi bor (qo‘shimñhalari, gaðlar, NISBAÒI) — ekstraktor yuklashda tuzatadi.",
+      "`definition` faqat tilshunoslik markeri bor va kitobda kamida ikki marta uchraydigan atamalar uchun yoziladi (R1/R4)."
     ]
   },
   "change_log": [
@@ -62,6 +195,11 @@
       "version": "0.1.0",
       "date": "2026-11-21",
       "change": "Skelet yaratildi (arxetip: skill_language)."
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-11-22",
+      "change": "7 darslik matnga aylantirildi, faktlar ajratildi va bilim grafi qurildi (614 seed)."
     }
   ]
 }

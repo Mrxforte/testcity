@@ -217,3 +217,46 @@ class BiologyGraphTests(SimpleTestCase):
             self.assertEqual(len(seed["options"]), 4)
             self.assertEqual(seed["options"][seed["answer_index"]], seed["answer"])
             self.assertTrue(seed["evidence"])
+
+
+class OcrSeedPolicyTests(SimpleTestCase):
+    """R2: formula subjects never build questions from scans, prose subjects do."""
+
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+        cls.kg = load("build_knowledge_graph")
+        cls.tmp = TemporaryDirectory()
+        source = Path(cls.tmp.name) / "Biologiya.txt"
+        source.write_text(SAMPLE, encoding="utf-8")
+        bio = load("extract_biology_facts")
+        cls.facts = bio.build(bio.load_pages(source), "6-sinf-botanika", 6)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.tmp.cleanup()
+        super().tearDownClass()
+
+    def build_book(self, subject: str, book_name: str):
+        book = Path(self.tmp.name) / subject / book_name
+        (book / "source").mkdir(parents=True)
+        (book / "facts").mkdir()
+        (book / "source" / "Biologiya.txt").write_text(SAMPLE, encoding="utf-8")
+        for kind, items in self.facts.items():
+            payload = {"book": book_name, "kind": kind, "count": len(items), "items": items}
+            (book / "facts" / f"{kind}.json").write_text(
+                json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+        return self.kg.process_book(book, subject)
+
+    def test_ocr_biology_book_keeps_questions(self):
+        _entities, _relations, seeds, stats = self.build_book("biologiya", "6-sinf-botanika")
+
+        self.assertEqual(stats["quality"], "ocr")
+        self.assertTrue(seeds)
+        self.assertTrue(all(seed["quality"] == "ocr" for seed in seeds))
+
+    def test_ocr_formula_book_loses_questions(self):
+        _entities, _relations, seeds, stats = self.build_book("fizika", "8-sinf_Fizika")
+
+        self.assertEqual(stats["quality"], "ocr")
+        self.assertEqual(seeds, [])

@@ -2,5 +2,20 @@
  "book": "8-sinf-adabiyot",
  "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\adabiyot\\books\\8-sinf-adabiyot\\source\\Adabiyot.txt",
  "pages": 352,
- "kinds": {}
+ "kinds": {
+  "author": 11,
+  "definition": 1,
+  "exercise": 172,
+  "genre": 13,
+  "hero": 1,
+  "history": 76,
+  "memorize": 2,
+  "movement": 4,
+  "poem": 114,
+  "prosody": 13,
+  "scholar": 3,
+  "section": 26,
+  "translation": 4,
+  "work": 50
+ }
 }

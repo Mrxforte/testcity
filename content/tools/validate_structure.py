@@ -35,7 +35,7 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 KIND_RE = re.compile(r"^[a-z][a-z0-9_]*$")
 SUBJECT_CODE_RE = re.compile(r"^[a-z][a-z0-9_-]*$")
 DIRECTION_RE = re.compile(r"^[A-Z][A-Z0-9_]*$")
-GATE_RE = re.compile(r"^(U[1-8]|R[1-5])$")
+GATE_RE = re.compile(r"^(U(?:[1-9]|10)|R[1-6])$")
 
 SUBJECT_STATUSES = ("planned", "facts", "graph", "questions", "active")
 SUBJECT_CATEGORIES = ("exact", "natural", "humanities", "language")
@@ -178,6 +178,7 @@ def load_schema(root: Path) -> dict:
     archetypes = read("archetypes.json")
     generators = read("generators.json")
     certificates = read("certificate_kinds.json")
+    book_structure = read("book_structure.json")
     return {
         "dir": schema_dir if schema_dir.is_dir() else SCHEMA_DIR,
         "policies": archetypes.get("evidence_policies") or DEFAULT_POLICY,
@@ -186,6 +187,7 @@ def load_schema(root: Path) -> dict:
         "generators": generators.get("generators") or {},
         "cert_families": certificates.get("families") or {},
         "cert_kinds": certificates.get("kinds") or {},
+        "book_structure": book_structure,
     }
 
 
@@ -383,6 +385,7 @@ def validate_subject(root: Path, subj: Path, report: Report, schema: dict | None
 
     facts_seen = _validate_facts(subj, profile, report, policy, min_evidence)
     _validate_knowledge(subj, profile, report, policy)
+    _validate_book_structure(subj, profile, profile_path, report)
     _validate_references(subj, profile, report)
     _validate_directions(profile, profile_path, report)
     _validate_generators(profile, profile_path, report, schema, archetype)
@@ -690,6 +693,100 @@ def _validate_knowledge(
                 report.error(manifest_path, f"`{folder}` uchun `count` musbat butun son bo'lishi kerak")
 
 
+def _validate_book_structure(
+    subj: Path, profile: dict, profile_path: Path, report: Report,
+) -> None:
+    """U10: every book must be addressable as structure (manifest + chunks)."""
+    spec = profile.get("structure")
+    if spec is None:
+        return  # subject not migrated yet (RULES.md 7.2 one-time exception)
+    if not isinstance(spec, dict):
+        report.error(profile_path, "`structure` obyekt bo'lishi kerak (U10, RULES.md 3.8)")
+        return
+
+    for key in ("artifact", "chunks", "chunk_unit"):
+        if not _filled(spec.get(key)):
+            report.error(profile_path, f"`structure.{key}` yo'q (U10, RULES.md 3.8)")
+    if not _filled(spec.get("artifact")) or not _filled(spec.get("chunks")):
+        return
+
+    books_dir = subj / "books"
+    book_dirs = sorted(p for p in books_dir.iterdir() if p.is_dir()) if books_dir.is_dir() else []
+    index = spec.get("index")
+    if book_dirs and _filled(index) and not (subj / str(index)).exists():
+        report.error(subj / str(index), "fan struktura indeksi yo'q (U10)")
+
+    min_coverage = float(spec.get("min_page_coverage") or 0)
+    min_kinds = int(spec.get("min_fact_kinds") or 0)
+
+    required = ("id", "book", "subject", "archetype", "grade", "unit", "title",
+                "page_start", "page_end", "char_start", "char_end", "facts", "keywords")
+    for book_dir in book_dirs:
+        artifact = book_dir / str(spec["artifact"])
+        if not artifact.exists():
+            report.error(artifact, "kitob struktura manifesti yo'q — U10 "
+                                   "(build_book_structure.py)")
+            continue
+        data = _load_json(report, artifact)
+        if not isinstance(data, dict):
+            continue
+        if data.get("book") != book_dir.name:
+            report.error(artifact, f"`book` ({data.get('book')!r}) papka nomi "
+                                   f"({book_dir.name!r}) bilan mos emas")
+        if data.get("subject") != subj.name:
+            report.error(artifact, f"`subject` ({data.get('subject')!r}) fan kodi "
+                                   f"({subj.name!r}) bilan mos emas")
+        if data.get("archetype") != profile.get("archetype"):
+            report.error(artifact, f"`archetype` ({data.get('archetype')!r}) profil "
+                                   f"({profile.get('archetype')!r}) bilan mos emas")
+        coverage = data.get("coverage") or {}
+        if not isinstance(coverage, dict):
+            report.error(artifact, "`coverage` obyekt bo'lishi kerak")
+            coverage = {}
+        page_coverage = coverage.get("page_coverage")
+        if not isinstance(page_coverage, (int, float)) or page_coverage < min_coverage:
+            report.error(artifact, f"`page_coverage` ({page_coverage!r}) minimal "
+                                   f"{min_coverage} dan past (U10)")
+        kinds_total = ((data.get("layers") or {}).get("facts") or {}).get("kinds_total")
+        if not isinstance(kinds_total, int) or kinds_total < min_kinds:
+            report.error(artifact, f"fakt turi soni ({kinds_total!r}) minimal {min_kinds} "
+                                   f"dan kam (U10)")
+
+        chunks_path = book_dir / str(spec["chunks"])
+        if not chunks_path.exists():
+            report.error(chunks_path, "chunk fayli yo'q — U10")
+            continue
+        declared = (data.get("chunks") or {}).get("count")
+        count = 0
+        with chunks_path.open(encoding="utf-8") as handle:
+            for lineno, line in enumerate(handle, start=1):
+                line = line.strip()
+                if not line:
+                    continue
+                count += 1
+                try:
+                    record = json.loads(line)
+                except json.JSONDecodeError as exc:
+                    report.error(chunks_path, f"{lineno}-qator JSON emas: {exc}")
+                    continue
+                missing = [field for field in required if field not in record]
+                if missing:
+                    report.error(chunks_path, f"{lineno}-chunk maydonlari yo'q: {missing}")
+                    continue
+                for field in ("page_start", "page_end", "char_start", "char_end"):
+                    if not isinstance(record[field], int):
+                        report.error(chunks_path, f"{lineno}-chunk `{field}` butun son emas")
+                if not isinstance(record["facts"], dict):
+                    report.error(chunks_path, f"{lineno}-chunk `facts` obyekt emas")
+                if not isinstance(record["keywords"], list):
+                    report.error(chunks_path, f"{lineno}-chunk `keywords` ro'yxat emas")
+                if isinstance(record["page_start"], int) and isinstance(record["page_end"], int) \
+                        and record["page_end"] < record["page_start"]:
+                    report.error(chunks_path, f"{lineno}-chunk sahifa oralig'i teskari")
+        if declared != count:
+            report.error(chunks_path, f"manifestda {declared!r} chunk, faylda {count} ta")
+
+
 def _validate_references(subj: Path, profile: dict, report: Report) -> None:
     references = profile.get("references")
     if references is None:
@@ -705,7 +802,7 @@ def _validate_references(subj: Path, profile: dict, report: Report) -> None:
         if not path.exists():
             report.error(path, "ma'lumotnoma fayli yo'q")
         rule = entry.get("rule")
-        if rule is not None and str(rule) not in ("R1", "R2", "R3", "R4", "R5"):
+        if rule is not None and str(rule) not in ("R1", "R2", "R3", "R4", "R5", "R6"):
             report.error(subj / "PROFILE.json", f"`references.rule` noma'lum: {rule!r}")
 
 
@@ -1218,6 +1315,16 @@ def new_subject(
     (subj / "books").mkdir(exist_ok=True)
     policy_code = arche.get("evidence_policy", "textbook")
     policy = (schema.get("policies") or {}).get(policy_code) or DEFAULT_POLICY["textbook"]
+    book_spec = ((schema.get("book_structure") or {}).get("archetypes") or {}).get(archetype) or {}
+    structure_block = {
+        "required": True,
+        "artifact": "structure/structure.json",
+        "chunks": "structure/chunks.jsonl",
+        "index": "structure/index.json",
+        "chunk_unit": book_spec.get("chunk_unit", "section"),
+        "min_page_coverage": book_spec.get("min_page_coverage", 0.5),
+        "min_fact_kinds": book_spec.get("min_fact_kinds", 3),
+    }
     profile = {
         "code": code,
         "name": name or code.replace("-", " ").title(),
@@ -1246,6 +1353,7 @@ def new_subject(
         "generators": list(arche.get("generators") or []),
         "knowledge": {"layout": "none"},
         "references": [],
+        "structure": structure_block,
         "certificates": [],
         "sources": {"extractor": "", "graph": "content/tools/build_knowledge_graph.py", "commands": []},
         "quality": {
@@ -1272,7 +1380,7 @@ def new_subject(
         f"- Sifat tekshiruvlari: {checks}\n\n"
         f"## Holat\n\n"
         f"`status: planned` — kontent hali yo'q. Keyingi qadamlar RULES.md 5-bo'limda:\n"
-        f"PDF -> `source/` -> `facts/` -> `knowledge/` -> `validate_structure.py`.\n",
+        f"PDF -> `source/` -> `facts/` -> `knowledge/` -> `structure/` -> `validate_structure.py`.\n",
         encoding="utf-8",
     )
     return profile_path
@@ -1347,11 +1455,15 @@ def new_certificate(
 def coverage_report(root: Path = CONTENT) -> str:
     """Katalog ↔ profil ↔ sertifikat qamrovi (RULES.md 5-6 bo'limlar)."""
     schema = load_schema(root)
-    catalog = catalog_subjects(CONTENT.parent)
+    catalog = catalog_subjects(CONTENT.parent) if root.resolve() == CONTENT.resolve() else {}
     profiles = {p.name: subject_profile(root, p.name) for p in subject_dirs(root)}
     lines = ["Fan qamrovi (app katalogi ↔ content/):"]
     if not catalog:
-        lines.append("  katalog o'qilmadi (application/seeds.py topilmadi)")
+        lines.append("  katalog taqqoslanmadi (repo `content/` emas yoki application/seeds.py topilmadi)")
+        for code in sorted(profiles):
+            profile = profiles[code] or {}
+            lines.append(f"  {code:<14} status={profile.get('status', '?'):<10} "
+                         f"archetype={profile.get('archetype', '—')}")
     for code, display in catalog.items():
         profile = profiles.get(code)
         state = profile.get("status") if profile else "YO'Q"

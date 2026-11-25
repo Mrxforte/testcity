@@ -53,7 +53,7 @@ PRIVATE_USE = re.compile(r"[\ue000-\uf8ff]")
 SOFT_HYPHEN = "\u00ad"
 
 SECTION_RE = re.compile(
-    r"(?m)^[ \t]*(?P<num>\d{1,2})\s*[-\u2013]\s*[\u00a7S]\s*\.\s*(?P<title>[^\n]{0,120})"
+    r"(?m)^[ \t]*(?P<num>\d{1,2})\s*[-\u2013]\s*[\u00a7Ss$]\s*\.\s*(?P<title>[^\n]{0,120})"
 )
 CAPS_LINE = re.compile(r"^[A-Z\u0400-\u04ff\u2018\u2019\u2019\s.,'\u2013\u2014-]{3,90}$")
 
@@ -625,11 +625,19 @@ def good_caption(caption: str) -> bool:
     text = clean(caption)
     if not 8 <= len(text) <= 90:
         return False
-    if len(text.split()) < 2 or len(text.split()) > 12:
+    words = text.split()
+    if len(words) < 2 or len(words) > 8:
         return False
     if any(mark in text for mark in (";", ":", "=", "\u00ab", "\u00bb")):
         return False
-    return not text[:1].isdigit()
+    if any(ch.isdigit() for ch in text):
+        return False
+    caps_run = 0
+    for word in words:  # jadval sarlavhalari ketma-ket bosh harflar bilan keladi
+        caps_run = caps_run + 1 if word[:1].isupper() else 0
+        if caps_run >= 3:
+            return False
+    return True
 
 
 def collect_caption(lines: list[str], index: int, first: str, limit: int = 6) -> str:
@@ -667,7 +675,8 @@ def extract_figures_tables(pages, records: list[dict]) -> None:
                 caption = collect_caption(lines, index, match.group("caption")).strip(" .;:")
                 if not good_caption(caption):
                     continue
-                add(records, "figure", page, clean(line), number=key, caption=caption)
+                add(records, "figure", page, f"{clean(line)} {caption}".strip(),
+                    number=key, caption=caption)
             for match in TABLE_RE.finditer(line):
                 key = match.group("num")
                 if key in tables:
@@ -676,7 +685,8 @@ def extract_figures_tables(pages, records: list[dict]) -> None:
                 caption = collect_caption(lines, index, match.group("caption")).strip(" .;:")
                 if len(caption) < 6:
                     continue
-                add(records, "table", page, clean(line), number=key, caption=caption)
+                add(records, "table", page, f"{clean(line)} {caption}".strip(),
+                    number=key, caption=caption)
 
 
 def extract_lab_works(pages, records: list[dict]) -> None:

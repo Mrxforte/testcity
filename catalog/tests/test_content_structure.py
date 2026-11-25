@@ -28,6 +28,18 @@ def _load_validator():
 VALIDATOR = _load_validator()
 
 
+def _load_structure_tool():
+    path = CONTENT / "tools" / "build_book_structure.py"
+    spec = importlib.util.spec_from_file_location("content_build_book_structure", path)
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+STRUCTURE_TOOL = _load_structure_tool()
+
+
 class ContentContractTests(SimpleTestCase):
     def test_repository_content_matches_contract(self):
         problems = VALIDATOR.validate(CONTENT)
@@ -139,6 +151,59 @@ class ContentContractDetectorTests(SimpleTestCase):
         return [str(p) for p in VALIDATOR.validate(self.root, with_certificates=False)
                 if p.level == "error"]
 
+    def write_structure(self, min_page_coverage: float = 0.5, min_fact_kinds: int = 1) -> dict:
+        """Build the U10 artifacts with the real tool and return the profile block."""
+        spec = {
+            "artifact": "structure/structure.json",
+            "chunks": "structure/chunks.jsonl",
+            "chunk_unit": "section",
+            "min_page_coverage": min_page_coverage,
+            "min_fact_kinds": min_fact_kinds,
+        }
+        structure, chunks = STRUCTURE_TOOL.build_book(
+            self.book, "demo", "fact_extraction", STRUCTURE_TOOL.load_schema())
+        (self.book / "structure").mkdir(parents=True, exist_ok=True)
+        (self.book / "structure" / "structure.json").write_text(
+            json.dumps(structure, ensure_ascii=False), encoding="utf-8")
+        STRUCTURE_TOOL.write_jsonl(self.book / "structure" / "chunks.jsonl", chunks)
+        return spec
+
+    def test_missing_book_structure_is_reported(self):
+        self.write_profile(structure={
+            "artifact": "structure/structure.json",
+            "chunks": "structure/chunks.jsonl",
+            "chunk_unit": "section",
+            "min_page_coverage": 0.5,
+            "min_fact_kinds": 1,
+        })
+
+        errors = self.errors()
+
+        self.assertTrue(any("kitob struktura manifesti yo'q" in error for error in errors), errors)
+
+    def test_matching_book_structure_passes(self):
+        (self.book / "source" / "Demo.txt").write_text(
+            "<<<PAGE 1>>>\n1-§. Birinchi mavzu\nMatn bir.\n"
+            "<<<PAGE 2>>>\nMatn ikki.\n"
+            "<<<PAGE 3>>>\nMatn uch.\n",
+            encoding="utf-8",
+        )
+        self.write_facts("definition", [
+            {"kind": "definition", "page": 1, "book": "5-sinf_Demo",
+             "evidence": "Fotosintez — yashil o'simliklarda organik modda hosil bo'lishi.",
+             "term": "Fotosintez",
+             "definition": "yashil o'simliklarda organik modda hosil bo'lishi."},
+            {"kind": "definition", "page": 2, "book": "5-sinf_Demo",
+             "evidence": "Xlorofill — o'simlik bargidagi yashil pigment moddasi.",
+             "term": "Xlorofill",
+             "definition": "o'simlik bargidagi yashil pigment moddasi."},
+        ])
+        self.write_profile(structure=self.write_structure())
+
+        errors = self.errors()
+
+        self.assertEqual([], errors)
+
     def test_clean_fixture_passes(self):
         self.write_facts("definition", [{
             "kind": "definition", "page": 3, "book": "5-sinf_Demo",
@@ -245,6 +310,17 @@ class ArchetypeScaffoldTests(SimpleTestCase):
         self.assertEqual("spec", profile["evidence_policy"])
         self.assertEqual([], self.errors())
 
+    def test_new_subject_scaffold_declares_the_structure_contract(self):
+        path = VALIDATOR.new_subject(self.root, "yangi-geo", "data_interpretation", "Yangi geo")
+        profile = json.loads(path.read_text(encoding="utf-8"))
+        structure = profile["structure"]
+
+        self.assertEqual("structure/structure.json", structure["artifact"])
+        self.assertEqual("structure/chunks.jsonl", structure["chunks"])
+        self.assertEqual("section", structure["chunk_unit"])
+        self.assertEqual(0.5, structure["min_page_coverage"])
+        self.assertEqual(5, structure["min_fact_kinds"])
+
     def test_new_subject_rejects_unknown_archetype(self):
         with self.assertRaises(SystemExit):
             VALIDATOR.new_subject(self.root, "ghost-fan", "not_a_real_archetype")
@@ -307,6 +383,37 @@ class ArchetypeScaffoldTests(SimpleTestCase):
         self.assertEqual([], [str(p) for p in problems if p.level == "error"])
         self.assertEqual([], [str(p) for p in problems if p.gate])
 
+    def test_brand_new_archetype_needs_registry_only(self):
+        """Yangi fan turi (masalan isbotga asoslangan) faqat registr yozuvi bilan ochiladi."""
+        schema = VALIDATOR.load_schema(CONTENT)
+        schema_dir = self.root / "schema"
+        schema_dir.mkdir()
+        archetypes = {
+            "evidence_policies": schema["policies"],
+            "checks": schema["checks"],
+            "archetypes": {
+                **schema["archetypes"],
+                "proof_based": {
+                    "name": "Isbot va mulohaza",
+                    "summary": "Teorema -> isbot qadamlari.",
+                    "evidence_policy": "textbook",
+                    "default_category": "exact",
+                    "default_facts_layout": "kind_files",
+                    "generators": ["seed_templates"],
+                    "checks": ["answer_in_options", "unique_options"],
+                    "fact_kinds_hint": ["theorem", "proof", "definition"],
+                },
+            },
+        }
+        (schema_dir / "archetypes.json").write_text(json.dumps(archetypes, ensure_ascii=False), encoding="utf-8")
+
+        path = VALIDATOR.new_subject(self.root, "geometriya", "proof_based", "Geometriya")
+        profile = json.loads(path.read_text(encoding="utf-8"))
+        self.assertEqual("proof_based", profile["archetype"])
+        readme = (self.root / "geometriya" / "README.md").read_text(encoding="utf-8")
+        self.assertIn("theorem", readme)
+        self.assertEqual([], self.errors())
+
     def test_unregistered_archetype_is_reported(self):
         subject = self.root / "demo"
         subject.mkdir()
@@ -323,3 +430,45 @@ class ArchetypeScaffoldTests(SimpleTestCase):
             "change_log": [{"version": "0.1.0", "date": "2026-11-21", "change": "test"}],
         }, ensure_ascii=False), encoding="utf-8")
         self.assertTrue(any("archetype=nonsense" in message for message in self.errors()))
+
+
+def _load_ona_tili_extractor():
+    path = CONTENT / "tools" / "extract_ona_tili_facts.py"
+    spec = importlib.util.spec_from_file_location("content_extract_ona_tili", path)
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+class OnaTiliExtractorTests(SimpleTestCase):
+    """The 6-9-sinf PDFs carry a broken font map; the extractor repairs it."""
+
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+        cls.extractor = _load_ona_tili_extractor()
+
+    def test_broken_font_glyphs_are_restored(self):
+        fixed = self.extractor.fix_artifacts(
+            "qo\u2018shim\u00f1halari, ga\u00f0lar, NISBA\u00d2I, t\u00e5ng, dir\u00e9ktor"
+        )
+        self.assertIn("qo\u2018shimchalari", fixed)
+        self.assertIn("gaplar", fixed)
+        self.assertIn("NISBATI", fixed)
+        self.assertIn("teng", fixed)
+        self.assertIn("direktor", fixed)
+
+    def test_wrapped_caps_heading_is_one_section(self):
+        body = "SO\u2018Z BIRIKMASI BO\u2018YICHA\n\n\nO\u2018TILGANLARNI TAKRORLASH\n"
+        blocks = self.extractor.page_blocks(body)
+        self.assertEqual(
+            [("heading", "SO\u2018Z BIRIKMASI BO\u2018YICHA O\u2018TILGANLARNI TAKRORLASH")],
+            blocks,
+        )
+
+    def test_definition_requires_a_language_marker(self):
+        pages = [(10, "Jahl \u2013 dushman, aql esa do\u2019stdir.\n")]
+        records = []
+        self.extractor.extract_definitions(pages, records)
+        self.assertEqual([], records)

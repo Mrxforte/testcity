@@ -2,5 +2,22 @@
  "book": "8-sinf-odam-va-uning-salomatligi",
  "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\biologiya\\books\\8-sinf-odam-va-uning-salomatligi\\source\\Biologiya.txt",
  "pages": 192,
- "kinds": {}
+ "kinds": {
+  "application": 17,
+  "biomolecule": 94,
+  "definition": 31,
+  "disease": 21,
+  "enzyme": 2,
+  "experiment": 13,
+  "figure": 30,
+  "function": 1,
+  "history": 6,
+  "hormone": 4,
+  "organelle": 12,
+  "process": 5,
+  "role": 21,
+  "scientist": 3,
+  "section": 140,
+  "vitamin": 5
+ }
 }

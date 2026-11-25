@@ -1,0 +1,55 @@
+{
+ "book": "9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi",
+ "subject": "geografiya",
+ "archetype": "data_interpretation",
+ "grade": 9,
+ "source": {
+  "file": "source/Geografiya.txt",
+  "pages": 177,
+  "chars": 405342
+ },
+ "layers": {
+  "facts": {
+   "records": 1179,
+   "kinds": {
+    "application": 26,
+    "climate": 7,
+    "definition": 55,
+    "figure": 64,
+    "history": 52,
+    "key_term": 369,
+    "process": 13,
+    "region": 23,
+    "section": 61,
+    "statistic": 335,
+    "table": 9,
+    "table_row": 75,
+    "task": 90
+   },
+   "kinds_total": 13,
+   "pages_with_facts": 166
+  },
+  "knowledge": {
+   "entities": 1111,
+   "relations": 1203,
+   "seeds": 509,
+   "quiz_items": 163
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 61,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9379,
+  "fact_kind_coverage": 0.9286,
+  "min_page_coverage": 0.5,
+  "min_fact_kinds": 5
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ }
+}

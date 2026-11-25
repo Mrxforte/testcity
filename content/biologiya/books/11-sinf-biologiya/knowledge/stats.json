@@ -6,14 +6,14 @@
  "topic_quality": "sections",
  "topics": 46,
  "pages": 238,
- "entities": 241,
+ "entities": 240,
  "entities_by_kind": {
   "application": 16,
   "biomolecule": 10,
   "event": 15,
   "experiment": 9,
   "feeding": 15,
-  "figure": 48,
+  "figure": 47,
   "law": 3,
   "organelle": 6,
   "process": 16,
@@ -24,18 +24,18 @@
   "topic": 44,
   "vitamin": 2
  },
- "relations": 199,
+ "relations": 198,
  "relations_by_type": {
   "application_of": 2,
-  "in_topic": 197
+  "in_topic": 196
  },
- "seeds": 123,
+ "seeds": 122,
  "seeds_by_template": {
-  "figure_caption": 48,
+  "figure_caption": 47,
   "section_title": 46,
   "term_definition": 29
  },
- "quiz_items": 50,
+ "quiz_items": 49,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
  "topics_covered": 44,

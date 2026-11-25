@@ -1,6 +1,6 @@
 # Kontent qoidalari — GLOBAL (majburiy)
 
-> **Versiya:** 2.1.0 · **Oxirgi o'zgarish:** 2026-11-21 · **Holat:** OCHIQ
+> **Versiya:** 2.5.0 · **Oxirgi o'zgarish:** 2026-11-22 · **Holat:** OCHIQ
 >
 > Bu fayl — kontent quvurining **yagona qoida manbai** (single source of truth).
 > Kod, `content/schema/*.json` registrlari, `PROFILE.json` fayllari va testlar shu
@@ -37,7 +37,7 @@
 
 ---
 
-## 1. Universal invariants — U1–U9
+## 1. Universal invariants — U1–U10
 
 Har fan, har yo'nalish va har sertifikat uchun **istisnosiz** amal qiladi.
 
@@ -52,10 +52,17 @@ Har fan, har yo'nalish va har sertifikat uchun **istisnosiz** amal qiladi.
 | **U7** | Manba — o'z darsligimiz yoki **original** savol. Birovning imtihon savollari ko'chirilmaydi (mualliflik huquqi). | ko'rib chiqish |
 | **U8** | Profilsiz fan/yo'nalish/sertifikat yo'q: papka, kod, test va app bir xil `code` ga tayanadi. | `validate_structure.py` |
 | **U9** | Fan va sertifikat **turi** registrda (`content/schema/`) e'lon qilinadi. Yangi fan turi yoki imtihon qo'shilsa **kod o'zgarmaydi** — registr yozuvi + profil yetarli. | `validate_structure.py`, `test_content_structure.py` |
+| **U10** | Har bir kitob fan arxetipiga mos **to'liq data struktura**ga bo'linadi: `source` → `facts` → `knowledge` → `structure` (manifest + chunklar). Qamrov `min_page_coverage`/`min_fact_kinds` dan past bo'lsa kitob tayyor emas. | `validate_structure.py`, `build_book_structure.py` |
 
 **Muhim:** U1 "darslik sahifasi" degani **siyosatga bog'liq**. Har fan o'z
 `evidence_policy` ni tanlaydi (3.7): tarix/kimyo — `textbook`, til fanlari —
 `spec`, SAT/IELTS — `original`. Busiz "hamma fan kimyo kabi" bo'lib qolardi.
+
+**U10 nima uchun:** struktura faqat hisobot emas — u **AI training, deep
+thinking va internet-research** uchun o'qish formati. Har bir chunk kitob
+sahifasiga (`page_start..page_end`), manba matniga (`char_start..char_end`) va
+faktlarga (`facts`, `keywords`) qaytariladi, shuning uchun model javobi doim
+tekshiriladigan manbaga tayanadi (U1 bilan birga ishlaydi). Batafsil — 3.8.
 
 ---
 
@@ -75,6 +82,10 @@ content/
     banks/                       (banks layout) *.ndjson.xz + manifest.json
     reference/                   ma'lumotnoma (masalan, periodic_table.json)
   certificates/<kod>.json        sertifikat shartnomasi (3.4)
+  schema/                        REGISTRLAR (3.5–3.6): fan turlari, generatorlar, imtihon turlari
+    archetypes.json              fan arxetiplari + evidence siyosatlari + sifat tekshiruvlari
+    generators.json              savol ishlab chiqarish strategiyalari
+    certificate_kinds.json       milliy/xalqaro oilalar va turlar
   tools/                         skriptlar (ekstraktor, graf, validator)
 ```
 
@@ -99,15 +110,20 @@ Majburiy kalitlar (validator tekshiradi):
 | `status` | `planned` → `facts` → `graph` → `questions` → `active` (4.1). |
 | `category` | `exact` \| `natural` \| `humanities` \| `language`. |
 | `catalog_subject` | App'dagi `Subject.code`. |
+| `archetype` | Fan turi (3.5): `fact_extraction` \| `problem_solving` \| `skill_language` \| `data_interpretation`. |
+| `evidence_policy` | Ixtiyoriy override (3.7). Bo'lmasa arxetip standarti ishlatiladi. |
 | `grades` | Qamralgan sinflar (1–11). |
 | `facts_layout` | `kind_files` \| `chapter_files`. |
 | `books` | Papkadagi barcha kitoblar ro'yxati (farq = xato). |
 | `source_requirements` | `{text, topics, note}` — `topics: false` faqat sabab bilan. |
+| `deviations` | Arxetip standartidan ataylab chetlashishlar: `[{code, value, reason}]` (7.2). |
 | `record_contract` | `required[]`, `evidence_min_chars`, `blocked_quality[]` (+ `topic_required[]` chapter layout uchun). |
 | `fact_kinds` | Har fakt turi: `{required: [...], questionable: bool}`. `questionable: false` — inventar yozuv (savol manbasi emas). |
 | `directions` | Yo'nalishlar ro'yxati (3.3). `status ≥ questions` bo'lsa bo'sh bo'lmaydi. |
+| `generators` | Savol generatorlari (3.6): registrdagi kodlar ro'yxati. |
 | `knowledge` | `{layout, artifacts[], book_artifacts[], seed_templates[]}` yoki `{layout: "banks", manifest}` yoki `{layout: "none"}`. |
-| `references` | Ma'lumotnoma fayllari + qaysi qoidaga tayanishi (`R1`…`R5`). |
+| `structure` | U10 (3.8): `{artifact, chunks, index, chunk_unit, min_page_coverage, min_fact_kinds}` — kitobning AI strukturasi. |
+| `references` | Ma'lumotnoma fayllari + qaysi qoidaga tayanishi (`R1`…`R6`). |
 | `certificates` | Shu fan bo'yicha sertifikat kodlari. |
 | `sources` | `{extractor, graph, commands[]}` — qayta yaratish yo'li. |
 | `quality` | `{ocr_books[], notes[]}` — ma'lum cheklovlar. |
@@ -139,16 +155,137 @@ Majburiy kalitlar (validator tekshiradi):
 | Kalit | Ma'nosi |
 |---|---|
 | `code`, `name`, `version`, `updated`, `status` | `status`: `planned` \| `active`. |
-| `family`, `kind` | `national` → `national_certificate`/`attestation`; `international` → `sat`/`ielts`/`toefl`/`cefr`. |
-| `subject` | Fan kodi yoki `null` (xalqaro imtihonlar). |
+| `family`, `kind` | **Registrdan** (`content/schema/certificate_kinds.json`): hozir `national` → `national_certificate`/`attestation`, `international` → `sat`/`ielts`/`toefl`/`cefr`. |
+| `subject` | Fan kodi yoki `null` (xalqaro imtihonlar). `subject_required` oila uchun majburiy. |
 | `sections[]` | `{code, name, max_score, question_count, time_limit_minutes, source{kinds[], directions[], external}}`. |
-| `score_mode`, `total_score` | `sum` (yig'indi = total) yoki `overall_band` (har bo'lim = total). |
-| `content` | `{status: planned|ready, policy: textbook|original, required_artifacts[], note}`. |
-| `gates` | Qo'llanadigan qoidalar: `U1`…`U8`, `R1`…`R5`. |
+| `score_mode`, `total_score` | `sum` (yig'indi = total) yoki `overall_band` (har bo'lim = total). Tur registrda qaysi rejimni talab qilishi yozilgan. |
+| `content` | `{status: planned|ready, policy: textbook|spec|original, required_artifacts[], note}`. |
+| `gates` | Qo'llanadigan qoidalar: `U1`…`U9`, `R1`…`R6`. |
 
 - Bo'lim `source.kinds` / `source.directions` faqat fan profilida mavjud bo'lganlarini ko'rsatadi.
 - Fan `certificates` ro'yxati va sertifikat fayli **ikki tomondan** mos bo'ladi.
 - `policy: original` (SAT/IELTS/TOEFL/CEFR) — darslikdan savol olinmaydi, spetsifikatsiyaga mos original savol yoziladi (U7).
+- Yangi imtihon turi (masalan DTM, olimpiada, Duolingo) **avval registrga** yoziladi
+  (`certificate_kinds.json`), keyin `--new-certificate` bilan profil yaratiladi.
+
+### 3.5 Fan arxetiplari — `content/schema/archetypes.json`
+
+Fan turi **qanday manbadan** va **qanday savol** yasashini belgilaydi. Har fan
+o'z arxetipini tanlaydi, shu sababli "hamma fan kimyo kabi" bo'lishi shart emas.
+
+| Arxetip | Manba siyosati | Nimaga mos | Hozirgi fanlar |
+|---|---|---|---|
+| `fact_extraction` | `textbook` | Matn → fakt → savol | tarix, kimyo, fizika, biologiya, adabiyot |
+| `problem_solving` | `textbook` (yoki `spec`) | Formula/qoida → parametrli masala | matematika, informatika |
+| `skill_language` | `spec` | Tinglash/o'qish/yozish/gapirish, CEFR deskriptorlari | ingliz-tili, rus-tili, ona-tili |
+| `data_interpretation` | `textbook` | Xarita, jadval, statistika → hukm | geografiya |
+
+Arxetip yozuvi (registr):
+
+```json
+"problem_solving": {
+  "name": "Masala va hisoblash",
+  "evidence_policy": "textbook",
+  "default_category": "exact",
+  "default_facts_layout": "kind_files",
+  "generators": ["numeric_variants", "seed_templates"],
+  "checks": ["answer_in_options", "numeric_tolerance", "unit_consistency"],
+  "fact_kinds_hint": ["formula", "theorem", "problem", "constant", "unit"]
+}
+```
+
+- `generators` — **tavsiya**; profil `deviations` bilan sabab ko'rsatib chetlashishi mumkin.
+- `checks` — shu arxetipda majburiy sifat tekshiruvlari (registrdagi `checks` dan).
+- `fact_kinds_hint` — yangi fan uchun taxminiy fakt turlari (skelet yaratishda ishlatiladi).
+- Yangi tur (masalan `proof_based`, `audio_transcript`) registrga yozuv qo'shish bilan
+  ochiladi — **validator va test kodi o'zgarmaydi** (U9).
+
+### 3.6 Generatorlar — `content/schema/generators.json`
+
+```json
+"seed_templates": {
+  "layout": "graph", "artifact": "knowledge/seeds.jsonl",
+  "produces": "seeds", "tool": "content/tools/build_knowledge_graph.py",
+  "modes": ["mcq"]
+}
+```
+
+| Kod | Nima qiladi | Talab |
+|---|---|---|
+| `book_bank` | Kitob bo'yicha yirik deterministik bank | `knowledge.layout=banks` |
+| `seed_templates` | Graf obyektlaridan tayyor savollar | `graph` |
+| `numeric_variants` | Formuladan sonlarni almashtirib masala | `graph` |
+| `passage_comprehension` | Matn/dialog bo'yicha tushunish savoli | `graph` |
+| `skill_task` | Yozish/gapirish topshirig'i + baholash mezoni | `graph` |
+| `map_table` | Xarita/jadval/statistika savoli | `graph` |
+
+Qoida: `status ≥ questions` bo'lsa `generators` ichida kamida bitta
+`produces: seeds|question_bank` bo'lishi shart. Generator `layout` i profil
+`knowledge.layout` bilan mos bo'lmasa — xato.
+
+### 3.7 Manba siyosati (`evidence_policy`)
+
+| Siyosat | Majburiy maydonlar (fakt / seed) | Ma'nosi |
+|---|---|---|
+| `textbook` | `evidence` (≥12 belgi) + `page` | Darslik sahifasidan iqtibos. |
+| `spec` | `evidence` + `spec_ref` | Rasmiy hujjat: CEFR deskriptori, DTS bandi, sillabus. |
+| `original` | `rationale` + `skill` | Imtihon spetsifikatsiyasiga mos **o'zimiz yozgan** savol (U7). |
+
+- Siyosat profilда (`evidence_policy`) yoki arxetipda belgilanadi; profil override qiladi.
+- Siyosat **savol turiga** qarab javob beradi: matematikada `page`, til fanlarida
+  `spec_ref`, SAT/IELTS da `rationale` — shu bilan U1 hamma fanda bajariladi.
+- Yangi siyosat kerak bo'lsa registrga (`evidence_policies`) qo'shiladi va U1 shu
+  siyosat bilan qayta yoziladi.
+
+### 3.8 Kitob struktura shartnomasi — `structure/` (U10)
+
+Kitob "faktlar bor" degani bilan tugamaydi: u **maksimal** data strukturaga
+bo'linadi va shu struktura AI uchun o'qish formati bo'ladi.
+
+```
+books/<kitob>/
+  source/<Nomi>.txt          to'liq matn (yagona manba, U6)
+  facts/<kind>.json          strukturali faktlar (evidence + page)
+  knowledge/*.jsonl          entities / relations / seeds / quiz_items
+  structure/
+    structure.json           manifest: arxetip, qatlamlar, qamrov, chunk statistikasi
+    chunks.jsonl             AI uchun bo'laklar (section yoki page_band)
+content/<fan>/structure/
+  index.json                 fan bo'yicha barcha kitoblar: qamrov + chunk soni
+```
+
+**Manifest (`structure.json`) majburiy maydonlari:** `book`, `subject`,
+`archetype`, `grade`, `source{pages,chars}`, `layers{facts{records,kinds,kinds_total,
+pages_with_facts}, knowledge{...}}`, `chunks{unit,count,file}`, `coverage{page_coverage,
+fact_kind_coverage}`, `training{ready}`.
+
+**Chunk yozuvi:** `id`, `book`, `subject`, `archetype`, `grade`, `unit`, `title`,
+`number`, `chapter`, `page_start`, `page_end`, `char_start`, `char_end`, `chars`,
+`facts`, `fact_total`, `keywords`, `text` (`--no-text` bilan matn saqlanmaydi —
+app `source` dan `char_start..char_end` orqali kesadi) va `research.queries` —
+shu bo'lak bo'yicha internet-research uchun tayyor qidiruv so'rovlari.
+
+Qoidalar:
+
+- **Birlik arxetipdan** (`content/schema/book_structure.json`): hozir hamma
+  arxetipda `section`; sarlavha yo'q kitobda `page_band` (standart 8 bet).
+- **Qamrov chegarasi:** `coverage.page_coverage ≥ min_page_coverage` va
+  `layers.facts.kinds_total ≥ min_fact_kinds`. Past bo'lsa `training.ready=false`
+  va validator xato beradi.
+- **Bog'lanish uzilmaydi:** har chunk sahifa oralig'i, manba belgilar oralig'i va
+  fakt turlari bilan bog'langan — shuning uchun deep-research javobi iqtibosga
+  qaytadi (U1). `char_start..char_end` `source` bilan aynan mos bo'lishi shart.
+- **Determinizm (U5):** chunk `id` — `<fan>:<kitob>:chunk:NNNN`, tartib barqaror.
+- **Profil e'lon qiladi:** `structure{artifact, chunks, index, chunk_unit,
+  min_page_coverage, min_fact_kinds}`. `structure` bo'lmasa validator tekshirmaydi
+  (7.2 bo'yicha migratsiya istisnosi), lekin yangi fan uni darhol yozadi.
+- **Buyruq:** `python content/tools/build_book_structure.py --subject <fan>`
+  (`--no-text` — matnni takrorlamaslik uchun).
+
+**Nima uchun shunday:** `chunks.jsonl` — fine-tuning/RAG uchun tayyor namuna
+(kontekst + manba + fakt teglari); `structure.json` — qaysi kitob qanchalik
+qamralganini ko'rsatadigan audit; `index.json` — AI app uchun yagona kirish
+nuqtasi (`subject → books → chunks`).
 
 ---
 
@@ -161,7 +298,7 @@ Majburiy kalitlar (validator tekshiradi):
 | `planned` | Papka/profil bor, kontent yo'q. |
 | `facts` | Kamida bitta kitobda matn + `facts/` bor. |
 | `graph` | `knowledge` artefaktlari mavjud. |
-| `questions` | `seeds.jsonl` yoki `banks/manifest.json` bor; `directions` to'ldirilgan. |
+| `questions` | `seeds.jsonl` yoki `banks/manifest.json` bor; `directions` to'ldirilgan; kamida bitta `seeds`/`question_bank` generatori e'lon qilingan. |
 | `active` | **Barcha sifat qarzlari yopilgan**: gate-ogohlantirishlar xatoga aylanadi. |
 
 ### 4.2 Quvur va darvozalar
@@ -173,6 +310,7 @@ Majburiy kalitlar (validator tekshiradi):
 | **G2** | Matn → mavzular | `extract_mavzu_book.py` → `source/topics.json` |
 | **G3** | Mavzu → faktlar | `extract_<fan>_facts.py --book <kitob>` |
 | **G4** | Faktlar → bilim grafi / savollar | `build_knowledge_graph.py --subject <fan>` yoki `build_book_bank.py <kitob>` |
+| **G4b** | Kitob → data struktura + chunklar (U10) | `build_book_structure.py --subject <fan>` |
 | **G5** | Shartnoma tekshiruvi | `validate_structure.py` (0 xato); `active` uchun `--strict` (0 ogohlantirish) |
 
 Qoida: **G5 da xato bo'lsa** keyingi kitob/fan qo'shilmaydi. `--strict` faqat
@@ -182,17 +320,26 @@ Qoida: **G5 da xato bo'lsa** keyingi kitob/fan qo'shilmaydi. `--strict` faqat
 
 ## 5. Yangi fan qo'shish — checklist
 
-1. `content/<fan>/` papkasini oching; `code` ni `application/seeds.py` dagi `Subject` bilan bir xil qiling.
-2. `python content/tools/validate_structure.py --subject <fan> --write-profiles` — profil skeletini ol.
-3. Profilni to'ldiring: `category`, `grades`, `directions`, `sources`, `references`, `quality`, `change_log`.
+1. Fan uchun **arxetip** tanlang (3.5). Yangi tur kerak bo'lsa — avval registrga yozing.
+2. `python content/tools/validate_structure.py --new-subject <kod> --archetype <arxetip> --name "<Nom>"`
+   — profil + README + `books/` skeleti yaratiladi (mavjudini buzmaydi).
+3. Profilni to'ldiring: `grades`, `directions`, `sources`, `references`, `quality`,
+   `deviations` (agar standartdan chetlashsangiz), `change_log`.
 4. Har kitob uchun G0–G4 ni bajaring (`source/` → `facts/` → `knowledge/`).
-5. `knowledge.seed_templates` ni haqiqiy shablonlar bilan solishtiring; `fact_kinds` ni ekstraktorga moslang.
-6. `README.md` yozing: mavjud kitoblar, fakt turlari, graf, cheklovlar.
-7. G5 + `python manage.py test catalog` yashil bo'lsin; `status` ni haqiqiy holatga qo'ying.
+5. **U10 (3.8):** har bir kitob uchun `build_book_structure.py --subject <fan>` —
+   `structure/structure.json` + `chunks.jsonl`, qamrov chegarasidan past bo'lmasin;
+   profilga `structure{...}` bloki yozilsin.
+6. `fact_kinds` ni ekstraktorga, `knowledge.seed_templates` ni haqiqiy shablonlarga moslang;
+   `generators` ni 3.6 bo'yicha tekshiring.
+7. README'ni to'ldiring: kitoblar, fakt turlari, graf raqamlari, chunk qamrovi, cheklovlar.
+8. `validate_structure.py` (0 xato) + `python manage.py test catalog`; `status` ni haqiqiy holatga qo'ying.
 
-**Misol:** adabiyot/biologiya — faktlar, graf va seeds bor (`questions`), lekin
-hali `active` emas: sifat qarzlari (to'liq bo'lmagan faktlar, javobsiz `book_mcq`)
-yopilmagan. Matematika — `planned` (sertifikat bor, darslik PDF hali yo'q).
+**Misol:** `--new-subject informatika --archetype problem_solving` → `planned` profil,
+`numeric_variants` generatori va `formula/theorem/problem` fakt turlari tavsiyasi bilan.
+
+**Holat (2026-11):** app katalogida **11 fan** bor; hammasining profili mavjud —
+tarix `active`, kimyo/fizika/biologiya/adabiyot/geografiya/ona-tili `questions`, qolgan 4 tasi `planned`.
+To'liq ro'yxat: `validate_structure.py --coverage`.
 
 ---
 
@@ -207,11 +354,19 @@ yopilmagan. Matematika — `planned` (sertifikat bor, darslik PDF hali yo'q).
 
 ### 6.2 Sertifikat
 
-1. `content/certificates/<kod>.json` yarating (3.4 sxema bo'yicha).
-2. `application/seeds.py` dagi `ExamProgram` bilan kod, bo'limlar, `max_score` va `question_count` ni **aynan** moslang.
-3. Fan profilining `certificates` ro'yxatiga kodni qo'shing.
-4. Kontent siyosatini tanlang: `textbook` (milliy/attestatsiya) yoki `original` (xalqaro).
-5. G5 yashil bo'lsin; sertifikat testi `ExamProgram` bilan moslikni tekshiradi.
+1. **Registr:** `content/schema/certificate_kinds.json` dagi `kinds` ga yangi yozuv
+   qo'shing (`family`, `name`, `score_mode`). Oilasi yangi bo'lsa `families` ga ham.
+2. `application/seeds.py` dagi `ExamProgram` ga xuddi shu kod bilan dastur qo'shing.
+3. `python content/tools/validate_structure.py --new-certificate <kod> --family <oila> --kind <tur> --subject <fan>`
+   — profil skeleti (`placeholder` bo'limlar bilan) yaratiladi.
+4. Imtihon sxemasini to'ldiring: bo'limlar, `max_score`, `question_count`, `source`.
+5. Fan profilining `certificates` ro'yxatiga kodni qo'shing (milliy turlar uchun).
+6. Kontent siyosatini tanlang: `textbook`/`spec` (milliy) yoki `original` (xalqaro).
+7. `validate_structure.py` (0 xato) + `manage.py test catalog` yashil bo'lsin.
+   `placeholder` bo'limlar `active` bo'lishga yo'l qo'ymaydi.
+
+**Misol:** `--new-certificate dtm --family national --kind national_certificate --subject tarix`
+→ `planned` profil; registrda `dtm` turi bo'lsa darhol ishlaydi.
 
 ---
 
@@ -219,18 +374,23 @@ yopilmagan. Matematika — `planned` (sertifikat bor, darslik PDF hali yo'q).
 
 Qoida muzlatilmaydi. Har bir yangi PDF yoki amaliyot uni **boyitadi**, lekin tartib bilan:
 
-1. **Avval profil, keyin qoida.** Yangi holat avval fan/sertifikat profiliga yoziladi.
-2. **Bir martalik istisno** — profil maydoni bilan ifodalanadi (`source_requirements`, `questionable`, `seed_templates`, `quality.notes`). Sabab va sana yoziladi.
-3. **Umumiy naqsh** — bir nechta fanda takrorlansa, `RULES.md` ga yangi qoida (`U9`, `R6`, …) qo'shiladi.
-4. **Versiya:** qoida qo'shilsa/o'zgarsa `MINOR`, faqat aniqlik kirsa `PATCH`, mavjud strukturani buzsangiz `MAJOR` + migratsiya qadami.
-5. **Uch joy birga o'zgaradi:** `RULES.md` (qoida + changelog), `PROFILE.json` (`version`, `change_log`), `validate_structure.py`/test (tekshiruv).
+1. **Avval profil/registr, keyin qoida.** Yangi holat avval fan/sertifikat profiliga, yangi **tur** esa `content/schema/` registriga yoziladi.
+2. **Bir martalik istisno** — profil maydoni bilan ifodalanadi: `source_requirements`, `questionable`, `seed_templates`, `quality.notes`, `deviations` (arxetip standartidan chetlashish, `reason` bilan). Sabab va sana yoziladi.
+3. **Umumiy naqsh** — bir nechta fanda takrorlansa, `RULES.md` ga yangi qoida (`U10`, `R6`, …) qo'shiladi yoki registrga yangi arxetip/siyosat kiritiladi.
+4. **Versiya:** qoida/registr qo'shilsa `MINOR`, faqat aniqlik kirsa `PATCH`, mavjud strukturani buzsangiz `MAJOR` + migratsiya qadami.
+5. **To'rt joy birga o'zgaradi:** `RULES.md` (qoida + changelog), `content/schema/*.json` (yangi tur bo'lsa), `PROFILE.json` (`version`, `change_log`), `validate_structure.py`/test (tekshiruv).
 6. **Yashillik sharti:** `validate_structure.py` (0 xato) va `python manage.py test catalog` o'tadi. `status: active` qilinsa — `--strict` ham. O'tmasa — o'zgarish qabul qilinmaydi.
 
-**PDF kelganda tartib:** fan profilini oching → `books` ga kitob qo'shing → G0–G4 → yangi fakt turlarini `fact_kinds` ga yozing → agar yangi tur boshqa fanlarga ham tegishli bo'lsa, 7.3 bo'yicha qoidaga ko'taring → changelog.
+**PDF kelganda tartib:** fan profilini oching → arxetipni va `evidence_policy` ni tanlang →
+`books` ga kitob qo'shing → G0–G4 → yangi fakt turlarini `fact_kinds` ga yozing →
+agar yangi tur boshqa fanlarga ham tegishli bo'lsa, 7.3 bo'yicha qoidaga ko'taring → changelog.
+
+**Yangi imtihon kelganda tartib:** `certificate_kinds.json` → `ExamProgram` →
+`--new-certificate` → bo'limlar sxemasi → fan `certificates` ro'yxati → test.
 
 ---
 
-## 8. Amaldagi amaliy qoidalar R1–R5
+## 8. Amaldagi amaliy qoidalar R1–R6
 
 Bu qoidalar amaliyotdan chiqqan va **o'zgarmagan holda** amal qiladi.
 
@@ -258,11 +418,17 @@ Holat (2026-11): darsliklarda **65 element** uchraydi, **53 element**
 darsliklarda uchraganlari bo'yicha quriladi. Istisno:
 `--include-unmentioned-reference`.
 
-### R2. Skan (OCR) kitoblardan savol generatsiya qilinmaydi
+### R2. Skan (OCR) kitoblardan savol generatsiyasi fan turiga bog‘liq
 
-OCR formulalarni buzadi (`I1I`, `HOishqori`). Bunday kitoblarda faktlar va graf
-quriladi, savollar esa faqat matn qatlami bor kitoblardan olinadi.
-Istisno: `--include-ocr-seeds`.
+- **`fizika`, `kimyo`** — formula fanlari: OCR belgilarni buzadi
+  (`H2SO4` → `HOishqori`, `I1I`), shuning uchun bunday kitoblarda faqat faktlar
+  va graf quriladi, **savol chiqmaydi**.
+- **`biologiya`, `adabiyot`** — nasriy/she’riy matn: 150 dpi OCR o‘qiladigan
+  matn beradi (asar nomi, muallif ismi, `N-§` sarlavhalari saqlanadi), shuning
+  uchun OCR kitoblardan ham savol quriladi. Yozuvlarda `quality: "ocr"` belgisi
+  qoladi — qaysi kitobdan olingani ko‘rinib turadi.
+
+Majburiy istisno (barcha fanlar): `--include-ocr-seeds`.
 
 ### R3. Har bir savolda manba bo'ladi
 
@@ -282,12 +448,40 @@ Kontent quvuri o'zgargach: `python content/tools/validate_structure.py` (0 xato)
 `python manage.py test` va `python manage.py check` yashil bo'lishi kerak.
 `status: active` bo'lgan fan uchun `--strict` ham talab qilinadi.
 
+### R6. Raqamli PDF suv belgisi va shrift artefaktlari
+
+Agregator saytlardan olingan raqamli darsliklarda suv belgisi **matn** sifatida
+chiziladi va so'z ichiga tushadi (`i//qtisodiyotining`, `b//archa`), ba'zi
+kitoblarda esa shriftda ayrim harflar umuman yo'q (`(cid:3444)` → `i`).
+
+- **G0:** `pdf_to_text.py --drop-watermark` ishlatiladi — katta (≥20 pt)
+  dekorativ gliflar hamda `testmakon.uz · bepul darsliklar` qatori tashlanadi.
+- **G0 (til fanlari):** `--repair-glyphs` qo'shimcha ravishda bir xil
+  koordinatada ikki marta chizilgan false-bold gliflarni (`2200--mmaasshhqq`)
+  va ligatura ichidagi soxta bo'shliqni (`grafi ka`) olib tashlaydi.
+- **G3:** qolgan artefaktlar (`(cid:N)`, yumshoq defis, kirill ko'rinishidagi
+  lotin harflari, shrift ToUnicode xatosi: `ñ→c`, `ð→p`, `Ò→T`, `Õ→X`) ekstraktorda `fix_artifacts()` bilan tiklanadi; manba PDF
+  qayta yozilmaydi.
+- Tuzatishlar fan profilining `quality.notes` ida qayd etiladi, `evidence` va
+  savol matni **tuzatilgan** matndan olinadi.
+
+Holat (2026-11): barcha geografiya darsliklari shu rejimda o'qildi; 8-sinfda
+`(cid:3444)` va kirill homogliflari, 6-sinfda `(cid:39)` (`→`), 5-sinfda
+yumshoq defis uchradi. Ona tili darsliklari (5–11-sinf) `--repair-glyphs` bilan
+o'qildi: 6–9-sinf shrift xatosi `fix_artifacts()` da tuzatiladi, 11-sinfda
+urg'u belgilari (`diréktor`) olib tashlanadi.
+
 ---
 
 ## 9. Changelog
 
 | Versiya | Sana | O'zgarish |
 |---|---|---|
+| 2.5.0 | 2026-11-22 | **U10 — kitob data strukturasi**: har bir kitob arxetipiga mos `structure/structure.json` + `structure/chunks.jsonl` ga bo'linadi (qamrov, `char_start..char_end`, fakt teglari, keywordlar), fan bo'yicha `structure/index.json` yig'iladi. Yangi registr `content/schema/book_structure.json`, yangi vosita `build_book_structure.py`, G4b darvozasi. Maqsad: AI training, deep thinking va internet-research uchun tekshiriladigan manba formati. Geografiya: 313 chunk, qamrov 82–95%. |
+| 2.4.0 | 2026-11-22 | **Ona tili quvurga qo'shildi** (5–11-sinf, 7 darslik): `extract_ona_tili_facts.py` (7 fakt turi), `pdf_to_text.py --repair-glyphs`, `seed_templates` (614 seed). `skill_language` arxetipi darslik manbasida (`deviations`), R6 shrift/ligatura artefaktlariga kengaytirildi. |
+| 2.3.0 | 2026-11-22 | **Geografiya quvurga qo'shildi** (5–10-sinf, 6 darslik): `extract_geography_facts.py` (14 fakt turi, PDF jadval qatorlari), `data_interpretation` amaliyoti — 7 yo'nalish, `map_table` generatori. `pdf_to_text.py --drop-watermark` qo'shildi; yangi **R6** (suv belgisi va shrift artefaktlari). Geografiya `questions`, 9 savol shabloni (7 yo'nalishning hammasi savol beradi). |
+| 2.2.0 | 2026-11-21 | **Arxetip tizimi**: fan turlari (`content/schema/archetypes.json`), generatorlar registri, manba siyosatlari (`textbook`/`spec`/`original`), sertifikat turlari registri, U9, `deviations`, `--new-subject` / `--new-certificate` / `--coverage`. Barcha 11 katalog faniga profil. |
+| 2.2.0 | 2026-11-21 | 3 ta skan kitob OCR qilindi (8-sinf adabiyot, 6-sinf botanika, 8-sinf odam va salomatligi) — barcha 15 kitob quvurda. R2 fan turiga bog'landi: `fizika`/`kimyo` OCR kitoblardan savol qurmaydi, `biologiya`/`adabiyot` quradi. `ocr_pdf_book.py` ga `--resume` va sahifama-sahifa yozish qo'shildi. Savollar: biologiya 1 092, adabiyot 530. Testlar: 187. |
 | 2.1.0 | 2026-11-21 | Biologiya (22 fakt turi, 1 658 obyekt, 744 savol) va adabiyot (15 fakt turi, 2 272 obyekt, 460 savol) quvurga qo'shildi: `extract_biology_facts.py`, `extract_literature_facts.py`, `biologiya/reference/vitamins.json`, `adabiyot/reference/{genres,prosody}.json`. R1 ma'lumotnoma qoidasi vitamin/janr/nazm uchun ham amal qiladi. Testlar: 174. |
 | 2.0.0 | 2026-11-21 | Global shartnoma: U1–U8 invariants, fan/sertifikat profillari, status sikli, sifat darvozalari, o'zgartirish protokoli. R1–R5 saqlandi. `validate_structure.py` + testlar qo'shildi. |
 | 1.0.0 | 2026-11 | R1–R5 amaliyotdan yozildi (kimyo/tarix quvuri). |

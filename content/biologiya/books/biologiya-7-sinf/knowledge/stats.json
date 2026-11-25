@@ -6,14 +6,14 @@
  "topic_quality": "sections",
  "topics": 93,
  "pages": 206,
- "entities": 269,
+ "entities": 267,
  "entities_by_kind": {
   "application": 12,
   "biomolecule": 2,
   "disease": 4,
   "experiment": 2,
   "feeding": 54,
-  "figure": 74,
+  "figure": 72,
   "function": 1,
   "organelle": 7,
   "process": 2,
@@ -22,17 +22,17 @@
   "term": 26,
   "topic": 63
  },
- "relations": 206,
+ "relations": 204,
  "relations_by_type": {
-  "in_topic": 206
+  "in_topic": 204
  },
- "seeds": 191,
+ "seeds": 189,
  "seeds_by_template": {
-  "figure_caption": 74,
+  "figure_caption": 72,
   "section_title": 93,
   "term_definition": 24
  },
- "quiz_items": 74,
+ "quiz_items": 72,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
  "topics_covered": 63,

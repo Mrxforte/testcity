@@ -1,0 +1,49 @@
+{
+ "book": "10-sinf-geografiya",
+ "subject": "geografiya",
+ "grade": 10,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 36,
+ "pages": 158,
+ "entities": 581,
+ "entities_by_kind": {
+  "application": 27,
+  "climate": 6,
+  "event": 81,
+  "figure": 18,
+  "key_term": 3,
+  "process": 19,
+  "region": 23,
+  "section": 35,
+  "statistic": 137,
+  "table": 8,
+  "table_row": 51,
+  "task": 68,
+  "term": 69,
+  "topic": 36
+ },
+ "relations": 675,
+ "relations_by_type": {
+  "about_region": 77,
+  "application_of": 2,
+  "in_topic": 545,
+  "row_of": 51
+ },
+ "seeds": 297,
+ "seeds_by_template": {
+  "climate_zone": 2,
+  "figure_caption": 18,
+  "history_year": 53,
+  "process_name": 11,
+  "section_title": 36,
+  "statistic_value": 122,
+  "table_caption": 8,
+  "table_row_value": 21,
+  "term_definition": 26
+ },
+ "quiz_items": 94,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 36
+}

@@ -6,7 +6,7 @@
  "topic_quality": "sections",
  "topics": 17,
  "pages": 94,
- "entities": 159,
+ "entities": 156,
  "entities_by_kind": {
   "application": 34,
   "biomolecule": 4,
@@ -14,7 +14,7 @@
   "event": 4,
   "experiment": 14,
   "feeding": 7,
-  "figure": 50,
+  "figure": 47,
   "hormone": 1,
   "organelle": 9,
   "process": 4,
@@ -24,18 +24,18 @@
   "topic": 16,
   "vitamin": 2
  },
- "relations": 147,
+ "relations": 144,
  "relations_by_type": {
-  "in_topic": 143,
+  "in_topic": 140,
   "used_in": 4
  },
- "seeds": 71,
+ "seeds": 68,
  "seeds_by_template": {
-  "figure_caption": 50,
+  "figure_caption": 47,
   "section_title": 17,
   "term_definition": 4
  },
- "quiz_items": 50,
+ "quiz_items": 47,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
  "topics_covered": 16,

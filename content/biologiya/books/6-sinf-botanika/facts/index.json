@@ -2,5 +2,20 @@
  "book": "6-sinf-botanika",
  "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\biologiya\\books\\6-sinf-botanika\\source\\Biologiya.txt",
  "pages": 144,
- "kinds": {}
+ "kinds": {
+  "application": 30,
+  "biomolecule": 7,
+  "definition": 45,
+  "disease": 1,
+  "experiment": 17,
+  "feeding": 1,
+  "figure": 43,
+  "history": 2,
+  "lab_work": 1,
+  "organelle": 7,
+  "process": 8,
+  "role": 3,
+  "scientist": 2,
+  "section": 118
+ }
 }

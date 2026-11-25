@@ -1,0 +1,108 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-11-22",
+  "note": "Kitob struktura shartnomasi (RULES.md U10 / 3.8). Har bir kitob fan arxetipiga mos holda qatlamlarga bo'linadi: source -> facts -> knowledge -> structure. `structure/chunks.jsonl` — AI training, deep research va RAG uchun yagona o'qish formati; har bir chunk darslik sahifalariga va faktlarga qaytariladi.",
+  "layers": [
+    {
+      "code": "source",
+      "artifact": "source/<Nomi>.txt",
+      "summary": "<<<PAGE n>>> belgilari bilan to'liq matn (PDF o'rniga yagona manba)."
+    },
+    {
+      "code": "facts",
+      "artifact": "facts/<kind>.json",
+      "summary": "Strukturali faktlar: evidence + page bilan (kind_files yoki chapter_files)."
+    },
+    {
+      "code": "knowledge",
+      "artifact": "knowledge/*.jsonl",
+      "summary": "entities/relations/seeds — faktlar orasidagi bog'lanish va savollar."
+    },
+    {
+      "code": "structure",
+      "artifact": "structure/structure.json + structure/chunks.jsonl",
+      "summary": "Qamrov manifesti va AI uchun bo'laklar (chunk) indeksi."
+    }
+  ],
+  "chunk_units": {
+    "section": "Mavzu/§ sarlavhalari bo'yicha: title, chapter, page_start..page_end, char_start..char_end.",
+    "page_band": "Sarlavha yo'q kitoblarda belgilangan bet oynasi (band_pages)."
+  },
+  "archetypes": {
+    "fact_extraction": {
+      "chunk_unit": "section",
+      "band_pages": 8,
+      "min_page_coverage": 0.5,
+      "min_fact_kinds": 5
+    },
+    "problem_solving": {
+      "chunk_unit": "section",
+      "band_pages": 8,
+      "min_page_coverage": 0.4,
+      "min_fact_kinds": 4
+    },
+    "skill_language": {
+      "chunk_unit": "section",
+      "band_pages": 6,
+      "min_page_coverage": 0.4,
+      "min_fact_kinds": 3
+    },
+    "data_interpretation": {
+      "chunk_unit": "section",
+      "band_pages": 8,
+      "min_page_coverage": 0.5,
+      "min_fact_kinds": 5
+    }
+  },
+  "structure_record": {
+    "required": [
+      "book",
+      "subject",
+      "archetype",
+      "grade",
+      "source",
+      "layers",
+      "chunks",
+      "coverage",
+      "training"
+    ],
+    "coverage_fields": [
+      "page_coverage",
+      "fact_kind_coverage"
+    ],
+    "ready_rule": "page_coverage >= min_page_coverage va facts.kinds_total >= min_fact_kinds"
+  },
+    "chunk_record": {
+    "required": [
+      "id",
+      "book",
+      "subject",
+      "archetype",
+      "grade",
+      "unit",
+      "title",
+      "page_start",
+      "page_end",
+      "char_start",
+      "char_end",
+      "facts",
+      "keywords"
+    ],
+    "optional": [
+      "research"
+    ],
+    "text_field": "text",
+    "text_note": "`--no-text` bilan yozilsa matn saqlanmaydi: app `source` faylidan char_start..char_end orqali kesib oladi.",
+    "fact_link": "`facts` — chunkdagi fakt turlari bo'yicha son; `keywords` — o'sha faktlardan olingan qidiruv kalitlari.",
+    "research_note": "`research.queries` — shu bo'lak bo'yicha internet-research/deep thinking uchun tayyor qidiruv so'rovlari (deterministik)."
+  },
+  "training_record": {
+    "note": "Model o'qitish uchun yozuv: instruction/target emas, manba konteksti. Har bir namuna chunk + unga bog'langan faktlar (evidence, page) dan yig'iladi.",
+    "fields": {
+      "input": "chunk.text (yoki source slice)",
+      "context": "chunk.title, chapter, page_start, page_end, keywords",
+      "labels": "chunk.facts — qaysi fakt turlari borligi; seedlar knowledge/seeds.jsonl dan ulanadi",
+      "provenance": "book, subject, archetype, grade, char_start, char_end"
+    }
+  }
+}

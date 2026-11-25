@@ -6,7 +6,7 @@
  "topic_quality": "sections",
  "topics": 83,
  "pages": 190,
- "entities": 306,
+ "entities": 303,
  "entities_by_kind": {
   "application": 30,
   "biomolecule": 15,
@@ -15,7 +15,7 @@
   "event": 16,
   "experiment": 20,
   "feeding": 3,
-  "figure": 16,
+  "figure": 13,
   "function": 7,
   "hormone": 2,
   "law": 8,
@@ -27,20 +27,20 @@
   "topic": 59,
   "vitamin": 2
  },
- "relations": 248,
+ "relations": 245,
  "relations_by_type": {
-  "in_topic": 243,
+  "in_topic": 240,
   "proved_by": 4,
   "used_in": 1
  },
- "seeds": 149,
+ "seeds": 146,
  "seeds_by_template": {
-  "figure_caption": 16,
+  "figure_caption": 13,
   "law_scientist": 4,
   "section_title": 83,
   "term_definition": 46
  },
- "quiz_items": 17,
+ "quiz_items": 14,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
  "topics_covered": 59,

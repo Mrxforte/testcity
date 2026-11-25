@@ -1,7 +1,7 @@
 {
   "code": "adabiyot",
   "name": "Adabiyot",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "updated": "2026-11-21",
   "status": "questions",
   "category": "humanities",
@@ -40,9 +40,7 @@
       "book"
     ],
     "evidence_min_chars": 12,
-    "blocked_quality": [
-      "ocr"
-    ]
+    "blocked_quality": []
   },
   "fact_kinds": {
     "author": {
@@ -255,10 +253,13 @@
     ]
   },
   "quality": {
-    "ocr_books": [],
+    "ocr_books": [
+      "8-sinf-adabiyot"
+    ],
     "notes": [
       "Graf va seeds qurilgan; `active` uchun sifat qarzlari yopilishi kerak.",
-      "Ba'zi kitoblarda `source/topics.json` yo'q (matn bo'linmagan) — profil `source_requirements.topics=false`."
+      "Ba'zi kitoblarda `source/topics.json` yo'q (matn bo'linmagan) — profil `source_requirements.topics=false`.",
+      "8-sinf-adabiyot 350 dpi emas, 150 dpi RapidOCR bilan o'qildi; asar nomlari `<...>` ko'rinishida keladi va ekstraktor buni ham qabul qiladi (R2: nasriy fan)."
     ]
   },
   "change_log": [
@@ -276,6 +277,11 @@
       "version": "1.1.0",
       "date": "2026-11-21",
       "change": "Arxetip `fact_extraction` va generatorlar registrga bog'landi (RULES.md 3.5-3.6)."
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-21",
+      "change": "8-sinf skan OCR qilindi va quvurga ulandi."
     }
   ]
 }
