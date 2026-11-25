@@ -1,0 +1,196 @@
+{
+ "book": "5-sinf-informatika",
+ "kind": "unit",
+ "count": 21,
+ "items": [
+  {
+   "kind": "unit",
+   "page": 8,
+   "evidence": "90–120 gradus oralig'ida bo'lishi maqsadga muvofiq;",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "120",
+   "unit": "gradus"
+  },
+  {
+   "kind": "unit",
+   "page": 9,
+   "evidence": "2. 50–60 cm, 90–120 gradus, 2–3 soat sonlari bilan bog'liq qoidalarni eslang va yozib oling.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "120",
+   "unit": "gradus"
+  },
+  {
+   "kind": "unit",
+   "page": 16,
+   "evidence": "Masalan: 3 752 sonini 6 901 ga ko'paytirish amaliga inson 1 minut vaqtini sarflasa,",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "1",
+   "unit": "minut"
+  },
+  {
+   "kind": "unit",
+   "page": 21,
+   "evidence": "1 bayt = 8 bit l",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "1",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 21,
+   "evidence": "1 Кb (kilobayt) = 1024 bayt",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "1024",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 21,
+   "evidence": "1 Gb (gigabayt) = 1024 Мb r",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "1",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 21,
+   "evidence": "1 Тb (terabayt) = 1024 Gb o",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "1024",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 21,
+   "evidence": "1 bayt — klaviaturadad terilgan 1 ta belgi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "1",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 21,
+   "evidence": "3 Gbayt — 1 soat davom etadigan yuqori",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "1",
+   "unit": "soat"
+  },
+  {
+   "kind": "unit",
+   "page": 22,
+   "evidence": "1. Agar, G harfi 1100 0000 = 8 bit yoki 1 baytga teng bo'lsa, GUL so'zi necha bit va baytga",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "8",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 22,
+   "evidence": "1 bayt + 1 bayt + 1 bayt = 3 bayt yoki 8 bit + 8 bit + 8 bit = 24 bit.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "1",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 22,
+   "evidence": "Javob: 3 bayt yoki 24 bit. l",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "3",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 22,
+   "evidence": "1 ta belgi = 1 bayt. r",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "1",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 22,
+   "evidence": "1 ta satr = 60 ta belgi = 60 bayt. o",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "60",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 22,
+   "evidence": "1 ta sahifa = 40 ta satr = 40 × 60 = 2400 bayt.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "2400",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 22,
+   "evidence": "160 ta sahifa = 160 × 2400 bayt = 384 000 bayt : 1024 = 375 kbayt.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "2400",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 22,
+   "evidence": "Javob: 384 000 bayt; 375 kbayt.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "384000",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 24,
+   "evidence": "ha) 5 bayt = … bit; d) 4 Мbayt = … кbayt;",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "5",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 24,
+   "evidence": "b) 16 bit = … bayt; e) 2048 Кbayt = … Мbayt.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "16",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 53,
+   "evidence": "h 1 dyuym = 25,4 mm",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "25,4",
+   "unit": "mm"
+  },
+  {
+   "kind": "unit",
+   "page": 71,
+   "evidence": "– 0,3 mm orasidagi kattalikda bo'ladi va unda 3 ta rang",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "value": "0,3",
+   "unit": "mm"
+  }
+ ]
+}

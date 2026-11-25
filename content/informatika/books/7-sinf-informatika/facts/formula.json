@@ -1,0 +1,217 @@
+{
+ "book": "7-sinf-informatika",
+ "kind": "formula",
+ "count": 21,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 2,
+   "evidence": "UO'T: 004=512.133(075.3)",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "UO'T: 004=512.133(075.3)",
+   "lhs": "UO'T: 004",
+   "rhs": "512.133(075.3)"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "7 =111 , 15 =1111 ekanligini bilamiz.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "7 =111 , 15 =1111 ekanligini bilamiz.",
+   "lhs": "7",
+   "rhs": "111 , 15 =1111 ekanligini bilamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "a) 101–11=11 b) 111010+10=111100 d) 11100+11=100111",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "a) 101–11=11 b) 111010+10=111100 d) 11100+11=100111",
+   "lhs": "a) 101–11",
+   "rhs": "11 b) 111010+10=111100 d) 11100+11=100111"
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "h) 110011,001–1,011 = i) 1110,01+1,01=111110 j)11001,1–110,11 =",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "h) 110011,001–1,011 = i) 1110,01+1,01=111110 j)11001,1–110,11 =",
+   "lhs": "h) 110011,001–1,011",
+   "rhs": "i) 1110,01+1,01=111110 j)11001,1–110,11 ="
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "k) 1010 . 1110=10101100 l) 100,101–1,010=11,011 m)110100–1101=100",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "k) 1010 . 1110=10101100 l) 100,101–1,010=11,011 m)110100–1101=100",
+   "lhs": "k) 1010 . 1110",
+   "rhs": "10101100 l) 100,101–1,010=11,011 m)110100–1101=100"
+  },
+  {
+   "kind": "formula",
+   "page": 33,
+   "evidence": "7. 20B =2.122+0.121+B.120=2.144+11.1=288+11=299 .",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "7. 20B =2.122+0.121+B.120=2.144+11.1=288+11=299 .",
+   "lhs": "7. 20B",
+   "rhs": "2.122+0.121+B.120=2.144+11.1=288+11=299 ."
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "A=10 564 _47 12 9 496 _31 16",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "A=10 564 _47 12 9 496 _31 16",
+   "lhs": "A",
+   "rhs": "10 564 _47 12 9 496 _31 16"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "9 36 3 B=11 16 1",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "9 36 3 B=11 16 1",
+   "lhs": "9 36 3 B",
+   "rhs": "11 16 1"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "6886 =3B9A 8121 =1FB9",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "6886 =3B9A 8121 =1FB9",
+   "lhs": "6886",
+   "rhs": "3B9A 8121 =1FB9"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "515025 =41273 =15A2B 114 =214 =21221",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "515025 =41273 =15A2B 114 =214 =21221",
+   "lhs": "515025",
+   "rhs": "41273 =15A2B 114 =214 =21221"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "B=11 3172 _244 13 1 69 _23 3",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "B=11 3172 _244 13 1 69 _23 3",
+   "lhs": "B",
+   "rhs": "11 3172 _244 13 1 69 _23 3"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "A=10 13 1 2 6 2",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "A=10 13 1 2 6 2",
+   "lhs": "A",
+   "rhs": "10 13 1 2 6 2"
+  },
+  {
+   "kind": "formula",
+   "page": 39,
+   "evidence": "1petabayt=1Pb=1024Tb=210Tb=250bayt=1125899906842624bayt.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "1petabayt=1Pb=1024Tb=210Tb=250bayt=1125899906842624bayt.",
+   "lhs": "1petabayt",
+   "rhs": "1Pb=1024Tb=210Tb=250bayt=1125899906842624bayt."
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "Yechim: Tasvir o'lchami 10 sm·15 sm=4 dyuym·6 dyuym=24",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "Yechim: Tasvir o'lchami 10 sm·15 sm=4 dyuym·6 dyuym=24",
+   "lhs": "Yechim: Tasvir o'lchami 10 sm·15 sm",
+   "rhs": "4 dyuym·6 dyuym=24"
+  },
+  {
+   "kind": "formula",
+   "page": 43,
+   "evidence": "75 · 30 = 2250 ta.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "75 · 30 = 2250 ta.",
+   "lhs": "75 · 30",
+   "rhs": "2250 ta."
+  },
+  {
+   "kind": "formula",
+   "page": 43,
+   "evidence": "2250 · 250 = 562500 ta.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "2250 · 250 = 562500 ta.",
+   "lhs": "2250 · 250",
+   "rhs": "562500 ta."
+  },
+  {
+   "kind": "formula",
+   "page": 49,
+   "evidence": "MOdulyator + DEModulyator = MODEM.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "MOdulyator + DEModulyator = MODEM.",
+   "lhs": "MOdulyator + DEModulyator",
+   "rhs": "MODEM."
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "ga o'tkazing: 8710=?",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "ga o'tkazing: 8710=?",
+   "lhs": "ga o'tkazing: 8710",
+   "rhs": "?"
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "ga o'tkazing: 9010=?",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "ga o'tkazing: 9010=?",
+   "lhs": "ga o'tkazing: 9010",
+   "rhs": "?"
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "UO'T: 004=512.133(075.3)",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "UO'T: 004=512.133(075.3)",
+   "lhs": "UO'T: 004",
+   "rhs": "512.133(075.3)"
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "UO'T: 004=512.133(075.3)",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "expression": "UO'T: 004=512.133(075.3)",
+   "lhs": "UO'T: 004",
+   "rhs": "512.133(075.3)"
+  }
+ ]
+}

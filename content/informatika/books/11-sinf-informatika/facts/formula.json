@@ -1,0 +1,687 @@
+{
+ "book": "11-sinf-informatika",
+ "kind": "formula",
+ "count": 68,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 5,
+   "evidence": "Diqqat=(cid:1166) asosiy faktlar va muhim jihatlar haqida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "Diqqat=(cid:1166) asosiy faktlar va muhim jihatlar haqida",
+   "lhs": "Diqqat",
+   "rhs": "(cid:1166) asosiy faktlar va muhim jihatlar haqida"
+  },
+  {
+   "kind": "formula",
+   "page": 113,
+   "evidence": "2 5 6 =A2 + B2",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "2 5 6 =A2 + B2",
+   "lhs": "2 5 6",
+   "rhs": "A2 + B2"
+  },
+  {
+   "kind": "formula",
+   "page": 120,
+   "evidence": "(cid:1755)'Data source'=B4",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "(cid:1755)'Data source'=B4",
+   "lhs": "(cid:1755)'Data source'",
+   "rhs": "B4"
+  },
+  {
+   "kind": "formula",
+   "page": 120,
+   "evidence": "(cid:1755)'Data source'=B4(cid:1187)C15",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "(cid:1755)'Data source'=B4(cid:1187)C15",
+   "lhs": "(cid:1755)'Data source'",
+   "rhs": "B4(cid:1187)C15"
+  },
+  {
+   "kind": "formula",
+   "page": 127,
+   "evidence": "7. 'Ticket Categories'=A1:B5 diapazoni o'rniga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "7. 'Ticket Categories'=A1:B5 diapazoni o'rniga",
+   "lhs": "7. 'Ticket Categories'",
+   "rhs": "A1:B5 diapazoni o'rniga"
+  },
+  {
+   "kind": "formula",
+   "page": 164,
+   "evidence": "Avtomobil >=50000 Kamida 50 000 kilometr",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "Avtomobil >=50000 Kamida 50 000 kilometr",
+   "lhs": "Avtomobil >",
+   "rhs": "50000 Kamida 50 000 kilometr"
+  },
+  {
+   "kind": "formula",
+   "page": 164,
+   "evidence": "Kengligi <=50 Kengligi 50 mm",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "Kengligi <=50 Kengligi 50 mm",
+   "lhs": "Kengligi <",
+   "rhs": "50 Kengligi 50 mm"
+  },
+  {
+   "kind": "formula",
+   "page": 258,
+   "evidence": "(cid:27)avf = imkoniyat × ta'sir",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "(cid:27)avf = imkoniyat × ta'sir",
+   "lhs": "(cid:27)avf",
+   "rhs": "imkoniyat × ta'sir"
+  },
+  {
+   "kind": "formula",
+   "page": 314,
+   "evidence": "var answer = confi rm (\"OK to",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var answer = confi rm (\"OK to",
+   "lhs": "var answer",
+   "rhs": "confi rm (\"OK to"
+  },
+  {
+   "kind": "formula",
+   "page": 314,
+   "evidence": "if answer == true {",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "if answer == true {",
+   "lhs": "if answer",
+   "rhs": "= true {"
+  },
+  {
+   "kind": "formula",
+   "page": 314,
+   "evidence": "var answer = prompt(\"What day is",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var answer = prompt(\"What day is",
+   "lhs": "var answer",
+   "rhs": "prompt(\"What day is"
+  },
+  {
+   "kind": "formula",
+   "page": 315,
+   "evidence": "19.01 Task 1; age = 18;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "19.01 Task 1; age = 18;",
+   "lhs": "19.01 Task 1; age",
+   "rhs": "18;"
+  },
+  {
+   "kind": "formula",
+   "page": 315,
+   "evidence": "haqida konsolga xabar chiqaruvchi buyruq score = 12.4",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "haqida konsolga xabar chiqaruvchi buyruq score = 12.4",
+   "lhs": "haqida konsolga xabar chiqaruvchi buyruq score",
+   "rhs": "12.4"
+  },
+  {
+   "kind": "formula",
+   "page": 315,
+   "evidence": "address = '24",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "address = '24",
+   "lhs": "address",
+   "rhs": "'24"
+  },
+  {
+   "kind": "formula",
+   "page": 315,
+   "evidence": "Boolean To'g'ri yoki (cid:27)ato correct = true",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "Boolean To'g'ri yoki (cid:27)ato correct = true",
+   "lhs": "Boolean To'g'ri yoki (cid:27)ato correct",
+   "rhs": "true"
+  },
+  {
+   "kind": "formula",
+   "page": 316,
+   "evidence": "var fi rstNumber = 10;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var fi rstNumber = 10;",
+   "lhs": "var fi rstNumber",
+   "rhs": "10;"
+  },
+  {
+   "kind": "formula",
+   "page": 316,
+   "evidence": "var secondNumber = 20;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var secondNumber = 20;",
+   "lhs": "var secondNumber",
+   "rhs": "20;"
+  },
+  {
+   "kind": "formula",
+   "page": 316,
+   "evidence": "var result = fi rstNumber +",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var result = fi rstNumber +",
+   "lhs": "var result",
+   "rhs": "fi rstNumber +"
+  },
+  {
+   "kind": "formula",
+   "page": 316,
+   "evidence": "var age = 0;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var age = 0;",
+   "lhs": "var age",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 316,
+   "evidence": ">= ...dan katta 5 >= 6;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": ">= ...dan katta 5 >= 6;",
+   "lhs": ">",
+   "rhs": "...dan katta 5 >= 6;"
+  },
+  {
+   "kind": "formula",
+   "page": 316,
+   "evidence": "<= ...dan kichik 5 <= 6;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "<= ...dan kichik 5 <= 6;",
+   "lhs": "<",
+   "rhs": "...dan kichik 5 <= 6;"
+  },
+  {
+   "kind": "formula",
+   "page": 316,
+   "evidence": "+ Qo'shish x = 1 + 2;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "+ Qo'shish x = 1 + 2;",
+   "lhs": "+ Qo'shish x",
+   "rhs": "1 + 2;"
+  },
+  {
+   "kind": "formula",
+   "page": 316,
+   "evidence": "- Ayirish x = 5 – 1;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "- Ayirish x = 5 – 1;",
+   "lhs": "- Ayirish x",
+   "rhs": "5 – 1;"
+  },
+  {
+   "kind": "formula",
+   "page": 316,
+   "evidence": "* Ko'paytirish x = 2 * 3; nomi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "* Ko'paytirish x = 2 * 3; nomi",
+   "lhs": "* Ko'paytirish x",
+   "rhs": "2 * 3; nomi"
+  },
+  {
+   "kind": "formula",
+   "page": 316,
+   "evidence": "/ Bo'lish x = 10 / 3; shartning",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "/ Bo'lish x = 10 / 3; shartning",
+   "lhs": "/ Bo'lish x",
+   "rhs": "10 / 3; shartning"
+  },
+  {
+   "kind": "formula",
+   "page": 317,
+   "evidence": "num2 = 5. Mazkur raqamlar yordamida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "num2 = 5. Mazkur raqamlar yordamida",
+   "lhs": "num2",
+   "rhs": "5. Mazkur raqamlar yordamida"
+  },
+  {
+   "kind": "formula",
+   "page": 317,
+   "evidence": "substring Har(cid:1943) arni startLetter word = \"Hello World\";",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "substring Har(cid:1943) arni startLetter word = \"Hello World\";",
+   "lhs": "substring Har(cid:1943) arni startLetter word",
+   "rhs": "\"Hello World\";"
+  },
+  {
+   "kind": "formula",
+   "page": 317,
+   "evidence": "(\"string\", ikkinchi satr bilan almashtiradi. newW = word.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "(\"string\", ikkinchi satr bilan almashtiradi. newW = word.",
+   "lhs": "(\"string\", ikkinchi satr bilan almashtiradi. newW",
+   "rhs": "word."
+  },
+  {
+   "kind": "formula",
+   "page": 317,
+   "evidence": "concat Almashtirish string1 word1 = \"Hello\"';",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "concat Almashtirish string1 word1 = \"Hello\"';",
+   "lhs": "concat Almashtirish string1 word1",
+   "rhs": "\"Hello\"';"
+  },
+  {
+   "kind": "formula",
+   "page": 317,
+   "evidence": "fi nal = word1.concat(word1, space,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "fi nal = word1.concat(word1, space,",
+   "lhs": "fi nal",
+   "rhs": "word1.concat(word1, space,"
+  },
+  {
+   "kind": "formula",
+   "page": 318,
+   "evidence": "fi nal = word1 + space + word2;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "fi nal = word1 + space + word2;",
+   "lhs": "fi nal",
+   "rhs": "word1 + space + word2;"
+  },
+  {
+   "kind": "formula",
+   "page": 318,
+   "evidence": "fi nal = word.toUpperCase();",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "fi nal = word.toUpperCase();",
+   "lhs": "fi nal",
+   "rhs": "word.toUpperCase();"
+  },
+  {
+   "kind": "formula",
+   "page": 318,
+   "evidence": "toLowerCase() Stringda kichik harfni joriy word = \"Hello\";",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "toLowerCase() Stringda kichik harfni joriy word = \"Hello\";",
+   "lhs": "toLowerCase() Stringda kichik harfni joriy word",
+   "rhs": "\"Hello\";"
+  },
+  {
+   "kind": "formula",
+   "page": 318,
+   "evidence": "fi nal = word.toLowerCase();",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "fi nal = word.toLowerCase();",
+   "lhs": "fi nal",
+   "rhs": "word.toLowerCase();"
+  },
+  {
+   "kind": "formula",
+   "page": 318,
+   "evidence": "charAt(number) Satrdagi belgini at location word = \"Hello\";",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "charAt(number) Satrdagi belgini at location word = \"Hello\";",
+   "lhs": "charAt(number) Satrdagi belgini at location word",
+   "rhs": "\"Hello\";"
+  },
+  {
+   "kind": "formula",
+   "page": 318,
+   "evidence": "number letter = word.charAt(4);",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "number letter = word.charAt(4);",
+   "lhs": "number letter",
+   "rhs": "word.charAt(4);"
+  },
+  {
+   "kind": "formula",
+   "page": 318,
+   "evidence": "var count = 0; //bu raqam faqat",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var count = 0; //bu raqam faqat",
+   "lhs": "var count",
+   "rhs": "0; //bu raqam faqat"
+  },
+  {
+   "kind": "formula",
+   "page": 319,
+   "evidence": "var arrayLength = colours.length; } else {",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var arrayLength = colours.length; } else {",
+   "lhs": "var arrayLength",
+   "rhs": "colours.length; } else {"
+  },
+  {
+   "kind": "formula",
+   "page": 319,
+   "evidence": "If buyrug(cid:1802)i number = 5;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "If buyrug(cid:1802)i number = 5;",
+   "lhs": "If buyrug(cid:1802)i number",
+   "rhs": "5;"
+  },
+  {
+   "kind": "formula",
+   "page": 319,
+   "evidence": "message = \"It was none of",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "message = \"It was none of",
+   "lhs": "message",
+   "rhs": "\"It was none of"
+  },
+  {
+   "kind": "formula",
+   "page": 320,
+   "evidence": "var fi lm = {title:\"The House\",",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var fi lm = {title:\"The House\",",
+   "lhs": "var fi lm",
+   "rhs": "{title:\"The House\","
+  },
+  {
+   "kind": "formula",
+   "page": 320,
+   "evidence": "while(count <= 12){",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "while(count <= 12){",
+   "lhs": "while(count <",
+   "rhs": "12){"
+  },
+  {
+   "kind": "formula",
+   "page": 320,
+   "evidence": "for (count = 0; count < 10; count++)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "for (count = 0; count < 10; count++)",
+   "lhs": "for (count",
+   "rhs": "0; count < 10; count++)"
+  },
+  {
+   "kind": "formula",
+   "page": 320,
+   "evidence": "total = total + total;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "total = total + total;",
+   "lhs": "total",
+   "rhs": "total + total;"
+  },
+  {
+   "kind": "formula",
+   "page": 321,
+   "evidence": "var check = true;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var check = true;",
+   "lhs": "var check",
+   "rhs": "true;"
+  },
+  {
+   "kind": "formula",
+   "page": 321,
+   "evidence": "while(check = true){ • natijani chiqaradi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "while(check = true){ • natijani chiqaradi.",
+   "lhs": "while(check",
+   "rhs": "true){ • natijani chiqaradi."
+  },
+  {
+   "kind": "formula",
+   "page": 321,
+   "evidence": "var result = addNums (2,3);",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var result = addNums (2,3);",
+   "lhs": "var result",
+   "rhs": "addNums (2,3);"
+  },
+  {
+   "kind": "formula",
+   "page": 321,
+   "evidence": "var count = 0;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var count = 0;",
+   "lhs": "var count",
+   "rhs": "0;"
+  },
+  {
+   "kind": "formula",
+   "page": 321,
+   "evidence": "while(count <= 12);",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "while(count <= 12);",
+   "lhs": "while(count <",
+   "rhs": "12);"
+  },
+  {
+   "kind": "formula",
+   "page": 322,
+   "evidence": "var numbers = [10, 20, 30, 40,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var numbers = [10, 20, 30, 40,",
+   "lhs": "var numbers",
+   "rhs": "[10, 20, 30, 40,"
+  },
+  {
+   "kind": "formula",
+   "page": 322,
+   "evidence": "var someCheck = numbers.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var someCheck = numbers.",
+   "lhs": "var someCheck",
+   "rhs": "numbers."
+  },
+  {
+   "kind": "formula",
+   "page": 322,
+   "evidence": "return (item == 10); some(equalTen);",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "return (item == 10); some(equalTen);",
+   "lhs": "return (item",
+   "rhs": "= 10); some(equalTen);"
+  },
+  {
+   "kind": "formula",
+   "page": 322,
+   "evidence": "var everyCheck = numbers.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var everyCheck = numbers.",
+   "lhs": "var everyCheck",
+   "rhs": "numbers."
+  },
+  {
+   "kind": "formula",
+   "page": 322,
+   "evidence": "return (item <= 35);",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "return (item <= 35);",
+   "lhs": "return (item <",
+   "rhs": "35);"
+  },
+  {
+   "kind": "formula",
+   "page": 322,
+   "evidence": "var filterArray = numbers.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var filterArray = numbers.",
+   "lhs": "var filterArray",
+   "rhs": "numbers."
+  },
+  {
+   "kind": "formula",
+   "page": 322,
+   "evidence": "index, array){ item = item + 1;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "index, array){ item = item + 1;",
+   "lhs": "index, array){ item",
+   "rhs": "item + 1;"
+  },
+  {
+   "kind": "formula",
+   "page": 323,
+   "evidence": "if(x<=10) throw \"less than 11\";",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "if(x<=10) throw \"less than 11\";",
+   "lhs": "if(x<",
+   "rhs": "10) throw \"less than 11\";"
+  },
+  {
+   "kind": "formula",
+   "page": 323,
+   "evidence": "message.innerHTML= e;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "message.innerHTML= e;",
+   "lhs": "message.innerHTML",
+   "rhs": "e;"
+  },
+  {
+   "kind": "formula",
+   "page": 323,
+   "evidence": "item = item + 1;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "item = item + 1;",
+   "lhs": "item",
+   "rhs": "item + 1;"
+  },
+  {
+   "kind": "formula",
+   "page": 323,
+   "evidence": "var mapArray = numbers. \"less",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var mapArray = numbers. \"less",
+   "lhs": "var mapArray",
+   "rhs": "numbers. \"less"
+  },
+  {
+   "kind": "formula",
+   "page": 323,
+   "evidence": "<button onclick=\"outputMessage()\">Press",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "<button onclick=\"outputMessage()\">Press",
+   "lhs": "<button onclick",
+   "rhs": "\"outputMessage()\">Press"
+  },
+  {
+   "kind": "formula",
+   "page": 324,
+   "evidence": "var obj = document.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var obj = document.",
+   "lhs": "var obj",
+   "rhs": "document."
+  },
+  {
+   "kind": "formula",
+   "page": 324,
+   "evidence": "Ochiluvchi ro(cid:1802)yxat id=\"purple\">Purple<br>",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "Ochiluvchi ro(cid:1802)yxat id=\"purple\">Purple<br>",
+   "lhs": "Ochiluvchi ro(cid:1802)yxat id",
+   "rhs": "\"purple\">Purple<br>"
+  },
+  {
+   "kind": "formula",
+   "page": 324,
+   "evidence": "var colour = document.forms[0];",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var colour = document.forms[0];",
+   "lhs": "var colour",
+   "rhs": "document.forms[0];"
+  },
+  {
+   "kind": "formula",
+   "page": 324,
+   "evidence": "for(i=0; i<3; i++){ //loop through",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "for(i=0; i<3; i++){ //loop through",
+   "lhs": "for(i",
+   "rhs": "0; i<3; i++){ //loop through"
+  },
+  {
+   "kind": "formula",
+   "page": 325,
+   "evidence": "var answer = prompt(\"What day is",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "var answer = prompt(\"What day is",
+   "lhs": "var answer",
+   "rhs": "prompt(\"What day is"
+  },
+  {
+   "kind": "formula",
+   "page": 351,
+   "evidence": "4. Maydon kalkulyatori, uzunlik =, kenglik=,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "4. Maydon kalkulyatori, uzunlik =, kenglik=,",
+   "lhs": "4. Maydon kalkulyatori, uzunlik",
+   "rhs": ", kenglik=,"
+  },
+  {
+   "kind": "formula",
+   "page": 370,
+   "evidence": "Kalit: GI = Getty Images",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "expression": "Kalit: GI = Getty Images",
+   "lhs": "Kalit: GI",
+   "rhs": "Getty Images"
+  }
+ ]
+}

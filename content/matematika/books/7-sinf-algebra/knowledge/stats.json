@@ -1,0 +1,34 @@
+{
+ "book": "7-sinf-algebra",
+ "subject": "matematika",
+ "grade": 7,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 24,
+ "pages": 185,
+ "entities": 541,
+ "entities_by_kind": {
+  "figure": 31,
+  "formula": 317,
+  "rule": 8,
+  "section": 24,
+  "term": 23,
+  "theorem": 5,
+  "topic": 24,
+  "unit": 109
+ },
+ "relations": 540,
+ "relations_by_type": {
+  "defined_in": 23,
+  "in_topic": 517
+ },
+ "seeds": 46,
+ "seeds_by_template": {
+  "definition_term": 23,
+  "term_definition": 23
+ },
+ "quiz_items": 2140,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 24
+}

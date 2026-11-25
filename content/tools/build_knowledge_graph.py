@@ -36,6 +36,18 @@ DEFAULT_BIO_SUBJECT = "biologiya"
 DEFAULT_LIT_SUBJECT = "adabiyot"
 DEFAULT_GEO_SUBJECT = "geografiya"
 DEFAULT_ONA_SUBJECT = "ona-tili"
+DEFAULT_MATH_SUBJECT = "matematika"
+DEFAULT_INFO_SUBJECT = "informatika"
+DEFAULT_ENG_SUBJECT = "ingliz-tili"
+DEFAULT_RUS_SUBJECT = "rus-tili"
+# Subjects whose books are split into `section` facts by extract_structural_facts.py.
+PROBLEM_SUBJECTS = (DEFAULT_MATH_SUBJECT, DEFAULT_INFO_SUBJECT)
+LANGUAGE_SUBJECTS = (DEFAULT_ENG_SUBJECT, DEFAULT_RUS_SUBJECT)
+SECTION_SUBJECTS = (DEFAULT_BIO_SUBJECT, DEFAULT_LIT_SUBJECT, DEFAULT_GEO_SUBJECT,
+                    DEFAULT_ONA_SUBJECT) + PROBLEM_SUBJECTS + LANGUAGE_SUBJECTS
+# A source where >2% of characters are control codes comes from a font without a
+# ToUnicode map (glyph indexes, not letters). OCR is required first (RULES.md G1).
+GLYPH_CONTROL_RATIO = 0.02
 OCR_BOOKS = (
     "8-sinf_Fizika", "9-sinf_Fizika", "10-sinf_Kimyo", "11-sinf_Kimyo",
     "8-sinf-adabiyot", "6-sinf-botanika", "8-sinf-odam-va-uning-salomatligi",
@@ -47,6 +59,10 @@ SOURCE_NAMES = {
     "adabiyot": "Adabiyot.txt",
     "geografiya": "Geografiya.txt",
     "ona-tili": "Ona_tili.txt",
+    "matematika": "Matematika.txt",
+    "informatika": "Informatika.txt",
+    "ingliz-tili": "Ingliz-tili.txt",
+    "rus-tili": "Rus-tili.txt",
 }
 INCLUDE_OCR_SEEDS = False
 # OCR corrupts formulas and symbols, so formula subjects never build questions
@@ -115,6 +131,17 @@ SUPERSCRIPT = str.maketrans("\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2
 
 def clean(text: str) -> str:
     return re.sub(r"\s+", " ", str(text)).strip()
+
+
+class BrokenSource(RuntimeError):
+    """The book's text layer is glyph indexes; OCR must run before any graph build."""
+
+
+def glyph_control_ratio(text: str) -> float:
+    if not text:
+        return 0.0
+    control = sum(1 for char in text if ord(char) < 32 and char not in "\n\r\t")
+    return control / len(text)
 
 
 def slug(text: str, limit: int = 48) -> str:
@@ -2078,6 +2105,288 @@ def build_ona_tili_seeds(graph: Graph, facts: dict[str, list[dict]]) -> list[dic
     return seeds
 
 
+# --------------------------------------------------------------------------- #
+# problem_solving (matematika, informatika) and skill_language (ingliz/rus tili)
+# --------------------------------------------------------------------------- #
+PAGE_BAND_TITLE = re.compile(r"^\d+\s*[\u2013-]\s*\d+-betlar$")
+GENERIC_RULE_NAMES = {
+    "qoida", "qoidasi", "xossa", "xossasi", "teorema", "aksioma", "algoritm",
+    "qonuniyat", "nisbat", "natija", "buyruq", "dastur", "operator", "funksiya",
+    "rule", "sentence", "grammar",
+}
+PROBLEM_ENTITY_SPECS = (
+    ("definition", "term", "term", ("definition",)),
+    ("rule", "rule", "statement", ("statement",)),
+    ("formula", "formula", "expression", ("lhs", "rhs")),
+    ("theorem", "theorem", "statement", ("statement",)),
+    ("algorithm", "algorithm", "statement", ("statement",)),
+    ("command", "command", "statement", ("statement",)),
+    ("figure", "figure", "caption", ("caption",)),
+)
+LANGUAGE_ENTITY_SPECS = (
+    ("vocabulary", "vocabulary", "word", ("translation",)),
+    ("grammar_rule", "rule", "rule", ("statement",)),
+    ("phrase", "phrase", "phrase", ()),
+    ("passage", "passage", "prompt", ()),
+    ("dialogue", "dialogue", "line", ()),
+    ("exercise", "exercise", "task", ()),
+    ("figure", "figure", "caption", ("caption",)),
+    ("caption", "caption", "text", ()),
+)
+
+
+def readable(text: str, minimum: int = 3) -> bool:
+    """Text that is actual letters, not glyph indexes and not just punctuation."""
+    body = clean(text)
+    if len(body) < minimum or glyph_control_ratio(body) > GLYPH_CONTROL_RATIO:
+        return False
+    return sum(1 for char in body if char.isalpha()) >= 2
+
+
+def add_sections(graph: Graph, facts: dict[str, list[dict]], page_map) -> None:
+    for item in facts.get("section", []):
+        title = clean(item.get("title", ""))
+        if len(title) < 3 or not isinstance(item.get("page"), int):
+            continue
+        graph.add_entity("section", title, item["page"], item.get("evidence", title),
+                         topic_for(item["page"], page_map), source_kind="section",
+                         number=clean(item.get("number", "")),
+                         chapter=clean(item.get("chapter", "")))
+
+
+def build_problem_entities(graph: Graph, facts: dict[str, list[dict]],
+                           page_map: list[tuple[int, dict]]) -> dict[str, list[str]]:
+    ids: dict[str, list[str]] = defaultdict(list)
+    add_sections(graph, facts, page_map)
+    for fact_kind, entity_kind, name_field, data_fields in PROBLEM_ENTITY_SPECS:
+        for item in facts.get(fact_kind, []):
+            name = clean(item.get(name_field, ""))
+            evidence = clean(item.get("evidence", ""))
+            page = item.get("page")
+            if not isinstance(page, int) or len(evidence) < 12 or not readable(name):
+                continue
+            if fact_kind in ("rule", "theorem", "algorithm", "command") and len(name) < 20:
+                continue  # a bare keyword ("teorema") is not an entity
+            if fact_kind == "definition" and len(clean(item.get("definition", ""))) < 20:
+                continue
+            if fact_kind == "formula" and len(name) > 70:
+                continue
+            data = {field: item.get(field, "") for field in data_fields}
+            node = graph.add_entity(entity_kind, name[:90], page, evidence,
+                                    topic_for(page, page_map), source_kind=fact_kind, **data)
+            ids[entity_kind].append(node)
+    for item in facts.get("unit", []):
+        value = clean(item.get("value", ""))
+        unit = clean(item.get("unit", ""))
+        page = item.get("page")
+        if not isinstance(page, int) or not value or not unit:
+            continue
+        graph.add_entity("unit", f"{value} {unit}", page, item.get("evidence", ""),
+                         topic_for(page, page_map), source_kind="unit",
+                         value=value, unit=unit)
+    return ids
+
+
+def build_problem_relations(graph: Graph, facts: dict[str, list[dict]],
+                            ids: dict[str, list[str]]) -> None:
+    sections = [n for n in graph.entities.values() if n["kind"] == "section"]
+    formulas = [n for n in graph.entities.values() if n["kind"] == "formula"]
+    for node in list(graph.entities.values()):
+        if node["kind"] not in ("rule", "theorem", "algorithm"):
+            continue
+        statement = clean(node["data"].get("statement", ""))
+        for formula in formulas:
+            expression = formula["name"]
+            if len(expression) >= 5 and expression in statement:
+                graph.relate("rule_formula", node["id"], formula["id"])
+    for node in list(graph.entities.values()):
+        if node["kind"] != "term" or node["topic"] is None:
+            continue
+        for section in sections:
+            if section["topic"] == node["topic"] and section["page"] <= node["page"]:
+                graph.relate("defined_in", node["id"], section["id"])
+                break
+
+
+def build_language_entities(graph: Graph, facts: dict[str, list[dict]],
+                            page_map: list[tuple[int, dict]]) -> dict[str, list[str]]:
+    ids: dict[str, list[str]] = defaultdict(list)
+    add_sections(graph, facts, page_map)
+    for fact_kind, entity_kind, name_field, data_fields in LANGUAGE_ENTITY_SPECS:
+        for item in facts.get(fact_kind, []):
+            name = clean(item.get(name_field, ""))
+            evidence = clean(item.get("evidence", ""))
+            page = item.get("page")
+            if not isinstance(page, int) or len(evidence) < 12 or not readable(name):
+                continue
+            if glyph_control_ratio(evidence) > GLYPH_CONTROL_RATIO:
+                continue
+            if fact_kind == "grammar_rule" and name.lower() in GENERIC_RULE_NAMES:
+                continue
+            data = {field: item.get(field, "") for field in data_fields}
+            node = graph.add_entity(entity_kind, name[:90], page, evidence,
+                                    topic_for(page, page_map), source_kind=fact_kind, **data)
+            ids[entity_kind].append(node)
+    return ids
+
+
+def build_language_relations(graph: Graph, facts: dict[str, list[dict]],
+                             ids: dict[str, list[str]]) -> None:
+    sections = [n for n in graph.entities.values() if n["kind"] == "section"]
+    for node in list(graph.entities.values()):
+        if node["kind"] not in ("vocabulary", "rule") or node["topic"] is None:
+            continue
+        for section in sections:
+            if section["topic"] == node["topic"] and section["page"] <= node["page"]:
+                graph.relate("explains" if node["kind"] == "rule" else "defined_in",
+                             node["id"], section["id"])
+                break
+
+
+def seed_options(answer: str, alternatives: list[str], limit: int = 3) -> list[str]:
+    picked: list[str] = []
+    for value in alternatives:
+        value = clean(value)
+        if value and value != answer and value not in picked:
+            picked.append(value)
+        if len(picked) == limit:
+            break
+    return [answer] + picked
+
+
+def append_seed(seeds: list[dict], template: str, question: str, answer: str,
+                options: list[str], node: dict, difficulty: str = "MEDIUM") -> None:
+    answer = clean(answer)
+    unique: list[str] = []
+    for option in options:
+        option = clean(option)
+        if option and option not in unique:
+            unique.append(option)
+    evidence = clean(node["evidence"][0]) if node["evidence"] else ""
+    if answer not in unique or len(unique) < 4 or len(evidence) < 12:
+        return
+    unique.remove(answer)  # R3: answer is options[answer_index]
+    seeds.append({
+        "id": f"{template}:{node['id']}",
+        "template": template,
+        "question": clean(question),
+        "options": [answer] + unique[:3],
+        "answer": answer,
+        "answer_index": 0,
+        "explanation": f"Manba: {node['book']}, {node['page']}-bet.",
+        "evidence": evidence,
+        "page": node["page"],
+        "topic": node["topic"],
+        "topic_title": node["topic_title"],
+        "chapter": node["chapter"],
+        "book": node["book"],
+        "grade": node["grade"],
+        "quality": node["quality"],
+        "difficulty": difficulty,
+        "entity": node["id"],
+    })
+
+
+def add_topic_seeds(graph: Graph, seeds: list[dict]) -> None:
+    """A rule/grammar statement belongs to the topic it is taught in."""
+    sections = [n for n in graph.entities.values()
+                if n["kind"] == "section" and not PAGE_BAND_TITLE.match(n["name"])]
+    titles = {n["topic_title"] for n in graph.entities.values()
+              if n["topic_title"] and not PAGE_BAND_TITLE.match(n["topic_title"])}
+    seen: set[tuple[str, int]] = set()
+    for node in graph.entities.values():
+        if node["kind"] != "rule" or node["topic"] is None:
+            continue
+        statement = clean(node["data"].get("statement", ""))
+        title = clean(node["topic_title"])
+        if not 40 <= len(statement) <= 220 or not title or title not in titles:
+            continue
+        if (node["book"], node["page"]) in seen:
+            continue
+        same_topic = [s["name"] for s in sections if s["topic"] == node["topic"]]
+        candidates = [title] + same_topic + sorted(titles)
+        options = seed_options(title, [c for c in candidates if c != title])
+        if len(options) < 4:
+            continue
+        seen.add((node["book"], node["page"]))
+        append_seed(
+            seeds, "rule_topic",
+            f"Quyidagi qoida qaysi mavzuda o\u2018rganiladi: \u00ab{statement[:150]}\u00bb?",
+            title, options, node,
+        )
+
+
+BAD_TERM_START = ("qanday", "nechta", "nima", "nega", "qaysi", "deyiladi", "deb",
+                  "ya'ni", "masalan", "bunday", "shunday", "bu", "shu")
+
+
+def good_term(name: str) -> bool:
+    words = clean(name).split()
+    if not 1 <= len(words) <= 4 or any(len(word) < 2 for word in words):
+        return False
+    if words[0].lower().strip(",.;:") in BAD_TERM_START:
+        return False
+    return all(re.fullmatch(r"[A-Za-z\u00c0-\u00ff\u0400-\u04ff\u2018\u2019'`.-]+", word)
+               for word in words)
+
+
+def build_problem_seeds(graph: Graph, facts: dict[str, list[dict]],
+                        quiz_items: list[dict]) -> list[dict]:
+    seeds: list[dict] = []
+    terms = [n for n in graph.entities.values() if n["kind"] == "term"]
+    for node in terms:
+        definition = clean(node["data"].get("definition", ""))
+        if not 25 <= len(definition) <= 170 or definition.endswith("?"):
+            continue
+        if not good_name(node["name"]) or not good_term(node["name"]):
+            continue
+        alternatives = [n["data"].get("definition", "") for n in terms if n["id"] != node["id"]]
+        append_seed(seeds, "term_definition", f"\u00ab{node['name']}\u00bb nima?",
+                    definition, seed_options(definition, alternatives), node)
+        names = [n["name"] for n in terms
+                 if n["id"] != node["id"] and good_term(n["name"])]
+        append_seed(
+            seeds, "definition_term",
+            f"Quyidagi ta\u2019rif qaysi tushunchaga tegishli: \u00ab{definition[:130]}\u00bb?",
+            node["name"], seed_options(node["name"], names), node, "HARD",
+        )
+    add_topic_seeds(graph, seeds)
+    return seeds
+
+
+def build_language_seeds(graph: Graph, facts: dict[str, list[dict]],
+                         quiz_items: list[dict]) -> list[dict]:
+    """A grammar rule is asked through the topic it is taught in.
+
+    Vocabulary pairs are not used yet: the structural extractor picks up any
+    ``word — text`` line, so a translation question would not be trustworthy.
+    """
+    seeds: list[dict] = []
+    sections = [n for n in graph.entities.values()
+                if n["kind"] == "section" and not PAGE_BAND_TITLE.match(n["name"])]
+    titles = {n["topic_title"] for n in graph.entities.values()
+              if n["topic_title"] and not PAGE_BAND_TITLE.match(n["topic_title"])}
+    seen: set[tuple[str, str]] = set()
+    for node in graph.entities.values():
+        if node["kind"] != "rule" or node["topic"] is None:
+            continue
+        name = clean(node["name"])
+        title = clean(node["topic_title"])
+        if len(name) < 3 or not title or title not in titles:
+            continue
+        key = (node["book"], name.lower())
+        if key in seen:
+            continue  # the same rule name repeats across pages
+        same_topic = [s["name"] for s in sections if s["topic"] == node["topic"]]
+        options = seed_options(title, [c for c in [title] + same_topic + sorted(titles) if c != title])
+        if len(options) < 4:
+            continue
+        seen.add(key)
+        append_seed(seeds, "rule_topic",
+                    f"\u00ab{name}\u00bb qaysi mavzuda o\u2018rganiladi?", title, options, node)
+    return seeds
+
+
 def load_reference_items(path: Path) -> list[dict]:
     if not path.exists():
         return []
@@ -2251,11 +2560,20 @@ def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], 
         source_path = candidates[0] if candidates else source_path
     source_text = source_path.read_text(encoding="utf-8") if source_path.exists() else ""
 
-    if subject in (DEFAULT_BIO_SUBJECT, DEFAULT_LIT_SUBJECT, DEFAULT_GEO_SUBJECT,
-                   DEFAULT_ONA_SUBJECT):
-        topics, topic_quality = topics_from_facts(facts, book), "sections"
-        if not topics:  # scanned book without headings: fall back to page bands
-            topics, topic_quality = prepare_topics([], source_text)
+    ratio = glyph_control_ratio(source_text)
+    if ratio > GLYPH_CONTROL_RATIO:
+        raise BrokenSource(
+            f"{book}: matnning {ratio:.0%} qismi boshqaruv belgilari — PDF shriftida "
+            "ToUnicode xaritasi yo'q (glif kodlari). OCR kerak: "
+            "content/tools/ocr_pdf_book.py (RULES.md G1)."
+        )
+
+    if subject in SECTION_SUBJECTS:
+        section_topics = topics_from_facts(facts, book)
+        if section_topics:
+            topics, topic_quality = section_topics, "sections"
+        else:  # scanned book without headings: fall back to page bands
+            topics, topic_quality = prepare_topics(topics, source_text)
     else:
         topics, topic_quality = prepare_topics(topics, source_text)
         apply_chapters(topics, source_text)
@@ -2278,6 +2596,12 @@ def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], 
     elif subject == DEFAULT_ONA_SUBJECT:
         build_ona_tili_entities(graph, facts, page_map)
         build_ona_tili_relations(graph, facts)
+    elif subject in PROBLEM_SUBJECTS:
+        ids = build_problem_entities(graph, facts, page_map)
+        build_problem_relations(graph, facts, ids)
+    elif subject in LANGUAGE_SUBJECTS:
+        ids = build_language_entities(graph, facts, page_map)
+        build_language_relations(graph, facts, ids)
     else:
         ids = build_entities(graph, facts, page_map)
         add_application_nodes(graph, facts, page_map)
@@ -2304,6 +2628,10 @@ def process_book(book_dir: Path, subject: str) -> tuple[list[dict], list[dict], 
         seeds = build_geography_seeds(graph, facts, quiz_items)
     elif subject == DEFAULT_ONA_SUBJECT:
         seeds = build_ona_tili_seeds(graph, facts)
+    elif subject in PROBLEM_SUBJECTS:
+        seeds = build_problem_seeds(graph, facts, quiz_items)
+    elif subject in LANGUAGE_SUBJECTS:
+        seeds = build_language_seeds(graph, facts, quiz_items)
     elif subject == DEFAULT_CHEM_SUBJECT:
         seeds = build_chem_seeds(graph, quiz_items)
     else:
@@ -2454,9 +2782,15 @@ def main(argv: list[str] | None = None) -> int:
     all_relations: list[dict] = []
     all_seeds: list[dict] = []
     per_book: dict[str, dict] = {}
+    failed: list[str] = []
 
     for book_dir in book_dirs:
-        entities, relations, seeds, stats = process_book(book_dir, args.subject)
+        try:
+            entities, relations, seeds, stats = process_book(book_dir, args.subject)
+        except BrokenSource as exc:
+            print(f"ERROR: {exc}", file=sys.stderr)
+            failed.append(book_dir.name)
+            continue
         all_entities += entities
         all_relations += relations
         all_seeds += seeds
@@ -2465,6 +2799,10 @@ def main(argv: list[str] | None = None) -> int:
             kinds = ", ".join(f"{k}:{v}" for k, v in stats["entities_by_kind"].items())
             print(f"  {book_dir.name:16s} entities={stats['entities']:4d} "
                   f"relations={stats['relations']:4d} seeds={stats['seeds']:4d}  [{kinds}]")
+
+    if not per_book:
+        print(f"ERROR: {args.subject}: hech bir kitob ishlanmadi", file=sys.stderr)
+        return 1
 
     knowledge_dir = subject_dir / "knowledge"
     knowledge_dir.mkdir(parents=True, exist_ok=True)
@@ -2538,7 +2876,10 @@ def main(argv: list[str] | None = None) -> int:
         totals = subject_stats["totals"]
         print(f"{args.subject}: {totals['entities']} entities, {totals['relations']} relations, "
               f"{totals['seeds']} seeds -> {knowledge_dir}")
-    return 0
+        if failed:
+            print(f"{args.subject}: o'tkazib yuborilgan kitoblar (OCR kerak): "
+                  f"{', '.join(failed)}", file=sys.stderr)
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":

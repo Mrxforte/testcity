@@ -1,0 +1,25 @@
+{
+ "book": "8-sinf-informatika",
+ "kind": "unit",
+ "count": 2,
+ "items": [
+  {
+   "kind": "unit",
+   "page": 35,
+   "evidence": "eng uzun video (596 soat, 31 minut, 21 sekund) yuklangan.",
+   "book": "8-sinf-informatika",
+   "grade": 8,
+   "value": "596",
+   "unit": "soat"
+  },
+  {
+   "kind": "unit",
+   "page": 71,
+   "evidence": "(40 minut ishlaydi). Yoki ta'lim muassasangiz server kompyuteriga o'rnatilgan Moodle",
+   "book": "8-sinf-informatika",
+   "grade": 8,
+   "value": "40",
+   "unit": "minut"
+  }
+ ]
+}

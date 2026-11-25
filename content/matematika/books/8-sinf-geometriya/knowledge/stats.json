@@ -1,0 +1,26 @@
+{
+ "book": "8-sinf-geometriya",
+ "subject": "matematika",
+ "grade": 8,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 20,
+ "pages": 153,
+ "entities": 104,
+ "entities_by_kind": {
+  "formula": 59,
+  "section": 20,
+  "topic": 20,
+  "unit": 5
+ },
+ "relations": 84,
+ "relations_by_type": {
+  "in_topic": 84
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 3131,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 20
+}

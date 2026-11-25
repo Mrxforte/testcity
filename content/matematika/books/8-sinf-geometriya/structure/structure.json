@@ -1,0 +1,46 @@
+{
+ "book": "8-sinf-geometriya",
+ "subject": "matematika",
+ "archetype": "problem_solving",
+ "grade": 8,
+ "source": {
+  "file": "source/Matematika.txt",
+  "pages": 160,
+  "chars": 2096057
+ },
+ "layers": {
+  "facts": {
+   "records": 3219,
+   "kinds": {
+    "formula": 60,
+    "problem": 3131,
+    "section": 20,
+    "unit": 8
+   },
+   "kinds_total": 4,
+   "pages_with_facts": 159
+  },
+  "knowledge": {
+   "entities": 104,
+   "relations": 84,
+   "seeds": 0,
+   "quiz_items": 3131
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 20,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9938,
+  "fact_kind_coverage": 0.5,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 4
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ }
+}

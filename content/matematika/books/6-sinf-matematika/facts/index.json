@@ -1,0 +1,18 @@
+{
+ "book": "6-sinf-matematika",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\matematika\\books\\6-sinf-matematika\\source\\Matematika.txt",
+ "pages": 240,
+ "kinds": {
+  "definition": 0,
+  "figure": 2,
+  "formula": 52,
+  "problem": 4000,
+  "rule": 1,
+  "section": 30,
+  "theorem": 0,
+  "unit": 7
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "matematika",
+ "archetype": "problem_solving"
+}

@@ -1,0 +1,51 @@
+{
+ "book": "11-sinf-informatika",
+ "subject": "informatika",
+ "archetype": "problem_solving",
+ "grade": 11,
+ "source": {
+  "file": "source/Informatika.txt",
+  "pages": 376,
+  "chars": 1787489
+ },
+ "layers": {
+  "facts": {
+   "records": 2450,
+   "kinds": {
+    "algorithm": 29,
+    "command": 661,
+    "definition": 32,
+    "figure": 568,
+    "formula": 68,
+    "problem": 948,
+    "rule": 51,
+    "section": 47,
+    "unit": 46
+   },
+   "kinds_total": 9,
+   "pages_with_facts": 352
+  },
+  "knowledge": {
+   "entities": 1492,
+   "relations": 1476,
+   "seeds": 34,
+   "quiz_items": 1516
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 47,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9362,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 4
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ }
+}

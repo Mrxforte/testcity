@@ -1,0 +1,43 @@
+{
+ "book": "5-sinf-matematika-2-qism",
+ "kind": "rule",
+ "count": 4,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 2,
+   "evidence": "Darslik sahifalarida nazariy ma'lumotlar, qoida, masala va",
+   "book": "5-sinf-matematika-2-qism",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "Darslik sahifalarida nazariy ma'lumotlar, qoida, masala va"
+  },
+  {
+   "kind": "rule",
+   "page": 36,
+   "evidence": "Bir xil maxrajli kasrlarni qo'shish qoidasi ifodalangan + =",
+   "book": "5-sinf-matematika-2-qism",
+   "grade": 5,
+   "rule": "qoidasi",
+   "statement": "Bir xil maxrajli kasrlarni qo'shish qoidasi ifodalangan + ="
+  },
+  {
+   "kind": "rule",
+   "page": 51,
+   "evidence": "Shakllar ma'lum qonuniyat asosida qatorga joylashtirilgan. Qatorning navbatdagi",
+   "book": "5-sinf-matematika-2-qism",
+   "grade": 5,
+   "rule": "qonuniyat",
+   "statement": "Shakllar ma'lum qonuniyat asosida qatorga joylashtirilgan. Qatorning navbatdagi"
+  },
+  {
+   "kind": "rule",
+   "page": 91,
+   "evidence": "Umumiy holda quyidagi qoida o'rinli bo'ladi:",
+   "book": "5-sinf-matematika-2-qism",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "Umumiy holda quyidagi qoida o'rinli bo'ladi:"
+  }
+ ]
+}

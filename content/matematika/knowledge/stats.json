@@ -1,0 +1,300 @@
+{
+ "subject": "matematika",
+ "books": {
+  "11-sinf-matematika-2-qism": {
+   "book": "11-sinf-matematika-2-qism",
+   "subject": "matematika",
+   "grade": 11,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 8,
+   "pages": 177,
+   "entities": 434,
+   "entities_by_kind": {
+    "figure": 172,
+    "formula": 131,
+    "rule": 28,
+    "section": 7,
+    "term": 47,
+    "theorem": 19,
+    "topic": 7,
+    "unit": 23
+   },
+   "relations": 253,
+   "relations_by_type": {
+    "defined_in": 27,
+    "in_topic": 225,
+    "rule_formula": 1
+   },
+   "seeds": 85,
+   "seeds_by_template": {
+    "definition_term": 36,
+    "rule_topic": 13,
+    "term_definition": 36
+   },
+   "quiz_items": 1700,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 7
+  },
+  "5-sinf-matematika-1-qism": {
+   "book": "5-sinf-matematika-1-qism",
+   "subject": "matematika",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 34,
+   "pages": 134,
+   "entities": 499,
+   "entities_by_kind": {
+    "figure": 158,
+    "formula": 37,
+    "rule": 14,
+    "section": 33,
+    "term": 36,
+    "theorem": 4,
+    "topic": 23,
+    "unit": 194
+   },
+   "relations": 513,
+   "relations_by_type": {
+    "defined_in": 36,
+    "in_topic": 475,
+    "rule_formula": 2
+   },
+   "seeds": 67,
+   "seeds_by_template": {
+    "definition_term": 29,
+    "rule_topic": 9,
+    "term_definition": 29
+   },
+   "quiz_items": 1457,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 23
+  },
+  "5-sinf-matematika-2-qism": {
+   "book": "5-sinf-matematika-2-qism",
+   "subject": "matematika",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 24,
+   "pages": 94,
+   "entities": 414,
+   "entities_by_kind": {
+    "figure": 95,
+    "formula": 35,
+    "rule": 4,
+    "section": 24,
+    "term": 19,
+    "theorem": 1,
+    "topic": 21,
+    "unit": 215
+   },
+   "relations": 411,
+   "relations_by_type": {
+    "defined_in": 19,
+    "in_topic": 392
+   },
+   "seeds": 33,
+   "seeds_by_template": {
+    "definition_term": 15,
+    "rule_topic": 3,
+    "term_definition": 15
+   },
+   "quiz_items": 1381,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 21
+  },
+  "6-sinf-matematika": {
+   "book": "6-sinf-matematika",
+   "subject": "matematika",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 30,
+   "pages": 233,
+   "entities": 118,
+   "entities_by_kind": {
+    "figure": 2,
+    "formula": 52,
+    "rule": 1,
+    "section": 30,
+    "topic": 30,
+    "unit": 3
+   },
+   "relations": 88,
+   "relations_by_type": {
+    "in_topic": 88
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 4002,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 30
+  },
+  "7-sinf-algebra": {
+   "book": "7-sinf-algebra",
+   "subject": "matematika",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 24,
+   "pages": 185,
+   "entities": 541,
+   "entities_by_kind": {
+    "figure": 31,
+    "formula": 317,
+    "rule": 8,
+    "section": 24,
+    "term": 23,
+    "theorem": 5,
+    "topic": 24,
+    "unit": 109
+   },
+   "relations": 540,
+   "relations_by_type": {
+    "defined_in": 23,
+    "in_topic": 517
+   },
+   "seeds": 46,
+   "seeds_by_template": {
+    "definition_term": 23,
+    "term_definition": 23
+   },
+   "quiz_items": 2140,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 24
+  },
+  "7-sinf-geometriya": {
+   "book": "7-sinf-geometriya",
+   "subject": "matematika",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 54,
+   "pages": 140,
+   "entities": 646,
+   "entities_by_kind": {
+    "figure": 196,
+    "formula": 137,
+    "rule": 71,
+    "section": 45,
+    "term": 43,
+    "theorem": 55,
+    "topic": 43,
+    "unit": 56
+   },
+   "relations": 652,
+   "relations_by_type": {
+    "defined_in": 43,
+    "in_topic": 603,
+    "rule_formula": 6
+   },
+   "seeds": 85,
+   "seeds_by_template": {
+    "definition_term": 29,
+    "rule_topic": 27,
+    "term_definition": 29
+   },
+   "quiz_items": 1631,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 43
+  },
+  "8-sinf-geometriya": {
+   "book": "8-sinf-geometriya",
+   "subject": "matematika",
+   "grade": 8,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 20,
+   "pages": 153,
+   "entities": 104,
+   "entities_by_kind": {
+    "formula": 59,
+    "section": 20,
+    "topic": 20,
+    "unit": 5
+   },
+   "relations": 84,
+   "relations_by_type": {
+    "in_topic": 84
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 3131,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 20
+  },
+  "9-sinf-geometriya": {
+   "book": "9-sinf-geometriya",
+   "subject": "matematika",
+   "grade": 9,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 45,
+   "pages": 136,
+   "entities": 685,
+   "entities_by_kind": {
+    "figure": 187,
+    "formula": 199,
+    "rule": 60,
+    "section": 39,
+    "term": 48,
+    "theorem": 53,
+    "topic": 34,
+    "unit": 65
+   },
+   "relations": 701,
+   "relations_by_type": {
+    "defined_in": 48,
+    "in_topic": 650,
+    "rule_formula": 3
+   },
+   "seeds": 110,
+   "seeds_by_template": {
+    "definition_term": 42,
+    "rule_topic": 26,
+    "term_definition": 42
+   },
+   "quiz_items": 1228,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 34
+  }
+ },
+ "totals": {
+  "books": 8,
+  "entities": 3441,
+  "relations": 3242,
+  "seeds": 426,
+  "entities_by_kind": {
+   "figure": 841,
+   "formula": 967,
+   "rule": 186,
+   "section": 222,
+   "term": 216,
+   "theorem": 137,
+   "topic": 202,
+   "unit": 670
+  },
+  "relations_by_type": {
+   "defined_in": 196,
+   "in_topic": 3034,
+   "rule_formula": 12
+  },
+  "seeds_by_template": {
+   "definition_term": 174,
+   "rule_topic": 78,
+   "term_definition": 174
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

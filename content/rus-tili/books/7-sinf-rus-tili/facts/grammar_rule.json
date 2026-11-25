@@ -1,0 +1,52 @@
+{
+ "book": "7-sinf-rus-tili",
+ "kind": "grammar_rule",
+ "count": 5,
+ "items": [
+  {
+   "kind": "grammar_rule",
+   "page": 7,
+   "evidence": "Birlik va ko'plik ma'nosi qanday ifodalanadi?",
+   "book": "7-sinf-rus-tili",
+   "grade": 7,
+   "rule": "ko'plik",
+   "statement": "Birlik va ko'plik ma'nosi qanday ifodalanadi?"
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 47,
+   "evidence": "Hozirgi zamon aniqlik sifatdoshi",
+   "book": "7-sinf-rus-tili",
+   "grade": 7,
+   "rule": "zamon",
+   "statement": "Hozirgi zamon aniqlik sifatdoshi"
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 50,
+   "evidence": "Î'tgan zamon aniqlik sifatdoshi",
+   "book": "7-sinf-rus-tili",
+   "grade": 7,
+   "rule": "zamon",
+   "statement": "Î'tgan zamon aniqlik sifatdoshi"
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 53,
+   "evidence": "òåëüíûå ïðè÷àñòèÿ íàñòîÿùåãî âðåìåíè (hozirgi zamon majhul",
+   "book": "7-sinf-rus-tili",
+   "grade": 7,
+   "rule": "zamon",
+   "statement": "òåëüíûå ïðè÷àñòèÿ íàñòîÿùåãî âðåìåíè (hozirgi zamon majhul"
+  },
+  {
+   "kind": "grammar_rule",
+   "page": 56,
+   "evidence": "ïðîøåäøåãî âðåìåíè (o'tgan zamon majhul sifatdosh)?",
+   "book": "7-sinf-rus-tili",
+   "grade": 7,
+   "rule": "zamon",
+   "statement": "ïðîøåäøåãî âðåìåíè (o'tgan zamon majhul sifatdosh)?"
+  }
+ ]
+}

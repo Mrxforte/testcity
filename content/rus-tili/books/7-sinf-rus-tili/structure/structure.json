@@ -1,0 +1,49 @@
+{
+ "book": "7-sinf-rus-tili",
+ "subject": "rus-tili",
+ "archetype": "skill_language",
+ "grade": 7,
+ "source": {
+  "file": "source/Rus-tili.txt",
+  "pages": 176,
+  "chars": 232200
+ },
+ "layers": {
+  "facts": {
+   "records": 1341,
+   "kinds": {
+    "caption": 773,
+    "dialogue": 48,
+    "exercise": 475,
+    "figure": 3,
+    "grammar_rule": 5,
+    "section": 22,
+    "vocabulary": 15
+   },
+   "kinds_total": 7,
+   "pages_with_facts": 170
+  },
+  "knowledge": {
+   "entities": 1288,
+   "relations": 1275,
+   "seeds": 0,
+   "quiz_items": 478
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 22,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9659,
+  "fact_kind_coverage": 0.7778,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ }
+}

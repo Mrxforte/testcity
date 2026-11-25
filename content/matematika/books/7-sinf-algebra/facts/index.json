@@ -1,0 +1,18 @@
+{
+ "book": "7-sinf-algebra",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\matematika\\books\\7-sinf-algebra\\source\\Matematika.txt",
+ "pages": 192,
+ "kinds": {
+  "definition": 23,
+  "figure": 31,
+  "formula": 329,
+  "problem": 2109,
+  "rule": 9,
+  "section": 24,
+  "theorem": 5,
+  "unit": 169
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "matematika",
+ "archetype": "problem_solving"
+}

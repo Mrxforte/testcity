@@ -1,0 +1,619 @@
+{
+ "book": "9-sinf-geometriya",
+ "kind": "rule",
+ "count": 68,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 11,
+   "evidence": "Teorema. Agar tomonlari a, b va c",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. Agar tomonlari a, b va c"
+  },
+  {
+   "kind": "rule",
+   "page": 20,
+   "evidence": "Yuqoridagi masalaning yechimidan umumiy holda quyidag.i ajoyib xossa kelib",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "xossa",
+   "statement": "Yuqoridagi masalaning yechimidan umumiy holda quyidag.i ajoyib xossa kelib"
+  },
+  {
+   "kind": "rule",
+   "page": 20,
+   "evidence": "Teorema. To'g'ri burchakli parallelepiped diagonalining kvadrati uning uchta",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. To'g'ri burchakli parallelepiped diagonalining kvadrati uning uchta"
+  },
+  {
+   "kind": "rule",
+   "page": 30,
+   "evidence": "Teorema. Ikkita o'xshash uchburchak perimetrlarining nisbati o'xshashlik",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. Ikkita o'xshash uchburchak perimetrlarining nisbati o'xshashlik"
+  },
+  {
+   "kind": "rule",
+   "page": 30,
+   "evidence": "Teorema. Ikkita o'xshash uchburchak yuzlari nisbati o'xshashlik",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. Ikkita o'xshash uchburchak yuzlari nisbati o'xshashlik"
+  },
+  {
+   "kind": "rule",
+   "page": 30,
+   "evidence": "Isbot. Teorema shartiga ko'ra, ∆ABC ∆A B C . Demak, ko'pburchaklar",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Isbot. Teorema shartiga ko'ra, ∆ABC ∆A B C . Demak, ko'pburchaklar"
+  },
+  {
+   "kind": "rule",
+   "page": 30,
+   "evidence": "tenglik kelib chiqadi. Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "tenglik kelib chiqadi. Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 31,
+   "evidence": "Shunday qilib, ham, nisbat ham",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "nisbat",
+   "statement": "Shunday qilib, ham, nisbat ham"
+  },
+  {
+   "kind": "rule",
+   "page": 32,
+   "evidence": "Teorema. (Uchburchaklar o'xoshashligining BB alomati). Agar bir",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. (Uchburchaklar o'xoshashligining BB alomati). Agar bir"
+  },
+  {
+   "kind": "rule",
+   "page": 32,
+   "evidence": "bu uchburchaklar o'xshash. Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "bu uchburchaklar o'xshash. Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 34,
+   "evidence": "Teorema. (Uchburchaklar o'xshashligining TBT alomati). Agar bir",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. (Uchburchaklar o'xshashligining TBT alomati). Agar bir"
+  },
+  {
+   "kind": "rule",
+   "page": 34,
+   "evidence": "∆ABC ∆A B C . Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "∆ABC ∆A B C . Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 36,
+   "evidence": "Teorema. (Uchburchaklar o'xshashligining TTT alomati). Agar bir",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. (Uchburchaklar o'xshashligining TTT alomati). Agar bir"
+  },
+  {
+   "kind": "rule",
+   "page": 36,
+   "evidence": "bo'ladi. U holda bu o'xshashlik teorema",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "bo'ladi. U holda bu o'xshashlik teorema"
+  },
+  {
+   "kind": "rule",
+   "page": 36,
+   "evidence": "Demak, ∆ABC ∆A B C . Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Demak, ∆ABC ∆A B C . Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 38,
+   "evidence": "1-teorema. To'g'ri burchakli uchburchaklarning bittadan o'tkir burchagi mos",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "1-teorema. To'g'ri burchakli uchburchaklarning bittadan o'tkir burchagi mos"
+  },
+  {
+   "kind": "rule",
+   "page": 38,
+   "evidence": "2-teorema. To'g'ri burchakli uchburchaklarning katetlari mos ravishda",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "2-teorema. To'g'ri burchakli uchburchaklarning katetlari mos ravishda"
+  },
+  {
+   "kind": "rule",
+   "page": 38,
+   "evidence": "3-Teorema. To'g'ri burchakli uchburchaklardaan birining gipotenuzasi va",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "3-Teorema. To'g'ri burchakli uchburchaklardaan birining gipotenuzasi va"
+  },
+  {
+   "kind": "rule",
+   "page": 38,
+   "evidence": "tenglik o'rinli. Boshqa tomondan, teorema shartiga ko'ra, A B = C B (2)",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "tenglik o'rinli. Boshqa tomondan, teorema shartiga ko'ra, A B = C B (2)"
+  },
+  {
+   "kind": "rule",
+   "page": 38,
+   "evidence": "Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 58,
+   "evidence": "Teorema. O'xshashlik almashtirishi a) to'g'ri chiziqni to'g'ri chiziqqa; b)",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. O'xshashlik almashtirishi a) to'g'ri chiziqni to'g'ri chiziqqa; b)"
+  },
+  {
+   "kind": "rule",
+   "page": 60,
+   "evidence": "1-teorema. O'xshash ko'pburchaklar perimetrlarining nisbati o'xshashlik",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "1-teorema. O'xshash ko'pburchaklar perimetrlarining nisbati o'xshashlik"
+  },
+  {
+   "kind": "rule",
+   "page": 60,
+   "evidence": "tenglikni hosil qilamiz. Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "tenglikni hosil qilamiz. Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 60,
+   "evidence": "2-teorema. O'xshash ko'pburchaklarni bir xil sondaagi o'xshash uchburchaklarga",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "2-teorema. O'xshash ko'pburchaklarni bir xil sondaagi o'xshash uchburchaklarga"
+  },
+  {
+   "kind": "rule",
+   "page": 60,
+   "evidence": "Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 60,
+   "evidence": "3-Teorema. O'xshash ko'pburchaklar yuzlarining nisbati o'xshashlik",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "3-Teorema. O'xshash ko'pburchaklar yuzlarining nisbati o'xshashlik"
+  },
+  {
+   "kind": "rule",
+   "page": 61,
+   "evidence": "S = k2S bo'ladi. Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "S = k2S bo'ladi. Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 61,
+   "evidence": "kvadratiga teng bo'lgani uchun izlangan nisbat k2= ga teng. Javob: .",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "nisbat",
+   "statement": "kvadratiga teng bo'lgani uchun izlangan nisbat k2= ga teng. Javob: ."
+  },
+  {
+   "kind": "rule",
+   "page": 62,
+   "evidence": "X Teorema. Gomotetiya o'xshashlik",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "X Teorema. Gomotetiya o'xshashlik"
+  },
+  {
+   "kind": "rule",
+   "page": 62,
+   "evidence": "Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 82,
+   "evidence": "1-teorema. Uchburchak yuzi uning ikki tomoni bilan shu ikki tomon orasidagi",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "1-teorema. Uchburchak yuzi uning ikki tomoni bilan shu ikki tomon orasidagi"
+  },
+  {
+   "kind": "rule",
+   "page": 82,
+   "evidence": "Ikkinchi va uchunchi hollarning isbotini mustaqil bajaring. Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Ikkinchi va uchunchi hollarning isbotini mustaqil bajaring. Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 83,
+   "evidence": "2-teorema. To'rtburchak yuzi uning diagonallari bilan diagonallar orasidagi",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "2-teorema. To'rtburchak yuzi uning diagonallari bilan diagonallar orasidagi"
+  },
+  {
+   "kind": "rule",
+   "page": 83,
+   "evidence": "Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 84,
+   "evidence": "Teorema.(Sinuslar teoremasi).Uchburchakning tomonlari qarshisidagi",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema.(Sinuslar teoremasi).Uchburchakning tomonlari qarshisidagi"
+  },
+  {
+   "kind": "rule",
+   "page": 86,
+   "evidence": "Xo'sh, to'g'ri bo'lmagan burchak uchun-chi? Quyidagi teorema shu xususda.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "Xo'sh, to'g'ri bo'lmagan burchak uchun-chi? Quyidagi teorema shu xususda."
+  },
+  {
+   "kind": "rule",
+   "page": 86,
+   "evidence": "Teorema. (Kosinuslar teoremasi). Uchburchak istalgan tomonining kvadrati",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. (Kosinuslar teoremasi). Uchburchak istalgan tomonining kvadrati"
+  },
+  {
+   "kind": "rule",
+   "page": 86,
+   "evidence": "a Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "a Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 90,
+   "evidence": "Xossa. :a (a ; a ) va b(b ; b ) vektorlar uchun (a ; b )= a b +a b .",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Xossa",
+   "statement": "Xossa. :a (a ; a ) va b(b ; b ) vektorlar uchun (a ; b )= a b +a b ."
+  },
+  {
+   "kind": "rule",
+   "page": 90,
+   "evidence": "bo'lmasa, ABO uchburchakdan iborat bo'ladi va uning uchun kosinuslar teorema-",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "bo'lmasa, ABO uchburchakdan iborat bo'ladi va uning uchun kosinuslar teorema-"
+  },
+  {
+   "kind": "rule",
+   "page": 91,
+   "evidence": "1. a ⋅b =b⋅a o'rin almashtirish xossasi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "xossasi",
+   "statement": "1. a ⋅b =b⋅a o'rin almashtirish xossasi."
+  },
+  {
+   "kind": "rule",
+   "page": 91,
+   "evidence": "2. (a+b ) · c = a · c + b · c taqsimot xossasi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "xossasi",
+   "statement": "2. (a+b ) · c = a · c + b · c taqsimot xossasi."
+  },
+  {
+   "kind": "rule",
+   "page": 91,
+   "evidence": "3. λ⋅(a⋅b) =(λ⋅a)⋅b = a⋅(λ⋅b) guruhlash xossasi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "xossasi",
+   "statement": "3. λ⋅(a⋅b) =(λ⋅a)⋅b = a⋅(λ⋅b) guruhlash xossasi."
+  },
+  {
+   "kind": "rule",
+   "page": 97,
+   "evidence": "qismi uzunligini topamiz: sinuslar teorema-",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "qismi uzunligini topamiz: sinuslar teorema-"
+  },
+  {
+   "kind": "rule",
+   "page": 106,
+   "evidence": ": Teorema. Agar r radiusli aylanaga tashqi chizilgan",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": ": Teorema. Agar r radiusli aylanaga tashqi chizilgan"
+  },
+  {
+   "kind": "rule",
+   "page": 106,
+   "evidence": "Isbot. Teorema isbotini aylanaga tashqi chizilgan",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Isbot. Teorema isbotini aylanaga tashqi chizilgan"
+  },
+  {
+   "kind": "rule",
+   "page": 106,
+   "evidence": "Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 108,
+   "evidence": "180°ga teng. Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "180°ga teng. Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 110,
+   "evidence": "Teorema. Har qanday muntazam ko'pburchakka ichki a.ylana ham, tashqi",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. Har qanday muntazam ko'pburchakka ichki a.ylana ham, tashqi"
+  },
+  {
+   "kind": "rule",
+   "page": 110,
+   "evidence": "3 H 2 gan aylana bo'ladi. Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "3 H 2 gan aylana bo'ladi. Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 116,
+   "evidence": "Teorema. Aylana uzunligining aylana diametriga nisbati aylana radiusiga",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. Aylana uzunligining aylana diametriga nisbati aylana radiusiga"
+  },
+  {
+   "kind": "rule",
+   "page": 116,
+   "evidence": "bog'liq emas, ya'ni har qanday aylana uchun bu nisbat o'zgarmas sondir.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "nisbat",
+   "statement": "bog'liq emas, ya'ni har qanday aylana uchun bu nisbat o'zgarmas sondir."
+  },
+  {
+   "kind": "rule",
+   "page": 116,
+   "evidence": "Shuning uchun 1 nisbat 1 nisbatga teng bo'ladi (buning to'liq isboti matema-",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "nisbat",
+   "statement": "Shuning uchun 1 nisbat 1 nisbatga teng bo'ladi (buning to'liq isboti matema-"
+  },
+  {
+   "kind": "rule",
+   "page": 116,
+   "evidence": "bundan esa 1 = 2 tenglik kelib chiqadi. Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "bundan esa 1 = 2 tenglik kelib chiqadi. Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 120,
+   "evidence": "Teorema. Radiusi R ga teng bo'lgan doiraning yuzi pR2 ga teng.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. Radiusi R ga teng bo'lgan doiraning yuzi pR2 ga teng."
+  },
+  {
+   "kind": "rule",
+   "page": 121,
+   "evidence": "Teorema isbotlandi. 3",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema isbotlandi. 3"
+  },
+  {
+   "kind": "rule",
+   "page": 128,
+   "evidence": "qoidasi\") asarida p uchun 3,008 va 3,1416 ... va √10≈3,162 ... qiymatlar uchraydi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "qoidasi",
+   "statement": "qoidasi\") asarida p uchun 3,008 va 3,1416 ... va √10≈3,162 ... qiymatlar uchraydi."
+  },
+  {
+   "kind": "rule",
+   "page": 130,
+   "evidence": "Teorema. Bir to'g'ri chiziqda yoki parallel",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. Bir to'g'ri chiziqda yoki parallel"
+  },
+  {
+   "kind": "rule",
+   "page": 131,
+   "evidence": "botlangan teorema va masala shartidan foydalanib, proporsiya tuzamiz:",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "botlangan teorema va masala shartidan foydalanib, proporsiya tuzamiz:"
+  },
+  {
+   "kind": "rule",
+   "page": 131,
+   "evidence": "Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 132,
+   "evidence": "Teorema. Burchakning har ikkala tomonini kesib o'tgan parallel to'g'ri",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema. Burchakning har ikkala tomonini kesib o'tgan parallel to'g'ri"
+  },
+  {
+   "kind": "rule",
+   "page": 132,
+   "evidence": "Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 134,
+   "evidence": "Xossa. To'g'ri burchakli uchburchakning to'g'ri burchagi uchidan tushirilgan",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Xossa",
+   "statement": "Xossa. To'g'ri burchakli uchburchakning to'g'ri burchagi uchidan tushirilgan"
+  },
+  {
+   "kind": "rule",
+   "page": 134,
+   "evidence": "1-teorema. To'g'ri burchakli uchburchakning to'g'ri burchagi uchidan",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "1-teorema. To'g'ri burchakli uchburchakning to'g'ri burchagi uchidan"
+  },
+  {
+   "kind": "rule",
+   "page": 134,
+   "evidence": "2-teorema. To'g'ri burchakli uchburchakning kateti gipotenuza bilan shu",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "2-teorema. To'g'ri burchakli uchburchakning kateti gipotenuza bilan shu"
+  },
+  {
+   "kind": "rule",
+   "page": 138,
+   "evidence": "1-teorema. Aylananing AB va CD vatarlari O nuqtada kesishsa, AO.OB=",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "1-teorema. Aylananing AB va CD vatarlari O nuqtada kesishsa, AO.OB="
+  },
+  {
+   "kind": "rule",
+   "page": 138,
+   "evidence": "Teorema isbotlandi.",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "Teorema",
+   "statement": "Teorema isbotlandi."
+  },
+  {
+   "kind": "rule",
+   "page": 138,
+   "evidence": "2-teorema. Aylana tashqi sohasidagi P nuqtadan aylanaga PA urinma",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "rule": "teorema",
+   "statement": "2-teorema. Aylana tashqi sohasidagi P nuqtadan aylanaga PA urinma"
+  }
+ ]
+}

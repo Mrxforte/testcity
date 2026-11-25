@@ -1,0 +1,261 @@
+{
+ "subject": "rus-tili",
+ "books": {
+  "10-sinf-rus-tili": {
+   "book": "10-sinf-rus-tili",
+   "subject": "rus-tili",
+   "grade": 10,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 24,
+   "pages": 185,
+   "entities": 1423,
+   "entities_by_kind": {
+    "caption": 23,
+    "dialogue": 9,
+    "exercise": 470,
+    "passage": 82,
+    "rule": 3,
+    "section": 24,
+    "topic": 24,
+    "vocabulary": 788
+   },
+   "relations": 2190,
+   "relations_by_type": {
+    "defined_in": 788,
+    "explains": 3,
+    "in_topic": 1399
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 484,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 24
+  },
+  "11-sinf-rus-tili": {
+   "book": "11-sinf-rus-tili",
+   "subject": "rus-tili",
+   "grade": 11,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 24,
+   "pages": 185,
+   "entities": 1155,
+   "entities_by_kind": {
+    "caption": 46,
+    "dialogue": 24,
+    "exercise": 687,
+    "figure": 2,
+    "passage": 83,
+    "rule": 2,
+    "section": 24,
+    "topic": 24,
+    "vocabulary": 263
+   },
+   "relations": 1396,
+   "relations_by_type": {
+    "defined_in": 263,
+    "explains": 2,
+    "in_topic": 1131
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 711,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 24
+  },
+  "5-sinf-rus-tili": {
+   "book": "5-sinf-rus-tili",
+   "subject": "rus-tili",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 34,
+   "pages": 141,
+   "entities": 1211,
+   "entities_by_kind": {
+    "caption": 37,
+    "dialogue": 139,
+    "exercise": 490,
+    "figure": 3,
+    "passage": 140,
+    "rule": 5,
+    "section": 34,
+    "topic": 30,
+    "vocabulary": 333
+   },
+   "relations": 1509,
+   "relations_by_type": {
+    "defined_in": 329,
+    "explains": 5,
+    "in_topic": 1175
+   },
+   "seeds": 5,
+   "seeds_by_template": {
+    "rule_topic": 5
+   },
+   "quiz_items": 503,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 30
+  },
+  "6-sinf-rus-tili": {
+   "book": "6-sinf-rus-tili",
+   "subject": "rus-tili",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 19,
+   "pages": 96,
+   "entities": 929,
+   "entities_by_kind": {
+    "caption": 62,
+    "dialogue": 77,
+    "exercise": 392,
+    "figure": 1,
+    "passage": 24,
+    "rule": 4,
+    "section": 19,
+    "topic": 19,
+    "vocabulary": 331
+   },
+   "relations": 1233,
+   "relations_by_type": {
+    "defined_in": 328,
+    "explains": 4,
+    "in_topic": 901
+   },
+   "seeds": 4,
+   "seeds_by_template": {
+    "rule_topic": 4
+   },
+   "quiz_items": 394,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 19
+  },
+  "7-sinf-rus-tili": {
+   "book": "7-sinf-rus-tili",
+   "subject": "rus-tili",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 22,
+   "pages": 169,
+   "entities": 1288,
+   "entities_by_kind": {
+    "caption": 722,
+    "dialogue": 48,
+    "exercise": 462,
+    "figure": 3,
+    "rule": 2,
+    "section": 22,
+    "topic": 22,
+    "vocabulary": 7
+   },
+   "relations": 1275,
+   "relations_by_type": {
+    "defined_in": 7,
+    "explains": 2,
+    "in_topic": 1266
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 478,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 22
+  },
+  "8-sinf-rus-tili-uz": {
+   "book": "8-sinf-rus-tili-uz",
+   "subject": "rus-tili",
+   "grade": 8,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 18,
+   "pages": 137,
+   "entities": 1116,
+   "entities_by_kind": {
+    "caption": 94,
+    "dialogue": 22,
+    "exercise": 872,
+    "section": 18,
+    "topic": 18,
+    "vocabulary": 92
+   },
+   "relations": 1190,
+   "relations_by_type": {
+    "defined_in": 92,
+    "in_topic": 1098
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 930,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 18
+  },
+  "9-sinf-rus-tili": {
+   "book": "9-sinf-rus-tili",
+   "subject": "rus-tili",
+   "grade": 9,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 20,
+   "pages": 153,
+   "entities": 1028,
+   "entities_by_kind": {
+    "caption": 59,
+    "dialogue": 18,
+    "exercise": 579,
+    "figure": 1,
+    "passage": 62,
+    "rule": 1,
+    "section": 20,
+    "topic": 20,
+    "vocabulary": 268
+   },
+   "relations": 1277,
+   "relations_by_type": {
+    "defined_in": 268,
+    "explains": 1,
+    "in_topic": 1008
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 585,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 20
+  }
+ },
+ "totals": {
+  "books": 7,
+  "entities": 8150,
+  "relations": 10070,
+  "seeds": 9,
+  "entities_by_kind": {
+   "caption": 1043,
+   "dialogue": 337,
+   "exercise": 3952,
+   "figure": 10,
+   "passage": 391,
+   "rule": 17,
+   "section": 161,
+   "topic": 157,
+   "vocabulary": 2082
+  },
+  "relations_by_type": {
+   "defined_in": 2075,
+   "explains": 17,
+   "in_topic": 7978
+  },
+  "seeds_by_template": {
+   "rule_topic": 9
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

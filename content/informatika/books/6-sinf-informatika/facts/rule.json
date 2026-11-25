@@ -1,0 +1,124 @@
+{
+ "book": "6-sinf-informatika",
+ "kind": "rule",
+ "count": 13,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 5,
+   "evidence": "1 Ko'rsatmalarning qisqa tartibini rejalashtirish (algoritm)",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "algoritm",
+   "statement": "1 Ko'rsatmalarning qisqa tartibini rejalashtirish (algoritm)"
+  },
+  {
+   "kind": "rule",
+   "page": 122,
+   "evidence": "1 Sodda takroriy shakl yoki naqsh chizish uchun algoritm tuzish",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "algoritm",
+   "statement": "1 Sodda takroriy shakl yoki naqsh chizish uchun algoritm tuzish"
+  },
+  {
+   "kind": "rule",
+   "page": 122,
+   "evidence": "3 Takrorlanuvchi algoritm asosida yaratilgan dastur natijasini taxmin qilish",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "algoritm",
+   "statement": "3 Takrorlanuvchi algoritm asosida yaratilgan dastur natijasini taxmin qilish"
+  },
+  {
+   "kind": "rule",
+   "page": 122,
+   "evidence": "algoritm rejalashtirish",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "algoritm",
+   "statement": "algoritm rejalashtirish"
+  },
+  {
+   "kind": "rule",
+   "page": 142,
+   "evidence": "quyidagi algoritm yordamida chizing:",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "algoritm",
+   "statement": "quyidagi algoritm yordamida chizing:"
+  },
+  {
+   "kind": "rule",
+   "page": 142,
+   "evidence": "kodni topish talab Takrorlash yordamida quyidagi shaklni chizish uchun Scratchda algoritm",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "algoritm",
+   "statement": "kodni topish talab Takrorlash yordamida quyidagi shaklni chizish uchun Scratchda algoritm"
+  },
+  {
+   "kind": "rule",
+   "page": 143,
+   "evidence": "uchun algoritm yoki blok-sxemadan foydalanish mumkin. Bunda quyidagi",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "algoritm",
+   "statement": "uchun algoritm yoki blok-sxemadan foydalanish mumkin. Bunda quyidagi"
+  },
+  {
+   "kind": "rule",
+   "page": 147,
+   "evidence": "Keyin More blocks menyusida protseduraga o'tish uchun algoritm",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "algoritm",
+   "statement": "Keyin More blocks menyusida protseduraga o'tish uchun algoritm"
+  },
+  {
+   "kind": "rule",
+   "page": 162,
+   "evidence": "Algoritm: dastur kerakli natija tanlanadi. Tizim ro'yxatning yuqorisiga qaysi veb sahifani",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "Algoritm",
+   "statement": "Algoritm: dastur kerakli natija tanlanadi. Tizim ro'yxatning yuqorisiga qaysi veb sahifani"
+  },
+  {
+   "kind": "rule",
+   "page": 227,
+   "evidence": "Algoritm xlq. dast.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "Algoritm",
+   "statement": "Algoritm xlq. dast."
+  },
+  {
+   "kind": "rule",
+   "page": 228,
+   "evidence": "biror obyekt, predmet yoki shaxs to'g'risida tasvirning eni va bo'yi o'rtasidagi nisbat.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "nisbat",
+   "statement": "biror obyekt, predmet yoki shaxs to'g'risida tasvirning eni va bo'yi o'rtasidagi nisbat."
+  },
+  {
+   "kind": "rule",
+   "page": 244,
+   "evidence": "foydalaniladigan ketma-ketlik yoki algoritm.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "algoritm",
+   "statement": "foydalaniladigan ketma-ketlik yoki algoritm."
+  },
+  {
+   "kind": "rule",
+   "page": 244,
+   "evidence": "Circuit switching algoritm yoki dasturlarning asosiy mantiqiy",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "rule": "algoritm",
+   "statement": "Circuit switching algoritm yoki dasturlarning asosiy mantiqiy"
+  }
+ ]
+}

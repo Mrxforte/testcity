@@ -1,0 +1,18 @@
+{
+ "book": "7-sinf-geometriya",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\matematika\\books\\7-sinf-geometriya\\source\\Matematika.txt",
+ "pages": 160,
+ "kinds": {
+  "definition": 44,
+  "figure": 196,
+  "formula": 137,
+  "problem": 1435,
+  "rule": 81,
+  "section": 55,
+  "theorem": 62,
+  "unit": 147
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "matematika",
+ "archetype": "problem_solving"
+}

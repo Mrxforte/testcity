@@ -1,0 +1,466 @@
+{
+ "book": "11-sinf-informatika",
+ "kind": "rule",
+ "count": 51,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 15,
+   "evidence": "yoki belgilarni o'z ichiga olmaydi. yuzaga kelishi mumkin. Qoida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "Qoida",
+   "statement": "yoki belgilarni o'z ichiga olmaydi. yuzaga kelishi mumkin. Qoida"
+  },
+  {
+   "kind": "rule",
+   "page": 19,
+   "evidence": "ishlatiladi. Bu maxsus turdagi algoritm bo'lib, xabarni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "ishlatiladi. Bu maxsus turdagi algoritm bo'lib, xabarni"
+  },
+  {
+   "kind": "rule",
+   "page": 24,
+   "evidence": "topishi, olti belgidan oshmasligi kerak. Qidirishdagi to'g'rilikni aniqlash qoidasi qiymatlar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "topishi, olti belgidan oshmasligi kerak. Qidirishdagi to'g'rilikni aniqlash qoidasi qiymatlar"
+  },
+  {
+   "kind": "rule",
+   "page": 24,
+   "evidence": "aniqlash qoidasi faqat (cid:1156)(cid:27)(cid:1157), (cid:1156)P(cid:1157) (Pass), (cid:1156)M(cid:1157) (Merit)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "aniqlash qoidasi faqat (cid:1156)(cid:27)(cid:1157), (cid:1156)P(cid:1157) (Pass), (cid:1156)M(cid:1157) (Merit)"
+  },
+  {
+   "kind": "rule",
+   "page": 25,
+   "evidence": "algoritm quyidagicha ishlaydi:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "algoritm quyidagicha ishlaydi:"
+  },
+  {
+   "kind": "rule",
+   "page": 25,
+   "evidence": "uning ustida algoritm (bir qator hisob-kitoblar) amalga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "uning ustida algoritm (bir qator hisob-kitoblar) amalga"
+  },
+  {
+   "kind": "rule",
+   "page": 25,
+   "evidence": "ustida bir xil algoritm amalga oshiriladi. Algoritm",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "ustida bir xil algoritm amalga oshiriladi. Algoritm"
+  },
+  {
+   "kind": "rule",
+   "page": 25,
+   "evidence": "raqamidan tashqari) quyidagi algoritm amalga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "raqamidan tashqari) quyidagi algoritm amalga"
+  },
+  {
+   "kind": "rule",
+   "page": 26,
+   "evidence": "Algoritm natijasi 1.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "Algoritm",
+   "statement": "Algoritm natijasi 1."
+  },
+  {
+   "kind": "rule",
+   "page": 26,
+   "evidence": "Algoritm natijasi: 3. Natija (cid:1166) 3 kiritilgan tekshiruv",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "Algoritm",
+   "statement": "Algoritm natijasi: 3. Natija (cid:1166) 3 kiritilgan tekshiruv"
+  },
+  {
+   "kind": "rule",
+   "page": 26,
+   "evidence": "UPClar uchun odatiy algoritm ju(cid:519) sonlarni emas(cid:1144)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "UPClar uchun odatiy algoritm ju(cid:519) sonlarni emas(cid:1144)"
+  },
+  {
+   "kind": "rule",
+   "page": 61,
+   "evidence": "Infraqizil: oddiy holatda inson ko'ziga quyidagi algoritm ijro etiladi:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "Infraqizil: oddiy holatda inson ko'ziga quyidagi algoritm ijro etiladi:"
+  },
+  {
+   "kind": "rule",
+   "page": 102,
+   "evidence": "foydalaniladi. Har bir qoida ikki qismdan tashkil topadi:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "foydalaniladi. Har bir qoida ikki qismdan tashkil topadi:"
+  },
+  {
+   "kind": "rule",
+   "page": 126,
+   "evidence": "quyidagi algoritm yordamida aniqlanadi:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "quyidagi algoritm yordamida aniqlanadi:"
+  },
+  {
+   "kind": "rule",
+   "page": 126,
+   "evidence": "8.42-rasm. Grafi k ko'rinishdagi algoritm.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "8.42-rasm. Grafi k ko'rinishdagi algoritm."
+  },
+  {
+   "kind": "rule",
+   "page": 133,
+   "evidence": "Dastur boshidanoq shunday qoida bilan MISOL",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "Dastur boshidanoq shunday qoida bilan MISOL"
+  },
+  {
+   "kind": "rule",
+   "page": 133,
+   "evidence": "Ushbu validatsiya qoidasi kiritish ma'lumotlari",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "Ushbu validatsiya qoidasi kiritish ma'lumotlari"
+  },
+  {
+   "kind": "rule",
+   "page": 133,
+   "evidence": "Ushbu qoida faqat (cid:1153)Erkak(cid:1153) va (cid:1153)Ayol(cid:1153) ro'yxatida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "Ushbu qoida faqat (cid:1153)Erkak(cid:1153) va (cid:1153)Ayol(cid:1153) ro'yxatida"
+  },
+  {
+   "kind": "rule",
+   "page": 133,
+   "evidence": "2. Validatsiya qoidasi qoniqarsiz baholar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "2. Validatsiya qoidasi qoniqarsiz baholar"
+  },
+  {
+   "kind": "rule",
+   "page": 145,
+   "evidence": "Out) qoidasi amal qiladi. Agar dasturchilar real qanday javob berishini belgilaydigan model qoidalari",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "Out) qoidasi amal qiladi. Agar dasturchilar real qanday javob berishini belgilaydigan model qoidalari"
+  },
+  {
+   "kind": "rule",
+   "page": 155,
+   "evidence": "qoidasi 9.16-rasmda ko'rsatilganidek, ikkita obyekt",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "qoidasi 9.16-rasmda ko'rsatilganidek, ikkita obyekt"
+  },
+  {
+   "kind": "rule",
+   "page": 162,
+   "evidence": "Turi Maydon Qoida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "Qoida",
+   "statement": "Turi Maydon Qoida"
+  },
+  {
+   "kind": "rule",
+   "page": 162,
+   "evidence": "Bu oldinroq o'rnatilgan qoida:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "Bu oldinroq o'rnatilgan qoida:"
+  },
+  {
+   "kind": "rule",
+   "page": 162,
+   "evidence": "9.23-rasm. (cid:25)alidatsiya qoidasi. Format Elektron pochta (cid:1156)(cid:1187)@(cid:1187).(cid:1187)(cid:1157) kabi ((cid:1187) har",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "9.23-rasm. (cid:25)alidatsiya qoidasi. Format Elektron pochta (cid:1156)(cid:1187)@(cid:1187).(cid:1187)(cid:1157) kabi ((cid:1187) har"
+  },
+  {
+   "kind": "rule",
+   "page": 163,
+   "evidence": "TOPSHIRIQ 2. Pochta indeksi maydonida validatsiya qoidasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "TOPSHIRIQ 2. Pochta indeksi maydonida validatsiya qoidasi"
+  },
+  {
+   "kind": "rule",
+   "page": 163,
+   "evidence": "9.11 Sales processing validation.mdb faylini, keyin a) validatsiya qoidasi qanday ekanini topish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "9.11 Sales processing validation.mdb faylini, keyin a) validatsiya qoidasi qanday ekanini topish"
+  },
+  {
+   "kind": "rule",
+   "page": 163,
+   "evidence": "1. Shtat maydonida validatsiya qoidasi qo'llangan.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "1. Shtat maydonida validatsiya qoidasi qo'llangan."
+  },
+  {
+   "kind": "rule",
+   "page": 164,
+   "evidence": "ma'lumotga nisbatan qo'llanadigan qoida.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "ma'lumotga nisbatan qo'llanadigan qoida."
+  },
+  {
+   "kind": "rule",
+   "page": 180,
+   "evidence": "Atribut Tekshiruv Qoida (cid:27)ato",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "Qoida",
+   "statement": "Atribut Tekshiruv Qoida (cid:27)ato"
+  },
+  {
+   "kind": "rule",
+   "page": 182,
+   "evidence": "Qoida Ma'lumotlar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "Qoida",
+   "statement": "Qoida Ma'lumotlar"
+  },
+  {
+   "kind": "rule",
+   "page": 204,
+   "evidence": "foydalaniladigan ketma-ketlik yoki algoritm. begona qism deb hisoblamaydi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "foydalaniladigan ketma-ketlik yoki algoritm. begona qism deb hisoblamaydi."
+  },
+  {
+   "kind": "rule",
+   "page": 211,
+   "evidence": "Odatiy kalitda matematik algoritm qo'llangan Robotlar quyidagi holatlarda foydali bo'ladi:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "Odatiy kalitda matematik algoritm qo'llangan Robotlar quyidagi holatlarda foydali bo'ladi:"
+  },
+  {
+   "kind": "rule",
+   "page": 242,
+   "evidence": "qoida shuki, internetdagi ayrim kirish so'rovlariga shuncha ko'p ma'lumot zararlanadi. Tarmoq muhitida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "qoida shuki, internetdagi ayrim kirish so'rovlariga shuncha ko'p ma'lumot zararlanadi. Tarmoq muhitida"
+  },
+  {
+   "kind": "rule",
+   "page": 242,
+   "evidence": "qatlamli fayervol, bajariladigan dasturlar yoki boshqa Bu jarayon algoritm yordamida amalga oshiriladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "qatlamli fayervol, bajariladigan dasturlar yoki boshqa Bu jarayon algoritm yordamida amalga oshiriladi."
+  },
+  {
+   "kind": "rule",
+   "page": 276,
+   "evidence": "qoida va kiritilgan ma'lumotlar talabga javob bermasa,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "qoida va kiritilgan ma'lumotlar talabga javob bermasa,"
+  },
+  {
+   "kind": "rule",
+   "page": 276,
+   "evidence": "ma'lumotlar turi qoidasi xabar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "ma'lumotlar turi qoidasi xabar"
+  },
+  {
+   "kind": "rule",
+   "page": 285,
+   "evidence": "3b)Namunadan foydalanib mehmonxona buyurtma tizimi uchun validatsiya qoidasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "3b)Namunadan foydalanib mehmonxona buyurtma tizimi uchun validatsiya qoidasi"
+  },
+  {
+   "kind": "rule",
+   "page": 307,
+   "evidence": "Fill-In taklif matni qoidasi birlashtirilgan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "Fill-In taklif matni qoidasi birlashtirilgan"
+  },
+  {
+   "kind": "rule",
+   "page": 309,
+   "evidence": "18.17-rasm. Filtrlash. qoidasi ma'lumotlar manbasida joylashgan yozuvlarga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "18.17-rasm. Filtrlash. qoidasi ma'lumotlar manbasida joylashgan yozuvlarga"
+  },
+  {
+   "kind": "rule",
+   "page": 310,
+   "evidence": "qoidasi ichida qo'llash mumkin. Shuningdek(cid:1144)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "qoidasi ichida qo'llash mumkin. Shuningdek(cid:1144)"
+  },
+  {
+   "kind": "rule",
+   "page": 311,
+   "evidence": "faollashtirishdan iborat. Ushbu qoida (cid:1156)Skip If(cid:1157) (If maydonni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "faollashtirishdan iborat. Ushbu qoida (cid:1156)Skip If(cid:1157) (If maydonni"
+  },
+  {
+   "kind": "rule",
+   "page": 311,
+   "evidence": "Qoida hujjatga kiritiladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "Qoida",
+   "statement": "Qoida hujjatga kiritiladi."
+  },
+  {
+   "kind": "rule",
+   "page": 311,
+   "evidence": "Qoida har doim hujjatning boshiga kiritilishi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "Qoida",
+   "statement": "Qoida har doim hujjatning boshiga kiritilishi"
+  },
+  {
+   "kind": "rule",
+   "page": 312,
+   "evidence": "uchun qoida qo'shing. • Master slayddan kelajakda takroran foydalanish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "uchun qoida qo'shing. • Master slayddan kelajakda takroran foydalanish"
+  },
+  {
+   "kind": "rule",
+   "page": 312,
+   "evidence": "uchun qoida qo'shing (bu Boolean maydoni, yuboriladi. Manba fayl xat yuboriladigan odamlarga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoida",
+   "statement": "uchun qoida qo'shing (bu Boolean maydoni, yuboriladi. Manba fayl xat yuboriladigan odamlarga"
+  },
+  {
+   "kind": "rule",
+   "page": 327,
+   "evidence": "Algoritm xlq. dast. Algorithm ko'rsatmalar ketma- (cid:4)niqlash(cid:1144) Identifikatsiya qilish Identifying biror",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "Algoritm",
+   "statement": "Algoritm xlq. dast. Algorithm ko'rsatmalar ketma- (cid:4)niqlash(cid:1144) Identifikatsiya qilish Identifying biror"
+  },
+  {
+   "kind": "rule",
+   "page": 328,
+   "evidence": "o'rtasidagi nisbat. Belgi, Yorliq Label muayyan axborot obyektining nomi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "nisbat",
+   "statement": "o'rtasidagi nisbat. Belgi, Yorliq Label muayyan axborot obyektining nomi."
+  },
+  {
+   "kind": "rule",
+   "page": 335,
+   "evidence": "Ishonchli manba xavf. Trusted source kompyuterga uchun foydalaniladigan ketma-ketlik yoki algoritm.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "Ishonchli manba xavf. Trusted source kompyuterga uchun foydalaniladigan ketma-ketlik yoki algoritm."
+  },
+  {
+   "kind": "rule",
+   "page": 336,
+   "evidence": "bajariluvchi qadamlar yoki harakatlar to'plami; algoritm Kontaktsiz to(cid:1802)lov xavf. Contactless payment xavfsiz",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "bajariluvchi qadamlar yoki harakatlar to'plami; algoritm Kontaktsiz to(cid:1802)lov xavf. Contactless payment xavfsiz"
+  },
+  {
+   "kind": "rule",
+   "page": 366,
+   "evidence": "7. Validatsiya qoidasi faqat belgilangan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "qoidasi",
+   "statement": "7. Validatsiya qoidasi faqat belgilangan"
+  },
+  {
+   "kind": "rule",
+   "page": 371,
+   "evidence": "algoritm, 13-14, 19-20, 120, bufer, 225-6, 230 fayl serveri, 224-5",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "rule": "algoritm",
+   "statement": "algoritm, 13-14, 19-20, 120, bufer, 225-6, 230 fayl serveri, 224-5"
+  }
+ ]
+}

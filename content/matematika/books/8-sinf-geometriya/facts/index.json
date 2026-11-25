@@ -1,0 +1,18 @@
+{
+ "book": "8-sinf-geometriya",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\matematika\\books\\8-sinf-geometriya\\source\\Matematika.txt",
+ "pages": 160,
+ "kinds": {
+  "definition": 0,
+  "figure": 0,
+  "formula": 60,
+  "problem": 3131,
+  "rule": 0,
+  "section": 20,
+  "theorem": 0,
+  "unit": 8
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "matematika",
+ "archetype": "problem_solving"
+}

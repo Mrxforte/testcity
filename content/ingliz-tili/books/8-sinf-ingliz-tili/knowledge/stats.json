@@ -1,0 +1,33 @@
+{
+ "book": "8-sinf-ingliz-tili",
+ "subject": "ingliz-tili",
+ "grade": 8,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 20,
+ "pages": 153,
+ "entities": 3957,
+ "entities_by_kind": {
+  "caption": 1604,
+  "exercise": 1799,
+  "figure": 237,
+  "passage": 22,
+  "phrase": 28,
+  "rule": 16,
+  "section": 20,
+  "topic": 20,
+  "vocabulary": 211
+ },
+ "relations": 4164,
+ "relations_by_type": {
+  "defined_in": 211,
+  "explains": 16,
+  "in_topic": 3937
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 2131,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 20
+}

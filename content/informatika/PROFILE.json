@@ -1,9 +1,9 @@
 {
   "code": "informatika",
   "name": "Informatika",
-  "version": "0.1.0",
-  "updated": "2026-11-21",
-  "status": "planned",
+  "version": "0.7.0",
+  "updated": "2026-11-25",
+  "status": "questions",
   "category": "exact",
   "catalog_subject": "informatika",
   "archetype": "problem_solving",
@@ -18,11 +18,18 @@
     11
   ],
   "facts_layout": "kind_files",
-  "books": [],
+  "books": [
+    "11-sinf-informatika",
+    "5-sinf-informatika",
+    "6-sinf-informatika",
+    "7-sinf-informatika",
+    "8-sinf-informatika",
+    "9-sinf-informatika"
+  ],
   "source_requirements": {
     "text": true,
     "topics": true,
-    "note": "Kontent hali yo'q — G0 (PDF -> matn) bosqichi kutilmoqda."
+    "note": "matn va topics TOC bo'yicha ajratildi (6 kitob)."
   },
   "record_contract": {
     "required": [
@@ -34,26 +41,154 @@
       "ocr"
     ]
   },
-  "fact_kinds": {},
-  "directions": [],
+  "fact_kinds": {
+    "section": {
+      "required": [
+        "title"
+      ],
+      "questionable": false
+    },
+    "definition": {
+      "required": [
+        "term",
+        "definition"
+      ],
+      "questionable": true
+    },
+    "rule": {
+      "required": [
+        "rule",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "formula": {
+      "required": [
+        "expression"
+      ],
+      "questionable": true
+    },
+    "problem": {
+      "required": [
+        "prompt"
+      ],
+      "questionable": true
+    },
+    "unit": {
+      "required": [
+        "value",
+        "unit"
+      ],
+      "questionable": true
+    },
+    "algorithm": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "command": {
+      "required": [
+        "name",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "figure": {
+      "required": [
+        "caption"
+      ],
+      "questionable": true
+    }
+  },
+  "directions": [
+    {
+      "code": "ALGORITHM",
+      "name": "Algoritm va dastur",
+      "source_kinds": [
+        "algorithm",
+        "command"
+      ]
+    },
+    {
+      "code": "INFO",
+      "name": "Axborot va kodlash",
+      "source_kinds": [
+        "definition",
+        "formula",
+        "unit"
+      ]
+    },
+    {
+      "code": "RULE",
+      "name": "Qoidalar va ko'rsatmalar",
+      "source_kinds": [
+        "rule",
+        "command"
+      ]
+    },
+    {
+      "code": "PRACTICE",
+      "name": "Amaliy topshiriqlar",
+      "source_kinds": [
+        "problem",
+        "figure"
+      ]
+    },
+    {
+      "code": "TOPIC",
+      "name": "Mavzular",
+      "source_kinds": [
+        "section"
+      ]
+    }
+  ],
   "generators": [
     "numeric_variants",
     "seed_templates"
   ],
   "knowledge": {
-    "layout": "none"
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": [
+      "definition_term",
+      "rule_topic",
+      "term_definition"
+    ]
   },
   "references": [],
   "certificates": [],
   "sources": {
-    "extractor": "",
+    "extractor": "content/tools/extract_structural_facts.py",
     "graph": "content/tools/build_knowledge_graph.py",
-    "commands": []
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject informatika --book <kitob>",
+      "python content/tools/extract_structural_facts.py --subject informatika --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject informatika",
+      "python content/tools/build_book_structure.py --subject informatika"
+    ]
   },
   "quality": {
-    "ocr_books": [],
+    "ocr_books": [
+      "10-sinf-informatika"
+    ],
     "notes": [
-      "Arxetip `problem_solving`: Formula/qoida -> parametrli masala. Matematika, informatika, fizika hisob qismi."
+      "Arxetip `problem_solving`: Formula/qoida -> parametrli masala. Matematika, informatika, fizika hisob qismi.",
+      "Bilim grafi qurildi: 3236 entity, 3244 relation, 165 seed (G4).",
+      "Faktlar generic extract_structural_facts.py orqali ajratildi; knowledge/ qatlami build_knowledge_graph.py bilan qurildi (G4)."
     ]
   },
   "change_log": [
@@ -61,6 +196,44 @@
       "version": "0.1.0",
       "date": "2026-11-21",
       "change": "Skelet yaratildi (arxetip: problem_solving)."
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-11-25",
+      "change": "6 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-11-25",
+      "change": "6 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-11-25",
+      "change": "6 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+    },
+    {
+      "version": "0.5.0",
+      "date": "2026-11-25",
+      "change": "6 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+    },
+    {
+      "version": "0.6.0",
+      "date": "2026-11-25",
+      "change": "6 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+    },
+    {
+      "version": "0.7.0",
+      "date": "2026-11-25",
+      "change": "G4 bajarildi: bilim grafi va seedlar qurildi, struktura qayta yig'ildi; ekstraktor sifati (ta'rif, birlik) yaxshilandi."
     }
-  ]
+  ],
+  "structure": {
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.4,
+    "min_fact_kinds": 4
+  }
 }

@@ -1,0 +1,1377 @@
+{
+ "book": "7-sinf-geometriya",
+ "kind": "formula",
+ "count": 137,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "AC = AB + BC.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AC = AB + BC.",
+   "lhs": "AC",
+   "rhs": "AB + BC."
+  },
+  {
+   "kind": "formula",
+   "page": 16,
+   "evidence": "A B miyada astronomik birlik = 149597870,7 km,",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "A B miyada astronomik birlik = 149597870,7 km,",
+   "lhs": "A B miyada astronomik birlik",
+   "rhs": "149597870,7 km,"
+  },
+  {
+   "kind": "formula",
+   "page": 16,
+   "evidence": "yor ug4lik yili = 9460730472581 km, par-",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "yor ug4lik yili = 9460730472581 km, par-",
+   "lhs": "yor ug4lik yili",
+   "rhs": "9460730472581 km, par-"
+  },
+  {
+   "kind": "formula",
+   "page": 16,
+   "evidence": "sek = 3,08567758491 . 1013 km, atom fizikasida",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "sek = 3,08567758491 . 1013 km, atom fizikasida",
+   "lhs": "sek",
+   "rhs": "3,08567758491 . 1013 km, atom fizikasida"
+  },
+  {
+   "kind": "formula",
+   "page": 16,
+   "evidence": "AB = 50 mm bo4ladi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AB = 50 mm bo4ladi.",
+   "lhs": "AB",
+   "rhs": "50 mm bo4ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 17,
+   "evidence": "va C nuqtalar uchun AB=8 sm, BC=11 sm",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "va C nuqtalar uchun AB=8 sm, BC=11 sm",
+   "lhs": "va C nuqtalar uchun AB",
+   "rhs": "8 sm, BC=11 sm"
+  },
+  {
+   "kind": "formula",
+   "page": 17,
+   "evidence": "AC=AB+BC =8+11=19 (sm) bo4ladi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AC=AB+BC =8+11=19 (sm) bo4ladi.",
+   "lhs": "AC",
+   "rhs": "AB+BC =8+11=19 (sm) bo4ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 17,
+   "evidence": "AC=BC#BA=11#8=3 (sm) bo4ladi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AC=BC#BA=11#8=3 (sm) bo4ladi.",
+   "lhs": "AC",
+   "rhs": "BC#BA=11#8=3 (sm) bo4ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "uchun AB=9 sm, AC=12 sm bo4lsa, BC",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "uchun AB=9 sm, AC=12 sm bo4lsa, BC",
+   "lhs": "uchun AB",
+   "rhs": "9 sm, AC=12 sm bo4lsa, BC"
+  },
+  {
+   "kind": "formula",
+   "page": 24,
+   "evidence": "3 C 2. AB=48, AC=3BC, BC=? (1-rasm)",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "3 C 2. AB=48, AC=3BC, BC=? (1-rasm)",
+   "lhs": "3 C 2. AB",
+   "rhs": "48, AC=3BC, BC=? (1-rasm)"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "1 1 2 2 1-hol ABC = ABC",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "1 1 2 2 1-hol ABC = ABC",
+   "lhs": "1 1 2 2 1-hol ABC",
+   "rhs": "ABC"
+  },
+  {
+   "kind": "formula",
+   "page": 30,
+   "evidence": "10=60'(cid:31), 1(cid:31)'=60''(cid:31).",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "10=60'(cid:31), 1(cid:31)'=60''(cid:31).",
+   "lhs": "10",
+   "rhs": "60'(cid:31), 1(cid:31)'=60''(cid:31)."
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "C Yechilishi: a) AOB=BOC=COD=α bo4lsin.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "C Yechilishi: a) AOB=BOC=COD=α bo4lsin.",
+   "lhs": "C Yechilishi: a) AOB",
+   "rhs": "BOC=COD=α bo4lsin."
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "  ko4ra, AOD=α+α+α=1350. Bundan =450.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "  ko4ra, AOD=α+α+α=1350. Bundan =450.",
+   "lhs": "  ko4ra, AOD",
+   "rhs": "α+α+α=1350. Bundan =450."
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "O (2b-rasm). AOB=COD=450 bo4lgani uchun,",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "O (2b-rasm). AOB=COD=450 bo4lgani uchun,",
+   "lhs": "O (2b-rasm). AOB",
+   "rhs": "COD=450 bo4lgani uchun,"
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "O OB = O OC = =22,50.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "O OB = O OC = =22,50.",
+   "lhs": "O OB",
+   "rhs": "O OC = =22,50."
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "bo4lsin (3-rasm). α = β bo4lishini isbotlaymiz.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "bo4lsin (3-rasm). α = β bo4lishini isbotlaymiz.",
+   "lhs": "bo4lsin (3-rasm). α",
+   "rhs": "β bo4lishini isbotlaymiz."
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "Qo4shni burchaklar xossasiga ko4ra, x+x+240=1800. Bundan x=780 va",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "Qo4shni burchaklar xossasiga ko4ra, x+x+240=1800. Bundan x=780 va",
+   "lhs": "Qo4shni burchaklar xossasiga ko4ra, x+x+240",
+   "rhs": "1800. Bundan x=780 va"
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "x+240=1020 ekanligini aniqlaymiz.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "x+240=1020 ekanligini aniqlaymiz.",
+   "lhs": "x+240",
+   "rhs": "1020 ekanligini aniqlaymiz."
+  },
+  {
+   "kind": "formula",
+   "page": 49,
+   "evidence": "16 % h = 16 m",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "16 % h = 16 m",
+   "lhs": "16 % h",
+   "rhs": "16 m"
+  },
+  {
+   "kind": "formula",
+   "page": 49,
+   "evidence": "7. AOB berilgan. Quyidagi tengliklar ma'noga egami AOB=BOA;",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "7. AOB berilgan. Quyidagi tengliklar ma'noga egami AOB=BOA;",
+   "lhs": "7. AOB berilgan. Quyidagi tengliklar ma'noga egami AOB",
+   "rhs": "BOA;"
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "AD=DC, ADB=CDB, BD # bu uchburchaklar",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AD=DC, ADB=CDB, BD # bu uchburchaklar",
+   "lhs": "AD",
+   "rhs": "DC, ADB=CDB, BD # bu uchburchaklar"
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "tengligining TBT alomatiga ko4ra, ADB=CDB.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "tengligining TBT alomatiga ko4ra, ADB=CDB.",
+   "lhs": "tengligining TBT alomatiga ko4ra, ADB",
+   "rhs": "CDB."
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "Xususan, CB=AB=12 ekanligi ma'lum bo4ladi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "Xususan, CB=AB=12 ekanligi ma'lum bo4ladi.",
+   "lhs": "Xususan, CB",
+   "rhs": "AB=12 ekanligi ma'lum bo4ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": "d) ABD = DCA ekanligini isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "d) ABD = DCA ekanligini isbotlang.",
+   "lhs": "d) ABD",
+   "rhs": "DCA ekanligini isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "1 = 2, chunki AL # bissektrisa.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "1 = 2, chunki AL # bissektrisa.",
+   "lhs": "1",
+   "rhs": "2, chunki AL # bissektrisa."
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "matiga ko4ra, ABL=ACL bo4ladi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "matiga ko4ra, ABL=ACL bo4ladi.",
+   "lhs": "matiga ko4ra, ABL",
+   "rhs": "ACL bo4ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "teoremaning isbotida ABL=ACL bo4lishini ko4rgan edik. Uchburchaklar",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "teoremaning isbotida ABL=ACL bo4lishini ko4rgan edik. Uchburchaklar",
+   "lhs": "teoremaning isbotida ABL",
+   "rhs": "ACL bo4lishini ko4rgan edik. Uchburchaklar"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "tengligidan BL = LC va 3=4 ekanligini topamiz.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "tengligidan BL = LC va 3=4 ekanligini topamiz.",
+   "lhs": "tengligidan BL",
+   "rhs": "LC va 3=4 ekanligini topamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "b) AE=AF; c) ABF=ACE ekanligini isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "b) AE=AF; c) ABF=ACE ekanligini isbotlang.",
+   "lhs": "b) AE",
+   "rhs": "AF; c) ABF=ACE ekanligini isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": "b) BED=CFD tengliklarni isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "b) BED=CFD tengliklarni isbotlang.",
+   "lhs": "b) BED",
+   "rhs": "CFD tengliklarni isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 62,
+   "evidence": "1 1 AOB=DOC ekanligini isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "1 1 AOB=DOC ekanligini isbotlang.",
+   "lhs": "1 1 AOB",
+   "rhs": "DOC ekanligini isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 62,
+   "evidence": "A C ligining BTB alomatiga ko4ra AOB=DOC.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "A C ligining BTB alomatiga ko4ra AOB=DOC.",
+   "lhs": "A C ligining BTB alomatiga ko4ra AOB",
+   "rhs": "DOC."
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "bissektrisasi bo4lsa, ABC=ADC ekanligini 4",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "bissektrisasi bo4lsa, ABC=ADC ekanligini 4",
+   "lhs": "bissektrisasi bo4lsa, ABC",
+   "rhs": "ADC ekanligini 4"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "BCD=B C D ekanligini isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "BCD=B C D ekanligini isbotlang.",
+   "lhs": "BCD",
+   "rhs": "B C D ekanligini isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "BO=CO va ACO=DBO bo4lsa, ACO va DBO",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "BO=CO va ACO=DBO bo4lsa, ACO va DBO",
+   "lhs": "BO",
+   "rhs": "CO va ACO=DBO bo4lsa, ACO va DBO"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "bissektrisa bo4lsa, BE=CD ekanligini isbotlang A",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "bissektrisa bo4lsa, BE=CD ekanligini isbotlang A",
+   "lhs": "bissektrisa bo4lsa, BE",
+   "rhs": "CD ekanligini isbotlang A"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "9. OAC=ODB bo4lishini isbotlang (7-rasm).",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "9. OAC=ODB bo4lishini isbotlang (7-rasm).",
+   "lhs": "9. OAC",
+   "rhs": "ODB bo4lishini isbotlang (7-rasm)."
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "1 1 1 1 1 =A B C",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "1 1 1 1 1 =A B C",
+   "lhs": "1 1 1 1 1",
+   "rhs": "A B C"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "yonli uchburchak xossasiga ko4ra, 1 = 3 va",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "yonli uchburchak xossasiga ko4ra, 1 = 3 va",
+   "lhs": "yonli uchburchak xossasiga ko4ra, 1",
+   "rhs": "3 va"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "ABC = A B C . Teorema isbotlandi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "ABC = A B C . Teorema isbotlandi.",
+   "lhs": "ABC",
+   "rhs": "A B C . Teorema isbotlandi."
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "2 B C foydalanib, a) AFD=CEB;",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "2 B C foydalanib, a) AFD=CEB;",
+   "lhs": "2 B C foydalanib, a) AFD",
+   "rhs": "CEB;"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "F b) AEB=CFD ekanligini isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "F b) AEB=CFD ekanligini isbotlang.",
+   "lhs": "F b) AEB",
+   "rhs": "CFD ekanligini isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "AE=FC, BE=FD va AD=BC.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AE=FC, BE=FD va AD=BC.",
+   "lhs": "AE",
+   "rhs": "FC, BE=FD va AD=BC."
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "a) AF=AE+EF bo4lgani uchun",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "a) AF=AE+EF bo4lgani uchun",
+   "lhs": "a) AF",
+   "rhs": "AE+EF bo4lgani uchun"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "EC=EF+FC=EF+AE=AF.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "EC=EF+FC=EF+AE=AF.",
+   "lhs": "EC",
+   "rhs": "EF+FC=EF+AE=AF."
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "tengligining TTT alomatiga ko4ra AFD=CEB.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "tengligining TTT alomatiga ko4ra AFD=CEB.",
+   "lhs": "tengligining TTT alomatiga ko4ra AFD",
+   "rhs": "CEB."
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "qo4shni burchaklar bo4lgani uchun AEB=CFD",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "qo4shni burchaklar bo4lgani uchun AEB=CFD",
+   "lhs": "qo4shni burchaklar bo4lgani uchun AEB",
+   "rhs": "CFD"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "alomatiga ko4ra, AEB=CFD bo4ladi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "alomatiga ko4ra, AEB=CFD bo4ladi.",
+   "lhs": "alomatiga ko4ra, AEB",
+   "rhs": "CFD bo4ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "uchburchaklar bo4lsa, ACD=BCD ekanligini",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "uchburchaklar bo4lsa, ACD=BCD ekanligini",
+   "lhs": "uchburchaklar bo4lsa, ACD",
+   "rhs": "BCD ekanligini"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "bo4lsa, ABC=A B C ekanligini ko4rsating.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "bo4lsa, ABC=A B C ekanligini ko4rsating.",
+   "lhs": "bo4lsa, ABC",
+   "rhs": "A B C ekanligini ko4rsating."
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "ikkiga bo4linadi. ACD=BDC ekanligini",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "ikkiga bo4linadi. ACD=BDC ekanligini",
+   "lhs": "ikkiga bo4linadi. ACD",
+   "rhs": "BDC ekanligini"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "ABD=DCA ekanligini ko4rsating.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "ABD=DCA ekanligini ko4rsating.",
+   "lhs": "ABD",
+   "rhs": "DCA ekanligini ko4rsating."
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "2. AO = BO # shartga ko4ra;",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "2. AO = BO # shartga ko4ra;",
+   "lhs": "2. AO",
+   "rhs": "BO # shartga ko4ra;"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "Xususan, AC=BC. Teorema isbotlandi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "Xususan, AC=BC. Teorema isbotlandi.",
+   "lhs": "Xususan, AC",
+   "rhs": "BC. Teorema isbotlandi."
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "ko4ra, CE = BE = 6 sm (3-rasm).",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "ko4ra, CE = BE = 6 sm (3-rasm).",
+   "lhs": "ko4ra, CE",
+   "rhs": "BE = 6 sm (3-rasm)."
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "bo4lgani uchun, AE=AC–EC=8,4#6=2,4 (sm).",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "bo4lgani uchun, AE=AC–EC=8,4#6=2,4 (sm).",
+   "lhs": "bo4lgani uchun, AE",
+   "rhs": "AC–EC=8,4#6=2,4 (sm)."
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": "( 4-rasm). ABE = CBE tenglikni TTT",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "( 4-rasm). ABE = CBE tenglikni TTT",
+   "lhs": "( 4-rasm). ABE",
+   "rhs": "CBE tenglikni TTT"
+  },
+  {
+   "kind": "formula",
+   "page": 72,
+   "evidence": "DC=DE, AB=BC va BAC=480 bo4lsa, CED A B",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "DC=DE, AB=BC va BAC=480 bo4lsa, CED A B",
+   "lhs": "DC",
+   "rhs": "DE, AB=BC va BAC=480 bo4lsa, CED A B"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "bo4lsa, ACO=BDO ekanligini isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "bo4lsa, ACO=BDO ekanligini isbotlang.",
+   "lhs": "bo4lsa, ACO",
+   "rhs": "BDO ekanligini isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "2. P = 36, a = ? (2-rasm)",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "2. P = 36, a = ? (2-rasm)",
+   "lhs": "2. P",
+   "rhs": "36, a = ? (2-rasm)"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "D 6 6. AC=? (3-rasm)",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "D 6 6. AC=? (3-rasm)",
+   "lhs": "D 6 6. AC",
+   "rhs": "? (3-rasm)"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "AC = DF, A = F, yotishi mumkin?",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AC = DF, A = F, yotishi mumkin?",
+   "lhs": "AC",
+   "rhs": "DF, A = F, yotishi mumkin?"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "AB = FE A) Medianasi. B) Balandligi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AB = FE A) Medianasi. B) Balandligi.",
+   "lhs": "AB",
+   "rhs": "FE A) Medianasi. B) Balandligi."
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "D) KLM = KLH; E) Hech qaysi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "D) KLM = KLH; E) Hech qaysi.",
+   "lhs": "D) KLM",
+   "rhs": "KLH; E) Hech qaysi."
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "2=6 bo4lsin (3-rasm). 2 va 4 qo4shni burchaklar",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "2=6 bo4lsin (3-rasm). 2 va 4 qo4shni burchaklar",
+   "lhs": "2",
+   "rhs": "6 bo4lsin (3-rasm). 2 va 4 qo4shni burchaklar"
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "bo4lgani uchun 2+4=1800 bo4ladi. U holda, 2=6",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "bo4lgani uchun 2+4=1800 bo4ladi. U holda, 2=6",
+   "lhs": "bo4lgani uchun 2+4",
+   "rhs": "1800 bo4ladi. U holda, 2=6"
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "bo4lgani uchun 6+4=1800 ekani kelib chiqadi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "bo4lgani uchun 6+4=1800 ekani kelib chiqadi.",
+   "lhs": "bo4lgani uchun 6+4",
+   "rhs": "1800 ekani kelib chiqadi."
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "2) AO=BO – yasashga ko4ra;",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "2) AO=BO – yasashga ko4ra;",
+   "lhs": "2) AO",
+   "rhs": "BO – yasashga ko4ra;"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "uchun 6=1800#5=1800#1250=550. Natijada,",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "uchun 6=1800#5=1800#1250=550. Natijada,",
+   "lhs": "uchun 6",
+   "rhs": "1800#5=1800#1250=550. Natijada,"
+  },
+  {
+   "kind": "formula",
+   "page": 83,
+   "evidence": "BD=EC, AC=FD bo4lsa, ABC=EFD ekanli- 710",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "BD=EC, AC=FD bo4lsa, ABC=EFD ekanli- 710",
+   "lhs": "BD",
+   "rhs": "EC, AC=FD bo4lsa, ABC=EFD ekanli- 710"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "a||d bo4ladi, chunki, 1+750=1050+750=1800 (2-natijaga qarang).",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "a||d bo4ladi, chunki, 1+750=1050+750=1800 (2-natijaga qarang).",
+   "lhs": "a||d bo4ladi, chunki, 1+750",
+   "rhs": "1050+750=1800 (2-natijaga qarang)."
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "Xuddi shunday b||e bo4ladi, chunki 650+3=650+",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "Xuddi shunday b||e bo4ladi, chunki 650+3=650+",
+   "lhs": "Xuddi shunday b||e bo4ladi, chunki 650+3",
+   "rhs": "650+"
+  },
+  {
+   "kind": "formula",
+   "page": 87,
+   "evidence": "bo4lsa, ACB=A+B bo4lishini isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "bo4lsa, ACB=A+B bo4lishini isbotlang.",
+   "lhs": "bo4lsa, ACB",
+   "rhs": "A+B bo4lishini isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "3 a yig4indisi 780+1020=1800 bo4lgani uchun a||b",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "3 a yig4indisi 780+1020=1800 bo4lgani uchun a||b",
+   "lhs": "3 a yig4indisi 780+1020",
+   "rhs": "1800 bo4lgani uchun a||b"
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "x uchun (yoyiq burchak kattaligi), x = 660.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "x uchun (yoyiq burchak kattaligi), x = 660.",
+   "lhs": "x uchun (yoyiq burchak kattaligi), x",
+   "rhs": "660."
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "d) ABD=DCA tengliklarni isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "d) ABD=DCA tengliklarni isbotlang.",
+   "lhs": "d) ABD",
+   "rhs": "DCA tengliklarni isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "ABD=CDB ekanligini isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "ABD=CDB ekanligini isbotlang.",
+   "lhs": "ABD",
+   "rhs": "CDB ekanligini isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "ABC = A B C bo4lishini isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "ABC = A B C bo4lishini isbotlang.",
+   "lhs": "ABC",
+   "rhs": "A B C bo4lishini isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 91,
+   "evidence": "kesadi, ABD=CBE ekanligini isbotlang. 3 1000 a",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "kesadi, ABD=CBE ekanligini isbotlang. 3 1000 a",
+   "lhs": "kesadi, ABD",
+   "rhs": "CBE ekanligini isbotlang. 3 1000 a"
+  },
+  {
+   "kind": "formula",
+   "page": 91,
+   "evidence": "ekanini isbotlang (Ko4rsatma: MD=DE, FP=EF ekanligini ko4rsating).",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "ekanini isbotlang (Ko4rsatma: MD=DE, FP=EF ekanligini ko4rsating).",
+   "lhs": "ekanini isbotlang (Ko4rsatma: MD",
+   "rhs": "DE, FP=EF ekanligini ko4rsating)."
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "AB=CD ekanligini isbotlang. A D",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AB=CD ekanligini isbotlang. A D",
+   "lhs": "AB",
+   "rhs": "CD ekanligini isbotlang. A D"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "Agar AE=DE bo4lsa, DE||AB ekanligini",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "Agar AE=DE bo4lsa, DE||AB ekanligini",
+   "lhs": "Agar AE",
+   "rhs": "DE bo4lsa, DE||AB ekanligini"
+  },
+  {
+   "kind": "formula",
+   "page": 99,
+   "evidence": "uchun, ACB=A=400. Vertikal burchaklar xossasiga",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "uchun, ACB=A=400. Vertikal burchaklar xossasiga",
+   "lhs": "uchun, ACB",
+   "rhs": "A=400. Vertikal burchaklar xossasiga"
+  },
+  {
+   "kind": "formula",
+   "page": 99,
+   "evidence": "teoremaga ko4ra, CDE da: 400+400+CDE=1800 yoki",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "teoremaga ko4ra, CDE da: 400+400+CDE=1800 yoki",
+   "lhs": "teoremaga ko4ra, CDE da: 400+400+CDE",
+   "rhs": "1800 yoki"
+  },
+  {
+   "kind": "formula",
+   "page": 99,
+   "evidence": "3x z = 5 : 6 : 7",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "3x z = 5 : 6 : 7",
+   "lhs": "3x z",
+   "rhs": "5 : 6 : 7"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "holda 1-xossaga ko4ra BAC=600 bo4ladi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "holda 1-xossaga ko4ra BAC=600 bo4ladi.",
+   "lhs": "holda 1-xossaga ko4ra BAC",
+   "rhs": "600 bo4ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "AB = AD bo4ladi. Lekin,",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AB = AD bo4ladi. Lekin,",
+   "lhs": "AB",
+   "rhs": "AD bo4ladi. Lekin,"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "AD = AC + CD = 2AC.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AD = AC + CD = 2AC.",
+   "lhs": "AD",
+   "rhs": "AC + CD = 2AC."
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "Bosh qa burchaklar, + = 900 (1-xossaga ko4ra).",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "Bosh qa burchaklar, + = 900 (1-xossaga ko4ra).",
+   "lhs": "Bosh qa burchaklar, +",
+   "rhs": "900 (1-xossaga ko4ra)."
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "o4rtasi. Shuning uchun CD = AB = 6.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "o4rtasi. Shuning uchun CD = AB = 6.",
+   "lhs": "o4rtasi. Shuning uchun CD",
+   "rhs": "AB = 6."
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "c) AC=CD, BC=CE; d) AB=DE bo4lsa,",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "c) AC=CD, BC=CE; d) AB=DE bo4lsa,",
+   "lhs": "c) AC",
+   "rhs": "CD, BC=CE; d) AB=DE bo4lsa,"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "BAC = BCAtenglikni isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "BAC = BCAtenglikni isbotlang.",
+   "lhs": "BAC",
+   "rhs": "BCAtenglikni isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "medianalar tushirilgan. ADC=CFA va ADB=CFB ekanligini isbot-",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "medianalar tushirilgan. ADC=CFA va ADB=CFB ekanligini isbot-",
+   "lhs": "medianalar tushirilgan. ADC",
+   "rhs": "CFA va ADB=CFB ekanligini isbot-"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "AF = FB = BD = CD. (1)",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AF = FB = BD = CD. (1)",
+   "lhs": "AF",
+   "rhs": "FB = BD = CD. (1)"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "3. AF = CD # (1) tenglikka ko4ra.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "3. AF = CD # (1) tenglikka ko4ra.",
+   "lhs": "3. AF",
+   "rhs": "CD # (1) tenglikka ko4ra."
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "b) ADB = CFB ekanligini mustaqil isbotlang.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "b) ADB = CFB ekanligini mustaqil isbotlang.",
+   "lhs": "b) ADB",
+   "rhs": "CFB ekanligini mustaqil isbotlang."
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "OAD=OBD. Xususan, DA=DB. Teorema isbotlandi.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "OAD=OBD. Xususan, DA=DB. Teorema isbotlandi.",
+   "lhs": "OAD",
+   "rhs": "OBD. Xususan, DA=DB. Teorema isbotlandi."
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "E va KOF=200 bo4lsa,",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "E va KOF=200 bo4lsa,",
+   "lhs": "E va KOF",
+   "rhs": "200 bo4lsa,"
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "O F = FOK. Shuning uchun EOK=FOK=200 va",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "O F = FOK. Shuning uchun EOK=FOK=200 va",
+   "lhs": "O F",
+   "rhs": "FOK. Shuning uchun EOK=FOK=200 va"
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "b) EOF= 2 .KOF=400, FKE =FKO+OKE=700+700=1400.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "b) EOF= 2 .KOF=400, FKE =FKO+OKE=700+700=1400.",
+   "lhs": "b) EOF",
+   "rhs": "2 .KOF=400, FKE =FKO+OKE=700+700=1400."
+  },
+  {
+   "kind": "formula",
+   "page": 111,
+   "evidence": "trisalari O nuqtada kesishdi. AOB = 900+",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "trisalari O nuqtada kesishdi. AOB = 900+",
+   "lhs": "trisalari O nuqtada kesishdi. AOB",
+   "rhs": "900+"
+  },
+  {
+   "kind": "formula",
+   "page": 112,
+   "evidence": "kesma qo4yamiz. AD=AC bo4lgani uchun kic",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "kesma qo4yamiz. AD=AC bo4lgani uchun kic",
+   "lhs": "kesma qo4yamiz. AD",
+   "rhs": "AC bo4lgani uchun kic"
+  },
+  {
+   "kind": "formula",
+   "page": 112,
+   "evidence": "1 yonl i uchburchak bo4lgani uchun 1=2.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "1 yonl i uchburchak bo4lgani uchun 1=2.",
+   "lhs": "1 yonl i uchburchak bo4lgani uchun 1",
+   "rhs": "2."
+  },
+  {
+   "kind": "formula",
+   "page": 114,
+   "evidence": "isbotlang. Qachon AC = AB + AC bo'ladi?",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "isbotlang. Qachon AC = AB + AC bo'ladi?",
+   "lhs": "isbotlang. Qachon AC",
+   "rhs": "AB + AC bo'ladi?"
+  },
+  {
+   "kind": "formula",
+   "page": 114,
+   "evidence": "1,9 + 0,7 = 2,6 (cid:31)(cid:31)dan kichik,",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "1,9 + 0,7 = 2,6 (cid:31)(cid:31)dan kichik,",
+   "lhs": "1,9 + 0,7",
+   "rhs": "2,6 (cid:31)(cid:31)dan kichik,"
+  },
+  {
+   "kind": "formula",
+   "page": 114,
+   "evidence": "1,9 # 0,7 = 1,2 dan katta. x",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "1,9 # 0,7 = 1,2 dan katta. x",
+   "lhs": "1,9 # 0,7",
+   "rhs": "1,2 dan katta. x"
+  },
+  {
+   "kind": "formula",
+   "page": 122,
+   "evidence": "burchak muhim o'rin tutadi. U ekvatorning Ekliptika=Yer",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "burchak muhim o'rin tutadi. U ekvatorning Ekliptika=Yer",
+   "lhs": "burchak muhim o'rin tutadi. U ekvatorning Ekliptika",
+   "rhs": "Yer"
+  },
+  {
+   "kind": "formula",
+   "page": 125,
+   "evidence": "kesmani shunday qo4yingki, BC=2AB bo4lsin.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "kesmani shunday qo4yingki, BC=2AB bo4lsin.",
+   "lhs": "kesmani shunday qo4yingki, BC",
+   "rhs": "2AB bo4lsin."
+  },
+  {
+   "kind": "formula",
+   "page": 125,
+   "evidence": "AC=3AB bo4lsin.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AC=3AB bo4lsin.",
+   "lhs": "AC",
+   "rhs": "3AB bo4lsin."
+  },
+  {
+   "kind": "formula",
+   "page": 128,
+   "evidence": "AB=OB , AC=OC va BC =B C .",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "AB=OB , AC=OC va BC =B C .",
+   "lhs": "AB",
+   "rhs": "OB , AC=OC va BC =B C ."
+  },
+  {
+   "kind": "formula",
+   "page": 128,
+   "evidence": "alomatiga ko4ra ABC = OB C . Xususan,",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "alomatiga ko4ra ABC = OB C . Xususan,",
+   "lhs": "alomatiga ko4ra ABC",
+   "rhs": "OB C . Xususan,"
+  },
+  {
+   "kind": "formula",
+   "page": 130,
+   "evidence": "1) yasashga ko4ra AB = AC;",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "1) yasashga ko4ra AB = AC;",
+   "lhs": "1) yasashga ko4ra AB",
+   "rhs": "AC;"
+  },
+  {
+   "kind": "formula",
+   "page": 130,
+   "evidence": "2) yasashga ko4ra BD = CD; A C",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "2) yasashga ko4ra BD = CD; A C",
+   "lhs": "2) yasashga ko4ra BD",
+   "rhs": "CD; A C"
+  },
+  {
+   "kind": "formula",
+   "page": 130,
+   "evidence": "matiga ko4ra, ABD = ACD. Xususan, D",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "matiga ko4ra, ABD = ACD. Xususan, D",
+   "lhs": "matiga ko4ra, ABD",
+   "rhs": "ACD. Xususan, D"
+  },
+  {
+   "kind": "formula",
+   "page": 132,
+   "evidence": "2. AC = BC; 3 C",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "2. AC = BC; 3 C",
+   "lhs": "2. AC",
+   "rhs": "BC; 3 C"
+  },
+  {
+   "kind": "formula",
+   "page": 132,
+   "evidence": "ko4ra, AOC = BOC. U holda, AOC=BOC. Lekin",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "ko4ra, AOC = BOC. U holda, AOC=BOC. Lekin",
+   "lhs": "ko4ra, AOC",
+   "rhs": "BOC. U holda, AOC=BOC. Lekin"
+  },
+  {
+   "kind": "formula",
+   "page": 134,
+   "evidence": "B a C 2-qadam. AC = b bo4lishi",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "B a C 2-qadam. AC = b bo4lishi",
+   "lhs": "B a C 2-qadam. AC",
+   "rhs": "b bo4lishi"
+  },
+  {
+   "kind": "formula",
+   "page": 134,
+   "evidence": "3-qadam. BC = a bo4lishi",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "3-qadam. BC = a bo4lishi",
+   "lhs": "3-qadam. BC",
+   "rhs": "a bo4lishi"
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "a) AB=5 sm, AC=6 sm, A=400;",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "a) AB=5 sm, AC=6 sm, A=400;",
+   "lhs": "a) AB",
+   "rhs": "5 sm, AC=6 sm, A=400;"
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "b) AB=4 sm, A=450, B=600.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "b) AB=4 sm, A=450, B=600.",
+   "lhs": "b) AB",
+   "rhs": "4 sm, A=450, B=600."
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "a) a=6 sm, b=4 sm, α =700;",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "a) a=6 sm, b=4 sm, α =700;",
+   "lhs": "a) a",
+   "rhs": "6 sm, b=4 sm, α =700;"
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "b) a=4 sm, b=6 sm, β (cid:31)=1000.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "b) a=4 sm, b=6 sm, β (cid:31)=1000.",
+   "lhs": "b) a",
+   "rhs": "4 sm, b=6 sm, β (cid:31)=1000."
+  },
+  {
+   "kind": "formula",
+   "page": 136,
+   "evidence": "uchburchakning bissektrisasi, BK=10 sm. K nuqtadan uchburchakning AC",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "uchburchakning bissektrisasi, BK=10 sm. K nuqtadan uchburchakning AC",
+   "lhs": "uchburchakning bissektrisasi, BK",
+   "rhs": "10 sm. K nuqtadan uchburchakning AC"
+  },
+  {
+   "kind": "formula",
+   "page": 137,
+   "evidence": "bissektrisa, AK=14 sm. K nuqtadan BC to4g4ri D",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "bissektrisa, AK=14 sm. K nuqtadan BC to4g4ri D",
+   "lhs": "bissektrisa, AK",
+   "rhs": "14 sm. K nuqtadan BC to4g4ri D"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "1200 600 300 #A=300 ekanligini aniqlaymiz. AC=b, AB=c",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "1200 600 300 #A=300 ekanligini aniqlaymiz. AC=b, AB=c",
+   "lhs": "1200 600 300 #A",
+   "rhs": "300 ekanligini aniqlaymiz. AC=b, AB=c"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "ANBK. ANB=ANK ekanligini aniqlaymiz, chunki AN katet umumiy",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "ANBK. ANB=ANK ekanligini aniqlaymiz, chunki AN katet umumiy",
+   "lhs": "ANBK. ANB",
+   "rhs": "ANK ekanligini aniqlaymiz, chunki AN katet umumiy"
+  },
+  {
+   "kind": "formula",
+   "page": 147,
+   "evidence": "to4g4ri chiziqda yotadi va AB=BC=1, CD=2.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "to4g4ri chiziqda yotadi va AB=BC=1, CD=2.",
+   "lhs": "to4g4ri chiziqda yotadi va AB",
+   "rhs": "BC=1, CD=2."
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "β α O 1 OO 2 =α+β=900.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "β α O 1 OO 2 =α+β=900.",
+   "lhs": "β α O 1 OO 2",
+   "rhs": "α+β=900."
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "α+β+x=1800 va y+z+γ=1800. Bu",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "α+β+x=1800 va y+z+γ=1800. Bu",
+   "lhs": "α+β+x",
+   "rhs": "1800 va y+z+γ=1800. Bu"
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "D α+β+γ+x+y+z=3600",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "D α+β+γ+x+y+z=3600",
+   "lhs": "D α+β+γ+x+y+z",
+   "rhs": "3600"
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "xossasiga ko4ra, x+y=1800 bo4lgani uchun",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "xossasiga ko4ra, x+y=1800 bo4lgani uchun",
+   "lhs": "xossasiga ko4ra, x+y",
+   "rhs": "1800 bo4lgani uchun"
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "B C α+β+γ+1800+z=3600,",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "B C α+β+γ+1800+z=3600,",
+   "lhs": "B C α+β+γ+1800+z",
+   "rhs": "3600,"
+  },
+  {
+   "kind": "formula",
+   "page": 154,
+   "evidence": "a) ABC = ADC ekanligini isbotlang;",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "a) ABC = ADC ekanligini isbotlang;",
+   "lhs": "a) ABC",
+   "rhs": "ADC ekanligini isbotlang;"
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "C nuqta AB kesmada bo4lsa, AC=400 m.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "C nuqta AB kesmada bo4lsa, AC=400 m.",
+   "lhs": "C nuqta AB kesmada bo4lsa, AC",
+   "rhs": "400 m."
+  },
+  {
+   "kind": "formula",
+   "page": 157,
+   "evidence": "26. 4. 4. 11. AC=BD=7.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "26. 4. 4. 11. AC=BD=7.",
+   "lhs": "26. 4. 4. 11. AC",
+   "rhs": "BD=7."
+  },
+  {
+   "kind": "formula",
+   "page": 158,
+   "evidence": "690. 10. AOB =122,50. 11. 720. 12. 460.",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "expression": "690. 10. AOB =122,50. 11. 720. 12. 460.",
+   "lhs": "690. 10. AOB",
+   "rhs": "122,50. 11. 720. 12. 460."
+  }
+ ]
+}

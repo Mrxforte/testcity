@@ -240,6 +240,25 @@ def catalog_subjects(repo: Path) -> dict[str, str]:
 # --------------------------------------------------------------------------- #
 # subject profiles
 # --------------------------------------------------------------------------- #
+def blocked_books(subj: Path) -> set[str]:
+    """Books whose structure manifest declares a blocked (glyph-cipher) source."""
+    result: set[str] = set()
+    books_dir = subj / "books"
+    if not books_dir.is_dir():
+        return result
+    for book_dir in books_dir.iterdir():
+        manifest = book_dir / "structure" / "structure.json"
+        if not book_dir.is_dir() or not manifest.exists():
+            continue
+        try:
+            data = json.loads(manifest.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            continue
+        if isinstance(data, dict) and (data.get("training") or {}).get("blocked"):
+            result.add(book_dir.name)
+    return result
+
+
 def validate_subject(root: Path, subj: Path, report: Report, schema: dict | None = None) -> dict | None:
     schema = schema if schema is not None else load_schema(root)
     profile_path = subj / "PROFILE.json"
@@ -367,6 +386,7 @@ def validate_subject(root: Path, subj: Path, report: Report, schema: dict | None
 
     books_dir = subj / "books"
     on_disk_books = sorted(p.name for p in books_dir.iterdir() if p.is_dir()) if books_dir.is_dir() else []
+    blocked = blocked_books(subj)
     declared_books = profile.get("books")
     if not isinstance(declared_books, list) or (not declared_books and not planned):
         report.error(profile_path, "`books` bo'sh bo'lmasligi kerak (status=planned dan tashqari)")
@@ -380,6 +400,9 @@ def validate_subject(root: Path, subj: Path, report: Report, schema: dict | None
         source = books_dir / book / "source"
         if not any(source.glob("*.txt")):
             report.error(books_dir / book, "source/*.txt yo'q (PDF matni saqlanmagan)")
+        if book in blocked and source_requirements.get("topics", True) \
+                and not (source / "topics.json").exists():
+            continue  # manba glif kodlari: OCR gacha topics/facts talab qilinmaydi
         if source_requirements.get("topics", True) and not (source / "topics.json").exists():
             report.error(books_dir / book, "source/topics.json yo'q (RULES.md 2-bo'lim)")
 
@@ -463,7 +486,11 @@ def _validate_facts(
     if not books_dir.is_dir():
         return seen
 
+    blocked = blocked_books(subj)
     for book_dir in sorted(p for p in books_dir.iterdir() if p.is_dir()):
+        if book_dir.name in blocked:
+            report.warn(book_dir, "kitob bloklangan (glyph_cipher): facts/ OCR gacha talab qilinmaydi")
+            continue
         facts_dir = book_dir / "facts"
         if not facts_dir.is_dir():
             report.error(book_dir, "facts/ papkasi yo'q")
@@ -730,6 +757,11 @@ def _validate_book_structure(
         data = _load_json(report, artifact)
         if not isinstance(data, dict):
             continue
+        training = data.get("training") or {}
+        if isinstance(training, dict) and training.get("blocked"):
+            report.warn(artifact, f"kitob bloklangan: {training['blocked']} — "
+                                  "manba matni glif kodlari, OCR kerak (RULES.md G1)")
+            continue  # qamrov talablari bloklangan kitobga qo'llanmaydi
         if data.get("book") != book_dir.name:
             report.error(artifact, f"`book` ({data.get('book')!r}) papka nomi "
                                    f"({book_dir.name!r}) bilan mos emas")

@@ -1,0 +1,412 @@
+{
+ "book": "7-sinf-informatika",
+ "kind": "unit",
+ "count": 45,
+ "items": [
+  {
+   "kind": "unit",
+   "page": 38,
+   "evidence": "ifodasidagi harflar asosida hosil qilingan. Masalan, 011 da 3 bit,",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "3",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 38,
+   "evidence": "01 da 2 bit, 01000010 da 8 bit bor deb hisoblanadi. Agar har bir",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "2",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 38,
+   "evidence": "e'tiborga olsak, u holda 0 yoki 1 raqami 1 bit axborot tashuvchi",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 38,
+   "evidence": "belgidan iborat bo'lgan ASCII alifbosida har bir belgi 8 bit ax­",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "8",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "birligi sifatida bayt qabul qilingan, ya'ni 1 bayt = 8 bit. Ma salan:",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "11011011 da 1 bayt axborot mavjud, chunki unda 8 ta bit,",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "1011010100100011 da esa 2 bayt axborot mavjud, chunki unda 16",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "2",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "Umuman olganda, axborotda qatnashgan har qanday belgi 1 bayt",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "hisoblanadi. Masalan, B harfi 1 bayt hajmga ega; MA esa 2 bayt",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "hajmli; BMA – 3 bayt hajmli va h.k.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "3",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "1 kilobayt = 1 Kb = 1024 bayt = 210 bayt;",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "kb"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "1 megabayt = 1 Mb = 1024 Kb = 210 Kb=220 bayt = 1048576 bayt;",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "1 gigabayt = 1 Gb = 1024 Mb = 210 Mb=230 bayt = 1073741824 bayt;",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "1 terabayt = 1 Tb = 1024 Gb = 210 Gb=240 bayt = 1099511627776 bayt;",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1024",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "1petabayt=1Pb=1024Tb=210Tb=250bayt=1125899906842624bayt.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "250",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "ning eng kichik birligi sifatida bod kiritilgan: 1bod=1bit/1 sekund.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "bu yerda kilobit = 1024 bit, megabit = 1024 kilobit, gigabit=1024",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1024",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "120 Mb/8 minut = 122880 Kb/8 minut = 15360 Kb/minut =",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "120",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 39,
+   "evidence": "=15728640 bayt/minut = 262144 bayt/sekund = 2097152 bit/sekund =",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "15728640",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 40,
+   "evidence": "ga 1 ni mos qo'yamiz, ya'ni ikkita rang uchun 1 bit uzunlikdagi",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 40,
+   "evidence": "uchun 1 bit yetarli bo'lmaydi. Ranglar soni ko'p bo'lganda, ikki­",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 41,
+   "evidence": "pikselning ranglari soni 2 = 21 ta, ya'ni har bir 1 pikselga 1 bit",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 41,
+   "evidence": "·768 · 1 bit = 1049088 bit = 131136 bayt. Javob: 131136 bayt.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 41,
+   "evidence": "10×15 sm. Ekran imkoniyati 1 dyuymga 300 ta nuqta (1 dyuym=",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "15",
+   "unit": "sm"
+  },
+  {
+   "kind": "unit",
+   "page": 41,
+   "evidence": "= 2,5 sm). Tasvirning axborot hajmi necha Kbayt bo'ladi?",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "2,5",
+   "unit": "sm"
+  },
+  {
+   "kind": "unit",
+   "page": 41,
+   "evidence": "Yechim: Tasvir o'lchami 10 sm·15 sm=4 dyuym·6 dyuym=24",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "10",
+   "unit": "sm"
+  },
+  {
+   "kind": "unit",
+   "page": 42,
+   "evidence": "ligi 4 bit. U holda 2160000 · 4 bit = 8640000 bit = 1080000 bayt =",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "4",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 42,
+   "evidence": "5. Agar axborot 14Mb hajmga ega bo'lsa, u qancha bit, bayt va",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "14",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 42,
+   "evidence": "6. Agar kitobdagi axborot hajmi 640 Kb ekanligi ma'lum bo'lsa,",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "640",
+   "unit": "kb"
+  },
+  {
+   "kind": "unit",
+   "page": 43,
+   "evidence": "Demak, kitobdagi axborot hajmi 562500 · 8 bit = 4500000 bit yoki",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "8",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 43,
+   "evidence": "562500 bayt yoki 562500 : 1024 Kb ≈ 550 Kb yoki 550 : 1024 Mb ≈",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "562500",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 43,
+   "evidence": "≈0,54 Mb yoki 0,54 : 1024 Gb ≈ 0,0005 Gb ekan.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "0,54",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 52,
+   "evidence": "tarmog'ida oraliq masofa 640 km bo'lgan Los­Anjeles universiteti",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "640",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 52,
+   "evidence": "bilan Stenford tadqiqot markazi orasida bor yo'g'i 2 minut davo­",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "2",
+   "unit": "minut"
+  },
+  {
+   "kind": "unit",
+   "page": 55,
+   "evidence": "bo'lmagan. Masalan, 2002­yilda 8,5 Mb/s ni tashkil etgan bo'lsa,",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "8,5",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 55,
+   "evidence": "kanallar o'tkazuvchanlik qobiliyatining rivojlanishi natijasida 2,5 Gb/s",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "2,5",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 81,
+   "evidence": "14. 512 Mb axborot 256 sekundda uzatildi. Axborot uzatish tez ligini",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "512",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 81,
+   "evidence": "a) 16777216 bayt/sek; b) 262144 bayt/sek;",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "16777216",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 81,
+   "evidence": "d) 2097152 bayt/sek; e) 363737 bayt/sek.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "2097152",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 81,
+   "evidence": "a) 10500 bayt; b) 1500000 bayt;",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "10500",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 81,
+   "evidence": "d) 1050000 bayt; e) 5050000 bayt.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1050000",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 82,
+   "evidence": "12. 3,5 Mb necha Kb?",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "3,5",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 82,
+   "evidence": "a) 47 bayt; b) 48 bayt; d) 377 bit; e) 384 bit.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "47",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 84,
+   "evidence": "ya'ni 1 bayt = 8 bit.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 84,
+   "evidence": "= 1 bit/1 sekund.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "value": "1",
+   "unit": "bit"
+  }
+ ]
+}

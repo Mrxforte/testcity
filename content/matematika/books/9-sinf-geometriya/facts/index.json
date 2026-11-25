@@ -1,0 +1,18 @@
+{
+ "book": "9-sinf-geometriya",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\matematika\\books\\9-sinf-geometriya\\source\\Matematika.txt",
+ "pages": 160,
+ "kinds": {
+  "definition": 51,
+  "figure": 188,
+  "formula": 201,
+  "problem": 1040,
+  "rule": 68,
+  "section": 45,
+  "theorem": 61,
+  "unit": 83
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "matematika",
+ "archetype": "problem_solving"
+}

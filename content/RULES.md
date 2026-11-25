@@ -1,6 +1,6 @@
 # Kontent qoidalari — GLOBAL (majburiy)
 
-> **Versiya:** 2.5.0 · **Oxirgi o'zgarish:** 2026-11-22 · **Holat:** OCHIQ
+> **Versiya:** 2.6.0 · **Oxirgi o'zgarish:** 2026-11-25 · **Holat:** OCHIQ
 >
 > Bu fayl — kontent quvurining **yagona qoida manbai** (single source of truth).
 > Kod, `content/schema/*.json` registrlari, `PROFILE.json` fayllari va testlar shu
@@ -306,7 +306,7 @@ nuqtasi (`subject → books → chunks`).
 | Darvoza | Qadam | Buyruq |
 |---|---|---|
 | **G0** | PDF → matn (`<<<PAGE n>>>`) | `python content/tools/pdf_to_text.py --pdf <pdf> --subject <fan> --book <kitob>` |
-| **G1** | Skan bo'lsa OCR + tozalash | `ocr_pdf_book.py` → `clean_ocr.py` |
+| **G1** | Skan bo'lsa OCR + tozalash | `ocr_pdf_book.py` → `clean_ocr.py`. Matnning >2% i boshqaruv belgisi bo'lsa (shriftda ToUnicode yo'q, glif kodlari) — OCR **majburiy**; bunday kitob `structure.json` da `training.blocked=glyph_cipher` bilan belgilanadi va `facts/` talab qilinmaydi. |
 | **G2** | Matn → mavzular | `extract_mavzu_book.py` → `source/topics.json` |
 | **G3** | Mavzu → faktlar | `extract_<fan>_facts.py --book <kitob>` |
 | **G4** | Faktlar → bilim grafi / savollar | `build_knowledge_graph.py --subject <fan>` yoki `build_book_bank.py <kitob>` |
@@ -338,7 +338,8 @@ Qoida: **G5 da xato bo'lsa** keyingi kitob/fan qo'shilmaydi. `--strict` faqat
 `numeric_variants` generatori va `formula/theorem/problem` fakt turlari tavsiyasi bilan.
 
 **Holat (2026-11):** app katalogida **11 fan** bor; hammasining profili mavjud —
-tarix `active`, kimyo/fizika/biologiya/adabiyot/geografiya/ona-tili `questions`, qolgan 4 tasi `planned`.
+tarix `active`; kimyo/fizika/biologiya/adabiyot/geografiya/ona-tili/matematika/informatika
+`questions`; ingliz-tili/rus-tili `graph` (graf tayyor, savollar hali to'liq emas).
 To'liq ro'yxat: `validate_structure.py --coverage`.
 
 ---
@@ -477,6 +478,7 @@ urg'u belgilari (`diréktor`) olib tashlanadi.
 
 | Versiya | Sana | O'zgarish |
 |---|---|---|
+| 2.6.0 | 2026-11-25 | **Matematika, informatika, ingliz tili, rus tili quvurga qo'shildi** (27 darslik): yangi generic ekstraktor `extract_structural_facts.py`, `build_knowledge_graph.py` da `problem_solving` va `skill_language` shoxobchalari (entity/relation/seed). G4 endi bu fanlarda ham bajariladi. Glif-kod manbalar uchun qo'riqchi: `control_ratio > 2%` → OCR talab, kitob `training.blocked=glyph_cipher` (5-sinf ingliz tili). Ta'rif termini va minglik ajratgichli birlik ekstraktsiyasi tuzatildi. |
 | 2.5.0 | 2026-11-22 | **U10 — kitob data strukturasi**: har bir kitob arxetipiga mos `structure/structure.json` + `structure/chunks.jsonl` ga bo'linadi (qamrov, `char_start..char_end`, fakt teglari, keywordlar), fan bo'yicha `structure/index.json` yig'iladi. Yangi registr `content/schema/book_structure.json`, yangi vosita `build_book_structure.py`, G4b darvozasi. Maqsad: AI training, deep thinking va internet-research uchun tekshiriladigan manba formati. Geografiya: 313 chunk, qamrov 82–95%. |
 | 2.4.0 | 2026-11-22 | **Ona tili quvurga qo'shildi** (5–11-sinf, 7 darslik): `extract_ona_tili_facts.py` (7 fakt turi), `pdf_to_text.py --repair-glyphs`, `seed_templates` (614 seed). `skill_language` arxetipi darslik manbasida (`deviations`), R6 shrift/ligatura artefaktlariga kengaytirildi. |
 | 2.3.0 | 2026-11-22 | **Geografiya quvurga qo'shildi** (5–10-sinf, 6 darslik): `extract_geography_facts.py` (14 fakt turi, PDF jadval qatorlari), `data_interpretation` amaliyoti — 7 yo'nalish, `map_table` generatori. `pdf_to_text.py --drop-watermark` qo'shildi; yangi **R6** (suv belgisi va shrift artefaktlari). Geografiya `questions`, 9 savol shabloni (7 yo'nalishning hammasi savol beradi). |

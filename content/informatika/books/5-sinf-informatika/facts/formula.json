@@ -1,0 +1,117 @@
+{
+ "book": "5-sinf-informatika",
+ "kind": "formula",
+ "count": 11,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 21,
+   "evidence": "1 bayt = 8 bit l",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "expression": "1 bayt = 8 bit l",
+   "lhs": "1 bayt",
+   "rhs": "8 bit l"
+  },
+  {
+   "kind": "formula",
+   "page": 21,
+   "evidence": "1 Кb (kilobayt) = 1024 bayt",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "expression": "1 Кb (kilobayt) = 1024 bayt",
+   "lhs": "1 Кb (kilobayt)",
+   "rhs": "1024 bayt"
+  },
+  {
+   "kind": "formula",
+   "page": 21,
+   "evidence": "1 Мb (megabayt) = 1024 Кb",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "expression": "1 Мb (megabayt) = 1024 Кb",
+   "lhs": "1 Мb (megabayt)",
+   "rhs": "1024 Кb"
+  },
+  {
+   "kind": "formula",
+   "page": 21,
+   "evidence": "1 Gb (gigabayt) = 1024 Мb r",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "expression": "1 Gb (gigabayt) = 1024 Мb r",
+   "lhs": "1 Gb (gigabayt)",
+   "rhs": "1024 Мb r"
+  },
+  {
+   "kind": "formula",
+   "page": 21,
+   "evidence": "1 Тb (terabayt) = 1024 Gb o",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "expression": "1 Тb (terabayt) = 1024 Gb o",
+   "lhs": "1 Тb (terabayt)",
+   "rhs": "1024 Gb o"
+  },
+  {
+   "kind": "formula",
+   "page": 22,
+   "evidence": "1 ta belgi = 1 bayt. r",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "expression": "1 ta belgi = 1 bayt. r",
+   "lhs": "1 ta belgi",
+   "rhs": "1 bayt. r"
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "Щ Ў = ҳ - Ғ Ы Қ",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "expression": "Щ Ў = ҳ - Ғ Ы Қ",
+   "lhs": "Щ Ў",
+   "rhs": "ҳ - Ғ Ы Қ"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "t 1 pt = 1/72 dyuym",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "expression": "t 1 pt = 1/72 dyuym",
+   "lhs": "t 1 pt",
+   "rhs": "1/72 dyuym"
+  },
+  {
+   "kind": "formula",
+   "page": 53,
+   "evidence": "h 1 dyuym = 25,4 mm",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "expression": "h 1 dyuym = 25,4 mm",
+   "lhs": "h 1 dyuym",
+   "rhs": "25,4 mm"
+  },
+  {
+   "kind": "formula",
+   "page": 111,
+   "evidence": "11. http://www.iteach.ru/exp/articles.php?mpt_id_text=115",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "expression": "11. http://www.iteach.ru/exp/articles.php?mpt_id_text=115",
+   "lhs": "11. http://www.iteach.ru/exp/articles.php?mpt_id_text",
+   "rhs": "115"
+  },
+  {
+   "kind": "formula",
+   "page": 111,
+   "evidence": "13. https://www.youtube.com/watch?v=rZoSVNM0jqE",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "expression": "13. https://www.youtube.com/watch?v=rZoSVNM0jqE",
+   "lhs": "13. https://www.youtube.com/watch?v",
+   "rhs": "rZoSVNM0jqE"
+  }
+ ]
+}

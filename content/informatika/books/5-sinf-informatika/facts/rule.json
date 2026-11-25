@@ -1,0 +1,223 @@
+{
+ "book": "5-sinf-informatika",
+ "kind": "rule",
+ "count": 24,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 7,
+   "evidence": "1-qoida. Kompyuter xonasiga faqat o'qituvchining ruxsati bilan kirish.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "1-qoida. Kompyuter xonasiga faqat o'qituvchining ruxsati bilan kirish."
+  },
+  {
+   "kind": "rule",
+   "page": 7,
+   "evidence": "2-qoida. Harakatlanish uchun noqulay, qo'pol kiyimlar bilan kirmaslik.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "2-qoida. Harakatlanish uchun noqulay, qo'pol kiyimlar bilan kirmaslik."
+  },
+  {
+   "kind": "rule",
+   "page": 7,
+   "evidence": "3-qoida. Kompyuterga faqat o'qituvchining ruxsati bilan o'tirish.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "3-qoida. Kompyuterga faqat o'qituvchining ruxsati bilan o'tirish."
+  },
+  {
+   "kind": "rule",
+   "page": 7,
+   "evidence": "4-qoida. Kompyuterda faqat o'qituvchi bergan r vazifani bajarish.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "4-qoida. Kompyuterda faqat o'qituvchi bergan r vazifani bajarish."
+  },
+  {
+   "kind": "rule",
+   "page": 7,
+   "evidence": "5-qoida. Kompyuterni sozlash ishlarini o'zbilarmonlik bilan olib bormaslik.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "5-qoida. Kompyuterni sozlash ishlarini o'zbilarmonlik bilan olib bormaslik."
+  },
+  {
+   "kind": "rule",
+   "page": 7,
+   "evidence": "6-qoida. Kompyuter yoqilgan holatida sim, rozetka va ulagichlarga tegmaslik.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "6-qoida. Kompyuter yoqilgan holatida sim, rozetka va ulagichlarga tegmaslik."
+  },
+  {
+   "kind": "rule",
+   "page": 7,
+   "evidence": "7-qoida. Kompyuter yaqinida boshqa elektr asboblaridan foydalanmaslik.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "7-qoida. Kompyuter yaqinida boshqa elektr asboblaridan foydalanmaslik."
+  },
+  {
+   "kind": "rule",
+   "page": 7,
+   "evidence": "9-qoida. Kompyuter xonasiga ovqat va salqin ichimlik olib kirmaslik.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "9-qoida. Kompyuter xonasiga ovqat va salqin ichimlik olib kirmaslik."
+  },
+  {
+   "kind": "rule",
+   "page": 7,
+   "evidence": "10:-qoida. Favqulotda vaziyatlarda tezda o'qituvchiga xabar berishlik.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "10:-qoida. Favqulotda vaziyatlarda tezda o'qituvchiga xabar berishlik."
+  },
+  {
+   "kind": "rule",
+   "page": 12,
+   "evidence": "ilmiy asoslari bilish, mantiq va algoritm tushunchalari usrtiga",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "algoritm",
+   "statement": "ilmiy asoslari bilish, mantiq va algoritm tushunchalari usrtiga"
+  },
+  {
+   "kind": "rule",
+   "page": 12,
+   "evidence": "amalning bajarilish ketma-ketligi qoidasi, algoritm va algoritmlash",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "qoidasi",
+   "statement": "amalning bajarilish ketma-ketligi qoidasi, algoritm va algoritmlash"
+  },
+  {
+   "kind": "rule",
+   "page": 53,
+   "evidence": "• belgining ko'rinmaslik xossasi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "xossasi",
+   "statement": "• belgining ko'rinmaslik xossasi"
+  },
+  {
+   "kind": "rule",
+   "page": 56,
+   "evidence": "hujjatlari, shartnoma va hokazolar ma'lum bir qoida va me'yorlar asosida tayyorlanadi.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "hujjatlari, shartnoma va hokazolar ma'lum bir qoida va me'yorlar asosida tayyorlanadi."
+  },
+  {
+   "kind": "rule",
+   "page": 86,
+   "evidence": "ALGORITM VA DASTUR TUSHUNCHASI",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "ALGORITM",
+   "statement": "ALGORITM VA DASTUR TUSHUNCHASI"
+  },
+  {
+   "kind": "rule",
+   "page": 86,
+   "evidence": "tushunchalarn:i bilish talab qilinadi. Masalan: algoritm, ko'rsatma",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "algoritm",
+   "statement": "tushunchalarn:i bilish talab qilinadi. Masalan: algoritm, ko'rsatma"
+  },
+  {
+   "kind": "rule",
+   "page": 86,
+   "evidence": "ALGORITM — ijrochi tomonidan bajarilishi kerak bo'lgan",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "ALGORITM",
+   "statement": "ALGORITM — ijrochi tomonidan bajarilishi kerak bo'lgan"
+  },
+  {
+   "kind": "rule",
+   "page": 86,
+   "evidence": "Algoritm ijrochisi — inson kabi, dastgohlar (stanoklar), mashinalar,",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "Algoritm",
+   "statement": "Algoritm ijrochisi — inson kabi, dastgohlar (stanoklar), mashinalar,"
+  },
+  {
+   "kind": "rule",
+   "page": 88,
+   "evidence": "3. Markaziy panel. Algoritm asosida bloklar taxlanib, skript (dastur) hosil qilinadi.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "Algoritm",
+   "statement": "3. Markaziy panel. Algoritm asosida bloklar taxlanib, skript (dastur) hosil qilinadi."
+  },
+  {
+   "kind": "rule",
+   "page": 89,
+   "evidence": "Skript (dastur) — ma'lum algoritm asosida ketma-ket taxlangan rangli bloklar.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "algoritm",
+   "statement": "Skript (dastur) — ma'lum algoritm asosida ketma-ket taxlangan rangli bloklar."
+  },
+  {
+   "kind": "rule",
+   "page": 90,
+   "evidence": "algoritm bo'yicha sudrab o'tkaziladi va",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "algoritm",
+   "statement": "algoritm bo'yicha sudrab o'tkaziladi va"
+  },
+  {
+   "kind": "rule",
+   "page": 91,
+   "evidence": "Algoritm Dastur natijasini kuzatish maydoni",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "Algoritm",
+   "statement": "Algoritm Dastur natijasini kuzatish maydoni"
+  },
+  {
+   "kind": "rule",
+   "page": 109,
+   "evidence": "1. Spraytlar kutubxonasidan istalgan qahramonni tanlang va uni sahnada quyidagi algoritm",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "algoritm",
+   "statement": "1. Spraytlar kutubxonasidan istalgan qahramonni tanlang va uni sahnada quyidagi algoritm"
+  },
+  {
+   "kind": "rule",
+   "page": 110,
+   "evidence": "A) yo'riqnoma; B) algoritm; oC) dastur; D) Kod.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "algoritm",
+   "statement": "A) yo'riqnoma; B) algoritm; oC) dastur; D) Kod."
+  },
+  {
+   "kind": "rule",
+   "page": 110,
+   "evidence": "A) yo'riqnoma; B) algoritm; C) skript; D) dastur.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "rule": "algoritm",
+   "statement": "A) yo'riqnoma; B) algoritm; C) skript; D) dastur."
+  }
+ ]
+}

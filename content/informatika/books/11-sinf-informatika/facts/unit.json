@@ -1,0 +1,421 @@
+{
+ "book": "11-sinf-informatika",
+ "kind": "unit",
+ "count": 46,
+ "items": [
+  {
+   "kind": "unit",
+   "page": 9,
+   "evidence": "60 km/h (cid:1166) O'zbekistonda aholi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "60",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 9,
+   "evidence": "chegarasi. tezlikni 60 km/s dan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "60",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 17,
+   "evidence": "qismi o'chiriladi va faylning sifati pasayadi. Masalan, bit chuqurligini ishlatadi, bu 16 bit (0 va 1 lar)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "16",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 17,
+   "evidence": "1.11-rasmda ma'lumot hajmi o'chirish orqali siqilsa, ishlatilishini bildiradi. 16 bit 65 536 xil ikkilik xotira",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "16",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 17,
+   "evidence": "(44 100 Hz), bit chuqurligi 16 bit va ikkita kanal",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "16",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 17,
+   "evidence": "044 000 bayt (cid:1755) 37 MB",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "044000",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 18,
+   "evidence": "tezligini tanlash imkoni mavjud. 128 kb/s bit tezligi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "128",
+   "unit": "kb"
+  },
+  {
+   "kind": "unit",
+   "page": 18,
+   "evidence": "CD faylning bit tezligi 1,4 Mb/s (1 411 200 b/s). Estimated file size: 58.14 MB per minute of video",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "1,4",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 18,
+   "evidence": "Bu 128 kb/s (128 000 b/s)ga kamaytiriladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "128",
+   "unit": "kb"
+  },
+  {
+   "kind": "unit",
+   "page": 18,
+   "evidence": "Original fayl hajmi 37 MB.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "37",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 18,
+   "evidence": "Bir soatli sakkiz bit, 24 k/s HD video 334 GB",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "334",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 18,
+   "evidence": "3,36 MB. Demak, uni siqish zarur. Siqish odatda quyidagilarni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "3,36",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 20,
+   "evidence": "1970-yillarda ishlatilgan. U 56 bit (1 va 0 lar)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "56",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 32,
+   "evidence": "disklar 6 Gb/s foydalanish tezligi bilan 8 TB (terabayt)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "6",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 32,
+   "evidence": "2.04-rasm. Qattiq disk. va 128, 256 yoki 512 GB hajmlilari ko'proq tarqalgan.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "512",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 36,
+   "evidence": "saqlashi mumkin. Bir qatlamli Blu-ray diskda 25 Gb,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "25",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 36,
+   "evidence": "ikki qatlamlisida esa 50 Gb ma'lumot saqlanadi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "50",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 37,
+   "evidence": "Bu 4,7 GB ma'lumotni saqlaydigan DVD disk va 700 MB Foydalanuvchi ma'lumotlarni ikkilamchi xotiraga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "4,7",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 37,
+   "evidence": "ma'lumotlarni 4,5 MB/s tezlikda, 16x Blu-ray disk xotiraga saqlaydi;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "4,5",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 37,
+   "evidence": "yurituvchi esa 72 MB/s tezlikda o'qiy oladi. Bu HDDga • foydalanuvchi hujjatlarni arxivlash maqsadida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "72",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 37,
+   "evidence": "MicroSD kartalar o'lchami atigi 15 x 11 x 0,7 mm.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "0,7",
+   "unit": "mm"
+  },
+  {
+   "kind": "unit",
+   "page": 38,
+   "evidence": "Sig'imi 700 MB 4,7 GB 25 GB (bir internet orqali amalga oshishini anglatuvchi atama.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "700",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 65,
+   "evidence": "Sensorlarning kamida yana ikkita turini o'rganing tizimi har kuni 24 soat, yiliga 365 kun davomida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "24",
+   "unit": "soat"
+  },
+  {
+   "kind": "unit",
+   "page": 80,
+   "evidence": "kamida 30 mb/s tezlikda ishlaydigan keng",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "30",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 92,
+   "evidence": "sutkasiga 24 soat davomida foydalanish imkoniga xabarlardan foydalanadi. Bunday xabarlar foydalanuvchini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "24",
+   "unit": "soat"
+  },
+  {
+   "kind": "unit",
+   "page": 95,
+   "evidence": "jihatdan u 1 Gb/s gacha axborot uzatish tezligini bitta uyaga ta'sir qilib,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "1",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 97,
+   "evidence": "Endi ular konferensiyani kuzatishi va unda ishtirok tezlikda uzatganda yuz beradi. Shuningdek, 128 Kb/s",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "128",
+   "unit": "kb"
+  },
+  {
+   "kind": "unit",
+   "page": 97,
+   "evidence": "eng keng tarqalgan turi hisoblanadi. U 100 Mb/s gacha",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "100",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 140,
+   "evidence": "ustunli diagramma mavjud. Diagramma qiymat 2,0 soat va y o'qi shkalasi uchun",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "2,0",
+   "unit": "soat"
+  },
+  {
+   "kind": "unit",
+   "page": 140,
+   "evidence": "sarlavhasi va x o'qi sarlavhasi qanday kiritilganiga maksimal qiymat 3,6 soat bo'lganiga e'tibor",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "3,6",
+   "unit": "soat"
+  },
+  {
+   "kind": "unit",
+   "page": 140,
+   "evidence": "qaysi rang bilan ifodalanganini ko'rsatish uchun vaqtini rejalashtirilgan 2,5 soat kutish vaqti bilan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "2,5",
+   "unit": "soat"
+  },
+  {
+   "kind": "unit",
+   "page": 164,
+   "evidence": "Kengligi <=50 Kengligi 50 mm",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "50",
+   "unit": "mm"
+  },
+  {
+   "kind": "unit",
+   "page": 182,
+   "evidence": "0305 soat (tonggi uchdan besh daqiqa o'tgan) Ma'lumotlarda o'nli kasr ko'rinishidagi Haqiqiy",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "0305",
+   "unit": "soat"
+  },
+  {
+   "kind": "unit",
+   "page": 201,
+   "evidence": "fayl formatidir. 8 bit va 16 bit. 8 bitli sempl 256 xil qiymatni tanlaydi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "8",
+   "unit": "bit"
+  },
+  {
+   "kind": "unit",
+   "page": 206,
+   "evidence": "anglatardi. Odatda 3G texnologiyasida 2 GB hajmdagi 4G (va kelajakda 5G) texnologiyasining rivojlanishi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "2",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 210,
+   "evidence": "avlodi 400 GB atrofidagi hajmga ega fayllarni saqlash",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "400",
+   "unit": "gb"
+  },
+  {
+   "kind": "unit",
+   "page": 211,
+   "evidence": "1980-yillarda metall plyonkada oq nur bilan Hozirgi vaqtda kvant kriptografi yasi 60 km atrofi da",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "60",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 218,
+   "evidence": "• xizmatlardan ha(cid:519) asiga 7 kun, 24 soat foydalanish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "24",
+   "unit": "soat"
+  },
+  {
+   "kind": "unit",
+   "page": 231,
+   "evidence": "bit/s uzatish tezligiga ega. ISPdan 38 Mb/s",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "38",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 233,
+   "evidence": "Optik tola foydalanib, 200 Mb/s polosa kengligini taklif qila olgan.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "200",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 236,
+   "evidence": "50 MB hajmli yuqori sifatli tasvirni yuklab olishi zarur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "50",
+   "unit": "mb"
+  },
+  {
+   "kind": "unit",
+   "page": 245,
+   "evidence": "• pastki yer orbitasi (P(cid:28)O) yerdan 500(cid:1166)1500 km",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "1500",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 245,
+   "evidence": "• o'rta yer orbitasi (O(cid:28)O) yerdan 5000(cid:1166)12500 km tashkil etiladigan tarmoqlarni o'rganing va narxlari,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "12500",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 245,
+   "evidence": "• geostatsionar yer orbitasi (G(cid:28)O) yerdan 35 800 km",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "35800",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 354,
+   "evidence": "• Sensorlar kuniga 24 soat to'xtamay ishlay",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "24",
+   "unit": "soat"
+  },
+  {
+   "kind": "unit",
+   "page": 356,
+   "evidence": "masalan, 200 Mb gacha.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "value": "200",
+   "unit": "mb"
+  }
+ ]
+}

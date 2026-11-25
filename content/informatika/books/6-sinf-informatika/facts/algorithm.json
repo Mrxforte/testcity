@@ -1,0 +1,385 @@
+{
+ "book": "6-sinf-informatika",
+ "kind": "algorithm",
+ "count": 42,
+ "items": [
+  {
+   "kind": "algorithm",
+   "page": 5,
+   "evidence": "1 Ko'rsatmalarning qisqa tartibini rejalashtirish (algoritm)",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "algoritm",
+   "statement": "1 Ko'rsatmalarning qisqa tartibini rejalashtirish (algoritm)"
+  },
+  {
+   "kind": "algorithm",
+   "page": 122,
+   "evidence": "1 Sodda takroriy shakl yoki naqsh chizish uchun algoritm tuzish",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "algoritm",
+   "statement": "1 Sodda takroriy shakl yoki naqsh chizish uchun algoritm tuzish"
+  },
+  {
+   "kind": "algorithm",
+   "page": 122,
+   "evidence": "3 Takrorlanuvchi algoritm asosida yaratilgan dastur natijasini taxmin qilish",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "algoritm",
+   "statement": "3 Takrorlanuvchi algoritm asosida yaratilgan dastur natijasini taxmin qilish"
+  },
+  {
+   "kind": "algorithm",
+   "page": 122,
+   "evidence": "algoritm rejalashtirish",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "algoritm",
+   "statement": "algoritm rejalashtirish"
+  },
+  {
+   "kind": "algorithm",
+   "page": 123,
+   "evidence": "• blok-sxema tushunchasiga ega bo'lish va dastur tuzishda undan foydalanish;",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "• blok-sxema tushunchasiga ega bo'lish va dastur tuzishda undan foydalanish;"
+  },
+  {
+   "kind": "algorithm",
+   "page": 125,
+   "evidence": "Blok-sxema (cid:1166) algoritmni yaratishga yordam beruvchi chizma. Xo'rozqand",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Blok-sxema",
+   "statement": "Blok-sxema (cid:1166) algoritmni yaratishga yordam beruvchi chizma. Xo'rozqand"
+  },
+  {
+   "kind": "algorithm",
+   "page": 126,
+   "evidence": "Tasvirda blok-sxema uchun to'rtta",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "Tasvirda blok-sxema uchun to'rtta"
+  },
+  {
+   "kind": "algorithm",
+   "page": 127,
+   "evidence": "Blok-sxema Scratch Spraytni oldinga surish, so'ng to'rt marta chapga 90",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Blok-sxema",
+   "statement": "Blok-sxema Scratch Spraytni oldinga surish, so'ng to'rt marta chapga 90"
+  },
+  {
+   "kind": "algorithm",
+   "page": 139,
+   "evidence": "Kvadrat hosil qilish uchun blok-sxema chizing. Uning har bir tomoni 100",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "Kvadrat hosil qilish uchun blok-sxema chizing. Uning har bir tomoni 100"
+  },
+  {
+   "kind": "algorithm",
+   "page": 140,
+   "evidence": "bo'linadi. uchburchak hosil qilish uchun blok-sxema chizing.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "bo'linadi. uchburchak hosil qilish uchun blok-sxema chizing."
+  },
+  {
+   "kind": "algorithm",
+   "page": 140,
+   "evidence": "uchun blok-sxema chizing.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "uchun blok-sxema chizing."
+  },
+  {
+   "kind": "algorithm",
+   "page": 140,
+   "evidence": "ko'rsatish (u Har bir burilishda 2 qadam bilan aylana chizish uchun blok-sxema yarating.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "ko'rsatish (u Har bir burilishda 2 qadam bilan aylana chizish uchun blok-sxema yarating."
+  },
+  {
+   "kind": "algorithm",
+   "page": 142,
+   "evidence": "quyidagi algoritm yordamida chizing:",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "algoritm",
+   "statement": "quyidagi algoritm yordamida chizing:"
+  },
+  {
+   "kind": "algorithm",
+   "page": 142,
+   "evidence": "kodni topish talab Takrorlash yordamida quyidagi shaklni chizish uchun Scratchda algoritm",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "algoritm",
+   "statement": "kodni topish talab Takrorlash yordamida quyidagi shaklni chizish uchun Scratchda algoritm"
+  },
+  {
+   "kind": "algorithm",
+   "page": 143,
+   "evidence": "uchun algoritm yoki blok-sxemadan foydalanish mumkin. Bunda quyidagi",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "algoritm",
+   "statement": "uchun algoritm yoki blok-sxemadan foydalanish mumkin. Bunda quyidagi"
+  },
+  {
+   "kind": "algorithm",
+   "page": 143,
+   "evidence": "1) blok-sxema nima vazifa bajarishini tasavvur qilish yoki",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "1) blok-sxema nima vazifa bajarishini tasavvur qilish yoki"
+  },
+  {
+   "kind": "algorithm",
+   "page": 143,
+   "evidence": "Blok-sxema qanday shakl hosil qilishini taxmin qiling.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Blok-sxema",
+   "statement": "Blok-sxema qanday shakl hosil qilishini taxmin qiling."
+  },
+  {
+   "kind": "algorithm",
+   "page": 143,
+   "evidence": "Blok-sxema uchun Scratch dasturini yarating. To'g'ri bajarganingizni",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Blok-sxema",
+   "statement": "Blok-sxema uchun Scratch dasturini yarating. To'g'ri bajarganingizni"
+  },
+  {
+   "kind": "algorithm",
+   "page": 144,
+   "evidence": "Blok-sxema qanday shakl hosil qilishini taxmin qiling.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Blok-sxema",
+   "statement": "Blok-sxema qanday shakl hosil qilishini taxmin qiling."
+  },
+  {
+   "kind": "algorithm",
+   "page": 144,
+   "evidence": "Blok-sxema uchun Scratch dasturini yarating. To'g'ri bajarganingizni",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Blok-sxema",
+   "statement": "Blok-sxema uchun Scratch dasturini yarating. To'g'ri bajarganingizni"
+  },
+  {
+   "kind": "algorithm",
+   "page": 145,
+   "evidence": "Blok-sxema qanday shakl hosil qilishini taxmin qiling.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Blok-sxema",
+   "statement": "Blok-sxema qanday shakl hosil qilishini taxmin qiling."
+  },
+  {
+   "kind": "algorithm",
+   "page": 145,
+   "evidence": "Blok-sxema uchun Scratch dasturini yarating. To'g'ri bajarganingizni",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Blok-sxema",
+   "statement": "Blok-sxema uchun Scratch dasturini yarating. To'g'ri bajarganingizni"
+  },
+  {
+   "kind": "algorithm",
+   "page": 147,
+   "evidence": "Keyin More blocks menyusida protseduraga o'tish uchun algoritm",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "algoritm",
+   "statement": "Keyin More blocks menyusida protseduraga o'tish uchun algoritm"
+  },
+  {
+   "kind": "algorithm",
+   "page": 153,
+   "evidence": "Alisher poyezd qismlari uchun blok-sxema yaratdi.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "Alisher poyezd qismlari uchun blok-sxema yaratdi."
+  },
+  {
+   "kind": "algorithm",
+   "page": 153,
+   "evidence": "Blok-sxema poyezdning qaysi qismlarini chizishini taxmin qiling.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Blok-sxema",
+   "statement": "Blok-sxema poyezdning qaysi qismlarini chizishini taxmin qiling."
+  },
+  {
+   "kind": "algorithm",
+   "page": 154,
+   "evidence": "2-mashg(cid:1154)ulotda belgilangan har bir alohida shakl uchun blok-sxema yarating.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "2-mashg(cid:1154)ulotda belgilangan har bir alohida shakl uchun blok-sxema yarating."
+  },
+  {
+   "kind": "algorithm",
+   "page": 154,
+   "evidence": "3-mashg(cid:1154)ulotda yaratilgan har bir blok-sxema uchun protsedura ishlab",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "3-mashg(cid:1154)ulotda yaratilgan har bir blok-sxema uchun protsedura ishlab"
+  },
+  {
+   "kind": "algorithm",
+   "page": 155,
+   "evidence": "Kichik qadamlar",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "qadamlar",
+   "statement": "Kichik qadamlar"
+  },
+  {
+   "kind": "algorithm",
+   "page": 157,
+   "evidence": "Shahzoda tasvirning bir qismini chizish uchun blok-sxema rejalashtirdi.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "Shahzoda tasvirning bir qismini chizish uchun blok-sxema rejalashtirdi."
+  },
+  {
+   "kind": "algorithm",
+   "page": 157,
+   "evidence": "Blok-sxema tasvirning qaysi qismi(lari)ni yaratishini taxmin qiling.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Blok-sxema",
+   "statement": "Blok-sxema tasvirning qaysi qismi(lari)ni yaratishini taxmin qiling."
+  },
+  {
+   "kind": "algorithm",
+   "page": 158,
+   "evidence": "2-mashg(cid:1802)ulotda ajratib olingan har bir alohida shakl uchun blok-sxema yarating.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "2-mashg(cid:1802)ulotda ajratib olingan har bir alohida shakl uchun blok-sxema yarating."
+  },
+  {
+   "kind": "algorithm",
+   "page": 158,
+   "evidence": "3-mashg(cid:1154)ulotda ajratib olingan har bir blok-sxema uchun protsedura yarating.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "blok-sxema",
+   "statement": "3-mashg(cid:1154)ulotda ajratib olingan har bir blok-sxema uchun protsedura yarating."
+  },
+  {
+   "kind": "algorithm",
+   "page": 162,
+   "evidence": "Algoritm: dastur kerakli natija tanlanadi. Tizim ro'yxatning yuqorisiga qaysi veb sahifani",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Algoritm",
+   "statement": "Algoritm: dastur kerakli natija tanlanadi. Tizim ro'yxatning yuqorisiga qaysi veb sahifani"
+  },
+  {
+   "kind": "algorithm",
+   "page": 189,
+   "evidence": "Manzillarni guruhga qo'shish uchun quyidagi qadamlar bajariladi:",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "qadamlar",
+   "statement": "Manzillarni guruhga qo'shish uchun quyidagi qadamlar bajariladi:"
+  },
+  {
+   "kind": "algorithm",
+   "page": 227,
+   "evidence": "Algoritm xlq. dast.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Algoritm",
+   "statement": "Algoritm xlq. dast."
+  },
+  {
+   "kind": "algorithm",
+   "page": 231,
+   "evidence": "Blok-sxema dast. jumla, ibora yoki gapni boshqa tarzda ifodalash,",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Blok-sxema",
+   "statement": "Blok-sxema dast. jumla, ibora yoki gapni boshqa tarzda ifodalash,"
+  },
+  {
+   "kind": "algorithm",
+   "page": 231,
+   "evidence": "qadamlar ketma-ketligining grafik ko'rinishi.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "qadamlar",
+   "statement": "qadamlar ketma-ketligining grafik ko'rinishi."
+  },
+  {
+   "kind": "algorithm",
+   "page": 244,
+   "evidence": "foydalaniladigan ketma-ketlik yoki algoritm.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "ketma-ketlik",
+   "statement": "foydalaniladigan ketma-ketlik yoki algoritm."
+  },
+  {
+   "kind": "algorithm",
+   "page": 244,
+   "evidence": "Ketma-ketlik dast.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "Ketma-ketlik",
+   "statement": "Ketma-ketlik dast."
+  },
+  {
+   "kind": "algorithm",
+   "page": 244,
+   "evidence": "yozilgan tartibda bajariluvchi qadamlar yoki",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "qadamlar",
+   "statement": "yozilgan tartibda bajariluvchi qadamlar yoki"
+  },
+  {
+   "kind": "algorithm",
+   "page": 244,
+   "evidence": "Circuit switching algoritm yoki dasturlarning asosiy mantiqiy",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "algoritm",
+   "statement": "Circuit switching algoritm yoki dasturlarning asosiy mantiqiy"
+  },
+  {
+   "kind": "algorithm",
+   "page": 247,
+   "evidence": "bajariladigan qadamlar ketma-ketligi. ma'lumotlardan bevosita foydalanish imkonini",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "name": "qadamlar",
+   "statement": "bajariladigan qadamlar ketma-ketligi. ma'lumotlardan bevosita foydalanish imkonini"
+  }
+ ]
+}

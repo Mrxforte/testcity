@@ -1,0 +1,29 @@
+{
+ "book": "8-sinf-rus-tili-uz",
+ "subject": "rus-tili",
+ "grade": 8,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 18,
+ "pages": 137,
+ "entities": 1116,
+ "entities_by_kind": {
+  "caption": 94,
+  "dialogue": 22,
+  "exercise": 872,
+  "section": 18,
+  "topic": 18,
+  "vocabulary": 92
+ },
+ "relations": 1190,
+ "relations_by_type": {
+  "defined_in": 92,
+  "in_topic": 1098
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 930,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 18
+}

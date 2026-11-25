@@ -1,0 +1,5956 @@
+{
+ "book": "11-sinf-informatika",
+ "kind": "command",
+ "count": 661,
+ "items": [
+  {
+   "kind": "command",
+   "page": 3,
+   "evidence": "9 Ma'lumotlar bazasi va fayl tushunchasi 143",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "9 Ma'lumotlar bazasi va fayl tushunchasi 143"
+  },
+  {
+   "kind": "command",
+   "page": 14,
+   "evidence": "• F(cid:28)I (cid:1755) for your information (ma'lumotingiz uchun);",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "for",
+   "statement": "• F(cid:28)I (cid:1755) for your information (ma'lumotingiz uchun);"
+  },
+  {
+   "kind": "command",
+   "page": 16,
+   "evidence": "kodlashda ishlatiladigan dastur. Kodlar ma'lumotni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "kodlashda ishlatiladigan dastur. Kodlar ma'lumotni"
+  },
+  {
+   "kind": "command",
+   "page": 16,
+   "evidence": "kodlash uslubiga ASCII (American Standard Code for • 1 (cid:1755) monoxrom",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "for",
+   "statement": "kodlash uslubiga ASCII (American Standard Code for • 1 (cid:1755) monoxrom"
+  },
+  {
+   "kind": "command",
+   "page": 17,
+   "evidence": "fayl hajmini topish uchun bit tezligini soniyaga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "fayl hajmini topish uchun bit tezligini soniyaga"
+  },
+  {
+   "kind": "command",
+   "page": 17,
+   "evidence": "Tasvirlar turli xil grafi k fayl turida shifrlanadi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Tasvirlar turli xil grafi k fayl turida shifrlanadi."
+  },
+  {
+   "kind": "command",
+   "page": 17,
+   "evidence": "Quyidagi grafi k fayl turlaridan nima maqsadda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Quyidagi grafi k fayl turlaridan nima maqsadda"
+  },
+  {
+   "kind": "command",
+   "page": 17,
+   "evidence": "fayl hajmi (bitda) (cid:1755) 1 411 200 (cid:1752) 210 (cid:1755) 296 352",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "fayl hajmi (bitda) (cid:1755) 1 411 200 (cid:1752) 210 (cid:1755) 296 352"
+  },
+  {
+   "kind": "command",
+   "page": 17,
+   "evidence": "• PNG (Portable Network Graphics); o'lchash uchun ishlatiladi, demak, bitdagi fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• PNG (Portable Network Graphics); o'lchash uchun ishlatiladi, demak, bitdagi fayl"
+  },
+  {
+   "kind": "command",
+   "page": 17,
+   "evidence": "fayl hajmi (baytda) (cid:1755) 2 96 352 000 (cid:1753) 8 (cid:1755) 37",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "fayl hajmi (baytda) (cid:1755) 2 96 352 000 (cid:1753) 8 (cid:1755) 37"
+  },
+  {
+   "kind": "command",
+   "page": 17,
+   "evidence": "Quyidagi xususiyatlarga ega audiofaylning fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Quyidagi xususiyatlarga ega audiofaylning fayl"
+  },
+  {
+   "kind": "command",
+   "page": 18,
+   "evidence": "maqsadida musiqa fayllari siqiladi. Siqish fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "maqsadida musiqa fayllari siqiladi. Siqish fayl"
+  },
+  {
+   "kind": "command",
+   "page": 18,
+   "evidence": "o'chirish orqali siqish fayl hajmini uning sifatini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "o'chirish orqali siqish fayl hajmini uning sifatini"
+  },
+  {
+   "kind": "command",
+   "page": 18,
+   "evidence": "yo'qotmay kamaytiradi, lekin bunda fayl hajmini faqat",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "yo'qotmay kamaytiradi, lekin bunda fayl hajmini faqat"
+  },
+  {
+   "kind": "command",
+   "page": 18,
+   "evidence": "kamaytirish tufayli fayl hajmi kamayadi, natijada fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "kamaytirish tufayli fayl hajmi kamayadi, natijada fayl"
+  },
+  {
+   "kind": "command",
+   "page": 18,
+   "evidence": "Original fayl hajmi 37 MB.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Original fayl hajmi 37 MB."
+  },
+  {
+   "kind": "command",
+   "page": 18,
+   "evidence": "Fayl hajmidagi o'zgarishni hisoblash uchun",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl hajmidagi o'zgarishni hisoblash uchun"
+  },
+  {
+   "kind": "command",
+   "page": 18,
+   "evidence": "Siqilgan fayl hajmi (cid:1755) 37 (cid:1753) 1 411 200 (cid:1752) 128 000 (cid:1755) hatto efi rga uzatish uchun ham juda kattalik qiladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Siqilgan fayl hajmi (cid:1755) 37 (cid:1753) 1 411 200 (cid:1752) 128 000 (cid:1755) hatto efi rga uzatish uchun ham juda kattalik qiladi."
+  },
+  {
+   "kind": "command",
+   "page": 18,
+   "evidence": "Ushbu misolda fayl hajmi original hajmni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Ushbu misolda fayl hajmi original hajmni"
+  },
+  {
+   "kind": "command",
+   "page": 18,
+   "evidence": "harakat qiling. Har bir hosil bo'lgan videoning fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "harakat qiling. Har bir hosil bo'lgan videoning fayl"
+  },
+  {
+   "kind": "command",
+   "page": 19,
+   "evidence": "Ma'lumotni kodlash maqsadlaridan biri fayl hajmini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Ma'lumotni kodlash maqsadlaridan biri fayl hajmini"
+  },
+  {
+   "kind": "command",
+   "page": 19,
+   "evidence": "kamaytirishdir. Fayl hajmini kamaytirishning afzalliklari:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "kamaytirishdir. Fayl hajmini kamaytirishning afzalliklari:"
+  },
+  {
+   "kind": "command",
+   "page": 19,
+   "evidence": "• tasvir, musiqa yoki video mavjud veb saytlarni tezroq ochilishi va saqlanishi mumkin bo'lgan fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• tasvir, musiqa yoki video mavjud veb saytlarni tezroq ochilishi va saqlanishi mumkin bo'lgan fayl"
+  },
+  {
+   "kind": "command",
+   "page": 19,
+   "evidence": "usullarining ko'pligidir. Bu fayl turlarining ortishiga olib ma'lumotlar kodlanadi. Shifrlashdan maqsad",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "usullarining ko'pligidir. Bu fayl turlarining ortishiga olib ma'lumotlar kodlanadi. Shifrlashdan maqsad"
+  },
+  {
+   "kind": "command",
+   "page": 19,
+   "evidence": "• zaruriy kodeklar o'rnatilmaydi va fayl istalgan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• zaruriy kodeklar o'rnatilmaydi va fayl istalgan"
+  },
+  {
+   "kind": "command",
+   "page": 19,
+   "evidence": "• istalgan dastur istalgan faylni ocholmagani bois bu",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "• istalgan dastur istalgan faylni ocholmagani bois bu"
+  },
+  {
+   "kind": "command",
+   "page": 19,
+   "evidence": "kodlangan bo'lsa va fayl ASCII fayli sifatida ochilsa,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "kodlangan bo'lsa va fayl ASCII fayli sifatida ochilsa,"
+  },
+  {
+   "kind": "command",
+   "page": 20,
+   "evidence": "shifrlagan. Operator xabarni tergan va (cid:4)simmetrik shifrlash",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Operator",
+   "statement": "shifrlagan. Operator xabarni tergan va (cid:4)simmetrik shifrlash"
+  },
+  {
+   "kind": "command",
+   "page": 28,
+   "evidence": "3f. Veb saytdagi tasvirlarning fayl o'lchamiga ta'sir qiluvchi ikkita omilni aniqlang va",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "3f. Veb saytdagi tasvirlarning fayl o'lchamiga ta'sir qiluvchi ikkita omilni aniqlang va"
+  },
+  {
+   "kind": "command",
+   "page": 31,
+   "evidence": "Bunday xususiyat bir nechta dastur bir vaqtning o'zida foydalanib grafi k samaradorlikni yaxshilash mumkin.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Bunday xususiyat bir nechta dastur bir vaqtning o'zida foydalanib grafi k samaradorlikni yaxshilash mumkin."
+  },
+  {
+   "kind": "command",
+   "page": 31,
+   "evidence": "RAM qurilmasi to'lganda yangi dastur va ma'lumotga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "RAM qurilmasi to'lganda yangi dastur va ma'lumotga"
+  },
+  {
+   "kind": "command",
+   "page": 31,
+   "evidence": "joy ochish uchun ayni damda faol bo'lmagan dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "joy ochish uchun ayni damda faol bo'lmagan dastur"
+  },
+  {
+   "kind": "command",
+   "page": 31,
+   "evidence": "bo'lsa va o'chirish uchun nofaol dastur yoki ma'lumot",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "bo'lsa va o'chirish uchun nofaol dastur yoki ma'lumot"
+  },
+  {
+   "kind": "command",
+   "page": 31,
+   "evidence": "ROM kalkulyator singari bitta dastur yoki ko'rsatma audioqurilmalar uchun bitta kirishni (ko'k jek) o'z ichiga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ROM kalkulyator singari bitta dastur yoki ko'rsatma audioqurilmalar uchun bitta kirishni (ko'k jek) o'z ichiga"
+  },
+  {
+   "kind": "command",
+   "page": 34,
+   "evidence": "xotirasiga fayl sifatida saqlashi mumkin. Agar tasvirda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "xotirasiga fayl sifatida saqlashi mumkin. Agar tasvirda"
+  },
+  {
+   "kind": "command",
+   "page": 35,
+   "evidence": "Bu aslida mustaqil qurilma emas, balki belgilarni optik Hujjatning tasviri tahlil qilinadi va dastur belgilarni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Bu aslida mustaqil qurilma emas, balki belgilarni optik Hujjatning tasviri tahlil qilinadi va dastur belgilarni"
+  },
+  {
+   "kind": "command",
+   "page": 36,
+   "evidence": "So'ngra dastur yordamida belgining o'rni axborotga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "So'ngra dastur yordamida belgining o'rni axborotga"
+  },
+  {
+   "kind": "command",
+   "page": 37,
+   "evidence": "• har bir dastur ikkilamchi xotirada saqlanib, dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "• har bir dastur ikkilamchi xotirada saqlanib, dastur"
+  },
+  {
+   "kind": "command",
+   "page": 41,
+   "evidence": "yoqilib, Basic Input/Output System (BIOS)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Input",
+   "statement": "yoqilib, Basic Input/Output System (BIOS)"
+  },
+  {
+   "kind": "command",
+   "page": 41,
+   "evidence": "2.02. Tizim(cid:1144) dastur va • kiritish qurilmalariga, masalan, tugma bosilganda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "2.02. Tizim(cid:1144) dastur va • kiritish qurilmalariga, masalan, tugma bosilganda"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "samarasi kamroq. Chunki dastur ishga tushgan paytda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "samarasi kamroq. Chunki dastur ishga tushgan paytda"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "bajariladigan dastur sifatida o'girish uchun vaqt ketadi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "bajariladigan dastur sifatida o'girish uchun vaqt ketadi"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "aylantiradi. Mashina kodidan iborat fayl bajariladigan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "aylantiradi. Mashina kodidan iborat fayl bajariladigan"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "va dastur lupidagi operatorlar (masalan, FOR, REPEAT,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "va dastur lupidagi operatorlar (masalan, FOR, REPEAT,"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "Original murakkab dasturlash tilidagi fayl esa manba Interpretatorlar odatda makroslar yoki dasturga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Original murakkab dasturlash tilidagi fayl esa manba Interpretatorlar odatda makroslar yoki dasturga"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "Visual Basic for Applications). Bu, ayniqsa, hujjat",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "for",
+   "statement": "Visual Basic for Applications). Bu, ayniqsa, hujjat"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "Dastur kompilyatsiya qilinganda butun manba kodi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur kompilyatsiya qilinganda butun manba kodi"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "Bajariladigan formatda bo'lgani sababli bu fayl emas, uning qismlarini kompilyatsiya qilish mumkin.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Bajariladigan formatda bo'lgani sababli bu fayl emas, uning qismlarini kompilyatsiya qilish mumkin."
+  },
+  {
+   "kind": "command",
+   "page": 43,
+   "evidence": "(masalan, Microsoft (cid:26)ord) emas, har doim dastur turining",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "(masalan, Microsoft (cid:26)ord) emas, har doim dastur turining"
+  },
+  {
+   "kind": "command",
+   "page": 43,
+   "evidence": "dastur doirasida maxsus vazifani bajaradi. Har bir",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur doirasida maxsus vazifani bajaradi. Har bir"
+  },
+  {
+   "kind": "command",
+   "page": 43,
+   "evidence": "dastur umumiy kutubxonasiga link qoldiradi. Umumiy asosan so'zlar bilan ishlashdir.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur umumiy kutubxonasiga link qoldiradi. Umumiy asosan so'zlar bilan ishlashdir."
+  },
+  {
+   "kind": "command",
+   "page": 46,
+   "evidence": "• kliplar orasida o'tish eff ektlarini joylash (masalan, • xabarlarga fayl biriktirish;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• kliplar orasida o'tish eff ektlarini joylash (masalan, • xabarlarga fayl biriktirish;"
+  },
+  {
+   "kind": "command",
+   "page": 47,
+   "evidence": "telefonda ishlaydigan dastur turi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "telefonda ishlaydigan dastur turi."
+  },
+  {
+   "kind": "command",
+   "page": 47,
+   "evidence": "chalish uchun boshqarish elementi zarur bo'ladi. kichik dastur. Applet o'zi ishga tusholmaydi, lekin",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "chalish uchun boshqarish elementi zarur bo'ladi. kichik dastur. Applet o'zi ishga tusholmaydi, lekin"
+  },
+  {
+   "kind": "command",
+   "page": 47,
+   "evidence": "Dasturning o'lchov jihati chiroqning darajasi, kun boshqa dastur doirasida bajarilishi kerak. Appletlar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Dasturning o'lchov jihati chiroqning darajasi, kun boshqa dastur doirasida bajarilishi kerak. Appletlar"
+  },
+  {
+   "kind": "command",
+   "page": 47,
+   "evidence": "qismi va zarur bo'lganda chiroqlarni yoqishni odatda ichki dasturlar, qo'shimcha dastur yoki",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "qismi va zarur bo'lganda chiroqlarni yoqishni odatda ichki dasturlar, qo'shimcha dastur yoki"
+  },
+  {
+   "kind": "command",
+   "page": 47,
+   "evidence": "baholashingiz kerak. Baholashda dastur nima sababdan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "baholashingiz kerak. Baholashda dastur nima sababdan"
+  },
+  {
+   "kind": "command",
+   "page": 48,
+   "evidence": "sabablarini keltirishingiz kerak. Bunda dastur nima uchun TOPSHIRIQ",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "sabablarini keltirishingiz kerak. Bunda dastur nima uchun TOPSHIRIQ"
+  },
+  {
+   "kind": "command",
+   "page": 49,
+   "evidence": "Buyruq satri interfeysi (CLI) foydalanuvchiga matnli",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Buyruq",
+   "statement": "Buyruq satri interfeysi (CLI) foydalanuvchiga matnli"
+  },
+  {
+   "kind": "command",
+   "page": 49,
+   "evidence": "MBBT eng mos dastur bo'ladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "MBBT eng mos dastur bo'ladi."
+  },
+  {
+   "kind": "command",
+   "page": 49,
+   "evidence": "Dastur Ssenariy",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur Ssenariy"
+  },
+  {
+   "kind": "command",
+   "page": 49,
+   "evidence": "2.20-rasm. Buyruq satri interfeysi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Buyruq",
+   "statement": "2.20-rasm. Buyruq satri interfeysi."
+  },
+  {
+   "kind": "command",
+   "page": 49,
+   "evidence": "bir sahifaga link beruvchi Foydalanuvchiga bitta fayl ko'chirilgani to'g'risida tasdiq",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "bir sahifaga link beruvchi Foydalanuvchiga bitta fayl ko'chirilgani to'g'risida tasdiq"
+  },
+  {
+   "kind": "command",
+   "page": 49,
+   "evidence": "Har bir dastur har bir topshiriqqa nega mos CLIlarni o'rganish va ulardan foydalanish qiyin kechadi,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Har bir dastur har bir topshiriqqa nega mos CLIlarni o'rganish va ulardan foydalanish qiyin kechadi,"
+  },
+  {
+   "kind": "command",
+   "page": 50,
+   "evidence": "ichidagi fayl yoki nashr etish dialogi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "ichidagi fayl yoki nashr etish dialogi"
+  },
+  {
+   "kind": "command",
+   "page": 50,
+   "evidence": "Ikonkalar Dastur, fayl yoki vazifani aks ettirish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Ikonkalar Dastur, fayl yoki vazifani aks ettirish"
+  },
+  {
+   "kind": "command",
+   "page": 50,
+   "evidence": "dastur, fayl yoki vazifani ochish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur, fayl yoki vazifani ochish"
+  },
+  {
+   "kind": "command",
+   "page": 52,
+   "evidence": "ma'lumotlarni maksimal yettitadan oshirmaslikka 3. Hujjat (fayl) topilmaguncha papkani ko'rib chiqing",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "ma'lumotlarni maksimal yettitadan oshirmaslikka 3. Hujjat (fayl) topilmaguncha papkani ko'rib chiqing"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "ikonkalar, tugmalar kombinatsiyasi va buyruq so'zlarni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "ikonkalar, tugmalar kombinatsiyasi va buyruq so'zlarni"
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "Utilit dastur: kompyuter tizimiga biror texnik",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Utilit dastur: kompyuter tizimiga biror texnik"
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "ta'minotini (qurilmalarni) boshqaradigan dastur. kamaytiradi, shunda ular kamroq xotirani egallaydi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ta'minotini (qurilmalarni) boshqaradigan dastur. kamaytiradi, shunda ular kamroq xotirani egallaydi."
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "Buni faylma-fayl yoki fayllar to'plami va hatto papkalar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Buni faylma-fayl yoki fayllar to'plami va hatto papkalar"
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "Utilit dastur (cid:1166) kompyuter tizimida muayyan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Utilit dastur (cid:1166) kompyuter tizimida muayyan"
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "Utilit dastur operatsion tizimni o'z ichiga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Utilit dastur operatsion tizimni o'z ichiga"
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "dasturlarga qarshi dastur (anti-malware) deb ham",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dasturlarga qarshi dastur (anti-malware) deb ham"
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "funksiya (cid:1167) tizimga oldindan kirib olgan viruslar yoki",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "funksiya (cid:1167) tizimga oldindan kirib olgan viruslar yoki"
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "xav(cid:1943) i, chunki bu virus yoki zararli dastur faoliyati",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "xav(cid:1943) i, chunki bu virus yoki zararli dastur faoliyati"
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "qiladi. Biroq virus ta'sir qilgan ma'lumotlar yoki dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "qiladi. Biroq virus ta'sir qilgan ma'lumotlar yoki dastur"
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "tomonidan, so'ngra A fayl va C fayl yana bitta",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "tomonidan, so'ngra A fayl va C fayl yana bitta"
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "dastur bajarilmaydi, ma'lumotlar yoki dastur yaxshilab",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur bajarilmaydi, ma'lumotlar yoki dastur yaxshilab"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "(cid:28)angi U faylini saqlash kerak, ammo u to'rtta • So'ng olovrang fayl 1 dan 7 gacha bo'lgan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:28)angi U faylini saqlash kerak, ammo u to'rtta • So'ng olovrang fayl 1 dan 7 gacha bo'lgan"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "• So'ng ko'k fayl o'chiriladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• So'ng ko'k fayl o'chiriladi."
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "Endi pushti rang fayl ilgari ko'k fayl bo'lgan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Endi pushti rang fayl ilgari ko'k fayl bo'lgan"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "ning hammasini P dan keyinga, barcha T larni R va keyin ular har bir fayl birgalikda saqlanishi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "ning hammasini P dan keyinga, barcha T larni R va keyin ular har bir fayl birgalikda saqlanishi"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "Defragmentatsiya utiliti barcha fayllarni har bir fayl sektorlarga ajratish jarayoni. Har bir sektor ma'lumotlar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Defragmentatsiya utiliti barcha fayllarni har bir fayl sektorlarga ajratish jarayoni. Har bir sektor ma'lumotlar"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "qiladi. Buni diskdagi bo'sh joyga fragmentlangan fayl mumkin, bu holda barcha ma'lumotlar yo'qoladi va",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "qiladi. Buni diskdagi bo'sh joyga fragmentlangan fayl mumkin, bu holda barcha ma'lumotlar yo'qoladi va"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "butun fayl saqlanadigan joyga ko'chiradi. Fayldan nusxa olish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "butun fayl saqlanadigan joyga ko'chiradi. Fayldan nusxa olish"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "• Qizil fayl dastlab 1 dan 7 gacha bo'lgan O(cid:1802)chirish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• Qizil fayl dastlab 1 dan 7 gacha bo'lgan O(cid:1802)chirish"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "• Keyin ko'k fayl 1 dan 4 gacha bo'lgan element",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• Keyin ko'k fayl 1 dan 4 gacha bo'lgan element"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "• So'ng yashil fayl 1 dan 3 gacha bo'lgan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• So'ng yashil fayl 1 dan 3 gacha bo'lgan"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "• So'ng havorang fayl 1 dan 5 gacha bo'lgan yoki foydalanish imkoni qolmaydi. Ba'zi o'chirish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• So'ng havorang fayl 1 dan 5 gacha bo'lgan yoki foydalanish imkoni qolmaydi. Ba'zi o'chirish"
+  },
+  {
+   "kind": "command",
+   "page": 57,
+   "evidence": "dastur yoki foydalanuvchi profi li o'chirilganda qolib Agar mijozga o'z tashkilotiga xos bo'lgan aniq",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur yoki foydalanuvchi profi li o'chirilganda qolib Agar mijozga o'z tashkilotiga xos bo'lgan aniq"
+  },
+  {
+   "kind": "command",
+   "page": 57,
+   "evidence": "foydalanayotganda xatolar kuzatilishi mumkin. sari tuzatishlar (patch) chiqariladi. Chunki dastur to'g'ri",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "foydalanayotganda xatolar kuzatilishi mumkin. sari tuzatishlar (patch) chiqariladi. Chunki dastur to'g'ri"
+  },
+  {
+   "kind": "command",
+   "page": 58,
+   "evidence": "Turli foydalanuvchi interfeyslariga buyruq satri interfeysi,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "Turli foydalanuvchi interfeyslariga buyruq satri interfeysi,"
+  },
+  {
+   "kind": "command",
+   "page": 59,
+   "evidence": "veb saytiga bog'lanadi. Dastur orqali odamlar muammolar haqida(cid:1144) masalan(cid:1144)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "veb saytiga bog'lanadi. Dastur orqali odamlar muammolar haqida(cid:1144) masalan(cid:1144)"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "ehtiyot bo'lish. Link bosilganda zararli dastur foydalanuvchining",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ehtiyot bo'lish. Link bosilganda zararli dastur foydalanuvchining"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "• Elektron pochta xabarini yuboruvchi shaxsni telefoniga yuklab olinadi. (cid:29)ararli dastur foydalanuvchi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "• Elektron pochta xabarini yuboruvchi shaxsni telefoniga yuklab olinadi. (cid:29)ararli dastur foydalanuvchi"
+  },
+  {
+   "kind": "command",
+   "page": 71,
+   "evidence": "(cid:29)ararli dastur (cid:1167) kompyuter tizimiga va unda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "(cid:29)ararli dastur (cid:1167) kompyuter tizimiga va unda"
+  },
+  {
+   "kind": "command",
+   "page": 71,
+   "evidence": "Vishing (cid:29)ararli dastur turli shakllarda bo'lishi mumkin va biz",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Vishing (cid:29)ararli dastur turli shakllarda bo'lishi mumkin va biz"
+  },
+  {
+   "kind": "command",
+   "page": 71,
+   "evidence": "olish uchun unga qo'ng'iroq qilib, undash dastur, masalan, o'yin yoki yordamchi dastur sifatida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "olish uchun unga qo'ng'iroq qilib, undash dastur, masalan, o'yin yoki yordamchi dastur sifatida"
+  },
+  {
+   "kind": "command",
+   "page": 71,
+   "evidence": "yoki aldash amaliyoti. Firibgar odatda birovga yashiradi. Dastur ishga tushirilgach, Troyan zararli dasturi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "yoki aldash amaliyoti. Firibgar odatda birovga yashiradi. Dastur ishga tushirilgach, Troyan zararli dasturi"
+  },
+  {
+   "kind": "command",
+   "page": 72,
+   "evidence": "dastur yashiringan bo'ladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur yashiringan bo'ladi."
+  },
+  {
+   "kind": "command",
+   "page": 72,
+   "evidence": "Ba'zi hollarda reklamali dastur qonuniy dasturiy",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Ba'zi hollarda reklamali dastur qonuniy dasturiy"
+  },
+  {
+   "kind": "command",
+   "page": 72,
+   "evidence": "Worm zararli dasturi dastur yuklab olinayotganda yuz beradi, bunda sizga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Worm zararli dasturi dastur yuklab olinayotganda yuz beradi, bunda sizga"
+  },
+  {
+   "kind": "command",
+   "page": 72,
+   "evidence": "dasturini o'chirish qiyin hisoblanadi. Dastur zararli",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "dasturini o'chirish qiyin hisoblanadi. Dastur zararli"
+  },
+  {
+   "kind": "command",
+   "page": 72,
+   "evidence": "har qanday texnologiyani anglatadi. Dastur ko'pincha",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "har qanday texnologiyani anglatadi. Dastur ko'pincha"
+  },
+  {
+   "kind": "command",
+   "page": 72,
+   "evidence": "klaviaturada bosiladigan tugmalarni yozib oladigan va uchun ishlatiladigan avtomatlashtirilgan dastur. Botlar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "klaviaturada bosiladigan tugmalarni yozib oladigan va uchun ishlatiladigan avtomatlashtirilgan dastur. Botlar"
+  },
+  {
+   "kind": "command",
+   "page": 72,
+   "evidence": "Ko'pgina dastur ishlab chiqaruvchilar adware esa kompyuter zombi botlar buzgan boshqa ko'plab",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Ko'pgina dastur ishlab chiqaruvchilar adware esa kompyuter zombi botlar buzgan boshqa ko'plab"
+  },
+  {
+   "kind": "command",
+   "page": 72,
+   "evidence": "(cid:29)ararli dastur kabi adware dasturi ham foydalanuvchi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "(cid:29)ararli dastur kabi adware dasturi ham foydalanuvchi"
+  },
+  {
+   "kind": "command",
+   "page": 73,
+   "evidence": "4.03-rasm. Qo'shma Shtatlar hukumatidan ekanini da'vo qiladigan tovlamachi dastur xabariga namuna.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "4.03-rasm. Qo'shma Shtatlar hukumatidan ekanini da'vo qiladigan tovlamachi dastur xabariga namuna."
+  },
+  {
+   "kind": "command",
+   "page": 73,
+   "evidence": "• (cid:29)ararli dastur mavjudligini aniqlash uchun qatorda salomatlik va xavfsizlik muammolari haqida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "• (cid:29)ararli dastur mavjudligini aniqlash uchun qatorda salomatlik va xavfsizlik muammolari haqida"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "imkoniyatiga ega bo'ladi. tarmoqdagi fayl serveriga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "imkoniyatiga ega bo'ladi. tarmoqdagi fayl serveriga"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "Fayl serverlari markaziy Agar tarmoq",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl serverlari markaziy Agar tarmoq"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "Dastur serverlaridan Agar bitta tarmoq",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur serverlaridan Agar bitta tarmoq"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "dastur faqat serverda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur faqat serverda"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "• ICANN (Internet Corporation for Assigned Names and",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "for",
+   "statement": "• ICANN (Internet Corporation for Assigned Names and"
+  },
+  {
+   "kind": "command",
+   "page": 97,
+   "evidence": "qiladi va fayl o'lchamini kichraytirish uchun ularni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "qiladi va fayl o'lchamini kichraytirish uchun ularni"
+  },
+  {
+   "kind": "command",
+   "page": 97,
+   "evidence": "siqadi. Fayl o'lchamini kichraytirish kamroq axborot",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "siqadi. Fayl o'lchamini kichraytirish kamroq axborot"
+  },
+  {
+   "kind": "command",
+   "page": 102,
+   "evidence": "IF va THEN. Qoidalar bir nechta IF qismlardan iborat",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "IF va THEN. Qoidalar bir nechta IF qismlardan iborat"
+  },
+  {
+   "kind": "command",
+   "page": 103,
+   "evidence": "maqsadida IF-THEN qoidasini bir-biriga bog'laydi. IF",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "maqsadida IF-THEN qoidasini bir-biriga bog'laydi. IF"
+  },
+  {
+   "kind": "command",
+   "page": 103,
+   "evidence": "qoidasining bir qismi shart hisoblanadi, masalan, IF men",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "qoidasining bir qismi shart hisoblanadi, masalan, IF men"
+  },
+  {
+   "kind": "command",
+   "page": 103,
+   "evidence": "IF men och bo'lsam, THEN men nimadir yeyishim kerak.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "IF men och bo'lsam, THEN men nimadir yeyishim kerak."
+  },
+  {
+   "kind": "command",
+   "page": 105,
+   "evidence": "• to'plash va saqlash; • saralash va qidirish; vaqt rejimida(cid:1157) operator tomonidan bittalab bajarilmaydi,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "operator",
+   "statement": "• to'plash va saqlash; • saralash va qidirish; vaqt rejimida(cid:1157) operator tomonidan bittalab bajarilmaydi,"
+  },
+  {
+   "kind": "command",
+   "page": 105,
+   "evidence": "saqlanadi. Har bir fayl muayyan obyekt,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "saqlanadi. Har bir fayl muayyan obyekt,"
+  },
+  {
+   "kind": "command",
+   "page": 105,
+   "evidence": "Ushbu fayl asosiy fayl deb nomlanadi. Xodimlarning",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Ushbu fayl asosiy fayl deb nomlanadi. Xodimlarning"
+  },
+  {
+   "kind": "command",
+   "page": 105,
+   "evidence": "fayl har bir xodimning identifikatsiya raqami, ismi,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "fayl har bir xodimning identifikatsiya raqami, ismi,"
+  },
+  {
+   "kind": "command",
+   "page": 105,
+   "evidence": "yangilanadi. fayl va tranzaksiya faylini qo'shish orqali invoyslar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "yangilanadi. fayl va tranzaksiya faylini qo'shish orqali invoyslar"
+  },
+  {
+   "kind": "command",
+   "page": 106,
+   "evidence": "Boshlang'ich asosiy faylni o'zgartirish o'rniga yangisi yaratiladi va boshlang'ich asosiy fayl zaxira sifatida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Boshlang'ich asosiy faylni o'zgartirish o'rniga yangisi yaratiladi va boshlang'ich asosiy fayl zaxira sifatida"
+  },
+  {
+   "kind": "command",
+   "page": 106,
+   "evidence": "Tranzaksiya fayli asosiy fayl bilan bir xil tartibda saralanadi. Ushbu misolda u (cid:1156)Mijoz(cid:1174)identifikatori(cid:1157) maydoniga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Tranzaksiya fayli asosiy fayl bilan bir xil tartibda saralanadi. Ushbu misolda u (cid:1156)Mijoz(cid:1174)identifikatori(cid:1157) maydoniga"
+  },
+  {
+   "kind": "command",
+   "page": 106,
+   "evidence": "Paketli jarayon asosiy fayl orqali amalga oshiriladi va tranzaksiya faylida xuddi shunday (cid:1156)Mijoz(cid:1174)identifikatori(cid:1157) bilan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Paketli jarayon asosiy fayl orqali amalga oshiriladi va tranzaksiya faylida xuddi shunday (cid:1156)Mijoz(cid:1174)identifikatori(cid:1157) bilan"
+  },
+  {
+   "kind": "command",
+   "page": 106,
+   "evidence": "7.05-jadval. Yangi asosiy fayl.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "7.05-jadval. Yangi asosiy fayl."
+  },
+  {
+   "kind": "command",
+   "page": 106,
+   "evidence": "7.6-jadval. Yangilangan asosiy fayl.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "7.6-jadval. Yangilangan asosiy fayl."
+  },
+  {
+   "kind": "command",
+   "page": 107,
+   "evidence": "Operator uchun takrorlanadigan vazifalar kamroq",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Operator",
+   "statement": "Operator uchun takrorlanadigan vazifalar kamroq"
+  },
+  {
+   "kind": "command",
+   "page": 107,
+   "evidence": "asosiy fayl turi mavjud — asosiy va tranzaksiya fayllari. oshiradi. Buning uchun ma'lumotlarni real vaqt",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "asosiy fayl turi mavjud — asosiy va tranzaksiya fayllari. oshiradi. Buning uchun ma'lumotlarni real vaqt"
+  },
+  {
+   "kind": "command",
+   "page": 108,
+   "evidence": "5. Asosiy fayl tushunchasini ta'ri(cid:1943)ang. (cid:1179)2(cid:1180)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "5. Asosiy fayl tushunchasini ta'ri(cid:1943)ang. (cid:1179)2(cid:1180)"
+  },
+  {
+   "kind": "command",
+   "page": 110,
+   "evidence": "Funksiya: murakkab hisoblashni ifodalovchi B21: C24 kataklar diapazoniga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "Funksiya: murakkab hisoblashni ifodalovchi B21: C24 kataklar diapazoniga"
+  },
+  {
+   "kind": "command",
+   "page": 114,
+   "evidence": "ekranda qolishi uchun panellar dastur interfeysiga Foydalanuvchi ekranni pastga va yonga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ekranda qolishi uchun panellar dastur interfeysiga Foydalanuvchi ekranni pastga va yonga"
+  },
+  {
+   "kind": "command",
+   "page": 119,
+   "evidence": "va muallifi , sahifa raqami, fayl nomi va",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "va muallifi , sahifa raqami, fayl nomi va"
+  },
+  {
+   "kind": "command",
+   "page": 122,
+   "evidence": "Funksiya murakkab hisoblashni ifodalovchi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "Funksiya murakkab hisoblashni ifodalovchi"
+  },
+  {
+   "kind": "command",
+   "page": 122,
+   "evidence": "Funksiya Maqsad Misol",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "Funksiya Maqsad Misol"
+  },
+  {
+   "kind": "command",
+   "page": 122,
+   "evidence": "bir katak qiymati alohida qo'shish orqali hisoblangan. 3-qatorda bu amal funksiya yordamida bajarilgan.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "bir katak qiymati alohida qo'shish orqali hisoblangan. 3-qatorda bu amal funksiya yordamida bajarilgan."
+  },
+  {
+   "kind": "command",
+   "page": 122,
+   "evidence": "bahoni bilish talab etiladi. 3-qatorda O(cid:1802)rtacha ball tayyor funksiyadan foydalanib hisoblangan. Bu funksiya",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "bahoni bilish talab etiladi. 3-qatorda O(cid:1802)rtacha ball tayyor funksiyadan foydalanib hisoblangan. Bu funksiya"
+  },
+  {
+   "kind": "command",
+   "page": 123,
+   "evidence": "Funksiya Maqsad Misol",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "Funksiya Maqsad Misol"
+  },
+  {
+   "kind": "command",
+   "page": 123,
+   "evidence": "B2 katakdagi PO(cid:26)ER funksiyasidan foydalaniladi. Funksiya (cid:1755)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "B2 katakdagi PO(cid:26)ER funksiyasidan foydalaniladi. Funksiya (cid:1755)"
+  },
+  {
+   "kind": "command",
+   "page": 124,
+   "evidence": "Funksiya Maqsad Misol",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "Funksiya Maqsad Misol"
+  },
+  {
+   "kind": "command",
+   "page": 124,
+   "evidence": "darajaga ko'taradigan funksiya yarating. Faqat ko'chiradi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "darajaga ko'taradigan funksiya yarating. Faqat ko'chiradi."
+  },
+  {
+   "kind": "command",
+   "page": 124,
+   "evidence": "funksiya kiriting va uni qator bo'ylab pastki",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "funksiya kiriting va uni qator bo'ylab pastki"
+  },
+  {
+   "kind": "command",
+   "page": 124,
+   "evidence": "Funksiya Maqsad Misol 8.05-jadval. Matn funksiyalari.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "Funksiya Maqsad Misol 8.05-jadval. Matn funksiyalari."
+  },
+  {
+   "kind": "command",
+   "page": 124,
+   "evidence": "MINUTE Vaqtning minut qismini (cid:1755) MINUTE(B8) 1. Funksiya nimalarni bajarishi va foydalanuvchi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "MINUTE Vaqtning minut qismini (cid:1755) MINUTE(B8) 1. Funksiya nimalarni bajarishi va foydalanuvchi"
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "faqat hisoblashni amalga oshiradi. Shartli funksiya esa yana ikkita savol yozing.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "faqat hisoblashni amalga oshiradi. Shartli funksiya esa yana ikkita savol yozing."
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "ma'lum bir mezonlar bajarilsagina, hisoblashni amalga E'tibor bering, IF funksiyasini qayta-qayta",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "ma'lum bir mezonlar bajarilsagina, hisoblashni amalga E'tibor bering, IF funksiyasini qayta-qayta"
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "8.25 IF functions",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "8.25 IF functions"
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "8.25 IF functions sodda viktorina savoliga ega. U himoyalash kabi xavfsizlik choralarini qo'llang.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "8.25 IF functions sodda viktorina savoliga ega. U himoyalash kabi xavfsizlik choralarini qo'llang."
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "yiqilish ko'rsatkichi uchun funksiya yozing.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "yiqilish ko'rsatkichi uchun funksiya yozing."
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "IF funksiyasi 8.06-jadvalda ko'rsatilganidek, uchta",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "IF funksiyasi 8.06-jadvalda ko'rsatilganidek, uchta"
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "yoki yiqilish ko'rsatkichi uchun funksiya yozing.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "yoki yiqilish ko'rsatkichi uchun funksiya yozing."
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "qiymat nima ko'rsatilishi kerakligini IF funksiyasining shartlari elementida AND yoki",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "qiymat nima ko'rsatilishi kerakligini IF funksiyasining shartlari elementida AND yoki"
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "Bir IF funksiyasini boshqa IF funksiyaga joylash",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "Bir IF funksiyasini boshqa IF funksiyaga joylash"
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "8.25 IF functions imkoniyati bor. Bu ikki yoki undan ortiq muqobil",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "8.25 IF functions imkoniyati bor. Bu ikki yoki undan ortiq muqobil"
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "8.25 IF functions bo'limini oching va Capitals Quiz natijalar bo'lganda qo'l keladi. Ba'zan shunday natijaga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "8.25 IF functions bo'limini oching va Capitals Quiz natijalar bo'lganda qo'l keladi. Ba'zan shunday natijaga"
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "2. Fransiya poytaxti uchun IF funksiyasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "2. Fransiya poytaxti uchun IF funksiyasi"
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "3. Noto'g'ri javobni kiritib, funksiya to'g'ri ortiq ball to'plagan o'quvchilar a'lo baho oladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "3. Noto'g'ri javobni kiritib, funksiya to'g'ri ortiq ball to'plagan o'quvchilar a'lo baho oladi."
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "foydalanuvchiga javob qaytarish uchun IF muvaff aqiyat bilan o'tadi. Baholarni ko'rsatish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "foydalanuvchiga javob qaytarish uchun IF muvaff aqiyat bilan o'tadi. Baholarni ko'rsatish"
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "funksiyasini yozing. uchun ichki IF dan qanday foydalanilganiga e'tibor",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "funksiyasini yozing. uchun ichki IF dan qanday foydalanilganiga e'tibor"
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "2. B2 katagidagi IF funksiyasini quyidagicha",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "2. B2 katagidagi IF funksiyasini quyidagicha"
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "8.41-rasm. Ichki IF misoli.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "8.41-rasm. Ichki IF misoli."
+  },
+  {
+   "kind": "command",
+   "page": 125,
+   "evidence": "o'zgartiring: (cid:1755)IF(B1(cid:1755)C1, (cid:1156)Barakalla(cid:1157), Afsus(cid:1157)).",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "o'zgartiring: (cid:1755)IF(B1(cid:1755)C1, (cid:1156)Barakalla(cid:1157), Afsus(cid:1157))."
+  },
+  {
+   "kind": "command",
+   "page": 126,
+   "evidence": "TOPSHIRIQ Ichki IF funksiyasi narxlarni aniqlashda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "TOPSHIRIQ Ichki IF funksiyasi narxlarni aniqlashda"
+  },
+  {
+   "kind": "command",
+   "page": 126,
+   "evidence": "8.43-rasm. Dona narxi uchun ichki IF funksiyasi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "8.43-rasm. Dona narxi uchun ichki IF funksiyasi."
+  },
+  {
+   "kind": "command",
+   "page": 126,
+   "evidence": "Ichki formula (cid:1167) o'z ichiga birdan ortiq funksiya yoki",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "Ichki formula (cid:1167) o'z ichiga birdan ortiq funksiya yoki"
+  },
+  {
+   "kind": "command",
+   "page": 126,
+   "evidence": "8.26 Nested IFs faylini oching va Mark Book elektron funksiya qavs ichida bo'ladi va atrofi dagi formula yoki",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "8.26 Nested IFs faylini oching va Mark Book elektron funksiya qavs ichida bo'ladi va atrofi dagi formula yoki"
+  },
+  {
+   "kind": "command",
+   "page": 126,
+   "evidence": "2. Ichki IF funksiyalarini qidirish funksiyalariga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "2. Ichki IF funksiyalarini qidirish funksiyalariga"
+  },
+  {
+   "kind": "command",
+   "page": 126,
+   "evidence": "1. Narx uchun qidirish funksiyasini ichki IF",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "1. Narx uchun qidirish funksiyasini ichki IF"
+  },
+  {
+   "kind": "command",
+   "page": 126,
+   "evidence": "8.44-rasm. Ichki IF.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "8.44-rasm. Ichki IF."
+  },
+  {
+   "kind": "command",
+   "page": 126,
+   "evidence": "IF funksiyasi o'rniga yuqoridagi usuldan foydalangan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "IF funksiyasi o'rniga yuqoridagi usuldan foydalangan"
+  },
+  {
+   "kind": "command",
+   "page": 126,
+   "evidence": "holatlarda ichki IF funksiyasi yagona variant sanaladi. hisoblab beradi. Formula G ustunidagi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "holatlarda ichki IF funksiyasi yagona variant sanaladi. hisoblab beradi. Formula G ustunidagi"
+  },
+  {
+   "kind": "command",
+   "page": 127,
+   "evidence": "qarang. Bu funksiya nima qilishini tasvirlang.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "qarang. Bu funksiya nima qilishini tasvirlang."
+  },
+  {
+   "kind": "command",
+   "page": 128,
+   "evidence": "miqdori) uchun foydalanilgan funksiya",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "miqdori) uchun foydalanilgan funksiya"
+  },
+  {
+   "kind": "command",
+   "page": 128,
+   "evidence": "kelmasligi mumkin va shu sababli funksiya",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "kelmasligi mumkin va shu sababli funksiya"
+  },
+  {
+   "kind": "command",
+   "page": 130,
+   "evidence": "topishi zarur. Dastlab jadvaldagi narxlar ortib ko'rsatadi. Funksiya 4 qiymatga qaytadi, u 10",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "topishi zarur. Dastlab jadvaldagi narxlar ortib ko'rsatadi. Funksiya 4 qiymatga qaytadi, u 10"
+  },
+  {
+   "kind": "command",
+   "page": 130,
+   "evidence": "ko'rsatadi. Funksiya 2 qiymatga qaytadi, u 10",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "ko'rsatadi. Funksiya 2 qiymatga qaytadi, u 10"
+  },
+  {
+   "kind": "command",
+   "page": 131,
+   "evidence": "Bu funksiya oylar ro'yxatidan tanlangan oyni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "Bu funksiya oylar ro'yxatidan tanlangan oyni"
+  },
+  {
+   "kind": "command",
+   "page": 131,
+   "evidence": "Bu funksiya paketlar ro'yxatidan tanlangan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "Bu funksiya paketlar ro'yxatidan tanlangan"
+  },
+  {
+   "kind": "command",
+   "page": 131,
+   "evidence": "Biz Sales (Sotuv) jadvaliga funksiya kiritishdan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "Biz Sales (Sotuv) jadvaliga funksiya kiritishdan"
+  },
+  {
+   "kind": "command",
+   "page": 131,
+   "evidence": "funksiya yarating.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "funksiya yarating."
+  },
+  {
+   "kind": "command",
+   "page": 132,
+   "evidence": "Funksiya Maqsad Misol",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "Funksiya Maqsad Misol"
+  },
+  {
+   "kind": "command",
+   "page": 133,
+   "evidence": "Dastur boshidanoq shunday qoida bilan MISOL",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur boshidanoq shunday qoida bilan MISOL"
+  },
+  {
+   "kind": "command",
+   "page": 133,
+   "evidence": "8.34 Physics results faylini oching. Fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "8.34 Physics results faylini oching. Fayl"
+  },
+  {
+   "kind": "command",
+   "page": 135,
+   "evidence": "operator ishlatiladi. Bu ikkala holat ham to'g'ri bo'lishi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "operator",
+   "statement": "operator ishlatiladi. Bu ikkala holat ham to'g'ri bo'lishi"
+  },
+  {
+   "kind": "command",
+   "page": 139,
+   "evidence": "bo'lishi va import qilinadigan fayl shu dastur ichida • CSV;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "bo'lishi va import qilinadigan fayl shu dastur ichida • CSV;"
+  },
+  {
+   "kind": "command",
+   "page": 139,
+   "evidence": "1. Bu vergul bilan ajratilgan fayl. S(cid:4)(cid:25)OLL(cid:4)R",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "1. Bu vergul bilan ajratilgan fayl. S(cid:4)(cid:25)OLL(cid:4)R"
+  },
+  {
+   "kind": "command",
+   "page": 139,
+   "evidence": "bo'lsin. 2 Formula va funksiya o'rtasidagi farqni tushuntirib",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "bo'lsin. 2 Formula va funksiya o'rtasidagi farqni tushuntirib"
+  },
+  {
+   "kind": "command",
+   "page": 143,
+   "evidence": "(cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi savollar so'raladi. Bu",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "(cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi savollar so'raladi. Bu"
+  },
+  {
+   "kind": "command",
+   "page": 143,
+   "evidence": "qanday bo'lishidan qat'i nazar, model (cid:1156)(cid:26)hat-If(cid:1157) tahlil",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "qanday bo'lishidan qat'i nazar, model (cid:1156)(cid:26)hat-If(cid:1157) tahlil"
+  },
+  {
+   "kind": "command",
+   "page": 143,
+   "evidence": "• dastur doirasida o'zgaruvchilarni almashtirish jarayonlariga nisbatan jarohat olish xavfi ancha past.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "• dastur doirasida o'zgaruvchilarni almashtirish jarayonlariga nisbatan jarohat olish xavfi ancha past."
+  },
+  {
+   "kind": "command",
+   "page": 143,
+   "evidence": "(cid:1156)(cid:26)hat-If(cid:1157) tahlilini o'tkazish; ag'darib yuborishi mumkin. Real hayotda bu jiddiy",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "(cid:1156)(cid:26)hat-If(cid:1157) tahlilini o'tkazish; ag'darib yuborishi mumkin. Real hayotda bu jiddiy"
+  },
+  {
+   "kind": "command",
+   "page": 144,
+   "evidence": "boshqaruvning tayanch elementlariga e'tiborlarini • (cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi savollarga tezda javob",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "boshqaruvning tayanch elementlariga e'tiborlarini • (cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi savollarga tezda javob"
+  },
+  {
+   "kind": "command",
+   "page": 144,
+   "evidence": "(cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi savollar beriladi. O'zgaruvchi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "(cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi savollar beriladi. O'zgaruvchi"
+  },
+  {
+   "kind": "command",
+   "page": 144,
+   "evidence": "Moliyaviy jadvallardagi (cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "Moliyaviy jadvallardagi (cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi"
+  },
+  {
+   "kind": "command",
+   "page": 144,
+   "evidence": "• (cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi tahlil uchun o'zgaradigan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "• (cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi tahlil uchun o'zgaradigan"
+  },
+  {
+   "kind": "command",
+   "page": 144,
+   "evidence": "• (cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi tahlil uchun ishlatiladigan aniqlang.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "• (cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi tahlil uchun ishlatiladigan aniqlang."
+  },
+  {
+   "kind": "command",
+   "page": 145,
+   "evidence": "baholashi uchun ko'plab (cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "baholashi uchun ko'plab (cid:1156)(cid:26)hat-If(cid:1157) ko'rinishidagi"
+  },
+  {
+   "kind": "command",
+   "page": 145,
+   "evidence": "singari bu yerda ham GIGO (Garbage In Garbage his qiladi. Dastur tarkibida samolyot turli sharoitlarga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "singari bu yerda ham GIGO (Garbage In Garbage his qiladi. Dastur tarkibida samolyot turli sharoitlarga"
+  },
+  {
+   "kind": "command",
+   "page": 146,
+   "evidence": "beradi?(cid:1157) kabi (cid:1156)(cid:26)hat-If(cid:1157) savollariga javob berilishi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "beradi?(cid:1157) kabi (cid:1156)(cid:26)hat-If(cid:1157) savollariga javob berilishi"
+  },
+  {
+   "kind": "command",
+   "page": 149,
+   "evidence": "Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 149,
+   "evidence": "■ turli ma'lumotlar bazasi fayl turlarini o'rganish;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "■ turli ma'lumotlar bazasi fayl turlarini o'rganish;"
+  },
+  {
+   "kind": "command",
+   "page": 150,
+   "evidence": "ishlatiladigan dastur ma'lumotlar bazasini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ishlatiladigan dastur ma'lumotlar bazasini"
+  },
+  {
+   "kind": "command",
+   "page": 150,
+   "evidence": "Oddiy yozuvli fayl: bitta jadvalda saqlangan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Oddiy yozuvli fayl: bitta jadvalda saqlangan"
+  },
+  {
+   "kind": "command",
+   "page": 151,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 153,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 155,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 157,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 159,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 159,
+   "evidence": "sarlavhalariga ega RTF fayl ko'rsatilgan.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "sarlavhalariga ega RTF fayl ko'rsatilgan."
+  },
+  {
+   "kind": "command",
+   "page": 159,
+   "evidence": "qiymatlar formati (CSV (cid:1166) Comma Separated Value) 9.19-rasm. RTF fayl.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "qiymatlar formati (CSV (cid:1166) Comma Separated Value) 9.19-rasm. RTF fayl."
+  },
+  {
+   "kind": "command",
+   "page": 159,
+   "evidence": "• 9.03 Book (fayl qator sarlavhalarini o'z ichiga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• 9.03 Book (fayl qator sarlavhalarini o'z ichiga"
+  },
+  {
+   "kind": "command",
+   "page": 159,
+   "evidence": "uzunlikda bo'lgan matnli fayl.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "uzunlikda bo'lgan matnli fayl."
+  },
+  {
+   "kind": "command",
+   "page": 159,
+   "evidence": "Ma'lumotlar RTF fayl ichidagi jadvalda bo'lishi kerak.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Ma'lumotlar RTF fayl ichidagi jadvalda bo'lishi kerak."
+  },
+  {
+   "kind": "command",
+   "page": 161,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 163,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 165,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 167,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 169,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 171,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 172,
+   "evidence": "Print document (cid:1167) hujjatni printerdan chiqarish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Print",
+   "statement": "Print document (cid:1167) hujjatni printerdan chiqarish"
+  },
+  {
+   "kind": "command",
+   "page": 173,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 175,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 175,
+   "evidence": "Jadvallardagi ma'lumotlar alohida fayl sifatida CSV",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Jadvallardagi ma'lumotlar alohida fayl sifatida CSV"
+  },
+  {
+   "kind": "command",
+   "page": 175,
+   "evidence": "eksport qilinishi mumkin. CSV yoki matnli fayl sifatida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "eksport qilinishi mumkin. CSV yoki matnli fayl sifatida"
+  },
+  {
+   "kind": "command",
+   "page": 177,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 179,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 180,
+   "evidence": "tasvirlaydigan hujjat yoki fayl. U MB loyihalovchi va",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "tasvirlaydigan hujjat yoki fayl. U MB loyihalovchi va"
+  },
+  {
+   "kind": "command",
+   "page": 181,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "9.04. Fayl va ma(cid:1155)lumotlarni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "9.04. Fayl va ma(cid:1155)lumotlarni"
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "aniqlang va tasvirlab bering. Fayl turlari",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "aniqlang va tasvirlab bering. Fayl turlari"
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "keluvchi ma'lumotlar turini tanlang: saqlanishi dastur turiga qarab farq qiladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "keluvchi ma'lumotlar turini tanlang: saqlanishi dastur turiga qarab farq qiladi."
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "Uchish sanasi grafik dastur esa piksellarda saqlaydi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Uchish sanasi grafik dastur esa piksellarda saqlaydi."
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "Aeroport kodi (masalan, ACF) bo'ladi. Bu metama'lumotdir (fayl haqidagi ma'lumot).",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Aeroport kodi (masalan, ACF) bo'ladi. Bu metama'lumotdir (fayl haqidagi ma'lumot)."
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "Maksimal yo'lovchilar soni Keyin asosiy kontent fayl so'nggi markeridan boshlab",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Maksimal yo'lovchilar soni Keyin asosiy kontent fayl so'nggi markeridan boshlab"
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "(cid:28)etib bordimi? Foydalanuvchi uchun fayl turlari odatda ularning",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:28)etib bordimi? Foydalanuvchi uchun fayl turlari odatda ularning"
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "txt(cid:1157) fayli txt kengaytmasiga ega, bu uning matnli fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "txt(cid:1157) fayli txt kengaytmasiga ega, bu uning matnli fayl"
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "Fayl turlariga misollar:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl turlariga misollar:"
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "Kengaytma Fayl turi Maqsad",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Kengaytma Fayl turi Maqsad"
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "qiymatlar) ajratadi. Bu fayl tizimlangan holda saqlangan jadvallarni MBBT,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "qiymatlar) ajratadi. Bu fayl tizimlangan holda saqlangan jadvallarni MBBT,"
+  },
+  {
+   "kind": "command",
+   "page": 183,
+   "evidence": "(almashish uchun hujjat dastur orqali ochish mumkin bo'lgan umumiy formatda almashish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "(almashish uchun hujjat dastur orqali ochish mumkin bo'lgan umumiy formatda almashish"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "Kengaytma Fayl turi Maqsad",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Kengaytma Fayl turi Maqsad"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "ularni har qanday dastur yordamida ochish mumkin.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ularni har qanday dastur yordamida ochish mumkin."
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "(cid:27)ususiy va ochiq kodli fayl formatlari",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:27)ususiy va ochiq kodli fayl formatlari"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "Ochiq kodli fayl formatlari",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Ochiq kodli fayl formatlari"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "Ochiq kodli fayl formatlari har qanday tijoriy yoki",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Ochiq kodli fayl formatlari har qanday tijoriy yoki"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "Tijoriy fayl formatlariga ayrim misollar:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Tijoriy fayl formatlariga ayrim misollar:"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "Kengaytma Dasturiy ta'minot Ishlab ishlab chiqilgan fayl turlaridir. Ular mualli(cid:1943)ik huquqi,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Kengaytma Dasturiy ta'minot Ishlab ishlab chiqilgan fayl turlaridir. Ular mualli(cid:1943)ik huquqi,"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "(cid:1183) fayl turi chiqaruvchi patentlar va savdo belgilaridan xoli hamda tuzilmasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1183) fayl turi chiqaruvchi patentlar va savdo belgilaridan xoli hamda tuzilmasi"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "xabari Outlook funksiyalar fayl formati standartini yangilashni talab etadi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "xabari Outlook funksiyalar fayl formati standartini yangilashni talab etadi."
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "Ochiq kodli fayl formatlariga ayrim misollar:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Ochiq kodli fayl formatlariga ayrim misollar:"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "Fayl Ma'lumotlar Standartlar tashkiloti",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl Ma'lumotlar Standartlar tashkiloti"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "(cid:27)ususiy fayl formatlari",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:27)ususiy fayl formatlari"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "(cid:27)ususiy fayl formatlari kompyuter dasturini ishlab",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:27)ususiy fayl formatlari kompyuter dasturini ishlab"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "dasturi imkoniyatlarini rivojlantirish uchun ba'zi fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "dasturi imkoniyatlarini rivojlantirish uchun ba'zi fayl"
+  },
+  {
+   "kind": "command",
+   "page": 184,
+   "evidence": "formatlarining standartlashuvini kutmasdan fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "formatlarining standartlashuvini kutmasdan fayl"
+  },
+  {
+   "kind": "command",
+   "page": 185,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 185,
+   "evidence": "Fayl Ma'lumotlar Standartlar tashkiloti",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl Ma'lumotlar Standartlar tashkiloti"
+  },
+  {
+   "kind": "command",
+   "page": 185,
+   "evidence": "fayl formatlari (cid:1167) CSV va T(cid:27)T. Ularga ushbu bobda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "fayl formatlari (cid:1167) CSV va T(cid:27)T. Ularga ushbu bobda"
+  },
+  {
+   "kind": "command",
+   "page": 185,
+   "evidence": "Umumlashtirilgan fayl formatlari Izchillik fayllarining yana bir yutug'i ma'lumotlarga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Umumlashtirilgan fayl formatlari Izchillik fayllarining yana bir yutug'i ma'lumotlarga"
+  },
+  {
+   "kind": "command",
+   "page": 185,
+   "evidence": "Umumlashtirilgan fayl formatlari ma'lumotlarni yoppasiga ishov berilayotganda, masalan, mijozlarning",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Umumlashtirilgan fayl formatlari ma'lumotlarni yoppasiga ishov berilayotganda, masalan, mijozlarning"
+  },
+  {
+   "kind": "command",
+   "page": 185,
+   "evidence": "fayl formatiga eksport va import qilinishi mumkin. Ular bo'yicha qabul qilinadi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "fayl formatiga eksport va import qilinishi mumkin. Ular bo'yicha qabul qilinadi."
+  },
+  {
+   "kind": "command",
+   "page": 186,
+   "evidence": "ishlatiladigan fayl tizimidir. Fayl tizimi taxminan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "ishlatiladigan fayl tizimidir. Fayl tizimi taxminan"
+  },
+  {
+   "kind": "command",
+   "page": 186,
+   "evidence": "diskni, papkani, keyin esa fayl topilgunga qadar ichki",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "diskni, papkani, keyin esa fayl topilgunga qadar ichki"
+  },
+  {
+   "kind": "command",
+   "page": 187,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 187,
+   "evidence": "12. Umumlashtirilgan fayl turlari nima uchun",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "12. Umumlashtirilgan fayl turlari nima uchun"
+  },
+  {
+   "kind": "command",
+   "page": 187,
+   "evidence": "hisobotlar ishlab chiqadi. Agar biror dastur bir necha",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "hisobotlar ishlab chiqadi. Agar biror dastur bir necha"
+  },
+  {
+   "kind": "command",
+   "page": 187,
+   "evidence": "Oddiy yozuvli fayl (cid:1167) hech qanday bog'lanishlarga ega",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Oddiy yozuvli fayl (cid:1167) hech qanday bog'lanishlarga ega"
+  },
+  {
+   "kind": "command",
+   "page": 188,
+   "evidence": "shartdan foydalanadi. Jamlanma querylar ma'lumotlar Ishlab chiqaruvchilar xususiy fayl formatlarini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "shartdan foydalanadi. Jamlanma querylar ma'lumotlar Ishlab chiqaruvchilar xususiy fayl formatlarini"
+  },
+  {
+   "kind": "command",
+   "page": 189,
+   "evidence": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "(cid:1098)(cid:1164)bob: Ma'lumotlar bazasi va fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 189,
+   "evidence": "4. (cid:27)ususiy va ochiq kodli fayl formatlari o'rtasidagi farqni tasvirlab bering. (cid:1179)2(cid:1180)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "4. (cid:27)ususiy va ochiq kodli fayl formatlari o'rtasidagi farqni tasvirlab bering. (cid:1179)2(cid:1180)"
+  },
+  {
+   "kind": "command",
+   "page": 195,
+   "evidence": "bir kadrga o'tib, shu kadrni alohida tasvir sifatida Videoklipga ovozli ma'lumot qo'shish uchun ushbu fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "bir kadrga o'tib, shu kadrni alohida tasvir sifatida Videoklipga ovozli ma'lumot qo'shish uchun ushbu fayl"
+  },
+  {
+   "kind": "command",
+   "page": 196,
+   "evidence": "Qo'llash mumkin bo'lgan eff ektlardan yana biri Videoklipni turli fayl formatlarida eksport",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Qo'llash mumkin bo'lgan eff ektlardan yana biri Videoklipni turli fayl formatlarida eksport"
+  },
+  {
+   "kind": "command",
+   "page": 196,
+   "evidence": "birlashtiriladi va bitta fayl yaratiladi. Ushbu fayldan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "birlashtiriladi va bitta fayl yaratiladi. Ushbu fayldan"
+  },
+  {
+   "kind": "command",
+   "page": 196,
+   "evidence": "fayl formatlari videoni har xil yo'llar bilan saqlaydi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "fayl formatlari videoni har xil yo'llar bilan saqlaydi."
+  },
+  {
+   "kind": "command",
+   "page": 197,
+   "evidence": "Diqqat! Videoklipni turli fayl formatlariga eksport qilib",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Diqqat! Videoklipni turli fayl formatlariga eksport qilib"
+  },
+  {
+   "kind": "command",
+   "page": 197,
+   "evidence": "sifatini yaxshi saqlaydigan keng tarqalgan fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "sifatini yaxshi saqlaydigan keng tarqalgan fayl"
+  },
+  {
+   "kind": "command",
+   "page": 197,
+   "evidence": "Ba'zi fayl formatlari turli qurilmalarga mos keladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Ba'zi fayl formatlari turli qurilmalarga mos keladi."
+  },
+  {
+   "kind": "command",
+   "page": 197,
+   "evidence": "saytlardagi ko'plab videolar (cid:1943) esh fayl bo'lgan. Biroq",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "saytlardagi ko'plab videolar (cid:1943) esh fayl bo'lgan. Biroq"
+  },
+  {
+   "kind": "command",
+   "page": 198,
+   "evidence": "Dastur bir klipdan ikkinchisiga o'tib davom etadi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur bir klipdan ikkinchisiga o'tib davom etadi."
+  },
+  {
+   "kind": "command",
+   "page": 201,
+   "evidence": "Audiokliplarni turli fayl formatlarida eksport",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Audiokliplarni turli fayl formatlarida eksport"
+  },
+  {
+   "kind": "command",
+   "page": 201,
+   "evidence": "Audiokliplarni ham videokliplar kabi turli fayl deb ham ataladi. Juda sodda misolda 2 bitli sempl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Audiokliplarni ham videokliplar kabi turli fayl deb ham ataladi. Juda sodda misolda 2 bitli sempl"
+  },
+  {
+   "kind": "command",
+   "page": 201,
+   "evidence": "qanchalik yuqori bo'lsa, fayl sifati shunchalik yuqori va",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "qanchalik yuqori bo'lsa, fayl sifati shunchalik yuqori va"
+  },
+  {
+   "kind": "command",
+   "page": 201,
+   "evidence": "fayl formatidir. 8 bit va 16 bit. 8 bitli sempl 256 xil qiymatni tanlaydi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "fayl formatidir. 8 bit va 16 bit. 8 bitli sempl 256 xil qiymatni tanlaydi."
+  },
+  {
+   "kind": "command",
+   "page": 201,
+   "evidence": "Fayl hajmini qisqartirish uni oson uzatish yoki musiqa",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl hajmini qisqartirish uni oson uzatish yoki musiqa"
+  },
+  {
+   "kind": "command",
+   "page": 201,
+   "evidence": "Buni .wav kabi fayl formatlari bilan amalga oshiriladi. 10.03. (cid:27)ulosa",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Buni .wav kabi fayl formatlari bilan amalga oshiriladi. 10.03. (cid:27)ulosa"
+  },
+  {
+   "kind": "command",
+   "page": 201,
+   "evidence": ".fl ac, .wma va .alac kabi fayl formatlarini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": ".fl ac, .wma va .alac kabi fayl formatlarini"
+  },
+  {
+   "kind": "command",
+   "page": 201,
+   "evidence": "qanday siqish usuli qo'llanadi? Bunday fayl Videoni tahrirlash uchun turli xususiyatlardan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "qanday siqish usuli qo'llanadi? Bunday fayl Videoni tahrirlash uchun turli xususiyatlardan"
+  },
+  {
+   "kind": "command",
+   "page": 207,
+   "evidence": "Sun'iy intellektning oddiy misoli (cid:1156)(cid:27)(cid:1157) va (cid:1156)O(cid:1157) o'yinidagi ham ko'plab buyruq xatolari muammosi mavjud.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "Sun'iy intellektning oddiy misoli (cid:1156)(cid:27)(cid:1157) va (cid:1156)O(cid:1157) o'yinidagi ham ko'plab buyruq xatolari muammosi mavjud."
+  },
+  {
+   "kind": "command",
+   "page": 208,
+   "evidence": "qismi sifatida ham qo'llanadi. Nintendo 3DS o'yin Shu sababli kompyuter ovozli buyruq uchun o'rtacha",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "qismi sifatida ham qo'llanadi. Nintendo 3DS o'yin Shu sababli kompyuter ovozli buyruq uchun o'rtacha"
+  },
+  {
+   "kind": "command",
+   "page": 208,
+   "evidence": "mahsulot inson hayotiga qanday ta'sir qilishi • Soxta barmoq izi yoki ovozli buyruq yozuvi kabi soxta",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "mahsulot inson hayotiga qanday ta'sir qilishi • Soxta barmoq izi yoki ovozli buyruq yozuvi kabi soxta"
+  },
+  {
+   "kind": "command",
+   "page": 209,
+   "evidence": "Shundan so'ng dastur tasvir yoki jadvalga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Shundan so'ng dastur tasvir yoki jadvalga"
+  },
+  {
+   "kind": "command",
+   "page": 209,
+   "evidence": "orasida va boshqalar bilan fayl almashishning bir",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "orasida va boshqalar bilan fayl almashishning bir"
+  },
+  {
+   "kind": "command",
+   "page": 212,
+   "evidence": "foydalaniladi. Shuningdek, ular ma'lumotlarni dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "foydalaniladi. Shuningdek, ular ma'lumotlarni dastur"
+  },
+  {
+   "kind": "command",
+   "page": 219,
+   "evidence": "ma'lumotlar bazasidagi asosiy fayl yangilanadi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "ma'lumotlar bazasidagi asosiy fayl yangilanadi."
+  },
+  {
+   "kind": "command",
+   "page": 228,
+   "evidence": "ko'paytirish xususiyatiga ega dastur.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ko'paytirish xususiyatiga ega dastur."
+  },
+  {
+   "kind": "command",
+   "page": 230,
+   "evidence": "Fayl serveri tarmoqda fayllardan foydalanish imkonini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl serveri tarmoqda fayllardan foydalanish imkonini"
+  },
+  {
+   "kind": "command",
+   "page": 231,
+   "evidence": "Maktab fayl serveridagi fayllarni o'rganib chiqing.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Maktab fayl serveridagi fayllarni o'rganib chiqing."
+  },
+  {
+   "kind": "command",
+   "page": 231,
+   "evidence": "Print server tarmoqdagi barcha chop etish ishlarini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Print",
+   "statement": "Print server tarmoqdagi barcha chop etish ishlarini"
+  },
+  {
+   "kind": "command",
+   "page": 231,
+   "evidence": "qo'shiladi. Print serveri har bir hujjatni navbati bilan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Print",
+   "statement": "qo'shiladi. Print serveri har bir hujjatni navbati bilan"
+  },
+  {
+   "kind": "command",
+   "page": 231,
+   "evidence": "printerga yetkazib beradi. Print server bir qancha",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Print",
+   "statement": "printerga yetkazib beradi. Print server bir qancha"
+  },
+  {
+   "kind": "command",
+   "page": 231,
+   "evidence": "sababli navbatda turmasligi mumkin. Ba'zida print",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "print",
+   "statement": "sababli navbatda turmasligi mumkin. Ba'zida print"
+  },
+  {
+   "kind": "command",
+   "page": 231,
+   "evidence": "Dastur serveri dasturni mijoz kompyuteriga yetkazib ma'lumotlarning oqimini ifodalaydi. U asosan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur serveri dasturni mijoz kompyuteriga yetkazib ma'lumotlarning oqimini ifodalaydi. U asosan"
+  },
+  {
+   "kind": "command",
+   "page": 231,
+   "evidence": "mijoz kompyuteriga dastur o'rnatilishini boshqaradi. qo'llash mumkin.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "mijoz kompyuteriga dastur o'rnatilishini boshqaradi. qo'llash mumkin."
+  },
+  {
+   "kind": "command",
+   "page": 237,
+   "evidence": "Aloqa protokoli (cid:1167) ma'lumotlar qurilmalar orasida modeli dastur qatlamining bir qismi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Aloqa protokoli (cid:1167) ma'lumotlar qurilmalar orasida modeli dastur qatlamining bir qismi."
+  },
+  {
+   "kind": "command",
+   "page": 237,
+   "evidence": "OSI modeli dastur qatlamining bir qismi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "OSI modeli dastur qatlamining bir qismi."
+  },
+  {
+   "kind": "command",
+   "page": 237,
+   "evidence": "bo'lishini ta'minlaydi. Dastur qatlami fayl uzatish yoki to'rt raqamdan iborat IP-manzillardan foydalanadi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "bo'lishini ta'minlaydi. Dastur qatlami fayl uzatish yoki to'rt raqamdan iborat IP-manzillardan foydalanadi"
+  },
+  {
+   "kind": "command",
+   "page": 238,
+   "evidence": "bir joydan boshqa joyga uzatilishini aniqlaydi. FTPda e'lon beradi. (cid:28)uklab olinayotgan fayl holati bo'yicha",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "bir joydan boshqa joyga uzatilishini aniqlaydi. FTPda e'lon beradi. (cid:28)uklab olinayotgan fayl holati bo'yicha"
+  },
+  {
+   "kind": "command",
+   "page": 238,
+   "evidence": "usuli, foydalaniladigan ma'lumotlar formati (masalan, faylni yuklab olishga yordam beradi. Agar biror fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "usuli, foydalaniladigan ma'lumotlar formati (masalan, faylni yuklab olishga yordam beradi. Agar biror fayl"
+  },
+  {
+   "kind": "command",
+   "page": 238,
+   "evidence": "xavfsiz versiyasi. HTTP (cid:1167) OSI model dastur qatlami tushuntiring.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "xavfsiz versiyasi. HTTP (cid:1167) OSI model dastur qatlami tushuntiring."
+  },
+  {
+   "kind": "command",
+   "page": 238,
+   "evidence": "dastur pog'onasining bir qismi. 4. Strimingda buferdan foydalanishning",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur pog'onasining bir qismi. 4. Strimingda buferdan foydalanishning"
+  },
+  {
+   "kind": "command",
+   "page": 238,
+   "evidence": "yordamida fayl yuklab olish uchun foydalanuvchilar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "yordamida fayl yuklab olish uchun foydalanuvchilar"
+  },
+  {
+   "kind": "command",
+   "page": 238,
+   "evidence": "uTorrent kabi mijoz-dastur orqali torrent-faylni ochishi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "uTorrent kabi mijoz-dastur orqali torrent-faylni ochishi"
+  },
+  {
+   "kind": "command",
+   "page": 238,
+   "evidence": "zarur. Torrent-fayllar (fayl formati .torrent) Tracker deb",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "zarur. Torrent-fayllar (fayl formati .torrent) Tracker deb"
+  },
+  {
+   "kind": "command",
+   "page": 238,
+   "evidence": "bajaradigan ishlarni yozib oluvchi zararli dastur.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "bajaradigan ishlarni yozib oluvchi zararli dastur."
+  },
+  {
+   "kind": "command",
+   "page": 238,
+   "evidence": "Torrent-fayl o'zida yuklab olmoqchi bo'lgan faylingiz",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Torrent-fayl o'zida yuklab olmoqchi bo'lgan faylingiz"
+  },
+  {
+   "kind": "command",
+   "page": 238,
+   "evidence": "fayl(lar) hajmi va necha bo'laklarga bo'lingani, faylning",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "fayl(lar) hajmi va necha bo'laklarga bo'lingani, faylning"
+  },
+  {
+   "kind": "command",
+   "page": 239,
+   "evidence": "dasturidan foydalansa, dastur foydalanuvchi bosgan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dasturidan foydalansa, dastur foydalanuvchi bosgan"
+  },
+  {
+   "kind": "command",
+   "page": 239,
+   "evidence": "bilan keladi va fayl ochilganda ishga tushadi. Tarmoqlar DoS hujumlarini uyushtiruvchilarning maqsadi haqiqiy",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "bilan keladi va fayl ochilganda ishga tushadi. Tarmoqlar DoS hujumlarini uyushtiruvchilarning maqsadi haqiqiy"
+  },
+  {
+   "kind": "command",
+   "page": 239,
+   "evidence": "dastur hisoblanadi. Troyan dasturlari veb saytlarda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur hisoblanadi. Troyan dasturlari veb saytlarda"
+  },
+  {
+   "kind": "command",
+   "page": 241,
+   "evidence": "o'rnatilgan dastur hisoblanadi. Bu tarmoq va tashqi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "o'rnatilgan dastur hisoblanadi. Bu tarmoq va tashqi"
+  },
+  {
+   "kind": "command",
+   "page": 242,
+   "evidence": "bloklaydigan dastur qatlamini o'z ichiga oladi. Dastur ularni o'qib bo'lmaydigan holatga keltirish jarayonidir.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "bloklaydigan dastur qatlamini o'z ichiga oladi. Dastur ularni o'qib bo'lmaydigan holatga keltirish jarayonidir."
+  },
+  {
+   "kind": "command",
+   "page": 242,
+   "evidence": "bexosdan zararlansa, masalan, fayl zararlansa,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "bexosdan zararlansa, masalan, fayl zararlansa,"
+  },
+  {
+   "kind": "command",
+   "page": 243,
+   "evidence": "Malware dastur bo(cid:1802)yicha xavfsizlik (cid:1177)antivirus va Shuningdek, xonaga yong'inga chidamli eshiklar, karbonat",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Malware dastur bo(cid:1802)yicha xavfsizlik (cid:1177)antivirus va Shuningdek, xonaga yong'inga chidamli eshiklar, karbonat"
+  },
+  {
+   "kind": "command",
+   "page": 243,
+   "evidence": "Antivirus zararli dasturlarga qarshi dastur ham o't o'tmas sey(cid:1943) arga qo'yish talab qilinadi. Server xonalari",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Antivirus zararli dasturlarga qarshi dastur ham o't o'tmas sey(cid:1943) arga qo'yish talab qilinadi. Server xonalari"
+  },
+  {
+   "kind": "command",
+   "page": 243,
+   "evidence": "reklamali dastur, spyware dastur va viruslarga ham yorilib ketadigan quvurlardan chetda bo'lishi kerak.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "reklamali dastur, spyware dastur va viruslarga ham yorilib ketadigan quvurlardan chetda bo'lishi kerak."
+  },
+  {
+   "kind": "command",
+   "page": 243,
+   "evidence": "tanlovdir, chunki buning oqibatida zararli dastur ishga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "tanlovdir, chunki buning oqibatida zararli dastur ishga"
+  },
+  {
+   "kind": "command",
+   "page": 243,
+   "evidence": "o'chiradi, lekin bu malware shikastlagan fayllar va dastur • aniqlik;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "o'chiradi, lekin bu malware shikastlagan fayllar va dastur • aniqlik;"
+  },
+  {
+   "kind": "command",
+   "page": 243,
+   "evidence": "karantinga olish hisoblanadi. Bu zararli dastur ishga • shaxs ma'lumotlarini himoya qilish huquqlariga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "karantinga olish hisoblanadi. Bu zararli dastur ishga • shaxs ma'lumotlarini himoya qilish huquqlariga"
+  },
+  {
+   "kind": "command",
+   "page": 243,
+   "evidence": "dastur batafsil tekshirilmaguncha izolyatsiyada qoladi. • xavfsiz holatda saqlash;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur batafsil tekshirilmaguncha izolyatsiyada qoladi. • xavfsiz holatda saqlash;"
+  },
+  {
+   "kind": "command",
+   "page": 247,
+   "evidence": "malware dastur va servis hujumlarini rad etish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "malware dastur va servis hujumlarini rad etish"
+  },
+  {
+   "kind": "command",
+   "page": 251,
+   "evidence": "kirishiga imkon beradi. Bu dastur esa bir nechta stol",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "kirishiga imkon beradi. Bu dastur esa bir nechta stol"
+  },
+  {
+   "kind": "command",
+   "page": 251,
+   "evidence": "dastur o'rinli bo'ladi, lekin bu dastur hamkorlik va",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur o'rinli bo'ladi, lekin bu dastur hamkorlik va"
+  },
+  {
+   "kind": "command",
+   "page": 251,
+   "evidence": "Loyiha boshqaruvi uchun tanlangan dastur muayyan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Loyiha boshqaruvi uchun tanlangan dastur muayyan"
+  },
+  {
+   "kind": "command",
+   "page": 252,
+   "evidence": "Bu yagona foydalanuvchili dastur bo'lib, tajribasiz",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Bu yagona foydalanuvchili dastur bo'lib, tajribasiz"
+  },
+  {
+   "kind": "command",
+   "page": 252,
+   "evidence": "interfeysdan tashkil topgan. Ushbu dastur vaqt shkalasi/ 2. Vebga asoslangan loyiha boshqaruvi dasturiy",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "interfeysdan tashkil topgan. Ushbu dastur vaqt shkalasi/ 2. Vebga asoslangan loyiha boshqaruvi dasturiy"
+  },
+  {
+   "kind": "command",
+   "page": 252,
+   "evidence": "va kamchiliklari bilan to'ldirib chiqing. dastur tomonidan taqdim etiladi yoki tashkilotning",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "va kamchiliklari bilan to'ldirib chiqing. dastur tomonidan taqdim etiladi yoki tashkilotning"
+  },
+  {
+   "kind": "command",
+   "page": 252,
+   "evidence": "Dastur turi (cid:4)fzalliklari Kamchiliklari",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur turi (cid:4)fzalliklari Kamchiliklari"
+  },
+  {
+   "kind": "command",
+   "page": 253,
+   "evidence": "foydalanish soati yoki kuni aniqlanadi. Dastur loyiha",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "foydalanish soati yoki kuni aniqlanadi. Dastur loyiha"
+  },
+  {
+   "kind": "command",
+   "page": 253,
+   "evidence": "Loyihani boshqarish dasturi turli ma'lumot almashish kelgan bo'lsa, bu dastur orqali yoritib beriladi va",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Loyihani boshqarish dasturi turli ma'lumot almashish kelgan bo'lsa, bu dastur orqali yoritib beriladi va"
+  },
+  {
+   "kind": "command",
+   "page": 258,
+   "evidence": "• zararli dastur; internetdan qidirib toping va tashkilotlarga ta'sir",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "• zararli dastur; internetdan qidirib toping va tashkilotlarga ta'sir"
+  },
+  {
+   "kind": "command",
+   "page": 260,
+   "evidence": "dastur ishlab chiqish.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur ishlab chiqish."
+  },
+  {
+   "kind": "command",
+   "page": 261,
+   "evidence": "Tezkor dastur ishlab chiqish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Tezkor dastur ishlab chiqish"
+  },
+  {
+   "kind": "command",
+   "page": 261,
+   "evidence": "jarayonning boshidan shoshilish mumkin. Tezkor dastur ishlab chiqish (RAD) prototipdan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "jarayonning boshidan shoshilish mumkin. Tezkor dastur ishlab chiqish (RAD) prototipdan"
+  },
+  {
+   "kind": "command",
+   "page": 261,
+   "evidence": "ishlab chiqilgan dastur (JAD) deb nomlanadi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ishlab chiqilgan dastur (JAD) deb nomlanadi."
+  },
+  {
+   "kind": "command",
+   "page": 263,
+   "evidence": "so'ngra dastur mahsulotni aniq dizaynga mos ravishda har bir qismi uchun ketadigan xarajatlar beriladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "so'ngra dastur mahsulotni aniq dizaynga mos ravishda har bir qismi uchun ketadigan xarajatlar beriladi."
+  },
+  {
+   "kind": "command",
+   "page": 264,
+   "evidence": "arzonroqqa tushadi. qoladi, chunki dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "arzonroqqa tushadi. qoladi, chunki dastur"
+  },
+  {
+   "kind": "command",
+   "page": 264,
+   "evidence": "bo'lgan ehtiyojni yo'qqa vaqtda tezkor dastur ishlab chiqish uchun prototipdan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "bo'lgan ehtiyojni yo'qqa vaqtda tezkor dastur ishlab chiqish uchun prototipdan"
+  },
+  {
+   "kind": "command",
+   "page": 276,
+   "evidence": "ta'minot zarurligini belgilaydi. Kichik hajmli dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ta'minot zarurligini belgilaydi. Kichik hajmli dastur"
+  },
+  {
+   "kind": "command",
+   "page": 276,
+   "evidence": "Ayrim holatlarda dastur ishlashi uchun qo'shimcha",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Ayrim holatlarda dastur ishlashi uchun qo'shimcha"
+  },
+  {
+   "kind": "command",
+   "page": 276,
+   "evidence": "(cid:28)aratilishi kerak bo'lgan dastur (cid:26)indows uchun",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "(cid:28)aratilishi kerak bo'lgan dastur (cid:26)indows uchun"
+  },
+  {
+   "kind": "command",
+   "page": 277,
+   "evidence": "Dastur ishlab chiqilgach, uni sinash talab etiladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur ishlab chiqilgach, uni sinash talab etiladi."
+  },
+  {
+   "kind": "command",
+   "page": 277,
+   "evidence": "yaratish kerak. Dastur kundalik foydalanish davomida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "yaratish kerak. Dastur kundalik foydalanish davomida"
+  },
+  {
+   "kind": "command",
+   "page": 278,
+   "evidence": "(cid:5)eta sinov dastur keng foydalanuvchilar ommasi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "(cid:5)eta sinov dastur keng foydalanuvchilar ommasi"
+  },
+  {
+   "kind": "command",
+   "page": 278,
+   "evidence": "(cid:4)lfa sinov dastur foydalanuvchiga yetkazilishidan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "(cid:4)lfa sinov dastur foydalanuvchiga yetkazilishidan"
+  },
+  {
+   "kind": "command",
+   "page": 278,
+   "evidence": "aniqlanishi va bartaraf etilishi kerak. Dastur ishonchli",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "aniqlanishi va bartaraf etilishi kerak. Dastur ishonchli"
+  },
+  {
+   "kind": "command",
+   "page": 278,
+   "evidence": "chiqish bosqichiga yaqin, dastur foydalanuvchilar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "chiqish bosqichiga yaqin, dastur foydalanuvchilar"
+  },
+  {
+   "kind": "command",
+   "page": 279,
+   "evidence": "funksiya chuqurlashtirilgan 19000 so'm 1900 so'm",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "funksiya chuqurlashtirilgan 19000 so'm 1900 so'm"
+  },
+  {
+   "kind": "command",
+   "page": 280,
+   "evidence": "Eski dastur uchun tanlangan sana muddati tugab,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Eski dastur uchun tanlangan sana muddati tugab,"
+  },
+  {
+   "kind": "command",
+   "page": 280,
+   "evidence": "7. Kritik sinov ma'lumotlaridan foydalanish yangi dastur ishga tushgan vaqtda ustma-ust",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "7. Kritik sinov ma'lumotlaridan foydalanish yangi dastur ishga tushgan vaqtda ustma-ust"
+  },
+  {
+   "kind": "command",
+   "page": 280,
+   "evidence": "Bosqichli implementatsiyada yangi dastur qismlarga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Bosqichli implementatsiyada yangi dastur qismlarga"
+  },
+  {
+   "kind": "command",
+   "page": 280,
+   "evidence": "davom etadi. (cid:28)angi dastur tajriba guruhi tomonidan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "davom etadi. (cid:28)angi dastur tajriba guruhi tomonidan"
+  },
+  {
+   "kind": "command",
+   "page": 280,
+   "evidence": "samarali sinovdan o'tkaziladi. Ayni shu guruh dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "samarali sinovdan o'tkaziladi. Ayni shu guruh dastur"
+  },
+  {
+   "kind": "command",
+   "page": 280,
+   "evidence": "Eski va yangi dastur bir paytda ishlashiga parallel",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Eski va yangi dastur bir paytda ishlashiga parallel"
+  },
+  {
+   "kind": "command",
+   "page": 280,
+   "evidence": "dastur ishga tushadi, biroq eski dastur ham ishlashda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur ishga tushadi, biroq eski dastur ham ishlashda"
+  },
+  {
+   "kind": "command",
+   "page": 280,
+   "evidence": "ikkala dasturga ham kiritilishi kerak, chiquvchi yangi dastur atrofidagi alohida vaziyatlarga bog'liqdir.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ikkala dasturga ham kiritilishi kerak, chiquvchi yangi dastur atrofidagi alohida vaziyatlarga bog'liqdir."
+  },
+  {
+   "kind": "command",
+   "page": 281,
+   "evidence": "Parallel Nisbatan bexatar, chunki yangi dastur Kiritilgan ma'lumotlarni nusxalaydigan xodimlar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Parallel Nisbatan bexatar, chunki yangi dastur Kiritilgan ma'lumotlarni nusxalaydigan xodimlar"
+  },
+  {
+   "kind": "command",
+   "page": 281,
+   "evidence": "ishdan chiqsa, tashkilot eski dastur uchun ortiqcha xarajat sar(cid:1943)anadi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ishdan chiqsa, tashkilot eski dastur uchun ortiqcha xarajat sar(cid:1943)anadi."
+  },
+  {
+   "kind": "command",
+   "page": 281,
+   "evidence": "Ustma-ust Bunday implementatsiya usulida ishni (cid:28)uz bergan xatolar dastur favqulodda ishdan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Ustma-ust Bunday implementatsiya usulida ishni (cid:28)uz bergan xatolar dastur favqulodda ishdan"
+  },
+  {
+   "kind": "command",
+   "page": 281,
+   "evidence": "Ma'lumotlar bitta dastur doirasida Malaka oshirish dastur almashuvidan oldin",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Ma'lumotlar bitta dastur doirasida Malaka oshirish dastur almashuvidan oldin"
+  },
+  {
+   "kind": "command",
+   "page": 281,
+   "evidence": "bo'ladi. dastur ishga tushganda qo'llash yo'riqnomalarini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "bo'ladi. dastur ishga tushganda qo'llash yo'riqnomalarini"
+  },
+  {
+   "kind": "command",
+   "page": 281,
+   "evidence": "Bosqichli Agar biror xato yuz bersa, butun dastur Boshqa bosqich boshlanishidan oldin avvalgi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Bosqichli Agar biror xato yuz bersa, butun dastur Boshqa bosqich boshlanishidan oldin avvalgi"
+  },
+  {
+   "kind": "command",
+   "page": 281,
+   "evidence": "Ma'lumotlar ikkala dastur doirasida qo'llanishi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Ma'lumotlar ikkala dastur doirasida qo'llanishi"
+  },
+  {
+   "kind": "command",
+   "page": 281,
+   "evidence": "uchun eski va yangi dastur bir-biriga mos kelishi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "uchun eski va yangi dastur bir-biriga mos kelishi"
+  },
+  {
+   "kind": "command",
+   "page": 281,
+   "evidence": "foydalanuvchilar malakasini oshiradi. Ma'lumotlar tajriba guruhi va eski dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "foydalanuvchilar malakasini oshiradi. Ma'lumotlar tajriba guruhi va eski dastur"
+  },
+  {
+   "kind": "command",
+   "page": 281,
+   "evidence": "va yangi dastur bir-biriga mos kelishi kerak.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "va yangi dastur bir-biriga mos kelishi kerak."
+  },
+  {
+   "kind": "command",
+   "page": 282,
+   "evidence": "Installyatsiya jamoasi uchun dastur installyatsiyasi,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Installyatsiya jamoasi uchun dastur installyatsiyasi,"
+  },
+  {
+   "kind": "command",
+   "page": 282,
+   "evidence": "ta'rif beriladi. Ma'lumotlar dastur ichida qanday",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ta'rif beriladi. Ma'lumotlar dastur ichida qanday"
+  },
+  {
+   "kind": "command",
+   "page": 282,
+   "evidence": "Dastur doirasidagi hisoblash amallariga ta'rif berilib, skrinshotlar va texnikaning fotosuratlari kiritilishi zarur.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur doirasidagi hisoblash amallariga ta'rif berilib, skrinshotlar va texnikaning fotosuratlari kiritilishi zarur."
+  },
+  {
+   "kind": "command",
+   "page": 283,
+   "evidence": "Invoice cannot be paid if not dispatched",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "if",
+   "statement": "Invoice cannot be paid if not dispatched"
+  },
+  {
+   "kind": "command",
+   "page": 283,
+   "evidence": "masala. Shuning uchun texnik hujjatsiz u tizimga Dastur ishlab chiqilgach va o'rnatib bo'lingach, butun",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "masala. Shuning uchun texnik hujjatsiz u tizimga Dastur ishlab chiqilgach va o'rnatib bo'lingach, butun"
+  },
+  {
+   "kind": "command",
+   "page": 283,
+   "evidence": "borgan taqdirda ham ular dastur tuzilmasini esda foydalanuvchilarning hamkorlikdagi faoliyati ko'rib",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "borgan taqdirda ham ular dastur tuzilmasini esda foydalanuvchilarning hamkorlikdagi faoliyati ko'rib"
+  },
+  {
+   "kind": "command",
+   "page": 283,
+   "evidence": "dasturdan qanday foydalanishi yoki muayyan Foydalanuvchilar orasida yangi dastur ularning",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dasturdan qanday foydalanishi yoki muayyan Foydalanuvchilar orasida yangi dastur ularning"
+  },
+  {
+   "kind": "command",
+   "page": 283,
+   "evidence": "keltirgan sabablar va bunday xatolarning bartaraf uchun so'rovnomalar o'tkaziladi. (cid:28)angi dastur kutilgan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "keltirgan sabablar va bunday xatolarning bartaraf uchun so'rovnomalar o'tkaziladi. (cid:28)angi dastur kutilgan"
+  },
+  {
+   "kind": "command",
+   "page": 283,
+   "evidence": "maxsus vazifalar ishlab chiqiladi. Ularning yangi dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "maxsus vazifalar ishlab chiqiladi. Ularning yangi dastur"
+  },
+  {
+   "kind": "command",
+   "page": 284,
+   "evidence": "Eng muhim savol (cid:1167) dastur foydalanuvchilar talabiga Dastur faqat bitta shaxsning aloqa ma'lumotlarini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Eng muhim savol (cid:1167) dastur foydalanuvchilar talabiga Dastur faqat bitta shaxsning aloqa ma'lumotlarini"
+  },
+  {
+   "kind": "command",
+   "page": 284,
+   "evidence": "qilinadi. Foydalanuvchilarga yangi dasturning faoliyati kontaktlar dastur ichida aniqlanishi va invoyslar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "qilinadi. Foydalanuvchilarga yangi dasturning faoliyati kontaktlar dastur ichida aniqlanishi va invoyslar"
+  },
+  {
+   "kind": "command",
+   "page": 284,
+   "evidence": "muammolar o'rganiladi. Odatda yangi dastur eski",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "muammolar o'rganiladi. Odatda yangi dastur eski"
+  },
+  {
+   "kind": "command",
+   "page": 284,
+   "evidence": "kirib, dastur unga moslashishi talab etilishi mumkin.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "kirib, dastur unga moslashishi talab etilishi mumkin."
+  },
+  {
+   "kind": "command",
+   "page": 284,
+   "evidence": "Dastur samarali ishlashda davom etishi va xatolar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur samarali ishlashda davom etishi va xatolar"
+  },
+  {
+   "kind": "command",
+   "page": 284,
+   "evidence": "Texnik xizmat ko'rsatish ishlari dastur xaridorga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Texnik xizmat ko'rsatish ishlari dastur xaridorga"
+  },
+  {
+   "kind": "command",
+   "page": 284,
+   "evidence": "Ba'zan yangi texnologiyalar yordamida dasturni Preventiv texnik xizmat ko'rsatish dastur ichida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Ba'zan yangi texnologiyalar yordamida dasturni Preventiv texnik xizmat ko'rsatish dastur ichida"
+  },
+  {
+   "kind": "command",
+   "page": 284,
+   "evidence": "Agar dastur yillar davomida o'z holicha qoldirilib, mo'ljallangan. Bu dasturga ham, texnikaga ham",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Agar dastur yillar davomida o'z holicha qoldirilib, mo'ljallangan. Bu dasturga ham, texnikaga ham"
+  },
+  {
+   "kind": "command",
+   "page": 285,
+   "evidence": "17.Dastur instalyatsiyasidan keyin tahlil qilinadigan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "17.Dastur instalyatsiyasidan keyin tahlil qilinadigan"
+  },
+  {
+   "kind": "command",
+   "page": 285,
+   "evidence": "Dastur samarali ishlashi va tashkilot kutgan natijalarni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur samarali ishlashi va tashkilot kutgan natijalarni"
+  },
+  {
+   "kind": "command",
+   "page": 285,
+   "evidence": "Dasturning sekin ishlashi yoki to'xtab qolishiga sabab (cid:28)angi dastur tizimdan foydalanish sikli mobaynida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Dasturning sekin ishlashi yoki to'xtab qolishiga sabab (cid:28)angi dastur tizimdan foydalanish sikli mobaynida"
+  },
+  {
+   "kind": "command",
+   "page": 285,
+   "evidence": "Mijozga loyiha ma'qul kelsa, dastur ishlab chiqiladi,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Mijozga loyiha ma'qul kelsa, dastur ishlab chiqiladi,"
+  },
+  {
+   "kind": "command",
+   "page": 285,
+   "evidence": "Grafik dastur vaqti-vaqti bilan bir necha soniyaga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Grafik dastur vaqti-vaqti bilan bir necha soniyaga"
+  },
+  {
+   "kind": "command",
+   "page": 286,
+   "evidence": "Dastur ishlab chiqilgach, uni sinash talab etiladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur ishlab chiqilgach, uni sinash talab etiladi."
+  },
+  {
+   "kind": "command",
+   "page": 286,
+   "evidence": "Dastur tajribaviy tarzda o'rnatiladi va foydalanuvchi qo'llanmasi mehmonxona",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur tajribaviy tarzda o'rnatiladi va foydalanuvchi qo'llanmasi mehmonxona"
+  },
+  {
+   "kind": "command",
+   "page": 290,
+   "evidence": "dasturida oching. (cid:29)arurat tug'ilsa, dastur turiga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dasturida oching. (cid:29)arurat tug'ilsa, dastur turiga"
+  },
+  {
+   "kind": "command",
+   "page": 290,
+   "evidence": "qarab fayl formatini o'zgartiring. Tasvirga yangi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "qarab fayl formatini o'zgartiring. Tasvirga yangi"
+  },
+  {
+   "kind": "command",
+   "page": 292,
+   "evidence": "Vektorli tasvirga mo'ljallangan ko'plab fayl formatlari",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Vektorli tasvirga mo'ljallangan ko'plab fayl formatlari"
+  },
+  {
+   "kind": "command",
+   "page": 292,
+   "evidence": "Fayl formatini o'zgartirish uchun quyidagilarni bajaring:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl formatini o'zgartirish uchun quyidagilarni bajaring:"
+  },
+  {
+   "kind": "command",
+   "page": 292,
+   "evidence": "16.09-rasm. Node tahrirlash. • Save as buyrug'iga kiring va boshqa fayl formatini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "16.09-rasm. Node tahrirlash. • Save as buyrug'iga kiring va boshqa fayl formatini"
+  },
+  {
+   "kind": "command",
+   "page": 292,
+   "evidence": "• boshqa fayl turi sifatida eksport qiling.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• boshqa fayl turi sifatida eksport qiling."
+  },
+  {
+   "kind": "command",
+   "page": 292,
+   "evidence": "tahrirlaysiz. O'ng tarafdagi kvadratni yuqoriga Fayl turi tasvirning rezolyutsiyasi va ranglari soniga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "tahrirlaysiz. O'ng tarafdagi kvadratni yuqoriga Fayl turi tasvirning rezolyutsiyasi va ranglari soniga"
+  },
+  {
+   "kind": "command",
+   "page": 292,
+   "evidence": "baytli .bmp fayl sifatida saqlasangiz, ikkinchi formatda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "baytli .bmp fayl sifatida saqlasangiz, ikkinchi formatda"
+  },
+  {
+   "kind": "command",
+   "page": 292,
+   "evidence": "Ayrim fayl formatlari tasvirlarning ba'zi xususiyatlarini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Ayrim fayl formatlari tasvirlarning ba'zi xususiyatlarini"
+  },
+  {
+   "kind": "command",
+   "page": 292,
+   "evidence": "Dasturingizda mavjud fayl formatlariga qarang.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Dasturingizda mavjud fayl formatlariga qarang."
+  },
+  {
+   "kind": "command",
+   "page": 292,
+   "evidence": "bir formatdagi fayl nomini o'zgartiring. Saqlangan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "bir formatdagi fayl nomini o'zgartiring. Saqlangan"
+  },
+  {
+   "kind": "command",
+   "page": 295,
+   "evidence": "o'zgartiriladi. Lekin alfa shaff o(cid:1943) ik fayl formatiga TOPSHIRIQ",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "o'zgartiriladi. Lekin alfa shaff o(cid:1943) ik fayl formatiga TOPSHIRIQ"
+  },
+  {
+   "kind": "command",
+   "page": 295,
+   "evidence": "Rastrli tasvirni turli fayl formatlarida saqlasangiz",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Rastrli tasvirni turli fayl formatlarida saqlasangiz"
+  },
+  {
+   "kind": "command",
+   "page": 295,
+   "evidence": "kam bo'lsa, fayl hajmi shuncha kichkina bo'ladi va",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "kam bo'lsa, fayl hajmi shuncha kichkina bo'ladi va"
+  },
+  {
+   "kind": "command",
+   "page": 295,
+   "evidence": "• GIF: fayl hajmini kichraytiradigan kompress format.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• GIF: fayl hajmini kichraytiradigan kompress format."
+  },
+  {
+   "kind": "command",
+   "page": 295,
+   "evidence": "• JPEG: fayl hajmini kichraytiruvchi keng tarqalgan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• JPEG: fayl hajmini kichraytiruvchi keng tarqalgan"
+  },
+  {
+   "kind": "command",
+   "page": 295,
+   "evidence": "• PNG: fayl hajmini kamaytirish uchun tasvirning",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• PNG: fayl hajmini kamaytirish uchun tasvirning"
+  },
+  {
+   "kind": "command",
+   "page": 295,
+   "evidence": "• TIFF: fayl hajmini kamaytirish uchun ranglar sonini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "• TIFF: fayl hajmini kamaytirish uchun ranglar sonini"
+  },
+  {
+   "kind": "command",
+   "page": 295,
+   "evidence": "Fayl formatini saqlashda asl fayl ustidan yozmang.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl formatini saqlashda asl fayl ustidan yozmang."
+  },
+  {
+   "kind": "command",
+   "page": 304,
+   "evidence": "Manba fayl: master hujjatga birlashtiriluvchi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Manba fayl: master hujjatga birlashtiriluvchi"
+  },
+  {
+   "kind": "command",
+   "page": 304,
+   "evidence": "ma'lumotlar joylashgan fayl.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "ma'lumotlar joylashgan fayl."
+  },
+  {
+   "kind": "command",
+   "page": 304,
+   "evidence": "avtomatik birlashtirish jarayoni. Bu funksiya bir xil",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "avtomatik birlashtirish jarayoni. Bu funksiya bir xil"
+  },
+  {
+   "kind": "command",
+   "page": 305,
+   "evidence": "18.03-rasm. Manba fayl.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "18.03-rasm. Manba fayl."
+  },
+  {
+   "kind": "command",
+   "page": 305,
+   "evidence": "(cid:25)(cid:4)(cid:29)IF(cid:4)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "(cid:25)(cid:4)(cid:29)IF(cid:4)"
+  },
+  {
+   "kind": "command",
+   "page": 306,
+   "evidence": "18.07 Student.mdb; (cid:25)(cid:4)(cid:29)IF(cid:4)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "18.07 Student.mdb; (cid:25)(cid:4)(cid:29)IF(cid:4)"
+  },
+  {
+   "kind": "command",
+   "page": 309,
+   "evidence": "master hujjatda amalga oshiriladi. IF...THEN...ELSE",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "master hujjatda amalga oshiriladi. IF...THEN...ELSE"
+  },
+  {
+   "kind": "command",
+   "page": 309,
+   "evidence": "ko'rsatilgan. 18.19-rasmda If buyrug'ini sozlash",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "ko'rsatilgan. 18.19-rasmda If buyrug'ini sozlash"
+  },
+  {
+   "kind": "command",
+   "page": 309,
+   "evidence": "18.08 New class 18.19-rasm. IF...THEN...ELSE.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "18.08 New class 18.19-rasm. IF...THEN...ELSE."
+  },
+  {
+   "kind": "command",
+   "page": 309,
+   "evidence": "jo'natilsin. 18.20-rasm. IF...THEN...ELSE kodi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "jo'natilsin. 18.20-rasm. IF...THEN...ELSE kodi."
+  },
+  {
+   "kind": "command",
+   "page": 310,
+   "evidence": "boshqa usulni, masalan, IF...THEN...ELSE qoidasini qo'llash tekshiruvlarni o'tkazish kerak. Jumladan:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "boshqa usulni, masalan, IF...THEN...ELSE qoidasini qo'llash tekshiruvlarni o'tkazish kerak. Jumladan:"
+  },
+  {
+   "kind": "command",
+   "page": 310,
+   "evidence": "Mazkur holatda ELSE operatoridan foydalanib",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "ELSE",
+   "statement": "Mazkur holatda ELSE operatoridan foydalanib"
+  },
+  {
+   "kind": "command",
+   "page": 310,
+   "evidence": "18.21-rasmda uchta alohida IF...THEN...ELSE",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "18.21-rasmda uchta alohida IF...THEN...ELSE"
+  },
+  {
+   "kind": "command",
+   "page": 310,
+   "evidence": "qoidalari ELSE qismi belgilanmasdan qo'llangan.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "ELSE",
+   "statement": "qoidalari ELSE qismi belgilanmasdan qo'llangan."
+  },
+  {
+   "kind": "command",
+   "page": 310,
+   "evidence": "Yana bir variant bu ichki IF...THEN...ELSE qoidasidan 18.17 Learner letter with errors",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "Yana bir variant bu ichki IF...THEN...ELSE qoidasidan 18.17 Learner letter with errors"
+  },
+  {
+   "kind": "command",
+   "page": 310,
+   "evidence": "foydalanishdir. Bu asl IF...THEN...ELSE qoidasining",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "foydalanishdir. Bu asl IF...THEN...ELSE qoidasining"
+  },
+  {
+   "kind": "command",
+   "page": 310,
+   "evidence": "ELSE qismi sifatida boshqa bir IF...THEN...ELSE",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "ELSE",
+   "statement": "ELSE qismi sifatida boshqa bir IF...THEN...ELSE"
+  },
+  {
+   "kind": "command",
+   "page": 310,
+   "evidence": "avvalgi qoidalarning ELSE qismi ichiga IF...",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "ELSE",
+   "statement": "avvalgi qoidalarning ELSE qismi ichiga IF..."
+  },
+  {
+   "kind": "command",
+   "page": 310,
+   "evidence": "THEN...ELSE qoidalarini kiritish orqali ichki IF",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "ELSE",
+   "statement": "THEN...ELSE qoidalarini kiritish orqali ichki IF"
+  },
+  {
+   "kind": "command",
+   "page": 310,
+   "evidence": "18.22-rasm. Ichki IF.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "18.22-rasm. Ichki IF."
+  },
+  {
+   "kind": "command",
+   "page": 310,
+   "evidence": "AND yoki OR operatorlarini IF... THEN...ELSE",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "AND yoki OR operatorlarini IF... THEN...ELSE"
+  },
+  {
+   "kind": "command",
+   "page": 311,
+   "evidence": "faollashtirishdan iborat. Ushbu qoida (cid:1156)Skip If(cid:1157) (If maydonni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "faollashtirishdan iborat. Ushbu qoida (cid:1156)Skip If(cid:1157) (If maydonni"
+  },
+  {
+   "kind": "command",
+   "page": 311,
+   "evidence": "o'quvchilarga yuborish ko'rsatilgan. Bu 11 nafar Skip If kodini qo'llash aks etgan bo'lib, jinsi (cid:1156)E(cid:1157)ga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "o'quvchilarga yuborish ko'rsatilgan. Bu 11 nafar Skip If kodini qo'llash aks etgan bo'lib, jinsi (cid:1156)E(cid:1157)ga"
+  },
+  {
+   "kind": "command",
+   "page": 311,
+   "evidence": "18.27-rasm. Skip If ni sozlash.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "18.27-rasm. Skip If ni sozlash."
+  },
+  {
+   "kind": "command",
+   "page": 311,
+   "evidence": "18.28-rasm. Skip If kodi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "18.28-rasm. Skip If kodi."
+  },
+  {
+   "kind": "command",
+   "page": 312,
+   "evidence": "uchun qoida qo'shing (bu Boolean maydoni, yuboriladi. Manba fayl xat yuboriladigan odamlarga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "uchun qoida qo'shing (bu Boolean maydoni, yuboriladi. Manba fayl xat yuboriladigan odamlarga"
+  },
+  {
+   "kind": "command",
+   "page": 312,
+   "evidence": "uchun manba fayl master hujjatga birlashtiriladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "uchun manba fayl master hujjatga birlashtiriladi."
+  },
+  {
+   "kind": "command",
+   "page": 312,
+   "evidence": "qiladi. Chunki: operatorlar (IF...THEN...ELSE) manba fayl yozuvlariga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "qiladi. Chunki: operatorlar (IF...THEN...ELSE) manba fayl yozuvlariga"
+  },
+  {
+   "kind": "command",
+   "page": 312,
+   "evidence": "kerakli yozuvlarni belgilashga imkon yaratadi. Skip If",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "kerakli yozuvlarni belgilashga imkon yaratadi. Skip If"
+  },
+  {
+   "kind": "command",
+   "page": 314,
+   "evidence": "Massiv: ma'lumot strukturasi bo'lib, u bitta",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Massiv",
+   "statement": "Massiv: ma'lumot strukturasi bo'lib, u bitta"
+  },
+  {
+   "kind": "command",
+   "page": 314,
+   "evidence": "Funksiya: kodning bir qismi bo'lib, alohida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "Funksiya: kodning bir qismi bo'lib, alohida"
+  },
+  {
+   "kind": "command",
+   "page": 314,
+   "evidence": "identifi katorga ega. Funksiya muayyan vazifani",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "identifi katorga ega. Funksiya muayyan vazifani"
+  },
+  {
+   "kind": "command",
+   "page": 314,
+   "evidence": "Iteratsiya: sikl, takrorlanish. Ogohlantiruvchi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "sikl",
+   "statement": "Iteratsiya: sikl, takrorlanish. Ogohlantiruvchi"
+  },
+  {
+   "kind": "command",
+   "page": 314,
+   "evidence": "if answer == true {",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "if",
+   "statement": "if answer == true {"
+  },
+  {
+   "kind": "command",
+   "page": 315,
+   "evidence": "haqida konsolga xabar chiqaruvchi buyruq score = 12.4",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "haqida konsolga xabar chiqaruvchi buyruq score = 12.4"
+  },
+  {
+   "kind": "command",
+   "page": 316,
+   "evidence": "Operator Funksiya Misol",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Operator",
+   "statement": "Operator Funksiya Misol"
+  },
+  {
+   "kind": "command",
+   "page": 316,
+   "evidence": "Operator (cid:1167) harakatni bajaruvchi belgi yoki belgilar ikkinchisi satr",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Operator",
+   "statement": "Operator (cid:1167) harakatni bajaruvchi belgi yoki belgilar ikkinchisi satr"
+  },
+  {
+   "kind": "command",
+   "page": 316,
+   "evidence": "Operator Funksiya Misol turi har xil",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Operator",
+   "statement": "Operator Funksiya Misol turi har xil"
+  },
+  {
+   "kind": "command",
+   "page": 316,
+   "evidence": "Endi x 4 ga teng Operator Funksiyasi Izoh Misol",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Operator",
+   "statement": "Endi x 4 ga teng Operator Funksiyasi Izoh Misol"
+  },
+  {
+   "kind": "command",
+   "page": 317,
+   "evidence": "Operator Funksiyasi Izoh Misol",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Operator",
+   "statement": "Operator Funksiyasi Izoh Misol"
+  },
+  {
+   "kind": "command",
+   "page": 317,
+   "evidence": "natijasini chiqarish uchun dastur yarating:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "natijasini chiqarish uchun dastur yarating:"
+  },
+  {
+   "kind": "command",
+   "page": 317,
+   "evidence": "Boolean va taqqoslash operatorlari shartli buyruq yoki sanaladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "Boolean va taqqoslash operatorlari shartli buyruq yoki sanaladi."
+  },
+  {
+   "kind": "command",
+   "page": 317,
+   "evidence": "Operator nomi Funksiyasi Misol",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Operator",
+   "statement": "Operator nomi Funksiyasi Misol"
+  },
+  {
+   "kind": "command",
+   "page": 317,
+   "evidence": "o'zgaruvchisi operator bilan birgalikda, ya'ni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "operator",
+   "statement": "o'zgaruvchisi operator bilan birgalikda, ya'ni"
+  },
+  {
+   "kind": "command",
+   "page": 318,
+   "evidence": "Operator nomi Funksiyasi Misol",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Operator",
+   "statement": "Operator nomi Funksiyasi Misol"
+  },
+  {
+   "kind": "command",
+   "page": 318,
+   "evidence": "Qachondir dasturdagi so'zlarni o'zgartirishingizga uchun dastur yarating. Mazkur elementlarni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Qachondir dasturdagi so'zlarni o'zgartirishingizga uchun dastur yarating. Mazkur elementlarni"
+  },
+  {
+   "kind": "command",
+   "page": 318,
+   "evidence": "Nima uchun? saqlanadigan dastur yarating. Ismlarning",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Nima uchun? saqlanadigan dastur yarating. Ismlarning"
+  },
+  {
+   "kind": "command",
+   "page": 318,
+   "evidence": "//sikl hisoblagichi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "sikl",
+   "statement": "//sikl hisoblagichi"
+  },
+  {
+   "kind": "command",
+   "page": 318,
+   "evidence": "while(count <= 12){ //loop 0 to 12 qiladi, u beshta elementdan iborat. 19.06-jadvalda ular",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "while",
+   "statement": "while(count <= 12){ //loop 0 to 12 qiladi, u beshta elementdan iborat. 19.06-jadvalda ular"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "Else if buyrug(cid:1802)i",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Else",
+   "statement": "Else if buyrug(cid:1802)i"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "almashtiradi: Else if buyrug'i turli natijalar bilan qo'llash uchun bir",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Else",
+   "statement": "almashtiradi: Else if buyrug'i turli natijalar bilan qo'llash uchun bir"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "nechta shartlarni taqdim qiladi. Siz istalgancha else",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "else",
+   "statement": "nechta shartlarni taqdim qiladi. Siz istalgancha else"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "colours[3] = \"pink\"; if shartlarga ega bo'lishingiz, shuningdek, ularni else",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "if",
+   "statement": "colours[3] = \"pink\"; if shartlarga ega bo'lishingiz, shuningdek, ularni else"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "if (5 < 6) {",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "if",
+   "statement": "if (5 < 6) {"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "} else if (5==6){",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "else",
+   "statement": "} else if (5==6){"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "var arrayLength = colours.length; } else {",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "else",
+   "statement": "var arrayLength = colours.length; } else {"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "chiqaring. Ularning har biri alohida satrda bo'lsin. Bir qancha if shartlarni birlashtirish boshqaruvni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "if",
+   "statement": "chiqaring. Ularning har biri alohida satrda bo'lsin. Bir qancha if shartlarni birlashtirish boshqaruvni"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "Shartli buyruq qaysi operatorni ishga tushirishni (ifodani) qabul qiladi va uning qiymatini boshqa",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "Shartli buyruq qaysi operatorni ishga tushirishni (ifodani) qabul qiladi va uning qiymatini boshqa"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "If buyrug(cid:1802)i number = 5;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "If buyrug(cid:1802)i number = 5;"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "If buyrug'i tekshiradi. Agar shart to'g'ri",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "If buyrug'i tekshiradi. Agar shart to'g'ri"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "Else buyrug(cid:1802)i case 6;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Else",
+   "statement": "Else buyrug(cid:1802)i case 6;"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "Else buyrug'i shart xato bo'lsa, kodni ishga tushirish message = \"It's 6\";",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Else",
+   "statement": "Else buyrug'i shart xato bo'lsa, kodni ishga tushirish message = \"It's 6\";"
+  },
+  {
+   "kind": "command",
+   "page": 319,
+   "evidence": "} else { these\";",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "else",
+   "statement": "} else { these\";"
+  },
+  {
+   "kind": "command",
+   "page": 320,
+   "evidence": "Ushbu buyruq number o'zgaruvchisida saqlangan (cid:1167) lup uchun e'lon qilingan o'zgaruvchi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "Ushbu buyruq number o'zgaruvchisida saqlangan (cid:1167) lup uchun e'lon qilingan o'zgaruvchi."
+  },
+  {
+   "kind": "command",
+   "page": 320,
+   "evidence": "for lupi to'xtamasdan ishlashda davom etadi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "for",
+   "statement": "for lupi to'xtamasdan ishlashda davom etadi."
+  },
+  {
+   "kind": "command",
+   "page": 320,
+   "evidence": "veb sahifa yarating. If buyruqdan foydalanib,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "veb sahifa yarating. If buyruqdan foydalanib,"
+  },
+  {
+   "kind": "command",
+   "page": 320,
+   "evidence": "chiqaring. Masalan, 13(cid:1166)19 yosh guruhidagilar Quyidagi for lup birinchi 12 ta sonning kvadratini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "for",
+   "statement": "chiqaring. Masalan, 13(cid:1166)19 yosh guruhidagilar Quyidagi for lup birinchi 12 ta sonning kvadratini"
+  },
+  {
+   "kind": "command",
+   "page": 320,
+   "evidence": "2. Avvalgi vazifada yaratgan veb sahifani for (count = 1; count <= 12; count++)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "for",
+   "statement": "2. Avvalgi vazifada yaratgan veb sahifani for (count = 1; count <= 12; count++)"
+  },
+  {
+   "kind": "command",
+   "page": 320,
+   "evidence": "Luplar For(cid:1183)In lup turi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "For",
+   "statement": "Luplar For(cid:1183)In lup turi"
+  },
+  {
+   "kind": "command",
+   "page": 320,
+   "evidence": "for (count in fi lm){",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "for",
+   "statement": "for (count in fi lm){"
+  },
+  {
+   "kind": "command",
+   "page": 320,
+   "evidence": "For lup turi tushiradi:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "For",
+   "statement": "For lup turi tushiradi:"
+  },
+  {
+   "kind": "command",
+   "page": 320,
+   "evidence": "while(count <= 12){",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "while",
+   "statement": "while(count <= 12){"
+  },
+  {
+   "kind": "command",
+   "page": 320,
+   "evidence": "for (count = 0; count < 10; count++)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "for",
+   "statement": "for (count = 0; count < 10; count++)"
+  },
+  {
+   "kind": "command",
+   "page": 321,
+   "evidence": "Ushbu funksiya:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "Ushbu funksiya:"
+  },
+  {
+   "kind": "command",
+   "page": 321,
+   "evidence": "while(check = true){ • natijani chiqaradi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "while",
+   "statement": "while(check = true){ • natijani chiqaradi."
+  },
+  {
+   "kind": "command",
+   "page": 321,
+   "evidence": "Do(cid:1183)while lup turi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "while",
+   "statement": "Do(cid:1183)while lup turi"
+  },
+  {
+   "kind": "command",
+   "page": 321,
+   "evidence": "Funksiya sozlamalarni qabul qilishi va qiymat",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "Funksiya sozlamalarni qabul qilishi va qiymat"
+  },
+  {
+   "kind": "command",
+   "page": 321,
+   "evidence": "while(count <= 12);",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "while",
+   "statement": "while(count <= 12);"
+  },
+  {
+   "kind": "command",
+   "page": 321,
+   "evidence": "sahifa yarating. Arrayning har bir elementi uchta vazifalaringizning har biri uchun dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "sahifa yarating. Arrayning har bir elementi uchta vazifalaringizning har biri uchun dastur"
+  },
+  {
+   "kind": "command",
+   "page": 321,
+   "evidence": "bo'ylab o'tish uchun lupdan foydalaning va uni yarating. Ularga funksiya qo'shib, ishga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "bo'ylab o'tish uchun lupdan foydalaning va uni yarating. Ularga funksiya qo'shib, ishga"
+  },
+  {
+   "kind": "command",
+   "page": 321,
+   "evidence": "yarating. Numberni 12 marta jadvalda qiladigan funksiya yarating. Raqamlarning eng",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "yarating. Numberni 12 marta jadvalda qiladigan funksiya yarating. Raqamlarning eng"
+  },
+  {
+   "kind": "command",
+   "page": 321,
+   "evidence": "(cid:1167) maxsus vazifani bajaruvchi ko'rsatmalar Iteratsiya metodi (cid:1167) takrorlanadigan funksiya (yoki",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "(cid:1167) maxsus vazifani bajaruvchi ko'rsatmalar Iteratsiya metodi (cid:1167) takrorlanadigan funksiya (yoki"
+  },
+  {
+   "kind": "command",
+   "page": 322,
+   "evidence": "Quyidagi kod yordamida nomli funksiya",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "Quyidagi kod yordamida nomli funksiya"
+  },
+  {
+   "kind": "command",
+   "page": 322,
+   "evidence": "yaratiladi. Funksiya ichida deklaratsiyasi (item, return (item == 10);",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "yaratiladi. Funksiya ichida deklaratsiyasi (item, return (item == 10);"
+  },
+  {
+   "kind": "command",
+   "page": 322,
+   "evidence": "• nomli massiv deklaratsiya qilinadi;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "massiv",
+   "statement": "• nomli massiv deklaratsiya qilinadi;"
+  },
+  {
+   "kind": "command",
+   "page": 322,
+   "evidence": "kodi yordamida massiv",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "massiv",
+   "statement": "kodi yordamida massiv"
+  },
+  {
+   "kind": "command",
+   "page": 323,
+   "evidence": "array ichidagi har bir element bilan muayyan if(x>20) throw \"over 20\";",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "if",
+   "statement": "array ichidagi har bir element bilan muayyan if(x>20) throw \"over 20\";"
+  },
+  {
+   "kind": "command",
+   "page": 323,
+   "evidence": "if(x<=10) throw \"less than 11\";",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "if",
+   "statement": "if(x<=10) throw \"less than 11\";"
+  },
+  {
+   "kind": "command",
+   "page": 323,
+   "evidence": "funksiya yarating. imkoniyatini beradi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "funksiya yarating. imkoniyatini beradi."
+  },
+  {
+   "kind": "command",
+   "page": 323,
+   "evidence": "funksiya yarating. ko'rsatadigan barcha kodlar shu teg ichida joylashadi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "funksiya yarating. ko'rsatadigan barcha kodlar shu teg ichida joylashadi."
+  },
+  {
+   "kind": "command",
+   "page": 323,
+   "evidence": "tekshirish uchun funksiya yarating.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "tekshirish uchun funksiya yarating."
+  },
+  {
+   "kind": "command",
+   "page": 323,
+   "evidence": "teng arrayni chiqarish uchun funksiya Tugma",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "teng arrayni chiqarish uchun funksiya Tugma"
+  },
+  {
+   "kind": "command",
+   "page": 323,
+   "evidence": "ma'lumot turi qo'shilganda sodir bo'ladi. Ba'zan Keyin ushbu funksiya JavaScriptda yoziladi:",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "ma'lumot turi qo'shilganda sodir bo'ladi. Ba'zan Keyin ushbu funksiya JavaScriptda yoziladi:"
+  },
+  {
+   "kind": "command",
+   "page": 324,
+   "evidence": "<input type=\"text\"",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "input",
+   "statement": "<input type=\"text\""
+  },
+  {
+   "kind": "command",
+   "page": 324,
+   "evidence": "uchun funksiya yozilishi kerak. Matnni sahifaga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "uchun funksiya yozilishi kerak. Matnni sahifaga"
+  },
+  {
+   "kind": "command",
+   "page": 324,
+   "evidence": "<input type=\"radio\" name=\"colours\"",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "input",
+   "statement": "<input type=\"radio\" name=\"colours\""
+  },
+  {
+   "kind": "command",
+   "page": 324,
+   "evidence": "Quyidagi HTML kod Colours nomli ochiluvchi ro'yxat <input type=\"radio\" name=\"colours\"",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "input",
+   "statement": "Quyidagi HTML kod Colours nomli ochiluvchi ro'yxat <input type=\"radio\" name=\"colours\""
+  },
+  {
+   "kind": "command",
+   "page": 324,
+   "evidence": "uni hujjatga kiritish uchun funksiya yozish zarur.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "uni hujjatga kiritish uchun funksiya yozish zarur."
+  },
+  {
+   "kind": "command",
+   "page": 324,
+   "evidence": "Bu funksiya siz yaratgan har bir tanlov tugmani",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "Bu funksiya siz yaratgan har bir tanlov tugmani"
+  },
+  {
+   "kind": "command",
+   "page": 324,
+   "evidence": "Quyidagi funksiya JavaScriptda ochiluvchi ro'yxatdagi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "Quyidagi funksiya JavaScriptda ochiluvchi ro'yxatdagi"
+  },
+  {
+   "kind": "command",
+   "page": 324,
+   "evidence": "for(i=0; i<3; i++){ //loop through",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "for",
+   "statement": "for(i=0; i<3; i++){ //loop through"
+  },
+  {
+   "kind": "command",
+   "page": 324,
+   "evidence": "if(colour[i].checked){ //check",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "if",
+   "statement": "if(colour[i].checked){ //check"
+  },
+  {
+   "kind": "command",
+   "page": 324,
+   "evidence": "if //the current button is",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "if",
+   "statement": "if //the current button is"
+  },
+  {
+   "kind": "command",
+   "page": 325,
+   "evidence": "//If true, display the id of",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "//If true, display the id of"
+  },
+  {
+   "kind": "command",
+   "page": 325,
+   "evidence": "kiritiladigan forma yarating. Funksiya yordamida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "kiritiladigan forma yarating. Funksiya yordamida"
+  },
+  {
+   "kind": "command",
+   "page": 325,
+   "evidence": "if (answer == true) { dasturlash tili. U veb sahifadagi funksionallik va",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "if",
+   "statement": "if (answer == true) { dasturlash tili. U veb sahifadagi funksionallik va"
+  },
+  {
+   "kind": "command",
+   "page": 325,
+   "evidence": "vazifani bajarish uchun funksiya yoziladi. (cid:28)ozilgan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "vazifani bajarish uchun funksiya yoziladi. (cid:28)ozilgan"
+  },
+  {
+   "kind": "command",
+   "page": 325,
+   "evidence": "o'zgartirish mumkin. If yoki switch kabi shartli buyruqlar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "o'zgartirish mumkin. If yoki switch kabi shartli buyruqlar"
+  },
+  {
+   "kind": "command",
+   "page": 327,
+   "evidence": "atm. Atama, nom, so'z birikmasi, dastur interfeysi e-jad. Elektron jadval",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "atm. Atama, nom, so'z birikmasi, dastur interfeysi e-jad. Elektron jadval"
+  },
+  {
+   "kind": "command",
+   "page": 327,
+   "evidence": "3G tar. 3G 3G – uchinchi avlod. Uyali aloqa vositasi Amaliy dastur Application program xat, hisob ishlari,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "3G tar. 3G 3G – uchinchi avlod. Uyali aloqa vositasi Amaliy dastur Application program xat, hisob ishlari,"
+  },
+  {
+   "kind": "command",
+   "page": 327,
+   "evidence": "Ajratish diz. Highlight belgilangan matn va fonni funksiya yoki operatsiyaga boshqa mantiqiy funksiya",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "Ajratish diz. Highlight belgilangan matn va fonni funksiya yoki operatsiyaga boshqa mantiqiy funksiya"
+  },
+  {
+   "kind": "command",
+   "page": 327,
+   "evidence": "zarur bo'lsa o'chirib yuboradigan dastur.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "zarur bo'lsa o'chirib yuboradigan dastur."
+  },
+  {
+   "kind": "command",
+   "page": 328,
+   "evidence": "topadigan, zararsizlantiradigan yoki o'chirib teskari yo'nalishda aylantirish imkonini beruvchi buyruq;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "topadigan, zararsizlantiradigan yoki o'chirib teskari yo'nalishda aylantirish imkonini beruvchi buyruq;"
+  },
+  {
+   "kind": "command",
+   "page": 328,
+   "evidence": "yuboradigan dastur. tasvirni aylana bo'ylab harakatlantirish, \"dumalatish\".",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "yuboradigan dastur. tasvirni aylana bo'ylab harakatlantirish, \"dumalatish\"."
+  },
+  {
+   "kind": "command",
+   "page": 328,
+   "evidence": "balki boshqa dastur ichida bajarilishga mo'ljallangan Bajarish dast. Execution loyihani shakllantirish",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "balki boshqa dastur ichida bajarilishga mo'ljallangan Bajarish dast. Execution loyihani shakllantirish"
+  },
+  {
+   "kind": "command",
+   "page": 328,
+   "evidence": "kichik dastur. bosqichi; dasturni ishga tushirish.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "kichik dastur. bosqichi; dasturni ishga tushirish."
+  },
+  {
+   "kind": "command",
+   "page": 328,
+   "evidence": "AutoSum atm. e-jad. AutoSum elektron jadvalda indekslangan fayl, muayyan ma'lumotlardan tez",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "AutoSum atm. e-jad. AutoSum elektron jadvalda indekslangan fayl, muayyan ma'lumotlardan tez"
+  },
+  {
+   "kind": "command",
+   "page": 328,
+   "evidence": "funksiya. Bilvosita ma'lumotlar manbayi mb. Indirect data",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "funksiya. Bilvosita ma'lumotlar manbayi mb. Indirect data"
+  },
+  {
+   "kind": "command",
+   "page": 329,
+   "evidence": "Birlamchi kalit mb. Primary key relyatsion foydalanish imkonini beruvchi dastur; Butunjahon",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Birlamchi kalit mb. Primary key relyatsion foydalanish imkonini beruvchi dastur; Butunjahon"
+  },
+  {
+   "kind": "command",
+   "page": 329,
+   "evidence": "Bluetooth atm. tar. Bluetooth mobil telefon, Buyruq dast. Command dasturda amalga oshirilishi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Buyruq",
+   "statement": "Bluetooth atm. tar. Bluetooth mobil telefon, Buyruq dast. Command dasturda amalga oshirilishi"
+  },
+  {
+   "kind": "command",
+   "page": 329,
+   "evidence": "BMP qsq. diz. BMP BitMaP fayl Windows",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "BMP qsq. diz. BMP BitMaP fayl Windows"
+  },
+  {
+   "kind": "command",
+   "page": 329,
+   "evidence": "Boolean atm. dast. Boolean mantiqiy funksiya yoki kompyuter yordamida ishlab chiqarish.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "Boolean atm. dast. Boolean mantiqiy funksiya yoki kompyuter yordamida ishlab chiqarish."
+  },
+  {
+   "kind": "command",
+   "page": 330,
+   "evidence": "CGI qsq. diz. CGI Computer-Generated Imagery Dastur kodi dast. Program code ma'lum vazifalarni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "CGI qsq. diz. CGI Computer-Generated Imagery Dastur kodi dast. Program code ma'lum vazifalarni"
+  },
+  {
+   "kind": "command",
+   "page": 330,
+   "evidence": "chiquvchi dastur. inson tushunadigan tilda yozilgan shakli.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "chiquvchi dastur. inson tushunadigan tilda yozilgan shakli."
+  },
+  {
+   "kind": "command",
+   "page": 330,
+   "evidence": "Chegara diz. Borders matn yoki kontentni 4 Dastur kodini yozish mb. Coding ma'lumotni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Chegara diz. Borders matn yoki kontentni 4 Dastur kodini yozish mb. Coding ma'lumotni"
+  },
+  {
+   "kind": "command",
+   "page": 330,
+   "evidence": "tomondan (chap, o'ng, tepa, past) o'rab turuvchi sin(cid:1943)arga ajratish yoki identifikatsiyalash uchun dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "tomondan (chap, o'ng, tepa, past) o'rab turuvchi sin(cid:1943)arga ajratish yoki identifikatsiyalash uchun dastur"
+  },
+  {
+   "kind": "command",
+   "page": 330,
+   "evidence": "Chip-pin xlq. xavf. Chip-and-pin xarid qilishda vazifalarni bajaruvchi dastur, masalan, matn bilan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Chip-pin xlq. xavf. Chip-and-pin xarid qilishda vazifalarni bajaruvchi dastur, masalan, matn bilan"
+  },
+  {
+   "kind": "command",
+   "page": 330,
+   "evidence": "foydalanuvchi kompyuterida kichik fayl ko'rinishida ishchi kuchi sarf-xarajatlarining tejalishi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "foydalanuvchi kompyuterida kichik fayl ko'rinishida ishchi kuchi sarf-xarajatlarining tejalishi."
+  },
+  {
+   "kind": "command",
+   "page": 330,
+   "evidence": "CSS dast. CSS veb sahifalarning maketi va ko'rinishini bitta sahifada foydalanish imkonini beruvchi dastur.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "CSS dast. CSS veb sahifalarning maketi va ko'rinishini bitta sahifada foydalanish imkonini beruvchi dastur."
+  },
+  {
+   "kind": "command",
+   "page": 330,
+   "evidence": "Dastur Application muayyan bir maqsad uchun ishlab ustunlardan tashkil topgan, elektron jadvalda bir-biriga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur Application muayyan bir maqsad uchun ishlab ustunlardan tashkil topgan, elektron jadvalda bir-biriga"
+  },
+  {
+   "kind": "command",
+   "page": 330,
+   "evidence": "chiqilgan dastur. tutash joylashgan kataklar guruhi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "chiqilgan dastur. tutash joylashgan kataklar guruhi."
+  },
+  {
+   "kind": "command",
+   "page": 330,
+   "evidence": "Dastur dast. Program ma'lum vazifalarni bajarish uchun",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "Dastur dast. Program ma'lum vazifalarni bajarish uchun"
+  },
+  {
+   "kind": "command",
+   "page": 331,
+   "evidence": "foydalanuvchining aralashuvisiz avtomatik beruvchi jadval ko'rinishidagi fayl turi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "foydalanuvchining aralashuvisiz avtomatik beruvchi jadval ko'rinishidagi fayl turi."
+  },
+  {
+   "kind": "command",
+   "page": 331,
+   "evidence": "Drag and drop Drag and drop obyektni bir joydan dastur yoki qurilmani ishlab chiqish jarayonida",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Drag and drop Drag and drop obyektni bir joydan dastur yoki qurilmani ishlab chiqish jarayonida"
+  },
+  {
+   "kind": "command",
+   "page": 331,
+   "evidence": "tomoniga avtomatik tarzda chop etish. EQU(cid:4)LS atm. dast. EQUALS mantiqiy funksiya yoki",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "tomoniga avtomatik tarzda chop etish. EQU(cid:4)LS atm. dast. EQUALS mantiqiy funksiya yoki"
+  },
+  {
+   "kind": "command",
+   "page": 331,
+   "evidence": "ustunlardan iborat jadval ko'rinishidagi dastur; turli",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ustunlardan iborat jadval ko'rinishidagi dastur; turli"
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "tizimiga ruxsatsiz kirishining oldini oluvchi dastur. o'chirib, muayyan fayl tizimiga keltirish; veb sahifaning",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "tizimiga ruxsatsiz kirishining oldini oluvchi dastur. o'chirib, muayyan fayl tizimiga keltirish; veb sahifaning"
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "Fayl File ma'lumot saqlovchi tizim turi; masalan, stilini o'zgartirish.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl File ma'lumot saqlovchi tizim turi; masalan, stilini o'zgartirish."
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "kompyuterda saqlanuvchi ma'lumotlar bazasi ham fayl Formatlash Formatting saqlash vositasini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "kompyuterda saqlanuvchi ma'lumotlar bazasi ham fayl Formatlash Formatting saqlash vositasini"
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "Fayl katalogi File directory fayllarga tez kirish aniqlash uchun /, (cid:1187), -, (cid:1750) kabi belgilardan foydalaniladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl katalogi File directory fayllarga tez kirish aniqlash uchun /, (cid:1187), -, (cid:1750) kabi belgilardan foydalaniladi."
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "Fayl kengaytmasi Extension (cid:539)(cid:412)le(cid:540) fayl nomi oxirida o'sha xatni bir yoki bir nechta insonga yuborish.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl kengaytmasi Extension (cid:539)(cid:412)le(cid:540) fayl nomi oxirida o'sha xatni bir yoki bir nechta insonga yuborish."
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "nuqtadan keyin qo'yilgan qo'shimcha; fayl turini Fotorezistor Photoresistor yorug'lik bilan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "nuqtadan keyin qo'yilgan qo'shimcha; fayl turini Fotorezistor Photoresistor yorug'lik bilan"
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "Fayl nomi File name hujjatning (faylning) Foyda Pro(cid:412)t muayyan faoliyat natijasida kirim qilingan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl nomi File name hujjatning (faylning) Foyda Pro(cid:412)t muayyan faoliyat natijasida kirim qilingan"
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "Fayl paneli File pane Explorer oynasining fayllarni so'ng qolgan musbat qiymatli son.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl paneli File pane Explorer oynasining fayllarni so'ng qolgan musbat qiymatli son."
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "Fayl serveri File server boshqa kompyuterlar beriladigan ruxsat darajalari; foydalanuvchilarga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "Fayl serveri File server boshqa kompyuterlar beriladigan ruxsat darajalari; foydalanuvchilarga"
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "xotirasidan vaqtinchalik xotirasiga o'tkazish. Fayl Foydalanish mumkin bo(cid:1154)lgan shri(cid:519)lar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "xotirasidan vaqtinchalik xotirasiga o'tkazish. Fayl Foydalanish mumkin bo(cid:1154)lgan shri(cid:519)lar"
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "disk, papka, fayl va boshqa saqlash dasturlarining ma'lumotlarini saqlash uchun tarmoq serveridagi joy.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "disk, papka, fayl va boshqa saqlash dasturlarining ma'lumotlarini saqlash uchun tarmoq serveridagi joy."
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "Feedback atm. Feedback kiritilgan ma'lumotni dastur tizimdan foydalanish bo'yicha yo'riqnoma.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Feedback atm. Feedback kiritilgan ma'lumotni dastur tizimdan foydalanish bo'yicha yo'riqnoma."
+  },
+  {
+   "kind": "command",
+   "page": 332,
+   "evidence": "bo'yash. dastur, mahsulot yoki xizmatni tor doirada haqiqiy",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "bo'yash. dastur, mahsulot yoki xizmatni tor doirada haqiqiy"
+  },
+  {
+   "kind": "command",
+   "page": 333,
+   "evidence": "Funksiya Function elektron jadvalda formulalar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Funksiya",
+   "statement": "Funksiya Function elektron jadvalda formulalar"
+  },
+  {
+   "kind": "command",
+   "page": 334,
+   "evidence": "Ichki formula/funksiya e-jad. Nested formula/ INCLUDES atm. mb. INCLUDES ma'lumotlar bazasining",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "Ichki formula/funksiya e-jad. Nested formula/ INCLUDES atm. mb. INCLUDES ma'lumotlar bazasining"
+  },
+  {
+   "kind": "command",
+   "page": 334,
+   "evidence": "yoki funksiyani boshqa formula yoki funksiya ichiga orqali qidirishni amalga oshirishda foydalaniladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "yoki funksiyani boshqa formula yoki funksiya ichiga orqali qidirishni amalga oshirishda foydalaniladi."
+  },
+  {
+   "kind": "command",
+   "page": 334,
+   "evidence": "\"joylash(cid:1157) dan hosil bo'lgan formula/funksiya. Indeks dast. Index odatda alifbo tartibida joylashadigan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "\"joylash(cid:1157) dan hosil bo'lgan formula/funksiya. Indeks dast. Index odatda alifbo tartibida joylashadigan"
+  },
+  {
+   "kind": "command",
+   "page": 334,
+   "evidence": "biror faoliyat, loyiha, dastur yoki siyosatga individual ma'lumot kiritish va chiqarish imkonini beruvchi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "biror faoliyat, loyiha, dastur yoki siyosatga individual ma'lumot kiritish va chiqarish imkonini beruvchi"
+  },
+  {
+   "kind": "command",
+   "page": 334,
+   "evidence": "shaxs sifatida emas, balki jamiyat sifatida fikr bildirish. dastur; foydalanuvchi tomonidan amalga oshirilgan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "shaxs sifatida emas, balki jamiyat sifatida fikr bildirish. dastur; foydalanuvchi tomonidan amalga oshirilgan"
+  },
+  {
+   "kind": "command",
+   "page": 334,
+   "evidence": "harakatsizlik, loyiha, dastur yoki siyosatning insonlar yoki dastur yoki qurilma.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "harakatsizlik, loyiha, dastur yoki siyosatning insonlar yoki dastur yoki qurilma."
+  },
+  {
+   "kind": "command",
+   "page": 334,
+   "evidence": "Ikki marta bosish Double-click sichqoncha tugmasini Interfeys atm. Interface dastur oynasining ikonka va",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Ikki marta bosish Double-click sichqoncha tugmasini Interfeys atm. Interface dastur oynasining ikonka va"
+  },
+  {
+   "kind": "command",
+   "page": 334,
+   "evidence": "Ilova qilingan fayl int. Attachment elektron xabarga martada bitta satr o'giriladi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Ilova qilingan fayl int. Attachment elektron xabarga martada bitta satr o'giriladi."
+  },
+  {
+   "kind": "command",
+   "page": 334,
+   "evidence": "ilova qilingan hujjat (yoki fayl). Intranet xlq. tar. Intranet internet kabi ishlovchi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "ilova qilingan hujjat (yoki fayl). Intranet xlq. tar. Intranet internet kabi ishlovchi"
+  },
+  {
+   "kind": "command",
+   "page": 335,
+   "evidence": "Ishga tushirish dast. Run muayyan dastur yoki kompyuterda qo'llashga mos kelmaydi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Ishga tushirish dast. Run muayyan dastur yoki kompyuterda qo'llashga mos kelmaydi."
+  },
+  {
+   "kind": "command",
+   "page": 335,
+   "evidence": "zarar yetkazmaydigan ma'lumot olingan joy. Kalit (maydon) mb. Key (cid:539)(cid:412)eld(cid:540) fayl ichidagi yozuvni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "zarar yetkazmaydigan ma'lumot olingan joy. Kalit (maydon) mb. Key (cid:539)(cid:412)eld(cid:540) fayl ichidagi yozuvni"
+  },
+  {
+   "kind": "command",
+   "page": 336,
+   "evidence": "Ketma-ketlik dast. Sequence yozilgan tartibda buyruq kabi boshqaruv tuzilmasi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "Ketma-ketlik dast. Sequence yozilgan tartibda buyruq kabi boshqaruv tuzilmasi."
+  },
+  {
+   "kind": "command",
+   "page": 336,
+   "evidence": "Kiritish qurilmasi Input device ma'lumotlarni Korporativ brend diz. Corporate branding biror",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Input",
+   "statement": "Kiritish qurilmasi Input device ma'lumotlarni Korporativ brend diz. Corporate branding biror"
+  },
+  {
+   "kind": "command",
+   "page": 336,
+   "evidence": "ma'lumot so'raydigan dastur yoki kompyuter. o'tkazilayotganda kritik ma'lumotlardan foydalaniladi va",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ma'lumot so'raydigan dastur yoki kompyuter. o'tkazilayotganda kritik ma'lumotlardan foydalaniladi va"
+  },
+  {
+   "kind": "command",
+   "page": 336,
+   "evidence": "dastur yaratish kodi vazifasini bajaruvchi bloklar. Kursiv diz. Italics shri(cid:519) ko'rinishi, har(cid:1943)arning o'ng",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur yaratish kodi vazifasini bajaruvchi bloklar. Kursiv diz. Italics shri(cid:519) ko'rinishi, har(cid:1943)arning o'ng"
+  },
+  {
+   "kind": "command",
+   "page": 336,
+   "evidence": "sin(cid:1943)arga ajratish yoki identifikatsiyalash uchun dastur Kursor Cursor matn oynasida o'chib-yonuvchi belgi; u",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "sin(cid:1943)arga ajratish yoki identifikatsiyalash uchun dastur Kursor Cursor matn oynasida o'chib-yonuvchi belgi; u"
+  },
+  {
+   "kind": "command",
+   "page": 337,
+   "evidence": "Linker dastur dast. Linker kompilyator tomonidan maydonda turli obyektlarni joylashtirilish usuli; slaydda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Linker dastur dast. Linker kompilyator tomonidan maydonda turli obyektlarni joylashtirilish usuli; slaydda"
+  },
+  {
+   "kind": "command",
+   "page": 337,
+   "evidence": "Lokal saqlash Local storage fayl va ma'lumotlarni bo'lmagan raqam, so'z yoki fakt (cid:1167) matn, tasvir, ovoz,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Lokal saqlash Local storage fayl va ma'lumotlarni bo'lmagan raqam, so'z yoki fakt (cid:1167) matn, tasvir, ovoz,"
+  },
+  {
+   "kind": "command",
+   "page": 337,
+   "evidence": "mazmuni, dizayni, linklari, o'tishlari, formatlash va Ma'lumot kiritish Input ma'lumotlarni kompyuterga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Input",
+   "statement": "mazmuni, dizayni, linklari, o'tishlari, formatlash va Ma'lumot kiritish Input ma'lumotlarni kompyuterga"
+  },
+  {
+   "kind": "command",
+   "page": 338,
+   "evidence": "kuzatishga mo'ljallangan dastur; kompyuterdagi amallarni Matn bilan ishlash dasturi Word processor matnli",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "kuzatishga mo'ljallangan dastur; kompyuterdagi amallarni Matn bilan ishlash dasturi Word processor matnli"
+  },
+  {
+   "kind": "command",
+   "page": 338,
+   "evidence": "olishga mo'ljallangan josus dastur. turi, o'lchami va rangi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "olishga mo'ljallangan josus dastur. turi, o'lchami va rangi."
+  },
+  {
+   "kind": "command",
+   "page": 338,
+   "evidence": "birlashtiriladigan ma'lumotni o'z ichiga olgan fayl. obyekt, jarayon, ma'lumot va h.k.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "birlashtiriladigan ma'lumotni o'z ichiga olgan fayl. obyekt, jarayon, ma'lumot va h.k."
+  },
+  {
+   "kind": "command",
+   "page": 338,
+   "evidence": "ma'lumotlarni qayta ishlovchi dastur. funksiyalaridan yoki namoyish etilayotgan ma'lumotlardan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ma'lumotlarni qayta ishlovchi dastur. funksiyalaridan yoki namoyish etilayotgan ma'lumotlardan"
+  },
+  {
+   "kind": "command",
+   "page": 338,
+   "evidence": "Margin diz. Margin hujjatning tashqi qismi atrofidagi muayyan dastur, oyna yoki maydon; ma'lumotlar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Margin diz. Margin hujjatning tashqi qismi atrofidagi muayyan dastur, oyna yoki maydon; ma'lumotlar"
+  },
+  {
+   "kind": "command",
+   "page": 338,
+   "evidence": "Massiv mb. Array bitta identifikator ostida ko'plab Merge & Center diz. Merge & Center bir nechta",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Massiv",
+   "statement": "Massiv mb. Array bitta identifikator ostida ko'plab Merge & Center diz. Merge & Center bir nechta"
+  },
+  {
+   "kind": "command",
+   "page": 339,
+   "evidence": "Mo(cid:1802)ljallangan Dedicated faqat muayyan funksiyani foydalaniladigan funksiya.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "Mo(cid:1802)ljallangan Dedicated faqat muayyan funksiyani foydalaniladigan funksiya."
+  },
+  {
+   "kind": "command",
+   "page": 340,
+   "evidence": "Nisbiy fayl manzili Relative (cid:412)le path fayl tizimidagi o'zgartirilishi mumkin bo'lgan, xotiradagi identifikator",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Nisbiy fayl manzili Relative (cid:412)le path fayl tizimidagi o'zgartirilishi mumkin bo'lgan, xotiradagi identifikator"
+  },
+  {
+   "kind": "command",
+   "page": 340,
+   "evidence": "ma'lumotlarni qidiradi. erkin va ochiq bo'lgan dastur va fayllar.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "ma'lumotlarni qidiradi. erkin va ochiq bo'lgan dastur va fayllar."
+  },
+  {
+   "kind": "command",
+   "page": 341,
+   "evidence": "Oddiy fayl Flat (cid:412)le bitta jadvalda saqlangan Optik ma'lumot tashuvchi Optical storage media",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Oddiy fayl Flat (cid:412)le bitta jadvalda saqlangan Optik ma'lumot tashuvchi Optical storage media"
+  },
+  {
+   "kind": "command",
+   "page": 341,
+   "evidence": "Oldingi versiyada tiklash Revert fayl yoki hujjatning mantiqiy funksiya.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Oldingi versiyada tiklash Revert fayl yoki hujjatning mantiqiy funksiya."
+  },
+  {
+   "kind": "command",
+   "page": 341,
+   "evidence": "aloqada bo'lish imkonini yaratuvchi ishlov berish Oyna Window dasturning ishchi maydoni; dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "aloqada bo'lish imkonini yaratuvchi ishlov berish Oyna Window dasturning ishchi maydoni; dastur"
+  },
+  {
+   "kind": "command",
+   "page": 341,
+   "evidence": "Operator Operator ikkita qiymat yoki o'zgaruvchilar turli yo'nalishlar bo'yicha yuboriladigan va qabul",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Operator",
+   "statement": "Operator Operator ikkita qiymat yoki o'zgaruvchilar turli yo'nalishlar bo'yicha yuboriladigan va qabul"
+  },
+  {
+   "kind": "command",
+   "page": 341,
+   "evidence": "orasida foydalaniladigan buyruq. qiluvchi tomonidan qayta o'rnatiladigan, paketlarga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "orasida foydalaniladigan buyruq. qiluvchi tomonidan qayta o'rnatiladigan, paketlarga"
+  },
+  {
+   "kind": "command",
+   "page": 342,
+   "evidence": "Patch uskunasi diz. Patch tool tasvirlar bilan ishlash Print Print elektron hujjatning qog'oz nusxasini",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Print",
+   "statement": "Patch uskunasi diz. Patch tool tasvirlar bilan ishlash Print Print elektron hujjatning qog'oz nusxasini"
+  },
+  {
+   "kind": "command",
+   "page": 342,
+   "evidence": "boshqa joyidagi material yordamida tiklash. Print preview Print Preview hujjat qanday ko'rinishda",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Print",
+   "statement": "boshqa joyidagi material yordamida tiklash. Print preview Print Preview hujjat qanday ko'rinishda"
+  },
+  {
+   "kind": "command",
+   "page": 342,
+   "evidence": "Pencil uskunasi diz. Pencil tool chiziqlarni qalam kabi Printer serveri Print server printerni boshqaradigan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Print",
+   "statement": "Pencil uskunasi diz. Pencil tool chiziqlarni qalam kabi Printer serveri Print server printerni boshqaradigan"
+  },
+  {
+   "kind": "command",
+   "page": 343,
+   "evidence": "qidirishda foydalaniladigan dastur. Raqamli maxfiylik mad. Digital privacy raqamli",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "qidirishda foydalaniladigan dastur. Raqamli maxfiylik mad. Digital privacy raqamli"
+  },
+  {
+   "kind": "command",
+   "page": 343,
+   "evidence": "tezkor dastur ishlab chiqish. alohida nuqtalar (piksellar) dan iborat tasvir.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "tezkor dastur ishlab chiqish. alohida nuqtalar (piksellar) dan iborat tasvir."
+  },
+  {
+   "kind": "command",
+   "page": 344,
+   "evidence": "beruvchi zararli dasturlar. Seriyali fayl mb. Serial (cid:412)le ma'lumotlari qabul",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "beruvchi zararli dasturlar. Seriyali fayl mb. Serial (cid:412)le ma'lumotlari qabul"
+  },
+  {
+   "kind": "command",
+   "page": 344,
+   "evidence": "Ruxsat xavf. Permission muayyan amallarni bajarish qilingan tartibda saqlangan fayl.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Ruxsat xavf. Permission muayyan amallarni bajarish qilingan tartibda saqlangan fayl."
+  },
+  {
+   "kind": "command",
+   "page": 345,
+   "evidence": "menyu bo'limida joylashgan buyruq; bu buyruqdan prognozlash uchun modeldan foydalanish usuli;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "menyu bo'limida joylashgan buyruq; bu buyruqdan prognozlash uchun modeldan foydalanish usuli;"
+  },
+  {
+   "kind": "command",
+   "page": 345,
+   "evidence": "hisoblanishi mumkin bo'lgan buyruq. mumkin bo'lgan o'xshash vaziyatlarning ehtimoliy",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "hisoblanishi mumkin bo'lgan buyruq. mumkin bo'lgan o'xshash vaziyatlarning ehtimoliy"
+  },
+  {
+   "kind": "command",
+   "page": 345,
+   "evidence": "Shaxsiy xavfsizlik Personal safety internet Sinov tarzida ishlatish Dry-run dastur kodini xavfsiz",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Shaxsiy xavfsizlik Personal safety internet Sinov tarzida ishlatish Dry-run dastur kodini xavfsiz"
+  },
+  {
+   "kind": "command",
+   "page": 346,
+   "evidence": "yuboruvchi zararli dastur.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "yuboruvchi zararli dastur."
+  },
+  {
+   "kind": "command",
+   "page": 346,
+   "evidence": "qoidalarni o'zgartira oladigan ekspert tizim; odatda martadan ortiq bajarish uchun buyruq; muayyan shart",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "qoidalarni o'zgartira oladigan ekspert tizim; odatda martadan ortiq bajarish uchun buyruq; muayyan shart"
+  },
+  {
+   "kind": "command",
+   "page": 346,
+   "evidence": "amalga oshiradigan kompyuter tizimlari. takrorlovchi dastur tuzilmasi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "amalga oshiradigan kompyuter tizimlari. takrorlovchi dastur tuzilmasi."
+  },
+  {
+   "kind": "command",
+   "page": 346,
+   "evidence": "harakatlanuvchi obyekt; kattaroq dastur yoki veb tizimni yaratish uchun talab qilinadigan qurilma,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "harakatlanuvchi obyekt; kattaroq dastur yoki veb tizimni yaratish uchun talab qilinadigan qurilma,"
+  },
+  {
+   "kind": "command",
+   "page": 346,
+   "evidence": "saytga kichikroq yordamchi dastur yoki veb sayt. mahorat va h.k.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "saytga kichikroq yordamchi dastur yoki veb sayt. mahorat va h.k."
+  },
+  {
+   "kind": "command",
+   "page": 347,
+   "evidence": "Tartibli fayl mb. Sequential (cid:412)le ma'lumotlari mantiqiy Text wrapping diz. Text wrapping matnni muayyan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "Tartibli fayl mb. Sequential (cid:412)le ma'lumotlari mantiqiy Text wrapping diz. Text wrapping matnni muayyan"
+  },
+  {
+   "kind": "command",
+   "page": 347,
+   "evidence": "tartibda, masalan, alifbo tartibida saqlangan fayl. obyekt yoki oyna ichiga sig'dirib joylashtirish.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "tartibda, masalan, alifbo tartibida saqlangan fayl. obyekt yoki oyna ichiga sig'dirib joylashtirish."
+  },
+  {
+   "kind": "command",
+   "page": 348,
+   "evidence": "Tranzaksiya Transaction ma'lumot almashish; imkoniyatlarini kengaytiruvchi kichik dastur, masalan,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Tranzaksiya Transaction ma'lumot almashish; imkoniyatlarini kengaytiruvchi kichik dastur, masalan,"
+  },
+  {
+   "kind": "command",
+   "page": 348,
+   "evidence": "dastur yoki operatsion tizimdagi menyu funksiyasi ochuvchi va namoyish etuvchi dasturiy ta'minot;",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur yoki operatsion tizimdagi menyu funksiyasi ochuvchi va namoyish etuvchi dasturiy ta'minot;"
+  },
+  {
+   "kind": "command",
+   "page": 348,
+   "evidence": "harakatlanayotgan obyekt kadrlari orasiga qo'shimcha yaratish imkonini beruvchi dastur.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "harakatlanayotgan obyekt kadrlari orasiga qo'shimcha yaratish imkonini beruvchi dastur."
+  },
+  {
+   "kind": "command",
+   "page": 349,
+   "evidence": "Video xlq. dast. Video yozib olingan (tasvirga If tahlili jadvaldagi ma'lumotlar qiymatini o'zgartirib",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "Video xlq. dast. Video yozib olingan (tasvirga If tahlili jadvaldagi ma'lumotlar qiymatini o'zgartirib"
+  },
+  {
+   "kind": "command",
+   "page": 349,
+   "evidence": "Virus xavf. Virus zararli dastur turi; o'zini nusxalab WNIC qsq. tar. WNIC Wireless Network interface Card",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Virus xavf. Virus zararli dastur turi; o'zini nusxalab WNIC qsq. tar. WNIC Wireless Network interface Card"
+  },
+  {
+   "kind": "command",
+   "page": 349,
+   "evidence": "chiqilgan kod; tizimga zarar yetkazish maqsadida tarmoq orqali o'z nusxasini tarqatadigan zararli dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "chiqilgan kod; tizimga zarar yetkazish maqsadida tarmoq orqali o'z nusxasini tarqatadigan zararli dastur"
+  },
+  {
+   "kind": "command",
+   "page": 349,
+   "evidence": "o'chirib yuborish orqali bartaraf etuvchi dastur. mumkin bo'lgan veb sahifalar to'plami; internetning",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "o'chirib yuborish orqali bartaraf etuvchi dastur. mumkin bo'lgan veb sahifalar to'plami; internetning"
+  },
+  {
+   "kind": "command",
+   "page": 349,
+   "evidence": "\"What-If\" tahlili e-jad. What-If Analysis hodisalarning (asosan foto, videokameralarda) foydalaniladigan",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "If",
+   "statement": "\"What-If\" tahlili e-jad. What-If Analysis hodisalarning (asosan foto, videokameralarda) foydalaniladigan"
+  },
+  {
+   "kind": "command",
+   "page": 350,
+   "evidence": "Yozuv mb. Record bir obyekt, predmet yoki shaxs foydalaniladigan dastur uskunasi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "Yozuv mb. Record bir obyekt, predmet yoki shaxs foydalaniladigan dastur uskunasi."
+  },
+  {
+   "kind": "command",
+   "page": 352,
+   "evidence": "qancha keng va baland bo'lsa, fayl hajmi belgilangan masofada olinadi. Raqamli kamera",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "qancha keng va baland bo'lsa, fayl hajmi belgilangan masofada olinadi. Raqamli kamera"
+  },
+  {
+   "kind": "command",
+   "page": 352,
+   "evidence": "RAMga nisbatan ko'proq ma'lumot saqlashi bu vazifani alohida fayl uzatish dasturi orqali",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "RAMga nisbatan ko'proq ma'lumot saqlashi bu vazifani alohida fayl uzatish dasturi orqali"
+  },
+  {
+   "kind": "command",
+   "page": 353,
+   "evidence": "15. Dastur foydalanishga tayyor bo'lguncha ko'p vaqt",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Dastur",
+   "statement": "15. Dastur foydalanishga tayyor bo'lguncha ko'p vaqt"
+  },
+  {
+   "kind": "command",
+   "page": 353,
+   "evidence": "uchun dastur ishga tushirilganida xatolar chiqishi",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "uchun dastur ishga tushirilganida xatolar chiqishi"
+  },
+  {
+   "kind": "command",
+   "page": 353,
+   "evidence": "dastur buyurtma qilishdan avval ommabop",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "dastur buyurtma qilishdan avval ommabop"
+  },
+  {
+   "kind": "command",
+   "page": 357,
+   "evidence": "• IF-THEN qoidalar asosida fikrlash aloqasini buyurtma berish uchun ishlatiladi, ya'ni",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "IF",
+   "statement": "• IF-THEN qoidalar asosida fikrlash aloqasini buyurtma berish uchun ishlatiladi, ya'ni"
+  },
+  {
+   "kind": "command",
+   "page": 359,
+   "evidence": "9-bob. Ma'lumotlar bazasi va fayl",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "9-bob. Ma'lumotlar bazasi va fayl"
+  },
+  {
+   "kind": "command",
+   "page": 359,
+   "evidence": "ko'rsatiladigan sinfni belgilashga ruxsat berish. fayl turlari talab qilinadi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "ko'rsatiladigan sinfni belgilashga ruxsat berish. fayl turlari talab qilinadi."
+  },
+  {
+   "kind": "command",
+   "page": 359,
+   "evidence": "4. Fayl formatini tanlash; belgilangan uzunlik yoki 13. Kalit ustunida kerakli ma'lumotlar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "4. Fayl formatini tanlash; belgilangan uzunlik yoki 13. Kalit ustunida kerakli ma'lumotlar"
+  },
+  {
+   "kind": "command",
+   "page": 360,
+   "evidence": "qiladi [1]. fayl formatlari o'rnatilgan har qanday dasturga",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "qiladi [1]. fayl formatlari o'rnatilgan har qanday dasturga"
+  },
+  {
+   "kind": "command",
+   "page": 363,
+   "evidence": "• dastur mashg'ulot natijalarini avtomatik buzib kirishi mumkin.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "• dastur mashg'ulot natijalarini avtomatik buzib kirishi mumkin."
+  },
+  {
+   "kind": "command",
+   "page": 363,
+   "evidence": "2. Fayl serveri; printer serveri; pochta serveri; kelgan xatlar e-mail dasturiga yuklanadi.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "Fayl",
+   "statement": "2. Fayl serveri; printer serveri; pochta serveri; kelgan xatlar e-mail dasturiga yuklanadi."
+  },
+  {
+   "kind": "command",
+   "page": 363,
+   "evidence": "4. Bufer videoning uzluksiz ijrosini ta'minlaydi. 11. Ruxsatsiz kirish; D-DoS hujumi; zararli dastur.",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "4. Bufer videoning uzluksiz ijrosini ta'minlaydi. 11. Ruxsatsiz kirish; D-DoS hujumi; zararli dastur."
+  },
+  {
+   "kind": "command",
+   "page": 364,
+   "evidence": "zararli dastur Laziza foydalanadigan USB-(cid:1943)eshka",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "zararli dastur Laziza foydalanadigan USB-(cid:1943)eshka"
+  },
+  {
+   "kind": "command",
+   "page": 364,
+   "evidence": "linkni ochishi mumkin [1]. Laziza zararli dastur",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "linkni ochishi mumkin [1]. Laziza zararli dastur"
+  },
+  {
+   "kind": "command",
+   "page": 364,
+   "evidence": "nuqtasi (wireless access point) [1]; shaxsiy bajarilayotgan loyiha uchun fayl ochish, o'qish va",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "nuqtasi (wireless access point) [1]; shaxsiy bajarilayotgan loyiha uchun fayl ochish, o'qish va"
+  },
+  {
+   "kind": "command",
+   "page": 365,
+   "evidence": "izlari takrorlanmas bo'lib, kirish huquqining to'sqinlik; zararli dastur; ma'lumotlarga ruxsatsiz",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "izlari takrorlanmas bo'lib, kirish huquqining to'sqinlik; zararli dastur; ma'lumotlarga ruxsatsiz"
+  },
+  {
+   "kind": "command",
+   "page": 365,
+   "evidence": "2. Brauzerga asoslangan dasturda (bulutli dastur)",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "2. Brauzerga asoslangan dasturda (bulutli dastur)"
+  },
+  {
+   "kind": "command",
+   "page": 365,
+   "evidence": "faqat bir kishi foydalanadi; bulutli dastur 8. Modelni yaratish uchun tayyor obyektlar",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "faqat bir kishi foydalanadi; bulutli dastur 8. Modelni yaratish uchun tayyor obyektlar"
+  },
+  {
+   "kind": "command",
+   "page": 371,
+   "evidence": "algoritm, 13-14, 19-20, 120, bufer, 225-6, 230 fayl serveri, 224-5",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "algoritm, 13-14, 19-20, 120, bufer, 225-6, 230 fayl serveri, 224-5"
+  },
+  {
+   "kind": "command",
+   "page": 371,
+   "evidence": "aloqa dasturlari, 87 buyurtma dastur, 23 faylni o'chirish, 50-1",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "aloqa dasturlari, 87 buyurtma dastur, 23 faylni o'chirish, 50-1"
+  },
+  {
+   "kind": "command",
+   "page": 371,
+   "evidence": "aqlli soatlar, 355 CLI (buyruq satri interfeysi), 43 foydalanuvchi interfeysi, 35, 43,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "buyruq",
+   "statement": "aqlli soatlar, 355 CLI (buyruq satri interfeysi), 43 foydalanuvchi interfeysi, 35, 43,"
+  },
+  {
+   "kind": "command",
+   "page": 371,
+   "evidence": "audiokliplar, 190 crop uskunasi, 285 funksiya, 104, 116-25, 308, 315",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "funksiya",
+   "statement": "audiokliplar, 190 crop uskunasi, 285 funksiya, 104, 116-25, 308, 315"
+  },
+  {
+   "kind": "command",
+   "page": 371,
+   "evidence": "biometrik, 202-3, 222, 228, 235 do/while lup turi, 315 grafik, 133-6",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "while",
+   "statement": "biometrik, 202-3, 222, 228, 235 do/while lup turi, 315 grafik, 133-6"
+  },
+  {
+   "kind": "command",
+   "page": 372,
+   "evidence": "interpretator, 36, 37, 52 massiv, 308-9, 316 169, 172",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "massiv",
+   "statement": "interpretator, 36, 37, 52 massiv, 308-9, 316 169, 172"
+  },
+  {
+   "kind": "command",
+   "page": 372,
+   "evidence": "ISP, 84-5, 224-5 maydon, 96, 145, 298, 300 oddiy yozuvli fayl, 150-2",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "fayl",
+   "statement": "ISP, 84-5, 224-5 maydon, 96, 145, 298, 300 oddiy yozuvli fayl, 150-2"
+  },
+  {
+   "kind": "command",
+   "page": 372,
+   "evidence": "qayta ishlash, 101 operator, 14, 159, 304, 310-12",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "operator",
+   "statement": "qayta ishlash, 101 operator, 14, 159, 304, 310-12"
+  },
+  {
+   "kind": "command",
+   "page": 374,
+   "evidence": "zararli dastur, 49, 64-7, 232-3,",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "name": "dastur",
+   "statement": "zararli dastur, 49, 64-7, 232-3,"
+  }
+ ]
+}

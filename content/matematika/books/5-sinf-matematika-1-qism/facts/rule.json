@@ -1,0 +1,142 @@
+{
+ "book": "5-sinf-matematika-1-qism",
+ "kind": "rule",
+ "count": 15,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 2,
+   "evidence": "Darslik sahifalarida nazariy ma'lumotlar, qoida, masala va",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "Darslik sahifalarida nazariy ma'lumotlar, qoida, masala va"
+  },
+  {
+   "kind": "rule",
+   "page": 9,
+   "evidence": "19. 20, 202, 2020, ... sonlar ketma-ketligi qanday qonuniyat asosida yozilgan.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "qonuniyat",
+   "statement": "19. 20, 202, 2020, ... sonlar ketma-ketligi qanday qonuniyat asosida yozilgan."
+  },
+  {
+   "kind": "rule",
+   "page": 32,
+   "evidence": "! d) qo'shishda noining xossasi: а + 0 = 0 + а = а,",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "xossasi",
+   "statement": "! d) qo'shishda noining xossasi: а + 0 = 0 + а = а,"
+  },
+  {
+   "kind": "rule",
+   "page": 53,
+   "evidence": "da (algoritm) ga ko'ra bir qatorda kopaytiriladi:",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "algoritm",
+   "statement": "da (algoritm) ga ko'ra bir qatorda kopaytiriladi:"
+  },
+  {
+   "kind": "rule",
+   "page": 57,
+   "evidence": "«algoritm» so'zi ham al-Xorazmiy nomidan olingan.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "algoritm",
+   "statement": "«algoritm» so'zi ham al-Xorazmiy nomidan olingan."
+  },
+  {
+   "kind": "rule",
+   "page": 57,
+   "evidence": "Algoritm atamasining ma'nosi - biror ishni bajarishning",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "Algoritm",
+   "statement": "Algoritm atamasining ma'nosi - biror ishni bajarishning"
+  },
+  {
+   "kind": "rule",
+   "page": 60,
+   "evidence": "Qavslarni ochish qoidasi",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "qoidasi",
+   "statement": "Qavslarni ochish qoidasi"
+  },
+  {
+   "kind": "rule",
+   "page": 60,
+   "evidence": "Umumiy ko'paytuvchini qavsdan tashqariga chiqarish qoidasi",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "qoidasi",
+   "statement": "Umumiy ko'paytuvchini qavsdan tashqariga chiqarish qoidasi"
+  },
+  {
+   "kind": "rule",
+   "page": 61,
+   "evidence": "ko'paytirish qoidasini yozing va asoslang. Topilgan qoida asosida",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "ko'paytirish qoidasini yozing va asoslang. Topilgan qoida asosida"
+  },
+  {
+   "kind": "rule",
+   "page": 65,
+   "evidence": "4. Ko'paytirishning guruhlash xossasi qaysi bandda keltirilgan?",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "xossasi",
+   "statement": "4. Ko'paytirishning guruhlash xossasi qaysi bandda keltirilgan?"
+  },
+  {
+   "kind": "rule",
+   "page": 70,
+   "evidence": "! 1-qoida. Agar ifodada qavslar bo'lmasdan, faqat bitta bosqich amallari",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "! 1-qoida. Agar ifodada qavslar bo'lmasdan, faqat bitta bosqich amallari"
+  },
+  {
+   "kind": "rule",
+   "page": 70,
+   "evidence": "! l2-qoida Agar ifodada qavslar bo'lmasdan, har ikkala bosqich amallari ham",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "! l2-qoida Agar ifodada qavslar bo'lmasdan, har ikkala bosqich amallari ham"
+  },
+  {
+   "kind": "rule",
+   "page": 70,
+   "evidence": "! 13-qoida. Agar ifodada qavslar qatnashgan bo'lsa, oldin qavslar ichidagi",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "qoida",
+   "statement": "! 13-qoida. Agar ifodada qavslar qatnashgan bo'lsa, oldin qavslar ichidagi"
+  },
+  {
+   "kind": "rule",
+   "page": 71,
+   "evidence": "2. Algoritm nima?",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "Algoritm",
+   "statement": "2. Algoritm nima?"
+  },
+  {
+   "kind": "rule",
+   "page": 98,
+   "evidence": "Aniqlangan xossa, qoida yoki qonunning harfli ifodasi tenglikdan iborat",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "rule": "xossa",
+   "statement": "Aniqlangan xossa, qoida yoki qonunning harfli ifodasi tenglikdan iborat"
+  }
+ ]
+}

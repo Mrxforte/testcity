@@ -1,0 +1,50 @@
+{
+ "book": "5-sinf-matematika-2-qism",
+ "subject": "matematika",
+ "archetype": "problem_solving",
+ "grade": 5,
+ "source": {
+  "file": "source/Matematika.txt",
+  "pages": 144,
+  "chars": 409186
+ },
+ "layers": {
+  "facts": {
+   "records": 1777,
+   "kinds": {
+    "definition": 20,
+    "figure": 95,
+    "formula": 36,
+    "problem": 1286,
+    "rule": 4,
+    "section": 24,
+    "theorem": 1,
+    "unit": 311
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 139
+  },
+  "knowledge": {
+   "entities": 414,
+   "relations": 411,
+   "seeds": 33,
+   "quiz_items": 1381
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 24,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.9653,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 4
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ }
+}

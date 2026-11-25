@@ -1,0 +1,527 @@
+{
+ "book": "6-sinf-matematika",
+ "kind": "formula",
+ "count": 52,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "5D(cid:12)8?(cid:12)=(cid:12)8(cid:26)(cid:12)⋅(cid:12)57",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "5D(cid:12)8?(cid:12)=(cid:12)8(cid:26)(cid:12)⋅(cid:12)57",
+   "lhs": "5D(cid:12)8?(cid:12)",
+   "rhs": "(cid:12)8(cid:26)(cid:12)⋅(cid:12)57"
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "@D(cid:12)(cid:26)(cid:28)E(cid:12)=(cid:12)E57",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "@D(cid:12)(cid:26)(cid:28)E(cid:12)=(cid:12)E57",
+   "lhs": "@D(cid:12)(cid:26)(cid:28)E(cid:12)",
+   "rhs": "(cid:12)E57"
+  },
+  {
+   "kind": "formula",
+   "page": 22,
+   "evidence": "(cid:24)(cid:23)(cid:7)(cid:20)C5(cid:27);5ED= :⋅; =(cid:18)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:24)(cid:23)(cid:7)(cid:20)C5(cid:27);5ED= :⋅; =(cid:18)",
+   "lhs": "(cid:24)(cid:23)(cid:7)(cid:20)C5(cid:27);5ED",
+   "rhs": ":⋅; =(cid:18)"
+  },
+  {
+   "kind": "formula",
+   "page": 27,
+   "evidence": "⋅(cid:6)⋅(cid:1) = (cid:7)(cid:8)(cid:9)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "⋅(cid:6)⋅(cid:1) = (cid:7)(cid:8)(cid:9)",
+   "lhs": "⋅(cid:6)⋅(cid:1)",
+   "rhs": "(cid:7)(cid:8)(cid:9)"
+  },
+  {
+   "kind": "formula",
+   "page": 27,
+   "evidence": "(cid:28)@ ⋅ (cid:28)(cid:26)(cid:12)= (cid:28)?(cid:27)4",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:28)@ ⋅ (cid:28)(cid:26)(cid:12)= (cid:28)?(cid:27)4",
+   "lhs": "(cid:28)@ ⋅ (cid:28)(cid:26)(cid:12)",
+   "rhs": "(cid:28)?(cid:27)4"
+  },
+  {
+   "kind": "formula",
+   "page": 27,
+   "evidence": "5D(cid:12)(cid:28)?(cid:27) : 5 = E(cid:27)4",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "5D(cid:12)(cid:28)?(cid:27) : 5 = E(cid:27)4",
+   "lhs": "5D(cid:12)(cid:28)?(cid:27) : 5",
+   "rhs": "E(cid:27)4"
+  },
+  {
+   "kind": "formula",
+   "page": 29,
+   "evidence": "6<=(cid:26) (cid:14)&(cid:30)*B",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "6<=(cid:26) (cid:14)&(cid:30)*B",
+   "lhs": "6<",
+   "rhs": "(cid:26) (cid:14)&(cid:30)*B"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "%6(cid:31)\" − (cid:28)6(cid:31)\" =%6(cid:31)\" : (cid:28)6(cid:31)\".",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "%6(cid:31)\" − (cid:28)6(cid:31)\" =%6(cid:31)\" : (cid:28)6(cid:31)\".",
+   "lhs": "%6(cid:31)\" − (cid:28)6(cid:31)\"",
+   "rhs": "%6(cid:31)\" : (cid:28)6(cid:31)\"."
+  },
+  {
+   "kind": "formula",
+   "page": 48,
+   "evidence": "+ = = (cid:28)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "+ = = (cid:28)",
+   "lhs": "+",
+   "rhs": "= (cid:28)"
+  },
+  {
+   "kind": "formula",
+   "page": 52,
+   "evidence": "(cid:5))(cid:12)(cid:2) +(cid:30) = (cid:6) = (cid:6) (cid:28)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:5))(cid:12)(cid:2) +(cid:30) = (cid:6) = (cid:6) (cid:28)",
+   "lhs": "(cid:5))(cid:12)(cid:2) +(cid:30)",
+   "rhs": "(cid:6) = (cid:6) (cid:28)"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "(cid:6)⋅ = = (cid:3)(cid:7) *(cid:8)(cid:24)+(cid:26)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:6)⋅ = = (cid:3)(cid:7) *(cid:8)(cid:24)+(cid:26)",
+   "lhs": "(cid:6)⋅",
+   "rhs": "= (cid:3)(cid:7) *(cid:8)(cid:24)+(cid:26)"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "'(cid:7)=(cid:7)(cid:2)⋅*(cid:16)(cid:7)+(cid:7)(cid:9)+(cid:26)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "'(cid:7)=(cid:7)(cid:2)⋅*(cid:16)(cid:7)+(cid:7)(cid:9)+(cid:26)",
+   "lhs": "'(cid:7)",
+   "rhs": "(cid:7)(cid:2)⋅*(cid:16)(cid:7)+(cid:7)(cid:9)+(cid:26)"
+  },
+  {
+   "kind": "formula",
+   "page": 68,
+   "evidence": "(cid:4)⋅ (cid:4) +(cid:5) = (cid:4)⋅(cid:4) +(cid:4)⋅(cid:5) (cid:26)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:4)⋅ (cid:4) +(cid:5) = (cid:4)⋅(cid:4) +(cid:4)⋅(cid:5) (cid:26)",
+   "lhs": "(cid:4)⋅ (cid:4) +(cid:5)",
+   "rhs": "(cid:4)⋅(cid:4) +(cid:4)⋅(cid:5) (cid:26)"
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": "(cid:12)(cid:5) = = (cid:24)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:12)(cid:5) = = (cid:24)",
+   "lhs": "(cid:12)(cid:5)",
+   "rhs": "= (cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 90,
+   "evidence": "(cid:1)\" (cid:2)(cid:3)=====(cid:3)(cid:3) \" (cid:4) =",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:1)\" (cid:2)(cid:3)=====(cid:3)(cid:3) \" (cid:4) =",
+   "lhs": "(cid:1)\" (cid:2)(cid:3)",
+   "rhs": "====(cid:3)(cid:3) \" (cid:4) ="
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "(cid:7) = (cid:6)9(cid:7) (cid:28)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:7) = (cid:6)9(cid:7) (cid:28)",
+   "lhs": "(cid:7)",
+   "rhs": "(cid:6)9(cid:7) (cid:28)"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "(cid:30) (cid:7)(cid:3)(cid:3) = (cid:8) (cid:7)(cid:9) (cid:28)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:30) (cid:7)(cid:3)(cid:3) = (cid:8) (cid:7)(cid:9) (cid:28)",
+   "lhs": "(cid:30) (cid:7)(cid:3)(cid:3)",
+   "rhs": "(cid:8) (cid:7)(cid:9) (cid:28)"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "(cid:3)9(cid:12)(cid:5) (cid:7)(cid:4) = (cid:30) (cid:7) (cid:28)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:3)9(cid:12)(cid:5) (cid:7)(cid:4) = (cid:30) (cid:7) (cid:28)",
+   "lhs": "(cid:3)9(cid:12)(cid:5) (cid:7)(cid:4)",
+   "rhs": "(cid:30) (cid:7) (cid:28)"
+  },
+  {
+   "kind": "formula",
+   "page": 98,
+   "evidence": "/(cid:15)(cid:24)(cid:4)% (cid:5)(cid:5) = *(cid:28)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "/(cid:15)(cid:24)(cid:4)% (cid:5)(cid:5) = *(cid:28)",
+   "lhs": "/(cid:15)(cid:24)(cid:4)% (cid:5)(cid:5)",
+   "rhs": "*(cid:28)"
+  },
+  {
+   "kind": "formula",
+   "page": 102,
+   "evidence": ".(cid:5) = \"\"+(cid:4)(cid:4)G(cid:1)(cid:20)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": ".(cid:5) = \"\"+(cid:4)(cid:4)G(cid:1)(cid:20)",
+   "lhs": ".(cid:5)",
+   "rhs": "\"\"+(cid:4)(cid:4)G(cid:1)(cid:20)"
+  },
+  {
+   "kind": "formula",
+   "page": 109,
+   "evidence": "⋅(cid:3)(cid:4)(cid:4)(cid:4) = =(cid:8)(cid:7)(cid:4)(cid:28)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "⋅(cid:3)(cid:4)(cid:4)(cid:4) = =(cid:8)(cid:7)(cid:4)(cid:28)",
+   "lhs": "⋅(cid:3)(cid:4)(cid:4)(cid:4)",
+   "rhs": "=(cid:8)(cid:7)(cid:4)(cid:28)"
+  },
+  {
+   "kind": "formula",
+   "page": 132,
+   "evidence": "−-−(cid:16). ===== (cid:16)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "−-−(cid:16). ===== (cid:16)",
+   "lhs": "−-−(cid:16).",
+   "rhs": "==== (cid:16)"
+  },
+  {
+   "kind": "formula",
+   "page": 134,
+   "evidence": "(cid:8) (cid:1) = −(cid:1) (cid:12)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:8) (cid:1) = −(cid:1) (cid:12)",
+   "lhs": "(cid:8) (cid:1)",
+   "rhs": "−(cid:1) (cid:12)"
+  },
+  {
+   "kind": "formula",
+   "page": 134,
+   "evidence": "F(cid:5)(cid:6)(cid:7)(cid:25)7(cid:8)(cid:3) =(cid:2)#",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "F(cid:5)(cid:6)(cid:7)(cid:25)7(cid:8)(cid:3) =(cid:2)#",
+   "lhs": "F(cid:5)(cid:6)(cid:7)(cid:25)7(cid:8)(cid:3)",
+   "rhs": "(cid:2)#"
+  },
+  {
+   "kind": "formula",
+   "page": 141,
+   "evidence": "8 = (cid:5)(cid:2)(cid:30)(cid:15)(cid:11)(cid:2)\" (cid:1)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "8 = (cid:5)(cid:2)(cid:30)(cid:15)(cid:11)(cid:2)\" (cid:1)",
+   "lhs": "8",
+   "rhs": "(cid:5)(cid:2)(cid:30)(cid:15)(cid:11)(cid:2)\" (cid:1)"
+  },
+  {
+   "kind": "formula",
+   "page": 145,
+   "evidence": "3(cid:10)(cid:11)(cid:5)((cid:28)(cid:8)*−.++ (cid:2)=−!(cid:23)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "3(cid:10)(cid:11)(cid:5)((cid:28)(cid:8)*−.++ (cid:2)=−!(cid:23)",
+   "lhs": "3(cid:10)(cid:11)(cid:5)((cid:28)(cid:8)*−.++ (cid:2)",
+   "rhs": "−!(cid:23)"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "3(cid:10)(cid:11)(cid:5)((cid:28)(cid:8)*−(cid:2)++ '=−(cid:2)(cid:23)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "3(cid:10)(cid:11)(cid:5)((cid:28)(cid:8)*−(cid:2)++ '=−(cid:2)(cid:23)",
+   "lhs": "3(cid:10)(cid:11)(cid:5)((cid:28)(cid:8)*−(cid:2)++ '",
+   "rhs": "−(cid:2)(cid:23)"
+  },
+  {
+   "kind": "formula",
+   "page": 149,
+   "evidence": "*−5++ *−(cid:3)+= −(cid:19)(cid:23)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "*−5++ *−(cid:3)+= −(cid:19)(cid:23)",
+   "lhs": "*−5++ *−(cid:3)+",
+   "rhs": "−(cid:19)(cid:23)"
+  },
+  {
+   "kind": "formula",
+   "page": 153,
+   "evidence": "*+!+ + *−(cid:3)+ = −5(cid:23)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "*+!+ + *−(cid:3)+ = −5(cid:23)",
+   "lhs": "*+!+ + *−(cid:3)+",
+   "rhs": "−5(cid:23)"
+  },
+  {
+   "kind": "formula",
+   "page": 156,
+   "evidence": "5(cid:29) = 55 + 5 + (cid:23)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "5(cid:29) = 55 + 5 + (cid:23)",
+   "lhs": "5(cid:29)",
+   "rhs": "55 + 5 + (cid:23)"
+  },
+  {
+   "kind": "formula",
+   "page": 159,
+   "evidence": "(cid:1)! + *+(cid:2)+ = (cid:1).(cid:23)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:1)! + *+(cid:2)+ = (cid:1).(cid:23)",
+   "lhs": "(cid:1)! + *+(cid:2)+",
+   "rhs": "(cid:1).(cid:23)"
+  },
+  {
+   "kind": "formula",
+   "page": 163,
+   "evidence": "(cid:26) (cid:28) \" $ 55555 66666 77777 =88888",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:26) (cid:28) \" $ 55555 66666 77777 =88888",
+   "lhs": "(cid:26) (cid:28) \" $ 55555 66666 77777",
+   "rhs": "88888"
+  },
+  {
+   "kind": "formula",
+   "page": 168,
+   "evidence": "−! ⋅ (cid:8)−(cid:11)(cid:9) = (cid:10)(cid:29)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "−! ⋅ (cid:8)−(cid:11)(cid:9) = (cid:10)(cid:29)",
+   "lhs": "−! ⋅ (cid:8)−(cid:11)(cid:9)",
+   "rhs": "(cid:10)(cid:29)"
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "(cid:22)(cid:23)(cid:1) ===== (cid:22)(cid:2)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:22)(cid:23)(cid:1) ===== (cid:22)(cid:2)",
+   "lhs": "(cid:22)(cid:23)(cid:1)",
+   "rhs": "==== (cid:22)(cid:2)"
+  },
+  {
+   "kind": "formula",
+   "page": 169,
+   "evidence": "(cid:1)(cid:1) (cid:30)−(cid:1) = −(cid:1)(cid:2)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:1)(cid:1) (cid:30)−(cid:1) = −(cid:1)(cid:2)",
+   "lhs": "(cid:1)(cid:1) (cid:30)−(cid:1)",
+   "rhs": "−(cid:1)(cid:2)"
+  },
+  {
+   "kind": "formula",
+   "page": 173,
+   "evidence": "(cid:4) +++++ (cid:11) ===== (cid:4)(cid:8)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:4) +++++ (cid:11) ===== (cid:4)(cid:8)",
+   "lhs": "(cid:4) +++++ (cid:11)",
+   "rhs": "==== (cid:4)(cid:8)"
+  },
+  {
+   "kind": "formula",
+   "page": 173,
+   "evidence": "(cid:4) +++++ (cid:14)−−−−−(cid:4)(cid:16) ===== (cid:11)(cid:8)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:4) +++++ (cid:14)−−−−−(cid:4)(cid:16) ===== (cid:11)(cid:8)",
+   "lhs": "(cid:4) +++++ (cid:14)−−−−−(cid:4)(cid:16)",
+   "rhs": "==== (cid:11)(cid:8)"
+  },
+  {
+   "kind": "formula",
+   "page": 173,
+   "evidence": "(cid:4)-(cid:1) ===== (cid:1)-(cid:4)(cid:9) ===== (cid:4)(cid:8)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:4)-(cid:1) ===== (cid:1)-(cid:4)(cid:9) ===== (cid:4)(cid:8)",
+   "lhs": "(cid:4)-(cid:1)",
+   "rhs": "==== (cid:1)-(cid:4)(cid:9) ===== (cid:4)(cid:8)"
+  },
+  {
+   "kind": "formula",
+   "page": 173,
+   "evidence": "(cid:4)-(cid:11) ===== (cid:11)-(cid:4) ===== (cid:11)(cid:8)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:4)-(cid:11) ===== (cid:11)-(cid:4) ===== (cid:11)(cid:8)",
+   "lhs": "(cid:4)-(cid:11)",
+   "rhs": "==== (cid:11)-(cid:4) ===== (cid:11)(cid:8)"
+  },
+  {
+   "kind": "formula",
+   "page": 173,
+   "evidence": "(cid:14)(cid:4) +++++ (cid:17)(cid:16)- ===== (cid:4)- +++++ (cid:17)-",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:14)(cid:4) +++++ (cid:17)(cid:16)- ===== (cid:4)- +++++ (cid:17)-",
+   "lhs": "(cid:14)(cid:4) +++++ (cid:17)(cid:16)-",
+   "rhs": "==== (cid:4)- +++++ (cid:17)-"
+  },
+  {
+   "kind": "formula",
+   "page": 177,
+   "evidence": "(cid:3)(cid:2) = (cid:3)⋅ (cid:3)⋅(cid:29)(cid:29)(cid:29)⋅ (cid:3)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:3)(cid:2) = (cid:3)⋅ (cid:3)⋅(cid:29)(cid:29)(cid:29)⋅ (cid:3)",
+   "lhs": "(cid:3)(cid:2)",
+   "rhs": "(cid:3)⋅ (cid:3)⋅(cid:29)(cid:29)(cid:29)⋅ (cid:3)"
+  },
+  {
+   "kind": "formula",
+   "page": 185,
+   "evidence": "(cid:1)* (cid:3). *, (cid:2)* −(cid:1)= (cid:3)* * (cid:3)(cid:2)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:1)* (cid:3). *, (cid:2)* −(cid:1)= (cid:3)* * (cid:3)(cid:2)",
+   "lhs": "(cid:1)* (cid:3). *, (cid:2)* −(cid:1)",
+   "rhs": "(cid:3)* * (cid:3)(cid:2)"
+  },
+  {
+   "kind": "formula",
+   "page": 191,
+   "evidence": "(cid:1)=(cid:1)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:1)=(cid:1)",
+   "lhs": "(cid:1)",
+   "rhs": "(cid:1)"
+  },
+  {
+   "kind": "formula",
+   "page": 192,
+   "evidence": "(cid:1)=(cid:3)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:1)=(cid:3)",
+   "lhs": "(cid:1)",
+   "rhs": "(cid:3)"
+  },
+  {
+   "kind": "formula",
+   "page": 197,
+   "evidence": "(cid:3)\"0< ='>7?; 0(cid:3)(cid:25)00 (cid:4)(cid:1)0(cid:25)-0 )00",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:3)\"0< ='>7?; 0(cid:3)(cid:25)00 (cid:4)(cid:1)0(cid:25)-0 )00",
+   "lhs": "(cid:3)\"0<",
+   "rhs": "'>7?; 0(cid:3)(cid:25)00 (cid:4)(cid:1)0(cid:25)-0 )00"
+  },
+  {
+   "kind": "formula",
+   "page": 197,
+   "evidence": "(cid:3)\"0< 7' '>=':4 0(cid:3)(cid:25)00 (cid:4)0(cid:2)(cid:25)0, */*",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:3)\"0< 7' '>=':4 0(cid:3)(cid:25)00 (cid:4)0(cid:2)(cid:25)0, */*",
+   "lhs": "(cid:3)\"0< 7' '>",
+   "rhs": "':4 0(cid:3)(cid:25)00 (cid:4)0(cid:2)(cid:25)0, */*"
+  },
+  {
+   "kind": "formula",
+   "page": 210,
+   "evidence": "(cid:1)(cid:2)(cid:13)=(cid:13)(cid:2)(cid:3)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:1)(cid:2)(cid:13)=(cid:13)(cid:2)(cid:3)",
+   "lhs": "(cid:1)(cid:2)(cid:13)",
+   "rhs": "(cid:13)(cid:2)(cid:3)"
+  },
+  {
+   "kind": "formula",
+   "page": 213,
+   "evidence": "(cid:1) = (cid:4)(cid:5) ⋅(cid:6)(cid:7)(cid:3)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:1) = (cid:4)(cid:5) ⋅(cid:6)(cid:7)(cid:3)",
+   "lhs": "(cid:1)",
+   "rhs": "(cid:4)(cid:5) ⋅(cid:6)(cid:7)(cid:3)"
+  },
+  {
+   "kind": "formula",
+   "page": 217,
+   "evidence": "(cid:1) = + (cid:9) −(cid:3)(cid:28)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:1) = + (cid:9) −(cid:3)(cid:28)",
+   "lhs": "(cid:1)",
+   "rhs": "+ (cid:9) −(cid:3)(cid:28)"
+  },
+  {
+   "kind": "formula",
+   "page": 222,
+   "evidence": "(cid:1)(cid:2) = /(cid:12)(cid:1)'(cid:13)(cid:21)(cid:19)(cid:28)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "(cid:1)(cid:2) = /(cid:12)(cid:1)'(cid:13)(cid:21)(cid:19)(cid:28)",
+   "lhs": "(cid:1)(cid:2)",
+   "rhs": "/(cid:12)(cid:1)'(cid:13)(cid:21)(cid:19)(cid:28)"
+  },
+  {
+   "kind": "formula",
+   "page": 223,
+   "evidence": "9(cid:10)%#(cid:7))(cid:3)% = π (cid:21)(cid:19)(cid:1)(cid:28)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "9(cid:10)%#(cid:7))(cid:3)% = π (cid:21)(cid:19)(cid:1)(cid:28)",
+   "lhs": "9(cid:10)%#(cid:7))(cid:3)%",
+   "rhs": "π (cid:21)(cid:19)(cid:1)(cid:28)"
+  },
+  {
+   "kind": "formula",
+   "page": 225,
+   "evidence": "<=2<(cid:3)(cid:1)(cid:19)",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "expression": "<=2<(cid:3)(cid:1)(cid:19)",
+   "lhs": "<",
+   "rhs": "2<(cid:3)(cid:1)(cid:19)"
+  }
+ ]
+}

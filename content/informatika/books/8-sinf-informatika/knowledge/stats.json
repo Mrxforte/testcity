@@ -1,0 +1,29 @@
+{
+ "book": "8-sinf-informatika",
+ "subject": "informatika",
+ "grade": 8,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 14,
+ "pages": 105,
+ "entities": 80,
+ "entities_by_kind": {
+  "command": 18,
+  "figure": 29,
+  "section": 14,
+  "term": 3,
+  "topic": 14,
+  "unit": 2
+ },
+ "relations": 69,
+ "relations_by_type": {
+  "defined_in": 3,
+  "in_topic": 66
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 522,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 14
+}

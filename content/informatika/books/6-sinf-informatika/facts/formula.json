@@ -1,0 +1,97 @@
+{
+ "book": "6-sinf-informatika",
+ "kind": "formula",
+ "count": 9,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 55,
+   "evidence": "Qo'shish + 1 + 2 = 3",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "expression": "Qo'shish + 1 + 2 = 3",
+   "lhs": "Qo'shish + 1 + 2",
+   "rhs": "3"
+  },
+  {
+   "kind": "formula",
+   "page": 55,
+   "evidence": "Bo'lish / 10 / 2 = 5",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "expression": "Bo'lish / 10 / 2 = 5",
+   "lhs": "Bo'lish / 10 / 2",
+   "rhs": "5"
+  },
+  {
+   "kind": "formula",
+   "page": 55,
+   "evidence": "Ko'paytirish * 2 * 2 = 4",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "expression": "Ko'paytirish * 2 * 2 = 4",
+   "lhs": "Ko'paytirish * 2 * 2",
+   "rhs": "4"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": "C1 =10/2 Maslahat",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "expression": "C1 =10/2 Maslahat",
+   "lhs": "C1",
+   "rhs": "10/2 Maslahat"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": "D1 =10*2 belgisi bilan",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "expression": "D1 =10*2 belgisi bilan",
+   "lhs": "D1",
+   "rhs": "10*2 belgisi bilan"
+  },
+  {
+   "kind": "formula",
+   "page": 63,
+   "evidence": "Quyidagi misolda \"Jami\" katagi =B2+A2 dan tashkil topgan.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "expression": "Quyidagi misolda \"Jami\" katagi =B2+A2 dan tashkil topgan.",
+   "lhs": "Quyidagi misolda \"Jami\" katagi",
+   "rhs": "B2+A2 dan tashkil topgan."
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "L4 katagidagi formula =L1–L2–L3.",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "expression": "L4 katagidagi formula =L1–L2–L3.",
+   "lhs": "L4 katagidagi formula",
+   "rhs": "L1–L2–L3."
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "B4 =A2+B2 Formula menyu",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "expression": "B4 =A2+B2 Formula menyu",
+   "lhs": "B4",
+   "rhs": "A2+B2 Formula menyu"
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "B7 =A2*B2 Ma'lumotlarni",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "expression": "B7 =A2*B2 Ma'lumotlarni",
+   "lhs": "B7",
+   "rhs": "A2*B2 Ma'lumotlarni"
+  }
+ ]
+}

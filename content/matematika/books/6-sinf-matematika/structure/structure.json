@@ -1,0 +1,48 @@
+{
+ "book": "6-sinf-matematika",
+ "subject": "matematika",
+ "archetype": "problem_solving",
+ "grade": 6,
+ "source": {
+  "file": "source/Matematika.txt",
+  "pages": 240,
+  "chars": 2175756
+ },
+ "layers": {
+  "facts": {
+   "records": 4092,
+   "kinds": {
+    "figure": 2,
+    "formula": 52,
+    "problem": 4000,
+    "rule": 1,
+    "section": 30,
+    "unit": 7
+   },
+   "kinds_total": 6,
+   "pages_with_facts": 167
+  },
+  "knowledge": {
+   "entities": 118,
+   "relations": 88,
+   "seeds": 0,
+   "quiz_items": 4002
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 30,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.6958,
+  "fact_kind_coverage": 0.75,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 4
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ }
+}

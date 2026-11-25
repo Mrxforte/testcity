@@ -1,0 +1,1168 @@
+{
+ "book": "5-sinf-informatika",
+ "kind": "command",
+ "count": 129,
+ "items": [
+  {
+   "kind": "command",
+   "page": 12,
+   "evidence": "kompyuterga buyruq va ko'rsatmalar berish ketma-ketligini (dastur) MUSO",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "buyruq",
+   "statement": "kompyuterga buyruq va ko'rsatmalar berish ketma-ketligini (dastur) MUSO"
+  },
+  {
+   "kind": "command",
+   "page": 13,
+   "evidence": "4 Dastur tuzish",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "4 Dastur tuzish"
+  },
+  {
+   "kind": "command",
+   "page": 21,
+   "evidence": "/ ASCII (American Standard Code for Information Interchange)",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "for",
+   "statement": "/ ASCII (American Standard Code for Information Interchange)"
+  },
+  {
+   "kind": "command",
+   "page": 34,
+   "evidence": "inglizcha nomi etilishi boshqarish va dastur",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "inglizcha nomi etilishi boshqarish va dastur"
+  },
+  {
+   "kind": "command",
+   "page": 34,
+   "evidence": "Enter (enter) Buyruq yoki amalni tasdiqlash bajarish tugmachalari:",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Buyruq",
+   "statement": "Enter (enter) Buyruq yoki amalni tasdiqlash bajarish tugmachalari:"
+  },
+  {
+   "kind": "command",
+   "page": 34,
+   "evidence": "joylashgan PrtSc/SysRq (Print Screen) tugmachasini bir soniya bosish orqali ekrandagi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Print",
+   "statement": "joylashgan PrtSc/SysRq (Print Screen) tugmachasini bir soniya bosish orqali ekrandagi"
+  },
+  {
+   "kind": "command",
+   "page": 35,
+   "evidence": "Print Noutbuklarda skrinshot 2 ta tugmachaning birgalikda bosilishidan hosil",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Print",
+   "statement": "Print Noutbuklarda skrinshot 2 ta tugmachaning birgalikda bosilishidan hosil"
+  },
+  {
+   "kind": "command",
+   "page": 35,
+   "evidence": "h bilan papka yoki fayl ochiladi yoki",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "h bilan papka yoki fayl ochiladi yoki"
+  },
+  {
+   "kind": "command",
+   "page": 35,
+   "evidence": "birorta dastur ishga tushadi.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "birorta dastur ishga tushadi."
+  },
+  {
+   "kind": "command",
+   "page": 39,
+   "evidence": "kompyuter foydalanuvchi tomonidan beriladigan buyruq va ko'rsatmalar asosida ishlaydi.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "buyruq",
+   "statement": "kompyuter foydalanuvchi tomonidan beriladigan buyruq va ko'rsatmalar asosida ishlaydi."
+  },
+  {
+   "kind": "command",
+   "page": 39,
+   "evidence": "Dastur — kompyuter tushuna oladigan tilda yozilgan buytruq va ko'rsatmalarning",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur — kompyuter tushuna oladigan tilda yozilgan buytruq va ko'rsatmalarning"
+  },
+  {
+   "kind": "command",
+   "page": 39,
+   "evidence": "Interfeys — dastur ishga tushirilganuda uning ekrandagi ko'rinishi va foydalanuvchiga berilgan",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Interfeys — dastur ishga tushirilganuda uning ekrandagi ko'rinishi va foydalanuvchiga berilgan"
+  },
+  {
+   "kind": "command",
+   "page": 40,
+   "evidence": "Operatsion tizimning bunday nomlanishi undagi barcha dasturlar, fayl va papkalar oynachalar",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "Operatsion tizimning bunday nomlanishi undagi barcha dasturlar, fayl va papkalar oynachalar"
+  },
+  {
+   "kind": "command",
+   "page": 40,
+   "evidence": "mumkin bo'lgan dastur yorliqlari hamda papkalar joylashgan.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "mumkin bo'lgan dastur yorliqlari hamda papkalar joylashgan."
+  },
+  {
+   "kind": "command",
+   "page": 40,
+   "evidence": "hisoblanadi. Chunki keyingi versiyalarda ish stoli \"Fayl\"lar deb",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "hisoblanadi. Chunki keyingi versiyalarda ish stoli \"Fayl\"lar deb"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "3. Dastur deb nimaga aytiladi?",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "3. Dastur deb nimaga aytiladi?"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "Kompyuterni … deb ataluvchi dastur boshqaradi. Dastur",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Kompyuterni … deb ataluvchi dastur boshqaradi. Dastur"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "… – inson tomonidan kompyuterga beriladigan buyruq va",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "buyruq",
+   "statement": "… – inson tomonidan kompyuterga beriladigan buyruq va"
+  },
+  {
+   "kind": "command",
+   "page": 43,
+   "evidence": "11-dars. FAYL VA PAPKA TUSHUNCHASI",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "FAYL",
+   "statement": "11-dars. FAYL VA PAPKA TUSHUNCHASI"
+  },
+  {
+   "kind": "command",
+   "page": 43,
+   "evidence": "ma'lumotni chalkashtirib yubormaydimi? Bu savolga javob topish uchun b.iz fayl tushunchasi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "ma'lumotni chalkashtirib yubormaydimi? Bu savolga javob topish uchun b.iz fayl tushunchasi"
+  },
+  {
+   "kind": "command",
+   "page": 43,
+   "evidence": "Fayl — kompyuterning biror tashqi xotirasida umumiy bir nom bilan saqlangan har",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "Fayl — kompyuterning biror tashqi xotirasida umumiy bir nom bilan saqlangan har"
+  },
+  {
+   "kind": "command",
+   "page": 43,
+   "evidence": "Fayl nomi 2 qismdan iborat bo'lib, bir-biridan nuqta bilan ajralib turadi. 1-qism uning nomi,",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "Fayl nomi 2 qismdan iborat bo'lib, bir-biridan nuqta bilan ajralib turadi. 1-qism uning nomi,"
+  },
+  {
+   "kind": "command",
+   "page": 43,
+   "evidence": "Fayl nomini foydalanuvchu o'z xohishiga ko'ra nomlasa, kengaytmani dasturning o'zi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "Fayl nomini foydalanuvchu o'z xohishiga ko'ra nomlasa, kengaytmani dasturning o'zi"
+  },
+  {
+   "kind": "command",
+   "page": 44,
+   "evidence": "FAYL VA PAPKA TUSHUNCHASI",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "FAYL",
+   "statement": "FAYL VA PAPKA TUSHUNCHASI"
+  },
+  {
+   "kind": "command",
+   "page": 44,
+   "evidence": "Fayl nomida quyidagi belgilarni ishlatib bo'lmaydi: / \\ : * ? \" < > |,",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "Fayl nomida quyidagi belgilarni ishlatib bo'lmaydi: / \\ : * ? \" < > |,"
+  },
+  {
+   "kind": "command",
+   "page": 44,
+   "evidence": "Har bir dastur o'z belgisiga (logotip) ega. Shu dasturda yaratilgan",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Har bir dastur o'z belgisiga (logotip) ega. Shu dasturda yaratilgan"
+  },
+  {
+   "kind": "command",
+   "page": 44,
+   "evidence": "fayl kompyuter xotirasida yorliq ko'rinishida saqlanadi. Yorliq bu — Word",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "fayl kompyuter xotirasida yorliq ko'rinishida saqlanadi. Yorliq bu — Word"
+  },
+  {
+   "kind": "command",
+   "page": 44,
+   "evidence": "dastur faylini ochish yoki ishga tushirish xususiyatiga ega rasmli Adobe Photoshop",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "dastur faylini ochish yoki ishga tushirish xususiyatiga ega rasmli Adobe Photoshop"
+  },
+  {
+   "kind": "command",
+   "page": 44,
+   "evidence": "FAYL VA PAPKALAR USTIDA AMALLAR BAJARISH",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "FAYL",
+   "statement": "FAYL VA PAPKALAR USTIDA AMALLAR BAJARISH"
+  },
+  {
+   "kind": "command",
+   "page": 44,
+   "evidence": "Kompyuterda fayl va papkalar bilan ishlash jarayonida bir necha asosiy amallar bajariladi:",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "Kompyuterda fayl va papkalar bilan ishlash jarayonida bir necha asosiy amallar bajariladi:"
+  },
+  {
+   "kind": "command",
+   "page": 44,
+   "evidence": "2. Fayl yoki papkani ochish uchun kursor bilan belgilab, sichqonchaning o'ng tugmachasi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "2. Fayl yoki papkani ochish uchun kursor bilan belgilab, sichqonchaning o'ng tugmachasi"
+  },
+  {
+   "kind": "command",
+   "page": 44,
+   "evidence": "3. Fayl yoki papkani uzatish uchun uni kursor bilan belgilab, sichqonchaning o'ng tugmachasi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "3. Fayl yoki papkani uzatish uchun uni kursor bilan belgilab, sichqonchaning o'ng tugmachasi"
+  },
+  {
+   "kind": "command",
+   "page": 44,
+   "evidence": "4. Fayl yoki papkani o'chirish uchun papka yoki faylni kursor bilan belgilab, sichqonchaning",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "4. Fayl yoki papkani o'chirish uchun papka yoki faylni kursor bilan belgilab, sichqonchaning"
+  },
+  {
+   "kind": "command",
+   "page": 45,
+   "evidence": "5. Fayl yoki Papkani qayta nomlash uchun uni kursor bilan belgilab, sichqonchaning o'ng",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "5. Fayl yoki Papkani qayta nomlash uchun uni kursor bilan belgilab, sichqonchaning o'ng"
+  },
+  {
+   "kind": "command",
+   "page": 45,
+   "evidence": "6. Fayl yoki Papkani nusxalash uchun uni kursor bilan belgilab, sichqonchaning o'ng",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "6. Fayl yoki Papkani nusxalash uchun uni kursor bilan belgilab, sichqonchaning o'ng"
+  },
+  {
+   "kind": "command",
+   "page": 45,
+   "evidence": "FAYL TURLARI VA UNING FORMATI",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "FAYL",
+   "statement": "FAYL TURLARI VA UNING FORMATI"
+  },
+  {
+   "kind": "command",
+   "page": 45,
+   "evidence": "ba'zi dastur nomlari va ularning maxsus kengaytmalari berilgan.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "ba'zi dastur nomlari va ularning maxsus kengaytmalari berilgan."
+  },
+  {
+   "kind": "command",
+   "page": 45,
+   "evidence": "Eslatma. Kompyuterda fayl nomi 255 ta belgidan oshmasligi, kengaytmalar esa 3–5",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "Eslatma. Kompyuterda fayl nomi 255 ta belgidan oshmasligi, kengaytmalar esa 3–5"
+  },
+  {
+   "kind": "command",
+   "page": 45,
+   "evidence": "Dastur belgisi Fayl kengaytmasi Dastur belgisi Fayl kengaytmasi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur belgisi Fayl kengaytmasi Dastur belgisi Fayl kengaytmasi"
+  },
+  {
+   "kind": "command",
+   "page": 46,
+   "evidence": "FAYL VA PAPKA TUSHUNCHASI",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "FAYL",
+   "statement": "FAYL VA PAPKA TUSHUNCHASI"
+  },
+  {
+   "kind": "command",
+   "page": 46,
+   "evidence": "5. Fayl va kataloglarning nomlanishi haqida nimalarni bilishimiz lozim?",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "5. Fayl va kataloglarning nomlanishi haqida nimalarni bilishimiz lozim?"
+  },
+  {
+   "kind": "command",
+   "page": 46,
+   "evidence": "a) Har qanday fayl o'z nomi va …ga ega.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "a) Har qanday fayl o'z nomi va …ga ega."
+  },
+  {
+   "kind": "command",
+   "page": 46,
+   "evidence": "b) … bu — fayl va papkalarning atribut va parametrlari saqlanadigan maxsus joy.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "b) … bu — fayl va papkalarning atribut va parametrlari saqlanadigan maxsus joy."
+  },
+  {
+   "kind": "command",
+   "page": 46,
+   "evidence": "3. Windows muhitida fayl va papkalar bilan bajariladigan amallarning tarjimasini aniqlab,",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "3. Windows muhitida fayl va papkalar bilan bajariladigan amallarning tarjimasini aniqlab,"
+  },
+  {
+   "kind": "command",
+   "page": 46,
+   "evidence": "4. Dastur belgilari va ularga",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "4. Dastur belgilari va ularga"
+  },
+  {
+   "kind": "command",
+   "page": 47,
+   "evidence": "FAYL VA PAPKALAR HOSIL QILISH VA AMALLAR BAJARISuH",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "FAYL",
+   "statement": "FAYL VA PAPKALAR HOSIL QILISH VA AMALLAR BAJARISuH"
+  },
+  {
+   "kind": "command",
+   "page": 47,
+   "evidence": "Dastur oynachasida \"Aqlli maktab\" yoki \"Smart",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur oynachasida \"Aqlli maktab\" yoki \"Smart"
+  },
+  {
+   "kind": "command",
+   "page": 47,
+   "evidence": "Hikoyani saqlab qo'yish uchun dastur menyusining",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Hikoyani saqlab qo'yish uchun dastur menyusining"
+  },
+  {
+   "kind": "command",
+   "page": 47,
+   "evidence": "hosil bo'lgan oynachadagi fayl nomi satrida \"Smart.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "hosil bo'lgan oynachadagi fayl nomi satrida \"Smart."
+  },
+  {
+   "kind": "command",
+   "page": 47,
+   "evidence": "txt\" nom bering. Endi bu fayl avtomatik tarzda",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "txt\" nom bering. Endi bu fayl avtomatik tarzda"
+  },
+  {
+   "kind": "command",
+   "page": 47,
+   "evidence": "yaratilgan \":Smart.txt\" fayl nusxasini har bir faslning",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "yaratilgan \":Smart.txt\" fayl nusxasini har bir faslning"
+  },
+  {
+   "kind": "command",
+   "page": 48,
+   "evidence": "3-mashq. Quyida berilgan katalogda \"fayl yo'lini\" aniqlang va jadvalni to'ldiring.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "3-mashq. Quyida berilgan katalogda \"fayl yo'lini\" aniqlang va jadvalni to'ldiring."
+  },
+  {
+   "kind": "command",
+   "page": 48,
+   "evidence": "b) Bir xil nomli fayl yoki papka yaratish mumkinmi?",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "b) Bir xil nomli fayl yoki papka yaratish mumkinmi?"
+  },
+  {
+   "kind": "command",
+   "page": 48,
+   "evidence": "d) Fayl yoki papkalarni ochishning qanday usullari bor?",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "d) Fayl yoki papkalarni ochishning qanday usullari bor?"
+  },
+  {
+   "kind": "command",
+   "page": 48,
+   "evidence": "f) Fayl kengaytmasini foydalanuvchining o'zi belgilaydi. Ha ___Yo'q ___",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "f) Fayl kengaytmasini foydalanuvchining o'zi belgilaydi. Ha ___Yo'q ___"
+  },
+  {
+   "kind": "command",
+   "page": 49,
+   "evidence": "Office paketi dasturlari orasida qo'llanilish bo'yicha eng birinchi o'rinda turuvchi dastur bu –",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Office paketi dasturlari orasida qo'llanilish bo'yicha eng birinchi o'rinda turuvchi dastur bu –"
+  },
+  {
+   "kind": "command",
+   "page": 50,
+   "evidence": "3-usul. Ish stolining masalalar panelida piktogramma (dastur belgisi) tugmachani bosing.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "3-usul. Ish stolining masalalar panelida piktogramma (dastur belgisi) tugmachani bosing."
+  },
+  {
+   "kind": "command",
+   "page": 50,
+   "evidence": "Dastur ishga tushirilgach, ekranda uning ko'rinishi (interfeysi) hotsil bo'ladi.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur ishga tushirilgach, ekranda uning ko'rinishi (interfeysi) hotsil bo'ladi."
+  },
+  {
+   "kind": "command",
+   "page": 50,
+   "evidence": "DASTUR INTERFEYSINI QUYIDAGILAR TASHKIL ETADI",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "DASTUR",
+   "statement": "DASTUR INTERFEYSINI QUYIDAGILAR TASHKIL ETADI"
+  },
+  {
+   "kind": "command",
+   "page": 51,
+   "evidence": "qilinadigan dasturlardan biri bu — dasturi. U Microsoft paketiga kiruvchi dastur",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "qilinadigan dasturlardan biri bu — dasturi. U Microsoft paketiga kiruvchi dastur"
+  },
+  {
+   "kind": "command",
+   "page": 52,
+   "evidence": "har xil boshqa amallarning mavjudligi bilan ham farq qiladi. Bu imkoniyatlarni dastur ishga",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "har xil boshqa amallarning mavjudligi bilan ham farq qiladi. Bu imkoniyatlarni dastur ishga"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "2. Файл/Сохрани/ть как — fayl nomi va kengaytmasini o'zgartirish huquqini beradi.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "2. Файл/Сохрани/ть как — fayl nomi va kengaytmasini o'zgartirish huquqini beradi."
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "3. piktogrammasi yordamida fayl saqlanadi.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "3. piktogrammasi yordamida fayl saqlanadi."
+  },
+  {
+   "kind": "command",
+   "page": 59,
+   "evidence": "hajmi bilan farq qilishi mumkin. Biz dizayn so'zini ko'p eshitganmiz, uni dastur menyusining",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "hajmi bilan farq qilishi mumkin. Biz dizayn so'zini ko'p eshitganmiz, uni dastur menyusining"
+  },
+  {
+   "kind": "command",
+   "page": 66,
+   "evidence": "avvaldan tayyorlanib, dastur xotirasiga saqlab qo'yilgan sarvaraqlar kolleksiyasi — shablonlardir.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "avvaldan tayyorlanib, dastur xotirasiga saqlab qo'yilgan sarvaraqlar kolleksiyasi — shablonlardir."
+  },
+  {
+   "kind": "command",
+   "page": 67,
+   "evidence": "ular dastur tomonidan taqdim etiladi.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "ular dastur tomonidan taqdim etiladi."
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": "yaratish va qayta ishlash uchun mo'ljallangan maxsus dastur va vositalar tizimi.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "yaratish va qayta ishlash uchun mo'ljallangan maxsus dastur va vositalar tizimi."
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": "• dastur qo'llanilishi va tarqatilishining bepulligi;",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "• dastur qo'llanilishi va tarqatilishining bepulligi;"
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": "Dastur, odatdagidek, пуск yoki Пане лoь rупqраaвлlеiн iиsяhga tяuзыsк иh рiеrгиiоlaнаdльiн ыvеa «Все программы»",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur, odatdagidek, пуск yoki Пане лoь rупqраaвлlеiн iиsяhga tяuзыsк иh рiеrгиiоlaнаdльiн ыvеa «Все программы»"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "Dastur interfeysi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur interfeysi"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "1. Sarlavha satri. Sarlavha satrida ochilgan tasvir (fayl) nomi va Paint.NET versiyasi aks etadi. Agar",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "1. Sarlavha satri. Sarlavha satrida ochilgan tasvir (fayl) nomi va Paint.NET versiyasi aks etadi. Agar"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "7. Tarix oynachasi. Bu oynachada rasm bilan bajarilgan har bir amal saqlanib turadi. Dastur",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "7. Tarix oynachasi. Bu oynachada rasm bilan bajarilgan har bir amal saqlanib turadi. Dastur"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "Dastur formatlari",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur formatlari"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "Paint.NET dasturi ko'plab mashhur grafik fayllar bilan ishlash imkoniga ega. Dastur PNG, JPEG,",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Paint.NET dasturi ko'plab mashhur grafik fayllar bilan ishlash imkoniga ega. Dastur PNG, JPEG,"
+  },
+  {
+   "kind": "command",
+   "page": 71,
+   "evidence": "Grafik muharrirlarida fayl formati ko'pincha rasm",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "Grafik muharrirlarida fayl formati ko'pincha rasm"
+  },
+  {
+   "kind": "command",
+   "page": 72,
+   "evidence": "Ishchi maydonning o'lchamlarini, shuningdek, Вид (ko'rinish) bo'limi yoki dastur",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Ishchi maydonning o'lchamlarini, shuningdek, Вид (ko'rinish) bo'limi yoki dastur"
+  },
+  {
+   "kind": "command",
+   "page": 77,
+   "evidence": "mumkin. Dastur interfeysida 3 xil usulda belgilab olish imkoni mavjud:",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "mumkin. Dastur interfeysida 3 xil usulda belgilab olish imkoni mavjud:"
+  },
+  {
+   "kind": "command",
+   "page": 77,
+   "evidence": "Dastur uskunalar panelida sohani belgilab olishning 4 usuli berilgan:",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur uskunalar panelida sohani belgilab olishning 4 usuli berilgan:"
+  },
+  {
+   "kind": "command",
+   "page": 80,
+   "evidence": "Dastur interfeysida qatlamlar bilan ishlash uchun maxsus oyna mavjud bo'lib, uning quyi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur interfeysida qatlamlar bilan ishlash uchun maxsus oyna mavjud bo'lib, uning quyi"
+  },
+  {
+   "kind": "command",
+   "page": 80,
+   "evidence": "keltirish zaruriyati tug'iladi. Bu amalni bajarish uchun dastur interfeysining chap tomonida",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "keltirish zaruriyati tug'iladi. Bu amalni bajarish uchun dastur interfeysining chap tomonida"
+  },
+  {
+   "kind": "command",
+   "page": 82,
+   "evidence": "9. Rasmni fayl bo'limiga kirib, Cохранить как orqali faylni .jpg formatda saqlab olamiz.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "9. Rasmni fayl bo'limiga kirib, Cохранить как orqali faylni .jpg formatda saqlab olamiz."
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "ALGORITM VA DASTUR TUSHUNCHASI",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "DASTUR",
+   "statement": "ALGORITM VA DASTUR TUSHUNCHASI"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "(buyruq), algoritmning ijrochisi, dastur, dasturlash va hokazo.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "buyruq",
+   "statement": "(buyruq), algoritmning ijrochisi, dastur, dasturlash va hokazo."
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "uchtun unga beriladigan buyruq va ko'rsatmalar ketma-ketligini to'g'ri",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "buyruq",
+   "statement": "uchtun unga beriladigan buyruq va ko'rsatmalar ketma-ketligini to'g'ri"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "buyruq va ko'rsatmalarning izchil ketma-ketligi.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "buyruq",
+   "statement": "buyruq va ko'rsatmalarning izchil ketma-ketligi."
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "Ammo insondan farqli ravishda, \"Texnik qurilmalar berilgan buyruq",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "buyruq",
+   "statement": "Ammo insondan farqli ravishda, \"Texnik qurilmalar berilgan buyruq"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "qurilmalar tushuna va bajara oladigan barcha buyruq hamda",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "buyruq",
+   "statement": "qurilmalar tushuna va bajara oladigan barcha buyruq hamda"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "saqlab qolinadi; ko'rsatmalar asosida dastur yozish va uni boshqarish ko'nikmasiga",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "saqlab qolinadi; ko'rsatmalar asosida dastur yozish va uni boshqarish ko'nikmasiga"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "ishlash imkoniyatiga ega dastur hisoblanadi. Har qanday dastur",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "ishlash imkoniyatiga ega dastur hisoblanadi. Har qanday dastur"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "1-usul. Dastur o'rnatilganidan keyin ish stolida yugurib",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "1-usul. Dastur o'rnatilganidan keyin ish stolida yugurib"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "ketayotgan mushukcha rasmi bor yorliq (dastur belgisi) hosil",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "ketayotgan mushukcha rasmi bor yorliq (dastur belgisi) hosil"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "bo'ladi. Dastur sichqonchaning chap tugmachasini",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "bo'ladi. Dastur sichqonchaning chap tugmachasini"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "4. Dastur ko'rinishda",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "4. Dastur ko'rinishda"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "Dastur ishga tushirilgach, ekranda uning asosiy oynasi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur ishga tushirilgach, ekranda uning asosiy oynasi"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "Code (dastur kodi) – asosiy ish muhiti. Bu muhitda bloklar yordamida dastur yaratiladi va ishga",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Code (dastur kodi) – asosiy ish muhiti. Bu muhitda bloklar yordamida dastur yaratiladi va ishga"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "Costumes (kostyumlar bo'limi) muhitida dastur kutubxonasidagi kostyumlarni almashtirish yoki",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Costumes (kostyumlar bo'limi) muhitida dastur kutubxonasidagi kostyumlarni almashtirish yoki"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "3. Markaziy panel. Algoritm asosida bloklar taxlanib, skript (dastur) hosil qilinadi.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "3. Markaziy panel. Algoritm asosida bloklar taxlanib, skript (dastur) hosil qilinadi."
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "4. Stage (sahna). Dastur ishga tushirilgach, spraytlar harakatini kuzatish mumkin bo'lgan ishchi oyna.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "4. Stage (sahna). Dastur ishga tushirilgach, spraytlar harakatini kuzatish mumkin bo'lgan ishchi oyna."
+  },
+  {
+   "kind": "command",
+   "page": 89,
+   "evidence": "Tilni Fayl Tahrirlash pLoyiha",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "Tilni Fayl Tahrirlash pLoyiha"
+  },
+  {
+   "kind": "command",
+   "page": 89,
+   "evidence": "Skript (dastur) — ma'lum algoritm asosida ketma-ket taxlangan rangli bloklar.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Skript (dastur) — ma'lum algoritm asosida ketma-ket taxlangan rangli bloklar."
+  },
+  {
+   "kind": "command",
+   "page": 89,
+   "evidence": "Blok — dasturning eneg kichik (minimal) fragmenti (bo'lagi). U buyruq, operator, o'zgaruvchi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "buyruq",
+   "statement": "Blok — dasturning eneg kichik (minimal) fragmenti (bo'lagi). U buyruq, operator, o'zgaruvchi"
+  },
+  {
+   "kind": "command",
+   "page": 89,
+   "evidence": "yoki funksiya bo'lishi mumkin. Bloklar vazifasiga ko'ra 9 ta rangga ajratilgan.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "funksiya",
+   "statement": "yoki funksiya bo'lishi mumkin. Bloklar vazifasiga ko'ra 9 ta rangga ajratilgan."
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "Dastur ishga tushirilganda sahnada standart obyekt (sprayt) — mushuk aks etib turadi. Yangi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur ishga tushirilganda sahnada standart obyekt (sprayt) — mushuk aks etib turadi. Yangi"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "Stage (sahna) — dastur ishga tushirilgach, spraytlar harakatini kuzatish mumkin bo'lgan ishchi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Stage (sahna) — dastur ishga tushirilgach, spraytlar harakatini kuzatish mumkin bo'lgan ishchi"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "2-ustunda joylashgan buyruq bloklarini",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "buyruq",
+   "statement": "2-ustunda joylashgan buyruq bloklarini"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "Yashil bayroqcha — Skript (dastur)ni ishga tushirish tugmachasi.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Yashil bayroqcha — Skript (dastur)ni ishga tushirish tugmachasi."
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "3. Dastur interfeysi qanday tashkil etilgan?",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "3. Dastur interfeysi qanday tashkil etilgan?"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "Algoritm Dastur natijasini kuzatish maydoni",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Algoritm Dastur natijasini kuzatish maydoni"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "Dastur Algoritmni kompyuter tiliga o'girish jarayoni",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur Algoritmni kompyuter tiliga o'girish jarayoni"
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "Rasm tayyor bo'lgach, uni Fayl bo'limining \"Save to your compyuter\"",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "Rasm tayyor bo'lgach, uni Fayl bo'limining \"Save to your compyuter\""
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "6. Loyihani saqlash Fayl  \"Save to your compyuter\"",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Fayl",
+   "statement": "6. Loyihani saqlash Fayl  \"Save to your compyuter\""
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "1-qadam. Sahna fonini dastur kutubxonasidan tanlab o'rnatamiz.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "1-qadam. Sahna fonini dastur kutubxonasidan tanlab o'rnatamiz."
+  },
+  {
+   "kind": "command",
+   "page": 99,
+   "evidence": "Kostyumlarni tanlash uchun dastur oynasining boshqarish panelida Ribbon (tasmali panelida)",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Kostyumlarni tanlash uchun dastur oynasining boshqarish panelida Ribbon (tasmali panelida)"
+  },
+  {
+   "kind": "command",
+   "page": 99,
+   "evidence": "Dastur interfeysida liboslarni tanlashning yana boshqa usullari mavjud:",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur interfeysida liboslarni tanlashning yana boshqa usullari mavjud:"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "B) Scratch dasturi buyruq bloklari ranglar bo'yicha ajratilgan. Ular soni_________________;",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "buyruq",
+   "statement": "B) Scratch dasturi buyruq bloklari ranglar bo'yicha ajratilgan. Ular soni_________________;"
+  },
+  {
+   "kind": "command",
+   "page": 101,
+   "evidence": "Dastur skriptida bu blok qo'yilganda va dastur ishga tushririlganda, sahna oynasining quyi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur skriptida bu blok qo'yilganda va dastur ishga tushririlganda, sahna oynasining quyi"
+  },
+  {
+   "kind": "command",
+   "page": 101,
+   "evidence": "1-mashq. Dastur ishga tushirilganda, ismingizni so'raydigan va ovoz beradigan skriptni",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "1-mashq. Dastur ishga tushirilganda, ismingizni so'raydigan va ovoz beradigan skriptni"
+  },
+  {
+   "kind": "command",
+   "page": 103,
+   "evidence": "to'xtab, \"Myau\" degan ovoz chiqaruvchi dastur tuzing [Bu misolni bajarish uchun",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "to'xtab, \"Myau\" degan ovoz chiqaruvchi dastur tuzing [Bu misolni bajarish uchun"
+  },
+  {
+   "kind": "command",
+   "page": 104,
+   "evidence": "Scratch muhitida dastur ishga tushirilganda, sprayt (obyektr) sahna o'rtasida joylashadi",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Scratch muhitida dastur ishga tushirilganda, sprayt (obyektr) sahna o'rtasida joylashadi"
+  },
+  {
+   "kind": "command",
+   "page": 104,
+   "evidence": "Buning uchun dastur oynasining quyi chap burchagi tugmachasini bosamiz.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "Buning uchun dastur oynasining quyi chap burchagi tugmachasini bosamiz."
+  },
+  {
+   "kind": "command",
+   "page": 106,
+   "evidence": "1. Dastur sahnasida \"L\", \"O\", \"T\", \"H\" harflaridan birini rangli chiziqlar bilan chizish dasturini chizing.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "1. Dastur sahnasida \"L\", \"O\", \"T\", \"H\" harflaridan birini rangli chiziqlar bilan chizish dasturini chizing."
+  },
+  {
+   "kind": "command",
+   "page": 108,
+   "evidence": "Dastur kutubxonasidan sahna foni uchun Forest rasmini, qahramonimiz ayiq",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "Dastur",
+   "statement": "Dastur kutubxonasidan sahna foni uchun Forest rasmini, qahramonimiz ayiq"
+  },
+  {
+   "kind": "command",
+   "page": 110,
+   "evidence": "A) axborot, qurol; B) ilm, vosita; C) internet, qurol; D) dastur, kompyuter.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "A) axborot, qurol; B) ilm, vosita; C) internet, qurol; D) dastur, kompyuter."
+  },
+  {
+   "kind": "command",
+   "page": 110,
+   "evidence": "A) yo'riqnoma; B) algoritm; oC) dastur; D) Kod.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "A) yo'riqnoma; B) algoritm; oC) dastur; D) Kod."
+  },
+  {
+   "kind": "command",
+   "page": 110,
+   "evidence": "6. Foydalanuvchiga kompyuterda ishlashga qulay imkoniyat yaratuvchi asosiy dastur bu — … .",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "6. Foydalanuvchiga kompyuterda ishlashga qulay imkoniyat yaratuvchi asosiy dastur bu — … ."
+  },
+  {
+   "kind": "command",
+   "page": 110,
+   "evidence": "8. Ms Word dasturida saqlangan fayl formatini aniqlang:",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "8. Ms Word dasturida saqlangan fayl formatini aniqlang:"
+  },
+  {
+   "kind": "command",
+   "page": 110,
+   "evidence": "t11. Paint.Net dasturida fayl qanday formatda saqlanadi?",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "fayl",
+   "statement": "t11. Paint.Net dasturida fayl qanday formatda saqlanadi?"
+  },
+  {
+   "kind": "command",
+   "page": 110,
+   "evidence": "10. Obyekt bajara oladigan buyruq va ko'rsatmalar ketma-ketligi bu – … .",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "buyruq",
+   "statement": "10. Obyekt bajara oladigan buyruq va ko'rsatmalar ketma-ketligi bu – … ."
+  },
+  {
+   "kind": "command",
+   "page": 110,
+   "evidence": "A) yo'riqnoma; B) algoritm; C) skript; D) dastur.",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "name": "dastur",
+   "statement": "A) yo'riqnoma; B) algoritm; C) skript; D) dastur."
+  }
+ ]
+}

@@ -36,6 +36,15 @@ SCHEMA = ROOT / "schema" / "book_structure.json"
 PAGE_MARK = re.compile(r"(?m)^<<<PAGE (\d+)>>>[ \t]*$")
 DEFAULT_BAND = 8
 KEYWORD_FIELDS = ("term", "name", "title", "zone", "region", "subject", "row_label", "label")
+# >2% control characters means the PDF font had no ToUnicode map (glyph indexes).
+GLYPH_CONTROL_RATIO = 0.02
+
+
+def glyph_control_ratio(text: str) -> float:
+    if not text:
+        return 0.0
+    control = sum(1 for char in text if ord(char) < 32 and char not in "\n\r\t")
+    return control / len(text)
 
 
 def clean(text: object) -> str:
@@ -227,6 +236,7 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
         return None
 
     records, kinds = load_facts(book_dir / "facts")
+    blocked = glyph_control_ratio(source_text) > GLYPH_CONTROL_RATIO
     facts_by_page: dict[int, Counter] = defaultdict(Counter)
     facts_by_range: dict[int, list[dict]] = defaultdict(list)
     pages_with_facts: set[int] = set()
@@ -249,7 +259,7 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
         first = max(1, int(section["page_start"]))
         last = max(first, int(section.get("page_end", first)))
         char_start, char_end = page_slice(pages, source_text, first, last)
-        text = source_text[char_start:char_end] if with_text else ""
+        text = source_text[char_start:char_end] if with_text and not blocked else ""
         chunk_kinds: Counter = Counter()
         keywords: list[str] = []
         for page in range(first, last + 1):
@@ -289,6 +299,8 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
         if keywords:
             queries.append(" ".join([subject] + keywords[:3]))
         chunk["research"] = {"queries": queries, "language": "uz"}
+        if blocked:
+            chunk["blocked"] = "glyph_cipher"
         chunks.append(chunk)
 
     covered = len(pages_with_facts & {page for page, _s, _b in pages})
@@ -319,7 +331,7 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
             "unit": unit,
             "count": len(chunks),
             "file": "structure/chunks.jsonl",
-            "with_text": with_text,
+            "with_text": with_text and not blocked,
         },
         "coverage": {
             "page_coverage": round(coverage, 4),
@@ -330,9 +342,13 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
         "training": {
             "schema": "content/schema/book_structure.json#chunk_record",
             "ready": coverage >= spec["min_page_coverage"]
-                     and len(kinds) >= spec["min_fact_kinds"],
+                     and len(kinds) >= spec["min_fact_kinds"]
+                     and not blocked,
         },
     }
+    if blocked:
+        structure["quality"] = "glyph_cipher"
+        structure["training"]["blocked"] = "glyph_cipher"
     return structure, chunks
 
 

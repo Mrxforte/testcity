@@ -83,6 +83,11 @@ Profil `structure` bloki shu registrga tayanadi: `build_book_structure.py` shu y
 | `chunk_record` | Chunkning majburiy maydonlari va `text`/`research` izohi. |
 | `training_record` | AI training uchun `input` / `context` / `labels` / `provenance` tavsifi. |
 
+`structure_record.ready_rule` — qamrov va fakt turlari yetarli **va**
+`training.blocked` yo'q. Manba matni glif kodlari bo'lsa (`control_ratio > 2%`)
+`build_book_structure.py` kitobni `training.blocked=glyph_cipher` bilan yozadi,
+matn chunkdan olib tashlanadi va validator qamrov talabini qo'ymaydi (RULES G1).
+
 ## Yangi turni qanday qo'shish kerak
 1. **Fan turi:** `archetypes.json` → `archetypes` ga yozuv. So'ng
    `--new-subject <kod> --archetype <yangi_kod>` ishlaydi.

@@ -1,0 +1,607 @@
+{
+ "book": "8-sinf-geometriya",
+ "kind": "formula",
+ "count": 60,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 4,
+   "evidence": "K$((cid:31)(cid:25);(cid:5) = /A(cid:5)(cid:29)'3",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "K$((cid:31)(cid:25);(cid:5) = /A(cid:5)(cid:29)'3",
+   "lhs": "K$((cid:31)(cid:25);(cid:5)",
+   "rhs": "/A(cid:5)(cid:29)'3"
+  },
+  {
+   "kind": "formula",
+   "page": 5,
+   "evidence": "(cid:22)(cid:26)(cid:25)= (cid:23)(cid:26)(cid:24)3",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:22)(cid:26)(cid:25)= (cid:23)(cid:26)(cid:24)3",
+   "lhs": "(cid:22)(cid:26)(cid:25)",
+   "rhs": "(cid:23)(cid:26)(cid:24)3"
+  },
+  {
+   "kind": "formula",
+   "page": 5,
+   "evidence": "K$((cid:31)(cid:25);(cid:5)(cid:25)(cid:26)= H(cid:29)'3",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "K$((cid:31)(cid:25);(cid:5)(cid:25)(cid:26)= H(cid:29)'3",
+   "lhs": "K$((cid:31)(cid:25);(cid:5)(cid:25)(cid:26)",
+   "rhs": "H(cid:29)'3"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "(cid:4),,0==(cid:2),,?,:7=+,\"0=(cid:10)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:4),,0==(cid:2),,?,:7=+,\"0=(cid:10)",
+   "lhs": "(cid:4),,0",
+   "rhs": "=(cid:2),,?,:7=+,\"0=(cid:10)"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "α = (cid:10)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "α = (cid:10)",
+   "lhs": "α",
+   "rhs": "(cid:10)"
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "β = (cid:10)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "β = (cid:10)",
+   "lhs": "β",
+   "rhs": "(cid:10)"
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "(cid:3) 53= 100=",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:3) 53= 100=",
+   "lhs": "(cid:3) 53",
+   "rhs": "100="
+  },
+  {
+   "kind": "formula",
+   "page": 14,
+   "evidence": "(cid:4) 50= 35=",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:4) 50= 35=",
+   "lhs": "(cid:4) 50",
+   "rhs": "35="
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "(cid:1)A =(cid:1)B =(cid:2)(cid:1)C = b b",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:1)A =(cid:1)B =(cid:2)(cid:1)C = b b",
+   "lhs": "(cid:1)A",
+   "rhs": "(cid:1)B =(cid:2)(cid:1)C = b b"
+  },
+  {
+   "kind": "formula",
+   "page": 20,
+   "evidence": "P = 2(a + b)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "P = 2(a + b)",
+   "lhs": "P",
+   "rhs": "2(a + b)"
+  },
+  {
+   "kind": "formula",
+   "page": 26,
+   "evidence": "(cid:2) = (cid:5)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:2) = (cid:5)",
+   "lhs": "(cid:2)",
+   "rhs": "(cid:5)"
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "(cid:19)(cid:20) = (cid:25)(cid:3)(cid:20)(cid:21) = (cid:28)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:19)(cid:20) = (cid:25)(cid:3)(cid:20)(cid:21) = (cid:28)",
+   "lhs": "(cid:19)(cid:20)",
+   "rhs": "(cid:25)(cid:3)(cid:20)(cid:21) = (cid:28)"
+  },
+  {
+   "kind": "formula",
+   "page": 46,
+   "evidence": "(cid:24)(cid:19)(cid:20)(cid:24)(cid:25)(cid:3)∠(cid:17)=∠(cid:1)\"",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:24)(cid:19)(cid:20)(cid:24)(cid:25)(cid:3)∠(cid:17)=∠(cid:1)\"",
+   "lhs": "(cid:24)(cid:19)(cid:20)(cid:24)(cid:25)(cid:3)∠(cid:17)",
+   "rhs": "∠(cid:1)\""
+  },
+  {
+   "kind": "formula",
+   "page": 46,
+   "evidence": "(cid:5)(cid:23)9(cid:23)(cid:12)=(cid:4)(cid:5)9(cid:4)(cid:12)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:5)(cid:23)9(cid:23)(cid:12)=(cid:4)(cid:5)9(cid:4)(cid:12)",
+   "lhs": "(cid:5)(cid:23)9(cid:23)(cid:12)",
+   "rhs": "(cid:4)(cid:5)9(cid:4)(cid:12)"
+  },
+  {
+   "kind": "formula",
+   "page": 74,
+   "evidence": "(cid:24) =(cid:20) ; (cid:22)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:24) =(cid:20) ; (cid:22)",
+   "lhs": "(cid:24)",
+   "rhs": "(cid:20) ; (cid:22)"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": "' =(cid:4) 5 (cid:22)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "' =(cid:4) 5 (cid:22)",
+   "lhs": "'",
+   "rhs": "(cid:4) 5 (cid:22)"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "' =(cid:4) E(cid:6)(cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "' =(cid:4) E(cid:6)(cid:24)",
+   "lhs": "'",
+   "rhs": "(cid:4) E(cid:6)(cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 78,
+   "evidence": "∠(cid:31)(cid:29)(cid:19)=*+D(cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "∠(cid:31)(cid:29)(cid:19)=*+D(cid:24)",
+   "lhs": "∠(cid:31)(cid:29)(cid:19)",
+   "rhs": "*+D(cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": "(cid:1) = (cid:2)⋅(cid:3)(cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:1) = (cid:2)⋅(cid:3)(cid:24)",
+   "lhs": "(cid:1)",
+   "rhs": "(cid:2)⋅(cid:3)(cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "/' =(cid:4)5(cid:6)(cid:18)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "/' =(cid:4)5(cid:6)(cid:18)",
+   "lhs": "/'",
+   "rhs": "(cid:4)5(cid:6)(cid:18)"
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "(cid:1) = ⋅(cid:2).",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:1) = ⋅(cid:2).",
+   "lhs": "(cid:1)",
+   "rhs": "⋅(cid:2)."
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "/%(cid:3)' =/E' =/E)/+=/6+(cid:3)\"(cid:17)(cid:18)/%(cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "/%(cid:3)' =/E' =/E)/+=/6+(cid:3)\"(cid:17)(cid:18)/%(cid:24)",
+   "lhs": "/%(cid:3)'",
+   "rhs": "/E' =/E)/+=/6+(cid:3)\"(cid:17)(cid:18)/%(cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "' = (cid:4)(cid:6)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "' = (cid:4)(cid:6)",
+   "lhs": "'",
+   "rhs": "(cid:4)(cid:6)"
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "(cid:1) = (cid:4) ⋅(cid:4) (cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:1) = (cid:4) ⋅(cid:4) (cid:24)",
+   "lhs": "(cid:1)",
+   "rhs": "(cid:4) ⋅(cid:4) (cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "(cid:31)(cid:30)⊥(cid:19)(cid:29) (cid:3)(cid:1)(cid:19)=*+D(cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:31)(cid:30)⊥(cid:19)(cid:29) (cid:3)(cid:1)(cid:19)=*+D(cid:24)",
+   "lhs": "(cid:31)(cid:30)⊥(cid:19)(cid:29) (cid:3)(cid:1)(cid:19)",
+   "rhs": "*+D(cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "S = a+b⋅h(cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "S = a+b⋅h(cid:24)",
+   "lhs": "S",
+   "rhs": "a+b⋅h(cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 84,
+   "evidence": "(cid:1) = (cid:4)⋅(cid:2)+ (cid:22)⋅(cid:2) = ⋅(cid:2)(cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:1) = (cid:4)⋅(cid:2)+ (cid:22)⋅(cid:2) = ⋅(cid:2)(cid:24)",
+   "lhs": "(cid:1)",
+   "rhs": "(cid:4)⋅(cid:2)+ (cid:22)⋅(cid:2) = ⋅(cid:2)(cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "(cid:3) = (cid:5)(cid:6) = (cid:7)(cid:6) = (cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:3) = (cid:5)(cid:6) = (cid:7)(cid:6) = (cid:24)",
+   "lhs": "(cid:3)",
+   "rhs": "(cid:5)(cid:6) = (cid:7)(cid:6) = (cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "(cid:19)!= !=(cid:24)(cid:24)(cid:24)(cid:3)\"(cid:17)(cid:18)%(cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:19)!= !=(cid:24)(cid:24)(cid:24)(cid:3)\"(cid:17)(cid:18)%(cid:24)",
+   "lhs": "(cid:19)!",
+   "rhs": "!=(cid:24)(cid:24)(cid:24)(cid:3)\"(cid:17)(cid:18)%(cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "' =+ 7(cid:4)(cid:6)=+ 7' (cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "' =+ 7(cid:4)(cid:6)=+ 7' (cid:24)",
+   "lhs": "'",
+   "rhs": "+ 7(cid:4)(cid:6)=+ 7' (cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "S S (cid:19)(cid:29)=(cid:4)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "S S (cid:19)(cid:29)=(cid:4)",
+   "lhs": "S S (cid:19)(cid:29)",
+   "rhs": "(cid:4)"
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "4 (cid:30)1=(cid:6)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "4 (cid:30)1=(cid:6)",
+   "lhs": "4 (cid:30)1",
+   "rhs": "(cid:6)"
+  },
+  {
+   "kind": "formula",
+   "page": 90,
+   "evidence": ">(cid:27)(cid:18)(cid:6)(cid:7) (cid:3)' =/' (cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": ">(cid:27)(cid:18)(cid:6)(cid:7) (cid:3)' =/' (cid:24)",
+   "lhs": ">(cid:27)(cid:18)(cid:6)(cid:7) (cid:3)'",
+   "rhs": "/' (cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "(cid:3)/=(cid:1)/+(cid:2)/ -0.",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:3)/=(cid:1)/+(cid:2)/ -0.",
+   "lhs": "(cid:3)/",
+   "rhs": "(cid:1)/+(cid:2)/ -0."
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "(cid:2) = (cid:1)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:2) = (cid:1)",
+   "lhs": "(cid:2)",
+   "rhs": "(cid:1)"
+  },
+  {
+   "kind": "formula",
+   "page": 95,
+   "evidence": "2 /6 /7 0= =(cid:2) =7",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "2 /6 /7 0= =(cid:2) =7",
+   "lhs": "2 /6 /7 0",
+   "rhs": "=(cid:2) =7"
+  },
+  {
+   "kind": "formula",
+   "page": 97,
+   "evidence": "(cid:3)/ =(cid:1)/+(cid:2)/(cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:3)/ =(cid:1)/+(cid:2)/(cid:24)",
+   "lhs": "(cid:3)/",
+   "rhs": "(cid:1)/+(cid:2)/(cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 99,
+   "evidence": "7/+00/=/7+0/0=06=(cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "7/+00/=/7+0/0=06=(cid:24)",
+   "lhs": "7/+00/",
+   "rhs": "/7+0/0=06=(cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "2/+=/= 6(cid:1)+(cid:2)==?7(cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "2/+=/= 6(cid:1)+(cid:2)==?7(cid:24)",
+   "lhs": "2/+",
+   "rhs": "/= 6(cid:1)+(cid:2)==?7(cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "(cid:2)/−(cid:23)/(cid:7)=(cid:1)/−-(cid:3)−(cid:23)./(cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:2)/−(cid:23)/(cid:7)=(cid:1)/−-(cid:3)−(cid:23)./(cid:24)",
+   "lhs": "(cid:2)/−(cid:23)/(cid:7)",
+   "rhs": "(cid:1)/−-(cid:3)−(cid:23)./(cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "(cid:5)(cid:1) = (cid:2)(cid:1) − = (cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:5)(cid:1) = (cid:2)(cid:1) − = (cid:24)",
+   "lhs": "(cid:5)(cid:1)",
+   "rhs": "(cid:2)(cid:1) − = (cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "(cid:5)(cid:1) = = (cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:5)(cid:1) = = (cid:24)",
+   "lhs": "(cid:5)(cid:1)",
+   "rhs": "= (cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 101,
+   "evidence": "(cid:5)(cid:1) = (cid:7)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:5)(cid:1) = (cid:7)",
+   "lhs": "(cid:5)(cid:1)",
+   "rhs": "(cid:7)"
+  },
+  {
+   "kind": "formula",
+   "page": 102,
+   "evidence": "D A B A c B = D",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "D A B A c B = D",
+   "lhs": "D A B A c B",
+   "rhs": "D"
+  },
+  {
+   "kind": "formula",
+   "page": 103,
+   "evidence": "(cid:7) = (cid:5)⋅(cid:5) = (cid:2)⋅(cid:5) = (cid:3)⋅(cid:5) (cid:24)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:7) = (cid:5)⋅(cid:5) = (cid:2)⋅(cid:5) = (cid:3)⋅(cid:5) (cid:24)",
+   "lhs": "(cid:7)",
+   "rhs": "(cid:5)⋅(cid:5) = (cid:2)⋅(cid:5) = (cid:3)⋅(cid:5) (cid:24)"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "(cid:18) = (cid:2)(cid:3)(cid:3)−(cid:1)(cid:4) = (cid:5)(cid:4),",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:18) = (cid:2)(cid:3)(cid:3)−(cid:1)(cid:4) = (cid:5)(cid:4),",
+   "lhs": "(cid:18)",
+   "rhs": "(cid:2)(cid:3)(cid:3)−(cid:1)(cid:4) = (cid:5)(cid:4),"
+  },
+  {
+   "kind": "formula",
+   "page": 109,
+   "evidence": "(cid:26)(cid:31)=(cid:26) =(cid:27)(cid:27)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:26)(cid:31)=(cid:26) =(cid:27)(cid:27)",
+   "lhs": "(cid:26)(cid:31)",
+   "rhs": "(cid:26) =(cid:27)(cid:27)"
+  },
+  {
+   "kind": "formula",
+   "page": 112,
+   "evidence": "(cid:1)(cid:2) = (cid:1) (cid:3)(cid:1) −(cid:4)(cid:1) (cid:27)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:1)(cid:2) = (cid:1) (cid:3)(cid:1) −(cid:4)(cid:1) (cid:27)",
+   "lhs": "(cid:1)(cid:2)",
+   "rhs": "(cid:1) (cid:3)(cid:1) −(cid:4)(cid:1) (cid:27)"
+  },
+  {
+   "kind": "formula",
+   "page": 115,
+   "evidence": "∠ =∠ =∠ =(cid:27)(cid:27)(cid:27)= (cid:2)(cid:31)!(cid:27)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "∠ =∠ =∠ =(cid:27)(cid:27)(cid:27)= (cid:2)(cid:31)!(cid:27)",
+   "lhs": "∠",
+   "rhs": "∠ =∠ =(cid:27)(cid:27)(cid:27)= (cid:2)(cid:31)!(cid:27)"
+  },
+  {
+   "kind": "formula",
+   "page": 115,
+   "evidence": "∠ =∠ =∠ =(cid:27)(cid:27)(cid:27)=6(cid:2)/(cid:27)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "∠ =∠ =∠ =(cid:27)(cid:27)(cid:27)=6(cid:2)/(cid:27)",
+   "lhs": "∠",
+   "rhs": "∠ =∠ =(cid:27)(cid:27)(cid:27)=6(cid:2)/(cid:27)"
+  },
+  {
+   "kind": "formula",
+   "page": 117,
+   "evidence": "4(cid:8)(cid:21)(cid:23)(cid:16)#∠!(cid:31) =(cid:1)(cid:1)-,(cid:25)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "4(cid:8)(cid:21)(cid:23)(cid:16)#∠!(cid:31) =(cid:1)(cid:1)-,(cid:25)",
+   "lhs": "4(cid:8)(cid:21)(cid:23)(cid:16)#∠!(cid:31)",
+   "rhs": "(cid:1)(cid:1)-,(cid:25)"
+  },
+  {
+   "kind": "formula",
+   "page": 132,
+   "evidence": "(cid:3)(cid:4) + (cid:4)$ = (cid:3)$",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:3)(cid:4) + (cid:4)$ = (cid:3)$",
+   "lhs": "(cid:3)(cid:4) + (cid:4)$",
+   "rhs": "(cid:3)$"
+  },
+  {
+   "kind": "formula",
+   "page": 132,
+   "evidence": "(cid:1) +b (cid:5)(cid:6) + (cid:6)(cid:5) = (cid:5)(cid:5)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:1) +b (cid:5)(cid:6) + (cid:6)(cid:5) = (cid:5)(cid:5)",
+   "lhs": "(cid:1) +b (cid:5)(cid:6) + (cid:6)(cid:5)",
+   "rhs": "(cid:5)(cid:5)"
+  },
+  {
+   "kind": "formula",
+   "page": 134,
+   "evidence": "− (cid:1)=(cid:9)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "− (cid:1)=(cid:9)",
+   "lhs": "− (cid:1)",
+   "rhs": "(cid:9)"
+  },
+  {
+   "kind": "formula",
+   "page": 134,
+   "evidence": "(cid:8)(cid:5) −(cid:8)(cid:6) = (cid:6)(cid:5)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:8)(cid:5) −(cid:8)(cid:6) = (cid:6)(cid:5)",
+   "lhs": "(cid:8)(cid:5) −(cid:8)(cid:6)",
+   "rhs": "(cid:6)(cid:5)"
+  },
+  {
+   "kind": "formula",
+   "page": 137,
+   "evidence": "8J(cid:25)(cid:9)(cid:16). 0 =(cid:9)1I (cid:2) = 0(cid:25)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "8J(cid:25)(cid:9)(cid:16). 0 =(cid:9)1I (cid:2) = 0(cid:25)",
+   "lhs": "8J(cid:25)(cid:9)(cid:16). 0",
+   "rhs": "(cid:9)1I (cid:2) = 0(cid:25)"
+  },
+  {
+   "kind": "formula",
+   "page": 139,
+   "evidence": "(cid:5)% = (cid:1)(cid:5)$ (cid:25)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:5)% = (cid:1)(cid:5)$ (cid:25)",
+   "lhs": "(cid:5)%",
+   "rhs": "(cid:1)(cid:5)$ (cid:25)"
+  },
+  {
+   "kind": "formula",
+   "page": 144,
+   "evidence": "a(cid:9)+(cid:9)b = (cid:29)# (cid:9)+(cid:9)# !(cid:11) (cid:25)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "a(cid:9)+(cid:9)b = (cid:29)# (cid:9)+(cid:9)# !(cid:11) (cid:25)",
+   "lhs": "a(cid:9)+(cid:9)b",
+   "rhs": "(cid:29)# (cid:9)+(cid:9)# !(cid:11) (cid:25)"
+  },
+  {
+   "kind": "formula",
+   "page": 146,
+   "evidence": "4(cid:2) 4= (cid:2)(cid:2) (cid:27) (cid:29)(cid:1)!",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "4(cid:2) 4= (cid:2)(cid:2) (cid:27) (cid:29)(cid:1)!",
+   "lhs": "4(cid:2) 4",
+   "rhs": "(cid:2)(cid:2) (cid:27) (cid:29)(cid:1)!"
+  },
+  {
+   "kind": "formula",
+   "page": 148,
+   "evidence": "(cid:9)(cid:3) = (cid:2) +(cid:1)",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "expression": "(cid:9)(cid:3) = (cid:2) +(cid:1)",
+   "lhs": "(cid:9)(cid:3)",
+   "rhs": "(cid:2) +(cid:1)"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "book": "6-sinf-ingliz-tili",
+ "subject": "ingliz-tili",
+ "archetype": "skill_language",
+ "grade": 6,
+ "source": {
+  "file": "source/Ingliz-tili.txt",
+  "pages": 160,
+  "chars": 260859
+ },
+ "layers": {
+  "facts": {
+   "records": 3070,
+   "kinds": {
+    "caption": 1260,
+    "dialogue": 6,
+    "exercise": 1163,
+    "figure": 217,
+    "grammar_rule": 96,
+    "passage": 14,
+    "phrase": 44,
+    "section": 20,
+    "vocabulary": 250
+   },
+   "kinds_total": 9,
+   "pages_with_facts": 152
+  },
+  "knowledge": {
+   "entities": 2503,
+   "relations": 2677,
+   "seeds": 0,
+   "quiz_items": 1380
+  }
+ },
+ "chunks": {
+  "unit": "section",
+  "count": 20,
+  "file": "structure/chunks.jsonl",
+  "with_text": true
+ },
+ "coverage": {
+  "page_coverage": 0.95,
+  "fact_kind_coverage": 1.0,
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 3
+ },
+ "training": {
+  "schema": "content/schema/book_structure.json#chunk_record",
+  "ready": true
+ }
+}

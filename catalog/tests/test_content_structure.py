@@ -204,6 +204,26 @@ class ContentContractDetectorTests(SimpleTestCase):
 
         self.assertEqual([], errors)
 
+    def test_glyph_cipher_book_is_blocked_without_topics(self):
+        cipher = "".join(chr(code) for code in (1, 2, 3, 4, 5, 6, 7, 8, 14, 15, 16, 17)) * 40
+        (self.book / "source" / "Demo.txt").write_text(
+            f"<<<PAGE 1>>>\n{cipher}\n", encoding="utf-8")
+        (self.book / "source" / "topics.json").unlink()
+        self.write_facts("definition", [{
+            "kind": "definition", "page": 1, "book": "5-sinf_Demo",
+            "evidence": "Fotosintez — yashil o'simliklarda organik modda hosil bo'lishi.",
+            "term": "Fotosintez",
+            "definition": "yashil o'simliklarda organik modda hosil bo'lishi."}])
+        self.write_profile(structure=self.write_structure())
+
+        structure = json.loads(
+            (self.book / "structure" / "structure.json").read_text(encoding="utf-8"))
+        errors = self.errors()
+
+        self.assertFalse(any("topics.json" in error for error in errors), errors)
+        self.assertEqual("glyph_cipher", structure["training"]["blocked"])
+        self.assertFalse(structure["training"]["ready"])
+
     def test_clean_fixture_passes(self):
         self.write_facts("definition", [{
             "kind": "definition", "page": 3, "book": "5-sinf_Demo",

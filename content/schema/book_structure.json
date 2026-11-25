@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "updated": "2026-11-22",
+  "version": "1.1.0",
+  "updated": "2026-11-25",
   "note": "Kitob struktura shartnomasi (RULES.md U10 / 3.8). Har bir kitob fan arxetipiga mos holda qatlamlarga bo'linadi: source -> facts -> knowledge -> structure. `structure/chunks.jsonl` — AI training, deep research va RAG uchun yagona o'qish formati; har bir chunk darslik sahifalariga va faktlarga qaytariladi.",
   "layers": [
     {
@@ -70,7 +70,7 @@
       "page_coverage",
       "fact_kind_coverage"
     ],
-    "ready_rule": "page_coverage >= min_page_coverage va facts.kinds_total >= min_fact_kinds"
+    "ready_rule": "page_coverage >= min_page_coverage va facts.kinds_total >= min_fact_kinds va training.blocked yo'q"
   },
     "chunk_record": {
     "required": [

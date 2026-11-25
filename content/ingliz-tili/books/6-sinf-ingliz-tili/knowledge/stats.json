@@ -1,0 +1,34 @@
+{
+ "book": "6-sinf-ingliz-tili",
+ "subject": "ingliz-tili",
+ "grade": 6,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 20,
+ "pages": 153,
+ "entities": 2503,
+ "entities_by_kind": {
+  "caption": 1038,
+  "dialogue": 6,
+  "exercise": 1039,
+  "figure": 142,
+  "passage": 14,
+  "phrase": 30,
+  "rule": 15,
+  "section": 20,
+  "topic": 20,
+  "vocabulary": 179
+ },
+ "relations": 2677,
+ "relations_by_type": {
+  "defined_in": 179,
+  "explains": 15,
+  "in_topic": 2483
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 1380,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 20
+}

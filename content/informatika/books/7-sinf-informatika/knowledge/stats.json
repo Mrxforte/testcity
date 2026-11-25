@@ -1,0 +1,35 @@
+{
+ "book": "7-sinf-informatika",
+ "subject": "informatika",
+ "grade": 7,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 12,
+ "pages": 89,
+ "entities": 171,
+ "entities_by_kind": {
+  "algorithm": 3,
+  "command": 30,
+  "figure": 30,
+  "formula": 15,
+  "rule": 7,
+  "section": 12,
+  "term": 28,
+  "topic": 12,
+  "unit": 34
+ },
+ "relations": 187,
+ "relations_by_type": {
+  "defined_in": 28,
+  "in_topic": 159
+ },
+ "seeds": 34,
+ "seeds_by_template": {
+  "definition_term": 17,
+  "term_definition": 17
+ },
+ "quiz_items": 320,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 12
+}

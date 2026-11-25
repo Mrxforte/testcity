@@ -1,0 +1,520 @@
+{
+ "book": "9-sinf-informatika",
+ "kind": "rule",
+ "count": 57,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 6,
+   "evidence": "o'rganadi. Uning diqqat markazida muhokamani to'g'ri qurish bilan bog'liq qoida va",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "qoida",
+   "statement": "o'rganadi. Uning diqqat markazida muhokamani to'g'ri qurish bilan bog'liq qoida va"
+  },
+  {
+   "kind": "rule",
+   "page": 18,
+   "evidence": "tasvirlanadi. Masalan, blok-sxema yoki so'zlar ko'rinishida ifodalash mumkin. Algoritm tayyor",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "tasvirlanadi. Masalan, blok-sxema yoki so'zlar ko'rinishida ifodalash mumkin. Algoritm tayyor"
+  },
+  {
+   "kind": "rule",
+   "page": 20,
+   "evidence": "2. Nima uchun har bir masalaga algoritm tuzilishi zarur?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "2. Nima uchun har bir masalaga algoritm tuzilishi zarur?"
+  },
+  {
+   "kind": "rule",
+   "page": 22,
+   "evidence": "xossasi, xatti-harakati, sharoiti, holati batafsil bayon qilinishi mumkin.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "xossasi",
+   "statement": "xossasi, xatti-harakati, sharoiti, holati batafsil bayon qilinishi mumkin."
+  },
+  {
+   "kind": "rule",
+   "page": 28,
+   "evidence": "13–14-darslar. ALGORITM TUSHUNCHASI VA",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "ALGORITM",
+   "statement": "13–14-darslar. ALGORITM TUSHUNCHASI VA"
+  },
+  {
+   "kind": "rule",
+   "page": 28,
+   "evidence": "2. Algoritm nima, uning kelib chiqish tarixini bilasizmi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "2. Algoritm nima, uning kelib chiqish tarixini bilasizmi?"
+  },
+  {
+   "kind": "rule",
+   "page": 28,
+   "evidence": "3. Algoritm ijrochisi nima, nimalar algoritm ijrochisi bo'lishi mumkin?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "3. Algoritm ijrochisi nima, nimalar algoritm ijrochisi bo'lishi mumkin?"
+  },
+  {
+   "kind": "rule",
+   "page": 28,
+   "evidence": "Algoritm so'zi va tushunchasi IX asrda yashab ijod",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "Algoritm so'zi va tushunchasi IX asrda yashab ijod"
+  },
+  {
+   "kind": "rule",
+   "page": 28,
+   "evidence": "al-Xorazmiy (783 – 850) nomi bilan uzviy bog'liq. Algoritm",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "al-Xorazmiy (783 – 850) nomi bilan uzviy bog'liq. Algoritm"
+  },
+  {
+   "kind": "rule",
+   "page": 28,
+   "evidence": "\"algoritm\" shaklida fanda abadiy o'rnashib qolgan.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "\"algoritm\" shaklida fanda abadiy o'rnashib qolgan."
+  },
+  {
+   "kind": "rule",
+   "page": 28,
+   "evidence": "deb atash mumkin. Har qanday algoritm",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "deb atash mumkin. Har qanday algoritm"
+  },
+  {
+   "kind": "rule",
+   "page": 28,
+   "evidence": "amallarni belgilab beruvchi qoida bo'lib,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "qoida",
+   "statement": "amallarni belgilab beruvchi qoida bo'lib,"
+  },
+  {
+   "kind": "rule",
+   "page": 28,
+   "evidence": "zanjiri algoritmik jarayon, algoritm tarkibidagi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "zanjiri algoritmik jarayon, algoritm tarkibidagi"
+  },
+  {
+   "kind": "rule",
+   "page": 28,
+   "evidence": "algoritm so'zi bilan ifodalanadi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "algoritm so'zi bilan ifodalanadi."
+  },
+  {
+   "kind": "rule",
+   "page": 28,
+   "evidence": "13–14-darslar. ALGORITM TUSHUNCHASI VA UNING XOSSALARI",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "ALGORITM",
+   "statement": "13–14-darslar. ALGORITM TUSHUNCHASI VA UNING XOSSALARI"
+  },
+  {
+   "kind": "rule",
+   "page": 29,
+   "evidence": "Algoritm bajarilishi zarur qadamlar ketma-ketligidan iborat bo'ladi. Algoritm to'g'ri tuzilgan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "Algoritm bajarilishi zarur qadamlar ketma-ketligidan iborat bo'ladi. Algoritm to'g'ri tuzilgan"
+  },
+  {
+   "kind": "rule",
+   "page": 29,
+   "evidence": "informatikaning asosiy tushunchalaridan biri – algoritm so'zi bilan ifodalanadi. Aksariyat",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "informatikaning asosiy tushunchalaridan biri – algoritm so'zi bilan ifodalanadi. Aksariyat"
+  },
+  {
+   "kind": "rule",
+   "page": 29,
+   "evidence": "Demak, chekli sondagi ko'rsatma yoki buyruq (amal)lar ketma-ketligi algoritm, bu",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "Demak, chekli sondagi ko'rsatma yoki buyruq (amal)lar ketma-ketligi algoritm, bu"
+  },
+  {
+   "kind": "rule",
+   "page": 29,
+   "evidence": "Algoritm ijrochisi roli tabiat, inson,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "Algoritm ijrochisi roli tabiat, inson,"
+  },
+  {
+   "kind": "rule",
+   "page": 30,
+   "evidence": "Demak, masalaning yechimiga olib boruvchi algoritm yagona bo'lmasligi ham mumkin ekan.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "Demak, masalaning yechimiga olib boruvchi algoritm yagona bo'lmasligi ham mumkin ekan."
+  },
+  {
+   "kind": "rule",
+   "page": 30,
+   "evidence": "olmay qolishi mumkin. Agar ijrochi inson bo'lsa, u holda algoritm inson tushunadigan til,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "olmay qolishi mumkin. Agar ijrochi inson bo'lsa, u holda algoritm inson tushunadigan til,"
+  },
+  {
+   "kind": "rule",
+   "page": 30,
+   "evidence": "dastgoh) bo'lsa, u holda algoritm shu texnik vositaning imkoniyatlaridan kelib chiqib tuzilishi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "dastgoh) bo'lsa, u holda algoritm shu texnik vositaning imkoniyatlaridan kelib chiqib tuzilishi"
+  },
+  {
+   "kind": "rule",
+   "page": 30,
+   "evidence": "Оmmаviylik. Har bir algoritm, o'z mazmuniga ko'ra, bitta turdagi masalalarning",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "Оmmаviylik. Har bir algoritm, o'z mazmuniga ko'ra, bitta turdagi masalalarning"
+  },
+  {
+   "kind": "rule",
+   "page": 30,
+   "evidence": "Nаtijаviylik. Har bir algoritm chekli sondagi qadamlardan keyin albatta natija berishi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "Nаtijаviylik. Har bir algoritm chekli sondagi qadamlardan keyin albatta natija berishi"
+  },
+  {
+   "kind": "rule",
+   "page": 30,
+   "evidence": "aniqlash ham natija hisoblanadi. Algoritm har doim ham avvaldan ko'zlangan maqsadga",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "aniqlash ham natija hisoblanadi. Algoritm har doim ham avvaldan ko'zlangan maqsadga"
+  },
+  {
+   "kind": "rule",
+   "page": 30,
+   "evidence": "13–14-darslar. ALGORITM TUSHUNCHASI VA UNING XOSSALARI",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "ALGORITM",
+   "statement": "13–14-darslar. ALGORITM TUSHUNCHASI VA UNING XOSSALARI"
+  },
+  {
+   "kind": "rule",
+   "page": 31,
+   "evidence": "matematik formulalar orqali ifodalagan edik. Lekin algoritm boshqa ko'rinishlarda ham",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "matematik formulalar orqali ifodalagan edik. Lekin algoritm boshqa ko'rinishlarda ham"
+  },
+  {
+   "kind": "rule",
+   "page": 31,
+   "evidence": "5. Algoritmning diskretlilik xossasi mohiyatini tushuntirib bering.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "xossasi",
+   "statement": "5. Algoritmning diskretlilik xossasi mohiyatini tushuntirib bering."
+  },
+  {
+   "kind": "rule",
+   "page": 31,
+   "evidence": "7. Natijaviylik xossasi bajarilmaydigan ko'rsatmalar ketma-ketligiga misol keltiring.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "xossasi",
+   "statement": "7. Natijaviylik xossasi bajarilmaydigan ko'rsatmalar ketma-ketligiga misol keltiring."
+  },
+  {
+   "kind": "rule",
+   "page": 31,
+   "evidence": "15–16-darslar. ALGORITM TURLARI VA",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "ALGORITM",
+   "statement": "15–16-darslar. ALGORITM TURLARI VA"
+  },
+  {
+   "kind": "rule",
+   "page": 31,
+   "evidence": "2. Formulalardan iborat algoritm bo'lishi mumkinmi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "2. Formulalardan iborat algoritm bo'lishi mumkinmi?"
+  },
+  {
+   "kind": "rule",
+   "page": 31,
+   "evidence": "3. Grafiklardan iborat algoritm bo'lishi mumkinmi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "3. Grafiklardan iborat algoritm bo'lishi mumkinmi?"
+  },
+  {
+   "kind": "rule",
+   "page": 31,
+   "evidence": "algoritm bo'la oladi hamda u qandaydir (ijobiy yoki salbiy) natijaga ega bo'ladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "algoritm bo'la oladi hamda u qandaydir (ijobiy yoki salbiy) natijaga ega bo'ladi."
+  },
+  {
+   "kind": "rule",
+   "page": 32,
+   "evidence": "15–16-darslar. ALGORITM TURLARI VA TASVIRLANISH USULLARI",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "ALGORITM",
+   "statement": "15–16-darslar. ALGORITM TURLARI VA TASVIRLANISH USULLARI"
+  },
+  {
+   "kind": "rule",
+   "page": 32,
+   "evidence": "amali matematik formulalar yordamida ifodalanadi. Algoritm amallarini ifodalashda oddiy",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "amali matematik formulalar yordamida ifodalanadi. Algoritm amallarini ifodalashda oddiy"
+  },
+  {
+   "kind": "rule",
+   "page": 33,
+   "evidence": "Algoritm blok-sxemasining",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "Algoritm blok-sxemasining"
+  },
+  {
+   "kind": "rule",
+   "page": 34,
+   "evidence": "15–16-darslar. ALGORITM TURLARI VA TASVIRLANISH USULLARI",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "ALGORITM",
+   "statement": "15–16-darslar. ALGORITM TURLARI VA TASVIRLANISH USULLARI"
+  },
+  {
+   "kind": "rule",
+   "page": 35,
+   "evidence": "ko'rsatmalaridan iborat. Bu ijrochi 12 sonidan 20 sonini hosil qilishi uchun algoritm tuzing;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "ko'rsatmalaridan iborat. Bu ijrochi 12 sonidan 20 sonini hosil qilishi uchun algoritm tuzing;"
+  },
+  {
+   "kind": "rule",
+   "page": 36,
+   "evidence": "2002) har qanday algoritm uning nima maqsadda tuzilganligi va",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "2002) har qanday algoritm uning nima maqsadda tuzilganligi va"
+  },
+  {
+   "kind": "rule",
+   "page": 36,
+   "evidence": "Algoritm informatikaning asosiy tushunchalaridan biri",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "Algoritm informatikaning asosiy tushunchalaridan biri"
+  },
+  {
+   "kind": "rule",
+   "page": 36,
+   "evidence": "hisoblanishi hamda algoritm natijaga erishish uchun zarur harakatlar",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "hisoblanishi hamda algoritm natijaga erishish uchun zarur harakatlar"
+  },
+  {
+   "kind": "rule",
+   "page": 36,
+   "evidence": "Har qanday algoritm mantiqiy tuzilishi, ya'ni bajarilish tartibiga",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "Har qanday algoritm mantiqiy tuzilishi, ya'ni bajarilish tartibiga"
+  },
+  {
+   "kind": "rule",
+   "page": 36,
+   "evidence": "Chiziqli algoritm deb, barcha ko'rsatmalari hech qanday shartsiz, faqat ketma-ket",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "Chiziqli algoritm deb, barcha ko'rsatmalari hech qanday shartsiz, faqat ketma-ket"
+  },
+  {
+   "kind": "rule",
+   "page": 37,
+   "evidence": "1-rasm. Chiziqli algoritm",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "1-rasm. Chiziqli algoritm"
+  },
+  {
+   "kind": "rule",
+   "page": 38,
+   "evidence": "1. Algoritm uchun quyidagi jadvalda keltirilgan harakat (buyruq)lar to'g'ri tartibini",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "1. Algoritm uchun quyidagi jadvalda keltirilgan harakat (buyruq)lar to'g'ri tartibini"
+  },
+  {
+   "kind": "rule",
+   "page": 40,
+   "evidence": "Misol. Algoritm formula yordamida berilgan.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "Algoritm",
+   "statement": "Misol. Algoritm formula yordamida berilgan."
+  },
+  {
+   "kind": "rule",
+   "page": 40,
+   "evidence": "ildizini, aks holda, ularning har biridan 30 ni ayirib chiqaruvchi algoritm tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "ildizini, aks holda, ularning har biridan 30 ni ayirib chiqaruvchi algoritm tuzing."
+  },
+  {
+   "kind": "rule",
+   "page": 41,
+   "evidence": "Takrorlanuvchi algoritm deb, biron bir shart tekshirilishi yoki qandaydir parametrning har",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "Takrorlanuvchi algoritm deb, biron bir shart tekshirilishi yoki qandaydir parametrning har"
+  },
+  {
+   "kind": "rule",
+   "page": 43,
+   "evidence": "5. Uchta sondan eng kichigini aniqlab beruvchi algoritm tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "5. Uchta sondan eng kichigini aniqlab beruvchi algoritm tuzing."
+  },
+  {
+   "kind": "rule",
+   "page": 45,
+   "evidence": "(kombinatsiyalashgan) algoritm deyiladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "(kombinatsiyalashgan) algoritm deyiladi."
+  },
+  {
+   "kind": "rule",
+   "page": 48,
+   "evidence": "tuziladi, so'ngra bu algoritm ma'lum bir qonun-qoidalar negizida kompyuter tushunadigan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "tuziladi, so'ngra bu algoritm ma'lum bir qonun-qoidalar negizida kompyuter tushunadigan"
+  },
+  {
+   "kind": "rule",
+   "page": 51,
+   "evidence": "bo'lib, tuzilgan algoritm dasturlash tilida",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "bo'lib, tuzilgan algoritm dasturlash tilida"
+  },
+  {
+   "kind": "rule",
+   "page": 63,
+   "evidence": "5. Quyidagi funksiyalar qiymatini hisoblovchi algoritm blok-sxemasini tuzing:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "5. Quyidagi funksiyalar qiymatini hisoblovchi algoritm blok-sxemasini tuzing:"
+  },
+  {
+   "kind": "rule",
+   "page": 71,
+   "evidence": "Chiziqli algoritm– buyruqlarning",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "Chiziqli algoritm– buyruqlarning"
+  },
+  {
+   "kind": "rule",
+   "page": 72,
+   "evidence": "Chiziqli algoritm, shuningdek, amallarning shartsiz va takrorlanishlarsiz ketma-ket",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "Chiziqli algoritm, shuningdek, amallarning shartsiz va takrorlanishlarsiz ketma-ket"
+  },
+  {
+   "kind": "rule",
+   "page": 77,
+   "evidence": "1. Tarmoqlanuvchi algoritm deb nimaga aytiladi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "1. Tarmoqlanuvchi algoritm deb nimaga aytiladi?"
+  },
+  {
+   "kind": "rule",
+   "page": 77,
+   "evidence": "bajarilishi yoki bajarilmasligini belgilovchi algoritm. Tarmoqlanuvchi algoritmlarda bir yoki",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "rule": "algoritm",
+   "statement": "bajarilishi yoki bajarilmasligini belgilovchi algoritm. Tarmoqlanuvchi algoritmlarda bir yoki"
+  }
+ ]
+}

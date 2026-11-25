@@ -1,0 +1,4705 @@
+{
+ "book": "9-sinf-informatika",
+ "kind": "command",
+ "count": 522,
+ "items": [
+  {
+   "kind": "command",
+   "page": 14,
+   "evidence": "Mantiqiy funksiya deb, argumentlari faqat 0 va 1 qiymatni qabul qiluvchi funksiyaga",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "Mantiqiy funksiya deb, argumentlari faqat 0 va 1 qiymatni qabul qiluvchi funksiyaga"
+  },
+  {
+   "kind": "command",
+   "page": 18,
+   "evidence": "5-bosqichda dasturlash tili yordamida tuzilgan dastur kompyuter xotirasiga kiritiladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "5-bosqichda dasturlash tili yordamida tuzilgan dastur kompyuter xotirasiga kiritiladi."
+  },
+  {
+   "kind": "command",
+   "page": 18,
+   "evidence": "6-bosqichda dastur ishga tushiriladi, natijasi tahlil qilinadi. Dasturning to'g'riligini",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "6-bosqichda dastur ishga tushiriladi, natijasi tahlil qilinadi. Dasturning to'g'riligini"
+  },
+  {
+   "kind": "command",
+   "page": 18,
+   "evidence": "ular bartaraf etiladi. Xatolar muayyan dasturlash tilida dastur yozish qoidalarini buzish bilan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "ular bartaraf etiladi. Xatolar muayyan dasturlash tilida dastur yozish qoidalarini buzish bilan"
+  },
+  {
+   "kind": "command",
+   "page": 24,
+   "evidence": "Belgili axborot modeli tabiiy tilda matn yoki dasturlash tilida dastur, formula (misol uchun,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Belgili axborot modeli tabiiy tilda matn yoki dasturlash tilida dastur, formula (misol uchun,"
+  },
+  {
+   "kind": "command",
+   "page": 25,
+   "evidence": "imkonini beruvchi dastur yoki dasturlari majmui.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "imkonini beruvchi dastur yoki dasturlari majmui."
+  },
+  {
+   "kind": "command",
+   "page": 26,
+   "evidence": "hokazo)ga xos biologik tuzilish, funksiya va",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "hokazo)ga xos biologik tuzilish, funksiya va"
+  },
+  {
+   "kind": "command",
+   "page": 28,
+   "evidence": "Algoritmdagi har bir ko'rsatma yoki buyruq biror",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "Algoritmdagi har bir ko'rsatma yoki buyruq biror"
+  },
+  {
+   "kind": "command",
+   "page": 29,
+   "evidence": "Algoritmda buyruq, ko'rsatma, amal, harakatlar ketma-ketligi bo'lishi mumkin (1-rasm).",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "Algoritmda buyruq, ko'rsatma, amal, harakatlar ketma-ketligi bo'lishi mumkin (1-rasm)."
+  },
+  {
+   "kind": "command",
+   "page": 29,
+   "evidence": "Demak, chekli sondagi ko'rsatma yoki buyruq (amal)lar ketma-ketligi algoritm, bu",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "Demak, chekli sondagi ko'rsatma yoki buyruq (amal)lar ketma-ketligi algoritm, bu"
+  },
+  {
+   "kind": "command",
+   "page": 29,
+   "evidence": "uchun texnik vositadan foydalanilsa, buyruq",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "uchun texnik vositadan foydalanilsa, buyruq"
+  },
+  {
+   "kind": "command",
+   "page": 29,
+   "evidence": "tushunarli bo'lishi lozim. Buyruq yoki ko'rsatmalar ketma-ketligi qanchalik aniq va tushunarli",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Buyruq",
+   "statement": "tushunarli bo'lishi lozim. Buyruq yoki ko'rsatmalar ketma-ketligi qanchalik aniq va tushunarli"
+  },
+  {
+   "kind": "command",
+   "page": 29,
+   "evidence": "belgilangan buyruq yoki ko'rsatmalarni",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "belgilangan buyruq yoki ko'rsatmalarni"
+  },
+  {
+   "kind": "command",
+   "page": 30,
+   "evidence": "qoshiqmi yoki 1 osh qoshiq?), \"dastur ishga tushirilsin\" (qaysi dastur?) kabi ko'rsatmalar har",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "qoshiqmi yoki 1 osh qoshiq?), \"dastur ishga tushirilsin\" (qaysi dastur?) kabi ko'rsatmalar har"
+  },
+  {
+   "kind": "command",
+   "page": 32,
+   "evidence": "har bir ko'rsatma tabiiy tildagi jumlalar, so'zlar orqali buyruq shaklida beriladi. Bunda",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "har bir ko'rsatma tabiiy tildagi jumlalar, so'zlar orqali buyruq shaklida beriladi. Bunda"
+  },
+  {
+   "kind": "command",
+   "page": 33,
+   "evidence": "Blok-sxemalar yo'nalish chiziqlari orqali tutashtirilgan ma'lum buyruq yoki ko'rsatmani aks",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "Blok-sxemalar yo'nalish chiziqlari orqali tutashtirilgan ma'lum buyruq yoki ko'rsatmani aks"
+  },
+  {
+   "kind": "command",
+   "page": 33,
+   "evidence": "(operator bloki)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "operator",
+   "statement": "(operator bloki)"
+  },
+  {
+   "kind": "command",
+   "page": 33,
+   "evidence": "bajarilishi kerak bo'lgan buyruq",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "bajarilishi kerak bo'lgan buyruq"
+  },
+  {
+   "kind": "command",
+   "page": 33,
+   "evidence": "Blokning ichida sikl parametrining",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "Blokning ichida sikl parametrining"
+  },
+  {
+   "kind": "command",
+   "page": 33,
+   "evidence": "Qism dastur bloki",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Qism dastur bloki"
+  },
+  {
+   "kind": "command",
+   "page": 34,
+   "evidence": "5. Algoritmning dastur shaklida ifodalanishi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "5. Algoritmning dastur shaklida ifodalanishi."
+  },
+  {
+   "kind": "command",
+   "page": 34,
+   "evidence": "inson tomonidan dastur yozilishini yanada osonlashtirishdan iborat. Aslida dastur ham",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "inson tomonidan dastur yozilishini yanada osonlashtirishdan iborat. Aslida dastur ham"
+  },
+  {
+   "kind": "command",
+   "page": 35,
+   "evidence": "3. MS Excel dasturida y = x2 + 3 funksiya grafigini hosil qilish algoritmini so'zlar",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "3. MS Excel dasturida y = x2 + 3 funksiya grafigini hosil qilish algoritmini so'zlar"
+  },
+  {
+   "kind": "command",
+   "page": 35,
+   "evidence": "saqla; hujjatni qog'ozga chiqar; dastur va kompyuterni o'chir}.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "saqla; hujjatni qog'ozga chiqar; dastur va kompyuterni o'chir}."
+  },
+  {
+   "kind": "command",
+   "page": 37,
+   "evidence": "tugatish bloki, kiritish/chiqarish bloki hamda funksional (operator) bloki yordamida tuziladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "operator",
+   "statement": "tugatish bloki, kiritish/chiqarish bloki hamda funksional (operator) bloki yordamida tuziladi."
+  },
+  {
+   "kind": "command",
+   "page": 37,
+   "evidence": "Chiziqli tuzilish bir chiziq bo'ylab joylashgan, ketma-ket bajariladigan kо'rsatma (buyruq)lar",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "Chiziqli tuzilish bir chiziq bo'ylab joylashgan, ketma-ket bajariladigan kо'rsatma (buyruq)lar"
+  },
+  {
+   "kind": "command",
+   "page": 38,
+   "evidence": "1. Algoritm uchun quyidagi jadvalda keltirilgan harakat (buyruq)lar to'g'ri tartibini",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "1. Algoritm uchun quyidagi jadvalda keltirilgan harakat (buyruq)lar to'g'ri tartibini"
+  },
+  {
+   "kind": "command",
+   "page": 40,
+   "evidence": "b) a=10 va b=1,5 qiymatlar uchun quyidagi funksiya qiymatini hisoblash algoritmini",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "b) a=10 va b=1,5 qiymatlar uchun quyidagi funksiya qiymatini hisoblash algoritmini"
+  },
+  {
+   "kind": "command",
+   "page": 41,
+   "evidence": "Takrorlanadigan harakat (ko'rsatma)larni amalga oshirish uchun sikl yoki takrorlash",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "Takrorlanadigan harakat (ko'rsatma)larni amalga oshirish uchun sikl yoki takrorlash"
+  },
+  {
+   "kind": "command",
+   "page": 41,
+   "evidence": "so'ngra, agar shart qanoatlantirsa (rost bo'lsa), sikl tanasi bajariladi, aks holda hisoblash",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "so'ngra, agar shart qanoatlantirsa (rost bo'lsa), sikl tanasi bajariladi, aks holda hisoblash"
+  },
+  {
+   "kind": "command",
+   "page": 41,
+   "evidence": "Shart keyin tekshiriluvchi (gacha) takrorlanuvchi algoritmda avval sikl tanasi bajarilib,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "Shart keyin tekshiriluvchi (gacha) takrorlanuvchi algoritmda avval sikl tanasi bajarilib,"
+  },
+  {
+   "kind": "command",
+   "page": 41,
+   "evidence": "so'ngra sikldan chiqish sharti tekshiriladi, ya'ni sikl tanasi qo'yilgan shart bajarilib bo'lguncha",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "so'ngra sikldan chiqish sharti tekshiriladi, ya'ni sikl tanasi qo'yilgan shart bajarilib bo'lguncha"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "toki (shart) sikl",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "toki (shart) sikl"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "guruhi; sikl oxiri",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "guruhi; sikl oxiri"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "bo'lsa), sikl to'xtatiladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "bo'lsa), sikl to'xtatiladi."
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "sikl to'xtatiladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "sikl to'xtatiladi."
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "gacha sikl boshi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "gacha sikl boshi"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "sikl parametrining",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "sikl parametrining"
+  },
+  {
+   "kind": "command",
+   "page": 42,
+   "evidence": "qiymatlariga bog'liq. Bu sikl",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "qiymatlariga bog'liq. Bu sikl"
+  },
+  {
+   "kind": "command",
+   "page": 48,
+   "evidence": "Xo'sh, dastur o'zi nima?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Xo'sh, dastur o'zi nima?"
+  },
+  {
+   "kind": "command",
+   "page": 48,
+   "evidence": "bo'lgan ko'rsatmalarning izchil tartibi. Kompyuter uchun yozilgan dastur chet tiliga o'xshaydi,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "bo'lgan ko'rsatmalarning izchil tartibi. Kompyuter uchun yozilgan dastur chet tiliga o'xshaydi,"
+  },
+  {
+   "kind": "command",
+   "page": 48,
+   "evidence": "25-dars. DASTUR VA DASTURLASH HAQIDA",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "DASTUR",
+   "statement": "25-dars. DASTUR VA DASTURLASH HAQIDA"
+  },
+  {
+   "kind": "command",
+   "page": 48,
+   "evidence": "3. Kompyuter ilovalari dastur hisoblanadimi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. Kompyuter ilovalari dastur hisoblanadimi?"
+  },
+  {
+   "kind": "command",
+   "page": 48,
+   "evidence": "dastur tuzish jarayoni.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur tuzish jarayoni."
+  },
+  {
+   "kind": "command",
+   "page": 48,
+   "evidence": "Dasturchi – dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Dasturchi – dastur"
+  },
+  {
+   "kind": "command",
+   "page": 49,
+   "evidence": "Shuningdek, kontaktlar ro'yxatidan o'tgan shaxs ismiga ko'ra, dastur uning telefon",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Shuningdek, kontaktlar ro'yxatidan o'tgan shaxs ismiga ko'ra, dastur uning telefon"
+  },
+  {
+   "kind": "command",
+   "page": 49,
+   "evidence": "kompyuter uchun dastur tuzish jarayoni.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "kompyuter uchun dastur tuzish jarayoni."
+  },
+  {
+   "kind": "command",
+   "page": 49,
+   "evidence": "1 Dastur nima?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "1 Dastur nima?"
+  },
+  {
+   "kind": "command",
+   "page": 49,
+   "evidence": "5. Dastur asosida ishlaydigan qurilmalarni sanab bering.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "5. Dastur asosida ishlaydigan qurilmalarni sanab bering."
+  },
+  {
+   "kind": "command",
+   "page": 50,
+   "evidence": "dastur kodlarini to'laligicha o'qib, mashina",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur kodlarini to'laligicha o'qib, mashina"
+  },
+  {
+   "kind": "command",
+   "page": 50,
+   "evidence": "dastur yozuvchi til.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur yozuvchi til."
+  },
+  {
+   "kind": "command",
+   "page": 50,
+   "evidence": "Tizimli va amaliy dasturlarni yaratish uchun dasturlash tillaridan foydalaniladi. Dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "Tizimli va amaliy dasturlarni yaratish uchun dasturlash tillaridan foydalaniladi. Dastur"
+  },
+  {
+   "kind": "command",
+   "page": 50,
+   "evidence": "yaratish jarayoni katta hajmga ega bo'lib, dasturlash tillarida dastur yozish shu jarayonning",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "yaratish jarayoni katta hajmga ega bo'lib, dasturlash tillarida dastur yozish shu jarayonning"
+  },
+  {
+   "kind": "command",
+   "page": 50,
+   "evidence": "Birinchi bosqichda dastur uchun talab aniqlanadi. Ushbu jarayonda dasturning qanday",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Birinchi bosqichda dastur uchun talab aniqlanadi. Ushbu jarayonda dasturning qanday"
+  },
+  {
+   "kind": "command",
+   "page": 50,
+   "evidence": "maqsadda qo'llanilishi, kirish va chiqish ma'lumotlari aniqlanadi. Dastur va resurslarni ishlab",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "maqsadda qo'llanilishi, kirish va chiqish ma'lumotlari aniqlanadi. Dastur va resurslarni ishlab"
+  },
+  {
+   "kind": "command",
+   "page": 51,
+   "evidence": "Ikkinchi bosqichda dastur loyihasi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Ikkinchi bosqichda dastur loyihasi"
+  },
+  {
+   "kind": "command",
+   "page": 51,
+   "evidence": "Uchinchi bosqichda dastur kodi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Uchinchi bosqichda dastur kodi"
+  },
+  {
+   "kind": "command",
+   "page": 51,
+   "evidence": "amaliyotga joriy etiladi. Agar dastur aniq",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "amaliyotga joriy etiladi. Agar dastur aniq"
+  },
+  {
+   "kind": "command",
+   "page": 51,
+   "evidence": "dasturga moslanadi. Ushbu dastur bilan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dasturga moslanadi. Ushbu dastur bilan"
+  },
+  {
+   "kind": "command",
+   "page": 51,
+   "evidence": "Dastur kodini mashina kodiga aylantirib",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "Dastur kodini mashina kodiga aylantirib"
+  },
+  {
+   "kind": "command",
+   "page": 51,
+   "evidence": "dastur kodi yoziladi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur kodi yoziladi"
+  },
+  {
+   "kind": "command",
+   "page": 51,
+   "evidence": "dastur qo'llab-quvvatlanadi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur qo'llab-quvvatlanadi"
+  },
+  {
+   "kind": "command",
+   "page": 51,
+   "evidence": "dastur uchun talab aniqlanadi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur uchun talab aniqlanadi"
+  },
+  {
+   "kind": "command",
+   "page": 52,
+   "evidence": "uchun dastur yozuvchi til.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "uchun dastur yozuvchi til."
+  },
+  {
+   "kind": "command",
+   "page": 52,
+   "evidence": "uning yordamida dastur tuzish qiyinchilik",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "uning yordamida dastur tuzish qiyinchilik"
+  },
+  {
+   "kind": "command",
+   "page": 52,
+   "evidence": "Mukammal kutubxonaning mavjudligi. Pythonda dastur tuzish",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Mukammal kutubxonaning mavjudligi. Pythonda dastur tuzish"
+  },
+  {
+   "kind": "command",
+   "page": 52,
+   "evidence": "xаtoliklar aniqlanadi vа dastur testdan o'tkaziladi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "xаtoliklar aniqlanadi vа dastur testdan o'tkaziladi"
+  },
+  {
+   "kind": "command",
+   "page": 52,
+   "evidence": "dastur loyihasi ishlab chiqiladi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur loyihasi ishlab chiqiladi"
+  },
+  {
+   "kind": "command",
+   "page": 52,
+   "evidence": "Interfaol muhit – dastur kodini kiritish, uni",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Interfaol muhit – dastur kodini kiritish, uni"
+  },
+  {
+   "kind": "command",
+   "page": 52,
+   "evidence": "fayl sifatida saqlamasdan turib natijasini",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "fayl",
+   "statement": "fayl sifatida saqlamasdan turib natijasini"
+  },
+  {
+   "kind": "command",
+   "page": 52,
+   "evidence": "Dasturlash muhiti – dastur kodini kiritish,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Dasturlash muhiti – dastur kodini kiritish,"
+  },
+  {
+   "kind": "command",
+   "page": 52,
+   "evidence": "alohida fayl sifatida saqlash va ishga",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "fayl",
+   "statement": "alohida fayl sifatida saqlash va ishga"
+  },
+  {
+   "kind": "command",
+   "page": 52,
+   "evidence": "Operator – dasturlash tili",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Operator",
+   "statement": "Operator – dasturlash tili"
+  },
+  {
+   "kind": "command",
+   "page": 53,
+   "evidence": "Mashhur firmalarning ushbu dasturdan foydalanishi. Python mukammal dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Mashhur firmalarning ushbu dasturdan foydalanishi. Python mukammal dastur"
+  },
+  {
+   "kind": "command",
+   "page": 53,
+   "evidence": "matn muharriri hamda dastur natijasi va xatolarni ko'rsatib turuvchi oynaga ega.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "matn muharriri hamda dastur natijasi va xatolarni ko'rsatib turuvchi oynaga ega."
+  },
+  {
+   "kind": "command",
+   "page": 53,
+   "evidence": "3. O'rnatish. Yuklab olingan o'rnatgich fayl ishga",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "fayl",
+   "statement": "3. O'rnatish. Yuklab olingan o'rnatgich fayl ishga"
+  },
+  {
+   "kind": "command",
+   "page": 53,
+   "evidence": "4. IDLEni ishga tushirish. Dastur xatolarsiz",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "4. IDLEni ishga tushirish. Dastur xatolarsiz"
+  },
+  {
+   "kind": "command",
+   "page": 53,
+   "evidence": "Dastur kodlarini kiritish uchun Python oynasi ochiladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "Dastur kodlarini kiritish uchun Python oynasi ochiladi."
+  },
+  {
+   "kind": "command",
+   "page": 53,
+   "evidence": "IDLEning interfaol muhiti (konsol deb ham yuritiladi) – dastur kodini kiritib, natijasini",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "IDLEning interfaol muhiti (konsol deb ham yuritiladi) – dastur kodini kiritib, natijasini"
+  },
+  {
+   "kind": "command",
+   "page": 53,
+   "evidence": "darhol ko'rish mumkin bo'lgan oyna. Bu muhit dastur buyruqlari vazifalarini o'rganish, kichik",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "darhol ko'rish mumkin bo'lgan oyna. Bu muhit dastur buyruqlari vazifalarini o'rganish, kichik"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "IDLEning dasturlash muhiti – dastur kodini",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "IDLEning dasturlash muhiti – dastur kodini"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "oyna. Dastur natijasi interfaol muhitda chiqariladi. Bu",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "oyna. Dastur natijasi interfaol muhitda chiqariladi. Bu"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "dastur kodini takror-takror yozishga to'g'ri keladi. Uning",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur kodini takror-takror yozishga to'g'ri keladi. Uning"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "yagona kamchiligi – dastur dastlab saqlanadi, undan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "yagona kamchiligi – dastur dastlab saqlanadi, undan"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "yaratishga harakat qilamiz. Buning uchun print() operatoridan foydalanamiz.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "yaratishga harakat qilamiz. Buning uchun print() operatoridan foydalanamiz."
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "print() operatori yordamida o'zgaruvchi qiymatini ekranga chiqarish mumkin.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print() operatori yordamida o'zgaruvchi qiymatini ekranga chiqarish mumkin."
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "dastur kodini yozib va saqlab, undan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur kodini yozib va saqlab, undan"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "IDLEning dasturlash muhitida dastur tuzish",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "IDLEning dasturlash muhitida dastur tuzish"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "ko'rishimiz mumkin. Dastur kodi dasturlash muhitida kiritiladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "ko'rishimiz mumkin. Dastur kodi dasturlash muhitida kiritiladi."
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "3. Dasturlash muhiti oynasida dastur kodi kiritiladi. (2)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. Dasturlash muhiti oynasida dastur kodi kiritiladi. (2)"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "4. File menyusidan Save yoki Save as buyrug'i tanlanadi. Fayl nomini kiritib, Save",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Fayl",
+   "statement": "4. File menyusidan Save yoki Save as buyrug'i tanlanadi. Fayl nomini kiritib, Save"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "tugmachasi orqali dastur saqlanadi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "tugmachasi orqali dastur saqlanadi."
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": ">>> print(\"salom\")",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(\"salom\")"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "print(\"salom\")",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(\"salom\")"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "print — operator (yoki funksiya);",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print — operator (yoki funksiya);"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "IDLEning interfaol muhitida dastur tuzish",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "IDLEning interfaol muhitida dastur tuzish"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "dastur kodini kiritish, natija va xatolarni ko'rishimiz",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur kodini kiritish, natija va xatolarni ko'rishimiz"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "2. >>> belgisidan so'ng dastur kodi kiritiladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "2. >>> belgisidan so'ng dastur kodi kiritiladi."
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "Маsalan, print ('Salom!');",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "Маsalan, print ('Salom!');"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "3. Enter tugmachasini bosib, dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. Enter tugmachasini bosib, dastur"
+  },
+  {
+   "kind": "command",
+   "page": 54,
+   "evidence": "print(chiquvchi ma'lumot)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(chiquvchi ma'lumot)"
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "chiqaruvchi dastur yozing, uni saqlang va natijani ko'ring.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "chiqaruvchi dastur yozing, uni saqlang va natijani ko'ring."
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "3. Python dasturlash tilida yaratilgan dastur va o'yinlar.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. Python dasturlash tilida yaratilgan dastur va o'yinlar."
+  },
+  {
+   "kind": "command",
+   "page": 55,
+   "evidence": "buyruq sintaksisidan foydalaniladi. Shuningdek, Pythonda kodlashning umumiy qabul",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "buyruq sintaksisidan foydalaniladi. Shuningdek, Pythonda kodlashning umumiy qabul"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "O'zgaruvchining qiymatlari dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "O'zgaruvchining qiymatlari dastur"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "maxsus buyruq nomlarini ishlatish mumkin emas;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "maxsus buyruq nomlarini ishlatish mumkin emas;"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "and, as, assert, break, class, continue, def, del, elif, else, except, finally, for, from, global,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "else",
+   "statement": "and, as, assert, break, class, continue, def, del, elif, else, except, finally, for, from, global,"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "if, import, in, is, lambda, nonlocal, not, or, pass, print, raise, return, try, while, with, yield",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if, import, in, is, lambda, nonlocal, not, or, pass, print, raise, return, try, while, with, yield"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "ma'lumotlarni saqlaydigan o'zgaruvchi yoki doimiylardan foydalaniladi. O'zgaruvchilar dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "ma'lumotlarni saqlaydigan o'zgaruvchi yoki doimiylardan foydalaniladi. O'zgaruvchilar dastur"
+  },
+  {
+   "kind": "command",
+   "page": 56,
+   "evidence": "if, for, print, input, class va b.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if, for, print, input, class va b."
+  },
+  {
+   "kind": "command",
+   "page": 57,
+   "evidence": ">>> print(age)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(age)"
+  },
+  {
+   "kind": "command",
+   "page": 57,
+   "evidence": ">>> print(name)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(name)"
+  },
+  {
+   "kind": "command",
+   "page": 57,
+   "evidence": ">>> print(age, grad_age)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(age, grad_age)"
+  },
+  {
+   "kind": "command",
+   "page": 57,
+   "evidence": ">>> print(c)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(c)"
+  },
+  {
+   "kind": "command",
+   "page": 58,
+   "evidence": "yozilgan dastur tarkibida xato uchraydigan bo'lsa, u holda dastur ishga tushmaydi va ekranga",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "yozilgan dastur tarkibida xato uchraydigan bo'lsa, u holda dastur ishga tushmaydi va ekranga"
+  },
+  {
+   "kind": "command",
+   "page": 58,
+   "evidence": "1. Dastur tuzish jarayonida qanday xatoliklar yuzaga kelishi mumkin?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "1. Dastur tuzish jarayonida qanday xatoliklar yuzaga kelishi mumkin?"
+  },
+  {
+   "kind": "command",
+   "page": 58,
+   "evidence": "Dasturlash muhitida dastur kodi yozilib, dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Dasturlash muhitida dastur kodi yozilib, dastur"
+  },
+  {
+   "kind": "command",
+   "page": 58,
+   "evidence": "noto'gri joy ajratilgan va h. k.). Ok tugmachasini bosib, dastur oynasiga qaytiladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "noto'gri joy ajratilgan va h. k.). Ok tugmachasini bosib, dastur oynasiga qaytiladi."
+  },
+  {
+   "kind": "command",
+   "page": 58,
+   "evidence": "(masalan, print o'rniga pront yozilgan) (1).",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "(masalan, print o'rniga pront yozilgan) (1)."
+  },
+  {
+   "kind": "command",
+   "page": 59,
+   "evidence": "Katta yoki kichik harflar. Agar dasturda bir vaqtda print va Print so'zlari ishlatilsa,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "Katta yoki kichik harflar. Agar dasturda bir vaqtda print va Print so'zlari ishlatilsa,"
+  },
+  {
+   "kind": "command",
+   "page": 59,
+   "evidence": "Phyton bu qanday buyruq ekanligini tushunmaydi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "Phyton bu qanday buyruq ekanligini tushunmaydi."
+  },
+  {
+   "kind": "command",
+   "page": 59,
+   "evidence": ">>> print(c)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(c)"
+  },
+  {
+   "kind": "command",
+   "page": 59,
+   "evidence": ">>> print(\"Ahmadning yoshi:\")",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(\"Ahmadning yoshi:\")"
+  },
+  {
+   "kind": "command",
+   "page": 59,
+   "evidence": ">>> print(ag)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(ag)"
+  },
+  {
+   "kind": "command",
+   "page": 59,
+   "evidence": "3. Dasturlash muhitida xatolik ko'rsatilgan satrga o'tib, noto'g'ri ko'rsatilgan buyruq",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "buyruq",
+   "statement": "3. Dasturlash muhitida xatolik ko'rsatilgan satrga o'tib, noto'g'ri ko'rsatilgan buyruq"
+  },
+  {
+   "kind": "command",
+   "page": 60,
+   "evidence": "mo'ljallangan dastur esa matnlar bilan ish ko'radi. Sonlar natural, butun va haqiqiy sonlarga",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "mo'ljallangan dastur esa matnlar bilan ish ko'radi. Sonlar natural, butun va haqiqiy sonlarga"
+  },
+  {
+   "kind": "command",
+   "page": 60,
+   "evidence": ">>> print(\"Ahmadning yoshi:')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(\"Ahmadning yoshi:')"
+  },
+  {
+   "kind": "command",
+   "page": 60,
+   "evidence": ">>> print(age)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(age)"
+  },
+  {
+   "kind": "command",
+   "page": 60,
+   "evidence": ">>> print(\"Ahmadning yoshi:\")",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(\"Ahmadning yoshi:\")"
+  },
+  {
+   "kind": "command",
+   "page": 60,
+   "evidence": ">>> print(\"O'qishni tamomlagan yili:\")",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(\"O'qishni tamomlagan yili:\")"
+  },
+  {
+   "kind": "command",
+   "page": 60,
+   "evidence": ">>> print(grad_year)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(grad_year)"
+  },
+  {
+   "kind": "command",
+   "page": 61,
+   "evidence": "foydalaniladi. input() operatori yordamida kiritilgan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "foydalaniladi. input() operatori yordamida kiritilgan"
+  },
+  {
+   "kind": "command",
+   "page": 61,
+   "evidence": ">>> age=input('Enter your age:')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": ">>> age=input('Enter your age:')"
+  },
+  {
+   "kind": "command",
+   "page": 61,
+   "evidence": ">>> print(age + 1)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(age + 1)"
+  },
+  {
+   "kind": "command",
+   "page": 61,
+   "evidence": "print(age+1)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(age+1)"
+  },
+  {
+   "kind": "command",
+   "page": 61,
+   "evidence": ">>> print(int(age) + 1)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(int(age) + 1)"
+  },
+  {
+   "kind": "command",
+   "page": 61,
+   "evidence": "Butun son turidagi ma'lumotlarni kiritish uchun int(input()) ko'rinishida ishlatish lozim.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "Butun son turidagi ma'lumotlarni kiritish uchun int(input()) ko'rinishida ishlatish lozim."
+  },
+  {
+   "kind": "command",
+   "page": 61,
+   "evidence": "input(kiruvchi ma'lumot)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "input(kiruvchi ma'lumot)"
+  },
+  {
+   "kind": "command",
+   "page": 61,
+   "evidence": "input — operator (yoki funksiya);",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "input — operator (yoki funksiya);"
+  },
+  {
+   "kind": "command",
+   "page": 62,
+   "evidence": ">>> print(type(a))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(type(a))"
+  },
+  {
+   "kind": "command",
+   "page": 62,
+   "evidence": ">>> print(type(b))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(type(b))"
+  },
+  {
+   "kind": "command",
+   "page": 62,
+   "evidence": ">>> print(type(name))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(type(name))"
+  },
+  {
+   "kind": "command",
+   "page": 62,
+   "evidence": ">>> print(type(parol))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(type(parol))"
+  },
+  {
+   "kind": "command",
+   "page": 62,
+   "evidence": "3. O'zgaruvchi uchun qiymat kiritilganda, uning turini aniqlovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. O'zgaruvchi uchun qiymat kiritilganda, uning turini aniqlovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 63,
+   "evidence": "2. MS Excel dasturida y = x2 + 3 funksiya grafigini hosil qilish algoritmini so'zlar",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "2. MS Excel dasturida y = x2 + 3 funksiya grafigini hosil qilish algoritmini so'zlar"
+  },
+  {
+   "kind": "command",
+   "page": 64,
+   "evidence": "print(7+5) # 12",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(7+5) # 12"
+  },
+  {
+   "kind": "command",
+   "page": 64,
+   "evidence": "print(7-5) # 2",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(7-5) # 2"
+  },
+  {
+   "kind": "command",
+   "page": 64,
+   "evidence": "print(7*5) # 35",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(7*5) # 35"
+  },
+  {
+   "kind": "command",
+   "page": 64,
+   "evidence": "print(7/5) # 1.4",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(7/5) # 1.4"
+  },
+  {
+   "kind": "command",
+   "page": 64,
+   "evidence": "print(7//5) # 1",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(7//5) # 1"
+  },
+  {
+   "kind": "command",
+   "page": 64,
+   "evidence": "print(7%5) # 2",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(7%5) # 2"
+  },
+  {
+   "kind": "command",
+   "page": 64,
+   "evidence": "print(5**2) # 25",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(5**2) # 25"
+  },
+  {
+   "kind": "command",
+   "page": 64,
+   "evidence": "Dastur tuzish jarayonida tez-tez foydalaniladigan amallardan biri bu – o'zgaruvchini",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "Dastur tuzish jarayonida tez-tez foydalaniladigan amallardan biri bu – o'zgaruvchini"
+  },
+  {
+   "kind": "command",
+   "page": 64,
+   "evidence": ">>> print('Enter a 4-digit number')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print('Enter a 4-digit number')"
+  },
+  {
+   "kind": "command",
+   "page": 64,
+   "evidence": ">>> x=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": ">>> x=int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 64,
+   "evidence": ">>> print(c, '-multiply the first and last digit of the",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(c, '-multiply the first and last digit of the"
+  },
+  {
+   "kind": "command",
+   "page": 65,
+   "evidence": ">>> a=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": ">>> a=int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 65,
+   "evidence": ">>> print(b, 'km' , c, 'm', d, 'cm', a, 'mm')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(b, 'km' , c, 'm', d, 'cm', a, 'mm')"
+  },
+  {
+   "kind": "command",
+   "page": 65,
+   "evidence": "quyidagi topshiriqlar uchun dastur tuzing:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "quyidagi topshiriqlar uchun dastur tuzing:"
+  },
+  {
+   "kind": "command",
+   "page": 65,
+   "evidence": "tomonidan kiritiladigan hol uchun dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "tomonidan kiritiladigan hol uchun dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 66,
+   "evidence": "6. Qisqartirilgan amallarni qo'llagan holda, quyidagi dastur natijasini chiqaring.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "6. Qisqartirilgan amallarni qo'llagan holda, quyidagi dastur natijasini chiqaring."
+  },
+  {
+   "kind": "command",
+   "page": 66,
+   "evidence": "a=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "a=int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 66,
+   "evidence": "b=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "b=int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 66,
+   "evidence": "c=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "c=int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 66,
+   "evidence": "Python matn va uning qismlari bilan ishlash uchun eng qulay dastur hisoblanib, uning",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Python matn va uning qismlari bilan ishlash uchun eng qulay dastur hisoblanib, uning"
+  },
+  {
+   "kind": "command",
+   "page": 67,
+   "evidence": ">>> print(c)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(c)"
+  },
+  {
+   "kind": "command",
+   "page": 67,
+   "evidence": ">>> print(a * 10)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(a * 10)"
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": "2. Satr uzunligi qaysi funksiya yordamida aniqlanadi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "2. Satr uzunligi qaysi funksiya yordamida aniqlanadi?"
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": "\"Меn 9-sinf o'quvchisi – Dilshodman\" satrini chiqaruvchi dastur chizing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "\"Меn 9-sinf o'quvchisi – Dilshodman\" satrini chiqaruvchi dastur chizing."
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": ">>> print(\"Good morning.\\nWelcome!\")",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(\"Good morning.\\nWelcome!\")"
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": ">>> print('*' * 12)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print('*' * 12)"
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": ">>> print('*' * 4 + ' ' * 4 + '*' * 4)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print('*' * 4 + ' ' * 4 + '*' * 4)"
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": ">>> print('*' * 1 + ' ' * 10 + '*' * 1)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print('*' * 1 + ' ' * 10 + '*' * 1)"
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": "1. \"GULTOJIXO'ROZ\" so'zidan qism so'zlar ajratuvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. \"GULTOJIXO'ROZ\" so'zidan qism so'zlar ajratuvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": "2. TUZAMAN, PYTHON, DASTUR, TILIDA, MEN. Ushbu so'zlardan jumla tuzuvchi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "DASTUR",
+   "statement": "2. TUZAMAN, PYTHON, DASTUR, TILIDA, MEN. Ushbu so'zlardan jumla tuzuvchi"
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": "dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 68,
+   "evidence": "3. Foydalanuvchi tomonidan kiritilgan matn uzunligini aniqlovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. Foydalanuvchi tomonidan kiritilgan matn uzunligini aniqlovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "end va sep print() funksiyasining",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "end va sep print() funksiyasining"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "38-dars. PYTHONDA OPERATOR VA IFODALAR",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "OPERATOR",
+   "statement": "38-dars. PYTHONDA OPERATOR VA IFODALAR"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "Avvalgi darslarimizda input() va print() operatorlari yordamida ma'lumotlarni dasturga",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "Avvalgi darslarimizda input() va print() operatorlari yordamida ma'lumotlarni dasturga"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "input() va print() operatorlarining boshqa ish usullari bilan tanishasiz.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "input() va print() operatorlarining boshqa ish usullari bilan tanishasiz."
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "split() usuli input() operatori orqali kiritilgan satrli ma'lumotlarni ajratuvchi belgi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "split() usuli input() operatori orqali kiritilgan satrli ma'lumotlarni ajratuvchi belgi"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "print() ma'lumotlarni ekranga chiqarish yoki faylga yozish vazifasini bajaradi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print() ma'lumotlarni ekranga chiqarish yoki faylga yozish vazifasini bajaradi."
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "mumkin. Buning uchun print() operatorining to'liq sintaksisidan foydalanish mumkin.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "mumkin. Buning uchun print() operatorining to'liq sintaksisidan foydalanish mumkin."
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "1. input() operatori qanday vazifa bajaradi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "1. input() operatori qanday vazifa bajaradi?"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "2. print() operatori qanday vazifa bajaradi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "2. print() operatori qanday vazifa bajaradi?"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": ">>> a=input().split()",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": ">>> a=input().split()"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": ">>> a=input().split(';')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": ">>> a=input().split(';')"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": ">>> print(a)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(a)"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": ">>> print(a,b,c, sep='+')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(a,b,c, sep='+')"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": ">>> print(a,b,c, sep='\\n')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(a,b,c, sep='\\n')"
+  },
+  {
+   "kind": "command",
+   "page": 69,
+   "evidence": "split — operator (yoki funksiya);",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "operator",
+   "statement": "split — operator (yoki funksiya);"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": ">>> print(a,b,c, sep='-', end='.')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(a,b,c, sep='-', end='.')"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": ">>> a=input().split('+')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": ">>> a=input().split('+')"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": ">>> print(b, end=';')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(b, end=';')"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "qanday dastur tuzishi lozim?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "qanday dastur tuzishi lozim?"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "berildi. U qanday dastur tuzishi lozim?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "berildi. U qanday dastur tuzishi lozim?"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "1. input() operatorining qanday usuli mavjud?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "1. input() operatorining qanday usuli mavjud?"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "2. print()operatorining end='\\n' argumenti nima maqsadda ishlatiladi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "2. print()operatorining end='\\n' argumenti nima maqsadda ishlatiladi?"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "3. print() operatorining sep argumenti nima maqsadda ishlatiladi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "3. print() operatorining sep argumenti nima maqsadda ishlatiladi?"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "4. input()operatorining split() usuli nima maqsadda ishlatiladi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "4. input()operatorining split() usuli nima maqsadda ishlatiladi?"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "n = input(\"Enter number: k(0<k<9999)\")",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "n = input(\"Enter number: k(0<k<9999)\")"
+  },
+  {
+   "kind": "command",
+   "page": 70,
+   "evidence": "print(\"Result:\", d1 + d2 + d3 + d4)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(\"Result:\", d1 + d2 + d3 + d4)"
+  },
+  {
+   "kind": "command",
+   "page": 71,
+   "evidence": "uchun dastur tuzing:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "uchun dastur tuzing:"
+  },
+  {
+   "kind": "command",
+   "page": 71,
+   "evidence": "uchun dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "uchun dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 71,
+   "evidence": "2. Chiziqli dastur deganda nimani tushunasiz?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "2. Chiziqli dastur deganda nimani tushunasiz?"
+  },
+  {
+   "kind": "command",
+   "page": 72,
+   "evidence": "a=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "a=int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 72,
+   "evidence": "b=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "b=int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 72,
+   "evidence": "1. Chiziqli dastur nima?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. Chiziqli dastur nima?"
+  },
+  {
+   "kind": "command",
+   "page": 73,
+   "evidence": "a=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "a=int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 73,
+   "evidence": "r=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "r=int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 73,
+   "evidence": "keluvchi sonni ekranga chiqaruvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "keluvchi sonni ekranga chiqaruvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 73,
+   "evidence": "d) n va k kattaliklar foydalanuvchi tomonidan kiritiladigan hol uchun dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "d) n va k kattaliklar foydalanuvchi tomonidan kiritiladigan hol uchun dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 74,
+   "evidence": "Taqqoslash amallari– dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Taqqoslash amallari– dastur"
+  },
+  {
+   "kind": "command",
+   "page": 75,
+   "evidence": "Dastur tuzish jarayonida murakkab shartli ifodalarni yozish uchun mantiqiy amallardan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "Dastur tuzish jarayonida murakkab shartli ifodalarni yozish uchun mantiqiy amallardan"
+  },
+  {
+   "kind": "command",
+   "page": 75,
+   "evidence": "Misol: Lolaning tug'ilgan kuni – 15 mart. Ushbu dastur mantiqiy amallar yordamida",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Misol: Lolaning tug'ilgan kuni – 15 mart. Ushbu dastur mantiqiy amallar yordamida"
+  },
+  {
+   "kind": "command",
+   "page": 76,
+   "evidence": "1. Dastur tuzish jarayonida qarorlar nimaga asoslanib qabul qilinadi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "1. Dastur tuzish jarayonida qarorlar nimaga asoslanib qabul qilinadi?"
+  },
+  {
+   "kind": "command",
+   "page": 77,
+   "evidence": "uchun dastur tuzing va natijasini oling:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "uchun dastur tuzing va natijasini oling:"
+  },
+  {
+   "kind": "command",
+   "page": 77,
+   "evidence": "4. Mantiqiy ifodalar qiymatini aniqlash uchun dastur tuzing va natijasini oling:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "4. Mantiqiy ifodalar qiymatini aniqlash uchun dastur tuzing va natijasini oling:"
+  },
+  {
+   "kind": "command",
+   "page": 77,
+   "evidence": "DASTURLASH. IF…ELSE OPERATORI",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "IF",
+   "statement": "DASTURLASH. IF…ELSE OPERATORI"
+  },
+  {
+   "kind": "command",
+   "page": 78,
+   "evidence": "age=int(input ('Enter",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "age=int(input ('Enter"
+  },
+  {
+   "kind": "command",
+   "page": 78,
+   "evidence": "if shartli o'tish operatori",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if shartli o'tish operatori"
+  },
+  {
+   "kind": "command",
+   "page": 78,
+   "evidence": "if operatori tarkibidagi shart True (rost) qiymat qaytarsa, buyruqlar_bloki bajariladi. Agar",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if operatori tarkibidagi shart True (rost) qiymat qaytarsa, buyruqlar_bloki bajariladi. Agar"
+  },
+  {
+   "kind": "command",
+   "page": 78,
+   "evidence": "buyruqlar_bloki if operatoridan keyingi satrda xat boshidan 4 ta probel qoldirib, keyin",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "buyruqlar_bloki if operatoridan keyingi satrda xat boshidan 4 ta probel qoldirib, keyin"
+  },
+  {
+   "kind": "command",
+   "page": 78,
+   "evidence": "if operatori– faqat berilgan shart",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if operatori– faqat berilgan shart"
+  },
+  {
+   "kind": "command",
+   "page": 78,
+   "evidence": "shartli operator.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "operator",
+   "statement": "shartli operator."
+  },
+  {
+   "kind": "command",
+   "page": 78,
+   "evidence": "if operatori bilan birga else buyrug'ini ham",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if operatori bilan birga else buyrug'ini ham"
+  },
+  {
+   "kind": "command",
+   "page": 78,
+   "evidence": "if-else shartli o'tish operatori",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if-else shartli o'tish operatori"
+  },
+  {
+   "kind": "command",
+   "page": 78,
+   "evidence": "45-dars. TARMOQLANUVCHI ALGORITMLARNI DASTURLASH. IF... ELSE OPERATORI",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "IF",
+   "statement": "45-dars. TARMOQLANUVCHI ALGORITMLARNI DASTURLASH. IF... ELSE OPERATORI"
+  },
+  {
+   "kind": "command",
+   "page": 78,
+   "evidence": "x = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "x = int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 79,
+   "evidence": "3. Dastur tuzish jarayonida shart tekshirish nima uchun kerak?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "3. Dastur tuzish jarayonida shart tekshirish nima uchun kerak?"
+  },
+  {
+   "kind": "command",
+   "page": 79,
+   "evidence": "1. Kiritilgan а soni musbat yoki manfiy ekanligini aniqlovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. Kiritilgan а soni musbat yoki manfiy ekanligini aniqlovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 79,
+   "evidence": "2. Kiritilgan а soni toq yoki juft ekanligini aniqlovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "2. Kiritilgan а soni toq yoki juft ekanligini aniqlovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 79,
+   "evidence": "3. Tomonlari a va b ga teng to'g'ri to'rtburchak kvadrat ekanligini aniqlovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. Tomonlari a va b ga teng to'g'ri to'rtburchak kvadrat ekanligini aniqlovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 79,
+   "evidence": "4. Kiritilgan a soni to'rt xonali son ekanligini aniqlovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "4. Kiritilgan a soni to'rt xonali son ekanligini aniqlovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 79,
+   "evidence": "dastur tuzing va natijani chiqaring.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur tuzing va natijani chiqaring."
+  },
+  {
+   "kind": "command",
+   "page": 79,
+   "evidence": "a=int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "a=int(input ())"
+  },
+  {
+   "kind": "command",
+   "page": 79,
+   "evidence": "almashtiruvchi, aks holda b ni o'zgarishsiz qoldiruvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "almashtiruvchi, aks holda b ni o'zgarishsiz qoldiruvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 79,
+   "evidence": "aniqlovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "aniqlovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 79,
+   "evidence": "yig'indisini hisoblovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "yig'indisini hisoblovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 79,
+   "evidence": "dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 80,
+   "evidence": "else va if so'zlarining kombinatsiyasi bo'lib,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "else",
+   "statement": "else va if so'zlarining kombinatsiyasi bo'lib,"
+  },
+  {
+   "kind": "command",
+   "page": 80,
+   "evidence": "ketma-ketligini bajaradigan if ning",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "ketma-ketligini bajaradigan if ning"
+  },
+  {
+   "kind": "command",
+   "page": 80,
+   "evidence": "a=int(input('a='))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "a=int(input('a='))"
+  },
+  {
+   "kind": "command",
+   "page": 80,
+   "evidence": "b=int(input('b='))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "b=int(input('b='))"
+  },
+  {
+   "kind": "command",
+   "page": 80,
+   "evidence": "amal=input('add/sub/mul/div:')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "amal=input('add/sub/mul/div:')"
+  },
+  {
+   "kind": "command",
+   "page": 80,
+   "evidence": "if amal=='add':",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if amal=='add':"
+  },
+  {
+   "kind": "command",
+   "page": 80,
+   "evidence": "print('Result = ', c)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Result = ', c)"
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "if shartli o'tish operatori tarkibida boshqa if shartli o'tish operatori mavjud bo'lishi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if shartli o'tish operatori tarkibida boshqa if shartli o'tish operatori mavjud bo'lishi"
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "result= int(input('Natijani kiriting(0-5 bahoda):'))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "result= int(input('Natijani kiriting(0-5 bahoda):'))"
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "if result>=3:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if result>=3:"
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "print('Imtihondan o\\'tdingiz!')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Imtihondan o\\'tdingiz!')"
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "if result>=5:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if result>=5:"
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "print('Eng yuqori baho!')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Eng yuqori baho!')"
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "1. Ikki xonali sonning raqamlari toq ekanligini aniqlovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. Ikki xonali sonning raqamlari toq ekanligini aniqlovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "2. Uch xonali sonda bir xil raqamlar mavjudligini aniqlovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "2. Uch xonali sonda bir xil raqamlar mavjudligini aniqlovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "3. a va b sondan qaysi biri juft ekanligini aniqlovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. a va b sondan qaysi biri juft ekanligini aniqlovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "4. 3 ta butun son kiritildi. Qaysi biri juft ekanligini aniqlovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "4. 3 ta butun son kiritildi. Qaysi biri juft ekanligini aniqlovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "3. Ichma-ich joylashgan shartlarda ikkala if operatori bir chiziqda joylashsa, dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "3. Ichma-ich joylashgan shartlarda ikkala if operatori bir chiziqda joylashsa, dastur"
+  },
+  {
+   "kind": "command",
+   "page": 81,
+   "evidence": "Ichma-ich joylashgan if shartli o'tish operatori",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "Ichma-ich joylashgan if shartli o'tish operatori"
+  },
+  {
+   "kind": "command",
+   "page": 82,
+   "evidence": "aniqlovchi dastur tuzing",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "aniqlovchi dastur tuzing"
+  },
+  {
+   "kind": "command",
+   "page": 82,
+   "evidence": "3. Ikkita a va b son berilgan. Dastlab kattasini, keyin esa kichigini chiqaruvchi dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. Ikkita a va b son berilgan. Dastlab kattasini, keyin esa kichigini chiqaruvchi dastur"
+  },
+  {
+   "kind": "command",
+   "page": 82,
+   "evidence": "chiquvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "chiquvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 82,
+   "evidence": "6. Hafta raqami 1–7 oraliqda kiritilganda, hafta kunini ekranga chiqaruvchi dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "6. Hafta raqami 1–7 oraliqda kiritilganda, hafta kunini ekranga chiqaruvchi dastur"
+  },
+  {
+   "kind": "command",
+   "page": 82,
+   "evidence": "son birinchisidan katta bo'lsa, 2 ni, agar ikkalasi teng bo'lsa, 0 ni chiqaruvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "son birinchisidan katta bo'lsa, 2 ni, agar ikkalasi teng bo'lsa, 0 ni chiqaruvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 82,
+   "evidence": "a=int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "a=int(input ())"
+  },
+  {
+   "kind": "command",
+   "page": 82,
+   "evidence": "b=int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "b=int(input ())"
+  },
+  {
+   "kind": "command",
+   "page": 82,
+   "evidence": "c=int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "c=int(input ())"
+  },
+  {
+   "kind": "command",
+   "page": 83,
+   "evidence": "ALGORITMLARNI DASTURLASH. FOR OPERATORI",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "FOR",
+   "statement": "ALGORITMLARNI DASTURLASH. FOR OPERATORI"
+  },
+  {
+   "kind": "command",
+   "page": 83,
+   "evidence": "masalalarni dasturlashda sikl operatorlaridan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "masalalarni dasturlashda sikl operatorlaridan"
+  },
+  {
+   "kind": "command",
+   "page": 83,
+   "evidence": "n marta yozishdan ko'ra, bitta kod blokida n ta sonni tekshirish uchun sikl operatorlaridan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "n marta yozishdan ko'ra, bitta kod blokida n ta sonni tekshirish uchun sikl operatorlaridan"
+  },
+  {
+   "kind": "command",
+   "page": 83,
+   "evidence": "foydalangan afzal. Sikl operatorlari kodning takrorlanadigan buyruqlari uchun xizmat qiladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Sikl",
+   "statement": "foydalangan afzal. Sikl operatorlari kodning takrorlanadigan buyruqlari uchun xizmat qiladi."
+  },
+  {
+   "kind": "command",
+   "page": 83,
+   "evidence": "Sikl operatorlari turlari",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Sikl",
+   "statement": "Sikl operatorlari turlari"
+  },
+  {
+   "kind": "command",
+   "page": 83,
+   "evidence": "for sikl operatori",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for sikl operatori"
+  },
+  {
+   "kind": "command",
+   "page": 83,
+   "evidence": "for sikli – hisoblagichli (count-",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for sikli – hisoblagichli (count-"
+  },
+  {
+   "kind": "command",
+   "page": 83,
+   "evidence": "controlled) sikl. U faqat takrorlanishlar",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "controlled) sikl. U faqat takrorlanishlar"
+  },
+  {
+   "kind": "command",
+   "page": 83,
+   "evidence": "Sikl operatorlari",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Sikl",
+   "statement": "Sikl operatorlari"
+  },
+  {
+   "kind": "command",
+   "page": 83,
+   "evidence": "for i in range(start, stop, step):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for i in range(start, stop, step):"
+  },
+  {
+   "kind": "command",
+   "page": 84,
+   "evidence": "for i in range(start1, stop1, step1):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for i in range(start1, stop1, step1):"
+  },
+  {
+   "kind": "command",
+   "page": 84,
+   "evidence": "for j in range(start2, stop2, step2):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for j in range(start2, stop2, step2):"
+  },
+  {
+   "kind": "command",
+   "page": 84,
+   "evidence": "i – 1-sikl takrorlanishlari soni;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "i – 1-sikl takrorlanishlari soni;"
+  },
+  {
+   "kind": "command",
+   "page": 84,
+   "evidence": "j – 2-sikl takrorlanishlari soni;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "j – 2-sikl takrorlanishlari soni;"
+  },
+  {
+   "kind": "command",
+   "page": 84,
+   "evidence": "for i in range(0,11,2):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for i in range(0,11,2):"
+  },
+  {
+   "kind": "command",
+   "page": 84,
+   "evidence": "print(i, end=';')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(i, end=';')"
+  },
+  {
+   "kind": "command",
+   "page": 84,
+   "evidence": "for i in range(102):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for i in range(102):"
+  },
+  {
+   "kind": "command",
+   "page": 84,
+   "evidence": "for i in range(10,0,-1):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for i in range(10,0,-1):"
+  },
+  {
+   "kind": "command",
+   "page": 84,
+   "evidence": "49-50-dars. TARMOQLANUVCHI ALGORITMLARNI DASTURLASH. FOR OPERATORI",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "FOR",
+   "statement": "49-50-dars. TARMOQLANUVCHI ALGORITMLARNI DASTURLASH. FOR OPERATORI"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "ichki sikl bajarilib, natijani chiqardi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "ichki sikl bajarilib, natijani chiqardi."
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "for i in range(1,n+1):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for i in range(1,n+1):"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "for j in range(1,n+1):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for j in range(1,n+1):"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "print(i,'x', j,'=', i*j)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(i,'x', j,'=', i*j)"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "1. a va b sonlar berilgan. a dan b gacha bо'lgan barcha sonlarni chiqaruvchi dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. a va b sonlar berilgan. a dan b gacha bо'lgan barcha sonlarni chiqaruvchi dastur"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "3. 1 dan 10 gacha bо'lgan natural sonlar kvadratlarini chiqaruvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. 1 dan 10 gacha bо'lgan natural sonlar kvadratlarini chiqaruvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "4. 1 dan 10 gacha bо'lgan natural sonlar yig'indisini chiqaruvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "4. 1 dan 10 gacha bо'lgan natural sonlar yig'indisini chiqaruvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "1. Qaysi operator Python dasturlash tilida hisoblagich ko'rinishida ishlaydi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "operator",
+   "statement": "1. Qaysi operator Python dasturlash tilida hisoblagich ko'rinishida ishlaydi?"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "2. Hisoblagich ko'rinishida ishlovchi sikl operatorining sintaksisi qanday bo'ladi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "2. Hisoblagich ko'rinishida ishlovchi sikl operatorining sintaksisi qanday bo'ladi?"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "4. Qachon hisoblagich ko'rinishidagi sikl operatorlaridan foydalanib bo'lmaydi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "4. Qachon hisoblagich ko'rinishidagi sikl operatorlaridan foydalanib bo'lmaydi?"
+  },
+  {
+   "kind": "command",
+   "page": 85,
+   "evidence": "5. Ichma-ich joylashgan sikllarda ikkala for operatori bir chiziqda joylashsa, dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "5. Ichma-ich joylashgan sikllarda ikkala for operatori bir chiziqda joylashsa, dastur"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "x = int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "x = int(input ())"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "n = int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "n = int(input ())"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "for i in range(n):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for i in range(n):"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "2. 1 dan n gacha bо'lgan natural sonlar kvadratlari yig'indisini aniqlovchi dastur yozing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "2. 1 dan n gacha bо'lgan natural sonlar kvadratlari yig'indisini aniqlovchi dastur yozing."
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "3. n>=2 shartni qanoatlantiruvchi n soni berilgan. Ushbu ifodani hisoblovchi dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. n>=2 shartni qanoatlantiruvchi n soni berilgan. Ushbu ifodani hisoblovchi dastur"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "4. Bir nechta son berilgan. Ular orasida qancha 2 soni bor ekanligini aniqlovchi dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "4. Bir nechta son berilgan. Ular orasida qancha 2 soni bor ekanligini aniqlovchi dastur"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "6. n ta uchburchakni ekranga chiqaruvchi dastur tuzing. n –1 dan 9",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "6. n ta uchburchakni ekranga chiqaruvchi dastur tuzing. n –1 dan 9"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "1. for i in range(487):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "1. for i in range(487):"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "2. for i in range(2,89):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "2. for i in range(2,89):"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "3. for i in range(-17,15,4):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "3. for i in range(-17,15,4):"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "cms='dastur'",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "cms='dastur'"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "4. for i in range(-58,0):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "4. for i in range(-58,0):"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "5. for i in range(73,161,2):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "5. for i in range(73,161,2):"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "6. for i in range(100,1982):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "6. for i in range(100,1982):"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "7. for i in range(1874,21):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "7. for i in range(1874,21):"
+  },
+  {
+   "kind": "command",
+   "page": 86,
+   "evidence": "8. for i in range(-21,21,5):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "8. for i in range(-21,21,5):"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "1. Butun son kiritilgan vaqtda sondan avval va keyin keluvchi sonni chiqaruvchi dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. Butun son kiritilgan vaqtda sondan avval va keyin keluvchi sonni chiqaruvchi dastur"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "tuzing. Dastur natijasi quyidagicha bo'lishi lozim.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "tuzing. Dastur natijasi quyidagicha bo'lishi lozim."
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "6. Ismingizni kiritganda quyidagi xabarni chiqaruvchi dasturni tuzing. Dastur tuzishda",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "6. Ismingizni kiritganda quyidagi xabarni chiqaruvchi dasturni tuzing. Dastur tuzishda"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "print() operatorining end() usulidan foydalaning.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print() operatorining end() usulidan foydalaning."
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "DASTURLASH. WHILE OPERATORI",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "WHILE",
+   "statement": "DASTURLASH. WHILE OPERATORI"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "for sikl operatorini avvaldan takrorlanishlari soni aniq bo'lgan masalalarni yechish",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for sikl operatorini avvaldan takrorlanishlari soni aniq bo'lgan masalalarni yechish"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "bo'lmaydi. Faqatgina shart tekshirish orqali sikl davom etishi yoki to'xtashi kerakligi haqida",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "bo'lmaydi. Faqatgina shart tekshirish orqali sikl davom etishi yoki to'xtashi kerakligi haqida"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "xulosa qilish uchun while sikl operatoridan foydalangan ma'qul.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "while",
+   "statement": "xulosa qilish uchun while sikl operatoridan foydalangan ma'qul."
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "while sikl operatori",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "while",
+   "statement": "while sikl operatori"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "while sikl operatori shart ifodasi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "while",
+   "statement": "while sikl operatori shart ifodasi"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "sikl o'z ishini to'xtatadi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "sikl o'z ishini to'xtatadi."
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "while shart ifodasi:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "while",
+   "statement": "while shart ifodasi:"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "shart ifodasi – sikl sharti;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "shart ifodasi – sikl sharti;"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "sikl tanasi – bajarilishi kerak bo'lgan buyruqlar.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "sikl tanasi – bajarilishi kerak bo'lgan buyruqlar."
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "while sikli – berilgan shart rost bo'lgan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "while",
+   "statement": "while sikli – berilgan shart rost bo'lgan"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "holda sikl tanasi bajariladigan sikl turi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "holda sikl tanasi bajariladigan sikl turi."
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "Agar sikl boshida shart bajarilmasa, u",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "Agar sikl boshida shart bajarilmasa, u"
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "holda sikl ishga tushmaydi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "holda sikl ishga tushmaydi."
+  },
+  {
+   "kind": "command",
+   "page": 87,
+   "evidence": "2. while sikli qanday ishlaydi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "while",
+   "statement": "2. while sikli qanday ishlaydi?"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "while answer == 'ha':",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "while",
+   "statement": "while answer == 'ha':"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "print('Foydalanishingiz mumkin')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Foydalanishingiz mumkin')"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "res=input('Ushbu dasturdan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "res=input('Ushbu dasturdan"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "print('Marhamat.')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Marhamat.')"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "n=int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "n=int(input ())"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "print('1*...*',n,'=',p)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('1*...*',n,'=',p)"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "Cheksiz sikl",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "Cheksiz sikl"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "bajarilsa (True qiymat qaytarsa), sikl hech qachon",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "bajarilsa (True qiymat qaytarsa), sikl hech qachon"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "Cheksiz sikl yaratish juda ham oson bo'lib,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "Cheksiz sikl yaratish juda ham oson bo'lib,"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "res=input('So\\'z kiriting:')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "res=input('So\\'z kiriting:')"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "print('davom eting')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('davom eting')"
+  },
+  {
+   "kind": "command",
+   "page": 88,
+   "evidence": "53-dars. TARMOQLANUVCHI ALGORITMLARNI DASTURLASH. WHILE OPERATORI",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "WHILE",
+   "statement": "53-dars. TARMOQLANUVCHI ALGORITMLARNI DASTURLASH. WHILE OPERATORI"
+  },
+  {
+   "kind": "command",
+   "page": 89,
+   "evidence": "1. Qaysi operator Python dasturlash tilida shartli sikl ko'rinishida ishlaydi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "operator",
+   "statement": "1. Qaysi operator Python dasturlash tilida shartli sikl ko'rinishida ishlaydi?"
+  },
+  {
+   "kind": "command",
+   "page": 89,
+   "evidence": "2. Shart bo'yicha sikl operatorining hisoblagich ko'rinishidagi sikl operatoridan farqi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "2. Shart bo'yicha sikl operatorining hisoblagich ko'rinishidagi sikl operatoridan farqi"
+  },
+  {
+   "kind": "command",
+   "page": 89,
+   "evidence": "3. Shart bo'yicha sikl operatorining yana qanday turini bilasiz?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "3. Shart bo'yicha sikl operatorining yana qanday turini bilasiz?"
+  },
+  {
+   "kind": "command",
+   "page": 89,
+   "evidence": "1. 0 dan 20 gacha bo'lgan juft sonlarni ekranga chiqaruvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. 0 dan 20 gacha bo'lgan juft sonlarni ekranga chiqaruvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 89,
+   "evidence": "chiqaruvchi dastur tuzing. Bu yerda a <= b.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "chiqaruvchi dastur tuzing. Bu yerda a <= b."
+  },
+  {
+   "kind": "command",
+   "page": 89,
+   "evidence": "chiqaruvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "chiqaruvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 89,
+   "evidence": "while i<=99:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "while",
+   "statement": "while i<=99:"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "2. n natural sonining barcha bo'luvchilarini chiqaruvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "2. n natural sonining barcha bo'luvchilarini chiqaruvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "3. Kiritilgan n soni qancha raqamdan iborat ekanligini aniqlovchi dastur tuzing (ko'rsatma:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. Kiritilgan n soni qancha raqamdan iborat ekanligini aniqlovchi dastur tuzing (ko'rsatma:"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "4. Kiritilgan n soni raqamlari yig'indisini hisoblovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "4. Kiritilgan n soni raqamlari yig'indisini hisoblovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "5. Kiritilgan n soni juft raqamlari sonini hisoblovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "5. Kiritilgan n soni juft raqamlari sonini hisoblovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "karrali sonlarni chiqaruvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "karrali sonlarni chiqaruvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "ham, sikl ichida break operatoriga murojaat",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "ham, sikl ichida break operatoriga murojaat"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "etilsa, u holda sikl ishi to'xtatiladi. Sikl",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "etilsa, u holda sikl ishi to'xtatiladi. Sikl"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "2. Sikl to'xtaganidan keyin uni davom ettirish mumkinmi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Sikl",
+   "statement": "2. Sikl to'xtaganidan keyin uni davom ettirish mumkinmi?"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "break – sikl ishini to'xtatuvchi operator.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "break – sikl ishini to'xtatuvchi operator."
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "keyingisiga o'tuvchi operator.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "operator",
+   "statement": "keyingisiga o'tuvchi operator."
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "for i in range(1,11):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for i in range(1,11):"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "print(table, 'x', i, '= ?' )",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(table, 'x', i, '= ?' )"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "if int(pup)==res:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if int(pup)==res:"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "print('Barakalla!')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Barakalla!')"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "print('Noto\\'gri, javob:', res)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Noto\\'gri, javob:', res)"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "print('Tugadi')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Tugadi')"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "Sikldan chiqish uchun dastur kodiga",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Sikldan chiqish uchun dastur kodiga"
+  },
+  {
+   "kind": "command",
+   "page": 90,
+   "evidence": "bilmayman so'zini yozgan vaqtda, sikl ishini",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "bilmayman so'zini yozgan vaqtda, sikl ishini"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "jarayonni davom ettirish mumkin. Agar ushbu operator sikl o'rtasida uchrasa, sikl oxirigacha",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "operator",
+   "statement": "jarayonni davom ettirish mumkin. Agar ushbu operator sikl o'rtasida uchrasa, sikl oxirigacha"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "bo'lgan keyingi buyruqlarni o'tkazib yuboradi va sikl o'z ishini keyingi iteratsiyadan davom",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "bo'lgan keyingi buyruqlarni o'tkazib yuboradi va sikl o'z ishini keyingi iteratsiyadan davom"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "kiritsa, dastur siklni keyingisiga o'tkazib",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "kiritsa, dastur siklni keyingisiga o'tkazib"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "for i in range(1,11):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for i in range(1,11):"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "print(table, 'x', i, '= ?' )",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(table, 'x', i, '= ?' )"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "if pup=='bilmayman':",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if pup=='bilmayman':"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "if int(pup)==res:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if int(pup)==res:"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "print('Barakalla!')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Barakalla!')"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "print('Noto\\'gri, javob:', res)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Noto\\'gri, javob:', res)"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "print('Tugadi')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Tugadi')"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "if pup=='keyingisi':",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "if pup=='keyingisi':"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "print('Keyingi savol')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Keyingi savol')"
+  },
+  {
+   "kind": "command",
+   "page": 91,
+   "evidence": "javob bersa, dastur sikldan chiqadi va",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "javob bersa, dastur sikldan chiqadi va"
+  },
+  {
+   "kind": "command",
+   "page": 92,
+   "evidence": "1. Qaysi operatorlar sikl ishini boshqaradi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "1. Qaysi operatorlar sikl ishini boshqaradi?"
+  },
+  {
+   "kind": "command",
+   "page": 92,
+   "evidence": "Agar manfiy son kiritilsa, sikl o'z ishini to'xtatishi lozim.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "Agar manfiy son kiritilsa, sikl o'z ishini to'xtatishi lozim."
+  },
+  {
+   "kind": "command",
+   "page": 92,
+   "evidence": "Dastur tuzish jarayonida ma'lum bir amallar majmuini dasturning turli qismlarida",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "Dastur tuzish jarayonida ma'lum bir amallar majmuini dasturning turli qismlarida"
+  },
+  {
+   "kind": "command",
+   "page": 92,
+   "evidence": "Qism dasturga murojaat etilganda, unga murojaat etgan asosiy dastur to'xtaydi va",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Qism dasturga murojaat etilganda, unga murojaat etgan asosiy dastur to'xtaydi va"
+  },
+  {
+   "kind": "command",
+   "page": 92,
+   "evidence": "boshqaruv qism dasturga o'tadi. Qism dastur bajarilishi tugaganidan so'ng, boshqaruv yana",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "boshqaruv qism dasturga o'tadi. Qism dastur bajarilishi tugaganidan so'ng, boshqaruv yana"
+  },
+  {
+   "kind": "command",
+   "page": 92,
+   "evidence": "3. Funksiya nima va u qanday ishlaydi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Funksiya",
+   "statement": "3. Funksiya nima va u qanday ishlaydi?"
+  },
+  {
+   "kind": "command",
+   "page": 92,
+   "evidence": "Qism dastur zarurat tug'ilganda chaqiriladi. U ayni bir kodni bir necha marta yozish",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Qism dastur zarurat tug'ilganda chaqiriladi. U ayni bir kodni bir necha marta yozish"
+  },
+  {
+   "kind": "command",
+   "page": 92,
+   "evidence": "zaruratini bartaraf qilib, butun dastur davomida ko'p marta foydalanilishi mumkin.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "zaruratini bartaraf qilib, butun dastur davomida ko'p marta foydalanilishi mumkin."
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "holda butun dastur bo'ylab xatolarni qidirishga to'gri keladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "holda butun dastur bo'ylab xatolarni qidirishga to'gri keladi."
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "dastur chaqirilishi bilan amal qila boshlaydi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur chaqirilishi bilan amal qila boshlaydi."
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "Funksiya – ma'lum bir vazifani bajaruvchi, qandaydir nomga ega, bir yoki bir necha",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Funksiya",
+   "statement": "Funksiya – ma'lum bir vazifani bajaruvchi, qandaydir nomga ega, bir yoki bir necha"
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "necha natija qiymatlarni qaytaruvchi qism dastur.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "necha natija qiymatlarni qaytaruvchi qism dastur."
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "dastur bo'lib, yagona farqli jihati hech qanday qiymatni qaytarmaydi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur bo'lib, yagona farqli jihati hech qanday qiymatni qaytarmaydi."
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "print() – foydalanuvchi uchun ma'lumotlarni chiqaradi. Masalan, turli ma'lumotlar va",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print() – foydalanuvchi uchun ma'lumotlarni chiqaradi. Masalan, turli ma'lumotlar va"
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "input() – print() funksiyasining zidi, foydalanuvchilar kiritgan ma'lumotlarni dasturga",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "input() – print() funksiyasining zidi, foydalanuvchilar kiritgan ma'lumotlarni dasturga"
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "Har bir yaratilgan qism dasturga, xususan, funksiya hamda protseduraga albatta nom",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "Har bir yaratilgan qism dasturga, xususan, funksiya hamda protseduraga albatta nom"
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "funksiya_nomi – funksiya nomi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "funksiya_nomi – funksiya nomi."
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "buyruqlar_bloki – funksiya tanasi boshqa operatorlar kabi bitta xat boshi tashlab",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "buyruqlar_bloki – funksiya tanasi boshqa operatorlar kabi bitta xat boshi tashlab"
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "Funksiya nomi orqali chaqirilganda uning tarkibidagi buyruqlar ketma-ketligi bajariladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Funksiya",
+   "statement": "Funksiya nomi orqali chaqirilganda uning tarkibidagi buyruqlar ketma-ketligi bajariladi."
+  },
+  {
+   "kind": "command",
+   "page": 93,
+   "evidence": "Shundan so'ng dastur funksiya chaqirilgan satrga qaytadi va shu satrdan keyingi buyruqlarga",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Shundan so'ng dastur funksiya chaqirilgan satrga qaytadi va shu satrdan keyingi buyruqlarga"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "print(welcome())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(welcome())"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "salomlashish nomli funksiya e'lon qilindi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "salomlashish nomli funksiya e'lon qilindi."
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "radius = int(input('Aylana radiusi: '))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "radius = int(input('Aylana radiusi: '))"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "print('Aylananing uzunligi: ', uz)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Aylananing uzunligi: ', uz)"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "aylana nomli funksiya e'lon qilindi,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "aylana nomli funksiya e'lon qilindi,"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "Funksiya aylana uzunligini qaytaradi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Funksiya",
+   "statement": "Funksiya aylana uzunligini qaytaradi."
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "Aylana nomli funksiya chaqirilmoqda.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "Aylana nomli funksiya chaqirilmoqda."
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "for i in range(2,n+1):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for i in range(2,n+1):"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "n=int(input('n sonini kiriting:'))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "n=int(input('n sonini kiriting:'))"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "print(factor(n))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(factor(n))"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "factor nomli funksiya e'lon qilindi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "factor nomli funksiya e'lon qilindi."
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "Sikl 2 dan boshlab n+1 gacha,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Sikl",
+   "statement": "Sikl 2 dan boshlab n+1 gacha,"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "n faktorialni hisoblovchi funksiya",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "n faktorialni hisoblovchi funksiya"
+  },
+  {
+   "kind": "command",
+   "page": 94,
+   "evidence": "print('Bugun soat 14.00 da ota-",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print('Bugun soat 14.00 da ota-"
+  },
+  {
+   "kind": "command",
+   "page": 95,
+   "evidence": "n=int(input('n sonini kiriting: '))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "n=int(input('n sonini kiriting: '))"
+  },
+  {
+   "kind": "command",
+   "page": 95,
+   "evidence": "print(factor(n))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(factor(n))"
+  },
+  {
+   "kind": "command",
+   "page": 95,
+   "evidence": "factor nomli rekursiv funksiya e'lon qilindi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "factor nomli rekursiv funksiya e'lon qilindi."
+  },
+  {
+   "kind": "command",
+   "page": 95,
+   "evidence": "n==0 da funksiya 1 ni qaytaradi, aks",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "n==0 da funksiya 1 ni qaytaradi, aks"
+  },
+  {
+   "kind": "command",
+   "page": 95,
+   "evidence": "Funksiya o'zi o'zini chaqirib, res=n*(n-1)*…*3*2*1ni",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Funksiya",
+   "statement": "Funksiya o'zi o'zini chaqirib, res=n*(n-1)*…*3*2*1ni"
+  },
+  {
+   "kind": "command",
+   "page": 95,
+   "evidence": "n faktorialni hisoblovchi funksiya",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "n faktorialni hisoblovchi funksiya"
+  },
+  {
+   "kind": "command",
+   "page": 95,
+   "evidence": "– rekursiyada shartni noto'g'ri qo'llash. Masalan, faktorialni hisoblashda if n==0 ni",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "if",
+   "statement": "– rekursiyada shartni noto'g'ri qo'llash. Masalan, faktorialni hisoblashda if n==0 ni"
+  },
+  {
+   "kind": "command",
+   "page": 95,
+   "evidence": "– rekursiv funksiyani noto'g'ri parametr bilan chaqirish. Masalan, factorial(n) funksiya",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "– rekursiv funksiyani noto'g'ri parametr bilan chaqirish. Masalan, factorial(n) funksiya"
+  },
+  {
+   "kind": "command",
+   "page": 95,
+   "evidence": "1. Qism dastur nima?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. Qism dastur nima?"
+  },
+  {
+   "kind": "command",
+   "page": 95,
+   "evidence": "4. Qism dastur qanday afzalliklarga ega?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "4. Qism dastur qanday afzalliklarga ega?"
+  },
+  {
+   "kind": "command",
+   "page": 95,
+   "evidence": "chiqaruvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "chiqaruvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 95,
+   "evidence": "dastur tuzing. Protseduradan foydalaning.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur tuzing. Protseduradan foydalaning."
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "nomli funksiya e'lon qilindi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "nomli funksiya e'lon qilindi."
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "Agar a>b bo'lsa, funksiya a ni qaytaradi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "Agar a>b bo'lsa, funksiya a ni qaytaradi."
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "Aks holda, funksiya b ni qaytaradi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "Aks holda, funksiya b ni qaytaradi."
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "max3 nomli funksiya e'lon qilindi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "max3 nomli funksiya e'lon qilindi."
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "max3 nomli funksiya max funksiyasini max (a, b va c)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "max3 nomli funksiya max funksiyasini max (a, b va c)"
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "funksiya ulardan kattasini qaytaradi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "funksiya ulardan kattasini qaytaradi."
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "a = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "a = int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "b = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "b = int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "c = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "c = int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "print(max3(a,b,c))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(max3(a,b,c))"
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "3 ta sonning kattasini topuvchi funksiya",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "3 ta sonning kattasini topuvchi funksiya"
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "1. '*' belgisidan tomoni n ga teng kvadrat chizuvchi dastur tuzing. Protseduradan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. '*' belgisidan tomoni n ga teng kvadrat chizuvchi dastur tuzing. Protseduradan"
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "dastur tuzing. Protseduradan foydalaning.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur tuzing. Protseduradan foydalaning."
+  },
+  {
+   "kind": "command",
+   "page": 96,
+   "evidence": "3. Berilgan n sonini rim raqamlarida ifodalovchi dastur tuzing. Protseduradan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. Berilgan n sonini rim raqamlarida ifodalovchi dastur tuzing. Protseduradan"
+  },
+  {
+   "kind": "command",
+   "page": 97,
+   "evidence": "yuqori va eng past ballni hamda sportchi olgan ballni chiqaradigan dastur tuzing. Funksiyadan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "yuqori va eng past ballni hamda sportchi olgan ballni chiqaradigan dastur tuzing. Funksiyadan"
+  },
+  {
+   "kind": "command",
+   "page": 97,
+   "evidence": "6. Berilgan n soni xonalari raqamlarining sonini chiqaruvchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "6. Berilgan n soni xonalari raqamlarining sonini chiqaruvchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 97,
+   "evidence": "dasturning qaysidir elementlari bilan bog'lanadi. Funksiya ichida e'lon qilingan o'zgaruvchilar",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Funksiya",
+   "statement": "dasturning qaysidir elementlari bilan bog'lanadi. Funksiya ichida e'lon qilingan o'zgaruvchilar"
+  },
+  {
+   "kind": "command",
+   "page": 97,
+   "evidence": "(lokal o'zgaruvchilar) va funksiya tashqarisida e'lon qilingan o'zgaruvchilar (global",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "(lokal o'zgaruvchilar) va funksiya tashqarisida e'lon qilingan o'zgaruvchilar (global"
+  },
+  {
+   "kind": "command",
+   "page": 97,
+   "evidence": "dastur davomida faol bo'ladigan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur davomida faol bo'ladigan"
+  },
+  {
+   "kind": "command",
+   "page": 97,
+   "evidence": "3. Funksiya nima va u qanday ishlaydi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Funksiya",
+   "statement": "3. Funksiya nima va u qanday ishlaydi?"
+  },
+  {
+   "kind": "command",
+   "page": 97,
+   "evidence": "Lokal o'zgaruvchilar faqatgina funksiya",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "Lokal o'zgaruvchilar faqatgina funksiya"
+  },
+  {
+   "kind": "command",
+   "page": 97,
+   "evidence": "ichida ahamiyatga ega bo'lib, asosiy dastur va",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "ichida ahamiyatga ega bo'lib, asosiy dastur va"
+  },
+  {
+   "kind": "command",
+   "page": 97,
+   "evidence": "uchun funksiya tashqarisida lokal o'zgaruvchiga",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "uchun funksiya tashqarisida lokal o'zgaruvchiga"
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": "Ularni muayyan funksiya doirasida qo'llash mumkin, shu sababli faqat shu funksiya doirasidagina",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "Ularni muayyan funksiya doirasida qo'llash mumkin, shu sababli faqat shu funksiya doirasidagina"
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": "val nomli funksiya e'lon qilindi. Funksiya ichida a lokal",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "val nomli funksiya e'lon qilindi. Funksiya ichida a lokal"
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": "Asosiy dasturda val nomli funksiya chaqirilganda,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "Asosiy dasturda val nomli funksiya chaqirilganda,"
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": "a o'zgaruvchi – funksiya ichida e'lon qilingan lokal",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "a o'zgaruvchi – funksiya ichida e'lon qilingan lokal"
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": ">>> print(a)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(a)"
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": "val2 nomli funksiya e'lon qilindi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "val2 nomli funksiya e'lon qilindi."
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": "Funksiya ichida b ning qiymatini ekranga chiqarish buyrug'i berildi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Funksiya",
+   "statement": "Funksiya ichida b ning qiymatini ekranga chiqarish buyrug'i berildi."
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": "Asosiy dasturda val2 nomli funksiya chaqirilganda,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "Asosiy dasturda val2 nomli funksiya chaqirilganda,"
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": ">>> print(b)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(b)"
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": "Global o'zgaruvchilar butun dastur davomida faol bo'ladigan o'zgaruvchilardir. Ular qism",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Global o'zgaruvchilar butun dastur davomida faol bo'ladigan o'zgaruvchilardir. Ular qism"
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": "val3 nomli funksiya e'lon qilindi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "val3 nomli funksiya e'lon qilindi."
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": "butun dasturda ahamiyatli qilish uchun u funksiya",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "butun dasturda ahamiyatli qilish uchun u funksiya"
+  },
+  {
+   "kind": "command",
+   "page": 98,
+   "evidence": "Asosiy dasturda val3 nomli funksiya chaqirilganda,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "Asosiy dasturda val3 nomli funksiya chaqirilganda,"
+  },
+  {
+   "kind": "command",
+   "page": 99,
+   "evidence": "O'zgaruvchi funksiya parametr sifatida",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "O'zgaruvchi funksiya parametr sifatida"
+  },
+  {
+   "kind": "command",
+   "page": 99,
+   "evidence": "Agar o'zgaruvchi funksiya parametr sifatida ishlatilsa, uning qiymati lokal",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "Agar o'zgaruvchi funksiya parametr sifatida ishlatilsa, uning qiymati lokal"
+  },
+  {
+   "kind": "command",
+   "page": 99,
+   "evidence": "Funksiya ichida parametr sifatida kelgan d ning",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Funksiya",
+   "statement": "Funksiya ichida parametr sifatida kelgan d ning"
+  },
+  {
+   "kind": "command",
+   "page": 99,
+   "evidence": "d ning qiymati val4 nomli funksiya qaysi qiymat bilan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "d ning qiymati val4 nomli funksiya qaysi qiymat bilan"
+  },
+  {
+   "kind": "command",
+   "page": 99,
+   "evidence": "Asosiy dasturda val4 nomli funksiya c parametr bilan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "Asosiy dasturda val4 nomli funksiya c parametr bilan"
+  },
+  {
+   "kind": "command",
+   "page": 99,
+   "evidence": "sababi u funksiya ichida global sifatida e'lon qilingan.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "sababi u funksiya ichida global sifatida e'lon qilingan."
+  },
+  {
+   "kind": "command",
+   "page": 99,
+   "evidence": ">>> print(b)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": ">>> print(b)"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "while a != 0 and b != 0:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "while",
+   "statement": "while a != 0 and b != 0:"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "a = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "a = int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "b = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "b = int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "print(ekub(a,b))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "print",
+   "statement": "print(ekub(a,b))"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "Sikl tanasi buyruqlari a va b 0 ga teng bo'lguncha takrorlanadi:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Sikl",
+   "statement": "Sikl tanasi buyruqlari a va b 0 ga teng bo'lguncha takrorlanadi:"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "1-sikl. a = 60; b =21",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "1-sikl. a = 60; b =21"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "2-sikl. a = 18; b =21",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "2-sikl. a = 18; b =21"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "3-sikl. a = 18; b =3",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "3-sikl. a = 18; b =3"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "4-sikl a = 0; b = 3 sikldan chiqadi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "4-sikl a = 0; b = 3 sikldan chiqadi."
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "1-sikl. 60>21 -> a=60%21=18",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "1-sikl. 60>21 -> a=60%21=18"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "3-sikl. 18>3 -> a=18%3=0",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "3-sikl. 18>3 -> a=18%3=0"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "2-sikl. 18<21 b=21%18=3",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "2-sikl. 18<21 b=21%18=3"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "nomli funksiya e'lon qilindi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "nomli funksiya e'lon qilindi."
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "1. Berilgan to'rtta sonning eng kichigini topuvchi dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. Berilgan to'rtta sonning eng kichigini topuvchi dastur"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "2. Berilgan a (haqiqiy) sonining k (butun) darajasini topuvchi dastur tuzing. Buning",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "2. Berilgan a (haqiqiy) sonining k (butun) darajasini topuvchi dastur tuzing. Buning"
+  },
+  {
+   "kind": "command",
+   "page": 100,
+   "evidence": "iboratligini hisoblovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "iboratligini hisoblovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 101,
+   "evidence": "4. Berilgan sonni akslantiruvchi dastur tuzing. Masalan, 123 dan 321 ni hosil qiling.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "4. Berilgan sonni akslantiruvchi dastur tuzing. Masalan, 123 dan 321 ni hosil qiling."
+  },
+  {
+   "kind": "command",
+   "page": 101,
+   "evidence": "5. 0 bilan tugaydigan sonlar ketma-ketligi berilgan. Uning raqamlari yig'indisini sikl",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "5. 0 bilan tugaydigan sonlar ketma-ketligi berilgan. Uning raqamlari yig'indisini sikl"
+  },
+  {
+   "kind": "command",
+   "page": 101,
+   "evidence": "tayyor dastur kodlarini saqlovchi kutubxonalar mavjud.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "tayyor dastur kodlarini saqlovchi kutubxonalar mavjud."
+  },
+  {
+   "kind": "command",
+   "page": 101,
+   "evidence": "1. Dasturlash tillari yordamida hech qanday dastur kodini yozmasdan ham biror",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. Dasturlash tillari yordamida hech qanday dastur kodini yozmasdan ham biror"
+  },
+  {
+   "kind": "command",
+   "page": 102,
+   "evidence": "Modul foydalanuvchi va dastur o'rtasida o'zaro aloqa",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "Modul foydalanuvchi va dastur o'rtasida o'zaro aloqa"
+  },
+  {
+   "kind": "command",
+   "page": 102,
+   "evidence": "dasturlarda esa dasturni tushunish qiyin kechadi, ya'ni funksiya",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "dasturlarda esa dasturni tushunish qiyin kechadi, ya'ni funksiya"
+  },
+  {
+   "kind": "command",
+   "page": 103,
+   "evidence": "faqat bitta funksiya kerak bo'lsa, u holda funksiyalarning barchasini emas, kerakli funksiyaning",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "faqat bitta funksiya kerak bo'lsa, u holda funksiyalarning barchasini emas, kerakli funksiyaning"
+  },
+  {
+   "kind": "command",
+   "page": 103,
+   "evidence": "from modul fayli nomi import funksiya nomi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "from modul fayli nomi import funksiya nomi"
+  },
+  {
+   "kind": "command",
+   "page": 103,
+   "evidence": "Funksiya qaysi modulga taalluqli ekanligi ko'rsatilmaydi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Funksiya",
+   "statement": "Funksiya qaysi modulga taalluqli ekanligi ko'rsatilmaydi."
+  },
+  {
+   "kind": "command",
+   "page": 103,
+   "evidence": "Funksiya qaysi modulga taalluqli",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Funksiya",
+   "statement": "Funksiya qaysi modulga taalluqli"
+  },
+  {
+   "kind": "command",
+   "page": 103,
+   "evidence": "savollar tug'ilsa, Python kutubxonasining ma'lumotnomasini ko'rib chiqish mumkin. Dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "savollar tug'ilsa, Python kutubxonasining ma'lumotnomasini ko'rib chiqish mumkin. Dastur"
+  },
+  {
+   "kind": "command",
+   "page": 104,
+   "evidence": "1. Berilgan burchak yoyining uzunligini hisoblovchi dastur tuzing. Yoyning burchagi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. Berilgan burchak yoyining uzunligini hisoblovchi dastur tuzing. Yoyning burchagi"
+  },
+  {
+   "kind": "command",
+   "page": 104,
+   "evidence": "2. y = x * cos x funksiyasi qiymatini hisoblovchi dastur tuzing. x foydalanuvchi tomonidan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "2. y = x * cos x funksiyasi qiymatini hisoblovchi dastur tuzing. x foydalanuvchi tomonidan"
+  },
+  {
+   "kind": "command",
+   "page": 104,
+   "evidence": "a = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "input",
+   "statement": "a = int(input())"
+  },
+  {
+   "kind": "command",
+   "page": 106,
+   "evidence": "funksiya ko'rsatiladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "funksiya ko'rsatiladi."
+  },
+  {
+   "kind": "command",
+   "page": 106,
+   "evidence": "Dastur ishga tushganda,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "Dastur ishga tushganda,"
+  },
+  {
+   "kind": "command",
+   "page": 106,
+   "evidence": "Dastur ilovalarida foydalaniladigan barcha vijetlar window = Tk() va window.mainloop()",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "Dastur ilovalarida foydalaniladigan barcha vijetlar window = Tk() va window.mainloop()"
+  },
+  {
+   "kind": "command",
+   "page": 107,
+   "evidence": "5. Tugmachalar yordamida funksiya qanday ishga tushiriladi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "funksiya",
+   "statement": "5. Tugmachalar yordamida funksiya qanday ishga tushiriladi?"
+  },
+  {
+   "kind": "command",
+   "page": 107,
+   "evidence": "GUI oynasini yaratuvchi dastur kodini yozing. Oynada \"Salom O'zbekiston\" xabarini",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "GUI oynasini yaratuvchi dastur kodini yozing. Oynada \"Salom O'zbekiston\" xabarini"
+  },
+  {
+   "kind": "command",
+   "page": 107,
+   "evidence": "dastur kodini yozing. Oynada berilgan 4 ta mevadan birini tanlash imkonini beruvchi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur kodini yozing. Oynada berilgan 4 ta mevadan birini tanlash imkonini beruvchi"
+  },
+  {
+   "kind": "command",
+   "page": 108,
+   "evidence": "dastur tuzing. n foydalanuvchi tomonidan kiritiladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "dastur tuzing. n foydalanuvchi tomonidan kiritiladi."
+  },
+  {
+   "kind": "command",
+   "page": 108,
+   "evidence": "1 dan 11 gacha 10 ta sikl ishlaydi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "sikl",
+   "statement": "1 dan 11 gacha 10 ta sikl ishlaydi."
+  },
+  {
+   "kind": "command",
+   "page": 108,
+   "evidence": "for i in range (1,11):",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "for i in range (1,11):"
+  },
+  {
+   "kind": "command",
+   "page": 109,
+   "evidence": "Dastur ishga tushganda,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "Dastur",
+   "statement": "Dastur ishga tushganda,"
+  },
+  {
+   "kind": "command",
+   "page": 109,
+   "evidence": "1. GUIdan foydalanib, berilgan songa karrali 10 ta sonni chiqaruvchi dastur tuzing. Beril-",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "1. GUIdan foydalanib, berilgan songa karrali 10 ta sonni chiqaruvchi dastur tuzing. Beril-"
+  },
+  {
+   "kind": "command",
+   "page": 109,
+   "evidence": "2. GUIdan foydalanib, berilgan songa karrali sonlarni chiqaruvchi dastur tuzing. Berilgan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "2. GUIdan foydalanib, berilgan songa karrali sonlarni chiqaruvchi dastur tuzing. Berilgan"
+  },
+  {
+   "kind": "command",
+   "page": 109,
+   "evidence": "3. GUIdan foydalanib, ikkita a va b sonni qabul qiladigan, ab ni hisoblovchi dastur tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "3. GUIdan foydalanib, ikkita a va b sonni qabul qiladigan, ab ni hisoblovchi dastur tuzing."
+  },
+  {
+   "kind": "command",
+   "page": 109,
+   "evidence": "4. GUIdan foydalanib, n ta tub sonni chiqaruvchi dastur tuzing (1 ga va o'ziga bo'linadigan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "4. GUIdan foydalanib, n ta tub sonni chiqaruvchi dastur tuzing (1 ga va o'ziga bo'linadigan"
+  },
+  {
+   "kind": "command",
+   "page": 109,
+   "evidence": "5. GUIdan foydalanib, ikkita a va b sonni qabul qiladigan, ular EKUBini hisoblovchi dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "5. GUIdan foydalanib, ikkita a va b sonni qabul qiladigan, ular EKUBini hisoblovchi dastur"
+  },
+  {
+   "kind": "command",
+   "page": 109,
+   "evidence": "6. GUIdan foydalanib, ikkita a va b sonni qabul qiladigan, ularni EKUKini hisoblovchi dastur",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "6. GUIdan foydalanib, ikkita a va b sonni qabul qiladigan, ularni EKUKini hisoblovchi dastur"
+  },
+  {
+   "kind": "command",
+   "page": 109,
+   "evidence": "'n' belgini 'm' belgiga almashtiruvchi dastur tuzing",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "'n' belgini 'm' belgiga almashtiruvchi dastur tuzing"
+  },
+  {
+   "kind": "command",
+   "page": 110,
+   "evidence": "12. n ta kvadratni ekranga chiqaruvchi dastur tuzing. n –1 dan 5 gacha bо'lgan natural",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "dastur",
+   "statement": "12. n ta kvadratni ekranga chiqaruvchi dastur tuzing. n –1 dan 5 gacha bо'lgan natural"
+  },
+  {
+   "kind": "command",
+   "page": 111,
+   "evidence": "2. Chris Roffey. Computer science. Programming book for Python. – USA: Cambridge",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "2. Chris Roffey. Computer science. Programming book for Python. – USA: Cambridge"
+  },
+  {
+   "kind": "command",
+   "page": 111,
+   "evidence": "9. Carol Vorderman. Computer Coding for Kids: A unique step-by-step visual guide,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "name": "for",
+   "statement": "9. Carol Vorderman. Computer Coding for Kids: A unique step-by-step visual guide,"
+  }
+ ]
+}

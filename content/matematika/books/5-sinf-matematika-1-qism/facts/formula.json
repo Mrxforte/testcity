@@ -1,0 +1,407 @@
+{
+ "book": "5-sinf-matematika-1-qism",
+ "kind": "formula",
+ "count": 40,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 11,
+   "evidence": "0 * AB = MK. AB < MK",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "0 * AB = MK. AB < MK",
+   "lhs": "0 * AB",
+   "rhs": "MK. AB < MK"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "X + 200 = 500",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "X + 200 = 500",
+   "lhs": "X + 200",
+   "rhs": "500"
+  },
+  {
+   "kind": "formula",
+   "page": 35,
+   "evidence": "z + 12 = 38.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "z + 12 = 38.",
+   "lhs": "z + 12",
+   "rhs": "38."
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "ko'paytiramiz: 5 • 4 = 20. ^2",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "ko'paytiramiz: 5 • 4 = 20. ^2",
+   "lhs": "ko'paytiramiz: 5 • 4",
+   "rhs": "20. ^2"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "4 • 5 = 20. о 0",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "4 • 5 = 20. о 0",
+   "lhs": "4 • 5",
+   "rhs": "20. о 0"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": "mumkin: 11x + 21 = 43.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "mumkin: 11x + 21 = 43.",
+   "lhs": "mumkin: 11x + 21",
+   "rhs": "43."
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "x + x + 10 = 70",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "x + x + 10 = 70",
+   "lhs": "x + x + 10",
+   "rhs": "70"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "94 - 70 = 24 (ta).",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "94 - 70 = 24 (ta).",
+   "lhs": "94 - 70",
+   "rhs": "24 (ta)."
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": "24 : 2 = 12 (ta) quyonga tegishli.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "24 : 2 = 12 (ta) quyonga tegishli.",
+   "lhs": "24 : 2",
+   "rhs": "12 (ta) quyonga tegishli."
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "106 = 1 000 000 million",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "106 = 1 000 000 million",
+   "lhs": "106",
+   "rhs": "1 000 000 million"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "109 = 1 000 000 000 milliard",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "109 = 1 000 000 000 milliard",
+   "lhs": "109",
+   "rhs": "1 000 000 000 milliard"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "1012 = 1 000 000 000 000 trillion",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "1012 = 1 000 000 000 000 trillion",
+   "lhs": "1012",
+   "rhs": "1 000 000 000 000 trillion"
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "Loyiha topshirig'i. «Ozbekiston aholisi m = 7",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "Loyiha topshirig'i. «Ozbekiston aholisi m = 7",
+   "lhs": "Loyiha topshirig'i. «Ozbekiston aholisi m",
+   "rhs": "7"
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "sonining o'sishi» mavzusida kichik tadqiqot m = 6",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "sonining o'sishi» mavzusida kichik tadqiqot m = 6",
+   "lhs": "sonining o'sishi» mavzusida kichik tadqiqot m",
+   "rhs": "6"
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "1. Ikkinchi kunda yasalgan ko'zalar soni: 15-5=10(ta).",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "1. Ikkinchi kunda yasalgan ko'zalar soni: 15-5=10(ta).",
+   "lhs": "1. Ikkinchi kunda yasalgan ko'zalar soni: 15-5",
+   "rhs": "10(ta)."
+  },
+  {
+   "kind": "formula",
+   "page": 93,
+   "evidence": "25 - 10 = 15 (ta). To'g'ri natija!",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "25 - 10 = 15 (ta). To'g'ri natija!",
+   "lhs": "25 - 10",
+   "rhs": "15 (ta). To'g'ri natija!"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "38 - 10 = 28 ta nok qoladi.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "38 - 10 = 28 ta nok qoladi.",
+   "lhs": "38 - 10",
+   "rhs": "28 ta nok qoladi."
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "14 + 10 = 24 (ta) nok bor.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "14 + 10 = 24 (ta) nok bor.",
+   "lhs": "14 + 10",
+   "rhs": "24 (ta) nok bor."
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "38 + 10 = 48 ta nok qoladi.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "38 + 10 = 48 ta nok qoladi.",
+   "lhs": "38 + 10",
+   "rhs": "48 ta nok qoladi."
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "24 - 10 = 14 (ta) nok bor.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "24 - 10 = 14 (ta) nok bor.",
+   "lhs": "24 - 10",
+   "rhs": "14 (ta) nok bor."
+  },
+  {
+   "kind": "formula",
+   "page": 98,
+   "evidence": "P = 4 a S = a2",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "P = 4 a S = a2",
+   "lhs": "P",
+   "rhs": "4 a S = a2"
+  },
+  {
+   "kind": "formula",
+   "page": 99,
+   "evidence": "60 : 10 = 6 (cm). To'g'ri natija!",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "60 : 10 = 6 (cm). To'g'ri natija!",
+   "lhs": "60 : 10",
+   "rhs": "6 (cm). To'g'ri natija!"
+  },
+  {
+   "kind": "formula",
+   "page": 102,
+   "evidence": "Bosib o'tilgan yo'l = Tezlik Vaqt",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "Bosib o'tilgan yo'l = Tezlik Vaqt",
+   "lhs": "Bosib o'tilgan yo'l",
+   "rhs": "Tezlik Vaqt"
+  },
+  {
+   "kind": "formula",
+   "page": 103,
+   "evidence": "t = 5 ekanligini topamiz.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "t = 5 ekanligini topamiz.",
+   "lhs": "t",
+   "rhs": "5 ekanligini topamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 103,
+   "evidence": "t = ? t = 5 soat.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "t = ? t = 5 soat.",
+   "lhs": "t",
+   "rhs": "? t = 5 soat."
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "О Jami to'langan pul = Narx Miqdor",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "О Jami to'langan pul = Narx Miqdor",
+   "lhs": "О Jami to'langan pul",
+   "rhs": "Narx Miqdor"
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "p = 6 000 so'm ekanligini topamiz.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "p = 6 000 so'm ekanligini topamiz.",
+   "lhs": "p",
+   "rhs": "6 000 so'm ekanligini topamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 110,
+   "evidence": "p = ? t = 6 000 (so'm).",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "p = ? t = 6 000 (so'm).",
+   "lhs": "p",
+   "rhs": "? t = 6 000 (so'm)."
+  },
+  {
+   "kind": "formula",
+   "page": 112,
+   "evidence": "5 • 7 = 35 dona tarelka bo'ladi.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "5 • 7 = 35 dona tarelka bo'ladi.",
+   "lhs": "5 • 7",
+   "rhs": "35 dona tarelka bo'ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 112,
+   "evidence": "N = 21 dona ekanligini topamiz.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "N = 21 dona ekanligini topamiz.",
+   "lhs": "N",
+   "rhs": "21 dona ekanligini topamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 112,
+   "evidence": "N = ? N = 21 (dona).",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "N = ? N = 21 (dona).",
+   "lhs": "N",
+   "rhs": "? N = 21 (dona)."
+  },
+  {
+   "kind": "formula",
+   "page": 113,
+   "evidence": "Bajariladigan ish hajmi A = 48 bet",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "Bajariladigan ish hajmi A = 48 bet",
+   "lhs": "Bajariladigan ish hajmi A",
+   "rhs": "48 bet"
+  },
+  {
+   "kind": "formula",
+   "page": 119,
+   "evidence": "A zAOB = 90o",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "A zAOB = 90o",
+   "lhs": "A zAOB",
+   "rhs": "90o"
+  },
+  {
+   "kind": "formula",
+   "page": 119,
+   "evidence": "va zAOB = zAOC + zCOB bo'ladi.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "va zAOB = zAOC + zCOB bo'ladi.",
+   "lhs": "va zAOB",
+   "rhs": "zAOC + zCOB bo'ladi."
+  },
+  {
+   "kind": "formula",
+   "page": 127,
+   "evidence": "+ aBOD = 360° ekanligiga 1151",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "+ aBOD = 360° ekanligiga 1151",
+   "lhs": "+ aBOD",
+   "rhs": "360° ekanligiga 1151"
+  },
+  {
+   "kind": "formula",
+   "page": 130,
+   "evidence": "a = 8 dm 8 dm",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "a = 8 dm 8 dm",
+   "lhs": "a",
+   "rhs": "8 dm 8 dm"
+  },
+  {
+   "kind": "formula",
+   "page": 130,
+   "evidence": "Topish kerak: P = ?",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "Topish kerak: P = ?",
+   "lhs": "Topish kerak: P",
+   "rhs": "?"
+  },
+  {
+   "kind": "formula",
+   "page": 131,
+   "evidence": "Topish kerak: b = ?",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "Topish kerak: b = ?",
+   "lhs": "Topish kerak: b",
+   "rhs": "?"
+  },
+  {
+   "kind": "formula",
+   "page": 131,
+   "evidence": "42 = 2 (15 + b) tenglamaga kelamiz.",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "42 = 2 (15 + b) tenglamaga kelamiz.",
+   "lhs": "42",
+   "rhs": "2 (15 + b) tenglamaga kelamiz."
+  },
+  {
+   "kind": "formula",
+   "page": 137,
+   "evidence": "Topish kerak: S = ?",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "expression": "Topish kerak: S = ?",
+   "lhs": "Topish kerak: S",
+   "rhs": "?"
+  }
+ ]
+}

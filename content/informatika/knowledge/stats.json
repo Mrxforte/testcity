@@ -1,0 +1,238 @@
+{
+ "subject": "informatika",
+ "books": {
+  "11-sinf-informatika": {
+   "book": "11-sinf-informatika",
+   "subject": "informatika",
+   "grade": 11,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 47,
+   "pages": 369,
+   "entities": 1492,
+   "entities_by_kind": {
+    "algorithm": 29,
+    "command": 621,
+    "figure": 566,
+    "formula": 66,
+    "rule": 49,
+    "section": 47,
+    "term": 31,
+    "topic": 47,
+    "unit": 36
+   },
+   "relations": 1476,
+   "relations_by_type": {
+    "defined_in": 31,
+    "in_topic": 1445
+   },
+   "seeds": 34,
+   "seeds_by_template": {
+    "definition_term": 17,
+    "term_definition": 17
+   },
+   "quiz_items": 1516,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 47
+  },
+  "5-sinf-informatika": {
+   "book": "5-sinf-informatika",
+   "subject": "informatika",
+   "grade": 5,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 15,
+   "pages": 113,
+   "entities": 321,
+   "entities_by_kind": {
+    "algorithm": 13,
+    "command": 125,
+    "figure": 84,
+    "formula": 11,
+    "rule": 24,
+    "section": 15,
+    "term": 18,
+    "topic": 15,
+    "unit": 16
+   },
+   "relations": 324,
+   "relations_by_type": {
+    "defined_in": 18,
+    "in_topic": 306
+   },
+   "seeds": 28,
+   "seeds_by_template": {
+    "definition_term": 14,
+    "term_definition": 14
+   },
+   "quiz_items": 531,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 15
+  },
+  "6-sinf-informatika": {
+   "book": "6-sinf-informatika",
+   "subject": "informatika",
+   "grade": 6,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 8,
+   "pages": 206,
+   "entities": 315,
+   "entities_by_kind": {
+    "algorithm": 35,
+    "command": 130,
+    "figure": 98,
+    "formula": 9,
+    "rule": 12,
+    "section": 8,
+    "term": 11,
+    "topic": 8,
+    "unit": 4
+   },
+   "relations": 315,
+   "relations_by_type": {
+    "defined_in": 11,
+    "in_topic": 304
+   },
+   "seeds": 19,
+   "seeds_by_template": {
+    "definition_term": 6,
+    "rule_topic": 7,
+    "term_definition": 6
+   },
+   "quiz_items": 372,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 8
+  },
+  "7-sinf-informatika": {
+   "book": "7-sinf-informatika",
+   "subject": "informatika",
+   "grade": 7,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 12,
+   "pages": 89,
+   "entities": 171,
+   "entities_by_kind": {
+    "algorithm": 3,
+    "command": 30,
+    "figure": 30,
+    "formula": 15,
+    "rule": 7,
+    "section": 12,
+    "term": 28,
+    "topic": 12,
+    "unit": 34
+   },
+   "relations": 187,
+   "relations_by_type": {
+    "defined_in": 28,
+    "in_topic": 159
+   },
+   "seeds": 34,
+   "seeds_by_template": {
+    "definition_term": 17,
+    "term_definition": 17
+   },
+   "quiz_items": 320,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 12
+  },
+  "8-sinf-informatika": {
+   "book": "8-sinf-informatika",
+   "subject": "informatika",
+   "grade": 8,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 14,
+   "pages": 105,
+   "entities": 80,
+   "entities_by_kind": {
+    "command": 18,
+    "figure": 29,
+    "section": 14,
+    "term": 3,
+    "topic": 14,
+    "unit": 2
+   },
+   "relations": 69,
+   "relations_by_type": {
+    "defined_in": 3,
+    "in_topic": 66
+   },
+   "seeds": 0,
+   "seeds_by_template": {},
+   "quiz_items": 522,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 14
+  },
+  "9-sinf-informatika": {
+   "book": "9-sinf-informatika",
+   "subject": "informatika",
+   "grade": 9,
+   "quality": "text",
+   "topic_quality": "sections",
+   "topics": 15,
+   "pages": 113,
+   "entities": 857,
+   "entities_by_kind": {
+    "algorithm": 72,
+    "command": 420,
+    "figure": 41,
+    "formula": 187,
+    "rule": 55,
+    "section": 15,
+    "term": 31,
+    "topic": 15,
+    "unit": 21
+   },
+   "relations": 873,
+   "relations_by_type": {
+    "defined_in": 31,
+    "in_topic": 842
+   },
+   "seeds": 50,
+   "seeds_by_template": {
+    "definition_term": 25,
+    "term_definition": 25
+   },
+   "quiz_items": 880,
+   "elements_mentioned": 0,
+   "mentioned_symbols": [],
+   "topics_covered": 15
+  }
+ },
+ "totals": {
+  "books": 6,
+  "entities": 3236,
+  "relations": 3244,
+  "seeds": 165,
+  "entities_by_kind": {
+   "algorithm": 152,
+   "command": 1344,
+   "figure": 848,
+   "formula": 288,
+   "rule": 147,
+   "section": 111,
+   "term": 122,
+   "topic": 111,
+   "unit": 113
+  },
+  "relations_by_type": {
+   "defined_in": 122,
+   "in_topic": 3122
+  },
+  "seeds_by_template": {
+   "definition_term": 79,
+   "rule_topic": 7,
+   "term_definition": 79
+  },
+  "reference_elements": 0,
+  "reference_seeds": 0
+ }
+}

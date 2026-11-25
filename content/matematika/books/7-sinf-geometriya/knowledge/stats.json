@@ -1,0 +1,36 @@
+{
+ "book": "7-sinf-geometriya",
+ "subject": "matematika",
+ "grade": 7,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 54,
+ "pages": 140,
+ "entities": 646,
+ "entities_by_kind": {
+  "figure": 196,
+  "formula": 137,
+  "rule": 71,
+  "section": 45,
+  "term": 43,
+  "theorem": 55,
+  "topic": 43,
+  "unit": 56
+ },
+ "relations": 652,
+ "relations_by_type": {
+  "defined_in": 43,
+  "in_topic": 603,
+  "rule_formula": 6
+ },
+ "seeds": 85,
+ "seeds_by_template": {
+  "definition_term": 29,
+  "rule_topic": 27,
+  "term_definition": 29
+ },
+ "quiz_items": 1631,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 43
+}

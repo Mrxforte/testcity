@@ -1,0 +1,18 @@
+{
+ "book": "5-sinf-matematika-1-qism",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\matematika\\books\\5-sinf-matematika-1-qism\\source\\Matematika.txt",
+ "pages": 144,
+ "kinds": {
+  "definition": 40,
+  "figure": 160,
+  "formula": 40,
+  "problem": 1297,
+  "rule": 15,
+  "section": 34,
+  "theorem": 4,
+  "unit": 298
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "matematika",
+ "archetype": "problem_solving"
+}

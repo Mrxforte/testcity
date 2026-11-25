@@ -1,0 +1,19 @@
+{
+ "book": "9-sinf-informatika",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\informatika\\books\\9-sinf-informatika\\source\\Informatika.txt",
+ "pages": 114,
+ "kinds": {
+  "algorithm": 84,
+  "command": 522,
+  "definition": 31,
+  "figure": 50,
+  "formula": 233,
+  "problem": 830,
+  "rule": 57,
+  "section": 15,
+  "unit": 24
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "informatika",
+ "archetype": "problem_solving"
+}

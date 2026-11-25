@@ -1,0 +1,32 @@
+{
+ "book": "7-sinf-rus-tili",
+ "subject": "rus-tili",
+ "grade": 7,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 22,
+ "pages": 169,
+ "entities": 1288,
+ "entities_by_kind": {
+  "caption": 722,
+  "dialogue": 48,
+  "exercise": 462,
+  "figure": 3,
+  "rule": 2,
+  "section": 22,
+  "topic": 22,
+  "vocabulary": 7
+ },
+ "relations": 1275,
+ "relations_by_type": {
+  "defined_in": 7,
+  "explains": 2,
+  "in_topic": 1266
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 478,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 22
+}

@@ -1,0 +1,2337 @@
+{
+ "book": "9-sinf-informatika",
+ "kind": "formula",
+ "count": 233,
+ "items": [
+  {
+   "kind": "formula",
+   "page": 8,
+   "evidence": "B = \"Leybnis binar arifmetikaning asoschisidir\".",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "B = \"Leybnis binar arifmetikaning asoschisidir\".",
+   "lhs": "B",
+   "rhs": "\"Leybnis binar arifmetikaning asoschisidir\"."
+  },
+  {
+   "kind": "formula",
+   "page": 9,
+   "evidence": "joylashgan\" mulohazaning inkori ⏋A =\"Bizning uyimiz shahar markazida",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "joylashgan\" mulohazaning inkori ⏋A =\"Bizning uyimiz shahar markazida",
+   "lhs": "joylashgan\" mulohazaning inkori ⏋A",
+   "rhs": "\"Bizning uyimiz shahar markazida"
+  },
+  {
+   "kind": "formula",
+   "page": 11,
+   "evidence": "(A∨B)=>C ko'rinishidagi mantiqiy ifoda shaklida yozish mumkin.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "(A∨B)=>C ko'rinishidagi mantiqiy ifoda shaklida yozish mumkin.",
+   "lhs": "(A∨B)",
+   "rhs": ">C ko'rinishidagi mantiqiy ifoda shaklida yozish mumkin."
+  },
+  {
+   "kind": "formula",
+   "page": 11,
+   "evidence": "d) ⏋(A&B)=>((C+D)>16).",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "d) ⏋(A&B)=>((C+D)>16).",
+   "lhs": "d) ⏋(A&B)",
+   "rhs": ">((C+D)>16)."
+  },
+  {
+   "kind": "formula",
+   "page": 12,
+   "evidence": "Qatnashgan mantiqiy amallar: ∨, &. k = 2.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "Qatnashgan mantiqiy amallar: ∨, &. k = 2.",
+   "lhs": "Qatnashgan mantiqiy amallar: ∨, &. k",
+   "rhs": "2."
+  },
+  {
+   "kind": "formula",
+   "page": 13,
+   "evidence": "2. ((C∨B)=>B)&(A&B)=>B mantiqiy ifodaning rostligini aniqlang.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "2. ((C∨B)=>B)&(A&B)=>B mantiqiy ifodaning rostligini aniqlang.",
+   "lhs": "2. ((C∨B)",
+   "rhs": ">B)&(A&B)=>B mantiqiy ifodaning rostligini aniqlang."
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "Gipotenuza: c = √(a2 + b2).",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "Gipotenuza: c = √(a2 + b2).",
+   "lhs": "Gipotenuza: c",
+   "rhs": "√(a2 + b2)."
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "Perimetr: Puchb.= a + b + c.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "Perimetr: Puchb.= a + b + c.",
+   "lhs": "Perimetr: Puchb.",
+   "rhs": "a + b + c."
+  },
+  {
+   "kind": "formula",
+   "page": 19,
+   "evidence": "Yuza: Suchb. = ab.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "Yuza: Suchb. = ab.",
+   "lhs": "Yuza: Suchb.",
+   "rhs": "ab."
+  },
+  {
+   "kind": "formula",
+   "page": 21,
+   "evidence": "F = p x g x V",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "F = p x g x V",
+   "lhs": "F",
+   "rhs": "p x g x V"
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "3) P=2*a+2*b;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "3) P=2*a+2*b;",
+   "lhs": "3) P",
+   "rhs": "2*a+2*b;"
+  },
+  {
+   "kind": "formula",
+   "page": 32,
+   "evidence": "4) D=√(a2+b2 );",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "4) D=√(a2+b2 );",
+   "lhs": "4) D",
+   "rhs": "√(a2+b2 );"
+  },
+  {
+   "kind": "formula",
+   "page": 34,
+   "evidence": "r=2*S/(a+b+c); R=4*S/a*b*c;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "r=2*S/(a+b+c); R=4*S/a*b*c;",
+   "lhs": "r",
+   "rhs": "2*S/(a+b+c); R=4*S/a*b*c;"
+  },
+  {
+   "kind": "formula",
+   "page": 36,
+   "evidence": "c) X=3 holatlar uchun ((X>3)∨(X<3))=>(X<4) mantiqiy",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "c) X=3 holatlar uchun ((X>3)∨(X<3))=>(X<4) mantiqiy",
+   "lhs": "c) X",
+   "rhs": "3 holatlar uchun ((X>3)∨(X<3))=>(X<4) mantiqiy"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "i=1 bo'lsin, u holda",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "i=1 bo'lsin, u holda",
+   "lhs": "i",
+   "rhs": "1 bo'lsin, u holda"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "S=S+i=0+1=1,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "S=S+i=0+1=1,",
+   "lhs": "S",
+   "rhs": "S+i=0+1=1,"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "P=P*i=1*1=1;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "P=P*i=1*1=1;",
+   "lhs": "P",
+   "rhs": "P*i=1*1=1;"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "i=i+1=1+1=2,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "i=i+1=1+1=2,",
+   "lhs": "i",
+   "rhs": "i+1=1+1=2,"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "S=S+i=1+2=3,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "S=S+i=1+2=3,",
+   "lhs": "S",
+   "rhs": "S+i=1+2=3,"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "P=P*i=1*2=2;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "P=P*i=1*2=2;",
+   "lhs": "P",
+   "rhs": "P*i=1*2=2;"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "i=i+1=2+1=3,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "i=i+1=2+1=3,",
+   "lhs": "i",
+   "rhs": "i+1=2+1=3,"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "S=S+i=3+3=6,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "S=S+i=3+3=6,",
+   "lhs": "S",
+   "rhs": "S+i=3+3=6,"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "P=P*i=2*3=6;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "P=P*i=2*3=6;",
+   "lhs": "P",
+   "rhs": "P*i=2*3=6;"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "i=i+1=3+1=4,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "i=i+1=3+1=4,",
+   "lhs": "i",
+   "rhs": "i+1=3+1=4,"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "S=S+i=6+4=10,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "S=S+i=6+4=10,",
+   "lhs": "S",
+   "rhs": "S+i=6+4=10,"
+  },
+  {
+   "kind": "formula",
+   "page": 41,
+   "evidence": "P=P*i=6*4=24.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "P=P*i=6*4=24.",
+   "lhs": "P",
+   "rhs": "P*i=6*4=24."
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "1<=5, ha (rost)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "1<=5, ha (rost)",
+   "lhs": "1<",
+   "rhs": "5, ha (rost)"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "2<=5, ha (rost)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "2<=5, ha (rost)",
+   "lhs": "2<",
+   "rhs": "5, ha (rost)"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "3<=5, ha (rost)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "3<=5, ha (rost)",
+   "lhs": "3<",
+   "rhs": "5, ha (rost)"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "4<=5, ha (rost)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "4<=5, ha (rost)",
+   "lhs": "4<",
+   "rhs": "5, ha (rost)"
+  },
+  {
+   "kind": "formula",
+   "page": 44,
+   "evidence": "5<=5, ha (rost)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "5<=5, ha (rost)",
+   "lhs": "5<",
+   "rhs": "5, ha (rost)"
+  },
+  {
+   "kind": "formula",
+   "page": 46,
+   "evidence": "i = 1, 25, 1",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "i = 1, 25, 1",
+   "lhs": "i",
+   "rhs": "1, 25, 1"
+  },
+  {
+   "kind": "formula",
+   "page": 47,
+   "evidence": "D = b2 - 4ac",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "D = b2 - 4ac",
+   "lhs": "D",
+   "rhs": "b2 - 4ac"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": "O'zgaruvchi \"=\" belgisi yordamida satr yoki sonni",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "O'zgaruvchi \"=\" belgisi yordamida satr yoki sonni",
+   "lhs": "O'zgaruvchi \"",
+   "rhs": "\" belgisi yordamida satr yoki sonni"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": "ataladi. O'zgaruvchiga sonli qiymat berish uchun \"=\"",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "ataladi. O'zgaruvchiga sonli qiymat berish uchun \"=\"",
+   "lhs": "ataladi. O'zgaruvchiga sonli qiymat berish uchun \"",
+   "rhs": "\""
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": ">>> age = 15",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> age = 15",
+   "lhs": ">>> age",
+   "rhs": "15"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": ">>> age = 18",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> age = 18",
+   "lhs": ">>> age",
+   "rhs": "18"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": ">>> grad_age = age",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> grad_age = age",
+   "lhs": ">>> grad_age",
+   "rhs": "age"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": ">>> age = 22",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> age = 22",
+   "lhs": ">>> age",
+   "rhs": "22"
+  },
+  {
+   "kind": "formula",
+   "page": 57,
+   "evidence": ">>> c = a + b",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> c = a + b",
+   "lhs": ">>> c",
+   "rhs": "a + b"
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": ">>> k = a + b",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> k = a + b",
+   "lhs": ">>> k",
+   "rhs": "a + b"
+  },
+  {
+   "kind": "formula",
+   "page": 59,
+   "evidence": ">>> C = a + b",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> C = a + b",
+   "lhs": ">>> C",
+   "rhs": "a + b"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": ">>> yoshi = 15",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> yoshi = 15",
+   "lhs": ">>> yoshi",
+   "rhs": "15"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": ">>> narxi = 20.45",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> narxi = 20.45",
+   "lhs": ">>> narxi",
+   "rhs": "20.45"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": ">>> age = 15",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> age = 15",
+   "lhs": ">>> age",
+   "rhs": "15"
+  },
+  {
+   "kind": "formula",
+   "page": 60,
+   "evidence": ">>> grad_year = 2019",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> grad_year = 2019",
+   "lhs": ">>> grad_year",
+   "rhs": "2019"
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": ">>> b= False",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> b= False",
+   "lhs": ">>> b",
+   "rhs": "False"
+  },
+  {
+   "kind": "formula",
+   "page": 61,
+   "evidence": ">>> age=input('Enter your age:')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> age=input('Enter your age:')",
+   "lhs": ">>> age",
+   "rhs": "input('Enter your age:')"
+  },
+  {
+   "kind": "formula",
+   "page": 62,
+   "evidence": ">>> b = 12.3e+2",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> b = 12.3e+2",
+   "lhs": ">>> b",
+   "rhs": "12.3e+2"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "y=(x**2+x–3)/(x**2+5*x)+1/x",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "y=(x**2+x–3)/(x**2+5*x)+1/x",
+   "lhs": "y",
+   "rhs": "(x**2+x–3)/(x**2+5*x)+1/x"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": ">>> x=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> x=int(input())",
+   "lhs": ">>> x",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": ">>> a= x// 1000",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> a= x// 1000",
+   "lhs": ">>> a",
+   "rhs": "x// 1000"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": ">>> b= x % 10",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> b= x % 10",
+   "lhs": ">>> b",
+   "rhs": "x % 10"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": ">>> c= a * b",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> c= a * b",
+   "lhs": ">>> c",
+   "rhs": "a * b"
+  },
+  {
+   "kind": "formula",
+   "page": 64,
+   "evidence": "a=4568//1000=4",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a=4568//1000=4",
+   "lhs": "a",
+   "rhs": "4568//1000=4"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "S = 7 * 2 = 14",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "S = 7 * 2 = 14",
+   "lhs": "S",
+   "rhs": "7 * 2 = 14"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": ">>> a=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> a=int(input())",
+   "lhs": ">>> a",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": ">>> b=a//1000000 # necha km",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> b=a//1000000 # necha km",
+   "lhs": ">>> b",
+   "rhs": "a//1000000 # necha km"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": ">>> a=a%1000000 # qolgan qismi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> a=a%1000000 # qolgan qismi",
+   "lhs": ">>> a",
+   "rhs": "a%1000000 # qolgan qismi"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": ">>> c=a//1000 # necha metr",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> c=a//1000 # necha metr",
+   "lhs": ">>> c",
+   "rhs": "a//1000 # necha metr"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": ">>> a=a%1000 # qolgan qismi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> a=a%1000 # qolgan qismi",
+   "lhs": ">>> a",
+   "rhs": "a%1000 # qolgan qismi"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": ">>> d=a//10 # necha cm",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> d=a//10 # necha cm",
+   "lhs": ">>> d",
+   "rhs": "a//10 # necha cm"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": ">>> a=a%10 # qolgan qismi mm da",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> a=a%10 # qolgan qismi mm da",
+   "lhs": ">>> a",
+   "rhs": "a%10 # qolgan qismi mm da"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "b=12325458//1000000=12",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "b=12325458//1000000=12",
+   "lhs": "b",
+   "rhs": "12325458//1000000=12"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "a=12325458%1000000=325458",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a=12325458%1000000=325458",
+   "lhs": "a",
+   "rhs": "12325458%1000000=325458"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "c=325458//1000=325",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "c=325458//1000=325",
+   "lhs": "c",
+   "rhs": "325458//1000=325"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "a=325458%1000=458",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a=325458%1000=458",
+   "lhs": "a",
+   "rhs": "325458%1000=458"
+  },
+  {
+   "kind": "formula",
+   "page": 65,
+   "evidence": "d=458//10=45",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "d=458//10=45",
+   "lhs": "d",
+   "rhs": "458//10=45"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "a=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a=int(input())",
+   "lhs": "a",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "b=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "b=int(input())",
+   "lhs": "b",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 66,
+   "evidence": "c=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "c=int(input())",
+   "lhs": "c",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 67,
+   "evidence": ">>> c = a+'Dear pupil.' + b",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> c = a+'Dear pupil.' + b",
+   "lhs": ">>> c",
+   "rhs": "a+'Dear pupil.' + b"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": ">>> a=input().split()",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> a=input().split()",
+   "lhs": ">>> a",
+   "rhs": "input().split()"
+  },
+  {
+   "kind": "formula",
+   "page": 69,
+   "evidence": ">>> print(a,b,c, sep='+')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> print(a,b,c, sep='+')",
+   "lhs": ">>> print(a,b,c, sep",
+   "rhs": "'+')"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": ">>> a=input().split('+')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> a=input().split('+')",
+   "lhs": ">>> a",
+   "rhs": "input().split('+')"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": ">>> b = a1+a2",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> b = a1+a2",
+   "lhs": ">>> b",
+   "rhs": "a1+a2"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "478 + 874= yig'indini b ga yuklaydi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "478 + 874= yig'indini b ga yuklaydi.",
+   "lhs": "478 + 874",
+   "rhs": "yig'indini b ga yuklaydi."
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "2. print()operatorining end='\\n' argumenti nima maqsadda ishlatiladi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "2. print()operatorining end='\\n' argumenti nima maqsadda ishlatiladi?",
+   "lhs": "2. print()operatorining end",
+   "rhs": "'\\n' argumenti nima maqsadda ishlatiladi?"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "n = input(\"Enter number: k(0<k<9999)\")",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "n = input(\"Enter number: k(0<k<9999)\")",
+   "lhs": "n",
+   "rhs": "input(\"Enter number: k(0<k<9999)\")"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "d2 = n % 100 // 10",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "d2 = n % 100 // 10",
+   "lhs": "d2",
+   "rhs": "n % 100 // 10"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "d3 = n % 1000 // 100",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "d3 = n % 1000 // 100",
+   "lhs": "d3",
+   "rhs": "n % 1000 // 100"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "d4 = n // 1000",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "d4 = n // 1000",
+   "lhs": "d4",
+   "rhs": "n // 1000"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "d1=8795%10=5",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "d1=8795%10=5",
+   "lhs": "d1",
+   "rhs": "8795%10=5"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "d2=8795%100//10=9",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "d2=8795%100//10=9",
+   "lhs": "d2",
+   "rhs": "8795%100//10=9"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "d3=8795%1000//100=7",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "d3=8795%1000//100=7",
+   "lhs": "d3",
+   "rhs": "8795%1000//100=7"
+  },
+  {
+   "kind": "formula",
+   "page": 70,
+   "evidence": "d4=8795//1000=8",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "d4=8795//1000=8",
+   "lhs": "d4",
+   "rhs": "8795//1000=8"
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "a) F = 25, a = 45;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a) F = 25, a = 45;",
+   "lhs": "a) F",
+   "rhs": "25, a = 45;"
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "b) F = 12, a = 30;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "b) F = 12, a = 30;",
+   "lhs": "b) F",
+   "rhs": "12, a = 30;"
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "d) F = 72, a = 90;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "d) F = 72, a = 90;",
+   "lhs": "d) F",
+   "rhs": "72, a = 90;"
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "e) F = 150, a = 15.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "e) F = 150, a = 15.",
+   "lhs": "e) F",
+   "rhs": "150, a = 15."
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "a) S = a + b + ac;",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a) S = a + b + ac;",
+   "lhs": "a) S",
+   "rhs": "a + b + ac;"
+  },
+  {
+   "kind": "formula",
+   "page": 71,
+   "evidence": "b) P = r2 + ac.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "b) P = r2 + ac.",
+   "lhs": "b) P",
+   "rhs": "r2 + ac."
+  },
+  {
+   "kind": "formula",
+   "page": 72,
+   "evidence": "S=a*b=10*12=120",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "S=a*b=10*12=120",
+   "lhs": "S",
+   "rhs": "a*b=10*12=120"
+  },
+  {
+   "kind": "formula",
+   "page": 72,
+   "evidence": "a=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a=int(input())",
+   "lhs": "a",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 72,
+   "evidence": "b=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "b=int(input())",
+   "lhs": "b",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "a=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a=int(input())",
+   "lhs": "a",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 73,
+   "evidence": "r=int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "r=int(input())",
+   "lhs": "r",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": ">>> num_book = 20",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> num_book = 20",
+   "lhs": ">>> num_book",
+   "rhs": "20"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": ">>> num_book == 1",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> num_book == 1",
+   "lhs": ">>> num_book",
+   "rhs": "= 1"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": ">>> num_book <= 10",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> num_book <= 10",
+   "lhs": ">>> num_book <",
+   "rhs": "10"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": ">>> num_book >= 1",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> num_book >= 1",
+   "lhs": ">>> num_book >",
+   "rhs": "1"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": ">>> day = 15",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> day = 15",
+   "lhs": ">>> day",
+   "rhs": "15"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": ">>> month = 3",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> month = 3",
+   "lhs": ">>> month",
+   "rhs": "3"
+  },
+  {
+   "kind": "formula",
+   "page": 75,
+   "evidence": ">>> day == 15 and month == 3",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> day == 15 and month == 3",
+   "lhs": ">>> day",
+   "rhs": "= 15 and month == 3"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": ">>>(day==15 and month==3) or (day==1 and month==1)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>>(day==15 and month==3) or (day==1 and month==1)",
+   "lhs": ">>>(day",
+   "rhs": "=15 and month==3) or (day==1 and month==1)"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": ">>> name='Book shop'",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> name='Book shop'",
+   "lhs": ">>> name",
+   "rhs": "'Book shop'"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": ">>> name == 'Book shop'",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> name == 'Book shop'",
+   "lhs": ">>> name",
+   "rhs": "= 'Book shop'"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": ">>> name == 'book shop'",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> name == 'book shop'",
+   "lhs": ">>> name",
+   "rhs": "= 'book shop'"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": ">>> name == 'Book shop '",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> name == 'Book shop '",
+   "lhs": ">>> name",
+   "rhs": "= 'Book shop '"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": ">>> c = True",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> c = True",
+   "lhs": ">>> c",
+   "rhs": "True"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": ">>> a > 17 and b = 28",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> a > 17 and b = 28",
+   "lhs": ">>> a > 17 and b",
+   "rhs": "28"
+  },
+  {
+   "kind": "formula",
+   "page": 76,
+   "evidence": ">>> a+3>=b–5",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> a+3>=b–5",
+   "lhs": ">>> a+3>",
+   "rhs": "b–5"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "1) a=8; b=a**3; a<b/3",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "1) a=8; b=a**3; a<b/3",
+   "lhs": "1) a",
+   "rhs": "8; b=a**3; a<b/3"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "2) a=10; b=a*3; a<=b/3",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "2) a=10; b=a*3; a<=b/3",
+   "lhs": "2) a",
+   "rhs": "10; b=a*3; a<=b/3"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "3) a=8; b=a; a+b=2*b",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "3) a=8; b=a; a+b=2*b",
+   "lhs": "3) a",
+   "rhs": "8; b=a; a+b=2*b"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "4) a=8; b=a-4; a+3>=b-2",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "4) a=8; b=a-4; a+3>=b-2",
+   "lhs": "4) a",
+   "rhs": "8; b=a-4; a+3>=b-2"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "4) (2 = 0) or (2 <> 2)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "4) (2 = 0) or (2 <> 2)",
+   "lhs": "4) (2",
+   "rhs": "0) or (2 <> 2)"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "5) (2 = 0) and (2 > 0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "5) (2 = 0) and (2 > 0)",
+   "lhs": "5) (2",
+   "rhs": "0) and (2 > 0)"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "1) a<=5 or a>=0 and a<3",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "1) a<=5 or a>=0 and a<3",
+   "lhs": "1) a<",
+   "rhs": "5 or a>=0 and a<3"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "2) x**2+y>0 and a=0.1 or (b>3.7 and c!=4)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "2) x**2+y>0 and a=0.1 or (b>3.7 and c!=4)",
+   "lhs": "2) x**2+y>0 and a",
+   "rhs": "0.1 or (b>3.7 and c!=4)"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": "3) a<1 or a>0 or not x*x+x*x<=1",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "3) a<1 or a>0 or not x*x+x*x<=1",
+   "lhs": "3) a<1 or a>0 or not x*x+x*x<",
+   "rhs": "1"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": ">>> c = False",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> c = False",
+   "lhs": ">>> c",
+   "rhs": "False"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": ">>> a = True",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> a = True",
+   "lhs": ">>> a",
+   "rhs": "True"
+  },
+  {
+   "kind": "formula",
+   "page": 77,
+   "evidence": ">>> b = True",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> b = True",
+   "lhs": ">>> b",
+   "rhs": "True"
+  },
+  {
+   "kind": "formula",
+   "page": 78,
+   "evidence": "age=int(input ('Enter",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "age=int(input ('Enter",
+   "lhs": "age",
+   "rhs": "int(input ('Enter"
+  },
+  {
+   "kind": "formula",
+   "page": 78,
+   "evidence": "x = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "x = int(input())",
+   "lhs": "x",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 79,
+   "evidence": "a=int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a=int(input ())",
+   "lhs": "a",
+   "rhs": "int(input ())"
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "amal=input('add/sub/mul/div:')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "amal=input('add/sub/mul/div:')",
+   "lhs": "amal",
+   "rhs": "input('add/sub/mul/div:')"
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "print('Result = ', c)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "print('Result = ', c)",
+   "lhs": "print('Result",
+   "rhs": "', c)"
+  },
+  {
+   "kind": "formula",
+   "page": 80,
+   "evidence": "Result = Error",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "Result = Error",
+   "lhs": "Result",
+   "rhs": "Error"
+  },
+  {
+   "kind": "formula",
+   "page": 81,
+   "evidence": "result= int(input('Natijani kiriting(0-5 bahoda):'))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "result= int(input('Natijani kiriting(0-5 bahoda):'))",
+   "lhs": "result",
+   "rhs": "int(input('Natijani kiriting(0-5 bahoda):'))"
+  },
+  {
+   "kind": "formula",
+   "page": 81,
+   "evidence": "if result>=3:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "if result>=3:",
+   "lhs": "if result>",
+   "rhs": "3:"
+  },
+  {
+   "kind": "formula",
+   "page": 81,
+   "evidence": "if result>=5:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "if result>=5:",
+   "lhs": "if result>",
+   "rhs": "5:"
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "a=int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a=int(input ())",
+   "lhs": "a",
+   "rhs": "int(input ())"
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "b=int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "b=int(input ())",
+   "lhs": "b",
+   "rhs": "int(input ())"
+  },
+  {
+   "kind": "formula",
+   "page": 82,
+   "evidence": "c=int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "c=int(input ())",
+   "lhs": "c",
+   "rhs": "int(input ())"
+  },
+  {
+   "kind": "formula",
+   "page": 85,
+   "evidence": "tuzing. Bu yerda a <= b.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "tuzing. Bu yerda a <= b.",
+   "lhs": "tuzing. Bu yerda a <",
+   "rhs": "b."
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "x = int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "x = int(input ())",
+   "lhs": "x",
+   "rhs": "int(input ())"
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "n = int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "n = int(input ())",
+   "lhs": "n",
+   "rhs": "int(input ())"
+  },
+  {
+   "kind": "formula",
+   "page": 86,
+   "evidence": "tuzing. d=1*2+2*3+...+(n–1)*n",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "tuzing. d=1*2+2*3+...+(n–1)*n",
+   "lhs": "tuzing. d",
+   "rhs": "1*2+2*3+...+(n–1)*n"
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "while answer == 'ha':",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "while answer == 'ha':",
+   "lhs": "while answer",
+   "rhs": "= 'ha':"
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "res=input('Ushbu dasturdan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "res=input('Ushbu dasturdan",
+   "lhs": "res",
+   "rhs": "input('Ushbu dasturdan"
+  },
+  {
+   "kind": "formula",
+   "page": 88,
+   "evidence": "n=int(input ())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "n=int(input ())",
+   "lhs": "n",
+   "rhs": "int(input ())"
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "chiqaruvchi dastur tuzing. Bu yerda a <= b.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "chiqaruvchi dastur tuzing. Bu yerda a <= b.",
+   "lhs": "chiqaruvchi dastur tuzing. Bu yerda a <",
+   "rhs": "b."
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "S=1*2+3*4+5*6+…+99*100 => ∑99",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "S=1*2+3*4+5*6+…+99*100 => ∑99",
+   "lhs": "S",
+   "rhs": "1*2+3*4+5*6+…+99*100 => ∑99"
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "i*(i+1), i=i+2",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "i*(i+1), i=i+2",
+   "lhs": "i*(i+1), i",
+   "rhs": "i+2"
+  },
+  {
+   "kind": "formula",
+   "page": 89,
+   "evidence": "while i<=99:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "while i<=99:",
+   "lhs": "while i<",
+   "rhs": "99:"
+  },
+  {
+   "kind": "formula",
+   "page": 90,
+   "evidence": "if int(pup)==res:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "if int(pup)==res:",
+   "lhs": "if int(pup)",
+   "rhs": "=res:"
+  },
+  {
+   "kind": "formula",
+   "page": 91,
+   "evidence": "if pup=='bilmayman':",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "if pup=='bilmayman':",
+   "lhs": "if pup",
+   "rhs": "='bilmayman':"
+  },
+  {
+   "kind": "formula",
+   "page": 91,
+   "evidence": "if int(pup)==res:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "if int(pup)==res:",
+   "lhs": "if int(pup)",
+   "rhs": "=res:"
+  },
+  {
+   "kind": "formula",
+   "page": 91,
+   "evidence": "if pup=='keyingisi':",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "if pup=='keyingisi':",
+   "lhs": "if pup",
+   "rhs": "='keyingisi':"
+  },
+  {
+   "kind": "formula",
+   "page": 91,
+   "evidence": ">>> a, b = 0, 1",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": ">>> a, b = 0, 1",
+   "lhs": ">>> a, b",
+   "rhs": "0, 1"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "radius = int(input('Aylana radiusi: '))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "radius = int(input('Aylana radiusi: '))",
+   "lhs": "radius",
+   "rhs": "int(input('Aylana radiusi: '))"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "uz= circle(radius)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "uz= circle(radius)",
+   "lhs": "uz",
+   "rhs": "circle(radius)"
+  },
+  {
+   "kind": "formula",
+   "page": 94,
+   "evidence": "n=int(input('n sonini kiriting:'))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "n=int(input('n sonini kiriting:'))",
+   "lhs": "n",
+   "rhs": "int(input('n sonini kiriting:'))"
+  },
+  {
+   "kind": "formula",
+   "page": 95,
+   "evidence": "res= n*factor(n-1)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "res= n*factor(n-1)",
+   "lhs": "res",
+   "rhs": "n*factor(n-1)"
+  },
+  {
+   "kind": "formula",
+   "page": 95,
+   "evidence": "n=int(input('n sonini kiriting: '))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "n=int(input('n sonini kiriting: '))",
+   "lhs": "n",
+   "rhs": "int(input('n sonini kiriting: '))"
+  },
+  {
+   "kind": "formula",
+   "page": 95,
+   "evidence": "n==0 da funksiya 1 ni qaytaradi, aks",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "n==0 da funksiya 1 ni qaytaradi, aks",
+   "lhs": "n",
+   "rhs": "=0 da funksiya 1 ni qaytaradi, aks"
+  },
+  {
+   "kind": "formula",
+   "page": 95,
+   "evidence": "Funksiya o'zi o'zini chaqirib, res=n*(n-1)*…*3*2*1ni",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "Funksiya o'zi o'zini chaqirib, res=n*(n-1)*…*3*2*1ni",
+   "lhs": "Funksiya o'zi o'zini chaqirib, res",
+   "rhs": "n*(n-1)*…*3*2*1ni"
+  },
+  {
+   "kind": "formula",
+   "page": 96,
+   "evidence": "a = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a = int(input())",
+   "lhs": "a",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 96,
+   "evidence": "b = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "b = int(input())",
+   "lhs": "b",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 96,
+   "evidence": "c = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "c = int(input())",
+   "lhs": "c",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 99,
+   "evidence": "EKUB(60,21)=3",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "EKUB(60,21)=3",
+   "lhs": "EKUB(60,21)",
+   "rhs": "3"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "while a != 0 and b != 0:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "while a != 0 and b != 0:",
+   "lhs": "while a !",
+   "rhs": "0 and b != 0:"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "a = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a = int(input())",
+   "lhs": "a",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "b = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "b = int(input())",
+   "lhs": "b",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "1-sikl. a = 60; b =21",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "1-sikl. a = 60; b =21",
+   "lhs": "1-sikl. a",
+   "rhs": "60; b =21"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "2-sikl. a = 18; b =21",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "2-sikl. a = 18; b =21",
+   "lhs": "2-sikl. a",
+   "rhs": "18; b =21"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "3-sikl. a = 18; b =3",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "3-sikl. a = 18; b =3",
+   "lhs": "3-sikl. a",
+   "rhs": "18; b =3"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "1-sikl. 60>21 -> a=60%21=18",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "1-sikl. 60>21 -> a=60%21=18",
+   "lhs": "1-sikl. 60>21 -> a",
+   "rhs": "60%21=18"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "3-sikl. 18>3 -> a=18%3=0",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "3-sikl. 18>3 -> a=18%3=0",
+   "lhs": "3-sikl. 18>3 -> a",
+   "rhs": "18%3=0"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "2-sikl. 18<21 b=21%18=3",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "2-sikl. 18<21 b=21%18=3",
+   "lhs": "2-sikl. 18<21 b",
+   "rhs": "21%18=3"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "EKUB(60,21)= 3",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "EKUB(60,21)= 3",
+   "lhs": "EKUB(60,21)",
+   "rhs": "3"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "60/21=2*21+ 18 qoldiq",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "60/21=2*21+ 18 qoldiq",
+   "lhs": "60/21",
+   "rhs": "2*21+ 18 qoldiq"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "21/18=1*18+3 qoldiq",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "21/18=1*18+3 qoldiq",
+   "lhs": "21/18",
+   "rhs": "1*18+3 qoldiq"
+  },
+  {
+   "kind": "formula",
+   "page": 100,
+   "evidence": "18/3=6*3+0 qoldiq",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "18/3=6*3+0 qoldiq",
+   "lhs": "18/3",
+   "rhs": "6*3+0 qoldiq"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "floor(1.5)==1, floor(–1.5)== –2",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "floor(1.5)==1, floor(–1.5)== –2",
+   "lhs": "floor(1.5)",
+   "rhs": "=1, floor(–1.5)== –2"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "a = int(input())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "a = int(input())",
+   "lhs": "a",
+   "rhs": "int(input())"
+  },
+  {
+   "kind": "formula",
+   "page": 104,
+   "evidence": "s = sqrt(3/4)*pow(a,2)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "s = sqrt(3/4)*pow(a,2)",
+   "lhs": "s",
+   "rhs": "sqrt(3/4)*pow(a,2)"
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "window = Tk()",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "window = Tk()",
+   "lhs": "window",
+   "rhs": "Tk()"
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "window.configure(background='yellow')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "window.configure(background='yellow')",
+   "lhs": "window.configure(background",
+   "rhs": "'yellow')"
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "my_label=Label(window, width=40,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_label=Label(window, width=40,",
+   "lhs": "my_label",
+   "rhs": "Label(window, width=40,"
+  },
+  {
+   "kind": "formula",
+   "page": 105,
+   "evidence": "my_label.grid(row=0, column=0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_label.grid(row=0, column=0)",
+   "lhs": "my_label.grid(row",
+   "rhs": "0, column=0)"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "command= atributi yordamida",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "command= atributi yordamida",
+   "lhs": "command",
+   "rhs": "atributi yordamida"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "my_label=Label(window, width=40,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_label=Label(window, width=40,",
+   "lhs": "my_label",
+   "rhs": "Label(window, width=40,"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "my_label.grid(row=0, column=0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_label.grid(row=0, column=0)",
+   "lhs": "my_label.grid(row",
+   "rhs": "0, column=0)"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "text=Text(window, width=4, height=2)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "text=Text(window, width=4, height=2)",
+   "lhs": "text",
+   "rhs": "Text(window, width=4, height=2)"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "my_text_box.grid(row=0, column=1)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_text_box.grid(row=0, column=1)",
+   "lhs": "my_text_box.grid(row",
+   "rhs": "0, column=1)"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "my_text_box=Entry(window, width=20)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_text_box=Entry(window, width=20)",
+   "lhs": "my_text_box",
+   "rhs": "Entry(window, width=20)"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "my_text_box.grid(row=0, column=0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_text_box.grid(row=0, column=0)",
+   "lhs": "my_text_box.grid(row",
+   "rhs": "0, column=0)"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "options=(1,2,3)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "options=(1,2,3)",
+   "lhs": "options",
+   "rhs": "(1,2,3)"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "my_variable_object=IntVar()",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_variable_object=IntVar()",
+   "lhs": "my_variable_object",
+   "rhs": "IntVar()"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "my_dropdown=OptionMenu(window,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_dropdown=OptionMenu(window,",
+   "lhs": "my_dropdown",
+   "rhs": "OptionMenu(window,"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "my_button=Button(window, text=\"Press",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_button=Button(window, text=\"Press",
+   "lhs": "my_button",
+   "rhs": "Button(window, text=\"Press"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "me!\", width=10, command=change_text)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "me!\", width=10, command=change_text)",
+   "lhs": "me!\", width",
+   "rhs": "10, command=change_text)"
+  },
+  {
+   "kind": "formula",
+   "page": 106,
+   "evidence": "my_button.grid(row=1, column=0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_button.grid(row=1, column=0)",
+   "lhs": "my_button.grid(row",
+   "rhs": "1, column=0)"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "jinsi=StringVar()",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "jinsi=StringVar()",
+   "lhs": "jinsi",
+   "rhs": "StringVar()"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "radio1=Radiobutton(window, text='Ayol',",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "radio1=Radiobutton(window, text='Ayol',",
+   "lhs": "radio1",
+   "rhs": "Radiobutton(window, text='Ayol',"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "variable=jinsi, value='ayol')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "variable=jinsi, value='ayol')",
+   "lhs": "variable",
+   "rhs": "jinsi, value='ayol')"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "radio1.grid(row=3, column=0, sticky=W)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "radio1.grid(row=3, column=0, sticky=W)",
+   "lhs": "radio1.grid(row",
+   "rhs": "3, column=0, sticky=W)"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "radio2=Radiobutton(window,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "radio2=Radiobutton(window,",
+   "lhs": "radio2",
+   "rhs": "Radiobutton(window,"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "text='Erkak', variable=jinsi, value='erkak')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "text='Erkak', variable=jinsi, value='erkak')",
+   "lhs": "text",
+   "rhs": "'Erkak', variable=jinsi, value='erkak')"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "radio2.grid(row=3, column=1, sticky=W)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "radio2.grid(row=3, column=1, sticky=W)",
+   "lhs": "radio2.grid(row",
+   "rhs": "3, column=1, sticky=W)"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "var1=IntVar()",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "var1=IntVar()",
+   "lhs": "var1",
+   "rhs": "IntVar()"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "checkbox1=Checkbutton(window,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "checkbox1=Checkbutton(window,",
+   "lhs": "checkbox1",
+   "rhs": "Checkbutton(window,"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "text='Python', variable=var1)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "text='Python', variable=var1)",
+   "lhs": "text",
+   "rhs": "'Python', variable=var1)"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "checkbox1.grid(row=0, column=0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "checkbox1.grid(row=0, column=0)",
+   "lhs": "checkbox1.grid(row",
+   "rhs": "0, column=0)"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "var2=IntVar()",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "var2=IntVar()",
+   "lhs": "var2",
+   "rhs": "IntVar()"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "checkbox2=Checkbutton(window,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "checkbox2=Checkbutton(window,",
+   "lhs": "checkbox2",
+   "rhs": "Checkbutton(window,"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "text='Java', variable=var2)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "text='Java', variable=var2)",
+   "lhs": "text",
+   "rhs": "'Java', variable=var2)"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "checkbox2.grid(row=1, column=0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "checkbox2.grid(row=1, column=0)",
+   "lhs": "checkbox2.grid(row",
+   "rhs": "1, column=0)"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "my_button=Button(window,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_button=Button(window,",
+   "lhs": "my_button",
+   "rhs": "Button(window,"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "text='Kubik ot!', command=kubik)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "text='Kubik ot!', command=kubik)",
+   "lhs": "text",
+   "rhs": "'Kubik ot!', command=kubik)"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "my_button.grid(row=4, column=0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_button.grid(row=4, column=0)",
+   "lhs": "my_button.grid(row",
+   "rhs": "4, column=0)"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "foto=PhotoImage(file='image/foto.png')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "foto=PhotoImage(file='image/foto.png')",
+   "lhs": "foto",
+   "rhs": "PhotoImage(file='image/foto.png')"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "my_label=Label(window, image=foto)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_label=Label(window, image=foto)",
+   "lhs": "my_label",
+   "rhs": "Label(window, image=foto)"
+  },
+  {
+   "kind": "formula",
+   "page": 107,
+   "evidence": "my_label.grid(row=0, column=0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "my_label.grid(row=0, column=0)",
+   "lhs": "my_label.grid(row",
+   "rhs": "0, column=0)"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "number = int(textbox_input.get())",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "number = int(textbox_input.get())",
+   "lhs": "number",
+   "rhs": "int(textbox_input.get())"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "t_son = str (randint(1, number))",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "t_son = str (randint(1, number))",
+   "lhs": "t_son",
+   "rhs": "str (randint(1, number))"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "window = Tk()",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "window = Tk()",
+   "lhs": "window",
+   "rhs": "Tk()"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "window.configure(background='yellow')",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "window.configure(background='yellow')",
+   "lhs": "window.configure(background",
+   "rhs": "'yellow')"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "input_label = Label (window,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "input_label = Label (window,",
+   "lhs": "input_label",
+   "rhs": "Label (window,"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "inpu t_label.grid (row=0, column=0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "inpu t_label.grid (row=0, column=0)",
+   "lhs": "inpu t_label.grid (row",
+   "rhs": "0, column=0)"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "output_label = Label(window, text ='",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "output_label = Label(window, text ='",
+   "lhs": "output_label",
+   "rhs": "Label(window, text ='"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "output_label.grid(row=2, column=0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "output_label.grid(row=2, column=0)",
+   "lhs": "output_label.grid(row",
+   "rhs": "2, column=0)"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "textbox_input = Entry (window, width=5)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "textbox_input = Entry (window, width=5)",
+   "lhs": "textbox_input",
+   "rhs": "Entry (window, width=5)"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "textbox_input.grid (row=1, column=0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "textbox_input.grid (row=1, column=0)",
+   "lhs": "textbox_input.grid (row",
+   "rhs": "1, column=0)"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "textbox_output = Text(window,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "textbox_output = Text(window,",
+   "lhs": "textbox_output",
+   "rhs": "Text(window,"
+  },
+  {
+   "kind": "formula",
+   "page": 108,
+   "evidence": "height=10, width=6)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "height=10, width=6)",
+   "lhs": "height",
+   "rhs": "10, width=6)"
+  },
+  {
+   "kind": "formula",
+   "page": 109,
+   "evidence": "grid(row=3, column=0)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "grid(row=3, column=0)",
+   "lhs": "grid(row",
+   "rhs": "3, column=0)"
+  },
+  {
+   "kind": "formula",
+   "page": 109,
+   "evidence": "kubik_button = Button(window,text=",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "kubik_button = Button(window,text=",
+   "lhs": "kubik_button",
+   "rhs": "Button(window,text="
+  },
+  {
+   "kind": "formula",
+   "page": 109,
+   "evidence": "'Tasodifiy son', command=tasodifiy)",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "'Tasodifiy son', command=tasodifiy)",
+   "lhs": "'Tasodifiy son', command",
+   "rhs": "tasodifiy)"
+  },
+  {
+   "kind": "formula",
+   "page": 109,
+   "evidence": "kubik _button grid(row=1,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "expression": "kubik _button grid(row=1,",
+   "lhs": "kubik _button grid(row",
+   "rhs": "1,"
+  }
+ ]
+}

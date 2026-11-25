@@ -1,0 +1,28 @@
+{
+ "book": "6-sinf-matematika",
+ "subject": "matematika",
+ "grade": 6,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 30,
+ "pages": 233,
+ "entities": 118,
+ "entities_by_kind": {
+  "figure": 2,
+  "formula": 52,
+  "rule": 1,
+  "section": 30,
+  "topic": 30,
+  "unit": 3
+ },
+ "relations": 88,
+ "relations_by_type": {
+  "in_topic": 88
+ },
+ "seeds": 0,
+ "seeds_by_template": {},
+ "quiz_items": 4002,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 30
+}

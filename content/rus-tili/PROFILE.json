@@ -1,13 +1,13 @@
 {
   "code": "rus-tili",
   "name": "Rus tili",
-  "version": "0.1.0",
-  "updated": "2026-11-21",
-  "status": "planned",
+  "version": "0.7.0",
+  "updated": "2026-11-25",
+  "status": "graph",
   "category": "language",
   "catalog_subject": "rus-tili",
   "archetype": "skill_language",
-  "evidence_policy": "spec",
+  "evidence_policy": "textbook",
   "grades": [
     5,
     6,
@@ -18,43 +18,173 @@
     11
   ],
   "facts_layout": "kind_files",
-  "books": [],
+  "books": [
+    "10-sinf-rus-tili",
+    "11-sinf-rus-tili",
+    "5-sinf-rus-tili",
+    "6-sinf-rus-tili",
+    "7-sinf-rus-tili",
+    "8-sinf-rus-tili-uz",
+    "9-sinf-rus-tili"
+  ],
   "source_requirements": {
     "text": true,
     "topics": true,
-    "note": "Kontent hali yo'q — G0 (PDF -> matn) bosqichi kutilmoqda."
+    "note": "matn va topics TOC bo'yicha ajratildi (7 kitob)."
   },
   "record_contract": {
     "required": [
       "kind",
+      "page",
       "evidence",
-      "spec_ref"
+      "book"
     ],
     "evidence_min_chars": 12,
     "blocked_quality": [
       "ocr"
     ]
   },
-  "fact_kinds": {},
-  "directions": [],
+  "fact_kinds": {
+    "section": {
+      "required": [
+        "title"
+      ],
+      "questionable": false
+    },
+    "vocabulary": {
+      "required": [
+        "word",
+        "translation"
+      ],
+      "questionable": true
+    },
+    "grammar_rule": {
+      "required": [
+        "rule",
+        "statement"
+      ],
+      "questionable": true
+    },
+    "exercise": {
+      "required": [
+        "task"
+      ],
+      "questionable": true
+    },
+    "passage": {
+      "required": [
+        "prompt"
+      ],
+      "questionable": true
+    },
+    "phrase": {
+      "required": [
+        "phrase"
+      ],
+      "questionable": true
+    },
+    "dialogue": {
+      "required": [
+        "line"
+      ],
+      "questionable": true
+    },
+    "figure": {
+      "required": [
+        "caption"
+      ],
+      "questionable": true
+    },
+    "caption": {
+      "required": [
+        "text"
+      ],
+      "questionable": true
+    }
+  },
+  "directions": [
+    {
+      "code": "VOCAB",
+      "name": "Lug'at boyligi",
+      "source_kinds": [
+        "vocabulary",
+        "phrase"
+      ]
+    },
+    {
+      "code": "GRAMMAR",
+      "name": "Grammatika qoidalari",
+      "source_kinds": [
+        "grammar_rule"
+      ]
+    },
+    {
+      "code": "READING",
+      "name": "O'qish va matn",
+      "source_kinds": [
+        "passage",
+        "dialogue",
+        "caption"
+      ]
+    },
+    {
+      "code": "PRACTICE",
+      "name": "Mashq va topshiriqlar",
+      "source_kinds": [
+        "exercise",
+        "figure"
+      ]
+    },
+    {
+      "code": "TOPIC",
+      "name": "Mavzular",
+      "source_kinds": [
+        "section"
+      ]
+    }
+  ],
   "generators": [
     "passage_comprehension",
-    "skill_task"
+    "skill_task",
+    "seed_templates"
   ],
   "knowledge": {
-    "layout": "none"
+    "layout": "graph",
+    "artifacts": [
+      "entities.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "book_artifacts": [
+      "entities.jsonl",
+      "quiz_items.jsonl",
+      "relations.jsonl",
+      "seeds.jsonl",
+      "stats.json"
+    ],
+    "seed_templates": [
+      "rule_topic"
+    ]
   },
   "references": [],
   "certificates": [],
   "sources": {
-    "extractor": "",
+    "extractor": "content/tools/extract_structural_facts.py",
     "graph": "content/tools/build_knowledge_graph.py",
-    "commands": []
+    "commands": [
+      "python content/tools/pdf_to_text.py --pdf <pdf> --subject rus-tili --book <kitob>",
+      "python content/tools/extract_structural_facts.py --subject rus-tili --book <kitob>",
+      "python content/tools/build_knowledge_graph.py --subject rus-tili",
+      "python content/tools/build_book_structure.py --subject rus-tili"
+    ]
   },
   "quality": {
     "ocr_books": [],
     "notes": [
-      "Arxetip `skill_language`: Tinglash/o'qish/yozish/gapirish. Darslik o'rniga CEFR deskriptori va grammatika sillabusi (spec)."
+      "Arxetip `skill_language`: Tinglash/o'qish/yozish/gapirish. Darslik o'rniga CEFR deskriptori va grammatika sillabusi (spec).",
+      "Bilim grafi qurildi (8150 entity, 10070 relation). Seedlar hozircha faqat rule_topic; lug'at tarjimasi savollari ishonchli emas.",
+      "Faktlar generic extract_structural_facts.py orqali ajratildi; knowledge/ qatlami build_knowledge_graph.py bilan qurildi (G4)."
     ]
   },
   "change_log": [
@@ -62,6 +192,51 @@
       "version": "0.1.0",
       "date": "2026-11-21",
       "change": "Skelet yaratildi (arxetip: skill_language)."
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-11-25",
+      "change": "7 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-11-25",
+      "change": "7 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-11-25",
+      "change": "7 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+    },
+    {
+      "version": "0.5.0",
+      "date": "2026-11-25",
+      "change": "7 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+    },
+    {
+      "version": "0.6.0",
+      "date": "2026-11-25",
+      "change": "7 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+    },
+    {
+      "version": "0.7.0",
+      "date": "2026-11-25",
+      "change": "G4 bajarildi: bilim grafi va seedlar qurildi, struktura qayta yig'ildi; ekstraktor sifati (ta'rif, birlik) yaxshilandi."
+    }
+  ],
+  "structure": {
+    "artifact": "structure/structure.json",
+    "chunks": "structure/chunks.jsonl",
+    "index": "structure/index.json",
+    "chunk_unit": "section",
+    "min_page_coverage": 0.4,
+    "min_fact_kinds": 3
+  },
+  "deviations": [
+    {
+      "code": "evidence_policy",
+      "value": "textbook",
+      "reason": "5-11 sinf darsliklari mavjud; CEFR spetsifikatsiyasi (spec_ref) hali ulanmagan, shuning uchun iqtibos darslik sahifasidan olinadi."
     }
   ]
 }

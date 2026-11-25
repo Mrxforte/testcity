@@ -1,0 +1,36 @@
+{
+ "book": "5-sinf-matematika-1-qism",
+ "subject": "matematika",
+ "grade": 5,
+ "quality": "text",
+ "topic_quality": "sections",
+ "topics": 34,
+ "pages": 134,
+ "entities": 499,
+ "entities_by_kind": {
+  "figure": 158,
+  "formula": 37,
+  "rule": 14,
+  "section": 33,
+  "term": 36,
+  "theorem": 4,
+  "topic": 23,
+  "unit": 194
+ },
+ "relations": 513,
+ "relations_by_type": {
+  "defined_in": 36,
+  "in_topic": 475,
+  "rule_formula": 2
+ },
+ "seeds": 67,
+ "seeds_by_template": {
+  "definition_term": 29,
+  "rule_topic": 9,
+  "term_definition": 29
+ },
+ "quiz_items": 1457,
+ "elements_mentioned": 0,
+ "mentioned_symbols": [],
+ "topics_covered": 23
+}

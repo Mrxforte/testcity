@@ -44,11 +44,11 @@ manba siyosati (`textbook` / `spec` / `original`) va generatorlar fanga qarab ta
 | `fizika` | `fact_extraction` | `textbook` | `knowledge/seeds.jsonl` (graf) | `questions` |
 | `biologiya` | `fact_extraction` | `textbook` | `knowledge/seeds.jsonl` (graf) | `questions` |
 | `adabiyot` | `fact_extraction` | `textbook` | `knowledge/seeds.jsonl` (graf) | `questions` |
-| `matematika` | `problem_solving` | `textbook` | reja: `numeric_variants` | `planned` |
-| `informatika` | `problem_solving` | `textbook` | reja: `numeric_variants` | `planned` |
+| `matematika` | `problem_solving` | `textbook` | `knowledge/seeds.jsonl` (graf) | `questions` |
+| `informatika` | `problem_solving` | `textbook` | `knowledge/seeds.jsonl` (graf) | `questions` |
 | `geografiya` | `data_interpretation` | `textbook` | `knowledge/seeds.jsonl` (graf, `map_table`) | `questions` |
-| `ingliz-tili` | `skill_language` | `spec` | reja: `passage_comprehension`, `skill_task` | `planned` |
-| `rus-tili` | `skill_language` | `spec` | reja: `passage_comprehension`, `skill_task` | `planned` |
+| `ingliz-tili` | `skill_language` | `textbook` | `knowledge/seeds.jsonl` (graf, seed yo'q) | `graph` |
+| `rus-tili` | `skill_language` | `textbook` | `knowledge/seeds.jsonl` (graf, `rule_topic`) | `graph` |
 | `ona-tili` | `skill_language` | `textbook` | `knowledge/seeds.jsonl` (graf, `seed_templates`) | `questions` |
 
 `status` faqat haqiqiy holatni ko'rsatadi: `active` bo'lish uchun barcha sifat
@@ -103,7 +103,9 @@ python content/tools/build_book_structure.py --subject kimyo --no-text
 
 - `structure.json` — arxetip, qatlamlar, `page_coverage`, `fact_kind_coverage`,
   `training.ready`; qamrov `min_page_coverage`/`min_fact_kinds` dan past bo'lsa
-  validator xato beradi.
+  validator xato beradi. `knowledge` qatlami bo'sh bo'lsa ham kitob `ready` bo'lishi
+  mumkin — G4 (bilim grafi) alohida darvoza; glif-kod manbada `training.blocked`
+  qo'yiladi va `ready=false` bo'ladi.
 - `chunks.jsonl` — har bo'lak `title`, `chapter`, `page_start..page_end`,
   `char_start..char_end`, `facts`, `keywords` va `text` bilan; `id` deterministik.
 - `structure/index.json` — fan bo'yicha yagona kirish nuqtasi
@@ -137,4 +139,8 @@ Qoidalar:
   (RULES.md R6) — aks holda so'zlar `i//qtisodiyotining` kabi buziladi.
 - Skan (matn qatlamisiz) PDF uchun `content/tools/ocr_pdf_book.py` ishlatiladi —
   `pdf_to_text` bunday sahifalar sonini ogohlantirib ko'rsatadi.
+- Matnning >2% i boshqaruv belgisi bo'lsa (PDF shriftida ToUnicode xaritasi yo'q,
+  glif kodlari) — `extract_structural_facts.py` ishlashdan bosh tortadi; avval
+  `ocr_pdf_book.py` (RULES.md G1). Bunday kitob `structure.json` da
+  `training.blocked=glyph_cipher` bilan belgilanadi.
 - **PDF faylning o'zi `content/` ichiga ko'chirilmaydi** — repoda faqat matn saqlanadi (U6).

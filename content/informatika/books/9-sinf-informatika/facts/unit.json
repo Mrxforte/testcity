@@ -1,0 +1,223 @@
+{
+ "book": "9-sinf-informatika",
+ "kind": "unit",
+ "count": 24,
+ "items": [
+  {
+   "kind": "unit",
+   "page": 19,
+   "evidence": "m = 150 g = 150:1000 = 0,15 kg.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "0,15",
+   "unit": "kg"
+  },
+  {
+   "kind": "unit",
+   "page": 21,
+   "evidence": "esa 30 gradus bo'lgan uchburchak yuzini toping.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "30",
+   "unit": "gradus"
+  },
+  {
+   "kind": "unit",
+   "page": 27,
+   "evidence": "550 km masofani bosib o'tdi. Ushbu masofa kartada 11 cm ga teng. Kartaning masshtabini",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "550",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 36,
+   "evidence": "1. A=\"Klaviatura – axborotni kiritish qurilmasi\", B=\"10102 =1010\", C=\"128 bayt=16 bit\"",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "128",
+   "unit": "bayt"
+  },
+  {
+   "kind": "unit",
+   "page": 36,
+   "evidence": "bir soat-u 10 minutda uchib o'tdi. Samolyotning tezligi 600 km/soat bo'lsa, masshtabi",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "600",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 37,
+   "evidence": "avtobus 60 km/soat tezlik bilan harakat qilgan bo'lsa, a = 5 va t = 0,5 bo'lganda,",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "60",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 37,
+   "evidence": "t = 0,5 bo'lganda, S = 5 + 60 · 0,5 = 35 km bo'ladi.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "35",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 40,
+   "evidence": "d) o'lchamlari 2 200 mm × 120 mm × 700 mm bo'lgan devorni hosil qilish uchun",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "2200",
+   "unit": "mm"
+  },
+  {
+   "kind": "unit",
+   "page": 40,
+   "evidence": "250 mm × 120 mm × 65 mm o'lchamdagi g'ishtdan qancha kerakligini aniqlash algoritmini tuzing.",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "250",
+   "unit": "mm"
+  },
+  {
+   "kind": "unit",
+   "page": 58,
+   "evidence": "2. Ikkita qayiq turg'un suvda bir-biriga tomon 4 km/soat va 2 km/soat tezlik bilan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "4",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 58,
+   "evidence": "suzmoqda. Ular orasidagi masofa 24 km bo'lsa:",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "24",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 58,
+   "evidence": "2) qancha vaqtdan keyin ular orasidagi masofa 12 km ni tashkil etadi?",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "12",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 64,
+   "evidence": "print(7%5) # 2",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "7",
+   "unit": "%"
+  },
+  {
+   "kind": "unit",
+   "page": 65,
+   "evidence": "12 km 325 m 45 cm 8 mm",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "12",
+   "unit": "km"
+  },
+  {
+   "kind": "unit",
+   "page": 65,
+   "evidence": "a=12325458%1000000=325458",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "12325458",
+   "unit": "%"
+  },
+  {
+   "kind": "unit",
+   "page": 65,
+   "evidence": "a=325458%1000=458",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "325458",
+   "unit": "%"
+  },
+  {
+   "kind": "unit",
+   "page": 70,
+   "evidence": "d1=8795%10=5",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "8795",
+   "unit": "%"
+  },
+  {
+   "kind": "unit",
+   "page": 70,
+   "evidence": "d2=8795%100//10=9",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "8795",
+   "unit": "%"
+  },
+  {
+   "kind": "unit",
+   "page": 70,
+   "evidence": "d3=8795%1000//100=7",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "8795",
+   "unit": "%"
+  },
+  {
+   "kind": "unit",
+   "page": 71,
+   "evidence": "2) agar har bir yashikga 25 kg dan uzum solinsa, jami qancha yashikga uzum solingan",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "25",
+   "unit": "kg"
+  },
+  {
+   "kind": "unit",
+   "page": 73,
+   "evidence": "millimetrlarda ifodalang (masalan, 45 786 = 45 metr 78 cm 6 mm).",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "6",
+   "unit": "mm"
+  },
+  {
+   "kind": "unit",
+   "page": 100,
+   "evidence": "1-sikl. 60>21 -> a=60%21=18",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "60",
+   "unit": "%"
+  },
+  {
+   "kind": "unit",
+   "page": 100,
+   "evidence": "3-sikl. 18>3 -> a=18%3=0",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "18",
+   "unit": "%"
+  },
+  {
+   "kind": "unit",
+   "page": 100,
+   "evidence": "2-sikl. 18<21 b=21%18=3",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "value": "21",
+   "unit": "%"
+  }
+ ]
+}

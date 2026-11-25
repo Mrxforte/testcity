@@ -1,0 +1,70 @@
+{
+ "book": "7-sinf-informatika",
+ "kind": "rule",
+ "count": 7,
+ "items": [
+  {
+   "kind": "rule",
+   "page": 6,
+   "evidence": "Demak, axborot borliqdagi narsa yoki jarayonlar holati, xossa­",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "rule": "xossa",
+   "statement": "Demak, axborot borliqdagi narsa yoki jarayonlar holati, xossa­"
+  },
+  {
+   "kind": "rule",
+   "page": 7,
+   "evidence": "tushunchalari axborot, axborotli model, algoritm va kompyuterlardir.",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "rule": "algoritm",
+   "statement": "tushunchalari axborot, axborotli model, algoritm va kompyuterlardir."
+  },
+  {
+   "kind": "rule",
+   "page": 24,
+   "evidence": "Pozitsiyali sanoq sistemasida butun sonlar quyidagi sanoq qoida-",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "rule": "qoida",
+   "statement": "Pozitsiyali sanoq sistemasida butun sonlar quyidagi sanoq qoida-"
+  },
+  {
+   "kind": "rule",
+   "page": 27,
+   "evidence": "shu tarjima asosida algoritm atamasi dunyoga tarqaldi. Chunki",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "rule": "algoritm",
+   "statement": "shu tarjima asosida algoritm atamasi dunyoga tarqaldi. Chunki"
+  },
+  {
+   "kind": "rule",
+   "page": 27,
+   "evidence": "iborasini unutib, faqat qoidalar haqida o'ylashgan va «algoritm",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "rule": "algoritm",
+   "statement": "iborasini unutib, faqat qoidalar haqida o'ylashgan va «algoritm"
+  },
+  {
+   "kind": "rule",
+   "page": 28,
+   "evidence": "6. Sanoq qoidasi asosida 7 lik sanoq sistemasida 20 dan 30 gacha",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "rule": "qoidasi",
+   "statement": "6. Sanoq qoidasi asosida 7 lik sanoq sistemasida 20 dan 30 gacha"
+  },
+  {
+   "kind": "rule",
+   "page": 57,
+   "evidence": "netning kelib chiqishi, uning tarkibi, unda axborot qanday qoida­",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "rule": "qoida",
+   "statement": "netning kelib chiqishi, uning tarkibi, unda axborot qanday qoida­"
+  }
+ ]
+}
