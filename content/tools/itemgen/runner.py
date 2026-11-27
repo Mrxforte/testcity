@@ -15,6 +15,7 @@ from pathlib import Path
 
 from itemgen.budget import GradeBudget, per_grade
 from itemgen.contracts import Item, ItemError, validate_item
+from itemgen import objects as object_index
 from itemgen.dedupe import DuplicateFilter
 from itemgen.registry import Algorithm, algorithms_for, load_subject, planned_for
 from itemgen.rng import rng_for, seed_label
@@ -122,19 +123,24 @@ def write_items(items: list[Item], report: GenerationReport, out_dir: Path,
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     items_path = out_dir / "items.jsonl"
+    payloads = []
+    for item in items:
+        payload = item.to_dict()
+        payload["objects"] = object_index.extract(payload)
+        payloads.append(payload)
     with items_path.open("w", encoding="utf-8") as handle:
-        for item in items:
-            handle.write(json.dumps(item.to_dict(), ensure_ascii=False) + "\n")
+        for payload in payloads:
+            handle.write(json.dumps(payload, ensure_ascii=False) + "\n")
     report_path = out_dir / "report.json"
     report_path.write_text(json.dumps(report.to_dict(), ensure_ascii=False, indent=1) + "\n",
                            encoding="utf-8")
     sample: dict[str, int] = {}
     sample_path = out_dir / "items.sample.jsonl"
     with sample_path.open("w", encoding="utf-8") as handle:
-        for item in items:
-            seen = sample.get(item.algorithm, 0)
+        for payload in payloads:
+            seen = sample.get(payload["algorithm"], 0)
             if seen >= sample_per_algorithm:
                 continue
-            sample[item.algorithm] = seen + 1
-            handle.write(json.dumps(item.to_dict(), ensure_ascii=False) + "\n")
+            sample[payload["algorithm"]] = seen + 1
+            handle.write(json.dumps(payload, ensure_ascii=False) + "\n")
     return {"items": items_path, "report": report_path, "sample": sample_path}

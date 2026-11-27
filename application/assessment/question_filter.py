@@ -33,6 +33,8 @@ class QuestionFilter:
     difficulties: tuple[str, ...] = ()
     competencies: tuple[str, ...] = ()
     algorithms: tuple[str, ...] = ()
+    objects: tuple[str, ...] = ()
+    object_types: tuple[str, ...] = ()
     require_evidence: bool = True
 
     def matches(self, item: dict[str, Any]) -> bool:
@@ -52,6 +54,15 @@ class QuestionFilter:
         book = str((item.get("evidence") or {}).get("book", ""))
         if self.books and book not in self.books:
             return False
+        if self.objects or self.object_types:
+            present = item.get("objects") or []
+            if self.object_types and not any(entry.get("type") in self.object_types
+                                             for entry in present):
+                return False
+            if self.objects:
+                wanted = {value.casefold() for value in self.objects}
+                if not any(entry.get("normalized") in wanted for entry in present):
+                    return False
         if self.require_evidence and not book:
             return False
         return True

@@ -212,3 +212,7 @@ FAMILIES = (
 )
 
 register_families(SUBJECT, FAMILIES)
+
+
+# Formula-based items (H2O, CaCO3 ...) live in their own module.
+from itemgen.subjects import kimyo_formula  # noqa: E402,F401

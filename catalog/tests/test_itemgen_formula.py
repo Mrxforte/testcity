@@ -32,9 +32,9 @@ class FormulaRegistryTests(SimpleTestCase):
                 registry.load_subject(subject)
                 entries = registry.algorithms_for(subject)
 
-                self.assertEqual(20, len(entries))
+                self.assertGreaterEqual(len(entries), 20)
                 self.assertEqual([f"{subject}-{index:02d}" for index in range(1, 21)],
-                                 [entry.code for entry in entries])
+                                 [entry.code for entry in entries][:20])
                 for entry in entries:
                     self.assertIsNotNone(entry.validator, entry.code)
 
