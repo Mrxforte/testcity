@@ -1,0 +1,706 @@
+{
+ "subject": "matematika",
+ "combinations": 24,
+ "note": "TestCity original savollari; rasmiy imtihon savoli emas. Imtihon profillari faqat strategiya manbasi.",
+ "items": [
+  {
+   "algorithm": "matematika-01",
+   "title": "Chiziqli tenglama",
+   "difficulty": "medium",
+   "competence": "algebra.linear",
+   "grades": [
+    5
+   ],
+   "sample_question": "7(x +6) +5 = 4x tenglamani yeching.",
+   "options": [
+    "3",
+    "47/3",
+    "-44/3",
+    "-47/3"
+   ],
+   "correct_answer": "-47/3",
+   "explanation": "Qavsni ochamiz: 7x +42 +5 = 4x, demak x = -47/3.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "5-sinf-matematika-2-qism",
+    "page": 94,
+    "quote": "1-rasm asosida tenglama tuzing va uni yeching:"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (eq=7*(x+6)+5=4*x)"
+  },
+  {
+   "algorithm": "matematika-02",
+   "title": "Chiziqli tenglamalar sistemasi",
+   "difficulty": "medium",
+   "competence": "algebra.system",
+   "grades": [
+    10
+   ],
+   "sample_question": "{ 2x + 2y = 0; 4x -2y = 6 } sistemada x ni toping.",
+   "options": [
+    "2",
+    "-1",
+    "1",
+    "0"
+   ],
+   "correct_answer": "1",
+   "explanation": "Sistemani yechsak x = 1, y = -1.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB",
+    "DTM",
+    "Milliy sertifikat",
+    "SAT"
+   ],
+   "evidence": {
+    "book": "10-sinf-matematika",
+    "page": 57,
+    "quote": "Birinchi sistema (3, 2), (-3, -2) yechimlarga ega, ikkinchi sistema esa yechimga ega emas."
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (sys=2,2,0,4,-2,6)"
+  },
+  {
+   "algorithm": "matematika-03",
+   "title": "Kvadrat tenglama ildizlari",
+   "difficulty": "hard",
+   "competence": "algebra.quadratic",
+   "grades": [
+    7
+   ],
+   "sample_question": "x² -10x +24 = 0 tenglama ildizlari x₁, x₂ bo‘lsa, x₁² + x₂² ni toping.",
+   "options": [
+    "24",
+    "4",
+    "100",
+    "52"
+   ],
+   "correct_answer": "52",
+   "explanation": "Vyeta: x₁+x₂ = 10, x₁x₂ = 24; x₁²+x₂² = 10² - 2·24 = 52.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "7-sinf-algebra",
+    "page": 49,
+    "quote": "fda o‘rganiladi. Har qanday chiziqli yoki kvadrat tenglama „al-jabr“, „val- muqobala“ almashtirishlari natijasida yuqoridagi 6 ta teng- lamaning biriga keltirilishi mumkin. 52"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (quad=1,-10,24)"
+  },
+  {
+   "algorithm": "matematika-04",
+   "title": "Parametrli tenglama",
+   "difficulty": "hard",
+   "competence": "algebra.parameter",
+   "grades": [
+    5
+   ],
+   "sample_question": "kx -5 = 7x +6 tenglama yagona yechimga ega bo‘lishi uchun k qanday bo‘lmasligi kerak?",
+   "options": [
+    "-7",
+    "0",
+    "7",
+    "6"
+   ],
+   "correct_answer": "7",
+   "explanation": "(k - 7)x = 11; yagona yechim uchun k ≠ 7.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "5-sinf-matematika-2-qism",
+    "page": 94,
+    "quote": "1-rasm asosida tenglama tuzing va uni yeching:"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (param=-5,7,6)"
+  },
+  {
+   "algorithm": "matematika-05",
+   "title": "Chiziqli tengsizlik",
+   "difficulty": "medium",
+   "competence": "algebra.inequality",
+   "grades": [
+    9
+   ],
+   "sample_question": "4x -5 < 16 tengsizlikning eng katta butun yechimini toping.",
+   "options": [
+    "7",
+    "5",
+    "6",
+    "4"
+   ],
+   "correct_answer": "5",
+   "explanation": "4x < 21, x < 21/4, eng katta butun son 5.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB",
+    "DTM",
+    "Milliy sertifikat",
+    "SAT"
+   ],
+   "evidence": {
+    "book": "9-sinf-geometriya",
+    "page": 136,
+    "quote": "OC≥OD bo‘lgani uchun tengsizlik har doim to‘g‘ri."
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (ineq=4,-5,16)"
+  },
+  {
+   "algorithm": "matematika-06",
+   "title": "Ko'phadni ko'paytuvchilarga ajratish",
+   "difficulty": "easy",
+   "competence": "algebra.factorization",
+   "grades": [
+    5
+   ],
+   "sample_question": "(x + 9)(x + 4) ko‘paytmani ochganda x oldidagi koeffitsiyent nechaga teng?",
+   "options": [
+    "1",
+    "13",
+    "36",
+    "5"
+   ],
+   "correct_answer": "13",
+   "explanation": "x koeffitsiyenti 9 + 4 = 13.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "5-sinf-matematika-2-qism",
+    "page": 94,
+    "quote": "ma-ket javob bering: 1) Har bir misolda birinchi ko‘paytuvchi va ko‘paytmadagi vergullar holati bir- biridan qanday farq qilyapti? 2) Ikkinchi ko‘paytuvchilarda nechta nol bor? 3) Birinchi misolda vergul necha xona va q"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (fact=9,4)"
+  },
+  {
+   "algorithm": "matematika-07",
+   "title": "Kasrning aniqlanish sohasi",
+   "difficulty": "medium",
+   "competence": "algebra.rational",
+   "grades": [
+    5
+   ],
+   "sample_question": "1/(x -5) + 1/(x -2) ifodaning aniqlanish sohasidan chiqarib tashlanadigan qiymatlar yig‘indisini toping.",
+   "options": [
+    "3",
+    "-7",
+    "10",
+    "7"
+   ],
+   "correct_answer": "7",
+   "explanation": "maxrajlar nolga aylanadigan qiymatlar 5 va 2, yig‘indi 7.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "5-sinf-matematika-2-qism",
+    "page": 94,
+    "quote": "natural songa ko‘paytirganda berilgan kasr hosil bo‘lsin."
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (dom=5,2)"
+  },
+  {
+   "algorithm": "matematika-08",
+   "title": "Ildiz va daraja",
+   "difficulty": "medium",
+   "competence": "arithmetic.radical",
+   "grades": [
+    7
+   ],
+   "sample_question": "√108 ni soddalashtiring (javob: k·√3 ko‘rinishida k ni toping).",
+   "options": [
+    "18",
+    "6",
+    "105",
+    "7"
+   ],
+   "correct_answer": "6",
+   "explanation": "108 = 6²·3, demak √108 = 6√3.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "7-sinf-algebra",
+    "page": 49,
+    "quote": "— ildiz yoki narsa (tenglamadagi noma’lum son x);"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (sqrt=108,3)"
+  },
+  {
+   "algorithm": "matematika-09",
+   "title": "Daraja xossalari",
+   "difficulty": "medium",
+   "competence": "arithmetic.power",
+   "grades": [
+    5
+   ],
+   "sample_question": "3^5 · 3^3 : 3^3 ifodani 3^k ko‘rinishida yozganda k nechaga teng?",
+   "options": [
+    "11",
+    "12",
+    "5",
+    "8"
+   ],
+   "correct_answer": "5",
+   "explanation": "Darajalar qo‘shiladi va ayriladi: 5 + 3 - 3 = 5.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "5-sinf-matematika-1-qism",
+    "page": 66,
+    "quote": "«3 ning 5-darajasi» deb o‘qiladi hamda daraja deb yuritiladi."
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (pow=3,5,3,3)"
+  },
+  {
+   "algorithm": "matematika-10",
+   "title": "Funksiya qiymati",
+   "difficulty": "easy",
+   "competence": "function.value",
+   "grades": [
+    9
+   ],
+   "sample_question": "f(x) = 2x² +4x +0 bo‘lsa, f(-4) ni toping.",
+   "options": [
+    "48",
+    "16",
+    "-4",
+    "18"
+   ],
+   "correct_answer": "16",
+   "explanation": "f(-4) = 2·-4² +4·-4 +0 = 16.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB",
+    "DTM",
+    "Milliy sertifikat",
+    "SAT"
+   ],
+   "evidence": {
+    "book": "9-sinf-geometriya",
+    "page": 75,
+    "quote": "A Eslatma: Trigonometrik funksiyalarning qiymat- t lari maxsus kalkulator yoki jadvallar yordamida h topiladi. Bu yerda sin65°≈0,9 ekanligini darslikning C D 153-betidagi"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (fn=2,4,0,-4)"
+  },
+  {
+   "algorithm": "matematika-11",
+   "title": "Arifmetik progressiya",
+   "difficulty": "medium",
+   "competence": "sequence.arithmetic",
+   "grades": [
+    10
+   ],
+   "sample_question": "Arifmetik progressiyada a₁ = 1, d = 3. a_9 ni toping.",
+   "options": [
+    "22",
+    "25",
+    "12",
+    "28"
+   ],
+   "correct_answer": "25",
+   "explanation": "a_9 = a₁ + (n-1)d = 1 + 8·3 = 25.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB",
+    "DTM",
+    "Milliy sertifikat",
+    "SAT"
+   ],
+   "evidence": {
+    "book": "10-sinf-matematika",
+    "page": 49,
+    "quote": ",\" -)\" so'm miqdorda pul to'laydi. 100 a,- ketma-ketlikning arifmetik progressiya, b, - ketma-ketlikning esa geometrik progressiya tashkil qilishi ravshan. Mashqlar 1. a) 3 000 funt sterling yillik foiz stavkasi 7% bo'yicha 3 yilga qarzga o"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (ap=1,3,9)"
+  },
+  {
+   "algorithm": "matematika-12",
+   "title": "Geometrik progressiya",
+   "difficulty": "hard",
+   "competence": "sequence.geometric",
+   "grades": [
+    10
+   ],
+   "sample_question": "Geometrik progressiyada b₁ = 1, q = 2. Dastlabki 4 ta had yig‘indisini toping.",
+   "options": [
+    "7",
+    "15",
+    "8",
+    "16"
+   ],
+   "correct_answer": "15",
+   "explanation": "S_n = b₁(qⁿ-1)/(q-1) = 1(2^4-1)/(2-1) = 15.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB",
+    "DTM",
+    "Milliy sertifikat",
+    "SAT"
+   ],
+   "evidence": {
+    "book": "10-sinf-matematika",
+    "page": 49,
+    "quote": "b, - ketma-ketlikning esa geometrik progressiya tashkil qilishi ravshan."
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (gp=1,2,4)"
+  },
+  {
+   "algorithm": "matematika-13",
+   "title": "To'g'ri burchakli uchburchak",
+   "difficulty": "easy",
+   "competence": "geometry.pythagoras",
+   "grades": [
+    9
+   ],
+   "sample_question": "Katetlari 18 sm va 24 sm bo‘lgan to‘g‘ri burchakli uchburchak gipotenuzasini toping.",
+   "options": [
+    "42",
+    "27",
+    "33",
+    "30"
+   ],
+   "correct_answer": "30",
+   "explanation": "Pifagor: √(18²+24²) = 30.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB",
+    "DTM",
+    "Milliy sertifikat",
+    "SAT"
+   ],
+   "evidence": {
+    "book": "9-sinf-geometriya",
+    "page": 9,
+    "quote": "2- rasmda keltirilgan rasmlar asosida Pifagor teoremasining bir nechta isbotini"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (legs=18,24)"
+  },
+  {
+   "algorithm": "matematika-14",
+   "title": "Koordinatalar tekisligi",
+   "difficulty": "medium",
+   "competence": "geometry.coordinate",
+   "grades": [
+    5
+   ],
+   "sample_question": "A(1; 0) va B(9; 15) nuqtalar orasidagi masofani toping.",
+   "options": [
+    "23",
+    "17",
+    "18",
+    "8"
+   ],
+   "correct_answer": "17",
+   "explanation": "AB = √(8²+15²) = 17.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "5-sinf-matematika-2-qism",
+    "page": 94,
+    "quote": "d) Yerdan Qeuyoshgacha bo‘lgan masofa taxminan 150 000 000 km."
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (pts=1,0,9,15)"
+  },
+  {
+   "algorithm": "matematika-15",
+   "title": "Silindr hajmi",
+   "difficulty": "medium",
+   "competence": "geometry.volume",
+   "grades": [
+    11
+   ],
+   "sample_question": "Asos radiusi 6 sm, balandligi 3 sm bo‘lgan silindr hajmi V/π qiymatini toping (sm³).",
+   "options": [
+    "108",
+    "18",
+    "39",
+    "36"
+   ],
+   "correct_answer": "108",
+   "explanation": "V = πr²h, demak V/π = 6²·3 = 108.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB",
+    "DTM",
+    "Milliy sertifikat",
+    "SAT"
+   ],
+   "evidence": {
+    "book": "11-sinf-matematika-2-qism",
+    "page": 177,
+    "quote": "O‘q kesimining yuzi 10 ga teng bo‘lgan silindr yon sirtining yuzini toping."
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (cyl=6,3)"
+  },
+  {
+   "algorithm": "matematika-16",
+   "title": "Kombinatorika",
+   "difficulty": "medium",
+   "competence": "combinatorics.combination",
+   "grades": [
+    7
+   ],
+   "sample_question": "6 ta o‘quvchidan 2 kishilik komissiya necha xil usulda tanlanadi?",
+   "options": [
+    "15",
+    "101",
+    "30",
+    "12"
+   ],
+   "correct_answer": "15",
+   "explanation": "Tartib muhim emas, shuning uchun C(6,2) = 6!/(2!·4!) = 15.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "7-sinf-algebra",
+    "page": 161,
+    "quote": "Javob: 10 xil usulda tanlash mumkin."
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (comb=6,2)"
+  },
+  {
+   "algorithm": "matematika-17",
+   "title": "Ehtimollik",
+   "difficulty": "hard",
+   "competence": "probability.basic",
+   "grades": [
+    9
+   ],
+   "sample_question": "Ikki o‘yin kubini tashlashda tushgan ochkolar yig‘indisi 4 ga teng bo‘lish ehtimolini toping.",
+   "options": [
+    "1/9",
+    "101",
+    "1/4",
+    "1/12"
+   ],
+   "correct_answer": "1/12",
+   "explanation": "Qulay holatlar 3 ta, jami 36 ta: 1/12.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB",
+    "DTM",
+    "Milliy sertifikat",
+    "SAT"
+   ],
+   "evidence": {
+    "book": "9-sinf-algebra",
+    "page": 185,
+    "quote": "berishining ishonchlilik darajasini baholash ehtimollik tushunchasi bilan bog'liq."
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (prob=4)"
+  },
+  {
+   "algorithm": "matematika-18",
+   "title": "O'rtacha qiymat",
+   "difficulty": "easy",
+   "competence": "statistics.mean",
+   "grades": [
+    7
+   ],
+   "sample_question": "14, 10, 16, 5, 15 sonlarining o‘rta arifmetik qiymatini toping.",
+   "options": [
+    "13",
+    "12",
+    "10",
+    "60"
+   ],
+   "correct_answer": "12",
+   "explanation": "Yig‘indi 60, o‘rta qiymat 12.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "7-sinf-algebra",
+    "page": 1,
+    "quote": "bitta son qo‘shib, o‘rta arifmetik qiymat hisoblangan edi, u"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (mean=14,10,16,5,15)"
+  },
+  {
+   "algorithm": "matematika-19",
+   "title": "Foiz masalasi",
+   "difficulty": "easy",
+   "competence": "arithmetic.percent",
+   "grades": [
+    5
+   ],
+   "sample_question": "Narxi 60 so‘m bo‘lgan tovar 20% chegirma bilan sotilsa, yangi narx qancha?",
+   "options": [
+    "48",
+    "40",
+    "12",
+    "54"
+   ],
+   "correct_answer": "48",
+   "explanation": "60 ning 80% i = 48.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "5-sinf-matematika-2-qism",
+    "page": 94,
+    "quote": "Masalan, yuzdan bir ulush ham maxsus nom bilan yuritilgan va u foiz deb atalgzan."
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (pct=60,20)"
+  },
+  {
+   "algorithm": "matematika-20",
+   "title": "Ekstremum (parabola uchi)",
+   "difficulty": "hard",
+   "competence": "function.extremum",
+   "grades": [
+    11
+   ],
+   "sample_question": "y = x² +4x +7 funksiyaning eng kichik qiymatini toping.",
+   "options": [
+    "-2",
+    "3",
+    "11",
+    "101"
+   ],
+   "correct_answer": "3",
+   "explanation": "x = -4/2 da y = 3.",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB",
+    "DTM",
+    "Milliy sertifikat",
+    "SAT"
+   ],
+   "evidence": {
+    "book": "11-sinf-matematika-1-qism",
+    "page": 65,
+    "quote": "funksiya (6) differensial tenglamani qanoatlantiradi (o'zingiz tekshiring!"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (par=4,7)"
+  },
+  {
+   "algorithm": "matematika-21",
+   "title": "Qo'shish (boshlang'ich sinf)",
+   "difficulty": "medium",
+   "competence": "arifmetika.qoshish",
+   "grades": [
+    2
+   ],
+   "sample_question": "36 + 27 ni hisoblang.",
+   "options": [
+    "9",
+    "972",
+    "630",
+    "63"
+   ],
+   "correct_answer": "63",
+   "explanation": "Qo'shish (boshlang'ich sinf): birinchi qo'shiluvchi 36; ikkinchi qo'shiluvchi 27. yig'indi = a+b = 36+27 = 63",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "2-sinf-matematika",
+    "page": 201,
+    "quote": "Bir ustunga sonlar yig‘indisini, ikkinchi ustunga"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (fx=a+b, vals=a=36,b=27)"
+  },
+  {
+   "algorithm": "matematika-22",
+   "title": "Ayirish (boshlang'ich sinf)",
+   "difficulty": "medium",
+   "competence": "arifmetika.ayirish",
+   "grades": [
+    1
+   ],
+   "sample_question": "12 sonidan 6 ni olib tashlang.",
+   "options": [
+    "6",
+    "18",
+    "60",
+    "-6"
+   ],
+   "correct_answer": "6",
+   "explanation": "Ayirish (boshlang'ich sinf): kamayuvchi 12; ayiriluvchi 6. ayirma = a-b = 12-6 = 6",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "1-sinf-matematika",
+    "page": 153,
+    "quote": "Nol ishtirokida qo‘shish va ayirish ."
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (fx=a-b, vals=a=12,b=6)"
+  },
+  {
+   "algorithm": "matematika-23",
+   "title": "Ko'paytirish (boshlang'ich sinf)",
+   "difficulty": "medium",
+   "competence": "arifmetika.kopaytirish",
+   "grades": [
+    4
+   ],
+   "sample_question": "8 ni 6 ga ko'paytiring.",
+   "options": [
+    "48",
+    "14",
+    "480",
+    "56"
+   ],
+   "correct_answer": "48",
+   "explanation": "Ko'paytirish (boshlang'ich sinf): birinchi ko'paytuvchi 8; ikkinchi ko'paytuvchi 6. ko'paytma = a*b = 8*6 = 48",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "4-sinf-matematika",
+    "page": 17,
+    "quote": "Tomorqada 12 kg massali qovoq va 6 kg massali"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (fx=a*b, vals=a=8,b=6)"
+  },
+  {
+   "algorithm": "matematika-24",
+   "title": "Sodda matnli masala (boshlang'ich sinf)",
+   "difficulty": "medium",
+   "competence": "masala.sodda",
+   "grades": [
+    4
+   ],
+   "sample_question": "Har qutida 20 ta olma bor, jami 18 ta quti. 4 ta quti sotildi — qancha olma qoldi?",
+   "options": [
+    "280",
+    "360",
+    "356",
+    "440"
+   ],
+   "correct_answer": "280",
+   "explanation": "Sodda matnli masala (boshlang'ich sinf): bir qutidagi olma 20 ta; qutilar soni 18 ta; sotilgan qutilar 4 ta. olmalar soni = a*(b-c) = 20*(18-4) = 280 ta",
+   "distractor_logic": "algoritm ichidagi xato variantlar (teskari amal, ishora/kasr xatosi) + dublikat filtri",
+   "exam_profiles": [
+    "Maktab CHSB"
+   ],
+   "evidence": {
+    "book": "4-sinf-matematika",
+    "page": 17,
+    "quote": "Qisqa yozuvi bo‘yicha masala tuzing va uni"
+   },
+   "validation_method": "matematika validator: `tags`dan mustaqil qayta hisoblash (fx=a*(b-c), vals=a=20,b=18,c=4)"
+  }
+ ]
+}

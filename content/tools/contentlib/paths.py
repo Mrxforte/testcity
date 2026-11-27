@@ -11,7 +11,7 @@ TOOLS = Path(__file__).resolve().parent.parent
 CONTENT = TOOLS.parent
 
 # Folders inside `content/` that are registries or metadata, not subjects.
-SUBJECT_SKIP = frozenset({"tools", "certificates", "schema", "library", "nul"})
+SUBJECT_SKIP = frozenset({"tools", "certificates", "schema", "library", "exams", "nul"})
 
 # Derivative text files inside `source/`; a plain `.txt` is the real source.
 SOURCE_SUFFIXES = (".raw.txt", ".ocr.txt", ".clean.txt")

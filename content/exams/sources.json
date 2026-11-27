@@ -1,0 +1,423 @@
+{
+ "version": "1.0.0",
+ "verified_at": "2026-11-28",
+ "note": "Har bir yozuv qidiruv natijasida ochilgan sahifaga tayanadi. Sana - manba e'lon qilgan yoki yangilangan sana; verified_at - tekshirilgan kun. Manba topilmagan joylar patterns.json/report'da cheklov sifatida ko'rsatiladi.",
+ "sources": [
+  {
+   "id": "uzbmb-baholash-mezoni-2026",
+   "url": "https://uzbmb.uz/upload/file/pdf/qabul2026/Baholash%20mezoni.pdf",
+   "publisher": "Bilim va malakalarni baholash agentligi (UZBMB)",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "published": "2026-03-18",
+   "exam_version": "2025/2026",
+   "scope": "DTM bakalavriat test sinovi",
+   "claims": [
+    "Fanlar bo'yicha test topshiriqlari soni va baholash mezonlari jadvali",
+    "Majburiy fanlar: 10 tadan savol, har biri 1.1 ball",
+    "1-asosiy fan 30 savol x 3.1 ball, 2-asosiy fan 30 savol x 2.1 ball",
+    "Jami 90 savol, maksimal 189.0 ball"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "gov-uz-edu-test-2025-2026",
+   "url": "https://gov.uz/oz/edu/news/view/40457",
+   "publisher": "O'zbekiston Respublikasi hukumat portali (gov.uz)",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "published": "2025-03-12",
+   "exam_version": "2025/2026",
+   "scope": "DTM bakalavriat test sinovi",
+   "claims": [
+    "2025/2026 o'quv yili uchun test topshiriqlari soni va baholash mezonlari tasdiqlandi",
+    "5 ta fan bo'yicha jami 90 ta test topshirig'i",
+    "Maksimal ball 189",
+    "Ona tili, matematika, O'zbekiston tarixidan 10 tadan savol (1.1 balldan, jami 33)"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "talabamakon-test-structure",
+   "url": "https://talabamakon.uz/en/test-tayyorgarlik",
+   "publisher": "Talabamakon",
+   "classification": "independent",
+   "verified_at": "2026-11-28",
+   "published": "2026-10-14",
+   "exam_version": "2026",
+   "scope": "DTM bakalavriat test sinovi",
+   "claims": [
+    "90 savol / 189 ball tuzilmasi jadval ko'rinishida",
+    "1-fan 3.1 ball, 2-fan 2.1 ball, majburiy fanlar 1.1 ball"
+   ],
+   "confidence": "medium",
+   "conflicts": ""
+  },
+  {
+   "id": "testportal-dtm-2026",
+   "url": "https://testportal.uz/blog/abituriyent-dtm-test-2026-tuzilishi",
+   "publisher": "Testportal",
+   "classification": "independent",
+   "verified_at": "2026-11-28",
+   "published": "2026-07-04",
+   "exam_version": "2026",
+   "scope": "DTM bakalavriat test sinovi",
+   "claims": [
+    "Majburiy 3 fan x 10 savol, 1-asosiy 30, 2-asosiy 30 — jami 90 savol",
+    "Koeffitsiyentlar 1.1 / 3.1 / 2.1, maksimal 189 ball",
+    "Milliy sertifikat: 86%+ natija — fan uchun maksimal ball, 60–85% — proporsional ball, sertifikat 3 yil amal qiladi"
+   ],
+   "confidence": "medium",
+   "conflicts": ""
+  },
+  {
+   "id": "infoedu-ball-189",
+   "url": "https://infoedu.uz/maksimal-ball-bu-yil-ham-189-0-boladi",
+   "publisher": "Infoedu",
+   "classification": "independent",
+   "verified_at": "2026-11-28",
+   "published": "2026-02-08",
+   "exam_version": "2025/2026",
+   "scope": "DTM bakalavriat test sinovi",
+   "claims": [
+    "Umumiy test savollari soni 90 ta",
+    "Maksimal ball 189"
+   ],
+   "confidence": "medium",
+   "conflicts": ""
+  },
+  {
+   "id": "gov-uz-uzbmb-baholash",
+   "url": "https://gov.uz/oz/uzbmb/sections/view/49531",
+   "publisher": "UZBMB (gov.uz bo'limi)",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "published": "2026-11-27",
+   "exam_version": "2026",
+   "scope": "Milliy sertifikat / multilevel imtihon",
+   "claims": [
+    "Baholash mezonlari bo'limi mavjud (gapirish bo'limi mezonlari, yangi format)",
+    "Multilevel imtihonlarining gapirish bo'limi uchun rasmiy mezonlar e'lon qilingan"
+   ],
+   "confidence": "medium",
+   "conflicts": "Fan bo'yicha savollar soni va ballar jadvali bu sahifada ko'rinmadi"
+  },
+  {
+   "id": "milliyimtihon-format",
+   "url": "https://milliyimtihon.uz/milliy-sertifikat",
+   "publisher": "Milliy Imtihon (xususiy sinov platformasi)",
+   "classification": "independent",
+   "verified_at": "2026-11-28",
+   "exam_version": "2026",
+   "scope": "Milliy sertifikat",
+   "claims": [
+    "35 ta test va fanga qarab 5–10 ta yozma savol",
+    "75 ballik shkala, A+/A/B+/B/C+/C darajalari",
+    "1–32 yopiq test, 33–35 moslashtirish, 36+ yozma savollar"
+   ],
+   "confidence": "low",
+   "conflicts": "5ball.uz 45 topshiriq va 100 xom ball deydi — raqamlar mos kelmaydi"
+  },
+  {
+   "id": "5ball-milliy-sertifikat-2026",
+   "url": "https://5ball.uz/milliy-sertifikat-savollari/",
+   "publisher": "5ball.uz",
+   "classification": "independent",
+   "verified_at": "2026-11-28",
+   "published": "2026-09-19",
+   "exam_version": "2026",
+   "scope": "Milliy sertifikat",
+   "claims": [
+    "Har fanda 45 topshiriq (masalan, matematika 45 topshiriq / 150 daqiqa)",
+    "Kimyo 43 (40 test + 3 yozma), fizika 45 test, tarix 45 (36 yopiq + 9 ochiq)",
+    "100 xom ball, Rasch shkalasi: C=46+, B=55+, A=65+, A+=70+",
+    "Rasmiy savollar to'plami chop etilmaydi"
+   ],
+   "confidence": "low",
+   "conflicts": "milliyimtihon.uz: 35 test + 5–10 yozma, 75 ball — 45 va 100 bilan zid"
+  },
+  {
+   "id": "darsuchun-chsb",
+   "url": "https://darsuchun.uz/bsb-va-chsb-savollari-va-javoblari/5-11-sinflar-barcha-fandan-2-chorak-chsb-2025-2026/",
+   "publisher": "Darsuchun (o'qituvchilar hamjamiyati)",
+   "classification": "community",
+   "verified_at": "2026-11-28",
+   "published": "2025-12-21",
+   "exam_version": "2025/2026",
+   "scope": "Maktab chorak summativ baholash (CHSB)",
+   "claims": [
+    "5–11 sinflar uchun barcha fanlardan chorak CHSB to'plamlari mavjud",
+    "Materiallar sinflar kesimida tartiblangan"
+   ],
+   "confidence": "low",
+   "conflicts": "Rasmiy mezon (savollar soni, ball) bu manbada ko'rsatilmagan"
+  },
+  {
+   "id": "satsuite-structure",
+   "url": "https://satsuite.collegeboard.org/sat/whats-on-the-test/structure",
+   "publisher": "College Board (SAT Suite)",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "published": "2022-10-04",
+   "exam_version": "Digital SAT",
+   "scope": "SAT",
+   "claims": [
+    "Reading & Writing: 64 daqiqa (2 x 32), 54 savol",
+    "Math: 70 daqiqa (2 x 35), 44 savol",
+    "Jami 134 daqiqa, 98 savol",
+    "Har bo'lim 2 modulga bo'linadi, birinchi modul aralash qiyinlikda"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "collegeboard-intl-format",
+   "url": "https://international.collegeboard.org/toolkit/sat-policy/understanding-sat/format-digital-content-scoring",
+   "publisher": "College Board International",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "exam_version": "Digital SAT",
+   "scope": "SAT",
+   "claims": [
+    "Ikki bo'lim: Reading and Writing, Math; 64 + 70 daqiqa",
+    "Bo'lim ballari 200–800 oralig'ida"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "khanacademy-digital-sat",
+   "url": "https://www.khanacademy.org/digital-sat",
+   "publisher": "Khan Academy",
+   "classification": "independent",
+   "verified_at": "2026-11-28",
+   "exam_version": "Digital SAT",
+   "scope": "SAT",
+   "claims": [
+    "Rasmiy SAT tayyorgarligi College Board bilan hamkorlikda",
+    "Har bo'lim ko'nikmalari Foundations/Medium/Advanced darajalarda mashq qilinadi"
+   ],
+   "confidence": "medium",
+   "conflicts": "Hamkorlik tufayli mustaqil manba sifatida cheklangan"
+  },
+  {
+   "id": "cambridge-ielts-format",
+   "url": "https://www.cambridgeenglish.org/exams-and-tests/ielts/test-format/",
+   "publisher": "Cambridge English",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "exam_version": "IELTS Academic / General Training",
+   "scope": "IELTS",
+   "claims": [
+    "Listening: 40 savol, ~30 daqiqa, 4 bo'lim",
+    "Reading (Academic): 40 savol, 60 daqiqa, 3 bo'lim, 2150–2750 so'z",
+    "Writing: 2 topshiriq, 60 daqiqa (150 va 250 so'z)",
+    "Speaking: 3 qism, 11–14 daqiqa",
+    "Har to'g'ri javob 1 ball; yakuniy natija 1–9 band (yarim ball bilan)"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "britishcouncil-ielts-format",
+   "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format",
+   "publisher": "British Council",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "exam_version": "IELTS Academic / General Training",
+   "scope": "IELTS",
+   "claims": [
+    "Test 2 soat 45 daqiqa: Listening 30, Reading 60, Writing 60, Speaking 11–14 daqiqa",
+    "Listening 4 qism / 40 savol, Reading 40 savol",
+    "Academic Reading: 3 akademik matn; General Training: 5–6 qisqa matn"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "idp-ielts-academic",
+   "url": "https://www.idp.com/indonesia/ielts/prepare-for-ielts/test-format/?lang=en",
+   "publisher": "IDP IELTS",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "exam_version": "IELTS Academic",
+   "scope": "IELTS",
+   "claims": [
+    "Listening 4 qism / 40 savol, ~30 daqiqa, 1 ball per savol, 1–9 band",
+    "Reading 3 bo'lim, 40 savol, 60 daqiqa, 2150–2750 so'z",
+    "Savol turlari: multiple choice, T/F/NG, matching headings, completion"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "ets-toefl-content",
+   "url": "https://www.ets.org/toefl/test-takers/ibt/about/content.html",
+   "publisher": "ETS",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "exam_version": "TOEFL iBT (2025+ format)",
+   "scope": "TOEFL iBT",
+   "claims": [
+    "4 bo'lim: Reading, Listening, Writing, Speaking",
+    "Reading 50 topshiriq / 30 daqiqa, Listening 47 / 29, Writing 12 / 23, Speaking 11 / 8",
+    "Kamida bitta Reading, Listening, Speaking va Writing topshirig'i bajarilmasa, test baholanmaydi"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "ets-toefl-structure",
+   "url": "https://www.in.ets.org/toefl/institutions/ibt/about/content-structure.html",
+   "publisher": "ETS (institutions)",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "published": "2025-02-05",
+   "exam_version": "TOEFL iBT",
+   "scope": "TOEFL iBT",
+   "claims": [
+    "Jami ball 0–120",
+    "Reading: 50 topshiriq (Complete the Words, Read in Daily Life, Academic Passage)",
+    "Writing: Build a Sentence, Write an Email, Write for an Academic Discussion",
+    "Sahifada eski topshiriq tavsiflari ham uchraydi (2 passage x 10 savol, 4 speaking task)"
+   ],
+   "confidence": "medium",
+   "conflicts": "Bir nashriyotning ikki sahifasida eski va 2025+ topshiriq to'plami aralash keltirilgan"
+  },
+  {
+   "id": "cambridge-b2-first-format",
+   "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/",
+   "publisher": "Cambridge English",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "exam_version": "B2 First / B2 First for Schools",
+   "scope": "Cambridge B2 First",
+   "claims": [
+    "Reading and Use of English: 7 qism / 52 savol / 75 daqiqa / 40%",
+    "Listening: 4 qism / 30 savol / ~40 daqiqa",
+    "Writing: 2 topshiriq / 80 daqiqa",
+    "Speaking: 4 qism / 14 daqiqa (juftlikda)"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "cambridge-b2-first-spec-pdf",
+   "url": "https://pages.cambridgeenglish.org/hubfs/B2%20First%20test%20specification%20and%20mark%20scheme.pdf",
+   "publisher": "Cambridge English",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "published": "2026-07-03",
+   "exam_version": "B2 First",
+   "scope": "Cambridge B2 First",
+   "claims": [
+    "Part 1–4 Use of English, Part 5–7 Reading",
+    "Reading, Writing, Listening, Speaking va Use of English teng vaznda",
+    "Cambridge English Scale bo'yicha alohida Reading va Use of English baholari"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "goethe-b1-info",
+   "url": "https://www.goethe.de/ins/de/en/prf/gzb1.cfm",
+   "publisher": "Goethe-Institut",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "exam_version": "Goethe-Zertifikat B1",
+   "scope": "Goethe B1",
+   "claims": [
+    "To'rt modul: reading, listening, writing, speaking (juftlik imtihoni)",
+    "Lesen 65 daqiqa, Hören ~40, Schreiben 60, Sprechen ~15 daqiqa",
+    "Modullar alohida ham topshirilishi mumkin"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "goethe-b1-durchfuehrungsbestimmungen",
+   "url": "https://www.goethe.de/pro/relaunch/prf/my/Durchfuehrungsbestimmungen_B1.pdf",
+   "publisher": "Goethe-Institut",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "exam_version": "Goethe-Zertifikat B1",
+   "scope": "Goethe B1",
+   "claims": [
+    "Lesen Teil 1–5, Hören Teil 1–4, Schreiben Teil 1–3, Sprechen Teil 1–3",
+    "Sprechen: juftlikda 15 daqiqa, yakka tartibda 10 daqiqa, tayyorgarlik 15 daqiqa",
+    "Javoblarni ko'chirish uchun ~5 daqiqa ajratiladi"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "beyondgerman-goethe-b1",
+   "url": "https://www.beyondgerman.com/goethe-b1-pruefung",
+   "publisher": "Beyond German",
+   "classification": "independent",
+   "verified_at": "2026-11-28",
+   "published": "2026-11-19",
+   "exam_version": "Goethe-Zertifikat B1",
+   "scope": "Goethe B1",
+   "claims": [
+    "Lesen va Hören: 30 tadan topshiriq, har biri 1 ball, yig'indi x 3.33 → 100",
+    "Har modulda kamida 60/100 ball kerak (Lesen/Hören: 18/30)",
+    "Ba'zi markazlarda raqamli variant mavjud"
+   ],
+   "confidence": "medium",
+   "conflicts": ""
+  },
+  {
+   "id": "fei-dalf-c1",
+   "url": "https://www.france-education-international.fr/article/dalf-c1?langue=fr",
+   "publisher": "France Éducation international",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "exam_version": "DALF C1",
+   "scope": "DELF/DALF",
+   "claims": [
+    "Compréhension de l'oral: 2 exercices, 40 daqiqa",
+    "Compréhension des écrits: 1 exercice, 50 daqiqa",
+    "Production écrite: 2 exercices (220–240 so'z sintez, 250+ so'z matn), 2 soat 30 daqiqa",
+    "Production orale: 2 qism, 30 daqiqa + 1 soat tayyorgarlik"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "fei-delf-b2",
+   "url": "https://www.france-education-international.fr/index%2ephp/diplome/delf-tout-public/niveau-b2",
+   "publisher": "France Éducation international",
+   "classification": "official",
+   "verified_at": "2026-11-28",
+   "exam_version": "DELF B2",
+   "scope": "DELF/DALF",
+   "claims": [
+    "4 épreuves, har biri 25 ball; diplom uchun 50/100",
+    "Har épreuve'dan kamida 5/25 kerak, aks holda eliminatsiya",
+    "CO 30 daqiqa, CE 60 daqiqa, PE 60 daqiqa (250+ so'z), PO 20 daqiqa + 30 daqiqa tayyorgarlik"
+   ],
+   "confidence": "high",
+   "conflicts": ""
+  },
+  {
+   "id": "godalf-delf-b2-guide",
+   "url": "https://www.godalf.com/article/candidate-guide-delf-b2/MTE=?lang=fr",
+   "publisher": "GoDALF",
+   "classification": "independent",
+   "verified_at": "2026-11-28",
+   "published": "2026-06-03",
+   "exam_version": "DELF B2",
+   "scope": "DELF/DALF",
+   "claims": [
+    "CO ~30 daqiqa: hujjatlar 2.5–3 daqiqa, ikki marta eshitiladi",
+    "CE 60 daqiqa, PE 60 daqiqa, PO ~20 daqiqa + 30 daqiqa tayyorgarlik",
+    "Yozma épreuvelar jami ~2 soat 30 daqiqa"
+   ],
+   "confidence": "medium",
+   "conflicts": ""
+  }
+ ]
+}
