@@ -30,13 +30,21 @@ LEVELS = ({"level": "easy"}, {"level": "medium"}, {"level": "hard"})
 
 @dataclass(frozen=True)
 class SymbolSpec:
-    """One input of a formula: its name in the expression and the values to draw."""
+    """One input of a formula: its name in the expression and the values to draw.
+
+    `factors` multiplies a drawn value by a "nice" factor (1, 2, 3, 5) so a short
+    value table still yields thousands of distinct problems. Values above
+    `boost_limit` (densities, molar masses) are never multiplied — they would stop
+    looking like school data.
+    """
 
     name: str
     label: str
     unit: str
-    values: tuple[int, ...]
+    values: tuple[float, ...]
     decimals: int = 0
+    factors: tuple[int, ...] = (1, 1, 2, 3, 5)
+    boost_limit: float = 250
 
 
 @dataclass(frozen=True)
@@ -55,6 +63,7 @@ class FormulaFamily:
     difficulty: str = "medium"
     competence: str = ""
     wrong: tuple[str, ...] = ()
+    phrasings: tuple[str, ...] = ()
     keywords: tuple[str, ...] = field(default=())
 
     @property
@@ -81,25 +90,40 @@ def _sympify(text: str, names) -> sp.Expr:
     return sp.sympify(text, locals={str(name): sp.Symbol(str(name)) for name in names})
 
 
-def _evaluate(family: FormulaFamily, values: dict[str, int]):
+def _evaluate(family: FormulaFamily, values: dict[str, Any]):
     expr = _sympify(family.formula, values)
     substituted = expr.subs({sp.Symbol(name): value for name, value in values.items()})
     return sp.nsimplify(sp.simplify(substituted))
 
 
-def _draw(rng, family: FormulaFamily) -> dict[str, int]:
-    return {spec.name: rng.choice(list(spec.values)) for spec in family.symbols}
+def _value_text(value: Any) -> str:
+    number = value if isinstance(value, sp.Basic) else sp.nsimplify(value)
+    if isinstance(number, sp.Rational) and number.q == 1:
+        return str(number.p)
+    return f"{float(number):g}"
 
 
-def _substitute(template: str, family: FormulaFamily, values: dict[str, int]) -> str:
+def _draw(rng, family: FormulaFamily) -> dict[str, Any]:
+    """Exact rational values: numbers stay printable and the recompute stays exact."""
+    drawn: dict[str, Any] = {}
+    for spec in family.symbols:
+        base = sp.Rational(str(rng.choice(list(spec.values))))
+        factor = rng.choice(list(spec.factors)) if spec.factors else 1
+        if factor != 1 and abs(float(base)) > spec.boost_limit:
+            factor = 1
+        drawn[spec.name] = base * factor
+    return drawn
+
+
+def _substitute(template: str, family: FormulaFamily, values: dict[str, Any]) -> str:
     text = template
     for spec in family.symbols:
-        text = text.replace("{" + spec.name + "}", f"{values[spec.name]} {spec.unit}".strip())
-        text = text.replace("{" + spec.name + "_only}", str(values[spec.name]))
+        text = text.replace("{" + spec.name + "}", f"{_value_text(values[spec.name])} {spec.unit}".strip())
+        text = text.replace("{" + spec.name + "_only}", _value_text(values[spec.name]))
     return " ".join(text.split())
 
 
-def _wrong_answers(family: FormulaFamily, values: dict[str, int], answer) -> list[Any]:
+def _wrong_answers(family: FormulaFamily, values: dict[str, Any], answer) -> list[Any]:
     candidates: list[Any] = []
     for expression in family.wrong:
         try:
@@ -113,8 +137,8 @@ def _wrong_answers(family: FormulaFamily, values: dict[str, int], answer) -> lis
     return candidates
 
 
-def _tags(family: FormulaFamily, values: dict[str, int]) -> tuple[str, ...]:
-    joined = ",".join(f"{spec.name}={values[spec.name]}" for spec in family.symbols)
+def _tags(family: FormulaFamily, values: dict[str, Any]) -> tuple[str, ...]:
+    joined = ",".join(f"{spec.name}={_value_text(values[spec.name])}" for spec in family.symbols)
     return (f"fx={family.formula}", f"vals={joined}")
 
 
@@ -141,11 +165,12 @@ def _options(answer_text: str, wrong: list[Any], rng) -> tuple[tuple[str, ...], 
     return tuple(options), options.index(answer_text)
 
 
-def _explanation(family: FormulaFamily, values: dict[str, int], answer_text: str) -> str:
-    parts = [f"{spec.label} {values[spec.name]} {spec.unit}".strip() for spec in family.symbols]
+def _explanation(family: FormulaFamily, values: dict[str, Any], answer_text: str) -> str:
+    parts = [f"{spec.label} {_value_text(values[spec.name])} {spec.unit}".strip()
+             for spec in family.symbols]
     formula = family.formula
-    for spec in family.symbols:
-        formula = formula.replace(spec.name, str(values[spec.name]))
+    for spec in sorted(family.symbols, key=lambda entry: -len(entry.name)):
+        formula = formula.replace(spec.name, _value_text(values[spec.name]))
     return (f"{family.title}: {'; '.join(parts)}. "
             f"{family.answer_label} = {family.formula} = {formula} = "
             f"{answer_text} {family.answer_unit}".strip())
@@ -158,8 +183,9 @@ def build_family_item(family: FormulaFamily, subject: str, rng) -> Item:
     options, index = _options(answer_text, _wrong_answers(family, values, answer), rng)
     evidence = evidence_for(subject, family.lookup)
     grade = family.grade or grade_from_book(evidence.book)
+    template = rng.choice((family.question,) + family.phrasings)
     return Item(subject=subject, algorithm=family.code, grade=grade,
-                question=_substitute(family.question, family, values),
+                question=_substitute(template, family, values),
                 options=options, answer_index=index,
                 explanation=_explanation(family, values, answer_text),
                 evidence=evidence, difficulty=family.difficulty, topic=family.topic,

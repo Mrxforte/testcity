@@ -1,0 +1,32 @@
+{
+ "subject": "kimyo",
+ "algorithms_implemented": 20,
+ "algorithms_planned": [],
+ "requested_per_algorithm": 200,
+ "produced": 2884,
+ "rejected_contract": 0,
+ "rejected_duplicate": 1116,
+ "per_algorithm": {
+  "kimyo-01": 189,
+  "kimyo-02": 180,
+  "kimyo-03": 173,
+  "kimyo-04": 25,
+  "kimyo-05": 32,
+  "kimyo-06": 186,
+  "kimyo-07": 186,
+  "kimyo-08": 128,
+  "kimyo-09": 138,
+  "kimyo-10": 152,
+  "kimyo-11": 126,
+  "kimyo-12": 168,
+  "kimyo-13": 161,
+  "kimyo-14": 159,
+  "kimyo-15": 190,
+  "kimyo-16": 198,
+  "kimyo-17": 117,
+  "kimyo-18": 96,
+  "kimyo-19": 148,
+  "kimyo-20": 132
+ },
+ "errors": []
+}
