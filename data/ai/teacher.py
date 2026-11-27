@@ -5,7 +5,7 @@ import requests
 from django.db.models import Q, Case, When, Value, IntegerField
 from api.models import HistoricalChunk
 
-def teach(question, subject, grade, topic_id=None):
+def _teach(question, subject, grade, topic_id=None):
     terms = list(dict.fromkeys(re.findall(r"[^\W_]{3,}", question.lower())))[:12]
     qs = HistoricalChunk.objects.filter(document__grade=grade, document__subject__iexact=subject).select_related("document", "page", "topic")
     if topic_id:
@@ -40,3 +40,27 @@ def teach(question, subject, grade, topic_id=None):
         except (requests.RequestException, KeyError, IndexError, ValueError, TypeError):
             pass
     return {"answer":"AI javobi hozir mavjud emas. Darslikdan topilgan parcha:\n"+sources[0]["text"],"sources":sources,"generated":False}
+
+
+def teach(question, subject, grade, topic_id=None):
+    """Opt-in shared cache for non-personal textbook questions only."""
+    if os.getenv("TEACHER_CACHE_ENABLED") != "1":
+        return _teach(question, subject, grade, topic_id)
+    import hashlib
+    import json
+    from django.core.cache import cache
+    payload = [os.getenv("TEACHER_CONTENT_VERSION","1"), os.getenv("GEMINI_MODEL"), question.strip(), subject.strip(), grade, topic_id]
+    key = "teacher:v1:" + hashlib.sha256(json.dumps(payload, ensure_ascii=False).encode()).hexdigest()
+    try:
+        hit = cache.get(key)
+        if isinstance(hit, dict) and hit.get("generated"):
+            return hit
+    except Exception:
+        pass
+    result = _teach(question, subject, grade, topic_id)
+    if result.get("generated"):
+        try:
+            cache.set(key, result, timeout=86400)
+        except Exception:
+            pass
+    return result
