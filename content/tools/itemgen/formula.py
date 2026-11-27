@@ -43,7 +43,7 @@ class SymbolSpec:
     unit: str
     values: tuple[float, ...]
     decimals: int = 0
-    factors: tuple[int, ...] = (1, 1, 2, 3, 5)
+    factors: tuple[int, ...] = (1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
     boost_limit: float = 250
 
 
@@ -188,8 +188,12 @@ def build_family_item(family: FormulaFamily, subject: str, rng) -> Item:
         # real sentence from it when the topic layer has no keyword there.
         evidence = evidence_for(subject, family.lookup, grade=grade, allow_fallback=True)
     else:
-        evidence = evidence_for(subject, family.lookup)
-        grade = family.grade or grade_from_book(evidence.book)
+        # Declared grade wins: the quote must come from that grade's book, never from
+        # a lower grade that happens to contain the keyword.
+        grade = family.grade
+        evidence = (evidence_for(subject, family.lookup, grade=grade, allow_fallback=True)
+                    if grade else evidence_for(subject, family.lookup))
+        grade = grade or grade_from_book(evidence.book)
     template = rng.choice((family.question,) + family.phrasings)
     return Item(subject=subject, algorithm=family.code, grade=grade,
                 question=_substitute(template, family, values),
