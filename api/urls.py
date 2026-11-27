@@ -6,6 +6,8 @@ from api.views import (
     RAGSearchViewSet, QuizGenerationViewSet, UserProgressViewSet
 )
 
+from api.teacher import teacher
+
 router = DefaultRouter()
 router.register(r'categories', CategoryViewSet)
 router.register(r'books', PdfBookViewSet, basename='books')
@@ -16,6 +18,7 @@ router.register(r'exams', ExamCategoryViewSet)
 router.register(r'questions', QuestionViewSet)
 
 urlpatterns = [
+    path('teacher/', teacher, name='ai-teacher'),
     path('', include(router.urls)),
     path('search/', RAGSearchViewSet.as_view({'get': 'list'}), name='rag-search'),
     path('quizzes/generate/', QuizGenerationViewSet.as_view({'post': 'create'}), name='quiz-generate'),
