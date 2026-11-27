@@ -3,14 +3,15 @@
  "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\nemis-tili\\books\\1-sinf-nemis-tili\\source\\Nemis-tili.clean.txt",
  "pages": 104,
  "kinds": {
-  "caption": 110,
+  "caption": 103,
   "dialogue": 0,
   "exercise": 58,
   "figure": 1,
   "grammar_rule": 0,
   "passage": 0,
   "phrase": 0,
-  "vocabulary": 80
+  "section": 13,
+  "vocabulary": 9
  },
  "extractor": "content/tools/extract_structural_facts.py",
  "subject": "nemis-tili",

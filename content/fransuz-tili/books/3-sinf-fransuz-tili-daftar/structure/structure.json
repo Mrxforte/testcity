@@ -10,21 +10,21 @@
  },
  "layers": {
   "facts": {
-   "records": 338,
+   "records": 312,
    "kinds": {
-    "caption": 103,
+    "caption": 98,
     "exercise": 102,
     "figure": 3,
     "passage": 4,
     "section": 10,
-    "vocabulary": 116
+    "vocabulary": 95
    },
    "kinds_total": 6,
    "pages_with_facts": 79
   },
   "knowledge": {
-   "entities": 189,
-   "relations": 179,
+   "entities": 185,
+   "relations": 182,
    "seeds": 0,
    "quiz_items": 105
   }

@@ -1,0 +1,19 @@
+{
+ "book": "11-sinf-fransuz-tili",
+ "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\fransuz-tili\\books\\11-sinf-fransuz-tili\\source\\Fransuz-tili.clean.txt",
+ "pages": 224,
+ "kinds": {
+  "caption": 1055,
+  "dialogue": 40,
+  "exercise": 355,
+  "figure": 9,
+  "grammar_rule": 7,
+  "passage": 8,
+  "phrase": 0,
+  "section": 28,
+  "vocabulary": 287
+ },
+ "extractor": "content/tools/extract_structural_facts.py",
+ "subject": "fransuz-tili",
+ "archetype": "skill_language"
+}

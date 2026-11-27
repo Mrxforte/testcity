@@ -1,44 +1,8 @@
 {
  "book": "6-sinf-nemis-tili",
  "kind": "vocabulary",
- "count": 111,
+ "count": 37,
  "items": [
-  {
-   "kind": "vocabulary",
-   "page": 1,
-   "evidence": "TOSHKENT — 2018",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "TOSHKENT",
-   "translation": "2018"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 2,
-   "evidence": "ISBN 978-9943-22-279-3",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "ISBN 978",
-   "translation": "9943-22-279-3"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 8,
-   "evidence": "WERKGRUPPE SOS-KINDERDORF SCHWARZWALD",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "WERKGRUPPE SOS",
-   "translation": "KINDERDORF SCHWARZWALD"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 9,
-   "evidence": "mein Ferien-Tagebuch mit Fotos. Im",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "mein Ferien",
-   "translation": "Tagebuch mit Fotos. Im"
-  },
   {
    "kind": "vocabulary",
    "page": 11,
@@ -77,33 +41,6 @@
   },
   {
    "kind": "vocabulary",
-   "page": 15,
-   "evidence": "gehen - gegangen",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "gehen",
-   "translation": "gegangen"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 15,
-   "evidence": "springen - gesprungen",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "springen",
-   "translation": "gesprungen"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 17,
-   "evidence": "Claudia Schuster-Rinke",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Claudia Schuster",
-   "translation": "Rinke"
-  },
-  {
-   "kind": "vocabulary",
    "page": 18,
    "evidence": "leben ihre Eltern: meine Oma und mein Opa.",
    "book": "6-sinf-nemis-tili",
@@ -119,24 +56,6 @@
    "grade": 6,
    "word": "wir sie nur ein",
    "translation": "oder zweimal im Jahr, weil"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 20,
-   "evidence": "Karl-Matthias Immerich",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Karl",
-   "translation": "Matthias Immerich"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 20,
-   "evidence": "Nachbar - Schreck",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Nachbar",
-   "translation": "Schreck"
   },
   {
    "kind": "vocabulary",
@@ -167,30 +86,12 @@
   },
   {
    "kind": "vocabulary",
-   "page": 44,
-   "evidence": "Wurst 100 g -.98",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Wurst 100 g",
-   "translation": ".98"
-  },
-  {
-   "kind": "vocabulary",
    "page": 48,
    "evidence": "der Jahreswende der Euro: Finnland, Irland, Deutschland,",
    "book": "6-sinf-nemis-tili",
    "grade": 6,
    "word": "der Jahreswende der Euro",
    "translation": "Finnland, Irland, Deutschland,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 48,
-   "evidence": "Euro-Geldscheinen (EUR) sind Motive aus der Architektur wie",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Euro",
-   "translation": "Geldscheinen (EUR) sind Motive aus der Architektur wie"
   },
   {
    "kind": "vocabulary",
@@ -203,15 +104,6 @@
   },
   {
    "kind": "vocabulary",
-   "page": 53,
-   "evidence": "Pommes und Kartoffel-Chips?",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Pommes und Kartoffel",
-   "translation": "Chips?"
-  },
-  {
-   "kind": "vocabulary",
    "page": 56,
    "evidence": "Messer: rechts neben den Teller.",
    "book": "6-sinf-nemis-tili",
@@ -221,57 +113,12 @@
   },
   {
    "kind": "vocabulary",
-   "page": 60,
-   "evidence": "mir wir - uns",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "mir wir",
-   "translation": "uns"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 60,
-   "evidence": "dir ihr - euch",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "dir ihr",
-   "translation": "euch"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 60,
-   "evidence": "ihm sie - ihnen",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "ihm sie",
-   "translation": "ihnen"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 60,
-   "evidence": "ihr Sie - Ihnen",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "ihr Sie",
-   "translation": "Ihnen"
-  },
-  {
-   "kind": "vocabulary",
    "page": 64,
    "evidence": "Papi sagt: „Das ist zu viel!\"",
    "book": "6-sinf-nemis-tili",
    "grade": 6,
    "word": "Papi sagt",
    "translation": "„Das ist zu viel!\""
-  },
-  {
-   "kind": "vocabulary",
-   "page": 69,
-   "evidence": "Das Tschimgan - Gebirge ist sehr",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Das Tschimgan",
-   "translation": "Gebirge ist sehr"
   },
   {
    "kind": "vocabulary",
@@ -419,339 +266,6 @@
   },
   {
    "kind": "vocabulary",
-   "page": 83,
-   "evidence": "KEKS - ESSEN",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "KEKS",
-   "translation": "ESSEN"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Schreiben - schrieb - geschrieben,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Schreiben",
-   "translation": "schrieb - geschrieben,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Treiben - trieb - getrieben,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Treiben",
-   "translation": "trieb - getrieben,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Reiben - rieb - gerieben,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Reiben",
-   "translation": "rieb - gerieben,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Bleiben - blieb - geblieben.",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Bleiben",
-   "translation": "blieb - geblieben."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Schreien - schrie - geschrieen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Schreien",
-   "translation": "schrie - geschrieen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Leihen - lieh - geliehen.",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Leihen",
-   "translation": "lieh - geliehen."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Steigen - stieg - gestiegen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Steigen",
-   "translation": "stieg - gestiegen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Schweigen - schwieg - geschwiegen.",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Schweigen",
-   "translation": "schwieg - geschwiegen."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Helfen - half - geholfen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Helfen",
-   "translation": "half - geholfen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Werfen - warf - geworfen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Werfen",
-   "translation": "warf - geworfen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Essen - aß - gegessen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Essen",
-   "translation": "aß - gegessen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Messen - maß - gemessen.",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Messen",
-   "translation": "maß - gemessen."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Schleichen - schlich - geschlichen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Schleichen",
-   "translation": "schlich - geschlichen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Gleichen - glich - geglichen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Gleichen",
-   "translation": "glich - geglichen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Leiden - litt - gelitten,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Leiden",
-   "translation": "litt - gelitten,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Schneiden - schnitt - geschnitten.",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Schneiden",
-   "translation": "schnitt - geschnitten."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Beißen - biss - gebissen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Beißen",
-   "translation": "biss - gebissen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Reißen - riss - gerissen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Reißen",
-   "translation": "riss - gerissen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Gleiten - glitt - geglitten,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Gleiten",
-   "translation": "glitt - geglitten,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Reiten - ritt - geritten.",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Reiten",
-   "translation": "ritt - geritten."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Schlagen - schlug - geschlagen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Schlagen",
-   "translation": "schlug - geschlagen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Tragen - trug - getragen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Tragen",
-   "translation": "trug - getragen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Braten - briet - gebraten,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Braten",
-   "translation": "briet - gebraten,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Raten - riet - geraten.",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Raten",
-   "translation": "riet - geraten."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Binden - band - gebunden,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Binden",
-   "translation": "band - gebunden,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Finden - fand - gefunden,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Finden",
-   "translation": "fand - gefunden,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Singen - sang - gesungen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Singen",
-   "translation": "sang - gesungen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Springen - sprang - gesprungen.",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Springen",
-   "translation": "sprang - gesprungen."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Klingen - klang - geklungen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Klingen",
-   "translation": "klang - geklungen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Zwingen - zwang - gezwungen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Zwingen",
-   "translation": "zwang - gezwungen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Sinken - sank - gesunken,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Sinken",
-   "translation": "sank - gesunken,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Trinken - trank - getrunken.",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Trinken",
-   "translation": "trank - getrunken."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Biegen - bog - gebogen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Biegen",
-   "translation": "bog - gebogen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Fliegen - flog - geflogen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Fliegen",
-   "translation": "flog - geflogen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Ziehen - zog - gezogen,",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Ziehen",
-   "translation": "zog - gezogen,"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 85,
-   "evidence": "Frieren - fror - gefroren.",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Frieren",
-   "translation": "fror - gefroren."
-  },
-  {
-   "kind": "vocabulary",
    "page": 86,
    "evidence": "Kommt aus: ________",
    "book": "6-sinf-nemis-tili",
@@ -788,168 +302,6 @@
   },
   {
    "kind": "vocabulary",
-   "page": 94,
-   "evidence": "reiten - _______________",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "reiten",
-   "translation": "_______________"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 94,
-   "evidence": "schwimmen - ...",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "schwimmen",
-   "translation": "..."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 94,
-   "evidence": "fahren - ...",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "fahren",
-   "translation": "..."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 94,
-   "evidence": "laufen - ...",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "laufen",
-   "translation": "..."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 94,
-   "evidence": "wandern - ...",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "wandern",
-   "translation": "..."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 94,
-   "evidence": "jeden Morgen 5-6 km",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "jeden Morgen 5",
-   "translation": "6 km"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 110,
-   "evidence": "bügeln - ... Auto waschen - ...",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "bügeln",
-   "translation": "... Auto waschen - ..."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 110,
-   "evidence": "putzen - ... Tisch decken - ...",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "putzen",
-   "translation": "... Tisch decken - ..."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 110,
-   "evidence": "waschen - ... Staub wischen - ...",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "waschen",
-   "translation": "... Staub wischen - ..."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 110,
-   "evidence": "kochen - ... Wäsche aufhängen - ...",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "kochen",
-   "translation": "... Wäsche aufhängen - ..."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 110,
-   "evidence": "einkaufen - ...",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "einkaufen",
-   "translation": "..."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 110,
-   "evidence": "aufräumen - ...",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "aufräumen",
-   "translation": "..."
-  },
-  {
-   "kind": "vocabulary",
-   "page": 133,
-   "evidence": "schön - hässlich",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "schön",
-   "translation": "hässlich"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 133,
-   "evidence": "lustig - traurig",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "lustig",
-   "translation": "traurig"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 143,
-   "evidence": "Deutsch - usbekisches - Wörterbuch",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Deutsch",
-   "translation": "usbekisches - Wörterbuch"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 147,
-   "evidence": "imo-ishoralar qilmoq",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "imo",
-   "translation": "ishoralar qilmoq"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 152,
-   "evidence": "goh-gohida, ba'zida",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "goh",
-   "translation": "gohida, ba'zida"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 153,
-   "evidence": "idish-tovoq yuvish mashinasi",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "idish",
-   "translation": "tovoq yuvish mashinasi"
-  },
-  {
-   "kind": "vocabulary",
    "page": 158,
    "evidence": "Foto aus: Juma 3/92, S. 14-15;",
    "book": "6-sinf-nemis-tili",
@@ -965,24 +317,6 @@
    "grade": 6,
    "word": "Foto aus",
    "translation": "Weltatlas, Mairs Geographischer Verlag, S. 7;"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 159,
-   "evidence": "ISBN 978-9943-22-279-3",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "ISBN 978",
-   "translation": "9943-22-279-3"
-  },
-  {
-   "kind": "vocabulary",
-   "page": 159,
-   "evidence": "Toshkent — 2018",
-   "book": "6-sinf-nemis-tili",
-   "grade": 6,
-   "word": "Toshkent",
-   "translation": "2018"
   },
   {
    "kind": "vocabulary",

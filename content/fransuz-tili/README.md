@@ -5,7 +5,7 @@ Profil: [PROFILE.json](./PROFILE.json). Qoidalar: [RULES.md](../RULES.md). · Ar
 
 Fan turi: til fan (lug'at, grammatika, matn, mashq).
 
-**Holat:** `graph` · **Kitoblar:** 15 (11 tayyor) · **Bet:** 2226 · **Chunk:** 314
+**Holat:** `graph` · **Kitoblar:** 15 (15 tayyor) · **Bet:** 2226 · **Chunk:** 280
 
 ```
 content/fransuz-tili/
@@ -23,51 +23,40 @@ content/fransuz-tili/
 
 | Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
 |---|---|---|---|---|---|---|---|---|---|
-| `1-sinf-fransuz-tili` | 2019 | 104 | 13 | 0.38 | 0.43 | 0.85 | 5 | 97 | ✅ |
-| `10-sinf-fransuz-tili` | 2017 | 224 | 38 | 0.00 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `11-sinf-fransuz-tili` | 2016 | 224 | 38 | 0.00 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `2-sinf-fransuz-tili-daftar` | 2019 | 80 | 10 | 0.89 | 0.88 | 1.00 | 6 | 256 | ✅ |
-| `3-sinf-fransuz-tili` | 2020 | 120 | 15 | 0.98 | 0.98 | 1.00 | 8 | 671 | ✅ |
-| `3-sinf-fransuz-tili-daftar` | 2019 | 80 | 10 | 0.99 | 0.99 | 1.00 | 6 | 338 | ✅ |
-| `4-sinf-fransuz-tili` | 2019 | 81 | 11 | 0.99 | 0.99 | 1.00 | 5 | 549 | ✅ |
-| `5-sinf-fransuz-tili` | 2017 | 160 | 20 | 0.28 | 0.83 | 1.00 | 5 | 227 | ✅ |
-| `5-sinf-fransuz-tili-daftar` | 2017 | 160 | 20 | 0.28 | 0.84 | 1.00 | 6 | 240 | ✅ |
-| `5-sinf-fransuz-tili-metodika` | 2017 | 160 | 20 | 0.99 | 0.99 | 1.00 | 8 | 2329 | ✅ |
-| `6-sinf-fransuz-tili` | 2018 | 161 | 27 | 0.00 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `6-sinf-fransuz-tili-metodika` | 2018 | 192 | 32 | 0.00 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
-| `7-sinf-fransuz-tili` | 2019 | 160 | 20 | 0.94 | 0.94 | 1.00 | 8 | 2243 | ✅ |
-| `8-sinf-fransuz-tili` | 2014 | 160 | 20 | 0.98 | 0.98 | 1.00 | 8 | 1959 | ✅ |
-| `9-sinf-fransuz-tili` | 2014 | 160 | 20 | 0.98 | 0.99 | 1.00 | 8 | 2714 | ✅ |
+| `1-sinf-fransuz-tili` | 2019 | 104 | 13 | 0.43 | 0.49 | 1.00 | 6 | 94 | ✅ |
+| `10-sinf-fransuz-tili` | 2017 | 224 | 28 | 0.92 | 0.94 | 1.00 | 8 | 1747 | ✅ |
+| `11-sinf-fransuz-tili` | 2016 | 224 | 28 | 0.96 | 0.96 | 1.00 | 8 | 1789 | ✅ |
+| `2-sinf-fransuz-tili-daftar` | 2019 | 80 | 10 | 0.88 | 0.87 | 1.00 | 7 | 231 | ✅ |
+| `3-sinf-fransuz-tili` | 2020 | 120 | 15 | 0.98 | 0.98 | 1.00 | 8 | 543 | ✅ |
+| `3-sinf-fransuz-tili-daftar` | 2019 | 80 | 10 | 0.99 | 0.99 | 1.00 | 6 | 312 | ✅ |
+| `4-sinf-fransuz-tili` | 2019 | 81 | 11 | 0.98 | 0.97 | 1.00 | 6 | 424 | ✅ |
+| `5-sinf-fransuz-tili` | 2017 | 160 | 20 | 0.27 | 0.81 | 1.00 | 4 | 216 | ✅ |
+| `5-sinf-fransuz-tili-daftar` | 2017 | 160 | 20 | 0.28 | 0.81 | 1.00 | 5 | 219 | ✅ |
+| `5-sinf-fransuz-tili-metodika` | 2017 | 160 | 20 | 0.99 | 0.99 | 1.00 | 8 | 2107 | ✅ |
+| `6-sinf-fransuz-tili` | 2018 | 161 | 21 | 0.96 | 0.97 | 1.00 | 8 | 1448 | ✅ |
+| `6-sinf-fransuz-tili-metodika` | 2018 | 192 | 24 | 0.98 | 0.98 | 1.00 | 8 | 1064 | ✅ |
+| `7-sinf-fransuz-tili` | 2019 | 160 | 20 | 0.94 | 0.94 | 1.00 | 8 | 2057 | ✅ |
+| `8-sinf-fransuz-tili` | 2014 | 160 | 20 | 0.97 | 0.97 | 1.00 | 8 | 1755 | ✅ |
+| `9-sinf-fransuz-tili` | 2014 | 160 | 20 | 0.96 | 0.97 | 1.00 | 8 | 2535 | ✅ |
 
 ## Fakt turlari
 
 | Tur | Jami | Maydonlar |
 |---|---|---|
-| `caption` | 4826 | text |
-| `exercise` | 3452 | number, task |
-| `vocabulary` | 2570 | translation, word |
-| `dialogue` | 261 | line |
-| `passage` | 177 | prompt |
-| `section` | 145 | number, title |
-| `figure` | 135 | caption |
-| `grammar_rule` | 57 | rule, statement |
+| `caption` | 8064 | text |
+| `exercise` | 4776 | number, task |
+| `vocabulary` | 2129 | translation, word |
+| `dialogue` | 559 | line |
+| `passage` | 461 | prompt |
+| `section` | 280 | number, title |
+| `figure` | 172 | caption |
+| `grammar_rule` | 100 | rule, statement |
 
 ## Bilim grafi
 
-- entities: 8410
-- relations: 8278
+- entities: 14073
+- relations: 14562
 - seeds: 0
-
-## OCR kerak
-
-Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
-
-- `10-sinf-fransuz-tili` (no_text_layer)
-- `11-sinf-fransuz-tili` (no_text_layer)
-- `6-sinf-fransuz-tili` (no_text_layer)
-- `6-sinf-fransuz-tili-metodika` (no_text_layer)
-
-Tiklash: `python content/tools/ocr_blocked_books.py --subject fransuz-tili --install --dpi 150` (RULES.md 7.2).
 
 ## Buyruqlar
 

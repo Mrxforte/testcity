@@ -6,42 +6,55 @@
    "subject": "nemis-tili",
    "grade": 1,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 13,
    "pages": 97,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 176,
+   "entities_by_kind": {
+    "caption": 87,
+    "exercise": 53,
+    "figure": 1,
+    "section": 13,
+    "topic": 13,
+    "vocabulary": 9
+   },
+   "relations": 172,
+   "relations_by_type": {
+    "defined_in": 9,
+    "in_topic": 163
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 59,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 13
   },
   "11-sinf-nemis-tili": {
    "book": "11-sinf-nemis-tili",
    "subject": "nemis-tili",
    "grade": 11,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 28,
    "pages": 217,
-   "entities": 3523,
+   "entities": 3406,
    "entities_by_kind": {
-    "caption": 2113,
+    "caption": 2111,
     "dialogue": 37,
     "exercise": 1012,
     "figure": 3,
     "passage": 11,
     "rule": 1,
+    "section": 28,
     "topic": 28,
-    "vocabulary": 318
+    "vocabulary": 175
    },
-   "relations": 3495,
+   "relations": 3554,
    "relations_by_type": {
-    "in_topic": 3495
+    "defined_in": 175,
+    "explains": 1,
+    "in_topic": 3378
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -55,40 +68,52 @@
    "subject": "nemis-tili",
    "grade": 2,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 15,
    "pages": 113,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 435,
+   "entities_by_kind": {
+    "caption": 187,
+    "exercise": 199,
+    "passage": 8,
+    "section": 15,
+    "topic": 15,
+    "vocabulary": 11
+   },
+   "relations": 431,
+   "relations_by_type": {
+    "defined_in": 11,
+    "in_topic": 420
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 277,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 15
   },
   "2-sinf-nemis-tili-daftar": {
    "book": "2-sinf-nemis-tili-daftar",
    "subject": "nemis-tili",
    "grade": 2,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 10,
    "pages": 73,
-   "entities": 261,
+   "entities": 265,
    "entities_by_kind": {
-    "caption": 127,
+    "caption": 125,
     "exercise": 100,
     "figure": 1,
     "passage": 3,
+    "section": 10,
     "topic": 10,
-    "vocabulary": 20
+    "vocabulary": 16
    },
-   "relations": 251,
+   "relations": 271,
    "relations_by_type": {
-    "in_topic": 251
+    "defined_in": 16,
+    "in_topic": 255
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -102,22 +127,25 @@
    "subject": "nemis-tili",
    "grade": 3,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 15,
    "pages": 113,
-   "entities": 626,
+   "entities": 613,
    "entities_by_kind": {
-    "caption": 329,
+    "caption": 323,
     "exercise": 179,
     "figure": 1,
     "passage": 23,
     "rule": 2,
+    "section": 15,
     "topic": 15,
-    "vocabulary": 77
+    "vocabulary": 55
    },
-   "relations": 611,
+   "relations": 655,
    "relations_by_type": {
-    "in_topic": 611
+    "defined_in": 55,
+    "explains": 2,
+    "in_topic": 598
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -131,20 +159,23 @@
    "subject": "nemis-tili",
    "grade": 3,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 10,
    "pages": 73,
-   "entities": 408,
+   "entities": 406,
    "entities_by_kind": {
-    "caption": 171,
+    "caption": 167,
     "exercise": 189,
     "rule": 1,
+    "section": 10,
     "topic": 10,
-    "vocabulary": 37
+    "vocabulary": 29
    },
-   "relations": 398,
+   "relations": 426,
    "relations_by_type": {
-    "in_topic": 398
+    "defined_in": 29,
+    "explains": 1,
+    "in_topic": 396
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -158,22 +189,25 @@
    "subject": "nemis-tili",
    "grade": 4,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 15,
    "pages": 113,
-   "entities": 675,
+   "entities": 651,
    "entities_by_kind": {
-    "caption": 292,
+    "caption": 286,
     "dialogue": 1,
     "exercise": 209,
     "passage": 24,
     "rule": 4,
+    "section": 15,
     "topic": 15,
-    "vocabulary": 130
+    "vocabulary": 97
    },
-   "relations": 660,
+   "relations": 737,
    "relations_by_type": {
-    "in_topic": 660
+    "defined_in": 97,
+    "explains": 4,
+    "in_topic": 636
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -187,21 +221,24 @@
    "subject": "nemis-tili",
    "grade": 4,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 10,
    "pages": 73,
-   "entities": 456,
+   "entities": 458,
    "entities_by_kind": {
-    "caption": 169,
+    "caption": 164,
     "exercise": 255,
     "passage": 6,
     "rule": 1,
+    "section": 10,
     "topic": 10,
-    "vocabulary": 15
+    "vocabulary": 12
    },
-   "relations": 446,
+   "relations": 461,
    "relations_by_type": {
-    "in_topic": 446
+    "defined_in": 12,
+    "explains": 1,
+    "in_topic": 448
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -215,23 +252,26 @@
    "subject": "nemis-tili",
    "grade": 5,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 1661,
+   "entities": 1631,
    "entities_by_kind": {
-    "caption": 457,
+    "caption": 451,
     "dialogue": 11,
     "exercise": 1024,
     "figure": 3,
     "passage": 18,
     "rule": 2,
+    "section": 20,
     "topic": 20,
-    "vocabulary": 126
+    "vocabulary": 82
    },
-   "relations": 1641,
+   "relations": 1695,
    "relations_by_type": {
-    "in_topic": 1641
+    "defined_in": 82,
+    "explains": 2,
+    "in_topic": 1611
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -245,22 +285,25 @@
    "subject": "nemis-tili",
    "grade": 5,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 24,
    "pages": 185,
-   "entities": 1431,
+   "entities": 1404,
    "entities_by_kind": {
-    "caption": 856,
+    "caption": 852,
     "dialogue": 9,
     "exercise": 371,
     "passage": 12,
     "rule": 3,
+    "section": 24,
     "topic": 24,
-    "vocabulary": 156
+    "vocabulary": 109
    },
-   "relations": 1407,
+   "relations": 1492,
    "relations_by_type": {
-    "in_topic": 1407
+    "defined_in": 109,
+    "explains": 3,
+    "in_topic": 1380
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -274,22 +317,25 @@
    "subject": "nemis-tili",
    "grade": 6,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 1140,
+   "entities": 1087,
    "entities_by_kind": {
-    "caption": 426,
+    "caption": 419,
     "exercise": 580,
     "figure": 2,
-    "passage": 10,
+    "passage": 9,
     "rule": 2,
+    "section": 20,
     "topic": 20,
-    "vocabulary": 100
+    "vocabulary": 35
    },
-   "relations": 1120,
+   "relations": 1104,
    "relations_by_type": {
-    "in_topic": 1120
+    "defined_in": 35,
+    "explains": 2,
+    "in_topic": 1067
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -303,60 +349,91 @@
    "subject": "nemis-tili",
    "grade": 7,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 21,
    "pages": 161,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 1218,
+   "entities_by_kind": {
+    "caption": 649,
+    "dialogue": 1,
+    "exercise": 407,
+    "figure": 3,
+    "passage": 4,
+    "rule": 2,
+    "section": 21,
+    "topic": 21,
+    "vocabulary": 110
+   },
+   "relations": 1309,
+   "relations_by_type": {
+    "defined_in": 110,
+    "explains": 2,
+    "in_topic": 1197
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 413,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 21
   },
   "8-sinf-nemis-tili": {
    "book": "8-sinf-nemis-tili",
    "subject": "nemis-tili",
    "grade": 8,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 1436,
+   "entities_by_kind": {
+    "caption": 978,
+    "dialogue": 9,
+    "exercise": 349,
+    "figure": 5,
+    "passage": 2,
+    "rule": 2,
+    "section": 20,
+    "topic": 20,
+    "vocabulary": 51
+   },
+   "relations": 1469,
+   "relations_by_type": {
+    "defined_in": 51,
+    "explains": 2,
+    "in_topic": 1416
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 354,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 20
   },
   "9-sinf-nemis-tili": {
    "book": "9-sinf-nemis-tili",
    "subject": "nemis-tili",
    "grade": 9,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 1875,
+   "entities": 1819,
    "entities_by_kind": {
-    "caption": 875,
+    "caption": 871,
     "exercise": 832,
     "figure": 3,
     "passage": 2,
     "rule": 1,
+    "section": 20,
     "topic": 20,
-    "vocabulary": 142
+    "vocabulary": 70
    },
-   "relations": 1855,
+   "relations": 1870,
    "relations_by_type": {
-    "in_topic": 1855
+    "defined_in": 70,
+    "explains": 1,
+    "in_topic": 1799
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -368,21 +445,24 @@
  },
  "totals": {
   "books": 14,
-  "entities": 12056,
-  "relations": 11884,
+  "entities": 15005,
+  "relations": 15646,
   "seeds": 0,
   "entities_by_kind": {
-   "caption": 5815,
-   "dialogue": 58,
-   "exercise": 4751,
-   "figure": 13,
-   "passage": 109,
-   "rule": 17,
-   "topic": 172,
-   "vocabulary": 1121
+   "caption": 7670,
+   "dialogue": 68,
+   "exercise": 5759,
+   "figure": 22,
+   "passage": 122,
+   "rule": 21,
+   "section": 241,
+   "topic": 241,
+   "vocabulary": 861
   },
   "relations_by_type": {
-   "in_topic": 11884
+   "defined_in": 861,
+   "explains": 21,
+   "in_topic": 14764
   },
   "seeds_by_template": {},
   "reference_elements": 0,

@@ -6,172 +6,237 @@
    "subject": "musiqa",
    "grade": 1,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 8,
    "pages": 57,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 18,
+   "entities_by_kind": {
+    "section": 8,
+    "technique": 2,
+    "topic": 8
+   },
+   "relations": 10,
+   "relations_by_type": {
+    "in_topic": 10
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 15,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 8
   },
   "2-sinf-musiqa": {
    "book": "2-sinf-musiqa",
    "subject": "musiqa",
    "grade": 2,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 9,
    "pages": 65,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 22,
+   "entities_by_kind": {
+    "section": 9,
+    "technique": 1,
+    "term": 2,
+    "tool": 1,
+    "topic": 9
+   },
+   "relations": 15,
+   "relations_by_type": {
+    "defined_in": 2,
+    "in_topic": 13
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 42,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 9
   },
   "3-sinf-musiqa": {
    "book": "3-sinf-musiqa",
    "subject": "musiqa",
    "grade": 3,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 14,
    "pages": 105,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
-   "seeds": 0,
-   "seeds_by_template": {},
-   "quiz_items": 0,
+   "entities": 48,
+   "entities_by_kind": {
+    "material": 1,
+    "rule": 2,
+    "section": 14,
+    "technique": 8,
+    "term": 8,
+    "tool": 1,
+    "topic": 14
+   },
+   "relations": 42,
+   "relations_by_type": {
+    "defined_in": 8,
+    "in_topic": 34
+   },
+   "seeds": 10,
+   "seeds_by_template": {
+    "definition_term": 5,
+    "term_definition": 5
+   },
+   "quiz_items": 86,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 14
   },
   "4-sinf-musiqa": {
    "book": "4-sinf-musiqa",
    "subject": "musiqa",
    "grade": 4,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 15,
    "pages": 113,
-   "entities": 24,
+   "entities": 138,
    "entities_by_kind": {
     "material": 2,
-    "technique": 4,
-    "term": 4,
+    "section": 15,
+    "technique": 10,
+    "term": 93,
     "tool": 3,
-    "topic": 11
+    "topic": 15
    },
-   "relations": 13,
+   "relations": 216,
    "relations_by_type": {
-    "in_topic": 13
+    "defined_in": 93,
+    "in_topic": 123
    },
-   "seeds": 2,
+   "seeds": 138,
    "seeds_by_template": {
-    "term_definition": 2
+    "definition_term": 69,
+    "term_definition": 69
    },
    "quiz_items": 90,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 11
+   "topics_covered": 15
   },
   "5-sinf-musiqa": {
    "book": "5-sinf-musiqa",
    "subject": "musiqa",
    "grade": 5,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 12,
    "pages": 89,
-   "entities": 15,
+   "entities": 53,
    "entities_by_kind": {
     "material": 1,
     "rule": 1,
-    "technique": 2,
-    "term": 2,
+    "section": 12,
+    "technique": 7,
+    "term": 17,
     "tool": 3,
-    "topic": 6
+    "topic": 12
    },
-   "relations": 9,
+   "relations": 58,
    "relations_by_type": {
-    "in_topic": 9
+    "defined_in": 17,
+    "in_topic": 41
    },
-   "seeds": 0,
-   "seeds_by_template": {},
-   "quiz_items": 148,
+   "seeds": 28,
+   "seeds_by_template": {
+    "definition_term": 14,
+    "term_definition": 14
+   },
+   "quiz_items": 149,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 6
+   "topics_covered": 12
   },
   "6-sinf-musiqa": {
    "book": "6-sinf-musiqa",
    "subject": "musiqa",
    "grade": 6,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 11,
    "pages": 81,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
-   "seeds": 0,
-   "seeds_by_template": {},
-   "quiz_items": 0,
+   "entities": 39,
+   "entities_by_kind": {
+    "material": 1,
+    "section": 11,
+    "technique": 8,
+    "term": 7,
+    "tool": 1,
+    "topic": 11
+   },
+   "relations": 35,
+   "relations_by_type": {
+    "defined_in": 7,
+    "in_topic": 28
+   },
+   "seeds": 8,
+   "seeds_by_template": {
+    "definition_term": 4,
+    "term_definition": 4
+   },
+   "quiz_items": 182,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 11
   },
   "7-sinf-musiqa": {
    "book": "7-sinf-musiqa",
    "subject": "musiqa",
    "grade": 7,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
-   "seeds": 0,
-   "seeds_by_template": {},
-   "quiz_items": 0,
+   "entities": 70,
+   "entities_by_kind": {
+    "material": 2,
+    "section": 20,
+    "technique": 22,
+    "term": 5,
+    "tool": 1,
+    "topic": 20
+   },
+   "relations": 55,
+   "relations_by_type": {
+    "defined_in": 5,
+    "in_topic": 50
+   },
+   "seeds": 2,
+   "seeds_by_template": {
+    "term_definition": 2
+   },
+   "quiz_items": 176,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 20
   }
  },
  "totals": {
   "books": 7,
-  "entities": 39,
-  "relations": 22,
-  "seeds": 2,
+  "entities": 388,
+  "relations": 431,
+  "seeds": 186,
   "entities_by_kind": {
-   "material": 3,
-   "rule": 1,
-   "technique": 6,
-   "term": 6,
-   "tool": 6,
-   "topic": 17
+   "material": 7,
+   "rule": 3,
+   "section": 89,
+   "technique": 58,
+   "term": 132,
+   "tool": 10,
+   "topic": 89
   },
   "relations_by_type": {
-   "in_topic": 22
+   "defined_in": 132,
+   "in_topic": 299
   },
   "seeds_by_template": {
-   "term_definition": 2
+   "definition_term": 92,
+   "term_definition": 94
   },
   "reference_elements": 0,
   "reference_seeds": 0

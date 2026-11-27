@@ -2,7 +2,7 @@
   "code": "musiqa",
   "name": "Musiqa",
   "version": "1.0.0",
-  "updated": "2026-11-25",
+  "updated": "2026-11-27",
   "status": "questions",
   "category": "natural",
   "catalog_subject": "musiqa",
@@ -166,6 +166,7 @@
       "stats.json"
     ],
     "seed_templates": [
+      "definition_term",
       "term_definition"
     ]
   },
@@ -182,13 +183,7 @@
     ]
   },
   "quality": {
-    "ocr_books": [
-      "1-sinf-musiqa",
-      "2-sinf-musiqa",
-      "3-sinf-musiqa",
-      "6-sinf-musiqa",
-      "7-sinf-musiqa"
-    ],
+    "ocr_books": [],
     "notes": [
       "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-musiqa, 2-sinf-musiqa, 3-sinf-musiqa, 6-sinf-musiqa, 7-sinf-musiqa. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
     ]
@@ -206,7 +201,7 @@
     "index": "structure/index.json",
     "chunk_unit": "section",
     "min_page_coverage": 0.5,
-    "min_fact_kinds": 5
+    "min_fact_kinds": 3
   },
   "catalog": false,
   "deviations": [

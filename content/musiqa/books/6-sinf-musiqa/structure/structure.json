@@ -10,23 +10,24 @@
  },
  "layers": {
   "facts": {
-   "records": 235,
+   "records": 246,
    "kinds": {
     "definition": 7,
     "exercise": 181,
     "figure": 1,
     "material": 1,
+    "section": 11,
     "technique": 9,
     "tool": 36
    },
-   "kinds_total": 6,
-   "pages_with_facts": 55
+   "kinds_total": 7,
+   "pages_with_facts": 58
   },
   "knowledge": {
-   "entities": 0,
-   "relations": 0,
-   "seeds": 0,
-   "quiz_items": 0
+   "entities": 39,
+   "relations": 35,
+   "seeds": 8,
+   "quiz_items": 182
   }
  },
  "chunks": {
@@ -36,11 +37,11 @@
   "with_text": true
  },
  "coverage": {
-  "page_coverage": 0.625,
-  "text_page_coverage": 0.6322,
+  "page_coverage": 0.6591,
+  "text_page_coverage": 0.6667,
   "section_coverage": 1.0,
   "chunk_page_coverage": 1.0,
-  "fact_kind_coverage": 0.75,
+  "fact_kind_coverage": 0.875,
   "min_page_coverage": 0.5,
   "min_fact_kinds": 5
  },

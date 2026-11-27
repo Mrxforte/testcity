@@ -3,14 +3,15 @@
  "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\fransuz-tili\\books\\1-sinf-fransuz-tili\\source\\Fransuz-tili.clean.txt",
  "pages": 104,
  "kinds": {
-  "caption": 75,
+  "caption": 72,
   "dialogue": 0,
   "exercise": 1,
   "figure": 3,
   "grammar_rule": 0,
   "passage": 4,
   "phrase": 0,
-  "vocabulary": 14
+  "section": 13,
+  "vocabulary": 1
  },
  "extractor": "content/tools/extract_structural_facts.py",
  "subject": "fransuz-tili",

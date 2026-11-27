@@ -3,22 +3,25 @@
  "subject": "nemis-tili",
  "grade": 3,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 15,
  "pages": 113,
- "entities": 626,
+ "entities": 613,
  "entities_by_kind": {
-  "caption": 329,
+  "caption": 323,
   "exercise": 179,
   "figure": 1,
   "passage": 23,
   "rule": 2,
+  "section": 15,
   "topic": 15,
-  "vocabulary": 77
+  "vocabulary": 55
  },
- "relations": 611,
+ "relations": 655,
  "relations_by_type": {
-  "in_topic": 611
+  "defined_in": 55,
+  "explains": 2,
+  "in_topic": 598
  },
  "seeds": 0,
  "seeds_by_template": {},

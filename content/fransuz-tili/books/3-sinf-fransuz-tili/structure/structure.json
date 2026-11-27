@@ -10,23 +10,23 @@
  },
  "layers": {
   "facts": {
-   "records": 671,
+   "records": 543,
    "kinds": {
-    "caption": 263,
+    "caption": 257,
     "dialogue": 44,
     "exercise": 45,
     "figure": 2,
     "grammar_rule": 1,
     "passage": 13,
     "section": 15,
-    "vocabulary": 288
+    "vocabulary": 166
    },
    "kinds_total": 8,
    "pages_with_facts": 118
   },
   "knowledge": {
-   "entities": 455,
-   "relations": 440,
+   "entities": 374,
+   "relations": 372,
    "seeds": 0,
    "quiz_items": 47
   }

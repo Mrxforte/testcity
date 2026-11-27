@@ -6,43 +6,50 @@
  "source": {
   "file": "source/Fransuz-tili.txt",
   "pages": 224,
-  "chars": 4840
+  "chars": 302184
  },
  "layers": {
   "facts": {
-   "records": 0,
-   "kinds": {},
-   "kinds_total": 0,
-   "pages_with_facts": 0
+   "records": 1747,
+   "kinds": {
+    "caption": 921,
+    "dialogue": 60,
+    "exercise": 587,
+    "figure": 13,
+    "grammar_rule": 21,
+    "passage": 18,
+    "section": 28,
+    "vocabulary": 99
+   },
+   "kinds_total": 8,
+   "pages_with_facts": 206
   },
   "knowledge": {
-   "entities": 0,
-   "relations": 0,
+   "entities": 1699,
+   "relations": 1737,
    "seeds": 0,
-   "quiz_items": 0
+   "quiz_items": 600
   }
  },
  "chunks": {
-  "unit": "page_band",
-  "count": 38,
+  "unit": "section",
+  "count": 28,
   "file": "structure/chunks.jsonl",
-  "with_text": false
+  "with_text": true
  },
  "coverage": {
-  "page_coverage": 0.0,
-  "text_page_coverage": 0.0,
-  "section_coverage": 0.0,
-  "chunk_page_coverage": 0.0,
-  "fact_kind_coverage": 0.0,
+  "page_coverage": 0.9196,
+  "text_page_coverage": 0.9395,
+  "section_coverage": 1.0,
+  "chunk_page_coverage": 1.0,
+  "fact_kind_coverage": 0.8889,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 3
  },
  "training": {
   "schema": "content/schema/book_structure.json#chunk_record",
-  "ready": false,
-  "blocked": "no_text_layer"
+  "ready": true
  },
- "quality": "no_text_layer",
  "edition": {
   "year": 2017,
   "edition": 1,

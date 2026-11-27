@@ -3,7 +3,7 @@
  "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\fransuz-tili\\books\\5-sinf-fransuz-tili-daftar\\source\\Fransuz-tili.txt",
  "pages": 160,
  "kinds": {
-  "caption": 192,
+  "caption": 188,
   "dialogue": 0,
   "exercise": 9,
   "figure": 0,
@@ -11,7 +11,7 @@
   "passage": 1,
   "phrase": 0,
   "section": 20,
-  "vocabulary": 17
+  "vocabulary": 0
  },
  "extractor": "content/tools/extract_structural_facts.py",
  "subject": "fransuz-tili",

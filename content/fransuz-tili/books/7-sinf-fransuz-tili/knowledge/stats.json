@@ -3,23 +3,26 @@
  "subject": "fransuz-tili",
  "grade": 7,
  "quality": "text",
- "topic_quality": "headings",
+ "topic_quality": "sections",
  "topics": 20,
  "pages": 153,
- "entities": 1649,
+ "entities": 1532,
  "entities_by_kind": {
-  "caption": 575,
+  "caption": 572,
   "dialogue": 78,
   "exercise": 701,
   "figure": 8,
   "passage": 31,
   "rule": 3,
+  "section": 20,
   "topic": 20,
-  "vocabulary": 233
+  "vocabulary": 99
  },
- "relations": 1629,
+ "relations": 1614,
  "relations_by_type": {
-  "in_topic": 1629
+  "defined_in": 99,
+  "explains": 3,
+  "in_topic": 1512
  },
  "seeds": 0,
  "seeds_by_template": {},

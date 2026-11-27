@@ -10,21 +10,20 @@
  },
  "layers": {
   "facts": {
-   "records": 240,
+   "records": 219,
    "kinds": {
-    "caption": 192,
+    "caption": 188,
     "exercise": 9,
     "grammar_rule": 1,
     "passage": 1,
-    "section": 20,
-    "vocabulary": 17
+    "section": 20
    },
-   "kinds_total": 6,
-   "pages_with_facts": 45
+   "kinds_total": 5,
+   "pages_with_facts": 44
   },
   "knowledge": {
-   "entities": 211,
-   "relations": 197,
+   "entities": 221,
+   "relations": 202,
    "seeds": 0,
    "quiz_items": 9
   }
@@ -36,11 +35,11 @@
   "with_text": true
  },
  "coverage": {
-  "page_coverage": 0.2812,
-  "text_page_coverage": 0.8378,
+  "page_coverage": 0.275,
+  "text_page_coverage": 0.8108,
   "section_coverage": 1.0,
   "chunk_page_coverage": 1.0,
-  "fact_kind_coverage": 0.6667,
+  "fact_kind_coverage": 0.5556,
   "min_page_coverage": 0.4,
   "min_fact_kinds": 3
  },

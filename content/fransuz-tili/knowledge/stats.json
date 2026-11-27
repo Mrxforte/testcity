@@ -6,99 +6,154 @@
    "subject": "fransuz-tili",
    "grade": 1,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 13,
    "pages": 97,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 94,
+   "entities_by_kind": {
+    "caption": 60,
+    "exercise": 1,
+    "figure": 3,
+    "passage": 3,
+    "section": 13,
+    "topic": 13,
+    "vocabulary": 1
+   },
+   "relations": 82,
+   "relations_by_type": {
+    "defined_in": 1,
+    "in_topic": 81
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 4,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 13
   },
   "10-sinf-fransuz-tili": {
    "book": "10-sinf-fransuz-tili",
    "subject": "fransuz-tili",
    "grade": 10,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 28,
    "pages": 217,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 1699,
+   "entities_by_kind": {
+    "caption": 900,
+    "dialogue": 60,
+    "exercise": 586,
+    "figure": 13,
+    "passage": 18,
+    "rule": 2,
+    "section": 28,
+    "topic": 28,
+    "vocabulary": 64
+   },
+   "relations": 1737,
+   "relations_by_type": {
+    "defined_in": 64,
+    "explains": 2,
+    "in_topic": 1671
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 600,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 28
   },
   "11-sinf-fransuz-tili": {
    "book": "11-sinf-fransuz-tili",
    "subject": "fransuz-tili",
    "grade": 11,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 28,
    "pages": 217,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 1663,
+   "entities_by_kind": {
+    "caption": 965,
+    "dialogue": 39,
+    "exercise": 355,
+    "figure": 9,
+    "passage": 8,
+    "rule": 2,
+    "section": 28,
+    "topic": 28,
+    "vocabulary": 229
+   },
+   "relations": 1866,
+   "relations_by_type": {
+    "defined_in": 229,
+    "explains": 2,
+    "in_topic": 1635
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 364,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 28
   },
   "2-sinf-fransuz-tili-daftar": {
    "book": "2-sinf-fransuz-tili-daftar",
    "subject": "fransuz-tili",
    "grade": 2,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 10,
    "pages": 73,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 203,
+   "entities_by_kind": {
+    "caption": 125,
+    "dialogue": 6,
+    "exercise": 38,
+    "passage": 4,
+    "rule": 2,
+    "section": 10,
+    "topic": 10,
+    "vocabulary": 8
+   },
+   "relations": 203,
+   "relations_by_type": {
+    "defined_in": 8,
+    "explains": 2,
+    "in_topic": 193
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 46,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 10
   },
   "3-sinf-fransuz-tili": {
    "book": "3-sinf-fransuz-tili",
    "subject": "fransuz-tili",
    "grade": 3,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 15,
    "pages": 113,
-   "entities": 455,
+   "entities": 374,
    "entities_by_kind": {
-    "caption": 236,
+    "caption": 232,
     "dialogue": 42,
     "exercise": 45,
     "figure": 2,
     "passage": 10,
     "rule": 1,
+    "section": 15,
     "topic": 15,
-    "vocabulary": 104
+    "vocabulary": 12
    },
-   "relations": 440,
+   "relations": 372,
    "relations_by_type": {
-    "in_topic": 440
+    "defined_in": 12,
+    "explains": 1,
+    "in_topic": 359
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -112,21 +167,23 @@
    "subject": "fransuz-tili",
    "grade": 3,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 10,
    "pages": 73,
-   "entities": 189,
+   "entities": 185,
    "entities_by_kind": {
-    "caption": 81,
+    "caption": 77,
     "exercise": 75,
     "figure": 2,
     "passage": 4,
+    "section": 10,
     "topic": 10,
-    "vocabulary": 17
+    "vocabulary": 7
    },
-   "relations": 179,
+   "relations": 182,
    "relations_by_type": {
-    "in_topic": 179
+    "defined_in": 7,
+    "in_topic": 175
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -140,97 +197,114 @@
    "subject": "fransuz-tili",
    "grade": 4,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 11,
    "pages": 81,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 386,
+   "entities_by_kind": {
+    "caption": 191,
+    "exercise": 165,
+    "figure": 1,
+    "rule": 2,
+    "section": 11,
+    "topic": 11,
+    "vocabulary": 5
+   },
+   "relations": 382,
+   "relations_by_type": {
+    "defined_in": 5,
+    "explains": 2,
+    "in_topic": 375
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 170,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 11
   },
   "5-sinf-fransuz-tili": {
    "book": "5-sinf-fransuz-tili",
    "subject": "fransuz-tili",
    "grade": 5,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 198,
+   "entities": 218,
    "entities_by_kind": {
     "caption": 168,
     "exercise": 9,
     "rule": 1,
-    "topic": 13,
-    "vocabulary": 7
+    "section": 20,
+    "topic": 20
    },
-   "relations": 185,
+   "relations": 199,
    "relations_by_type": {
-    "in_topic": 185
+    "explains": 1,
+    "in_topic": 198
    },
    "seeds": 0,
    "seeds_by_template": {},
    "quiz_items": 9,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 13
+   "topics_covered": 20
   },
   "5-sinf-fransuz-tili-daftar": {
    "book": "5-sinf-fransuz-tili-daftar",
    "subject": "fransuz-tili",
    "grade": 5,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 211,
+   "entities": 221,
    "entities_by_kind": {
-    "caption": 174,
+    "caption": 170,
     "exercise": 9,
     "passage": 1,
     "rule": 1,
-    "topic": 14,
-    "vocabulary": 12
+    "section": 20,
+    "topic": 20
    },
-   "relations": 197,
+   "relations": 202,
    "relations_by_type": {
-    "in_topic": 197
+    "explains": 1,
+    "in_topic": 201
    },
    "seeds": 0,
    "seeds_by_template": {},
    "quiz_items": 9,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 14
+   "topics_covered": 20
   },
   "5-sinf-fransuz-tili-metodika": {
    "book": "5-sinf-fransuz-tili-metodika",
    "subject": "fransuz-tili",
    "grade": 5,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 1655,
+   "entities": 1615,
    "entities_by_kind": {
-    "caption": 451,
+    "caption": 447,
     "dialogue": 43,
     "exercise": 907,
     "figure": 84,
     "passage": 38,
     "rule": 1,
+    "section": 20,
     "topic": 20,
-    "vocabulary": 111
+    "vocabulary": 55
    },
-   "relations": 1635,
+   "relations": 1651,
    "relations_by_type": {
-    "in_topic": 1635
+    "defined_in": 55,
+    "explains": 1,
+    "in_topic": 1595
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -244,61 +318,92 @@
    "subject": "fransuz-tili",
    "grade": 6,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 21,
    "pages": 161,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 1204,
+   "entities_by_kind": {
+    "caption": 631,
+    "dialogue": 78,
+    "exercise": 350,
+    "figure": 8,
+    "passage": 41,
+    "rule": 1,
+    "section": 21,
+    "topic": 21,
+    "vocabulary": 53
+   },
+   "relations": 1237,
+   "relations_by_type": {
+    "defined_in": 53,
+    "explains": 1,
+    "in_topic": 1183
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 363,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 21
   },
   "6-sinf-fransuz-tili-metodika": {
    "book": "6-sinf-fransuz-tili-metodika",
    "subject": "fransuz-tili",
    "grade": 6,
    "quality": "text",
-   "topic_quality": "pages",
+   "topic_quality": "sections",
    "topics": 24,
    "pages": 185,
-   "entities": 0,
-   "entities_by_kind": {},
-   "relations": 0,
-   "relations_by_type": {},
+   "entities": 842,
+   "entities_by_kind": {
+    "caption": 471,
+    "dialogue": 108,
+    "exercise": 28,
+    "figure": 2,
+    "passage": 140,
+    "rule": 1,
+    "section": 24,
+    "topic": 24,
+    "vocabulary": 44
+   },
+   "relations": 863,
+   "relations_by_type": {
+    "defined_in": 44,
+    "explains": 1,
+    "in_topic": 818
+   },
    "seeds": 0,
    "seeds_by_template": {},
-   "quiz_items": 0,
+   "quiz_items": 34,
    "elements_mentioned": 0,
    "mentioned_symbols": [],
-   "topics_covered": 0
+   "topics_covered": 24
   },
   "7-sinf-fransuz-tili": {
    "book": "7-sinf-fransuz-tili",
    "subject": "fransuz-tili",
    "grade": 7,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 1649,
+   "entities": 1532,
    "entities_by_kind": {
-    "caption": 575,
+    "caption": 572,
     "dialogue": 78,
     "exercise": 701,
     "figure": 8,
     "passage": 31,
     "rule": 3,
+    "section": 20,
     "topic": 20,
-    "vocabulary": 233
+    "vocabulary": 99
    },
-   "relations": 1629,
+   "relations": 1614,
    "relations_by_type": {
-    "in_topic": 1629
+    "defined_in": 99,
+    "explains": 3,
+    "in_topic": 1512
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -312,23 +417,26 @@
    "subject": "fransuz-tili",
    "grade": 8,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 1704,
+   "entities": 1586,
    "entities_by_kind": {
-    "caption": 806,
+    "caption": 803,
     "dialogue": 23,
     "exercise": 597,
     "figure": 6,
     "passage": 37,
     "rule": 2,
+    "section": 20,
     "topic": 20,
-    "vocabulary": 213
+    "vocabulary": 78
    },
-   "relations": 1684,
+   "relations": 1646,
    "relations_by_type": {
-    "in_topic": 1684
+    "defined_in": 78,
+    "explains": 2,
+    "in_topic": 1566
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -342,23 +450,26 @@
    "subject": "fransuz-tili",
    "grade": 9,
    "quality": "text",
-   "topic_quality": "headings",
+   "topic_quality": "sections",
    "topics": 20,
    "pages": 153,
-   "entities": 2349,
+   "entities": 2251,
    "entities_by_kind": {
-    "caption": 1264,
+    "caption": 1261,
     "dialogue": 59,
     "exercise": 757,
     "figure": 3,
     "passage": 36,
     "rule": 1,
+    "section": 20,
     "topic": 20,
-    "vocabulary": 209
+    "vocabulary": 94
    },
-   "relations": 2329,
+   "relations": 2326,
    "relations_by_type": {
-    "in_topic": 2329
+    "defined_in": 94,
+    "explains": 1,
+    "in_topic": 2231
    },
    "seeds": 0,
    "seeds_by_template": {},
@@ -370,21 +481,24 @@
  },
  "totals": {
   "books": 15,
-  "entities": 8410,
-  "relations": 8278,
+  "entities": 14073,
+  "relations": 14562,
   "seeds": 0,
   "entities_by_kind": {
-   "caption": 3755,
-   "dialogue": 245,
-   "exercise": 3100,
-   "figure": 105,
-   "passage": 157,
-   "rule": 10,
-   "topic": 132,
-   "vocabulary": 906
+   "caption": 7073,
+   "dialogue": 536,
+   "exercise": 4623,
+   "figure": 141,
+   "passage": 371,
+   "rule": 20,
+   "section": 280,
+   "topic": 280,
+   "vocabulary": 749
   },
   "relations_by_type": {
-   "in_topic": 8278
+   "defined_in": 749,
+   "explains": 20,
+   "in_topic": 13793
   },
   "seeds_by_template": {},
   "reference_elements": 0,

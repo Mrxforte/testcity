@@ -3,17 +3,26 @@
  "subject": "musiqa",
  "grade": 2,
  "quality": "text",
- "topic_quality": "pages",
+ "topic_quality": "sections",
  "topics": 9,
  "pages": 65,
- "entities": 0,
- "entities_by_kind": {},
- "relations": 0,
- "relations_by_type": {},
+ "entities": 22,
+ "entities_by_kind": {
+  "section": 9,
+  "technique": 1,
+  "term": 2,
+  "tool": 1,
+  "topic": 9
+ },
+ "relations": 15,
+ "relations_by_type": {
+  "defined_in": 2,
+  "in_topic": 13
+ },
  "seeds": 0,
  "seeds_by_template": {},
- "quiz_items": 0,
+ "quiz_items": 42,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 0
+ "topics_covered": 9
 }

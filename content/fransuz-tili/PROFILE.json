@@ -2,7 +2,7 @@
   "code": "fransuz-tili",
   "name": "Fransuz-Tili",
   "version": "1.0.0",
-  "updated": "2026-11-25",
+  "updated": "2026-11-27",
   "status": "graph",
   "category": "language",
   "catalog_subject": "fransuz-tili",
@@ -181,15 +181,7 @@
     ]
   },
   "quality": {
-    "ocr_books": [
-      "1-sinf-fransuz-tili",
-      "10-sinf-fransuz-tili",
-      "11-sinf-fransuz-tili",
-      "2-sinf-fransuz-tili-daftar",
-      "4-sinf-fransuz-tili",
-      "6-sinf-fransuz-tili",
-      "6-sinf-fransuz-tili-metodika"
-    ],
+    "ocr_books": [],
     "notes": [
       "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-fransuz-tili, 10-sinf-fransuz-tili, 11-sinf-fransuz-tili, 2-sinf-fransuz-tili-daftar, 4-sinf-fransuz-tili, 6-sinf-fransuz-tili, 6-sinf-fransuz-tili-metodika. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
     ]

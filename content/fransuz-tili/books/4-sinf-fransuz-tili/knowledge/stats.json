@@ -3,17 +3,29 @@
  "subject": "fransuz-tili",
  "grade": 4,
  "quality": "text",
- "topic_quality": "pages",
+ "topic_quality": "sections",
  "topics": 11,
  "pages": 81,
- "entities": 0,
- "entities_by_kind": {},
- "relations": 0,
- "relations_by_type": {},
+ "entities": 386,
+ "entities_by_kind": {
+  "caption": 191,
+  "exercise": 165,
+  "figure": 1,
+  "rule": 2,
+  "section": 11,
+  "topic": 11,
+  "vocabulary": 5
+ },
+ "relations": 382,
+ "relations_by_type": {
+  "defined_in": 5,
+  "explains": 2,
+  "in_topic": 375
+ },
  "seeds": 0,
  "seeds_by_template": {},
- "quiz_items": 0,
+ "quiz_items": 170,
  "elements_mentioned": 0,
  "mentioned_symbols": [],
- "topics_covered": 0
+ "topics_covered": 11
 }

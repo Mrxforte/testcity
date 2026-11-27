@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import subprocess
 import sys
 import threading
@@ -27,6 +28,7 @@ from pathlib import Path
 TOOLS = Path(__file__).resolve().parent
 CONTENT = TOOLS.parent
 INVENTORY = CONTENT / "library" / "books.json"
+PAGE_MARK = re.compile(r"(?m)^<<<PAGE (\d+)>>>[ \t]*$")
 OCR_TOOL = TOOLS / "ocr_pdf_book.py"
 CLEAN_TOOL = TOOLS / "clean_ocr.py"
 
@@ -110,6 +112,27 @@ def ocr_target(book_dir: Path) -> Path:
     return book_dir / "source" / f"{stem}.ocr.txt"
 
 
+def dedupe_pages(path: Path) -> int:
+    """Keep the first copy of every page (an interrupted run can append again)."""
+    if not path.exists():
+        return 0
+    text = path.read_text(encoding="utf-8", errors="replace")
+    marks = list(PAGE_MARK.finditer(text))
+    if not marks:
+        return 0
+    head = text[: marks[0].start()]
+    pages: dict[int, str] = {}
+    for index, mark in enumerate(marks):
+        stop = marks[index + 1].start() if index + 1 < len(marks) else len(text)
+        number = int(mark.group(1))
+        pages.setdefault(number, text[mark.start():stop])
+    if len(pages) == len(marks):
+        return 0
+    path.write_text(head + "".join(pages[number] for number in sorted(pages)),
+                    encoding="utf-8")
+    return len(pages)
+
+
 def count_pages(path: Path) -> int:
     if not path.exists():
         return 0
@@ -149,6 +172,8 @@ def install_ocr(item: dict, log) -> bool:
     if not ocr_path.exists() or count_pages(ocr_path) == 0:
         print(f"  {item['subject']}/{item['book']}: OCR matni yo'q")
         return False
+    if dedupe_pages(ocr_path):
+        print(f"  {item['subject']}/{item['book']}: takrorlangan betlar tozalandi")
     plain = sorted(p for p in (book_dir / "source").glob("*.txt")
                    if not p.name.endswith((".raw.txt", ".ocr.txt", ".clean.txt")))
     stem = plain[0].stem if plain else book_dir.name

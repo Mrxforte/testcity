@@ -10,20 +10,20 @@
  },
  "layers": {
   "facts": {
-   "records": 515,
+   "records": 503,
    "kinds": {
-    "caption": 194,
+    "caption": 190,
     "exercise": 190,
     "grammar_rule": 1,
     "section": 10,
-    "vocabulary": 120
+    "vocabulary": 112
    },
    "kinds_total": 5,
    "pages_with_facts": 78
   },
   "knowledge": {
-   "entities": 408,
-   "relations": 398,
+   "entities": 406,
+   "relations": 426,
    "seeds": 0,
    "quiz_items": 190
   }

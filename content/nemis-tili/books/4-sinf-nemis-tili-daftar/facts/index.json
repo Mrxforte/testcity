@@ -3,7 +3,7 @@
  "source": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\nemis-tili\\books\\4-sinf-nemis-tili-daftar\\source\\Nemis-tili.txt",
  "pages": 80,
  "kinds": {
-  "caption": 202,
+  "caption": 197,
   "dialogue": 0,
   "exercise": 270,
   "figure": 0,
@@ -11,7 +11,7 @@
   "passage": 6,
   "phrase": 0,
   "section": 10,
-  "vocabulary": 104
+  "vocabulary": 101
  },
  "extractor": "content/tools/extract_structural_facts.py",
  "subject": "nemis-tili",

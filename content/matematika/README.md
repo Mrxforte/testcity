@@ -24,7 +24,7 @@ content/matematika/
 | Kitob | Nashr | Bet | Chunk | Qamrov | Matn qamrovi | Bo'lim qamrovi | Fakt turi | Yozuv | Tayyor |
 |---|---|---|---|---|---|---|---|---|---|
 | `1-sinf-matematika` | 2019 | 160 | 20 | 0.85 | 0.98 | 1.00 | 8 | 743 | ✅ |
-| `1-sinf-matematika-daftari` | 2019 | 72 | 9 | 0.12 | 0.00 | 1.00 | 1 | 9 | ⛔ no_text_layer |
+| `1-sinf-matematika-daftari` | 2019 | 72 | 9 | 0.12 | 0.00 | 1.00 | 1 | 9 | ⛔ image_only_workbook |
 | `10-sinf-matematika` | 2015 | 144 | 18 | 0.94 | 0.95 | 1.00 | 8 | 1079 | ✅ |
 | `11-sinf-matematika-1-qism` | 2017 | 192 | 24 | 0.97 | 0.97 | 1.00 | 8 | 2499 | ✅ |
 | `11-sinf-matematika-2-qism` | 2018 | 192 | 8 | 0.96 | 0.96 | 1.00 | 8 | 1965 | ✅ |
@@ -60,13 +60,11 @@ content/matematika/
 - relations: 7104
 - seeds: 828 (definition_term, rule_topic, term_definition)
 
-## OCR kerak
+## Manba emas (o'qiladigan matn yo'q)
 
-Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
+Bu kitoblarda faqat rasm, raqam va mashq kataklari bor — OCR ham matn bermaydi, shuning uchun savol manbasi sifatida ishlatilmaydi:
 
-- `1-sinf-matematika-daftari` (no_text_layer)
-
-Tiklash: `python content/tools/ocr_blocked_books.py --subject matematika --install --dpi 150` (RULES.md 7.2).
+- `1-sinf-matematika-daftari` — 1-sinf matematika daftari: sahifalarda faqat raqam, amal belgilari va mashq kataklari bor. 300 dpi OCR ham matn bermadi (48 belgi/bet) — savol manbasi sifatida ishlatilmaydi.
 
 ## Buyruqlar
 

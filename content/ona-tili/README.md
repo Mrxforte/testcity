@@ -27,7 +27,7 @@ content/ona-tili/
 | `1-sinf-nutq-ostirish-maxsus` | 2019 | 96 | 47 | 0.46 | 0.46 | 1.00 | 2 | 65 | — |
 | `1-sinf-ona-tili` | 2019 | 112 | 3 | 0.61 | 0.61 | 1.00 | 5 | 140 | ✅ |
 | `1-sinf-oqish` | 2019 | 128 | 6 | 0.31 | 0.32 | 1.00 | 3 | 57 | ✅ |
-| `1-sinf-yozuv-daftari` | 2020 | 72 | 12 | 0.00 | 0.00 | 0.00 | 0 | 0 | ⛔ no_text_layer |
+| `1-sinf-yozuv-daftari` | 2020 | 72 | 12 | 0.00 | 0.00 | 0.00 | 0 | 0 | ⛔ image_only_workbook |
 | `10-sinf-ona-tili` | 2020 | 96 | 42 | 0.91 | 0.91 | 1.00 | 7 | 280 | ✅ |
 | `11-sinf-ona-tili-1-qism` | 2018 | 13 | 2 | 0.62 | 0.67 | 1.00 | 4 | 16 | ✅ |
 | `11-sinf-ona-tili-2-qism` | 2020 | 96 | 33 | 0.90 | 0.90 | 1.00 | 7 | 269 | ✅ |
@@ -63,13 +63,11 @@ content/ona-tili/
 - relations: 6874
 - seeds: 732 (definition_term, rule_topic, term_definition)
 
-## OCR kerak
+## Manba emas (o'qiladigan matn yo'q)
 
-Quyidagi kitoblarda matn qatlami yo'q yoki glif kodlari bilan chiqqan:
+Bu kitoblarda faqat rasm, raqam va mashq kataklari bor — OCR ham matn bermaydi, shuning uchun savol manbasi sifatida ishlatilmaydi:
 
-- `1-sinf-yozuv-daftari` (no_text_layer)
-
-Tiklash: `python content/tools/ocr_blocked_books.py --subject ona-tili --install --dpi 150` (RULES.md 7.2).
+- `1-sinf-yozuv-daftari` — 1-sinf yozuv daftari: harflarni chizish mashqlari, o'qiladigan matn yo'q. 300 dpi OCR ham matn bermadi (34 belgi/bet) — savol manbasi sifatida ishlatilmaydi.
 
 ## Buyruqlar
 
