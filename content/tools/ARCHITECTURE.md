@@ -128,6 +128,33 @@ Baza manzili env bilan boshqariladi: `DATABASE_URL=postgres://user:pass@host:543
 (yoki `DB_ENGINE=postgresql` + `DB_*`), `DB_CONN_MAX_AGE`, pooler uchun
 `DB_DISABLE_SERVER_SIDE_CURSORS=1`.
 
+## 4.3 Formulali oilalar (`itemgen/formula.py`)
+
+Ko'p fanlarda savol bir shaklda: `A = f(B, C)` + sonli matnli masala + birlik.
+Shuning uchun ular **jadval** bilan yoziladi, har biri alohida kod emas:
+
+```python
+FormulaFamily(code="fizika-01", title="Tekis harakat tezligi", formula="s/t",
+              question="Avtomobil {s} yo'lni {t} da bosib o'tdi. Tezligi qanday?",
+              symbols=(SymbolSpec("s", "yo'l", "m", DISTANCE),
+                       SymbolSpec("t", "vaqt", "s", TIME)),
+              wrong=("s*t", "t/s"), keywords=("tezlik",))
+```
+
+* `symbols` — qiymatlar jadvali; `factors=(1,2,3,5)` qisqa jadvaldan minglab
+  noyob masala beradi (`kam matn — ko'p kombinatsiya`), `boost_limit` katta
+  sonlarni (zichlik, molyar massa) ko'paytirishdan saqlaydi.
+* `wrong` — o'quvchi qiladigan tipik xatolar (teskari formula, kvadratni unutish);
+  chalg'ituvchilar shulardan olinadi, tasodifiy sondan emas.
+* Javob **ikki marta** hisoblanadi: builderda `sympy` bilan, keyin
+  `validate_family_item` `tags=("fx=...", "vals=...")` dan qayta yechadi.
+* `phrasings` — bir xil masalaning boshqa tahrirlari (matn jonli bo'lsin).
+* `itemgen/subjects/<fan>.py` da faqat jadval turadi; yangi qoida = yangi qator.
+
+Hozir jadval bilan qoplangan fanlar: `fizika`, `kimyo`, `astronomiya`,
+`geografiya`, `biologiya` (har biri 20 algoritm); `matematika` — 20 ta
+qo'lda yozilgan algoritm (`itemgen/subjects/matematika.py`).
+
 ## 5. Kengaytirish nuqtalari (extension points)
 
 | Nima qo'shmoqchisiz | Qayerga yozasiz | Nimaga tegmaysiz |

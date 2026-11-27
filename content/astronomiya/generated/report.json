@@ -1,0 +1,32 @@
+{
+ "subject": "astronomiya",
+ "algorithms_implemented": 20,
+ "algorithms_planned": [],
+ "requested_per_algorithm": 200,
+ "produced": 1125,
+ "rejected_contract": 0,
+ "rejected_duplicate": 2875,
+ "per_algorithm": {
+  "astronomiya-01": 30,
+  "astronomiya-02": 35,
+  "astronomiya-03": 55,
+  "astronomiya-04": 51,
+  "astronomiya-05": 50,
+  "astronomiya-06": 47,
+  "astronomiya-07": 134,
+  "astronomiya-08": 93,
+  "astronomiya-09": 39,
+  "astronomiya-10": 17,
+  "astronomiya-11": 42,
+  "astronomiya-12": 19,
+  "astronomiya-13": 37,
+  "astronomiya-14": 19,
+  "astronomiya-15": 115,
+  "astronomiya-16": 118,
+  "astronomiya-17": 121,
+  "astronomiya-18": 16,
+  "astronomiya-19": 16,
+  "astronomiya-20": 71
+ },
+ "errors": []
+}

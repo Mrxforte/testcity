@@ -23,7 +23,7 @@ import sympy as sp
 
 from itemgen.contracts import Item, ItemError
 from itemgen.evidence import evidence_for, grade_from_book
-from itemgen.registry import algorithm, planned
+from itemgen.registry import algorithm
 
 LEVELS = ({"level": "easy"}, {"level": "medium"}, {"level": "hard"})
 
@@ -249,7 +249,6 @@ __all__ = [
     "FormulaFamily",
     "SymbolSpec",
     "build_family_item",
-    "planned",
     "register_families",
     "validate_family_item",
 ]

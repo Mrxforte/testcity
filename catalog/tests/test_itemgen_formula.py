@@ -12,6 +12,8 @@ if str(TOOLS) not in sys.path:
 
 from itemgen import contracts, formula, registry, rng as item_rng  # noqa: E402
 
+FORMULA_SUBJECTS = ("fizika", "kimyo", "astronomiya", "geografiya", "biologiya")
+
 
 def make_item(tags, answer, algorithm="fizika-10"):
     return contracts.Item(
@@ -24,14 +26,17 @@ def make_item(tags, answer, algorithm="fizika-10"):
 
 
 class FormulaRegistryTests(SimpleTestCase):
-    def test_fizika_has_twenty_validated_algorithms(self):
-        registry.load_subject("fizika")
-        entries = registry.algorithms_for("fizika")
+    def test_every_formula_subject_has_twenty_validated_algorithms(self):
+        for subject in FORMULA_SUBJECTS:
+            with self.subTest(subject=subject):
+                registry.load_subject(subject)
+                entries = registry.algorithms_for(subject)
 
-        self.assertEqual(20, len(entries))
-        self.assertEqual([f"fizika-{index:02d}" for index in range(1, 21)], [e.code for e in entries])
-        for entry in entries:
-            self.assertIsNotNone(entry.validator, entry.code)
+                self.assertEqual(20, len(entries))
+                self.assertEqual([f"{subject}-{index:02d}" for index in range(1, 21)],
+                                 [entry.code for entry in entries])
+                for entry in entries:
+                    self.assertIsNotNone(entry.validator, entry.code)
 
     def test_builder_is_deterministic_per_seed(self):
         registry.load_subject("fizika")
@@ -42,12 +47,15 @@ class FormulaRegistryTests(SimpleTestCase):
         self.assertEqual(first.to_dict(), second.to_dict())
 
     def test_generated_items_pass_contract_and_recompute(self):
-        registry.load_subject("fizika")
-        for entry in registry.algorithms_for("fizika"):
-            item = entry.builder(item_rng.rng_for("check", "fizika", entry.code, "", {}))
-            contracts.validate_item(item, recompute=entry.validator)
-            self.assertEqual(4, len(set(item.options)), entry.code)
-            self.assertEqual(4, len(item.options), entry.code)
+        for subject in FORMULA_SUBJECTS:
+            registry.load_subject(subject)
+            for entry in registry.algorithms_for(subject):
+                item = entry.builder(item_rng.rng_for("check", subject, entry.code, "", {}))
+                contracts.validate_item(item, recompute=entry.validator)
+                self.assertEqual(4, len(set(item.options)), entry.code)
+                self.assertEqual(4, len(item.options), entry.code)
+                self.assertGreaterEqual(item.evidence.page, 1)
+                self.assertNotIn("  ", item.question)
 
 
 class FormulaValidatorTests(SimpleTestCase):
