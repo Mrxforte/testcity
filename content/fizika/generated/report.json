@@ -1,0 +1,32 @@
+{
+ "subject": "fizika",
+ "algorithms_implemented": 20,
+ "algorithms_planned": [],
+ "requested_per_algorithm": 200,
+ "produced": 1755,
+ "rejected_contract": 0,
+ "rejected_duplicate": 2245,
+ "per_algorithm": {
+  "fizika-01": 98,
+  "fizika-02": 87,
+  "fizika-03": 96,
+  "fizika-04": 112,
+  "fizika-05": 104,
+  "fizika-06": 98,
+  "fizika-07": 83,
+  "fizika-08": 104,
+  "fizika-09": 80,
+  "fizika-10": 84,
+  "fizika-11": 53,
+  "fizika-12": 67,
+  "fizika-13": 99,
+  "fizika-14": 78,
+  "fizika-15": 76,
+  "fizika-16": 48,
+  "fizika-17": 60,
+  "fizika-18": 97,
+  "fizika-19": 90,
+  "fizika-20": 141
+ },
+ "errors": []
+}
