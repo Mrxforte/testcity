@@ -28,5 +28,21 @@
   "kimyo-19": 148,
   "kimyo-20": 132
  },
+ "per_grade": {
+  "7": 1406,
+  "8": 602,
+  "11": 876
+ },
+ "grade_budget": {
+  "low_grades": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "low_cap": 10,
+  "enabled": true,
+  "dropped": {}
+ },
  "errors": []
 }

@@ -28,5 +28,20 @@
   "fizika-19": 157,
   "fizika-20": 187
  },
+ "per_grade": {
+  "7": 1933,
+  "8": 821
+ },
+ "grade_budget": {
+  "low_grades": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "low_cap": 10,
+  "enabled": true,
+  "dropped": {}
+ },
  "errors": []
 }

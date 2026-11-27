@@ -20,6 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from contentlib import paths  # noqa: E402
 from itemgen import dedupe, runner  # noqa: E402
+from itemgen.budget import DEFAULT_LOW_CAP, GradeBudget  # noqa: E402
 from itemgen.registry import all_algorithms, load_all, load_subject, planned_for  # noqa: E402
 
 
@@ -32,6 +33,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--resume", action="store_true",
                         help="skip items already present in out/items.jsonl")
     parser.add_argument("--list", action="store_true", help="show the algorithm catalog")
+    parser.add_argument("--low-grade-cap", type=int, default=DEFAULT_LOW_CAP,
+                        help="1-4 sinflar uchun bir sinfga nechta savol (default 10)")
+    parser.add_argument("--no-grade-budget", action="store_true",
+                        help="yuklama byudjetini o'chirish (1-4 sinf cheklovisiz)")
     parser.add_argument("--quiet", action="store_true")
     args = parser.parse_args(argv)
 
@@ -58,8 +63,9 @@ def main(argv: list[str] | None = None) -> int:
         if not args.quiet:
             print(f"resume: {loaded} ta mavjud savol filtrga yuklandi")
 
-    items, report = runner.generate_items(args.subject, args.per_algorithm, args.seed,
-                                          existing=existing)
+    items, report = runner.generate_items(
+        args.subject, args.per_algorithm, args.seed, existing=existing,
+        budget=GradeBudget(low_cap=args.low_grade_cap, enabled=not args.no_grade_budget))
     paths_out = runner.write_items(items, report, out_dir)
     print(json.dumps(report.to_dict(), ensure_ascii=False, indent=1))
     if not args.quiet:

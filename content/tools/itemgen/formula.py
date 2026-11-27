@@ -64,6 +64,7 @@ class FormulaFamily:
     competence: str = ""
     wrong: tuple[str, ...] = ()
     phrasings: tuple[str, ...] = ()
+    grades: tuple[int, ...] = ()
     keywords: tuple[str, ...] = field(default=())
 
     @property
@@ -181,8 +182,14 @@ def build_family_item(family: FormulaFamily, subject: str, rng) -> Item:
     answer = _evaluate(family, values)
     answer_text = _fmt(answer)
     options, index = _options(answer_text, _wrong_answers(family, values, answer), rng)
-    evidence = evidence_for(subject, family.lookup)
-    grade = family.grade or grade_from_book(evidence.book)
+    grade = rng.choice(list(family.grades)) if family.grades else 0
+    if grade:
+        # A rule taught in several grades: cite that grade's book, fall back to a
+        # real sentence from it when the topic layer has no keyword there.
+        evidence = evidence_for(subject, family.lookup, grade=grade, allow_fallback=True)
+    else:
+        evidence = evidence_for(subject, family.lookup)
+        grade = family.grade or grade_from_book(evidence.book)
     template = rng.choice((family.question,) + family.phrasings)
     return Item(subject=subject, algorithm=family.code, grade=grade,
                 question=_substitute(template, family, values),

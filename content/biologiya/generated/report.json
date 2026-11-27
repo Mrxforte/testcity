@@ -28,5 +28,21 @@
   "biologiya-19": 19,
   "biologiya-20": 148
  },
+ "per_grade": {
+  "9": 205,
+  "10": 236,
+  "11": 619
+ },
+ "grade_budget": {
+  "low_grades": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "low_cap": 10,
+  "enabled": true,
+  "dropped": {}
+ },
  "errors": []
 }

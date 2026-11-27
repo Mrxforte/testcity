@@ -13,6 +13,7 @@ import json
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from itemgen.budget import GradeBudget, per_grade
 from itemgen.contracts import Item, ItemError, validate_item
 from itemgen.dedupe import DuplicateFilter
 from itemgen.registry import Algorithm, algorithms_for, load_subject, planned_for
@@ -28,6 +29,8 @@ class GenerationReport:
     rejected_contract: int = 0
     rejected_duplicate: int = 0
     per_algorithm: dict[str, int] = field(default_factory=dict)
+    per_grade: dict[int, int] = field(default_factory=dict)
+    budget: dict = field(default_factory=dict)
     errors: list[str] = field(default_factory=list)
     planned: list[str] = field(default_factory=list)
 
@@ -41,6 +44,8 @@ class GenerationReport:
             "rejected_contract": self.rejected_contract,
             "rejected_duplicate": self.rejected_duplicate,
             "per_algorithm": dict(sorted(self.per_algorithm.items())),
+            "per_grade": dict(sorted(self.per_grade.items())),
+            "grade_budget": dict(self.budget),
             "errors": self.errors[:50],
         }
 
@@ -64,7 +69,8 @@ def _sweep(algorithm: Algorithm, per_algorithm: int, seed: str):
 
 
 def generate_items(subject: str, per_algorithm: int = 50, seed: str = "testcity",
-                   existing: DuplicateFilter | None = None) -> tuple[list[Item], GenerationReport]:
+                   existing: DuplicateFilter | None = None,
+                   budget: GradeBudget | None = None) -> tuple[list[Item], GenerationReport]:
     load_subject(subject)
     algorithms = algorithms_for(subject)
     report = GenerationReport(subject=subject, algorithms=len(algorithms),
@@ -104,6 +110,10 @@ def generate_items(subject: str, per_algorithm: int = 50, seed: str = "testcity"
             kept += 1
             report.produced += 1
         report.per_algorithm[algorithm.code] = kept
+    if budget is not None:
+        items = budget.apply(items)
+        report.budget = budget.to_dict()
+    report.per_grade = per_grade(items)
     return items, report
 
 

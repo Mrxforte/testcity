@@ -16,12 +16,12 @@ from itemgen import contracts, dedupe, registry, runner  # noqa: E402
 
 
 class CatalogTests(SimpleTestCase):
-    def test_matematika_has_twenty_algorithms(self):
+    def test_matematika_has_the_twenty_core_algorithms_plus_primary_school(self):
         registry.load_subject("matematika")
         codes = [entry.code for entry in registry.algorithms_for("matematika")]
 
-        self.assertEqual(20, len(codes))
-        self.assertEqual([f"matematika-{index:02d}" for index in range(1, 21)], codes)
+        self.assertEqual([f"matematika-{index:02d}" for index in range(1, 21)], codes[:20])
+        self.assertEqual([f"matematika-{index:02d}" for index in range(21, 25)], codes[20:])
 
     def test_every_algorithm_has_a_validator(self):
         registry.load_subject("matematika")
@@ -124,6 +124,6 @@ class WriterTests(SimpleTestCase):
                       if line.strip()]
 
         self.assertEqual("matematika", payload["subject"])
-        self.assertEqual(20, payload["algorithms_implemented"])
+        self.assertEqual(24, payload["algorithms_implemented"])
         self.assertEqual(len(items), len(lines))
-        self.assertLessEqual(len(sample), 20)
+        self.assertLessEqual(len(sample), 24)

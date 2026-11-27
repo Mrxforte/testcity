@@ -28,5 +28,19 @@
   "astronomiya-19": 16,
   "astronomiya-20": 71
  },
+ "per_grade": {
+  "11": 1125
+ },
+ "grade_budget": {
+  "low_grades": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "low_cap": 10,
+  "enabled": true,
+  "dropped": {}
+ },
  "errors": []
 }

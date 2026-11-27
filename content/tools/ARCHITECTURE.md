@@ -153,7 +153,21 @@ FormulaFamily(code="fizika-01", title="Tekis harakat tezligi", formula="s/t",
 
 Hozir jadval bilan qoplangan fanlar: `fizika`, `kimyo`, `astronomiya`,
 `geografiya`, `biologiya` (har biri 20 algoritm); `matematika` — 20 ta
-qo'lda yozilgan algoritm (`itemgen/subjects/matematika.py`).
+qo'lda yozilgan algoritm + 4 ta boshlang'ich sinf oilasi
+(`itemgen/subjects/matematika_boshlangich.py`, `grades=(1..4)`).
+
+### Yuklama byudjeti (`itemgen/budget.py`)
+
+Egasi qoidasi: **1–4 sinflar juda yengil** — bir sinfga bir fandan `low_cap`
+(default 10) savol; **5–11 sinflar** qolgan hajmni oladi. Byudjet generatsiyadan
+keyin, dedupe'dan keyin qo'llanadi (`GradeBudget.apply`), `report.json` da
+`per_grade` va `grade_budget.dropped` ko'rinadi:
+
+```
+python content/tools/generate_items.py --subject matematika --per-algorithm 200
+python content/tools/generate_items.py --subject matematika --low-grade-cap 10
+python content/tools/generate_items.py --subject matematika --no-grade-budget
+```
 
 ## 5. Kengaytirish nuqtalari (extension points)
 

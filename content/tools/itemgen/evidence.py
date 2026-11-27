@@ -98,6 +98,23 @@ def _sentence_with(text: str, needle: str) -> str:
     return window if _usable(window, needle) else ""
 
 
+def _plain_sentence(text: str) -> str:
+    """First real sentence of a topic body — used when the keyword is absent."""
+    for sentence in SENTENCE.finditer(text):
+        candidate = re.sub(r"\s+", " ", sentence.group(0)).strip()
+        if not 40 <= len(candidate) <= 240 or "  " in candidate or candidate.isupper():
+            continue
+        words = candidate.split()
+        if not 6 <= len(words) <= 45:
+            continue
+        if sum(1 for word in words if word[:1].islower()) < 3:
+            continue
+        if candidate.rstrip().endswith(("-", "\u2026", ",")):
+            continue
+        return candidate
+    return ""
+
+
 def evidence_for(subject: str, keywords: tuple[str, ...] | str, grade: int = 0,
                  allow_fallback: bool = False) -> Evidence:
     """First topic/sentence that contains the keyword(s) — verbatim, with page."""
@@ -119,18 +136,26 @@ def _evidence_cached(subject: str, words: tuple[str, ...], grade: int,
 
     ordered = sorted(topics, key=lambda topic: (0 if not grade or topic.grade == grade else 1,
                                                 -title_hit(topic), -len(topic.text)))
-    for topic in ordered:
+    # A grade-specific request must never be answered by another grade's book.
+    scope = [topic for topic in ordered if not grade or topic.grade == grade] or ordered
+    for topic in scope:
         if title_hit(topic):
             quote = _sentence_with(topic.text, next(
                 word for word in words if _has_word(topic.title, word)))
             return Evidence(book=topic.book, page=topic.page,
                             quote=(quote or topic.title)[:240])
-    for topic in ordered:
+    for topic in scope:
         for needle in words:
             quote = _sentence_with(topic.text, needle)
             if quote:
                 return Evidence(book=topic.book, page=topic.page, quote=quote[:240])
     if allow_fallback:
+        # Grade-matched topic with any real sentence: young-grade books (1-4)
+        # are segmented into page bands, so the topic title carries no keyword.
+        for topic in scope:
+            quote = _plain_sentence(topic.text)
+            if quote:
+                return Evidence(book=topic.book, page=topic.page, quote=quote[:240])
         topic = ordered[0]
         return Evidence(book=topic.book, page=topic.page, quote=topic.title[:240])
     raise ItemError(f"{subject}: '{words[0]}' uchun darslik dalili topilmadi")

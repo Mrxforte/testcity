@@ -425,3 +425,8 @@ def validate_matematika(item: Item) -> str:
         b, c = map(int, tags["par"].split(","))
         return _fmt(Fraction(4 * c - b * b, 4))
     raise ItemError(f"{code}: validator yo'q")
+
+
+# Primary-school arithmetic (grades 1-4) lives in its own table module; importing it
+# here keeps one subject entry point for the registry.
+from itemgen.subjects import matematika_boshlangich  # noqa: E402,F401

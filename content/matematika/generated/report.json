@@ -1,11 +1,11 @@
 {
  "subject": "matematika",
- "algorithms_implemented": 20,
+ "algorithms_implemented": 24,
  "algorithms_planned": [],
  "requested_per_algorithm": 200,
- "produced": 2210,
+ "produced": 2847,
  "rejected_contract": 0,
- "rejected_duplicate": 1790,
+ "rejected_duplicate": 1953,
  "per_algorithm": {
   "matematika-01": 197,
   "matematika-02": 199,
@@ -26,7 +26,38 @@
   "matematika-17": 7,
   "matematika-18": 200,
   "matematika-19": 24,
-  "matematika-20": 153
+  "matematika-20": 153,
+  "matematika-21": 145,
+  "matematika-22": 145,
+  "matematika-23": 153,
+  "matematika-24": 194
+ },
+ "per_grade": {
+  "1": 10,
+  "2": 10,
+  "3": 10,
+  "4": 10,
+  "5": 880,
+  "7": 313,
+  "9": 410,
+  "10": 414,
+  "11": 193
+ },
+ "grade_budget": {
+  "low_grades": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "low_cap": 10,
+  "enabled": true,
+  "dropped": {
+   "1": 129,
+   "2": 199,
+   "3": 138,
+   "4": 131
+  }
  },
  "errors": []
 }

@@ -28,5 +28,22 @@
   "geografiya-19": 89,
   "geografiya-20": 94
  },
+ "per_grade": {
+  "5": 240,
+  "6": 616,
+  "7": 166,
+  "8": 826
+ },
+ "grade_budget": {
+  "low_grades": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "low_cap": 10,
+  "enabled": true,
+  "dropped": {}
+ },
  "errors": []
 }
