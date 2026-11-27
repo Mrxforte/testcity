@@ -7,6 +7,7 @@ from api.views import (
 )
 
 from api.teacher import teacher
+from api.adaptive import practice, assess
 
 router = DefaultRouter()
 router.register(r'categories', CategoryViewSet)
@@ -18,6 +19,8 @@ router.register(r'exams', ExamCategoryViewSet)
 router.register(r'questions', QuestionViewSet)
 
 urlpatterns = [
+    path('adaptive/practice/', practice),
+    path('adaptive/assess/', assess),
     path('teacher/', teacher, name='ai-teacher'),
     path('', include(router.urls)),
     path('search/', RAGSearchViewSet.as_view({'get': 'list'}), name='rag-search'),
