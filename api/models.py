@@ -772,3 +772,15 @@ class IngestionAuditLog(models.Model):
     status = models.CharField(max_length=20)
     message = models.TextField()
     timestamp = models.DateTimeField(auto_now_add=True)
+
+
+from django.conf import settings
+
+class AdaptiveMastery(models.Model):
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="adaptive_mastery")
+    topic = models.ForeignKey(Topic, on_delete=models.CASCADE)
+    best_score = models.FloatField(default=0)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=["user", "topic"], name="adaptive_user_topic_unique")]
