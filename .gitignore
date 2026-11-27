@@ -59,3 +59,7 @@ htmlcov/
 # Temporary files
 *.tmp
 temp_topics_seed.kt
+
+# generated assessment items: full runs stay local, sample + report are committed
+content/*/generated/items.jsonl
+

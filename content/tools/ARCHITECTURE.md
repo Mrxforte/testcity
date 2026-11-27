@@ -84,6 +84,26 @@ Kitob qo'shish — faqat ma'lumot: `content/library/books.json` → `sync_conten
 (matn/metadata/fakt/struktura), `ocr_blocked_books.py` (skan bo'lsa), keyin
 `sync_all.py`.
 
+## 4.1 Savol generatsiyasi (`itemgen/`)
+
+Kontent quvuri faktlarni yig'adi; **savol yasash** alohida paketda:
+
+```
+CLI: content/tools/generate_items.py        (--subject, --per-algorithm, --resume)
+itemgen/contracts.py   Item + validate_item  (4 variant, javob indeksi, dalil, izoh)
+itemgen/registry.py    @algorithm(...)       (fan bo'yicha 20 ta algoritm)
+itemgen/evidence.py    topic -> {book,page,quote}  (darslikdan haqiqiy iqtibos)
+itemgen/dedupe.py      matn + struktura kaliti (16% dublikat muammosini yopadi)
+itemgen/runner.py      generate -> validate -> dedupe -> JSONL + report
+itemgen/subjects/      <fan>.py  (har fan o'z algoritmlari bilan)
+```
+
+Qoidalar: har savol `evidence{book,page,quote}` bilan; javob **qayta hisoblanadi**
+(`tags` ichidagi `eq=...`, `legs=...` dan mustaqil validator); parametrlar RNG bilan
+tanlanadi, shuning uchun kam matn ? ko'p noyob masala; `--resume` mavjud
+`items.jsonl` ni filtrga yuklaydi. Katta yurgizishlar `content/*/generated/items.jsonl`
+ga yoziladi va git'ga tushmaydi (namuna + `report.json` commit qilinadi).
+
 ## 5. Kengaytirish nuqtalari (extension points)
 
 | Nima qo'shmoqchisiz | Qayerga yozasiz | Nimaga tegmaysiz |
