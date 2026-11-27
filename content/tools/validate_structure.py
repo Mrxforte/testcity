@@ -29,7 +29,11 @@ from pathlib import Path
 CONTENT = Path(__file__).resolve().parents[1]
 SCHEMA_DIR = CONTENT / "schema"
 
-SUBJECT_SKIP = {"tools", "certificates", "schema", "library"}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from contentlib import paths as content_paths  # noqa: E402
+
+SUBJECT_SKIP = content_paths.SUBJECT_SKIP
 VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 KIND_RE = re.compile(r"^[a-z][a-z0-9_]*$")

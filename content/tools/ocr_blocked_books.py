@@ -18,35 +18,28 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
 import subprocess
 import sys
 import threading
 import time
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from contentlib import loader, pages, paths  # noqa: E402
+from contentlib.jsonio import load_json  # noqa: E402,F401 ? used across the tool
+from contentlib.pages import PAGE_MARK, count_pages, dedupe_pages  # noqa: E402,F401
+
 TOOLS = Path(__file__).resolve().parent
 CONTENT = TOOLS.parent
 INVENTORY = CONTENT / "library" / "books.json"
-PAGE_MARK = re.compile(r"(?m)^<<<PAGE (\d+)>>>[ \t]*$")
 OCR_TOOL = TOOLS / "ocr_pdf_book.py"
 CLEAN_TOOL = TOOLS / "clean_ocr.py"
 
 
 def app_catalog_subjects() -> set[str]:
     """Subjects the app catalog uses (`catalog: true` in PROFILE.json)."""
-    names = set()
-    for profile_path in CONTENT.glob("*/PROFILE.json"):
-        if load_json(profile_path, {}).get("catalog"):
-            names.add(profile_path.parent.name)
-    return names
-
-
-def load_json(path: Path, default):
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (json.JSONDecodeError, OSError):
-        return default
+    return set(paths.subject_codes(CONTENT, catalog_only=True))
 
 
 def inventory_pdfs() -> dict[tuple[str, str], dict]:
@@ -106,38 +99,7 @@ def pdf_path(item: dict, pdfs: dict[tuple[str, str], dict]) -> Path | None:
 
 
 def ocr_target(book_dir: Path) -> Path:
-    plain = sorted(p for p in (book_dir / "source").glob("*.txt")
-                   if not p.name.endswith((".raw.txt", ".ocr.txt", ".clean.txt")))
-    stem = plain[0].stem if plain else book_dir.name
-    return book_dir / "source" / f"{stem}.ocr.txt"
-
-
-def dedupe_pages(path: Path) -> int:
-    """Keep the first copy of every page (an interrupted run can append again)."""
-    if not path.exists():
-        return 0
-    text = path.read_text(encoding="utf-8", errors="replace")
-    marks = list(PAGE_MARK.finditer(text))
-    if not marks:
-        return 0
-    head = text[: marks[0].start()]
-    pages: dict[int, str] = {}
-    for index, mark in enumerate(marks):
-        stop = marks[index + 1].start() if index + 1 < len(marks) else len(text)
-        number = int(mark.group(1))
-        pages.setdefault(number, text[mark.start():stop])
-    if len(pages) == len(marks):
-        return 0
-    path.write_text(head + "".join(pages[number] for number in sorted(pages)),
-                    encoding="utf-8")
-    return len(pages)
-
-
-def count_pages(path: Path) -> int:
-    if not path.exists():
-        return 0
-    text = path.read_text(encoding="utf-8", errors="replace")
-    return text.count("<<<PAGE ")
+    return paths.derived_source(book_dir, ".ocr.txt")
 
 
 def run(argv: list[str], log) -> int:
@@ -174,10 +136,9 @@ def install_ocr(item: dict, log) -> bool:
         return False
     if dedupe_pages(ocr_path):
         print(f"  {item['subject']}/{item['book']}: takrorlangan betlar tozalandi")
-    plain = sorted(p for p in (book_dir / "source").glob("*.txt")
-                   if not p.name.endswith((".raw.txt", ".ocr.txt", ".clean.txt")))
+    plain = paths.plain_sources(book_dir)
     stem = plain[0].stem if plain else book_dir.name
-    clean_path = book_dir / "source" / f"{stem}.clean.txt"
+    clean_path = paths.derived_source(book_dir, ".clean.txt")
     code = run([sys.executable, str(CLEAN_TOOL), "--in", str(ocr_path),
                 "--out", str(clean_path)], log)
     if code != 0 or not clean_path.exists():

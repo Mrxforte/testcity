@@ -23,9 +23,15 @@ from datetime import date
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
+if str(TOOLS) not in sys.path:
+    sys.path.insert(0, str(TOOLS))
+
+from contentlib import jsonio, paths  # noqa: E402
+from contentlib.jsonio import load_json, write_json  # noqa: E402,F401
+
 CONTENT = TOOLS.parent
 SCHEMA = CONTENT / "schema"
-SUBJECT_SKIP = {"tools", "certificates", "schema", "library"}
+SUBJECT_SKIP = paths.SUBJECT_SKIP  # one definition for every tool
 
 GENERIC_EXTRACTOR = "content/tools/extract_structural_facts.py"
 SPECIALIZED_EXTRACTORS = {
@@ -110,13 +116,6 @@ KIND_FIELDS = {
     "event": ["year", "statement"], "person": ["name", "statement"],
     "date": ["year", "statement"],
 }
-
-
-def load_json(path: Path, default):
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (json.JSONDecodeError, OSError):
-        return default
 
 
 def load_extractor_rules() -> dict:

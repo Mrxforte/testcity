@@ -33,7 +33,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = ROOT / "schema" / "book_structure.json"
-PAGE_MARK = re.compile(r"(?m)^<<<PAGE (\d+)>>>[ \t]*$")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from contentlib import pages as pages_lib  # noqa: E402
+from contentlib.jsonio import load_json, write_jsonl  # noqa: E402,F401
+from contentlib.pages import PAGE_MARK, page_bodies, page_text, WATERMARK_RE  # noqa: E402,F401
 DEFAULT_BAND = 8
 KEYWORD_FIELDS = ("term", "name", "title", "zone", "region", "subject", "row_label", "label")
 # >2% control characters means the PDF font had no ToUnicode map (glyph indexes).
@@ -46,14 +50,6 @@ MIN_TEXT_PAGE_RATIO = 0.05
 # Workbook pages carry only numbers and a watermark: they cannot be a text page.
 MIN_LETTERS_PER_PAGE = 40
 # Every page of these library PDFs carries a pirated-site watermark line.
-WATERMARK_RE = re.compile(
-    r"(?i)(https?://|www\.|bepul darsliklar|testmakon|eduportal|darsliklar\.uz|telegram)")
-
-
-def page_text(body: str) -> str:
-    """Drop watermark/URL lines so a scanned page is not counted as text."""
-    return "\n".join(line for line in body.splitlines()
-                     if not WATERMARK_RE.search(line)).strip()
 
 
 def readable_pages(body_by_page: dict[int, str]) -> set[int]:
@@ -72,15 +68,6 @@ def glyph_control_ratio(text: str) -> float:
 
 def clean(text: object) -> str:
     return re.sub(r"\s+", " ", str(text)).strip()
-
-
-def load_json(path: Path, default):
-    if not path.exists():
-        return default
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (json.JSONDecodeError, OSError):
-        return default
 
 
 def load_schema() -> dict:
@@ -103,15 +90,6 @@ def page_map(source_text: str) -> list[tuple[int, int, int]]:
     for match in PAGE_MARK.finditer(source_text):
         marks.append((int(match.group(1)), match.start(), match.end()))
     return marks
-
-
-def page_bodies(source_text: str) -> dict[int, str]:
-    marks = list(PAGE_MARK.finditer(source_text))
-    bodies: dict[int, str] = {}
-    for index, match in enumerate(marks):
-        end = marks[index + 1].start() if index + 1 < len(marks) else len(source_text)
-        bodies[int(match.group(1))] = source_text[match.end():end]
-    return bodies
 
 
 def page_slice(pages: list[tuple[int, int, int]], source_text: str, first: int,
@@ -427,13 +405,6 @@ def build_book(book_dir: Path, subject: str, archetype: str, schema: dict,
                                 if book_meta.get(key) not in (None, "")}
         structure["edition"]["source"] = book_meta.get("source", "content/library/books.json")
     return structure, chunks
-
-
-def write_jsonl(path: Path, rows: list[dict]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", encoding="utf-8") as handle:
-        for row in rows:
-            handle.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
 def main(argv: list[str] | None = None) -> int:

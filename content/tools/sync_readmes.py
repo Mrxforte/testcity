@@ -17,8 +17,14 @@ from collections import Counter
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
+if str(TOOLS) not in sys.path:
+    sys.path.insert(0, str(TOOLS))
+
+from contentlib import paths  # noqa: E402
+from contentlib.jsonio import count_jsonl, load_json  # noqa: E402,F401
+
 CONTENT = TOOLS.parent
-SUBJECT_SKIP = {"tools", "certificates", "schema", "library"}
+SUBJECT_SKIP = paths.SUBJECT_SKIP  # one definition for every tool
 # Hand-written READMEs (no marker) are kept unless --all is passed.
 GENERATED_MARKER = "<!-- generated: content/tools/sync_readmes.py -->"
 
@@ -30,19 +36,6 @@ FAMILY_LABEL = {
     "language": "til fan (lug'at, grammatika, matn, mashq)",
     "problem": "hisoblash fan (formula, masala, teorema, birlik)",
 }
-
-
-def load_json(path: Path, default):
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (json.JSONDecodeError, OSError):
-        return default
-
-
-def count_jsonl(path: Path) -> int:
-    if not path.exists():
-        return 0
-    return sum(1 for line in path.read_text(encoding="utf-8").splitlines() if line.strip())
 
 
 def book_rows(subject_dir: Path) -> list[dict]:

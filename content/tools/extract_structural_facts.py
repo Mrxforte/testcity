@@ -24,7 +24,11 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
-CONTENT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from contentlib import paths as content_paths  # noqa: E402
+
+CONTENT = content_paths.CONTENT
 PAGE_RE = re.compile(r"(?m)^<<<PAGE (\d+)>>>[ \t]*$")
 TOC_RE = re.compile(r"^\s*(\d{1,2})\s*[.)]?\s+(.{3,90}?)\s*\.{3,}\s*(\d{1,3})\s*$")
 CHAPTER_RE = re.compile(r"^\s*([IVX]{1,4}|\d{1,2})\s*[-–]?\s*(?:BOB|bob)\b\.?\s*(.{0,80})$")

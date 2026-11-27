@@ -1,0 +1,134 @@
+# `content/tools` — arxitektura va kengaytirish qoidalari
+
+Bu hujjat **kodni keyin o'zgartiradigan odam uchun** yozilgan: qayerda nima
+turadi, qaysi qatlam nimaga javob beradi, yangi fan/kitob/oila/qadam qo'shganda
+qaysi faylga tegish kerak — va qaysi faylga **tegmaslik** kerak.
+
+> Qoidalar va ma'lumot shartnomasi — [RULES.md](../RULES.md), registrlar —
+> [schema/](../schema). Bu fayl faqat **kod tuzilishi** haqida.
+
+## 1. Qatlamlar (dependency rule: ichkariga qarab)
+
+```
+┌──────────────────────────────────────────────────────────────────┐
+│ CLI qatlami (adapter)                                            │
+│ sync_all · sync_content · sync_profiles · sync_readmes ·         │
+│ ocr_blocked_books · build_book_structure · build_knowledge_graph  │
+│ extract_*_facts · validate_structure · book_library …             │
+│  - argparse, print, exit code                                    │
+└───────────────┬──────────────────────────────────────────────────┘
+                │ faqat pastga qaraydi
+┌───────────────▼──────────────────────────────────────────────────┐
+│ Domen qatlami (fan qoidalari)                                    │
+│ SUBJECT_RULES · FAMILY_EXTRACTORS · FAMILY_BY_SUBJECT ·          │
+│ archetype/spec registrlari · U10 qamrov hisobi                   │
+└───────────────┬──────────────────────────────────────────────────┘
+                │
+┌───────────────▼──────────────────────────────────────────────────┐
+│ `contentlib/` — umumiy primitivlar (framework-free)              │
+│ paths · jsonio · pages · loader · pipeline                       │
+└──────────────────────────────────────────────────────────────────┘
+```
+
+- **Pastga bog'lanish mumkin, yuqoriga emas.** `contentlib` hech qaysi tool'ni
+  import qilmaydi; tool'lar `contentlib` ni ishlatadi.
+- `contentlib` ichida `print`/`exit`/argparse **yo'q** — shuning uchun uni testda
+  to'g'ridan-to'g'ri, vaqtinchalik papka bilan chaqirish mumkin.
+- Har funksiya yo'lni **argument sifatida** oladi (globalsiz) — testda `TemporaryDirectory`.
+
+## 2. `contentlib` modullari (SRP)
+
+| Modul | Bitta vazifasi | Asosiy API |
+|---|---|---|
+| `paths` | Repo ichida nima qayerda: fan/kitob/manba fayllari | `subject_dirs`, `subject_codes(catalog_only=)`, `book_dirs`, `plain_sources`, `preferred_source`, `derived_source`, `SUBJECT_SKIP` |
+| `jsonio` | JSON/JSONL o'qish-yozish (buzuq fayl = default) | `load_json`, `write_json`, `read_jsonl`, `write_jsonl`, `count_jsonl` |
+| `pages` | `<<<PAGE n>>>` formati | `PAGE_MARK`, `split_pages`, `page_bodies`, `page_text`, `count_pages`, `dedupe_pages` |
+| `loader` | Qo'shni tool'ni modul sifatida yuklash | `load_tool`, `call_tool` |
+| `pipeline` | Qadamlar ketma-ketligi | `SubjectStep`, `BatchStep`, `run_steps`, `Report` |
+
+**Nima uchun:** bu besh narsa ilgari 3–6 nusxada ko'chirilgan edi (`load_json` 5
+joyda, `SUBJECT_SKIP` 4 joyda, `PAGE_MARK` 4 joyda). Bitta joyda o'zgartirish =
+butun quvurda o'zgarish; nusxa ko'chirish esa "bir joyda tuzatdim, boshqasida
+qoldi" xatosini beradi.
+
+## 3. Pipeline abstraksiyasi (OCP)
+
+`sync_all.py` — quvurning yagona joyi:
+
+```python
+steps = [
+    pipeline.SubjectStep("facts", "faktlar", refresh_facts),        # --facts bilan
+    pipeline.SubjectStep("graph", "bilim grafi", build_graph),
+    pipeline.SubjectStep("structure", "kitob strukturalari", build_structure),
+    pipeline.BatchStep("profiles", "profillar", write_profiles),
+    pipeline.BatchStep("readmes", "README", sync_readmes),
+    pipeline.BatchStep("validate", "tekshiruv", validate),
+]
+```
+
+Yangi qadam qo'shish = ro'yxatga bitta `Step` qo'shish. `run_steps` qadamni
+`try/except` bilan o'ramaydi, lekin qadam **xatoni qaytaradi** (exception emas),
+shuning uchun bitta kitob buzilsa qolganlari davom etadi.
+
+## 4. Fan qoidalari — ma'lumot, kod emas
+
+Yangi fan qo'shishda **kod o'zgarmaydi** (U9 tamoyili):
+
+1. `PROFILE.json` — `family`, `archetype`, `fact_kinds`, `directions`, `catalog`.
+2. Oila ekstraktori `extract_structural_facts.py` → `SUBJECT_RULES` (+`FAMILY_EXTRACTORS`).
+3. Yo'nalishlar `sync_profiles.py` → `FAMILY_DIRECTIONS`.
+4. Oila umuman yangi bo'lsa (masalan `sport`), `extract_structural_facts.py` ga
+   bitta funksiya + `FAMILY_EXTRACTORS` yozuvi, `RULES.md` 3.5 jadvali.
+
+Kitob qo'shish — faqat ma'lumot: `content/library/books.json` → `sync_content.py`
+(matn/metadata/fakt/struktura), `ocr_blocked_books.py` (skan bo'lsa), keyin
+`sync_all.py`.
+
+## 5. Kengaytirish nuqtalari (extension points)
+
+| Nima qo'shmoqchisiz | Qayerga yozasiz | Nimaga tegmaysiz |
+|---|---|---|
+| Yangi fan | `PROFILE.json` + `SUBJECT_RULES`/`FAMILY_BY_SUBJECT` | `sync_all`, `pipeline`, validator |
+| Yangi fakt turi | `PROFILE.json.fact_kinds` + ekstraktor | domen qatlamidan yuqoriga |
+| Yangi domen oilasi | `extract_structural_facts.py` + `FAMILY_DIRECTIONS` | CLI, `contentlib` |
+| Yangi quvur qadami | `sync_all.build_steps()` | tool'lar ichidagi mantiq |
+| Yangi artefakt formati | `contentlib/pages.py` yoki yangi modul | har bir tool alohida |
+| Yangi hisobot/tekshiruv | `validate_structure.py` (`Report.quality`) | ekstraktorlar |
+
+## 6. Bog'liqliklar (dependency inversion)
+
+Tool'lar bir-birini **nom bilan** chaqiradi, import emas:
+
+```python
+loader.call_tool("build_knowledge_graph", ["--subject", subject, "--quiet"])
+```
+
+- `sync_all` → `sync_content` (ekstraktor xaritasi uchun, `load_tool` bilan);
+- `sync_content` → `extract_structural_facts`, `build_book_structure`;
+- `ocr_blocked_books` → `sync_content` (fakt/struktura qadamlarini qayta ishlatadi),
+  `ocr_pdf_book`, `clean_ocr` (subprocess, xato izolyatsiyasi uchun).
+
+Shu sababli testda istalgan qadamni soxta obyekt bilan almashtirish mumkin.
+
+## 7. Testlar qanday yoziladi
+
+| Test fayli | Nimani qo'riqlaydi |
+|---|---|
+| `test_contentlib.py` | primitivlar + **arxitektura qo'riqchisi**: tool'lar `contentlib` ni ishlatadi, `load_json`/`PAGE_MARK` nusxalari qaytib kelmaydi |
+| `test_subject_families.py` | har oila o'z faktlarini beradi, U10 qamrov qoidalari, `image_only` qarori |
+| `test_ocr_backfill.py` | OCR tanlovi, tartib, `dedupe`, `sync_all` filtri |
+| `test_content_structure.py` | repo shartnomasi (`validate_structure`), katalog |
+| `test_book_library.py` | inventar, nashr yili/raqami |
+
+Qoida: **domen qoidasi o'zgarsa — test; primitiv o'zgarsa — `test_contentlib`;
+CLI matni o'zgarsa — test yozilmaydi.**
+
+## 8. Nomlash va uslub
+
+- Fayl/funksiya: `snake_case`; tool fayli — `<fe'l>_<obyekt>.py` (`build_*`,
+  `extract_*`, `sync_*`, `validate_*`).
+- Har tool'da `main(argv: list[str] | None = None) -> int` — testdan ham,
+  `loader.call_tool` dan ham chaqiriladi.
+- Foydalanuvchiga chiqadigan matn **o'zbek tilida**, kod/dokstring **ingliz tilida**.
+- Determinzim (U5): tartiblangan `sorted(...)`, `json.dumps(..., ensure_ascii=False)`,
+  barqaror `id` (`<fan>:<kitob>:chunk:NNNN`).

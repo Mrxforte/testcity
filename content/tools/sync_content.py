@@ -32,6 +32,9 @@ TOOLS = Path(__file__).resolve().parent
 if str(TOOLS) not in sys.path:
     sys.path.insert(0, str(TOOLS))
 
+from contentlib import jsonio, loader, paths  # noqa: E402
+from contentlib import pages as pages_lib  # noqa: E402
+
 CONTENT = TOOLS.parent
 DEFAULT_INVENTORY = CONTENT / "library" / "books.json"
 MIN_CHARS_PER_PAGE = 100
@@ -69,21 +72,10 @@ BOOK_ALIASES = {
 }
 
 
-def load_module(name: str):
-    import importlib.util
+load_module = loader.load_tool  # backward-compatible name for the other tools
 
-    if name in sys.modules:
-        return sys.modules[name]
-    spec = importlib.util.spec_from_file_location(name, TOOLS / f"{name}.py")
-    assert spec and spec.loader
-    module = importlib.util.module_from_spec(spec)
-    sys.modules[name] = module  # dataclasses look the module up by __module__
-    spec.loader.exec_module(module)
-    return module
-
-
-FACTS = load_module("extract_structural_facts")
-STRUCTURE = load_module("build_book_structure")
+FACTS = loader.load_tool("extract_structural_facts")
+STRUCTURE = loader.load_tool("build_book_structure")
 
 
 def clean(text: str) -> str:
@@ -179,7 +171,7 @@ def write_source(book_dir: Path, subject: str, item: dict) -> tuple[Path, float]
     target.parent.mkdir(parents=True, exist_ok=True)
     text = extract_text(Path(item["file"]))
     target.write_text(text, encoding="utf-8")
-    pages = max(1, text.count("<<<PAGE "))
+    pages = max(1, pages_lib.count_pages_in(text))
     return target, len(text) / pages
 
 
@@ -249,10 +241,10 @@ def sync_book(subject: str, item: dict, force: bool = False) -> dict:
     else:
         source_path = usable[0]
         text = source_path.read_text(encoding="utf-8")
-        cpp = len(text) / max(1, text.count("<<<PAGE "))
+        cpp = len(text) / max(1, pages_lib.count_pages_in(text))
 
     text = source_path.read_text(encoding="utf-8")
-    pages = text.count("<<<PAGE ")
+    pages = pages_lib.count_pages_in(text)
     if cpp < MIN_CHARS_PER_PAGE and pages >= 8 and not (book_dir / "facts").is_dir():
         blocked_manifest(book_dir, subject, item, "no_text_layer", pages, len(text))
         return {"file": item["file"], "subject": subject, "book": book_dir.name,

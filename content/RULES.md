@@ -1,6 +1,6 @@
 # Kontent qoidalari — GLOBAL (majburiy)
 
-> **Versiya:** 2.8.1 · **Oxirgi o'zgarish:** 2026-11-25 · **Holat:** OCHIQ
+> **Versiya:** 2.9.0 · **Oxirgi o'zgarish:** 2026-11-25 · **Holat:** OCHIQ
 >
 > Bu fayl — kontent quvurining **yagona qoida manbai** (single source of truth).
 > Kod, `content/schema/*.json` registrlari, `PROFILE.json` fayllari va testlar shu
@@ -524,6 +524,34 @@ Qoidalar:
   qonun/kattalik, formula/masala, lug'at/grammatika, ko'rsatkich/qonun) — qo'lda
   yozilgan `directions` hech qachon ustidan yozilmaydi.
 
+### 7.3 Kod arxitekturasi
+
+Quvur vositalari **qatlamlarga** bo'lingan, va bu qatlamlar test bilan qo'riqlanadi
+(to'liq izoh: [tools/ARCHITECTURE.md](./tools/ARCHITECTURE.md)):
+
+```
+CLI (adapter)  ->  domen qoidalari  ->  contentlib/ (primitivlar)
+```
+
+- **`contentlib/`** ? `paths`, `jsonio`, `pages`, `loader`, `pipeline`. Unda
+  `print`/`exit`/`argparse` yo'q; hamma funksiya yo'lni argument sifatida oladi,
+  shuning uchun vaqtinchalik papka bilan test qilinadi.
+- **Domen qatlami** ? fan oilalari, arxetip/qamrov qoidalari (`SUBJECT_RULES`,
+  `FAMILY_EXTRACTORS`, U10 hisobi). Yangi fan ? bu **ma'lumot** (`PROFILE.json`),
+  kod o'zgarmaydi (U9).
+- **CLI** ? faqat argumentlar, chiqish matni va exit code.
+
+Qoidalar:
+
+- **Bitta umumiylik ? bitta joyda.** `load_json`, `PAGE_MARK`, `SUBJECT_SKIP`
+  kabi narsalar `contentlib` da; tool ichida nusxa ko'chirilmaydi
+  (`test_contentlib.py` buni tekshiradi).
+- **Yangi quvur qadami** ? `sync_all.py` dagi `build_steps()` ro'yxatiga
+  `SubjectStep`/`BatchStep` qo'shish; mavjud qadamlar o'zgarmaydi (OCP).
+- **Tool'lar bir-birini nom bilan chaqiradi** (`loader.call_tool`), import emas ?
+  shuning uchun qadamni testda almashtirish oson.
+- Har tool `main(argv) -> int` shartnomasini saqlaydi (testdan ham chaqiriladi).
+
 ---
 
 ## 8. Amaldagi amaliy qoidalar R1–R6
@@ -614,6 +642,7 @@ urg'u belgilari (`diréktor`) olib tashlanadi.
 | Versiya | Sana | O'zgarish |
 |---|---|---|
 | 2.8.0 | 2026-11-25 | **Butun kutubxona fanlar bo'yicha strukturalandi** (230 PDF → 31 fan, 219 kitob): `extract_structural_facts.py` da 6 domen oilasi (`problem`, `language`, `science`, `humanities`, `arts`, `economics`) va har oila uchun alohida fakt turlari — tarix matematikaga o'xshamaydi. `build_knowledge_graph.py` da oila/language/problem shoxobchalari entity/relation/seed qurishi. Yangi vositalar: `sync_content.py` (matn → metadata → faktlar → struktura, bloklangan kitob manifesti, nashr bo'yicha papka), `sync_profiles.py` (profillarni diskdagi holatga keltirish), `sync_readmes.py`, `sync_all.py` (graf → struktura → profil → README → validator), `ocr_blocked_books.py` (skan kitoblarni OCR qilib quvurga qaytarish). U10 qamrovi `text_page_coverage` va `section_coverage` bilan baholanadi (rasmli kitob, `chapter_files`), qamrov/fakt-turi kamchiligi **sifat qarzi**ga aylandi, matni yo'q (OCR), glif-kod (`glyph_cipher`) va faqat rasm/raqam (`image_only_workbook`) kitoblar `training.blocked` bilan ajratildi. `catalog: false` — faqat kutubxona fanlari. |
+| 2.9.0 | 2026-11-27 | **Kod arxitekturasi**: umumiy primitivlar `content/tools/contentlib/` ga yig'ildi (`paths`, `jsonio`, `pages`, `loader`, `pipeline`) ? `load_json` 5 joydan, `SUBJECT_SKIP` 4 joydan, `PAGE_MARK` 4 joydan bittaga tushdi. `sync_all.py` qadamlar ro'yxatiga o'tdi (`SubjectStep`/`BatchStep`), yangi bosqich qo'shish bitta satr. `content/tools/ARCHITECTURE.md` (qatlamlar, kengaytirish nuqtalari) va `test_contentlib.py` (13 test + arxitektura qo'riqchisi). |
 | 2.8.1 | 2026-11-26 | **42 bloklangan kitob OCR bilan qaytarildi**: `ocr_blocked_books.py` 38 kitobni to'liq OCR qilib manba qildi (`.ocr.txt` → `clean_ocr` → `<Nomi>.txt`, eskisi `<Nomi>.raw.txt`), `--probe` bilan avval arziydimi tekshirildi, `--skip`/`image_only_workbook` bilan 2 ta daftar manba emas deb belgilandi. Fakt ekstraktori imprint/kolontitul qatorlarini va raqamli "so'zlarni" tashlab yuboradi (`is_imprint`, `plausible_word`). Natija: 212 tayyor kitob, 193 232 fakt, 103 293 entity, 10 076 seed. |
 | 2.7.0 | 2026-11-25 | **Kutubxona inventari va nashr tahlili**: `book_library.py` 230 PDF dan nashr yili/nashr raqamini oladi (`content/library/books.json`, skanerlarda OCR), `compare_book_editions.py` yangi nashrni oldingi nashr bilan taqqoslaydi (bet/bo'lim/matn/fakt). `source/metadata.json` → `structure.json` dagi `edition` bloki. |
 | 2.6.0 | 2026-11-25 | **Matematika, informatika, ingliz tili, rus tili quvurga qo'shildi** (27 darslik): yangi generic ekstraktor `extract_structural_facts.py`, `build_knowledge_graph.py` da `problem_solving` va `skill_language` shoxobchalari (entity/relation/seed). G4 endi bu fanlarda ham bajariladi. Glif-kod manbalar uchun qo'riqchi: `control_ratio > 2%` → OCR talab, kitob `training.blocked=glyph_cipher` (5-sinf ingliz tili). Ta'rif termini va minglik ajratgichli birlik ekstraktsiyasi tuzatildi. |
