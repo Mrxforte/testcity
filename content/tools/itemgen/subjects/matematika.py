@@ -18,7 +18,7 @@ from sympy import ceiling, floor
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from itemgen.contracts import Item, ItemError  # noqa: E402
-from itemgen.evidence import evidence_for  # noqa: E402
+from itemgen.evidence import evidence_for, grade_from_book  # noqa: E402
 from itemgen.registry import algorithm, attach_validator  # noqa: E402
 
 SUBJECT = "matematika"
@@ -62,7 +62,7 @@ def _item(algorithm_code: str, question: str, answer, wrong, rng, explanation: s
           keywords, difficulty: str, tags: tuple[str, ...] = ()) -> Item:
     options, index = _options(_fmt(answer), wrong, rng)
     evidence = evidence_for(SUBJECT, keywords)
-    grade = int(evidence.book.split("-")[0]) if evidence.book[:2].isdigit() else 0
+    grade = grade_from_book(evidence.book)
     return Item(subject=SUBJECT, algorithm=algorithm_code, grade=grade,
                 question=question, options=options, answer_index=index,
                 explanation=explanation, evidence=evidence, difficulty=difficulty,

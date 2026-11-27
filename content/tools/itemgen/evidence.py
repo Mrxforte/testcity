@@ -34,8 +34,9 @@ class Topic:
     text: str
 
 
-def _grade_from_name(name: str) -> int:
-    match = re.search(r"(\d{1,2})-sinf", name)
+def grade_from_book(name: str) -> int:
+    """`5-sinf-matematika-2-qism` -> 5; used by builders that only know the book."""
+    match = re.search(r"(\d{1,2})\s*-\s*sinf", str(name))
     return int(match.group(1)) if match else 0
 
 
@@ -46,7 +47,7 @@ def index_for(subject: str) -> tuple[Topic, ...]:
         payload = jsonio.load_json(book_dir / "source" / "topics.json", [])
         if not isinstance(payload, list):
             continue
-        grade = _grade_from_name(book_dir.name)
+        grade = grade_from_book(book_dir.name)
         for entry in payload:
             text = str(entry.get("text", ""))
             if len(text) < 120:
@@ -100,8 +101,15 @@ def _sentence_with(text: str, needle: str) -> str:
 def evidence_for(subject: str, keywords: tuple[str, ...] | str, grade: int = 0,
                  allow_fallback: bool = False) -> Evidence:
     """First topic/sentence that contains the keyword(s) — verbatim, with page."""
-    words = [word.lower() for word in
-             ((keywords,) if isinstance(keywords, str) else keywords)]
+    words = tuple(word.lower() for word in
+                  ((keywords,) if isinstance(keywords, str) else keywords))
+    return _evidence_cached(subject, words, grade, allow_fallback)
+
+
+@lru_cache(maxsize=4096)
+def _evidence_cached(subject: str, words: tuple[str, ...], grade: int,
+                     allow_fallback: bool) -> Evidence:
+    """Cached lookup: scanning every topic per item made a 4k batch take minutes."""
     topics = index_for(subject)
     if not topics:
         raise ItemError(f"{subject}: topics.json yo'q — dalil topilmaydi")

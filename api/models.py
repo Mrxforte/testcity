@@ -609,6 +609,9 @@ class Question(models.Model):
     direction_code = models.CharField(max_length=16, default="", db_index=True)
     tags = models.JSONField(default=list, blank=True)
     content_hash = models.CharField(max_length=64, blank=True)
+    # Deterministic generator key (subject|algorithm|normalised text|options).
+    # NULL means "legacy row"; unique so re-imports stay idempotent at DB level.
+    item_key = models.CharField(max_length=64, unique=True, null=True, blank=True, default=None)
     created_at = models.DateTimeField(auto_now_add=True, null=True, blank=True)
 
     class Meta:
@@ -689,6 +692,9 @@ class QuestionGenerationJob(models.Model):
     progress_percentage = models.FloatField(default=0.0)
     idempotency_key = models.CharField(max_length=100, unique=True)
     error_log = models.TextField(blank=True)
+    # Resumable bookkeeping for bulk item generation/import (offset, per-batch stats).
+    checkpoint = models.JSONField(default=dict, blank=True)
+    imported_count = models.IntegerField(default=0)
 
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)

@@ -12,6 +12,7 @@ https://docs.djangoproject.com/en/5.0/ref/settings/
 
 import os
 from pathlib import Path
+from urllib.parse import unquote, urlparse
 
 from django.core.exceptions import ImproperlyConfigured
 
@@ -94,7 +95,32 @@ WSGI_APPLICATION = "core.wsgi.application"
 # https://docs.djangoproject.com/en/5.2/ref/settings/#databases
 
 DB_ENGINE = os.environ.get('DB_ENGINE', 'django.db.backends.sqlite3')
-if DB_ENGINE in ('postgresql', 'django.db.backends.postgresql'):
+
+
+def _database_from_url(url):
+    """Parse `postgres://user:pass@host:port/name` without extra dependencies."""
+    parsed = urlparse(url)
+    scheme = (parsed.scheme or "").split("+")[0]
+    engine = {"postgres": "django.db.backends.postgresql",
+              "postgresql": "django.db.backends.postgresql",
+              "sqlite": "django.db.backends.sqlite3"}.get(scheme)
+    if engine is None:
+        raise ImproperlyConfigured(f"DATABASE_URL sxemasi qo'llanmaydi: {scheme!r}")
+    if engine.endswith("sqlite3"):
+        return {"ENGINE": engine, "NAME": parsed.path or os.environ.get("SQLITE_PATH", BASE_DIR / "db.sqlite3")}
+    return {
+        "ENGINE": engine,
+        "NAME": parsed.path.lstrip("/"),
+        "USER": unquote(parsed.username or ""),
+        "PASSWORD": unquote(parsed.password or ""),
+        "HOST": parsed.hostname or "",
+        "PORT": str(parsed.port or ""),
+    }
+
+
+if os.environ.get("DATABASE_URL"):
+    DATABASES = {"default": _database_from_url(os.environ["DATABASE_URL"])}
+elif DB_ENGINE in ('postgresql', 'django.db.backends.postgresql'):
     DATABASES = {
         "default": {
             "ENGINE": "django.db.backends.postgresql",
@@ -115,6 +141,13 @@ else:
             }
         }
     }
+
+if DATABASES["default"]["ENGINE"].endswith("postgresql"):
+    # Persistent connections keep bulk imports fast; a pooler (PgBouncer) needs
+    # server-side cursors disabled, so both are env switches.
+    DATABASES["default"]["CONN_MAX_AGE"] = int(os.environ.get("DB_CONN_MAX_AGE", "60" if PRODUCTION else "0"))
+    if os.environ.get("DB_DISABLE_SERVER_SIDE_CURSORS", "").lower() in ("1", "true", "yes"):
+        DATABASES["default"]["DISABLE_SERVER_SIDE_CURSORS"] = True
 
 
 # Password validation

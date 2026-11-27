@@ -125,12 +125,18 @@ DJANGO_SECRET_KEY=your_secret_key_here
 DEBUG=False
 
 # Database (PostgreSQL)
+# Usul 1 — bitta satr (serverga deploy uchun qulay):
+DATABASE_URL=postgres://postgres:your_password@localhost:5432/tarixustoz_db
+# Usul 2 — alohida o'zgaruvchilar:
 DB_ENGINE=django.db.backends.postgresql
 DB_NAME=tarixustoz_db
 DB_USER=postgres
 DB_PASSWORD=your_password
 DB_HOST=localhost
 DB_PORT=5432
+# Ixtiyoriy: doimiy ulanish (soniya) va pooler (PgBouncer) uchun
+DB_CONN_MAX_AGE=60
+DB_DISABLE_SERVER_SIDE_CURSORS=1
 
 # CORS
 CORS_ALLOWED_ORIGINS=http://localhost:3000,https://yourdomain.com
@@ -143,8 +149,19 @@ HISTORY_GENERATION_MODEL_NAME=gemini-2.0-flash
 
 See `core/settings.py` for environment-based configuration:
 - SQLite for development
-- PostgreSQL for production
+- PostgreSQL for production (`DATABASE_URL` yoki `DB_*` o'zgaruvchilari)
 - Configurable media storage
+
+### Savollar bazasini to'ldirish (generated items)
+
+```bash
+# 1) kontentdan savol generatsiya qilish (faylga yozadi)
+python content/tools/generate_items.py --subject matematika --per-algorithm 200
+
+# 2) bazaga idempotent yuklash (qayta yurgizish dublikat qo'shmaydi)
+python manage.py import_generated_items --subject matematika --dry-run
+python manage.py import_generated_items --subject matematika --batch-size 2000 --status VERIFIED
+```
 
 ## 📡 API Endpoints
 

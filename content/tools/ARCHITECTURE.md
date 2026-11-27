@@ -104,6 +104,30 @@ tanlanadi, shuning uchun kam matn ? ko'p noyob masala; `--resume` mavjud
 `items.jsonl` ni filtrga yuklaydi. Katta yurgizishlar `content/*/generated/items.jsonl`
 ga yoziladi va git'ga tushmaydi (namuna + `report.json` commit qilinadi).
 
+## 4.2 Bazaga yuklash (`import_generated_items`)
+
+`itemgen` fayl yozadi, **baza alohida qadamda** to'ladi — shuning uchun generatsiya
+serverga bog'lanmaydi va bir faylni bir necha marta yuklash xavfsiz:
+
+```
+application/assessment/item_import.py   item -> Question qatorlari (sof, Django yo'q)
+api/management/commands/import_generated_items.py   bulk_create + job checkpoint
+```
+
+* `item_key = sha256(subject|algorithm|savol|variantlar|javob)` — `Question.item_key`
+  `unique` (NULL = eski qatorlar), shuning uchun qayta import 0 yangi qator qo'shadi.
+* `--batch-size` (default 1000) — har to'plam bitta tranzaksiyada; `--job <id>`
+  berilsa `QuestionGenerationJob.checkpoint`/`imported_count` yangilanadi, ya'ni
+  uzilgan yuklashni davom ettirish mumkin.
+* `--dry-run` bazaga tegmasdan hisobot beradi; `--status` yuklanayotgan savollarning
+  holati (default `CANDIDATE`); tarix banki `--allow-tarix`siz himoyalangan.
+* Manba: `source_citation` = `<kitob> — <bet>-bet`, `generation_config` ichida
+  algoritm, seed, mavzu va dalil iqtibosi saqlanadi.
+
+Baza manzili env bilan boshqariladi: `DATABASE_URL=postgres://user:pass@host:5432/db`
+(yoki `DB_ENGINE=postgresql` + `DB_*`), `DB_CONN_MAX_AGE`, pooler uchun
+`DB_DISABLE_SERVER_SIDE_CURSORS=1`.
+
 ## 5. Kengaytirish nuqtalari (extension points)
 
 | Nima qo'shmoqchisiz | Qayerga yozasiz | Nimaga tegmaysiz |
