@@ -6,7 +6,7 @@ from api.views import (
     RAGSearchViewSet, QuizGenerationViewSet, UserProgressViewSet
 )
 
-from api.teacher import teacher
+from api.teacher import teacher, camera_teacher
 from api.adaptive import practice, assess, plan
 
 router = DefaultRouter()
@@ -19,6 +19,7 @@ router.register(r'exams', ExamCategoryViewSet)
 router.register(r'questions', QuestionViewSet)
 
 urlpatterns = [
+    path('teacher/camera/', camera_teacher),
     path('adaptive/plan/', plan),
     path('adaptive/practice/', practice),
     path('adaptive/assess/', assess),
