@@ -19,6 +19,13 @@ def _teach(question, subject, grade, topic_id=None):
         match |= condition
         score = score + Case(When(condition, then=Value(1)), default=Value(0), output_field=IntegerField())
     chunks = list(qs.filter(match).annotate(relevance=score).order_by("-relevance", "pk")[:5])
+    if os.getenv("TEACHER_SEMANTIC_ENABLED") == "1":
+        try:
+            from data.ai.semantic import retrieve
+            semantic = retrieve(question, qs)
+            chunks = list({c.pk:c for c in semantic + chunks}.values())[:5]
+        except Exception:
+            pass
     sources = [{"id": c.pk, "book": c.document.title, "page": c.page.page_number if c.page else None, "text": c.text[:1800]} for c in chunks]
     if not sources:
         return {"answer": "Bu mavzu bo‘yicha darslikdan yetarli manba topilmadi.", "sources": [], "generated": False}
