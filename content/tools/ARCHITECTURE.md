@@ -128,6 +128,24 @@ Baza manzili env bilan boshqariladi: `DATABASE_URL=postgres://user:pass@host:543
 (yoki `DB_ENGINE=postgresql` + `DB_*`), `DB_CONN_MAX_AGE`, pooler uchun
 `DB_DISABLE_SERVER_SIDE_CURSORS=1`.
 
+## 4.2.1 Test yig'ish filtri (`question_filter`)
+
+Bitta bank — uch xil test. Savollar nusxalanmaydi, filtr bilan yig'iladi
+(`application/assessment/question_filter.py`, Django'siz):
+
+* `QuestionFilter` — `subjects`, `grades`, `topics`, `books`, `difficulties`,
+  `competencies`, `algorithms`, `require_evidence`;
+* `topic_test(items, topic, per_test)` — bitta mavzu, algoritmlar bo'yicha
+  round-robin (bitta algoritmdan to'lib qolmasin);
+* `book_test(items, book, per_topic, max_topics)` — bitta darslik ichidagi mavzular;
+* `exam_test(items, "DTM", ...)` — tasdiqlangan blueprint: 3 majburiy fan × 10
+  (1.1 ball) + asosiy 30 (3.1) + ikkinchi 30 (2.1); yetishmagan fan
+  `meta["missing"]` ga yoziladi, boshqa fan bilan to'ldirilmaydi.
+
+```
+python content/tools/build_tests.py --subject matematika --per-topic 10
+```
+
 ## 4.3 Formulali oilalar (`itemgen/formula.py`)
 
 Ko'p fanlarda savol bir shaklda: `A = f(B, C)` + sonli matnli masala + birlik.

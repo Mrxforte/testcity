@@ -1,0 +1,32 @@
+{
+ "subject": "matematika",
+ "items": 2250,
+ "topics": 10,
+ "topic_tests": 10,
+ "topic_test_full": 9,
+ "book_tests": 12,
+ "exam": {
+  "count": 70,
+  "max_score": 167.0,
+  "missing": [
+   {
+    "subject": "ona-tili",
+    "requested": 10,
+    "found": 0
+   },
+   {
+    "subject": "tarix",
+    "requested": 10,
+    "found": 0
+   }
+  ]
+ },
+ "shortages": [
+  {
+   "topic": "9-sinf-algebra",
+   "requested": 10,
+   "available": 7,
+   "grades": []
+  }
+ ]
+}
