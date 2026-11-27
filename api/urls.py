@@ -7,7 +7,7 @@ from api.views import (
 )
 
 from api.teacher import teacher
-from api.adaptive import practice, assess
+from api.adaptive import practice, assess, plan
 
 router = DefaultRouter()
 router.register(r'categories', CategoryViewSet)
@@ -19,6 +19,7 @@ router.register(r'exams', ExamCategoryViewSet)
 router.register(r'questions', QuestionViewSet)
 
 urlpatterns = [
+    path('adaptive/plan/', plan),
     path('adaptive/practice/', practice),
     path('adaptive/assess/', assess),
     path('teacher/', teacher, name='ai-teacher'),
