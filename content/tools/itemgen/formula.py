@@ -44,6 +44,7 @@ class SymbolSpec:
     values: tuple[float, ...]
     decimals: int = 0
     factors: tuple[int, ...] = (1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
+    offsets: tuple[int, ...] = (0, 0, 1, 2, 3, 5, -1, -2)
     boost_limit: float = 250
 
 
@@ -112,7 +113,13 @@ def _draw(rng, family: FormulaFamily) -> dict[str, Any]:
         factor = rng.choice(list(spec.factors)) if spec.factors else 1
         if factor != 1 and abs(float(base)) > spec.boost_limit:
             factor = 1
-        drawn[spec.name] = base * factor
+        value = base * factor
+        # Small offsets keep the numbers natural while multiplying combinations.
+        if spec.offsets and abs(float(value)) <= spec.boost_limit:
+            value += rng.choice(list(spec.offsets))
+            if value <= 0:
+                value = base
+        drawn[spec.name] = value
     return drawn
 
 
