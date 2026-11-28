@@ -119,7 +119,7 @@ def generate_items(subject: str, per_algorithm: int = 50, seed: str = "testcity"
 
 
 def write_items(items: list[Item], report: GenerationReport, out_dir: Path,
-                sample_per_algorithm: int = 3) -> dict[str, Path]:
+                sample_per_algorithm: int = 3, resume: bool = False) -> dict[str, Path]:
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     items_path = out_dir / "items.jsonl"
@@ -128,7 +128,7 @@ def write_items(items: list[Item], report: GenerationReport, out_dir: Path,
         payload = item.to_dict()
         payload["objects"] = object_index.extract(payload)
         payloads.append(payload)
-    with items_path.open("w", encoding="utf-8") as handle:
+    with items_path.open("a" if resume else "w", encoding="utf-8") as handle:
         for payload in payloads:
             handle.write(json.dumps(payload, ensure_ascii=False) + "\n")
     report_path = out_dir / "report.json"
@@ -136,7 +136,7 @@ def write_items(items: list[Item], report: GenerationReport, out_dir: Path,
                            encoding="utf-8")
     sample: dict[str, int] = {}
     sample_path = out_dir / "items.sample.jsonl"
-    with sample_path.open("w", encoding="utf-8") as handle:
+    with sample_path.open("a" if resume else "w", encoding="utf-8") as handle:
         for payload in payloads:
             seen = sample.get(payload["algorithm"], 0)
             if seen >= sample_per_algorithm:
