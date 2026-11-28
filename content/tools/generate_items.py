@@ -66,7 +66,7 @@ def main(argv: list[str] | None = None) -> int:
     items, report = runner.generate_items(
         args.subject, args.per_algorithm, args.seed, existing=existing,
         budget=GradeBudget(low_cap=args.low_grade_cap, enabled=not args.no_grade_budget))
-    paths_out = runner.write_items(items, report, out_dir)
+    paths_out = runner.write_items(items, report, out_dir, resume=args.resume)
     print(json.dumps(report.to_dict(), ensure_ascii=False, indent=1))
     if not args.quiet:
         print(f"yozildi: {paths_out['items']} ({len(items)} savol), "
