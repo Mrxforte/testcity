@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "grades": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "books_audited": 12,
+  "extracted_object_totals": {
+    "definition": 438,
+    "figure": 1185,
+    "formula": 2895,
+    "problem": 21408,
+    "rule": 302,
+    "section": 342,
+    "theorem": 211,
+    "unit": 1432
+  },
+  "extracted_total": 28213,
+  "interpretation": "Extractor counts are raw records, NOT valid questions or quality-approved entities. OCR defects and truncated statements require rejection or correction.",
+  "books": [
+    {
+      "grade": 5,
+      "book": "5-sinf-matematika-1-qism",
+      "pages": 144,
+      "objects": {
+        "definition": 40,
+        "figure": 160,
+        "formula": 40,
+        "problem": 1297,
+        "rule": 15,
+        "section": 34,
+        "theorem": 4,
+        "unit": 298
+      },
+      "total_extracted": 1888,
+      "warnings": []
+    },
+    {
+      "grade": 5,
+      "book": "5-sinf-matematika-2-qism",
+      "pages": 144,
+      "objects": {
+        "definition": 20,
+        "figure": 95,
+        "formula": 36,
+        "problem": 1286,
+        "rule": 4,
+        "section": 24,
+        "theorem": 1,
+        "unit": 365
+      },
+      "total_extracted": 1831,
+      "warnings": []
+    },
+    {
+      "grade": 6,
+      "book": "6-sinf-matematika",
+      "pages": 240,
+      "objects": {
+        "definition": 0,
+        "figure": 2,
+        "formula": 52,
+        "problem": 4000,
+        "rule": 1,
+        "section": 30,
+        "theorem": 0,
+        "unit": 7
+      },
+      "total_extracted": 4092,
+      "warnings": [
+        "Missing extracted definitions or theorems; not proof the book lacks these concepts."
+      ]
+    },
+    {
+      "grade": 7,
+      "book": "7-sinf-algebra",
+      "pages": 192,
+      "objects": {
+        "definition": 23,
+        "figure": 31,
+        "formula": 329,
+        "problem": 2108,
+        "rule": 9,
+        "section": 24,
+        "theorem": 5,
+        "unit": 169
+      },
+      "total_extracted": 2698,
+      "warnings": []
+    },
+    {
+      "grade": 7,
+      "book": "7-sinf-geometriya",
+      "pages": 160,
+      "objects": {
+        "definition": 44,
+        "figure": 196,
+        "formula": 137,
+        "problem": 1435,
+        "rule": 81,
+        "section": 55,
+        "theorem": 62,
+        "unit": 147
+      },
+      "total_extracted": 2157,
+      "warnings": []
+    },
+    {
+      "grade": 8,
+      "book": "8-sinf-algebra",
+      "pages": 240,
+      "objects": {
+        "definition": 48,
+        "figure": 37,
+        "formula": 449,
+        "problem": 1573,
+        "rule": 15,
+        "section": 30,
+        "theorem": 9,
+        "unit": 140
+      },
+      "total_extracted": 2301,
+      "warnings": []
+    },
+    {
+      "grade": 8,
+      "book": "8-sinf-geometriya",
+      "pages": 160,
+      "objects": {
+        "definition": 0,
+        "figure": 0,
+        "formula": 60,
+        "problem": 3131,
+        "rule": 0,
+        "section": 20,
+        "theorem": 0,
+        "unit": 8
+      },
+      "total_extracted": 3219,
+      "warnings": [
+        "Missing extracted definitions or theorems; not proof the book lacks these concepts."
+      ]
+    },
+    {
+      "grade": 9,
+      "book": "9-sinf-algebra",
+      "pages": 240,
+      "objects": {
+        "definition": 54,
+        "figure": 101,
+        "formula": 631,
+        "problem": 1868,
+        "rule": 3,
+        "section": 30,
+        "theorem": 10,
+        "unit": 51
+      },
+      "total_extracted": 2748,
+      "warnings": []
+    },
+    {
+      "grade": 9,
+      "book": "9-sinf-geometriya",
+      "pages": 160,
+      "objects": {
+        "definition": 51,
+        "figure": 188,
+        "formula": 201,
+        "problem": 1039,
+        "rule": 68,
+        "section": 45,
+        "theorem": 61,
+        "unit": 83
+      },
+      "total_extracted": 1736,
+      "warnings": []
+    },
+    {
+      "grade": 10,
+      "book": "10-sinf-matematika",
+      "pages": 144,
+      "objects": {
+        "definition": 52,
+        "figure": 59,
+        "formula": 245,
+        "problem": 579,
+        "rule": 30,
+        "section": 18,
+        "theorem": 18,
+        "unit": 78
+      },
+      "total_extracted": 1079,
+      "warnings": []
+    },
+    {
+      "grade": 11,
+      "book": "11-sinf-matematika-1-qism",
+      "pages": 192,
+      "objects": {
+        "definition": 57,
+        "figure": 143,
+        "formula": 583,
+        "problem": 1565,
+        "rule": 48,
+        "section": 24,
+        "theorem": 21,
+        "unit": 58
+      },
+      "total_extracted": 2499,
+      "warnings": []
+    },
+    {
+      "grade": 11,
+      "book": "11-sinf-matematika-2-qism",
+      "pages": 192,
+      "objects": {
+        "definition": 49,
+        "figure": 173,
+        "formula": 132,
+        "problem": 1527,
+        "rule": 28,
+        "section": 8,
+        "theorem": 20,
+        "unit": 28
+      },
+      "total_extracted": 1965,
+      "warnings": []
+    }
+  ],
+  "known_issues": [
+    "Formula and theorem extractors can misclassify OCR fragments.",
+    "Grade 6 and 8 have books with zero extracted definitions/theorems.",
+    "Every candidate must cite a real specific object and independently validated solution.",
+    "No SQL, Django ORM, or production database was queried."
+  ]
+}
