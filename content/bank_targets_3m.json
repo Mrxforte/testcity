@@ -15,7 +15,7 @@
     11
   ],
   "shard_size": 5000,
-  "default_batch_size": 50000,
+  "default_batch_size": 100000,
   "tracks": [
     {
       "code": "school",
@@ -145,5 +145,16 @@
       "exam": "SAT",
       "url": "https://satsuite.collegeboard.org"
     }
-  ]
+  ],
+  "batches_target": 30,
+  "shards_per_batch": 20,
+  "quality_policy": {
+    "option_length": "Same option class and comparable character/token length. Flag >1.7x length for long prose unless expert approves.",
+    "numeric_year_range": "Use source-period plausible near misses, not uniform +/-2-3 years or +/-10-15 numbers; subject-specific misconceptions and proof of wrongness.",
+    "reasoning": "History-style matching, ordering, cause-effect, statement-combinations apply to every eligible subject where evidence supports them; they are not IELTS-only.",
+    "explanation": "Explain correct answer, why distractors fail, and cite exact book/page/quoted rule or formula; avoid empty generic 'darslikda berilgan'.",
+    "coverage": "Grade->book->chapter->topic->direction and item format distribution audited; no topic hidden or falsely marked covered.",
+    "promotion": "Only independently checked + source verified + balanced options + human/subject reviewer approved items can be VERIFIED.",
+    "generating": "No SQL; write compressed partitions and manifests; avoid copying copyrighted official exam items."
+  }
 }
