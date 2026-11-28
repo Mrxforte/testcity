@@ -21,6 +21,8 @@ import re
 from collections import Counter
 from pathlib import Path
 
+from itemgen.bank_quality import quality_issues
+
 GRADES = set(range(5, 12))
 MATCHING_ANSWER = re.compile(r"^1-[A-D],\s*2-[A-D],\s*3-[A-D],\s*4-[A-D]$")
 ALLOWED_DIFFICULTIES = {"easy", "medium", "hard"}
@@ -87,7 +89,7 @@ def validate(record: dict, subject: str) -> str | None:
 
 
 def build(subject: str, source: Path, destination: Path, batch_size: int = 5000,
-          limit: int = 0) -> dict:
+          limit: int = 0, strict_quality: bool = True) -> dict:
     if not source.is_file():
         raise FileNotFoundError(source)
     if batch_size < 1 or batch_size > 100000:
@@ -123,6 +125,11 @@ def build(subject: str, source: Path, destination: Path, batch_size: int = 5000,
                 error = validate(row, subject)
                 if error:
                     rejection_counts[error] += 1
+                    continue
+                quality = quality_issues(row, strict_numeric=strict_quality)
+                if quality:
+                    for issue in quality:
+                        rejection_counts["quality_" + issue] += 1
                     continue
                 key = item_id(row)
                 if key in seen:
@@ -182,8 +189,10 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--batch-size", type=int, default=5000)
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--no-strict-quality", action="store_true",
+                        help="disable optional numeric plausibility gates")
     args = parser.parse_args()
-    result = build(args.subject, args.input, args.output, args.batch_size, args.limit)
+    result = build(args.subject, args.input, args.output, args.batch_size, args.limit, strict_quality=not args.no_strict_quality)
     print(json.dumps({"subject": result["subject"], "accepted": result["accepted"],
         "rejected": result["rejected"], "parts": len(result["archives"])},
         ensure_ascii=False, indent=2))
