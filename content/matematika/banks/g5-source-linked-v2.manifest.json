@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "grade": 5,
+  "track": "school",
+  "status": "CANDIDATE",
+  "source_file": "g5-source-linked-v2-candidates.jsonl",
+  "record_count": 176,
+  "distinct_question_texts": 176,
+  "verified_count": 0,
+  "algorithms": {
+    "equation": 22,
+    "missing_addend": 22,
+    "dm_cm": 22,
+    "cm_mm": 22,
+    "ha_ar": 22,
+    "volume": 22,
+    "vol_missing": 22,
+    "surface": 22
+  },
+  "books": [
+    "5-sinf-matematika-1-qism",
+    "5-sinf-matematika-2-qism"
+  ],
+  "topics": [
+    "Matematik masala va tenglamalar",
+    "Yuz o'lchov birliklari",
+    "To'g'ri burchakli parallelepiped va kub hajmi",
+    "To'g'ri b:urchakli parallelepiped va kub"
+  ],
+  "directions": [
+    "ALGEBRA",
+    "NUMBER",
+    "GEOMETRY"
+  ],
+  "source_object_references": 6,
+  "mechanical_independent_calculation_checked": 176,
+  "mechanical_answer_mismatches_found": 0,
+  "option_uniqueness_failures": 0,
+  "source_quote_checked_against_topic_text": true,
+  "source_quote_mismatch_found": 0,
+  "far_numeric_distractor_review_warnings": 11,
+  "editorial_status": "NOT_REVIEWED",
+  "correctness_statement": "Basic independent arithmetic checks passed; not independently editorially verified. Larger reasoning variety and full curricular coverage still required.",
+  "production_release": false,
+  "shard_status": "NOT_RELEASED",
+  "no_sql": true
+}
