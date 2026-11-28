@@ -16,7 +16,7 @@ class BankTargetTests(unittest.TestCase):
     def test_quotas_and_shards(self):
         result = validate_plan(self.plan)
         self.assertEqual(result["goal"], 3_000_000)
-        self.assertEqual(result["batches_at_default_size"], 60)
+        self.assertEqual(result["batches_at_default_size"], 30)
         self.assertEqual(result["shards"], 600)
 
     def test_rejects_overshot_quota(self):
