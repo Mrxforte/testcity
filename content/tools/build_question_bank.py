@@ -22,6 +22,7 @@ from collections import Counter
 from pathlib import Path
 
 from itemgen.bank_quality import quality_issues
+from itemgen.premium_quality import audit as premium_audit
 
 GRADES = set(range(5, 12))
 MATCHING_ANSWER = re.compile(r"^1-[A-D],\s*2-[A-D],\s*3-[A-D],\s*4-[A-D]$")
@@ -89,7 +90,8 @@ def validate(record: dict, subject: str) -> str | None:
 
 
 def build(subject: str, source: Path, destination: Path, batch_size: int = 5000,
-          limit: int = 0, strict_quality: bool = True) -> dict:
+          limit: int = 0, strict_quality: bool = True,
+          premium: bool = False) -> dict:
     if not source.is_file():
         raise FileNotFoundError(source)
     if batch_size < 1 or batch_size > 100000:
@@ -131,6 +133,17 @@ def build(subject: str, source: Path, destination: Path, batch_size: int = 5000,
                     for issue in quality:
                         rejection_counts["quality_" + issue] += 1
                     continue
+                if premium:
+                    gate = premium_audit(row)
+                    if gate["errors"]:
+                        for issue in gate["errors"]:
+                            rejection_counts["premium_" + issue] += 1
+                        continue
+                    # The premium pack is not a VERIFIED release until an
+                    # independent subject reviewer explicitly signs it.
+                    if row.get("review_status") != "VERIFIED" or not row.get("independent_review"):
+                        rejection_counts["premium_not_independently_verified"] += 1
+                        continue
                 key = item_id(row)
                 if key in seen:
                     rejection_counts["duplicate"] += 1
@@ -175,7 +188,10 @@ def build(subject: str, source: Path, destination: Path, batch_size: int = 5000,
         })
     result = {"schema_version": 1, "subject": subject, "grades": sorted(GRADES),
               "accepted": accepted, "rejected": dict(rejection_counts),
-              "archives": archives, "no_database": True}
+              "archives": archives, "no_database": True,
+              "premium_release": premium, "quality_status": "VERIFIED" if premium else "CANDIDATE",
+              "verified_count": accepted if premium else 0,
+              "counted_toward_3m": accepted if premium else 0}
     # Only finalized archives are visible to a future importer.
     manifest_path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n",
                              encoding="utf-8")
@@ -189,10 +205,13 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--batch-size", type=int, default=5000)
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--premium-release", action="store_true",
+                        help="Require strict provenance, balanced choices and independently reviewed VERIFIED items")
     parser.add_argument("--no-strict-quality", action="store_true",
                         help="disable optional numeric plausibility gates")
     args = parser.parse_args()
-    result = build(args.subject, args.input, args.output, args.batch_size, args.limit, strict_quality=not args.no_strict_quality)
+    result = build(args.subject, args.input, args.output, args.batch_size, args.limit, strict_quality=not args.no_strict_quality,
+                   premium=args.premium_release)
     print(json.dumps({"subject": result["subject"], "accepted": result["accepted"],
         "rejected": result["rejected"], "parts": len(result["archives"])},
         ensure_ascii=False, indent=2))
