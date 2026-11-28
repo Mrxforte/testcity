@@ -1,0 +1,33 @@
+{
+ "subject": "adabiyot",
+ "algorithms_implemented": 1,
+ "algorithms_planned": [],
+ "requested_per_algorithm": 800,
+ "produced": 52,
+ "rejected_contract": 0,
+ "rejected_duplicate": 748,
+ "per_algorithm": {
+  "adabiyot-facts": 52
+ },
+ "per_grade": {
+  "5": 2,
+  "6": 6,
+  "7": 5,
+  "8": 12,
+  "9": 6,
+  "10": 11,
+  "11": 10
+ },
+ "grade_budget": {
+  "low_grades": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "low_cap": 10,
+  "enabled": true,
+  "dropped": {}
+ },
+ "errors": []
+}

@@ -1,0 +1,49 @@
+{
+ "subject": "chaqiruv-tayyorgarligi",
+ "algorithms_implemented": 1,
+ "algorithms_planned": [],
+ "requested_per_algorithm": 800,
+ "produced": 84,
+ "rejected_contract": 20,
+ "rejected_duplicate": 696,
+ "per_algorithm": {
+  "chaqiruv-tayyorgarligi-facts": 84
+ },
+ "per_grade": {
+  "10": 69,
+  "11": 15
+ },
+ "grade_budget": {
+  "low_grades": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "low_cap": 10,
+  "enabled": true,
+  "dropped": {}
+ },
+ "errors": [
+  "Qog'oz: 4 variant uchun yetarli tushuncha yo'q",
+  "chaqiruv-tayyorgarligi-facts: variantlar takrorlanadi: ('karton', \"Qog'oz\", 'loy', \"qog'oz\")",
+  "chaqiruv-tayyorgarligi-facts: variantlar takrorlanadi: (\"Qog'oz\", 'yelim', 'metall', \"qog'oz\")",
+  "chaqiruv-tayyorgarligi-facts: variantlar takrorlanadi: (\"qog'oz\", \"Qog'oz\", 'jun', 'mato')",
+  "chaqiruv-tayyorgarligi-facts: variantlar takrorlanadi: (\"Qog'oz\", 'karton', 'plastik', \"qog'oz\")",
+  "Qog'oz: 4 variant uchun yetarli tushuncha yo'q",
+  "Qog'oz: 4 variant uchun yetarli tushuncha yo'q",
+  "chaqiruv-tayyorgarligi-facts: variantlar takrorlanadi: ('texnika', 'bosqich', 'Texnika', 'usuli')",
+  "texnika: 4 variant uchun yetarli tushuncha yo'q",
+  "texnika: 4 variant uchun yetarli tushuncha yo'q",
+  "texnika: 4 variant uchun yetarli tushuncha yo'q",
+  "texnika: 4 variant uchun yetarli tushuncha yo'q",
+  "texnika: 4 variant uchun yetarli tushuncha yo'q",
+  "chaqiruv-tayyorgarligi-facts: variantlar takrorlanadi: (\"Qog'oz\", \"qog'oz\", 'sim', 'mato')",
+  "chaqiruv-tayyorgarligi-facts: variantlar takrorlanadi: ('jun', \"qog'oz\", 'metall', \"Qog'oz\")",
+  "Texnika: 4 variant uchun yetarli tushuncha yo'q",
+  "texnika: 4 variant uchun yetarli tushuncha yo'q",
+  "chaqiruv-tayyorgarligi-facts: variantlar takrorlanadi: ('metall', \"qog'oz\", \"Qog'oz\", 'loy')",
+  "chaqiruv-tayyorgarligi-facts: variantlar takrorlanadi: ('Texnika', 'bosqichlarida', 'texnika', 'bosqichda')",
+  "chaqiruv-tayyorgarligi-facts: variantlar takrorlanadi: ('texnika', 'Texnika', 'usulida', 'texnikani')"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "subject": "vatan-tuygusi",
+ "algorithms_implemented": 1,
+ "algorithms_planned": [],
+ "requested_per_algorithm": 800,
+ "produced": 19,
+ "rejected_contract": 0,
+ "rejected_duplicate": 781,
+ "per_algorithm": {
+  "vatan-tuygusi-facts": 19
+ },
+ "per_grade": {
+  "5": 8,
+  "6": 11
+ },
+ "grade_budget": {
+  "low_grades": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "low_cap": 10,
+  "enabled": true,
+  "dropped": {}
+ },
+ "errors": []
+}

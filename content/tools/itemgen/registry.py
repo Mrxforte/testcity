@@ -118,4 +118,6 @@ def load_subject(subject: str) -> None:
         from itemgen import facts
 
         if not facts.register_subject(subject):
-            raise
+            raise ValueError(
+                f"{subject}: na algoritm moduli, na foydali fakt topildi ? "
+                f"content/{subject} faktlarini tekshiring")
