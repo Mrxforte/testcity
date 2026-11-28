@@ -29,13 +29,13 @@
  "last_successful_commit": "999a35f",
  "status": "IN_PROGRESS",
  "blockers": [
-  "release gate: 420 verified candidates await editorial approval (content/batches/batch-1/approvals.json)"
+  "release gate: 420 verified candidates await editorial approval (content/batches/round-01/approvals.json)"
  ],
  "shard": {
   "size": 5000,
   "per_batch": 20
  },
- "updated_at": "2026-11-28T12:26:20+00:00",
+ "updated_at": "2026-11-28T12:27:18+00:00",
  "subjects": [
   "matematika"
  ],

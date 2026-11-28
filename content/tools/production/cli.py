@@ -51,12 +51,21 @@ def _refresh_state(batch: Any, *, status: str | None = None,
     # still be generated while nothing may be released without an editor.
     state["gate"] = ("APPROVAL_REQUIRED" if counts["verified_count"] and
                      not counts["approved_count"] else None)
+    state["blockers"] = _gate_blockers(batch, counts)
     if status:
         state["status"] = status
     if commit:
         state["last_successful_commit"] = commit
     save_state(state)
     return state
+
+
+def _gate_blockers(batch: Any, counts: dict) -> list[str]:
+    """A pending editorial approval is always visible in the checkpoint."""
+    if counts["verified_count"] and not counts["approved_count"]:
+        return [f"release gate: {counts['verified_count']} verified candidates await editorial "
+                f"approval (content/batches/{state_module.round_dir_name(batch)}/approvals.json)"]
+    return []
 
 
 def _current_grade(batch: Any) -> int | None:
@@ -266,7 +275,7 @@ def cmd_run_all(args: argparse.Namespace) -> int:
     else:
         blockers = []
     state = _refresh_state(batch, status=status)
-    state["blockers"] = blockers
+    state["blockers"] = blockers or state["blockers"]
     save_state(state)
     _emit({"command": "run-all", "batch": batch, "stop_reason": stop_reason,
            "units": len(executed), "packaging": packaged, "counts": counts,

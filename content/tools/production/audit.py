@@ -165,8 +165,11 @@ def all_batch_counts() -> dict[str, Any]:
               "released_count": 0, "units": 0, "batches": []}
     if not BATCHES.exists():
         return totals
-    for directory in sorted(path for path in BATCHES.glob("batch-*") if path.is_dir()):
-        batch = directory.name.replace("batch-", "")
+    rounds = [path for pattern in ("round-*", "batch-*")
+              for path in BATCHES.glob(pattern) if path.is_dir()]
+    for directory in sorted(set(rounds)):
+        suffix = directory.name.split("-", 1)[1]
+        batch = int(suffix) if suffix.isdigit() else suffix
         counts = batch_counts(batch)
         for key in ("candidate_count", "verified_count", "approved_count",
                     "released_count", "units"):
