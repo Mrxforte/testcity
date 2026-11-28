@@ -57,18 +57,27 @@ def validate_school_filters(row: dict, content_root: Path = CONTENT) -> list[str
         return errors + ["invalid_evidence"]
     if evidence.get("book") != book_name:
         errors.append("bank_book_differs_from_object")
-    facts = read_json(book / "facts" / f"{kind}.json")
-    items = facts.get("items", []) if isinstance(facts, dict) else []
-    if not isinstance(items, list) or int(index) >= len(items):
-        return errors + ["source_object_not_found"]
-    obj = items[int(index)]
-    if (obj.get("book") != book_name or obj.get("grade") != grade
-        or obj.get("page") != evidence.get("page")
-        or obj.get("evidence") != evidence.get("quote")):
-        errors.append("source_object_evidence_mismatch")
+    if kind == "topic":
+        topics_source = read_json(book / "source" / "topics.json")
+        if not isinstance(topics_source, list) or int(index) >= len(topics_source):
+            return errors + ["source_topic_not_found"]
+        obj = topics_source[int(index)]
+        if (obj.get("book_page") != evidence.get("page")
+            or str(evidence.get("quote") or "") not in str(obj.get("text") or "")):
+            errors.append("source_topic_evidence_mismatch")
+    else:
+        facts = read_json(book / "facts" / f"{kind}.json")
+        items = facts.get("items", []) if isinstance(facts, dict) else []
+        if not isinstance(items, list) or int(index) >= len(items):
+            return errors + ["source_object_not_found"]
+        obj = items[int(index)]
+        if (obj.get("book") != book_name or obj.get("grade") != grade
+            or obj.get("page") != evidence.get("page")
+            or obj.get("evidence") != evidence.get("quote")):
+            errors.append("source_object_evidence_mismatch")
     if direction in allowed:
         source_kinds = allowed[direction].get("source_kinds") or []
-        if source_kinds and kind not in source_kinds and not row.get("reviewed_direction_override"):
+        if source_kinds and kind not in source_kinds and kind != "topic" and not row.get("reviewed_direction_override"):
             errors.append("direction_not_supported_by_object_kind")
     topics = read_json(book / "source" / "topics.json")
     if not isinstance(topics, list):
