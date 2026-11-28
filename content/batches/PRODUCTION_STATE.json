@@ -6,34 +6,36 @@
  "target_total": 3000000,
  "current_subject": "matematika",
  "current_grade": 5,
- "current_book": "5-sinf-matematika-1-qism",
- "current_topic": "Ko'pburchak perimetri",
+ "current_book": "5-sinf-matematika-2-qism",
+ "current_topic": "To'g'ri burchakli parallelepiped va kub hajmi",
  "last_completed_execution_unit": {
-  "unit": 5,
-  "algorithm": "matematika-30",
+  "unit": 9,
+  "algorithm": "matematika-28",
   "subject": "matematika",
   "verified": 42,
-  "rejected": 1,
-  "finished_at": "2026-11-28T12:23:09+00:00"
+  "rejected": 8,
+  "finished_at": "2026-11-28T12:25:39+00:00"
  },
  "next_execution_unit": {
-  "unit": 6,
-  "algorithm": "matematika-25",
+  "unit": 10,
+  "algorithm": "matematika-29",
   "command": "python -m content.tools.production run --batch 1"
  },
- "candidate_count": 338,
- "verified_count": 252,
+ "candidate_count": 559,
+ "verified_count": 420,
  "approved_count": 0,
  "released_count": 0,
  "target_counted": 0,
- "last_successful_commit": null,
+ "last_successful_commit": "4f5c79f",
  "status": "IN_PROGRESS",
- "blockers": [],
+ "blockers": [
+  "release gate: 420 verified candidates await editorial approval (content/batches/batch-1/approvals.json)"
+ ],
  "shard": {
   "size": 5000,
   "per_batch": 20
  },
- "updated_at": "2026-11-28T12:23:59+00:00",
+ "updated_at": "2026-11-28T12:25:39+00:00",
  "subjects": [
   "matematika"
  ],

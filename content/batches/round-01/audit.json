@@ -1,10 +1,10 @@
 {
  "batch": "1",
  "counts": {
-  "units": 6,
-  "candidate_count": 338,
-  "verified_count": 252,
-  "rejected_count": 86,
+  "units": 10,
+  "candidate_count": 559,
+  "verified_count": 420,
+  "rejected_count": 139,
   "approved_count": 0,
   "approved_unknown": 0,
   "released_count": 0,
@@ -35,7 +35,7 @@
    "subject": "matematika",
    "topics_total": 451,
    "topics_covered": 6,
-   "items": 252,
+   "items": 420,
    "by_grade": {
     "1": {
      "topics": 29,
@@ -55,7 +55,7 @@
     },
     "5": {
      "topics": 58,
-     "items": 252
+     "items": 420
     },
     "6": {
      "topics": 30,

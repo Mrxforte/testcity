@@ -255,12 +255,14 @@ def cmd_run_all(args: argparse.Namespace) -> int:
     else:
         status = "IN_PROGRESS"
     if status == "BLOCKED_AWAITING_APPROVAL":
-        blockers = [f"editorial approval required: content/batches/batch-{batch}/approvals.json"]
+        blockers = ["editorial approval required: "
+                    f"content/batches/{state_module.round_dir_name(batch)}/approvals.json"]
     elif status == "BLOCKED_SOURCE_COVERAGE":
         blockers = ["source coverage exhausted for the planned algorithms"]
     elif counts["verified_count"] and not counts["approved_count"]:
         blockers = [f"release gate: {counts['verified_count']} verified candidates await "
-                    f"editorial approval (content/batches/batch-{batch}/approvals.json)"]
+                    f"editorial approval (content/batches/"
+                    f"{state_module.round_dir_name(batch)}/approvals.json)"]
     else:
         blockers = []
     state = _refresh_state(batch, status=status)

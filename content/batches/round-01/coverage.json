@@ -1,36 +1,36 @@
 {
  "algorithms": {
   "matematika-25": {
-   "attempts": 45,
-   "generated": 45,
-   "verified": 42,
-   "units": 1,
+   "attempts": 91,
+   "generated": 91,
+   "verified": 84,
+   "units": 2,
    "gap": false,
-   "last_unit": 0
+   "last_unit": 6
   },
   "matematika-26": {
-   "attempts": 48,
-   "generated": 48,
-   "verified": 42,
-   "units": 1,
+   "attempts": 91,
+   "generated": 91,
+   "verified": 84,
+   "units": 2,
    "gap": false,
-   "last_unit": 1
+   "last_unit": 7
   },
   "matematika-27": {
-   "attempts": 103,
-   "generated": 103,
-   "verified": 42,
-   "units": 1,
+   "attempts": 185,
+   "generated": 185,
+   "verified": 84,
+   "units": 2,
    "gap": false,
-   "last_unit": 2
+   "last_unit": 8
   },
   "matematika-28": {
-   "attempts": 47,
-   "generated": 47,
-   "verified": 42,
-   "units": 1,
+   "attempts": 97,
+   "generated": 97,
+   "verified": 84,
+   "units": 2,
    "gap": false,
-   "last_unit": 3
+   "last_unit": 9
   },
   "matematika-29": {
    "attempts": 52,
@@ -50,5 +50,5 @@
   }
  },
  "gaps": [],
- "updated_at": "2026-11-28T12:23:09+00:00"
+ "updated_at": "2026-11-28T12:25:39+00:00"
 }
