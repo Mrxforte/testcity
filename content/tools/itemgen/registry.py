@@ -111,4 +111,11 @@ def load_subject(subject: str) -> None:
     import importlib
 
     module = f"itemgen.subjects.{subject.replace('-', '_')}"
-    importlib.import_module(module)
+    try:
+        importlib.import_module(module)
+    except ModuleNotFoundError:
+        # No hand-written families: fall back to the generic fact-based builder.
+        from itemgen import facts
+
+        if not facts.register_subject(subject):
+            raise
