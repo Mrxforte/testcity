@@ -86,7 +86,7 @@ def formula_question(subject, book, fact, rng):
                    f"{variable} = {rhs} {'-' if operator == '+' else '+'} {offset} = {answer}. "
                    "Qolgan variantlar tenglamani qanoatlantirmaydi.")
     return make_mcq(subject, book, fact, f"{subject}-object-equation",
-                    f"Darslikdagi {expression} tenglamaning yechimini toping.",
+                    f"{expression} tenglamani yeching.",
                     correct, wrong[:3], explanation, rng,
                     difficulty="medium", topic="Tenglamalar")
 
@@ -121,7 +121,7 @@ def definition_question(subject, book, fact, pool, rng):
     # A secondary editor/LLM must still check the semantic relationship;
     # structural checks cannot prove that a peer definition is untrue.
     return make_mcq(subject, book, fact, f"{subject}-object-definition",
-                    f"Darslikka ko‘ra «{term}» tushunchasiga qaysi ta’rif mos keladi?",
+                    f"«{term}» tushunchasining to‘g‘ri ta’rifini aniqlang.",
                     definition, wrong,
                     f"To‘g‘ri ta’rif: {definition} Manba: {book.name}, {fact['page']}-bet. "
                     "Boshqa ta’riflar shu kitobdagi boshqa tushunchalarga tegishli.", rng,
