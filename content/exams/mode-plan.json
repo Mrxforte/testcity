@@ -1,0 +1,609 @@
+{
+ "topics_by_subject": {
+  "adabiyot": 34,
+  "astronomiya": 22,
+  "biologiya": 246,
+  "chaqiruv-tayyorgarligi": 69,
+  "chizmachilik": 26,
+  "dunyo-dinlari-tarixi": 36,
+  "fizika": 350,
+  "fransuz-tili": 280,
+  "geografiya": 229,
+  "huquq": 86,
+  "informatika": 131,
+  "ingliz-tili": 289,
+  "iqtisod": 58,
+  "jismoniy-tarbiya": 148,
+  "kimyo": 196,
+  "manaviyat-asoslari": 36,
+  "matematika": 451,
+  "milliy-istiqlol-goyasi": 47,
+  "musiqa": 89,
+  "nemis-tili": 241,
+  "odobnoma": 42,
+  "ona-tili": 163,
+  "ozbek-tili": 75,
+  "rus-tili": 221,
+  "tabiatshunoslik": 75,
+  "tabiiy-fanlar": 21,
+  "tarbiya": 92,
+  "tasviriy-sanat": 100,
+  "texnologiya": 174,
+  "vatan-tuygusi": 29
+ },
+ "modes": [
+  {
+   "mode": "minimal",
+   "per_topic": 247,
+   "multiplier": 1,
+   "target_total": 1000000,
+   "topics": 4056,
+   "planned_total": 1001832,
+   "gap_to_target": 0,
+   "subjects": [
+    {
+     "subject": "adabiyot",
+     "topics": 34,
+     "per_topic": 247,
+     "needed": 8398
+    },
+    {
+     "subject": "astronomiya",
+     "topics": 22,
+     "per_topic": 247,
+     "needed": 5434
+    },
+    {
+     "subject": "biologiya",
+     "topics": 246,
+     "per_topic": 247,
+     "needed": 60762
+    },
+    {
+     "subject": "chaqiruv-tayyorgarligi",
+     "topics": 69,
+     "per_topic": 247,
+     "needed": 17043
+    },
+    {
+     "subject": "chizmachilik",
+     "topics": 26,
+     "per_topic": 247,
+     "needed": 6422
+    },
+    {
+     "subject": "dunyo-dinlari-tarixi",
+     "topics": 36,
+     "per_topic": 247,
+     "needed": 8892
+    },
+    {
+     "subject": "fizika",
+     "topics": 350,
+     "per_topic": 247,
+     "needed": 86450
+    },
+    {
+     "subject": "fransuz-tili",
+     "topics": 280,
+     "per_topic": 247,
+     "needed": 69160
+    },
+    {
+     "subject": "geografiya",
+     "topics": 229,
+     "per_topic": 247,
+     "needed": 56563
+    },
+    {
+     "subject": "huquq",
+     "topics": 86,
+     "per_topic": 247,
+     "needed": 21242
+    },
+    {
+     "subject": "informatika",
+     "topics": 131,
+     "per_topic": 247,
+     "needed": 32357
+    },
+    {
+     "subject": "ingliz-tili",
+     "topics": 289,
+     "per_topic": 247,
+     "needed": 71383
+    },
+    {
+     "subject": "iqtisod",
+     "topics": 58,
+     "per_topic": 247,
+     "needed": 14326
+    },
+    {
+     "subject": "jismoniy-tarbiya",
+     "topics": 148,
+     "per_topic": 247,
+     "needed": 36556
+    },
+    {
+     "subject": "kimyo",
+     "topics": 196,
+     "per_topic": 247,
+     "needed": 48412
+    },
+    {
+     "subject": "manaviyat-asoslari",
+     "topics": 36,
+     "per_topic": 247,
+     "needed": 8892
+    },
+    {
+     "subject": "matematika",
+     "topics": 451,
+     "per_topic": 247,
+     "needed": 111397
+    },
+    {
+     "subject": "milliy-istiqlol-goyasi",
+     "topics": 47,
+     "per_topic": 247,
+     "needed": 11609
+    },
+    {
+     "subject": "musiqa",
+     "topics": 89,
+     "per_topic": 247,
+     "needed": 21983
+    },
+    {
+     "subject": "nemis-tili",
+     "topics": 241,
+     "per_topic": 247,
+     "needed": 59527
+    },
+    {
+     "subject": "odobnoma",
+     "topics": 42,
+     "per_topic": 247,
+     "needed": 10374
+    },
+    {
+     "subject": "ona-tili",
+     "topics": 163,
+     "per_topic": 247,
+     "needed": 40261
+    },
+    {
+     "subject": "ozbek-tili",
+     "topics": 75,
+     "per_topic": 247,
+     "needed": 18525
+    },
+    {
+     "subject": "rus-tili",
+     "topics": 221,
+     "per_topic": 247,
+     "needed": 54587
+    },
+    {
+     "subject": "tabiatshunoslik",
+     "topics": 75,
+     "per_topic": 247,
+     "needed": 18525
+    },
+    {
+     "subject": "tabiiy-fanlar",
+     "topics": 21,
+     "per_topic": 247,
+     "needed": 5187
+    },
+    {
+     "subject": "tarbiya",
+     "topics": 92,
+     "per_topic": 247,
+     "needed": 22724
+    },
+    {
+     "subject": "tasviriy-sanat",
+     "topics": 100,
+     "per_topic": 247,
+     "needed": 24700
+    },
+    {
+     "subject": "texnologiya",
+     "topics": 174,
+     "per_topic": 247,
+     "needed": 42978
+    },
+    {
+     "subject": "vatan-tuygusi",
+     "topics": 29,
+     "per_topic": 247,
+     "needed": 7163
+    }
+   ]
+  },
+  {
+   "mode": "medium",
+   "per_topic": 494,
+   "multiplier": 2,
+   "target_total": 2000000,
+   "topics": 4056,
+   "planned_total": 2003664,
+   "gap_to_target": 0,
+   "subjects": [
+    {
+     "subject": "adabiyot",
+     "topics": 34,
+     "per_topic": 494,
+     "needed": 16796
+    },
+    {
+     "subject": "astronomiya",
+     "topics": 22,
+     "per_topic": 494,
+     "needed": 10868
+    },
+    {
+     "subject": "biologiya",
+     "topics": 246,
+     "per_topic": 494,
+     "needed": 121524
+    },
+    {
+     "subject": "chaqiruv-tayyorgarligi",
+     "topics": 69,
+     "per_topic": 494,
+     "needed": 34086
+    },
+    {
+     "subject": "chizmachilik",
+     "topics": 26,
+     "per_topic": 494,
+     "needed": 12844
+    },
+    {
+     "subject": "dunyo-dinlari-tarixi",
+     "topics": 36,
+     "per_topic": 494,
+     "needed": 17784
+    },
+    {
+     "subject": "fizika",
+     "topics": 350,
+     "per_topic": 494,
+     "needed": 172900
+    },
+    {
+     "subject": "fransuz-tili",
+     "topics": 280,
+     "per_topic": 494,
+     "needed": 138320
+    },
+    {
+     "subject": "geografiya",
+     "topics": 229,
+     "per_topic": 494,
+     "needed": 113126
+    },
+    {
+     "subject": "huquq",
+     "topics": 86,
+     "per_topic": 494,
+     "needed": 42484
+    },
+    {
+     "subject": "informatika",
+     "topics": 131,
+     "per_topic": 494,
+     "needed": 64714
+    },
+    {
+     "subject": "ingliz-tili",
+     "topics": 289,
+     "per_topic": 494,
+     "needed": 142766
+    },
+    {
+     "subject": "iqtisod",
+     "topics": 58,
+     "per_topic": 494,
+     "needed": 28652
+    },
+    {
+     "subject": "jismoniy-tarbiya",
+     "topics": 148,
+     "per_topic": 494,
+     "needed": 73112
+    },
+    {
+     "subject": "kimyo",
+     "topics": 196,
+     "per_topic": 494,
+     "needed": 96824
+    },
+    {
+     "subject": "manaviyat-asoslari",
+     "topics": 36,
+     "per_topic": 494,
+     "needed": 17784
+    },
+    {
+     "subject": "matematika",
+     "topics": 451,
+     "per_topic": 494,
+     "needed": 222794
+    },
+    {
+     "subject": "milliy-istiqlol-goyasi",
+     "topics": 47,
+     "per_topic": 494,
+     "needed": 23218
+    },
+    {
+     "subject": "musiqa",
+     "topics": 89,
+     "per_topic": 494,
+     "needed": 43966
+    },
+    {
+     "subject": "nemis-tili",
+     "topics": 241,
+     "per_topic": 494,
+     "needed": 119054
+    },
+    {
+     "subject": "odobnoma",
+     "topics": 42,
+     "per_topic": 494,
+     "needed": 20748
+    },
+    {
+     "subject": "ona-tili",
+     "topics": 163,
+     "per_topic": 494,
+     "needed": 80522
+    },
+    {
+     "subject": "ozbek-tili",
+     "topics": 75,
+     "per_topic": 494,
+     "needed": 37050
+    },
+    {
+     "subject": "rus-tili",
+     "topics": 221,
+     "per_topic": 494,
+     "needed": 109174
+    },
+    {
+     "subject": "tabiatshunoslik",
+     "topics": 75,
+     "per_topic": 494,
+     "needed": 37050
+    },
+    {
+     "subject": "tabiiy-fanlar",
+     "topics": 21,
+     "per_topic": 494,
+     "needed": 10374
+    },
+    {
+     "subject": "tarbiya",
+     "topics": 92,
+     "per_topic": 494,
+     "needed": 45448
+    },
+    {
+     "subject": "tasviriy-sanat",
+     "topics": 100,
+     "per_topic": 494,
+     "needed": 49400
+    },
+    {
+     "subject": "texnologiya",
+     "topics": 174,
+     "per_topic": 494,
+     "needed": 85956
+    },
+    {
+     "subject": "vatan-tuygusi",
+     "topics": 29,
+     "per_topic": 494,
+     "needed": 14326
+    }
+   ]
+  },
+  {
+   "mode": "maximum",
+   "per_topic": 741,
+   "multiplier": 3,
+   "target_total": 3000000,
+   "topics": 4056,
+   "planned_total": 3005496,
+   "gap_to_target": 0,
+   "subjects": [
+    {
+     "subject": "adabiyot",
+     "topics": 34,
+     "per_topic": 741,
+     "needed": 25194
+    },
+    {
+     "subject": "astronomiya",
+     "topics": 22,
+     "per_topic": 741,
+     "needed": 16302
+    },
+    {
+     "subject": "biologiya",
+     "topics": 246,
+     "per_topic": 741,
+     "needed": 182286
+    },
+    {
+     "subject": "chaqiruv-tayyorgarligi",
+     "topics": 69,
+     "per_topic": 741,
+     "needed": 51129
+    },
+    {
+     "subject": "chizmachilik",
+     "topics": 26,
+     "per_topic": 741,
+     "needed": 19266
+    },
+    {
+     "subject": "dunyo-dinlari-tarixi",
+     "topics": 36,
+     "per_topic": 741,
+     "needed": 26676
+    },
+    {
+     "subject": "fizika",
+     "topics": 350,
+     "per_topic": 741,
+     "needed": 259350
+    },
+    {
+     "subject": "fransuz-tili",
+     "topics": 280,
+     "per_topic": 741,
+     "needed": 207480
+    },
+    {
+     "subject": "geografiya",
+     "topics": 229,
+     "per_topic": 741,
+     "needed": 169689
+    },
+    {
+     "subject": "huquq",
+     "topics": 86,
+     "per_topic": 741,
+     "needed": 63726
+    },
+    {
+     "subject": "informatika",
+     "topics": 131,
+     "per_topic": 741,
+     "needed": 97071
+    },
+    {
+     "subject": "ingliz-tili",
+     "topics": 289,
+     "per_topic": 741,
+     "needed": 214149
+    },
+    {
+     "subject": "iqtisod",
+     "topics": 58,
+     "per_topic": 741,
+     "needed": 42978
+    },
+    {
+     "subject": "jismoniy-tarbiya",
+     "topics": 148,
+     "per_topic": 741,
+     "needed": 109668
+    },
+    {
+     "subject": "kimyo",
+     "topics": 196,
+     "per_topic": 741,
+     "needed": 145236
+    },
+    {
+     "subject": "manaviyat-asoslari",
+     "topics": 36,
+     "per_topic": 741,
+     "needed": 26676
+    },
+    {
+     "subject": "matematika",
+     "topics": 451,
+     "per_topic": 741,
+     "needed": 334191
+    },
+    {
+     "subject": "milliy-istiqlol-goyasi",
+     "topics": 47,
+     "per_topic": 741,
+     "needed": 34827
+    },
+    {
+     "subject": "musiqa",
+     "topics": 89,
+     "per_topic": 741,
+     "needed": 65949
+    },
+    {
+     "subject": "nemis-tili",
+     "topics": 241,
+     "per_topic": 741,
+     "needed": 178581
+    },
+    {
+     "subject": "odobnoma",
+     "topics": 42,
+     "per_topic": 741,
+     "needed": 31122
+    },
+    {
+     "subject": "ona-tili",
+     "topics": 163,
+     "per_topic": 741,
+     "needed": 120783
+    },
+    {
+     "subject": "ozbek-tili",
+     "topics": 75,
+     "per_topic": 741,
+     "needed": 55575
+    },
+    {
+     "subject": "rus-tili",
+     "topics": 221,
+     "per_topic": 741,
+     "needed": 163761
+    },
+    {
+     "subject": "tabiatshunoslik",
+     "topics": 75,
+     "per_topic": 741,
+     "needed": 55575
+    },
+    {
+     "subject": "tabiiy-fanlar",
+     "topics": 21,
+     "per_topic": 741,
+     "needed": 15561
+    },
+    {
+     "subject": "tarbiya",
+     "topics": 92,
+     "per_topic": 741,
+     "needed": 68172
+    },
+    {
+     "subject": "tasviriy-sanat",
+     "topics": 100,
+     "per_topic": 741,
+     "needed": 74100
+    },
+    {
+     "subject": "texnologiya",
+     "topics": 174,
+     "per_topic": 741,
+     "needed": 128934
+    },
+    {
+     "subject": "vatan-tuygusi",
+     "topics": 29,
+     "per_topic": 741,
+     "needed": 21489
+    }
+   ]
+  }
+ ]
+}

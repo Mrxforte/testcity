@@ -13,7 +13,12 @@ class PracticeInput(serializers.Serializer):
 
 class AssessmentInput(serializers.Serializer):
     ticket = serializers.CharField(max_length=4000)
-    answers = serializers.DictField(child=serializers.ChoiceField(choices=["A","B","C","D"]), max_length=20)
+    answers = serializers.DictField(child=serializers.ChoiceField(choices=["A", "B", "C", "D"]))
+
+    def validate_answers(self, value):
+        if len(value) > 20:
+            raise serializers.ValidationError("20 tadan ko'p javob yuborilmaydi")
+        return value
 
 @api_view(["POST"])
 @permission_classes([IsAuthenticated])
