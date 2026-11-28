@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "grade": 5,
+  "review_status": "CANDIDATE",
+  "verified_count": 0,
+  "source_file": "g5-natural-reasoning-v1-candidates.jsonl",
+  "candidate_rows": 200,
+  "distinct_question_texts": 200,
+  "competencies": {
+    "compare": 25,
+    "add": 25,
+    "divide": 25,
+    "remainder": 25,
+    "distributive": 25,
+    "movement": 25,
+    "perimeter": 25,
+    "purchase": 25
+  },
+  "source_book": "5-sinf-matematika-1-qism",
+  "source_kind": "topic",
+  "source_topic_count": 8,
+  "directions": [
+    "NUMBER",
+    "PRACTICE",
+    "GEOMETRY"
+  ],
+  "mechanical_recalculation": {
+    "checked": 200,
+    "failures": 0
+  },
+  "distractors": {
+    "three_per_question": true,
+    "all_options_unique": true,
+    "reason_per_wrong_option": true
+  },
+  "editorial_review": "PENDING",
+  "caveats": [
+    "Question correctness was independently recomputed from generated stems; pedagogical expertise and source linking need independent approval.",
+    "Short-answer numerical options are intended to be comparable, but a challenging choice can be numerically far for a valid cognitive misconception.",
+    "The file is a candidate bank, not an approved 100k release."
+  ],
+  "no_database": true
+}
