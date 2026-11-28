@@ -24,7 +24,7 @@ def require(pattern: str, question: str):
 
 def solve(q: str, skill: str) -> int:
     if skill == "compare":
-        return max(require(r"(\d+) va (\d+)", q))
+        return max(require(r"(\d+), (\d+), (\d+), (\d+)\.", q))
     if skill == "add":
         return sum(require(r"(\d+), (\d+), (\d+) ta kitob", q))
     if skill == "divide":
