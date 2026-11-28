@@ -23,6 +23,7 @@ from pathlib import Path
 
 from itemgen.bank_quality import quality_issues
 from itemgen.premium_quality import audit as premium_audit
+from itemgen.source_integrity import validate_school_filters
 
 GRADES = set(range(5, 12))
 MATCHING_ANSWER = re.compile(r"^1-[A-D],\s*2-[A-D],\s*3-[A-D],\s*4-[A-D]$")
@@ -135,6 +136,7 @@ def build(subject: str, source: Path, destination: Path, batch_size: int = 5000,
                     continue
                 if premium:
                     gate = premium_audit(row)
+                    gate["errors"].extend(validate_school_filters(row))
                     if gate["errors"]:
                         for issue in gate["errors"]:
                             rejection_counts["premium_" + issue] += 1
