@@ -1,0 +1,44 @@
+{
+  "type": "pilot_candidates",
+  "subject": "matematika",
+  "file": "pilot-5-11-candidates.jsonl",
+  "source": "content/matematika/generated/items.sample.jsonl",
+  "count": 60,
+  "grades": {
+    "5": 21,
+    "7": 12,
+    "9": 12,
+    "10": 9,
+    "11": 6
+  },
+  "unique_algorithms": [
+    "matematika-01",
+    "matematika-02",
+    "matematika-03",
+    "matematika-04",
+    "matematika-05",
+    "matematika-06",
+    "matematika-07",
+    "matematika-08",
+    "matematika-09",
+    "matematika-10",
+    "matematika-11",
+    "matematika-12",
+    "matematika-13",
+    "matematika-14",
+    "matematika-15",
+    "matematika-16",
+    "matematika-17",
+    "matematika-18",
+    "matematika-19",
+    "matematika-20"
+  ],
+  "quality_status": "CANDIDATE_NOT_EDITORIALLY_VERIFIED",
+  "database_used": false,
+  "notes": [
+    "Grades 1-4 excluded",
+    "No SQL/PostgreSQL import performed",
+    "Sample only; missing grade 6 and grade 8 in this pilot",
+    "Re-validate all answers before production usage"
+  ]
+}
