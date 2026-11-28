@@ -34,7 +34,7 @@
   ],
   "source_index_errors": 0,
   "duplicate_questions": 0,
-  "numeric_distractor_distance_warning_count": 106,
+  "numeric_distractor_distance_warning_count": 15,
   "qa": "CANDIDATE",
   "verified_count": 0,
   "editorial_review": "PENDING",
@@ -43,5 +43,9 @@
     "Arithmetic recomputation and option uniqueness checked during creation. Independent auditing code is included.",
     "Near-distractor distance warnings require per-skill review; not all distractors should be numerically nearby.",
     "Grade 5 pilot, not 1000 verified questions; no SQL used."
+  ],
+  "quality_upgrades": [
+    "All incorrect choices now include named arithmetic-error explanations.",
+    "Arithmetic-distance warning count reduced from 106 to 15; remaining items await editor review."
   ]
 }
