@@ -107,20 +107,25 @@ def load_all() -> None:
 
 
 def load_subject(subject: str) -> None:
-    """Import `itemgen.subjects.<subject>` so its decorators run."""
+    """Import the subject module (if any) and always add the structure shapes."""
     import importlib
 
     module = f"itemgen.subjects.{subject.replace('-', '_')}"
     try:
         importlib.import_module(module)
     except ModuleNotFoundError:
-        # No hand-written families: structure first (clean topics), facts as a fallback.
-        from itemgen import facts, matching, topics
+        pass
 
-        if topics.register_subject(subject):
-            facts.register_subject(subject)
-            matching.register_subject(subject)
-        elif not facts.register_subject(subject):
-            raise ValueError(
-                f"{subject}: na algoritm moduli, na mavzu/fakt topildi ? "
-                f"content/{subject} strukturasini tekshiring")
+    from itemgen import facts, matching, topics
+    from itemgen.matching import Pair
+
+    if topics.register_subject(subject):
+        facts.register_subject(subject)
+        # Facts are OCR-noisy; topic sentences give clean term-definition pairs.
+        extra = [Pair(name=term, statement=sentence, book="", page=1, grade=0)
+                 for term, sentence in topics.name_pairs(subject)]
+        matching.register_subject(subject, pairs=extra or None)
+    elif not facts.register_subject(subject) and not algorithms_for(subject):
+        raise ValueError(
+            f"{subject}: na algoritm moduli, na mavzu/fakt topildi ? "
+            f"content/{subject} strukturasini tekshiring")

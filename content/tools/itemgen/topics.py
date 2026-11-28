@@ -139,4 +139,42 @@ def register_subject(subject: str) -> int:
     return len(usable_pairs)
 
 
-__all__ = ["TopicText", "build_item", "register_subject", "sentences", "topics_for"]
+STOPWORDS = frozenset("""
+va bilan uchun ham ammo lekin yoki ya'ni bu shu o'sha har bir kabi singari keyin oldin
+edi ekan bo'lib bo'ladi bo'lgan qilib qilish mumkin kerak zarur juda eng ko'p kam
+ular uning buning shuning shu u bu men sen biz siz ularning o'z
+""".split())
+TERM = re.compile(r"[A-Za-z\u0400-\u04ff][A-Za-z\u0400-\u04ff'-]{3,}")
+
+
+def name_pairs(subject: str) -> list[tuple[str, str]]:
+    """(term, sentence) pairs from topic text: term must occur once in a clean sentence."""
+    pairs: list[tuple[str, str]] = []
+    seen: set[str] = set()
+    banned = ("chop etildi", "jamg'armasi", "nashriyot", "isbn", "muqova", "sahifalash")
+    for topic in topics_for(subject):
+        for sentence in sentences(topic):
+            if not sentence[:1].isupper() or not sentence.rstrip().endswith("."):
+                continue
+            words = sentence.split()
+            if not 8 <= len(words) <= 35:
+                continue
+            if any(marker in sentence.lower() for marker in banned):
+                continue
+            lowered = sentence.lower()
+            candidates = [word for word in TERM.findall(sentence)
+                          if len(word) >= 6 and word.lower() not in STOPWORDS
+                          and lowered.count(word.lower()) == 1]
+            candidates.sort(key=len, reverse=True)
+            if not candidates:
+                continue
+            term = candidates[0]
+            key = f"{term.lower()}|{sentence[:60].lower()}"
+            if key in seen:
+                continue
+            seen.add(key)
+            pairs.append((term, sentence))
+    return pairs
+
+
+__all__ = ["TopicText", "build_item", "name_pairs", "register_subject", "sentences", "topics_for"]
