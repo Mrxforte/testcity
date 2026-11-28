@@ -115,10 +115,11 @@ def load_subject(subject: str) -> None:
         importlib.import_module(module)
     except ModuleNotFoundError:
         # No hand-written families: structure first (clean topics), facts as a fallback.
-        from itemgen import facts, topics
+        from itemgen import facts, matching, topics
 
         if topics.register_subject(subject):
             facts.register_subject(subject)
+            matching.register_subject(subject)
         elif not facts.register_subject(subject):
             raise ValueError(
                 f"{subject}: na algoritm moduli, na mavzu/fakt topildi ? "
