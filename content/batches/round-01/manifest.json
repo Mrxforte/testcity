@@ -17,12 +17,13 @@
   ],
   "status": "CANDIDATE_GENERATION_STARTED",
   "verified_unique_count": 0,
-  "candidate_examples_in_existing_repo": 383,
+  "candidate_examples_in_existing_repo": 635,
   "candidate_sources": [
     "content/matematika/banks/g5-object-pilot-v1.jsonl",
     "content/matematika/banks/pilot-5-11-candidates.jsonl",
     "content/matematika/banks/g5-source-linked-v2-candidates.jsonl",
-    "content/matematika/banks/g5-matching-pilot-v1-candidates.jsonl"
+    "content/matematika/banks/g5-matching-pilot-v1-candidates.jsonl",
+    "content/matematika/banks/g5-fractions-decimals-v1-candidates.jsonl"
   ],
   "note": "183 distinct question texts across two pilots inspected as of 2026-11-28; these are not verified and are not a production 100k batch.",
   "shard_target": 5000,
@@ -48,10 +49,11 @@
   ],
   "no_sql": true,
   "server_not_used": true,
-  "new_items_in_this_step": 200,
+  "new_items_in_this_step": 252,
   "new_candidate_files": [
     "content/matematika/banks/g5-source-linked-v2-candidates.jsonl",
-    "content/matematika/banks/g5-matching-pilot-v1-candidates.jsonl"
+    "content/matematika/banks/g5-matching-pilot-v1-candidates.jsonl",
+    "content/matematika/banks/g5-fractions-decimals-v1-candidates.jsonl"
   ],
   "quality_status": {
     "source_linked_v2": {
@@ -67,13 +69,21 @@
       "matching_answers_rechecked": 24,
       "wrong_mapping_explained": true
     },
-    "verified_editorial_count": 0
+    "verified_editorial_count": 0,
+    "fractions_decimals_v1": {
+      "count": 252,
+      "algorithm_families": 7,
+      "independently_recalculated_answers": 252,
+      "answer_failures": 0,
+      "editorial_verified": 0
+    }
   },
   "independently_verified_unique_count": 0,
   "remaining_to_first_100k_verified": 100000,
   "notes": [
-    "200 new CANDIDATE rows added in current step; all are not yet independently editorially VERIFIED.",
-    "Existing candidate repo total now 383 text-distinct questions across 4 files, not a production release.",
-    "No SQL or live server changes."
-  ]
+    "452 new candidate test questions created across current round: 176 algebra/geometry, 24 matching, 252 fractions/decimals.",
+    "635 unique question texts in five pilot files (not a VERIFIED 100k bank).",
+    "No SQL, Django ORM or server changes."
+  ],
+  "total_new_candidates_since_round_start": 452
 }
