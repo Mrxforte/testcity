@@ -114,10 +114,12 @@ def load_subject(subject: str) -> None:
     try:
         importlib.import_module(module)
     except ModuleNotFoundError:
-        # No hand-written families: fall back to the generic fact-based builder.
-        from itemgen import facts
+        # No hand-written families: structure first (clean topics), facts as a fallback.
+        from itemgen import facts, topics
 
-        if not facts.register_subject(subject):
+        if topics.register_subject(subject):
+            facts.register_subject(subject)
+        elif not facts.register_subject(subject):
             raise ValueError(
-                f"{subject}: na algoritm moduli, na foydali fakt topildi ? "
-                f"content/{subject} faktlarini tekshiring")
+                f"{subject}: na algoritm moduli, na mavzu/fakt topildi ? "
+                f"content/{subject} strukturasini tekshiring")
