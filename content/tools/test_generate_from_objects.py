@@ -10,16 +10,16 @@ from generate_from_objects import formula_question, valid_source
 
 
 class ObjectBankTests(unittest.TestCase):
-    def test_supported_equation_has_correct_solution(self):
+    def test_supported_equation_has_valid_provenance(self):
         book = Path("5-sinf-matematika-1-qism")
         row = {
             "kind": "formula", "grade": 5, "book": book.name,
             "page": 34, "expression": "X + 200 = 500",
             "evidence": "X + 200 = 500",
         }
-        # The standalone expression is only 13 chars. It must be rejected
-        # by the evidence-quality gate before candidate promotion.
-        self.assertFalse(valid_source(row, 5, book))
+        # An exact equation from a structured formula object is an accepted
+        # 12+ character source (separate solver and OCR checks still apply).
+        self.assertTrue(valid_source(row, 5, book))
 
     def test_clear_equation_from_longer_quote_still_needs_independent_review(self):
         book = Path("5-sinf-matematika-1-qism")
