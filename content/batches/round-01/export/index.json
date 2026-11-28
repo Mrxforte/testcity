@@ -1,0 +1,23 @@
+{
+ "batch": "1",
+ "subjects": 2,
+ "items": 10363,
+ "duplicates_dropped": 2899,
+ "created_at": "2026-11-29T06:28:59+00:00",
+ "files": [
+  {
+   "subject": "fizika",
+   "items": 5533,
+   "duplicates_dropped": 0,
+   "json": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\batches\\round-01\\export\\fizika.json",
+   "jsonl": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\batches\\round-01\\export\\fizika.jsonl"
+  },
+  {
+   "subject": "matematika",
+   "items": 4830,
+   "duplicates_dropped": 2899,
+   "json": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\batches\\round-01\\export\\matematika.json",
+   "jsonl": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\batches\\round-01\\export\\matematika.jsonl"
+  }
+ ]
+}

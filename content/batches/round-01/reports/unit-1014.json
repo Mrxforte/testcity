@@ -1,0 +1,33 @@
+{
+ "batch": "1",
+ "unit": 1014,
+ "round": 67,
+ "subject": "fizika",
+ "algorithm": "fizika-7-04",
+ "unit_size": 42,
+ "attempts": 101,
+ "generated": 101,
+ "verified": 42,
+ "rejected": 59,
+ "new_keys": 42,
+ "reasons": {
+  "duplicate-text": 59
+ },
+ "topics": [
+  "Og‘irlik kuchi"
+ ],
+ "books": [
+  "7-sinf_Fizika"
+ ],
+ "directions": {
+  "CALCULATION": 42
+ },
+ "gap": false,
+ "duration_s": 1.4,
+ "created_at": "2026-11-29T05:42:35+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1014.jsonl",
+  "rejected": "round-01\\rejected\\unit-1014.jsonl",
+  "report": "round-01\\reports\\unit-1014.json"
+ }
+}

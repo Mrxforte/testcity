@@ -1,0 +1,35 @@
+{
+ "batch": "1",
+ "unit": 903,
+ "round": 150,
+ "subject": "matematika",
+ "algorithm": "matematika-28",
+ "unit_size": 42,
+ "attempts": 168,
+ "generated": 168,
+ "verified": 11,
+ "rejected": 157,
+ "new_keys": 11,
+ "reasons": {
+  "builder": 6,
+  "duplicate-key": 21,
+  "duplicate-text": 130
+ },
+ "topics": [
+  "To'g'ri burchakli parallelepiped va kub hajmi"
+ ],
+ "books": [
+  "5-sinf-matematika-2-qism"
+ ],
+ "directions": {
+  "GEOMETRY": 11
+ },
+ "gap": false,
+ "duration_s": 1.4,
+ "created_at": "2026-11-29T05:29:42+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-0903.jsonl",
+  "rejected": "round-01\\rejected\\unit-0903.jsonl",
+  "report": "round-01\\reports\\unit-0903.json"
+ }
+}

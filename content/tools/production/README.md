@@ -6,6 +6,7 @@ python -m content.tools.production run --batch 1         # N ta bajarish birligi
 python -m content.tools.production resume                # checkpointdagi keyingi birlikdan davom
 python -m content.tools.production audit                 # shard butunligi + mavzu qamrovi
 python -m content.tools.production run-all               # to'xtash shartigacha birliklarni aylantirish
+python -m content.tools.production export --batch 1      # export/<fan>.json + export/banks/<kitob>.ndjson.xz
 python -m content.tools.production approve --batch 1 --file approvals.json --approver "ism"
 ```
 
@@ -36,12 +37,38 @@ content/batches/
     rejected/unit-0000.jsonl       # rad etilganlar + sabab
     reports/unit-0000.json         # birlik hisoboti (davomiylik, sabablar, mavzular)
     approvals.json                 # muharrir tasdig'i (faqat `approve` yozadi)
+    export/matematika.json         # fan bo'yicha bank (verified, dublikatsiz)
+    export/nemis-tili.json         # har bir fan uchun alohida fayl
+    export/index.json              # fanlar, sonlar, fayl yo'llari
+    export/banks/7-sinf_Fizika.ndjson.xz   # server uchun: kitob = bitta arxiv
+    export/banks/manifest.json             # count / raw_sha256 / archive_bytes
     shards/matematika-05/shard-0001.jsonl.xz
     audit.json                     # audit natijasi
 ```
 
 `content/bank_schedule_30.json` ? 30 round x 100 000, shard 5 000, round ichida 20
 shard; CLI batch hech qanday sonni o'zi o'ylamaydi, shu rejadan oladi.
+
+**Fan tartibi:** `plan.codes` fan bo'yicha bloklab yoziladi. Bir fanning
+oilalari tugasa (`coverage.gap`), `run-all` o'sha birliklarni tashlab, rejadagi
+keyingi fanning oilalariga o'tadi — shu bilan "bir fanni tugatib, keyingisiga
+o'tish" alohida rejim talab qilmaydi. Yangi fan rejaga faqat kod qo'shish bilan
+kiradi (`plan.json` dagi mavjud kodlar o'z joyida qoladi).
+
+**Bank eksporti:** `export` verified candidate'larni matn bo'yicha dublikatlardan
+tozalab, ikki ko'rinishda yozadi (atomik, generatsiya ketayotganda ham yarim
+fayl qolmaydi):
+
+- **Fan ko'rinishi** (muharrir uchun) — `export/<fan>.json` (massiv),
+  `export/<fan>.jsonl` (qatorlar), `export/index.json` (sonlar, yo'llar).
+- **Kitob ko'rinishi** (serverga yuklash uchun) — `export/banks/<kitob>.ndjson.xz`
+  va `export/banks/manifest.json` (`count`, `raw_bytes`, `raw_sha256`,
+  `archive_bytes`). Tarix banklari (`content/tarix/banks/`) bilan bir xil shakl:
+  importchi arxivni **ochmasdan** oqim bilan o'qiydi
+  (`application.assessment.item_import.read_jsonl` `.xz` ni qo'llaydi), shuning
+  uchun bir kitob = bitta arxiv, xotirada faqat bitta batch turadi.
+
+`--layout subject|book|both` bilan tanlanadi (default: `both`).
 
 **Shard tartibi:** fan + sinf papkasi (`shards/matematika-05/`), ichida qatorlar
 kitob va sahifa bo'yicha tartiblangan. Shunday qilib 5-sinf matematikasi bir

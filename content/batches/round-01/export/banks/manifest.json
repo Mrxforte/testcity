@@ -1,0 +1,41 @@
+{
+ "batch": "1",
+ "books": [
+  {
+   "folder": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "subject": "matematika",
+   "prefix": "5",
+   "count": 1366,
+   "raw_bytes": 1658496,
+   "raw_sha256": "2d0bed45e4768dbd5a980c8398d06af52e16bf7a47f082cf5c98d2dca885f1d4",
+   "archive": "5-sinf-matematika-1-qism.ndjson.xz",
+   "archive_bytes": 50904
+  },
+  {
+   "folder": "5-sinf-matematika-2-qism",
+   "grade": 5,
+   "subject": "matematika",
+   "prefix": "5",
+   "count": 3464,
+   "raw_bytes": 4838847,
+   "raw_sha256": "5d05a63d144a159203000c401094b77496d78629acd283ce88f9b90042b7b91e",
+   "archive": "5-sinf-matematika-2-qism.ndjson.xz",
+   "archive_bytes": 143128
+  },
+  {
+   "folder": "7-sinf_Fizika",
+   "grade": 7,
+   "subject": "fizika",
+   "prefix": "7",
+   "count": 5533,
+   "raw_bytes": 7616711,
+   "raw_sha256": "8226fa1835c416f7a97d31a3dde4d14286843e44620080584aec9fb385cc95ef",
+   "archive": "7-sinf_Fizika.ndjson.xz",
+   "archive_bytes": 281632
+  }
+ ],
+ "count": 10363,
+ "created_at": "2026-11-29T06:27:35+00:00",
+ "layout": "books/<book>.ndjson.xz"
+}

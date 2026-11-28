@@ -4,40 +4,41 @@
  "batch_target": 100000,
  "batch_total": 30,
  "target_total": 3000000,
- "current_subject": "matematika",
+ "current_subject": "fizika",
  "current_grade": 5,
- "current_book": "5-sinf-matematika-2-qism",
- "current_topic": "To'g'ri burchakli parallelepiped va kub hajmi",
+ "current_book": "7-sinf_Fizika",
+ "current_topic": "Tabiatda energiyaning saqlanishi. Foydali ish koeffitsiyenti",
  "last_completed_execution_unit": {
-  "unit": 9,
-  "algorithm": "matematika-28",
-  "subject": "matematika",
-  "verified": 42,
-  "rejected": 8,
-  "finished_at": "2026-11-28T12:25:39+00:00"
+  "unit": 1304,
+  "algorithm": "fizika-7-09",
+  "subject": "fizika",
+  "verified": 15,
+  "rejected": 153,
+  "finished_at": "2026-11-29T05:55:56+00:00"
  },
  "next_execution_unit": {
-  "unit": 10,
-  "algorithm": "matematika-29",
+  "unit": 1311,
+  "algorithm": "fizika-7-01",
   "command": "python -m content.tools.production run --batch 1"
  },
- "candidate_count": 559,
- "verified_count": 420,
+ "candidate_count": 69818,
+ "verified_count": 13262,
  "approved_count": 0,
  "released_count": 0,
  "target_counted": 0,
  "last_successful_commit": "999a35f",
  "status": "IN_PROGRESS",
  "blockers": [
-  "release gate: 420 verified candidates await editorial approval (content/batches/batch-1/approvals.json)"
+  "release gate: 13262 verified candidates await editorial approval (content/batches/round-01/approvals.json)"
  ],
  "shard": {
   "size": 5000,
   "per_batch": 20
  },
- "updated_at": "2026-11-28T12:26:20+00:00",
+ "updated_at": "2026-11-29T05:58:22+00:00",
  "subjects": [
-  "matematika"
+  "matematika",
+  "fizika"
  ],
  "gate": "APPROVAL_REQUIRED",
  "round": "round-01"

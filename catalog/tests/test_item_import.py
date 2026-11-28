@@ -30,12 +30,27 @@ def sample_item(**overrides):
         "difficulty": "easy",
         "topic": "5-sinf-matematika-2-qism",
         "tags": ["eq=5*(x-1)+4=3*x"],
+        "distractor_analysis": {"3/2": "noto'g'ri model: (x+1)/2"},
     }
     item.update(overrides)
     return item
 
 
 class ItemMappingTests(SimpleTestCase):
+    def test_read_jsonl_streams_xz_archives(self):
+        import lzma
+        from tempfile import TemporaryDirectory as TmpDir
+
+        with TmpDir() as folder:
+            archive = Path(folder) / "7-sinf_Fizika.ndjson.xz"
+            with lzma.open(archive, "wt", encoding="utf-8") as handle:
+                for index in range(3):
+                    handle.write(json.dumps(sample_item(algorithm=f"fizika-{index}"),
+                                            ensure_ascii=False) + "\n")
+            rows = list(item_import.read_jsonl(archive))
+        self.assertEqual(3, len(rows))
+        self.assertEqual("fizika-2", rows[2]["algorithm"])
+
     def test_item_key_is_stable_and_option_sensitive(self):
         first = item_import.item_key(sample_item())
         again = item_import.item_key(sample_item())
@@ -57,6 +72,7 @@ class ItemMappingTests(SimpleTestCase):
         self.assertEqual(5, row["grade"])
         self.assertEqual("EASY", row["difficulty"])
         self.assertEqual("5-sinf-matematika-2-qism — 94-bet", row["source_citation"])
+        self.assertEqual({"3/2": "noto'g'ri model: (x+1)/2"}, row["distractor_analysis"])
         self.assertEqual("itemgen-v1", row["generation_model"])
         self.assertEqual("matematika-01", row["generation_config"]["algorithm"])
         self.assertIn("5-sinf-matematika-2-qism", row["tags"])

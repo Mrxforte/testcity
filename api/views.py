@@ -543,12 +543,19 @@ class QuizGenerationViewSet(viewsets.ViewSet):
             wt.error_count += 1
             wt.save()
 
+        # Wrong answers get the reason for the option the user actually picked.
+        chosen_reason = ""
+        if not is_correct:
+            analysis = question.distractor_analysis or {}
+            chosen_reason = str(analysis.get(selected_option) or "")
+
         return Response({
             "is_correct": is_correct,
             "correct_option": question.correct_option,
             "explanation": question.explanation,
             "short_explanation": question.short_explanation,
-            "source_citation": question.source_citation
+            "source_citation": question.source_citation,
+            "selected_reason": chosen_reason
         })
 
     @action(detail=True, methods=['post'])

@@ -101,12 +101,34 @@ def next_unit_index(batch: Any, plan: dict, limit: int | None = None) -> int | N
         index += 1
 
 
+def next_runnable_index(batch: Any, plan: dict, max_steps: int = 10_000) -> int | None:
+    """Next unit whose algorithm still has source room (`gap` codes are skipped).
+
+    `run-all` skips exhausted algorithms while it loops; the checkpoint should
+    point at the same unit, otherwise it reports a finished subject as "next".
+    """
+    codes = plan.get("codes") or []
+    index = next_unit_index(batch, plan)
+    if not codes or index is None:
+        return index
+    coverage = load_coverage(batch).get("algorithms") or {}
+    for _ in range(max_steps):
+        code = str(codes[index % len(codes)]["code"])
+        if not coverage.get(code, {}).get("gap"):
+            return index
+        index += 1
+        while unit_files(batch, index)["report"].exists():
+            index += 1
+    return None
+
+
 def seed_existing(batch: Any) -> DuplicateFilter:
     """Textual/structural duplicate filter seeded from every batch's candidates."""
     duplicates = DuplicateFilter()
     root = state_module.BATCHES
     if root.exists():
-        for candidates in sorted(root.glob("batch-*/candidates/unit-*.jsonl")):
+        # Round directories are named `round-01`, `round-pilot`, ... (see state.round_dir_name).
+        for candidates in sorted(root.glob("*/candidates/unit-*.jsonl")):
             duplicates.load_jsonl(candidates)
     _ = batch
     return duplicates
@@ -263,6 +285,7 @@ __all__ = [
     "ensure_plan",
     "load_candidates",
     "load_rejected",
+    "next_runnable_index",
     "next_unit_index",
     "pending_units",
     "run_unit",

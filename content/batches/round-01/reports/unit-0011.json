@@ -1,0 +1,33 @@
+{
+ "batch": "1",
+ "unit": 11,
+ "round": 1,
+ "subject": "matematika",
+ "algorithm": "matematika-30",
+ "unit_size": 42,
+ "attempts": 45,
+ "generated": 45,
+ "verified": 42,
+ "rejected": 3,
+ "new_keys": 42,
+ "reasons": {
+  "duplicate-text": 3
+ },
+ "topics": [
+  "Ko'pburchak perimetri"
+ ],
+ "books": [
+  "5-sinf-matematika-1-qism"
+ ],
+ "directions": {
+  "GEOMETRY": 42
+ },
+ "gap": false,
+ "duration_s": 2.6,
+ "created_at": "2026-11-29T05:10:19+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-0011.jsonl",
+  "rejected": "round-01\\rejected\\unit-0011.jsonl",
+  "report": "round-01\\reports\\unit-0011.json"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "batch": "1",
+ "unit": 1108,
+ "round": 73,
+ "subject": "fizika",
+ "algorithm": "fizika-7-08",
+ "unit_size": 42,
+ "attempts": 77,
+ "generated": 77,
+ "verified": 42,
+ "rejected": 35,
+ "new_keys": 42,
+ "reasons": {
+  "duplicate-text": 35
+ },
+ "topics": [
+  "Potensial energiya"
+ ],
+ "books": [
+  "7-sinf_Fizika"
+ ],
+ "directions": {
+  "CALCULATION": 42
+ },
+ "gap": false,
+ "duration_s": 0.9,
+ "created_at": "2026-11-29T05:46:23+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1108.jsonl",
+  "rejected": "round-01\\rejected\\unit-1108.jsonl",
+  "report": "round-01\\reports\\unit-1108.json"
+ }
+}

@@ -12,6 +12,10 @@ only writes the *next* shard, so an approved shard can never be rewritten.
 from __future__ import annotations
 
 import hashlib
+import json
+import lzma
+import os
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -20,7 +24,7 @@ from .engine import load_candidates
 from .keys import item_key
 from . import state as state_module
 from .state import BATCH_TARGET, batch_dir, load_manifest, now, save_manifest
-from .storage import read_xz_shard, write_xz_shard
+from .storage import read_xz_shard, write_json_atomic, write_jsonl_atomic, write_xz_shard
 
 
 def shard_dir(batch, group: str | None = None) -> Path:
@@ -181,6 +185,144 @@ def package(batch, *, shard_size: int | None = None, allow_partial: bool = False
     }
 
 
+def _with_analysis(rows: list[dict]) -> list[dict]:
+    """Attach `option text -> why it is wrong` so a wrong answer can be explained."""
+    from itemgen.curriculum import distractor_analysis
+    from itemgen.registry import load_subject
+
+    enriched: list[dict] = []
+    loaded: set[str] = set()
+    for row in rows:
+        subject = str(row.get("subject") or "")
+        if subject and subject not in loaded:
+            load_subject(subject)
+            loaded.add(subject)
+        if row.get("distractor_analysis"):
+            enriched.append(row)
+            continue
+        options = {str(option) for option in row.get("options") or ()}
+        analysis = {text: reason for text, reason in distractor_analysis(row).items()
+                    if text in options}
+        enriched.append({**row, "distractor_analysis": analysis} if analysis else row)
+    return enriched
+
+
+def _unique_rows(rows: list[dict]) -> tuple[list[dict], int]:
+    """Drop repeated question texts (and keys) that earlier runs let through."""
+    seen_text: set[str] = set()
+    seen_key: set[str] = set()
+    kept: list[dict] = []
+    dropped = 0
+    for row in rows:
+        key = item_key(row)
+        text = str(row.get("question") or "").strip()
+        if not text or key in seen_key or text in seen_text:
+            dropped += 1
+            continue
+        seen_key.add(key)
+        seen_text.add(text)
+        kept.append(row)
+    kept.sort(key=_sort_key)
+    return kept, dropped
+
+
+def export_bank(batch, out_dir: Path | None = None) -> dict:
+    """Reviewer-facing bank: one `<fan>.json` + `<fan>.jsonl` per subject.
+
+    Verified candidates are grouped by subject, deduplicated and sorted by
+    book/page, so an editor opens exactly one file per subject instead of
+    scanning the per-unit working files.
+    """
+    target = Path(out_dir) if out_dir else batch_dir(batch) / "export"
+    target.mkdir(parents=True, exist_ok=True)
+    grouped: dict[str, list[dict]] = {}
+    for row in load_candidates(batch):
+        grouped.setdefault(str(row.get("subject") or "noma-lum"), []).append(row)
+    files: list[dict] = []
+    total = 0
+    dropped_total = 0
+    for subject, rows in sorted(grouped.items()):
+        unique, dropped = _unique_rows(rows)
+        unique = _with_analysis(unique)
+        json_path = target / f"{subject}.json"
+        jsonl_path = target / f"{subject}.jsonl"
+        write_json_atomic(json_path, unique)
+        write_jsonl_atomic(jsonl_path, unique)
+        total += len(unique)
+        dropped_total += dropped
+        files.append({"subject": subject, "items": len(unique),
+                      "duplicates_dropped": dropped,
+                      "json": str(json_path), "jsonl": str(jsonl_path)})
+    index = {"batch": batch, "subjects": len(files), "items": total,
+             "duplicates_dropped": dropped_total, "created_at": now(), "files": files}
+    write_json_atomic(target / "index.json", index)
+    return {**index, "out_dir": str(target)}
+
+
+def export_book_banks(batch, out_dir: Path | None = None) -> dict:
+    """Server-load layout: one `<book>.ndjson.xz` + `manifest.json` per batch.
+
+    Same shape the history banks already use (`content/tarix/banks`): a book per
+    archive, rows as NDJSON, compressed with xz, and a manifest that records the
+    raw byte count, the raw sha256 and the archive size. The importer can stream
+    one book at a time instead of loading a multi-gigabyte JSON array.
+    """
+    target = Path(out_dir) if out_dir else batch_dir(batch) / "export" / "banks"
+    target.mkdir(parents=True, exist_ok=True)
+    grouped: dict[str, list[dict]] = {}
+    for row in load_candidates(batch):
+        book = str((row.get("evidence") or {}).get("book") or "noma-lum")
+        grouped.setdefault(book, []).append(row)
+
+    books: list[dict] = []
+    files: list[dict] = []
+    total = 0
+    for book, rows in sorted(grouped.items()):
+        unique, dropped = _unique_rows(rows)
+        unique = _with_analysis(unique)
+        path = target / f"{book}.ndjson.xz"
+        raw_bytes = 0
+        digest = hashlib.sha256()
+        handle = tempfile.NamedTemporaryFile("wb", dir=target, prefix=path.name,
+                                             suffix=".tmp", delete=False)
+        try:
+            with lzma.open(handle, "wt", encoding="utf-8", preset=6) as stream:
+                for row in unique:
+                    line = json.dumps(row, ensure_ascii=False) + "\n"
+                    stream.write(line)
+                    payload = line.encode("utf-8")
+                    digest.update(payload)
+                    raw_bytes += len(payload)
+            handle.flush()
+            os.fsync(handle.fileno())
+        finally:
+            handle.close()
+        os.replace(handle.name, path)
+
+        grades = sorted({int(row.get("grade") or 0) for row in unique} - {0})
+        subjects = sorted({str(row.get("subject") or "") for row in unique} - {""})
+        entry = {
+            "folder": book,
+            "grade": grades[0] if len(grades) == 1 else 0,
+            "subject": subjects[0] if len(subjects) == 1 else ",".join(subjects),
+            "prefix": book.split("-")[0],
+            "count": len(unique),
+            "raw_bytes": raw_bytes,
+            "raw_sha256": digest.hexdigest(),
+            "archive": path.name,
+            "archive_bytes": path.stat().st_size,
+        }
+        books.append(entry)
+        files.append({**entry, "path": str(path), "duplicates_dropped": dropped})
+        total += len(unique)
+
+    manifest = {"batch": batch, "books": books, "count": total,
+                "created_at": now(), "layout": "books/<book>.ndjson.xz"}
+    write_json_atomic(target / "manifest.json", manifest)
+    return {"batch": batch, "books": len(books), "items": total,
+            "out_dir": str(target), "files": files}
+
+
 def shard_summary(batch) -> dict[str, Any]:
     manifest = load_manifest(batch)
     files = sorted(shard_dir(batch).rglob("shard-*.jsonl.xz"))
@@ -195,5 +337,5 @@ def shard_summary(batch) -> dict[str, Any]:
             "target": manifest.get("target", BATCH_TARGET)}
 
 
-__all__ = ["group_key", "package", "pending_approved", "release_payload", "shard_dir",
-           "shard_summary", "shipped_keys"]
+__all__ = ["export_bank", "export_book_banks", "group_key", "package", "pending_approved",
+           "release_payload", "shard_dir", "shard_summary", "shipped_keys"]

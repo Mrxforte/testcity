@@ -1,0 +1,35 @@
+{
+ "batch": "1",
+ "unit": 103,
+ "round": 17,
+ "subject": "matematika",
+ "algorithm": "matematika-26",
+ "unit_size": 42,
+ "attempts": 168,
+ "generated": 168,
+ "verified": 21,
+ "rejected": 147,
+ "new_keys": 21,
+ "reasons": {
+  "builder": 1,
+  "duplicate-key": 8,
+  "duplicate-text": 138
+ },
+ "topics": [
+  "To'g'ri to'rtburchakning yuzi"
+ ],
+ "books": [
+  "5-sinf-matematika-1-qism"
+ ],
+ "directions": {
+  "GEOMETRY": 21
+ },
+ "gap": false,
+ "duration_s": 2.5,
+ "created_at": "2026-11-29T05:16:28+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-0103.jsonl",
+  "rejected": "round-01\\rejected\\unit-0103.jsonl",
+  "report": "round-01\\reports\\unit-0103.json"
+ }
+}

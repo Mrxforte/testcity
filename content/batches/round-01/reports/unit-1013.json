@@ -1,0 +1,33 @@
+{
+ "batch": "1",
+ "unit": 1013,
+ "round": 67,
+ "subject": "fizika",
+ "algorithm": "fizika-7-03",
+ "unit_size": 42,
+ "attempts": 168,
+ "generated": 168,
+ "verified": 40,
+ "rejected": 128,
+ "new_keys": 40,
+ "reasons": {
+  "duplicate-text": 128
+ },
+ "topics": [
+  "Jismlarning erkin tushishi"
+ ],
+ "books": [
+  "7-sinf_Fizika"
+ ],
+ "directions": {
+  "CALCULATION": 40
+ },
+ "gap": false,
+ "duration_s": 1.2,
+ "created_at": "2026-11-29T05:42:30+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1013.jsonl",
+  "rejected": "round-01\\rejected\\unit-1013.jsonl",
+  "report": "round-01\\reports\\unit-1013.json"
+ }
+}

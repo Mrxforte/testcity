@@ -54,6 +54,101 @@ class KeyTests(SimpleTestCase):
         self.assertEqual(app_key(row), item_key(row))
 
 
+class SeedTests(SimpleTestCase):
+    def test_seed_filter_reads_round_directories(self):
+        with TemporaryBatches() as batches:
+            for round_name in ("round-01", "round-pilot"):
+                path = batches.root / round_name / "candidates" / "unit-0000.jsonl"
+                path.parent.mkdir(parents=True)
+                storage.write_jsonl_atomic(path, [{
+                    "subject": "matematika", "algorithm": "matematika-25",
+                    "question": f"{round_name} dan savol", "answer": "1",
+                }])
+            self.assertEqual(len(engine.seed_existing("1")), 2)
+
+
+class ExportTests(SimpleTestCase):
+    def test_export_writes_one_json_file_per_subject(self):
+        with TemporaryBatches() as batches:
+            plan = engine.ensure_plan("1", ["matematika"], unit_size=3, shard_size=3)
+            engine.run_unit("1", 0, plan, KeyIndex())
+            candidates = batches.root / "round-01" / "candidates" / "unit-0000.jsonl"
+            rows = [json.loads(line) for line in candidates.read_text(encoding="utf-8").splitlines() if line]
+            storage.write_jsonl_atomic(candidates, rows + rows[:1])
+
+            report = packaging.export_bank("1")
+
+            self.assertEqual(report["subjects"], 1)
+            self.assertEqual(report["duplicates_dropped"], 1)
+            bank = json.loads((batches.root / "round-01" / "export" / "matematika.json")
+                              .read_text(encoding="utf-8"))
+            self.assertEqual(len(bank), report["items"])
+            self.assertEqual(len({row["question"] for row in bank}), len(bank))
+            analysis = bank[0].get("distractor_analysis") or {}
+            self.assertTrue(analysis, "noto'g'ri variant izohlari eksportga tushmadi")
+            wrong_option = next(option for index, option in enumerate(bank[0]["options"])
+                                if index != bank[0]["answer_index"])
+            self.assertIn(wrong_option, analysis)
+
+    def test_export_writes_one_ndjson_archive_per_book(self):
+        with TemporaryBatches() as batches:
+            plan = engine.ensure_plan("1", ["matematika"], unit_size=3, shard_size=3)
+            engine.run_unit("1", 0, plan, KeyIndex())
+
+            report = packaging.export_book_banks("1")
+
+            self.assertEqual(report["books"], 1)
+            archive = Path(report["files"][0]["path"])
+            self.assertTrue(archive.exists())
+            self.assertTrue(archive.name.endswith(".ndjson.xz"))
+            rows = list(storage.read_xz_shard(archive))
+            self.assertEqual(len(rows), report["items"])
+            manifest = json.loads((archive.parent / "manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual(manifest["books"][0]["count"], report["items"])
+            self.assertEqual(manifest["books"][0]["archive_bytes"], archive.stat().st_size)
+            self.assertEqual(manifest["books"][0]["raw_sha256"],
+                             report["files"][0]["raw_sha256"])
+            _ = batches
+
+
+class ResumePointTests(SimpleTestCase):
+    def test_next_runnable_index_skips_exhausted_algorithms(self):
+        with TemporaryBatches():
+            plan = {"batch": "1", "unit_size": 3, "shard_size": 3,
+                    "codes": [{"code": "a-1", "subject": "a"},
+                              {"code": "a-2", "subject": "a"}]}
+            state_module.save_plan("1", plan)
+            state_module.save_coverage("1", {"algorithms": {"a-1": {"gap": True}}, "gaps": []})
+            self.assertEqual(engine.next_runnable_index("1", plan), 1)
+
+
+class PinnedFamilyTests(SimpleTestCase):
+    def test_fizika_grade7_families_are_pinned_and_verifiable(self):
+        from itemgen.registry import algorithms_for, load_subject
+        from itemgen.rng import rng_for
+
+        load_subject("fizika")
+        codes = engine.algorithm_codes("fizika")
+        self.assertTrue(codes)
+        self.assertTrue(all(code.startswith("fizika-7-") for code in codes), codes)
+        catalog = {entry.code: entry for entry in algorithms_for("fizika")}
+        validators = {name: entry.validator for name, entry in catalog.items() if entry.validator}
+        for code in codes:
+            passed = False
+            for seed in range(5):
+                try:
+                    item = catalog[code].builder(
+                        rng_for("pinned-test", "fizika", code, str(seed), {"level": "medium"}),
+                        level="medium")
+                except contracts.ItemError:
+                    continue
+                result = verify.verify_row(item.to_dict(), validators=validators, subject="fizika")
+                if result.ok:
+                    passed = True
+                    break
+            self.assertTrue(passed, f"{code}: hech bir urinish tekshiruvdan o'tmadi")
+
+
 class VerifierTests(SimpleTestCase):
     def _items(self):
         from itemgen.registry import algorithms_for, load_subject

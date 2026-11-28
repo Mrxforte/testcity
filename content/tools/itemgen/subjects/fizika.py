@@ -200,3 +200,7 @@ FAMILIES = (
 )
 
 register_families(SUBJECT, FAMILIES)
+
+# Curriculum-pinned grade-7 mechanics families (fizika-7-01 .. fizika-7-09) are
+# imported the same way the grade-5 mathematics families are.
+from itemgen.subjects import fizika_7sinf  # noqa: E402,F401

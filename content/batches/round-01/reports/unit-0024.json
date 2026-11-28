@@ -1,0 +1,33 @@
+{
+ "batch": "1",
+ "unit": 24,
+ "round": 4,
+ "subject": "matematika",
+ "algorithm": "matematika-25",
+ "unit_size": 42,
+ "attempts": 51,
+ "generated": 51,
+ "verified": 42,
+ "rejected": 9,
+ "new_keys": 42,
+ "reasons": {
+  "duplicate-text": 9
+ },
+ "topics": [
+  "Harakatga doir masalalar"
+ ],
+ "books": [
+  "5-sinf-matematika-1-qism"
+ ],
+ "directions": {
+  "PRACTICE": 42
+ },
+ "gap": false,
+ "duration_s": 0.3,
+ "created_at": "2026-11-29T05:14:09+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-0024.jsonl",
+  "rejected": "round-01\\rejected\\unit-0024.jsonl",
+  "report": "round-01\\reports\\unit-0024.json"
+ }
+}

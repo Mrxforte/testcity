@@ -1,0 +1,33 @@
+{
+ "batch": "1",
+ "unit": 1026,
+ "round": 68,
+ "subject": "fizika",
+ "algorithm": "fizika-7-01",
+ "unit_size": 42,
+ "attempts": 49,
+ "generated": 49,
+ "verified": 42,
+ "rejected": 7,
+ "new_keys": 42,
+ "reasons": {
+  "duplicate-text": 7
+ },
+ "topics": [
+  "To‘g‘ri chiziqli tekis harakat tezligi"
+ ],
+ "books": [
+  "7-sinf_Fizika"
+ ],
+ "directions": {
+  "CALCULATION": 42
+ },
+ "gap": false,
+ "duration_s": 0.6,
+ "created_at": "2026-11-29T05:43:01+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1026.jsonl",
+  "rejected": "round-01\\rejected\\unit-1026.jsonl",
+  "report": "round-01\\reports\\unit-1026.json"
+ }
+}

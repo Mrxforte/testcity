@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import lzma
 import re
 import unicodedata
 from dataclasses import dataclass, field
@@ -98,6 +99,7 @@ def row_for(item: dict[str, Any], *, subject_name: str, status: str = "CANDIDATE
         "correct_option": LETTERS[answer_index],
         "explanation": explanation,
         "short_explanation": short_explanation(explanation) if explanation else "",
+        "distractor_analysis": dict(item.get("distractor_analysis") or {}),
         "source_citation": f"{book} — {page}-bet"[:OPTION_MAX],
         "is_generated_practice": True,
         "generation_model": "itemgen-v1",
@@ -117,19 +119,32 @@ def row_for(item: dict[str, Any], *, subject_name: str, status: str = "CANDIDATE
 
 
 def read_jsonl(path: Path) -> Iterator[dict[str, Any]]:
-    """Yield one item dict per non-blank line; bad JSON is reported by the caller."""
-    with Path(path).open("r", encoding="utf-8") as handle:
-        for number, line in enumerate(handle, 1):
-            line = line.strip()
-            if not line:
-                continue
-            try:
-                payload = json.loads(line)
-            except json.JSONDecodeError as exc:
-                raise ItemImportError(f"{path}:{number}: buzuq JSON ({exc.msg})") from exc
-            if not isinstance(payload, dict):
-                raise ItemImportError(f"{path}:{number}: obyekt kutilgan")
-            yield payload
+    """Yield one item dict per non-blank line; bad JSON is reported by the caller.
+
+    `*.xz` archives are streamed through lzma, so a book-level bank
+    (`export/banks/<book>.ndjson.xz`) never has to be unpacked to disk first.
+    """
+    path = Path(path)
+    if path.suffix == ".xz":
+        with lzma.open(path, "rt", encoding="utf-8") as handle:
+            yield from _iter_rows(handle, path)
+        return
+    with path.open("r", encoding="utf-8") as handle:
+        yield from _iter_rows(handle, path)
+
+
+def _iter_rows(handle: Iterable[str], path: Path) -> Iterator[dict[str, Any]]:
+    for number, line in enumerate(handle, 1):
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            payload = json.loads(line)
+        except json.JSONDecodeError as exc:
+            raise ItemImportError(f"{path}:{number}: buzuq JSON ({exc.msg})") from exc
+        if not isinstance(payload, dict):
+            raise ItemImportError(f"{path}:{number}: obyekt kutilgan")
+        yield payload
 
 
 @dataclass

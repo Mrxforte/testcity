@@ -11,10 +11,10 @@ from . import VERSION
 from .approval import load_approvals, add_keys
 from .audit import all_batch_counts, audit_batch, batch_counts
 from .engine import (DEFAULT_UNIT_SIZE, algorithm_codes, ensure_plan, load_candidates,
-                     next_unit_index, run_unit, seed_existing)
+                     next_runnable_index, next_unit_index, run_unit, seed_existing)
 from .index import KeyIndex
 from .keys import item_key
-from .packaging import package, shard_summary
+from .packaging import export_bank, export_book_banks, package, shard_summary
 from . import state as state_module
 from .state import (BATCHES, BATCH_TARGET, SHARD_SIZE, TARGET_TOTAL, batch_dir,
                     load_coverage, load_plan, load_state, log, now, save_plan, save_state)
@@ -51,12 +51,21 @@ def _refresh_state(batch: Any, *, status: str | None = None,
     # still be generated while nothing may be released without an editor.
     state["gate"] = ("APPROVAL_REQUIRED" if counts["verified_count"] and
                      not counts["approved_count"] else None)
+    state["blockers"] = _gate_blockers(batch, counts)
     if status:
         state["status"] = status
     if commit:
         state["last_successful_commit"] = commit
     save_state(state)
     return state
+
+
+def _gate_blockers(batch: Any, counts: dict) -> list[str]:
+    """A pending editorial approval is always visible in the checkpoint."""
+    if counts["verified_count"] and not counts["approved_count"]:
+        return [f"release gate: {counts['verified_count']} verified candidates await editorial "
+                f"approval (content/batches/{state_module.round_dir_name(batch)}/approvals.json)"]
+    return []
 
 
 def _current_grade(batch: Any) -> int | None:
@@ -76,7 +85,7 @@ def _cursor(batch: Any, plan: dict, index: int | None, report: dict | None) -> d
             "subject": report.get("subject"), "verified": report.get("verified"),
             "rejected": report.get("rejected"), "finished_at": now(),
         }
-    upcoming = next_unit_index(batch, plan)
+    upcoming = next_runnable_index(batch, plan)
     codes = plan.get("codes") or []
     state["next_execution_unit"] = {
         "unit": upcoming,
@@ -266,11 +275,25 @@ def cmd_run_all(args: argparse.Namespace) -> int:
     else:
         blockers = []
     state = _refresh_state(batch, status=status)
-    state["blockers"] = blockers
+    state["blockers"] = blockers or state["blockers"]
     save_state(state)
     _emit({"command": "run-all", "batch": batch, "stop_reason": stop_reason,
            "units": len(executed), "packaging": packaged, "counts": counts,
            "status": status, "blockers": blockers})
+    return 0
+
+
+def cmd_export(args: argparse.Namespace) -> int:
+    state = load_state()
+    batch = args.batch if args.batch is not None else state.get("batch", 1)
+    out = Path(args.out) if args.out else None
+    payload: dict[str, Any] = {"command": "export", "batch": batch}
+    if args.layout in ("subject", "both"):
+        payload["subject_layout"] = export_bank(batch, out)
+    if args.layout in ("book", "both"):
+        banks_out = Path(args.banks_out) if args.banks_out else None
+        payload["book_layout"] = export_book_banks(batch, banks_out)
+    _emit(payload)
     return 0
 
 
@@ -344,6 +367,14 @@ def build_parser() -> argparse.ArgumentParser:
     run_all = sub.add_parser("run-all", parents=[common], help="loop units until blocked")
     run_all.add_argument("--max-units", type=int, default=50)
     run_all.set_defaults(func=cmd_run_all)
+
+    export = sub.add_parser("export", parents=[common],
+                            help="bank fayllari: fan bo'yicha JSON + kitob bo'yicha ndjson.xz")
+    export.add_argument("--layout", default="both", choices=["subject", "book", "both"],
+                        help="subject: <fan>.json; book: <kitob>.ndjson.xz + manifest; both (default)")
+    export.add_argument("--out", default="", help="subject eksporti papkasi (default: <round>/export)")
+    export.add_argument("--banks-out", default="", help="kitob arxivlari papkasi (default: <round>/export/banks)")
+    export.set_defaults(func=cmd_export)
 
     approve = sub.add_parser("approve", parents=[common], help="editorial approval inbox")
     approve.add_argument("--file", required=True, help="JSON/JSONL of approved item keys")

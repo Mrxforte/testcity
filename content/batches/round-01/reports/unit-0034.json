@@ -1,0 +1,35 @@
+{
+ "batch": "1",
+ "unit": 34,
+ "round": 5,
+ "subject": "matematika",
+ "algorithm": "matematika-29",
+ "unit_size": 42,
+ "attempts": 168,
+ "generated": 168,
+ "verified": 27,
+ "rejected": 141,
+ "new_keys": 27,
+ "reasons": {
+  "builder": 1,
+  "duplicate-key": 15,
+  "duplicate-text": 125
+ },
+ "topics": [
+  "O'nli kasrlarni qo'shish va ayirish"
+ ],
+ "books": [
+  "5-sinf-matematika-2-qism"
+ ],
+ "directions": {
+  "NUMBER": 27
+ },
+ "gap": false,
+ "duration_s": 1.2,
+ "created_at": "2026-11-29T05:14:17+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-0034.jsonl",
+  "rejected": "round-01\\rejected\\unit-0034.jsonl",
+  "report": "round-01\\reports\\unit-0034.json"
+ }
+}

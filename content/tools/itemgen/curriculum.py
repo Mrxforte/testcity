@@ -487,6 +487,48 @@ def distractors_for(item: Item) -> dict[str, str]:
     return result
 
 
+def distractor_analysis(row: dict) -> dict[str, str]:
+    """`option text -> why it is wrong`, recomputed from a stored row's own tags.
+
+    Used by the export/import layers so a wrong answer can be explained option by
+    option: the tag already declares the misconception (`d1=(v+v0)/t`), only the
+    printed option text has to be recovered.
+    """
+    family = _FAMILIES.get(str(row.get("algorithm") or ""))
+    if family is None:
+        return {}
+    tags = dict(tag.split("=", 1) for tag in row.get("tags") or () if "=" in tag)
+    if "fx" not in tags or "vals" not in tags:
+        return {}
+    style = tags.get("style", "int")
+    values: dict[str, Any] = {}
+    for chunk in tags["vals"].split(","):
+        name, _, raw = chunk.partition("=")
+        if name:
+            values[name] = parse_value(raw)
+    try:
+        answer = _evaluate(tags["fx"], values)
+    except (sp.SympifyError, TypeError, ValueError, ZeroDivisionError):
+        return {}
+    case = next((entry for entry in family.cases if entry.code == tags.get("dir")), None)
+    values["answer"] = answer
+    if case is not None:
+        values[case.target] = answer
+    result: dict[str, str] = {}
+    keys = sorted((key for key in tags if re.fullmatch(r"d\d+", key)),
+                  key=lambda key: int(key[1:]))
+    for key in keys:
+        expression = tags.get(key) or ""
+        try:
+            text = format_value(_evaluate(expression, values), style)
+        except (ItemError, sp.SympifyError, TypeError, ValueError, ZeroDivisionError):
+            continue
+        if text == format_value(answer, style) or text in result:
+            continue
+        result[text] = f"noto'g'ri model: {expression}"
+    return result
+
+
 def family_for(code: str) -> CurriculumFamily | None:
     return _FAMILIES.get(code)
 
@@ -528,6 +570,7 @@ __all__ = [
     "Symbol",
     "TopicPin",
     "build_item",
+    "distractor_analysis",
     "distractors_for",
     "family_for",
     "families",
