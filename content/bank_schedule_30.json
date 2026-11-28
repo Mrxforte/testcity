@@ -1,0 +1,463 @@
+{
+  "schema_version": 1,
+  "policy": "Planned targets; not generated. No SQL. Promote after independent correctness, source and editorial QA. Do not double-count identical question IDs.",
+  "total_target": 3000000,
+  "rounds": 30,
+  "questions_per_round": 100000,
+  "shard_size": 5000,
+  "shards_per_round": 20,
+  "school_target": 2300000,
+  "certificate_target": 700000,
+  "round_plan": [
+    {
+      "round": 1,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 2,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 3,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 4,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 5,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 6,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 7,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 8,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 9,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 10,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 11,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 12,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 13,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 14,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 15,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 16,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 17,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 18,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 19,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 20,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 21,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 22,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 23,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "school",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 24,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "ielts",
+          "quantity": 100000,
+          "shards": 20
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 25,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "ielts",
+          "quantity": 50000,
+          "shards": 10
+        },
+        {
+          "track": "cefr",
+          "quantity": 50000,
+          "shards": 10
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 26,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "cefr",
+          "quantity": 70000,
+          "shards": 14
+        },
+        {
+          "track": "toefl",
+          "quantity": 30000,
+          "shards": 6
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 27,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "toefl",
+          "quantity": 70000,
+          "shards": 14
+        },
+        {
+          "track": "sat",
+          "quantity": 30000,
+          "shards": 6
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 28,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "sat",
+          "quantity": 70000,
+          "shards": 14
+        },
+        {
+          "track": "milliy-sertifikat",
+          "quantity": 30000,
+          "shards": 6
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 29,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "milliy-sertifikat",
+          "quantity": 90000,
+          "shards": 18
+        },
+        {
+          "track": "dtm",
+          "quantity": 10000,
+          "shards": 2
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    },
+    {
+      "round": 30,
+      "target": 100000,
+      "shards": 20,
+      "allocation": [
+        {
+          "track": "dtm",
+          "quantity": 70000,
+          "shards": 14
+        },
+        {
+          "track": "attestatsiya",
+          "quantity": 30000,
+          "shards": 6
+        }
+      ],
+      "status": "PLANNED",
+      "created_unique_verified": 0
+    }
+  ]
+}
