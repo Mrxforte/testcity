@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "description": "Planning quotas only. Not generated, verified, or loaded into a database.",
+  "goal_unique_verified_items": 3000000,
+  "exclude_subjects": [
+    "tarix"
+  ],
+  "allowed_school_grades": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "shard_size": 5000,
+  "default_batch_size": 50000,
+  "tracks": [
+    {
+      "code": "school",
+      "label": "Fanlar (tarixdan tashqari)",
+      "target": 2300000,
+      "source_type": "structured_textbook",
+      "required_provenance": [
+        "book",
+        "grade",
+        "topic",
+        "page",
+        "object_id"
+      ],
+      "condition": "Subject-specific generator, exact independent validation and editorial QA"
+    },
+    {
+      "code": "ielts",
+      "label": "IELTS Academic/General practice",
+      "target": 150000,
+      "source_type": "original_exam_stimulus",
+      "levels": [
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "sections": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking"
+      ],
+      "condition": "Original passages/audio plus real assessment rubrics; not all tasks are MCQ"
+    },
+    {
+      "code": "cefr",
+      "label": "CEFR level-aligned language practice",
+      "target": 120000,
+      "source_type": "original_level_aligned",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "sections": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "use_of_language"
+      ],
+      "condition": "CEFR is a framework, not a single standard examination; label actual exam variants separately"
+    },
+    {
+      "code": "toefl",
+      "label": "TOEFL iBT current-format practice",
+      "target": 100000,
+      "source_type": "original_exam_stimulus",
+      "sections": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking"
+      ],
+      "spec_verification_required": true,
+      "condition": "Use ETS January 2026 revised structure; original recordings/text; not legacy 2023 blueprint"
+    },
+    {
+      "code": "sat",
+      "label": "Digital SAT practice",
+      "target": 100000,
+      "source_type": "original_exam_stimulus",
+      "sections": [
+        "reading_writing",
+        "math"
+      ],
+      "condition": "Original passages and multi-step math; ensure student-produced response where applicable"
+    },
+    {
+      "code": "milliy-sertifikat",
+      "label": "Milliy sertifikat",
+      "target": 120000,
+      "source_type": "textbook_and_current_spec",
+      "condition": "Every subject gets its own verified current official blueprint"
+    },
+    {
+      "code": "dtm",
+      "label": "OTM/DTM preparation",
+      "target": 80000,
+      "source_type": "textbook_and_current_spec",
+      "condition": "Subject block/mandatory subject weights checked against applicable exam season"
+    },
+    {
+      "code": "attestatsiya",
+      "label": "Pedagoglar attestatsiyasi",
+      "target": 30000,
+      "source_type": "textbook_and_current_spec",
+      "condition": "Subject competency and pedagogy separated by approved blueprint"
+    }
+  ],
+  "statuses": [
+    "CANDIDATE",
+    "QUARANTINED",
+    "VERIFIED",
+    "REJECTED"
+  ],
+  "item_count_policy": {
+    "quota_only_unique_verified": true,
+    "exclude_history": true,
+    "no_double_count_between_tracks": true,
+    "multi_track_items": "Single canonical bank_item_id counted exactly once, with many exam_tags as metadata.",
+    "essays_and_speaking": "Count original assessment tasks separately; require rubric and human/qualified evaluation, not MCQ answer_index."
+  },
+  "sources": [
+    {
+      "exam": "IELTS",
+      "url": "https://www.ielts.org/take-a-test/test-types/ielts-academic-test"
+    },
+    {
+      "exam": "TOEFL",
+      "url": "https://www.ets.org/toefl/test-takers/ibt/about/content.html?version=after-jan-2026"
+    },
+    {
+      "exam": "SAT",
+      "url": "https://satsuite.collegeboard.org"
+    }
+  ]
+}
