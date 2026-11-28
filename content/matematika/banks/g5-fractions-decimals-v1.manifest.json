@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "grade": 5,
+  "track": "school",
+  "status": "CANDIDATE",
+  "source_file": "g5-fractions-decimals-v1-candidates.jsonl",
+  "record_count": 252,
+  "unique_question_texts": 252,
+  "verified_count": 0,
+  "algorithms": {
+    "fraction_add": 36,
+    "fraction_sub": 36,
+    "fraction_compare": 36,
+    "decimal_add": 36,
+    "decimal_sub": 36,
+    "rounding": 36,
+    "decimal_compare": 36
+  },
+  "source_books": [
+    "5-sinf-matematika-2-qism"
+  ],
+  "topics": [
+    "Bir xil maxrajli kasrlarni qo'shuish va ayirish",
+    "To'g'ri va noto'g'ri kasrlar",
+    "O'nli kasrlarni qo'shish va ayirish",
+    "Sonning taqribiy qiymati va yaxlitlash",
+    "O'nli kasrlarni taqqoslash"
+  ],
+  "chapter_codes": [
+    "V BOB",
+    "VII BOB"
+  ],
+  "registered_direction_codes": [
+    "NUMBER"
+  ],
+  "source_object_type": "topic",
+  "source_evidence_exact_text_check": true,
+  "independent_answer_recalculation": {
+    "items_checked": 252,
+    "failures": 0,
+    "duplicate_option_failures": 0,
+    "missing_wrong_option_reason_failures": 0
+  },
+  "limitations": [
+    "All 252 remain candidates pending editorial review.",
+    "Topic records may contain OCR errors; this pilot cites exact source excerpts.",
+    "Fraction and decimal strings are mathematically checked; external source meaning still needs teacher approval.",
+    "Pilot test count is not 100,000 and not VERIFIED."
+  ],
+  "no_sql": true,
+  "release": false
+}
