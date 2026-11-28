@@ -30,6 +30,7 @@ BATCHES = paths.CONTENT / "batches"
 STATE_PATH = BATCHES / "PRODUCTION_STATE.json"
 KEY_INDEX = BATCHES / "index" / "keys.txt"
 LOG_PATH = BATCHES / "logs" / "production.log"
+SCHEDULE_PATH = paths.CONTENT / "bank_schedule_30.json"
 
 PROJECT = "TestCity 3M"
 TARGET_TOTAL = 3_000_000
@@ -43,8 +44,32 @@ def now() -> str:
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
 
+def round_dir_name(batch: Any) -> str:
+    """`1` -> `round-01`, `pilot` -> `round-pilot` (the layout `bank_schedule_30.json` uses)."""
+    text = str(batch)
+    return f"round-{int(text):02d}" if text.isdigit() else f"round-{text}"
+
+
 def batch_dir(batch: Any) -> Path:
-    return BATCHES / f"batch-{batch}"
+    return BATCHES / round_dir_name(batch)
+
+
+def schedule() -> dict:
+    """The 30 x 100 000 plan from `content/bank_schedule_30.json` (falls back to defaults)."""
+    payload = read_json(SCHEDULE_PATH, {})
+    if not isinstance(payload, dict) or not payload:
+        return {"total_target": TARGET_TOTAL, "rounds": TARGET_BATCHES,
+                "questions_per_round": BATCH_TARGET, "shard_size": SHARD_SIZE,
+                "shards_per_round": SHARDS_PER_BATCH}
+    return {
+        "total_target": int(payload.get("total_target") or TARGET_TOTAL),
+        "rounds": int(payload.get("rounds") or TARGET_BATCHES),
+        "questions_per_round": int(payload.get("questions_per_round") or BATCH_TARGET),
+        "shard_size": int(payload.get("shard_size") or SHARD_SIZE),
+        "shards_per_round": int(payload.get("shards_per_round") or SHARDS_PER_BATCH),
+        "school_target": payload.get("school_target"),
+        "certificate_target": payload.get("certificate_target"),
+    }
 
 
 def default_state(batch: Any = 1) -> dict:
@@ -154,6 +179,7 @@ __all__ = [
     "KEY_INDEX",
     "LOG_PATH",
     "PROJECT",
+    "SCHEDULE_PATH",
     "SHARD_SIZE",
     "SHARDS_PER_BATCH",
     "STATE_PATH",
@@ -161,6 +187,8 @@ __all__ = [
     "TARGET_TOTAL",
     "batch_dir",
     "default_state",
+    "round_dir_name",
+    "schedule",
     "load_coverage",
     "load_manifest",
     "load_plan",

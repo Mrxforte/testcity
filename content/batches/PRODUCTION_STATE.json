@@ -14,14 +14,14 @@
   "subject": "matematika",
   "verified": 42,
   "rejected": 1,
-  "finished_at": "2026-11-28T12:15:27+00:00"
+  "finished_at": "2026-11-28T12:23:09+00:00"
  },
  "next_execution_unit": {
   "unit": 6,
   "algorithm": "matematika-25",
   "command": "python -m content.tools.production run --batch 1"
  },
- "candidate_count": 347,
+ "candidate_count": 338,
  "verified_count": 252,
  "approved_count": 0,
  "released_count": 0,
@@ -33,9 +33,10 @@
   "size": 5000,
   "per_batch": 20
  },
- "updated_at": "2026-11-28T12:16:26+00:00",
+ "updated_at": "2026-11-28T12:23:59+00:00",
  "subjects": [
   "matematika"
  ],
- "gate": "APPROVAL_REQUIRED"
+ "gate": "APPROVAL_REQUIRED",
+ "round": "round-01"
 }

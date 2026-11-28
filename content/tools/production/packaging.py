@@ -18,7 +18,8 @@ from typing import Any
 from .approval import load_approvals
 from .engine import load_candidates
 from .keys import item_key
-from .state import (BATCH_TARGET, batch_dir, load_manifest, now, save_manifest)
+from . import state as state_module
+from .state import BATCH_TARGET, batch_dir, load_manifest, now, save_manifest
 from .storage import read_xz_shard, write_xz_shard
 
 
@@ -75,6 +76,47 @@ def _groups(rows: list[dict]) -> dict[str, list[dict]]:
     return grouped
 
 
+def sync_round_manifest(batch, manifest: dict) -> dict:
+    """Keep the pre-existing `round-NN/manifest.json` contract in step with the shards.
+
+    `content/bank_schedule_30.json` (30 rounds x 100 000, 5 000 per shard) and the
+    round manifest were written before this CLI existed; their fields stay, and the
+    production counters are added next to them so both views agree.
+    """
+    plan = state_module.schedule()
+    manifest.setdefault("schema_version", 1)
+    manifest.setdefault("round", int(batch) if str(batch).isdigit() else str(batch))
+    manifest.setdefault("target_verified", plan["questions_per_round"])
+    manifest.setdefault("shard_target", plan["shard_size"])
+    manifest.setdefault("shard_count", plan["shards_per_round"])
+    shards = manifest.setdefault("shards", [])
+    released = int(manifest.get("released") or 0)
+    manifest["shards_created"] = len(shards)
+    manifest["verified_unique_count"] = released
+    from .engine import load_candidates, load_rejected
+    verified = len(load_candidates(batch))
+    rejected = len(load_rejected(batch))
+    if shards:
+        manifest["status"] = ("ROUND_RELEASED" if len(shards) >= int(manifest["shard_count"])
+                              else "SHARDS_IN_PROGRESS")
+    elif verified:
+        manifest["status"] = "VERIFIED_CANDIDATES_PENDING_APPROVAL"
+    manifest["production"] = {
+        "candidate_count": verified + rejected,
+        "verified_mechanical": verified,
+        "rejected": rejected,
+        "released": released,
+        "gate": "APPROVAL_REQUIRED" if verified and not released else None,
+        "shard_layout": "shards/<fan>-<sinf>/shard-NNNN.jsonl.xz",
+        "updated_at": now(),
+    }
+    sources = manifest.setdefault("candidate_sources", [])
+    marker = f"content/batches/{state_module.round_dir_name(batch)}/candidates/unit-*.jsonl"
+    if marker not in sources:
+        sources.append(marker)
+    return manifest
+
+
 def pending_approved(batch) -> list[dict]:
     """Verified candidates that are editorially approved and not yet released."""
     approved = load_approvals(batch).keys
@@ -123,8 +165,8 @@ def package(batch, *, shard_size: int | None = None, allow_partial: bool = False
             save_manifest(batch, manifest)
             written.append(entry)
         unsharded += len(remaining)
-    if not dry_run and written:
-        save_manifest(batch, manifest)
+    if not dry_run:
+        save_manifest(batch, sync_round_manifest(batch, manifest))
     return {
         "batch": batch,
         "shard_size": size,

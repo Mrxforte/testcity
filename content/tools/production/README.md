@@ -28,7 +28,8 @@ content/batches/
   PRODUCTION_STATE.json            # davomiylik fayli (atomik yangilanadi)
   index/keys.txt                   # batchlararo dublikat indeksi (item_key)
   logs/production.log              # bajarilish jurnali
-  batch-1/
+  round-01/                        # `bank_schedule_30.json` dagi round nomi
+    manifest.json                  # mavjud round shartnomasi + `production` bloki
     plan.json                      # unit -> (fan, algoritm) barqaror xaritasi
     coverage.json                  # algoritm urinishlari va bo'shliqlar (gap)
     candidates/unit-0000.jsonl     # verified candidate'lar
@@ -36,8 +37,11 @@ content/batches/
     reports/unit-0000.json         # birlik hisoboti (davomiylik, sabablar, mavzular)
     approvals.json                 # muharrir tasdig'i (faqat `approve` yozadi)
     shards/matematika-05/shard-0001.jsonl.xz
-    manifest.json                  # har shard: sha256, soni, kitoblar kesimi
+    audit.json                     # audit natijasi
 ```
+
+`content/bank_schedule_30.json` ? 30 round x 100 000, shard 5 000, round ichida 20
+shard; CLI batch hech qanday sonni o'zi o'ylamaydi, shu rejadan oladi.
 
 **Shard tartibi:** fan + sinf papkasi (`shards/matematika-05/`), ichida qatorlar
 kitob va sahifa bo'yicha tartiblangan. Shunday qilib 5-sinf matematikasi bir

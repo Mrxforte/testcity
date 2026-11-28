@@ -5,13 +5,13 @@
  "subject": "matematika",
  "algorithm": "matematika-26",
  "unit_size": 42,
- "attempts": 53,
- "generated": 53,
+ "attempts": 48,
+ "generated": 48,
  "verified": 42,
- "rejected": 11,
+ "rejected": 6,
  "new_keys": 42,
  "reasons": {
-  "duplicate-text": 11
+  "duplicate-text": 6
  },
  "topics": [
   "To'g'ri to'rtburchakning yuzi"
@@ -23,11 +23,11 @@
   "GEOMETRY": 42
  },
  "gap": false,
- "duration_s": 0.7,
- "created_at": "2026-11-28T12:15:21+00:00",
+ "duration_s": 0.5,
+ "created_at": "2026-11-28T12:23:05+00:00",
  "files": {
-  "candidates": "batch-1\\candidates\\unit-0001.jsonl",
-  "rejected": "batch-1\\rejected\\unit-0001.jsonl",
-  "report": "batch-1\\reports\\unit-0001.json"
+  "candidates": "round-01\\candidates\\unit-0001.jsonl",
+  "rejected": "round-01\\rejected\\unit-0001.jsonl",
+  "report": "round-01\\reports\\unit-0001.json"
  }
 }

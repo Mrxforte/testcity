@@ -1,16 +1,16 @@
 {
  "algorithms": {
   "matematika-25": {
-   "attempts": 49,
-   "generated": 49,
+   "attempts": 45,
+   "generated": 45,
    "verified": 42,
    "units": 1,
    "gap": false,
    "last_unit": 0
   },
   "matematika-26": {
-   "attempts": 53,
-   "generated": 53,
+   "attempts": 48,
+   "generated": 48,
    "verified": 42,
    "units": 1,
    "gap": false,
@@ -50,5 +50,5 @@
   }
  },
  "gaps": [],
- "updated_at": "2026-11-28T12:15:27+00:00"
+ "updated_at": "2026-11-28T12:23:09+00:00"
 }

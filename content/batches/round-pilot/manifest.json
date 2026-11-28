@@ -1,0 +1,50 @@
+{
+ "batch": "pilot",
+ "target": 100000,
+ "shard_size": 3,
+ "shards": [
+  {
+   "file": "shards\\matematika-05\\shard-0001.jsonl.xz",
+   "group": "matematika-05",
+   "items": 3,
+   "books": {
+    "5-sinf-matematika-1-qism": 3
+   },
+   "sha256": "f999270449f1caff3f2f4a3677a96a5b51c25dabe3f7a452a3541c277e1f0412",
+   "created_at": "2026-11-28T12:22:34+00:00"
+  },
+  {
+   "file": "shards\\matematika-05\\shard-0002.jsonl.xz",
+   "group": "matematika-05",
+   "items": 3,
+   "books": {
+    "5-sinf-matematika-1-qism": 3
+   },
+   "sha256": "f71d3ab284b7e63af0d20ac179d3419c5f0fef987594e187fd6c236286b5c519",
+   "created_at": "2026-11-28T12:22:34+00:00"
+  }
+ ],
+ "released": 6,
+ "created_at": "2026-11-28T12:22:17+00:00",
+ "schema_version": 1,
+ "round": "pilot",
+ "target_verified": 100000,
+ "shard_target": 5000,
+ "shard_count": 20,
+ "shards_created": 2,
+ "verified_unique_count": 6,
+ "status": "SHARDS_IN_PROGRESS",
+ "production": {
+  "candidate_count": 86,
+  "verified_mechanical": 80,
+  "rejected": 6,
+  "released": 6,
+  "gate": null,
+  "shard_layout": "shards/<fan>-<sinf>/shard-NNNN.jsonl.xz",
+  "updated_at": "2026-11-28T12:22:34+00:00"
+ },
+ "candidate_sources": [
+  "content/batches/round-pilot/candidates/unit-*.jsonl"
+ ],
+ "updated_at": "2026-11-28T12:22:34+00:00"
+}

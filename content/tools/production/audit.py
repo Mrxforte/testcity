@@ -73,6 +73,33 @@ def coverage(subject: str, rows: Iterable[dict]) -> dict[str, Any]:
     }
 
 
+def round_manifest_check(batch, counts: dict[str, Any]) -> dict[str, Any]:
+    """The pre-existing round manifest must agree with the files on disk."""
+    from .state import read_json  # noqa: F401  (kept for symmetry with load_manifest)
+
+    manifest = load_manifest(batch)
+    problems: list[str] = []
+    declared_shards = manifest.get("shards_created")
+    if declared_shards is not None and int(declared_shards) != len(manifest.get("shards") or []):
+        problems.append(f"shards_created {declared_shards} != {len(manifest.get('shards') or [])}")
+    declared_verified = manifest.get("verified_unique_count")
+    if declared_verified is not None and int(declared_verified) != counts["released_count"]:
+        problems.append(f"verified_unique_count {declared_verified} != released "
+                        f"{counts['released_count']}")
+    production = manifest.get("production") or {}
+    if production:
+        if int(production.get("verified_mechanical") or 0) != counts["verified_count"]:
+            problems.append("production.verified_mechanical != verified_count")
+        if int(production.get("released") or 0) != counts["released_count"]:
+            problems.append("production.released != released_count")
+    return {"round": manifest.get("round"), "status": manifest.get("status"),
+            "shard_target": manifest.get("shard_target"),
+            "shard_count": manifest.get("shard_count"),
+            "shards_created": manifest.get("shards_created"),
+            "verified_unique_count": manifest.get("verified_unique_count"),
+            "problems": problems, "ok": not problems}
+
+
 def shard_integrity(batch) -> dict[str, Any]:
     manifest = load_manifest(batch)
     recorded = {entry["file"]: entry for entry in manifest.get("shards") or []}
@@ -159,12 +186,15 @@ def audit_batch(batch, *, subjects: Iterable[str] | None = None) -> dict[str, An
     report = {
         "batch": batch,
         "counts": counts,
+        "round_manifest": round_manifest_check(batch, counts),
         "integrity": integrity,
         "coverage": [coverage(subject, verified_rows) for subject in wanted],
         "exhausted_algorithms": sorted(code for code, slot in
                                        (coverage_data.get("algorithms") or {}).items()
                                        if slot.get("gap")),
         "gaps": coverage_data.get("gaps") or [],
-        "ok": integrity["ok"] and counts["released_count"] == integrity["released_rows"],
+        "ok": (integrity["ok"]
+               and counts["released_count"] == integrity["released_rows"]
+               and round_manifest_check(batch, counts)["ok"]),
     }
     return report

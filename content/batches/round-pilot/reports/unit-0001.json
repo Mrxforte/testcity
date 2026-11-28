@@ -23,11 +23,11 @@
   "GEOMETRY": 40
  },
  "gap": false,
- "duration_s": 0.4,
- "created_at": "2026-11-28T12:14:18+00:00",
+ "duration_s": 0.7,
+ "created_at": "2026-11-28T12:22:17+00:00",
  "files": {
-  "candidates": "batch-pilot\\candidates\\unit-0001.jsonl",
-  "rejected": "batch-pilot\\rejected\\unit-0001.jsonl",
-  "report": "batch-pilot\\reports\\unit-0001.json"
+  "candidates": "round-pilot\\candidates\\unit-0001.jsonl",
+  "rejected": "round-pilot\\rejected\\unit-0001.jsonl",
+  "report": "round-pilot\\reports\\unit-0001.json"
  }
 }

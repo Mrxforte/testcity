@@ -12,6 +12,16 @@
   "batch_target": 100000,
   "target_total": 3000000
  },
+ "round_manifest": {
+  "round": "pilot",
+  "status": "SHARDS_IN_PROGRESS",
+  "shard_target": 5000,
+  "shard_count": 20,
+  "shards_created": 2,
+  "verified_unique_count": 6,
+  "problems": [],
+  "ok": true
+ },
  "integrity": {
   "shard_files": 2,
   "released_rows": 6,

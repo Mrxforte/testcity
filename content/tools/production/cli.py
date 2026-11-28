@@ -15,6 +15,7 @@ from .engine import (DEFAULT_UNIT_SIZE, algorithm_codes, ensure_plan, load_candi
 from .index import KeyIndex
 from .keys import item_key
 from .packaging import package, shard_summary
+from . import state as state_module
 from .state import (BATCHES, BATCH_TARGET, SHARD_SIZE, TARGET_TOTAL, batch_dir,
                     load_coverage, load_plan, load_state, log, now, save_plan, save_state)
 from .storage import StorageError, disk_free_mb, read_json, write_json_atomic
@@ -41,6 +42,7 @@ def _refresh_state(batch: Any, *, status: str | None = None,
     state = load_state()
     counts = batch_counts(batch)
     state["batch"] = batch
+    state["round"] = state_module.round_dir_name(batch)
     state.update({key: counts[key] for key in
                   ("candidate_count", "verified_count", "approved_count", "released_count")})
     state["target_counted"] = counts["released_count"]

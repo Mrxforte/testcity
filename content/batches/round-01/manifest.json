@@ -1,98 +1,112 @@
 {
-  "schema_version": 1,
-  "round": 1,
-  "target_verified": 100000,
-  "subject_track": "school",
-  "allowed_grades": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11
-  ],
-  "excluded_subjects": [
-    "tarix"
-  ],
-  "status": "CANDIDATE_GENERATION_STARTED",
-  "verified_unique_count": 0,
-  "candidate_examples_in_existing_repo": 835,
-  "candidate_sources": [
-    "content/matematika/banks/g5-object-pilot-v1.jsonl",
-    "content/matematika/banks/pilot-5-11-candidates.jsonl",
-    "content/matematika/banks/g5-source-linked-v2-candidates.jsonl",
-    "content/matematika/banks/g5-matching-pilot-v1-candidates.jsonl",
-    "content/matematika/banks/g5-fractions-decimals-v1-candidates.jsonl",
-    "content/matematika/banks/g5-natural-reasoning-v1-candidates.jsonl"
-  ],
-  "note": "183 distinct question texts across two pilots inspected as of 2026-11-28; these are not verified and are not a production 100k batch.",
-  "shard_target": 5000,
-  "shard_count": 20,
-  "shards_created": 0,
-  "required_quality_checks": [
-    "subject-specific algorithm and exact textbook source object ID",
-    "grade, textbook, chapter, topic and registered direction code",
-    "independent answer solver / fact evidence checker",
-    "all three false options independently disproven and causally explained",
-    "balanced option token length for prose and equivalent units for numbers",
-    "plausible source-constrained near-miss numerical/date alternatives",
-    "match/order/logic variants when supported by source graph, not merely word replacement",
-    "explanation must show rule or formula, source excerpt and exact page",
-    "cross-shard dedupe and full topic coverage report",
-    "qualified editorial review before VERIFIED"
-  ],
-  "required_commands": [
-    "python content/tools/audit_structured_books.py --subject matematika --grades 5 6 7 8 9 10 11 --output content/matematika/banks/structured-audit.json",
-    "python content/tools/audit_premium_bank.py --input content/matematika/banks/g5-object-pilot-v1.jsonl",
-    "python content/tools/build_question_bank.py --subject matematika --input <reviewed-jsonl> --output <new-batch-dir> --batch-size 5000 --premium-release",
-    "python content/tools/validate_bank_schedule.py"
-  ],
-  "no_sql": true,
-  "server_not_used": true,
-  "new_items_in_this_step": 200,
-  "new_candidate_files": [
-    "content/matematika/banks/g5-source-linked-v2-candidates.jsonl",
-    "content/matematika/banks/g5-matching-pilot-v1-candidates.jsonl",
-    "content/matematika/banks/g5-fractions-decimals-v1-candidates.jsonl",
-    "content/matematika/banks/g5-natural-reasoning-v1-candidates.jsonl"
-  ],
-  "quality_status": {
-    "source_linked_v2": {
-      "count": 176,
-      "algorithm_families": 8,
-      "recomputed_answers_correct": 176,
-      "wrong_options_unique": 176,
-      "far_numeric_warnings": 11
-    },
-    "matching_v1": {
-      "count": 24,
-      "algorithm_families": 1,
-      "matching_answers_rechecked": 24,
-      "wrong_mapping_explained": true
-    },
-    "verified_editorial_count": 0,
-    "fractions_decimals_v1": {
-      "count": 252,
-      "algorithm_families": 7,
-      "independently_recalculated_answers": 252,
-      "answer_failures": 0,
-      "editorial_verified": 0
-    },
-    "natural_reasoning_v1": {
-      "count": 200,
-      "algorithms": 8,
-      "independent_arithmetic_recomputed": 200,
-      "arithmetic_errors": 0,
-      "editorial_verified": 0
-    }
+ "schema_version": 1,
+ "round": 1,
+ "target_verified": 100000,
+ "subject_track": "school",
+ "allowed_grades": [
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "excluded_subjects": [
+  "tarix"
+ ],
+ "status": "VERIFIED_CANDIDATES_PENDING_APPROVAL",
+ "verified_unique_count": 0,
+ "candidate_examples_in_existing_repo": 835,
+ "candidate_sources": [
+  "content/matematika/banks/g5-object-pilot-v1.jsonl",
+  "content/matematika/banks/pilot-5-11-candidates.jsonl",
+  "content/matematika/banks/g5-source-linked-v2-candidates.jsonl",
+  "content/matematika/banks/g5-matching-pilot-v1-candidates.jsonl",
+  "content/matematika/banks/g5-fractions-decimals-v1-candidates.jsonl",
+  "content/matematika/banks/g5-natural-reasoning-v1-candidates.jsonl",
+  "content/batches/round-01/candidates/unit-*.jsonl"
+ ],
+ "note": "183 distinct question texts across two pilots inspected as of 2026-11-28; these are not verified and are not a production 100k batch.",
+ "shard_target": 5000,
+ "shard_count": 20,
+ "shards_created": 0,
+ "required_quality_checks": [
+  "subject-specific algorithm and exact textbook source object ID",
+  "grade, textbook, chapter, topic and registered direction code",
+  "independent answer solver / fact evidence checker",
+  "all three false options independently disproven and causally explained",
+  "balanced option token length for prose and equivalent units for numbers",
+  "plausible source-constrained near-miss numerical/date alternatives",
+  "match/order/logic variants when supported by source graph, not merely word replacement",
+  "explanation must show rule or formula, source excerpt and exact page",
+  "cross-shard dedupe and full topic coverage report",
+  "qualified editorial review before VERIFIED"
+ ],
+ "required_commands": [
+  "python content/tools/audit_structured_books.py --subject matematika --grades 5 6 7 8 9 10 11 --output content/matematika/banks/structured-audit.json",
+  "python content/tools/audit_premium_bank.py --input content/matematika/banks/g5-object-pilot-v1.jsonl",
+  "python content/tools/build_question_bank.py --subject matematika --input <reviewed-jsonl> --output <new-batch-dir> --batch-size 5000 --premium-release",
+  "python content/tools/validate_bank_schedule.py"
+ ],
+ "no_sql": true,
+ "server_not_used": true,
+ "new_items_in_this_step": 200,
+ "new_candidate_files": [
+  "content/matematika/banks/g5-source-linked-v2-candidates.jsonl",
+  "content/matematika/banks/g5-matching-pilot-v1-candidates.jsonl",
+  "content/matematika/banks/g5-fractions-decimals-v1-candidates.jsonl",
+  "content/matematika/banks/g5-natural-reasoning-v1-candidates.jsonl"
+ ],
+ "quality_status": {
+  "source_linked_v2": {
+   "count": 176,
+   "algorithm_families": 8,
+   "recomputed_answers_correct": 176,
+   "wrong_options_unique": 176,
+   "far_numeric_warnings": 11
   },
-  "independently_verified_unique_count": 0,
-  "remaining_to_first_100k_verified": 100000,
-  "notes": [
-    "835 distinct candidate question stems across 6 pilot files, not verified release.",
-    "652 new candidates since round start, all awaiting independent editorial review.",
-    "History excluded; no SQL or server update."
-  ],
-  "total_new_candidates_since_round_start": 652
+  "matching_v1": {
+   "count": 24,
+   "algorithm_families": 1,
+   "matching_answers_rechecked": 24,
+   "wrong_mapping_explained": true
+  },
+  "verified_editorial_count": 0,
+  "fractions_decimals_v1": {
+   "count": 252,
+   "algorithm_families": 7,
+   "independently_recalculated_answers": 252,
+   "answer_failures": 0,
+   "editorial_verified": 0
+  },
+  "natural_reasoning_v1": {
+   "count": 200,
+   "algorithms": 8,
+   "independent_arithmetic_recomputed": 200,
+   "arithmetic_errors": 0,
+   "editorial_verified": 0
+  }
+ },
+ "independently_verified_unique_count": 0,
+ "remaining_to_first_100k_verified": 100000,
+ "notes": [
+  "835 distinct candidate question stems across 6 pilot files, not verified release.",
+  "652 new candidates since round start, all awaiting independent editorial review.",
+  "History excluded; no SQL or server update."
+ ],
+ "total_new_candidates_since_round_start": 652,
+ "shards": [],
+ "released": 0,
+ "shard_size": 5000,
+ "production": {
+  "candidate_count": 338,
+  "verified_mechanical": 252,
+  "rejected": 86,
+  "released": 0,
+  "gate": "APPROVAL_REQUIRED",
+  "shard_layout": "shards/<fan>-<sinf>/shard-NNNN.jsonl.xz",
+  "updated_at": "2026-11-28T12:23:59+00:00"
+ },
+ "updated_at": "2026-11-28T12:23:59+00:00"
 }

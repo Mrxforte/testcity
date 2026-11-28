@@ -2,15 +2,25 @@
  "batch": "1",
  "counts": {
   "units": 6,
-  "candidate_count": 347,
+  "candidate_count": 338,
   "verified_count": 252,
-  "rejected_count": 95,
+  "rejected_count": 86,
   "approved_count": 0,
   "approved_unknown": 0,
   "released_count": 0,
   "released_verified": 0,
   "batch_target": 100000,
   "target_total": 3000000
+ },
+ "round_manifest": {
+  "round": 1,
+  "status": "VERIFIED_CANDIDATES_PENDING_APPROVAL",
+  "shard_target": 5000,
+  "shard_count": 20,
+  "shards_created": 0,
+  "verified_unique_count": 0,
+  "problems": [],
+  "ok": true
  },
  "integrity": {
   "shard_files": 0,
