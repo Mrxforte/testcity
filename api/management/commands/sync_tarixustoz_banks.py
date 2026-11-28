@@ -118,7 +118,18 @@ class Command(BaseCommand):
                     "refusing to overwrite or delete existing questions"
                 )
             if before == expected:
-                self.stdout.write(f"SKIP {entry['folder']}: already {before} questions")
+                # A matching count alone does not prove that these are the
+                # imported bank rows: protect unrelated existing questions.
+                imported = queryset.filter(
+                    generation_model="TarixUstoz-FactBank"
+                ).exclude(content_hash="").count()
+                if imported != expected:
+                    raise CommandError(
+                        f"{entry['folder']}: database has {before} rows but only "
+                        f"{imported} have TarixUstoz archive provenance. "
+                        "Refusing to silently treat them as imported."
+                    )
+                self.stdout.write(f"SKIP {entry['folder']}: archive rows already present ({imported})")
                 continue
             # Existing importer is idempotent by content_hash when replace=False.
             # Each book's changes are rolled back on a count mismatch.
