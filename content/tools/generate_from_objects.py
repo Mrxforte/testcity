@@ -41,7 +41,7 @@ def valid_source(fact, grade: int, book: Path) -> bool:
     return (type(fact.get("grade")) is int and fact["grade"] == grade
             and fact.get("book") == book.name and
             type(fact.get("page")) is int and fact["page"] >= 1
-            and isinstance(fact.get("evidence"), str) and len(fact["evidence"].strip()) >= 25
+            and isinstance(fact.get("evidence"), str) and len(fact["evidence"].strip()) >= (12 if fact.get("kind") == "formula" else 25)
             and not any(bad in fact["evidence"].lower() for bad in ("�", "___", "  " * 3)))
 
 
@@ -100,25 +100,31 @@ def definition_question(subject, book, fact, pool, rng):
             or any(x in (term + " " + definition).lower() for x in BLOCKED)
             or definition != str(fact.get("evidence") or "").strip()):
         return None
-    # The candidate has to come from the same book and other source definitions.
+    # The definition itself may mention the term. Ask for the definition
+    # corresponding to the term, not for the term revealed in the quote.
     peers = [other for other in pool if other is not fact
              and valid_source(other, fact["grade"], book)
              and CLEAN_TERM.fullmatch(str(other.get("term", "")).strip())
-             and str(other.get("term", "")).casefold() != term.casefold()]
+             and str(other.get("term", "")).casefold() != term.casefold()
+             and 42 <= len(str(other.get("definition", ""))) <= 200
+             and not any(x in str(other.get("definition", "")).lower() for x in BLOCKED)]
     rng.shuffle(peers)
     wrong = []
     for other in peers:
-        label = str(other["term"]).strip()
-        if label.casefold() not in {x.casefold() for x in wrong} and label.casefold() != term.casefold():
-            wrong.append(label)
+        value = str(other.get("definition") or "").strip()
+        if value and value.casefold() != definition.casefold() and value.casefold() not in {x.casefold() for x in wrong}:
+            wrong.append(value)
         if len(wrong) == 3:
             break
     if len(wrong) < 3:
         return None
+    # A secondary editor/LLM must still check the semantic relationship;
+    # structural checks cannot prove that a peer definition is untrue.
     return make_mcq(subject, book, fact, f"{subject}-object-definition",
-                    f"Quyidagi darslik ta'rifi qaysi atamani bildiradi? «{definition}»",
-                    term, wrong, f"To‘g‘ri atama — «{term}». Manba: {book.name}, {fact['page']}-bet. "
-                    "Boshqa variantlar boshqa tushunchalarni bildiradi.", rng,
+                    f"Darslikka ko‘ra «{term}» tushunchasiga qaysi ta’rif mos keladi?",
+                    definition, wrong,
+                    f"To‘g‘ri ta’rif: {definition} Manba: {book.name}, {fact['page']}-bet. "
+                    "Boshqa ta’riflar shu kitobdagi boshqa tushunchalarga tegishli.", rng,
                     difficulty="medium", topic="Atama va ta'rif")
 
 
