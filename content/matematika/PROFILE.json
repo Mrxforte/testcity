@@ -115,7 +115,8 @@
       "source_kinds": [
         "definition",
         "problem",
-        "unit"
+        "unit",
+        "formula"
       ]
     },
     {
@@ -133,7 +134,8 @@
       "source_kinds": [
         "figure",
         "definition",
-        "theorem"
+        "theorem",
+        "formula"
       ]
     },
     {
@@ -256,6 +258,11 @@
       "version": "1.7.0",
       "date": "2026-11-25",
       "change": "G4 bajarildi: bilim grafi va seedlar qurildi, struktura qayta yig'ildi; ekstraktor sifati (ta'rif, birlik) yaxshilandi."
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-11-28",
+      "change": "Math number-unit conversion and geometry formula objects mapped to NUMBER/GEOMETRY filters; preserve exact source-topic checks."
     }
   ],
   "structure": {
