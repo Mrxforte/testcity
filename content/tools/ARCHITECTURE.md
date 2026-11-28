@@ -172,7 +172,47 @@ FormulaFamily(code="fizika-01", title="Tekis harakat tezligi", formula="s/t",
 Hozir jadval bilan qoplangan fanlar: `fizika`, `kimyo`, `astronomiya`,
 `geografiya`, `biologiya` (har biri 20 algoritm); `matematika` — 20 ta
 qo'lda yozilgan algoritm + 4 ta boshlang'ich sinf oilasi
-(`itemgen/subjects/matematika_boshlangich.py`, `grades=(1..4)`).
+(`itemgen/subjects/matematika_boshlangich.py`, `grades=(1..4)`) + 6 ta
+darslik mavzusiga qat'iy bog'langan oila (`itemgen/subjects/matematika_5sinf.py`,
+`matematika-25..30`, 5-sinf).
+
+## 4.3.1 Mavzuga bog'langan oilalar (`itemgen/curriculum.py`)
+
+`formula.py` dalilni kalit so'z bo'yicha tanlaydi — shu sababli algebra masalasi
+5-sinfning "Oilada tejamkorlik" bobidan iqtibos olib qolishi mumkin edi. Bu modul
+shu erkinlikni olib tashlaydi:
+
+```python
+CurriculumFamily(
+    code="matematika-25", title="Harakatga doir masala",
+    pin=TopicPin(book="5-sinf-matematika-1-qism",
+                 title_re=r"^Harakatga doir masalalar$", grade=5,
+                 directions=("PRACTICE",), keywords=("tezlik", "masofa", "vaqt")),
+    symbols=(Symbol("v", "tezlik", "km/soat", SPEEDS), ...),
+    cases=(Case(code="masofa", marker="bosib o'tadi", target="s", formula="v*t",
+                inputs=("v", "t"), wrong=("t", "v", "v+t"), ...),
+           Case(code="tezlik", marker="tezligini toping", target="v",
+                formula="d/t", inputs=("d", "t"), derived=(("d", "v*t"),), ...)),
+)
+```
+
+* `TopicPin` — kitob + mavzu nomi (regex) + sahifa oralig'i. Iqtibos **faqat**
+  shu mavzuning sahifalaridan olinadi, ya'ni savol ↔ sahifa ↔ mavzu bitta
+  shartnoma.
+* `Case` — qoidaning bitta **yo'nalishi**: qaysi belgi so'raladi, qaysi belgilar
+  beriladi, savol matni, birlik va `wrong` (e'lon qilingan xato modellari).
+  `derived` berilgan sonlarni izchil qiladi (`s = v*t`), `order`/`distinct`
+  maktabga mos qiymatlarni kafolatlaydi.
+* Javob **uch marta** tekshiriladi: builder, `validate_pinned` (teglardan),
+  `resolve_from_text` (savol matnidagi sonlardan, yo'nalishni marker bilan
+  aniqlab). Uchtasi mos kelmasa savol chiqmaydi.
+* `distractors_for` har bir noto'g'ri variantni e'lon qilingan ifoda bilan qayta
+  hisoblaydi; variant yetmasa `ItemError` — "to'ldiruvchi" son o'ylab topilmaydi.
+* Yangi mavzu = yangi `CurriculumFamily` qatori, kod o'zgarmaydi.
+
+Ishlab chiqarish quvuri (`content/tools/production/`) sukut bo'yicha faqat shu
+pinlangan oilalarni chiqaradi: ularning har bir savolini mustaqil tekshirish
+mumkin. Boshqa algoritmlar `--allow-legacy` / `--allow-generic` bilan ochiladi.
 
 ### Yuklama byudjeti (`itemgen/budget.py`)
 
@@ -194,9 +234,11 @@ python content/tools/generate_items.py --subject matematika --no-grade-budget
 | Yangi fan | `PROFILE.json` + `SUBJECT_RULES`/`FAMILY_BY_SUBJECT` | `sync_all`, `pipeline`, validator |
 | Yangi fakt turi | `PROFILE.json.fact_kinds` + ekstraktor | domen qatlamidan yuqoriga |
 | Yangi domen oilasi | `extract_structural_facts.py` + `FAMILY_DIRECTIONS` | CLI, `contentlib` |
+| Yangi mavzuga bog'langan oila | `itemgen/subjects/<fan>_<sinf>.py` (`CurriculumFamily`) | `curriculum.py`, `verify.py` |
 | Yangi quvur qadami | `sync_all.build_steps()` | tool'lar ichidagi mantiq |
 | Yangi artefakt formati | `contentlib/pages.py` yoki yangi modul | har bir tool alohida |
 | Yangi hisobot/tekshiruv | `validate_structure.py` (`Report.quality`) | ekstraktorlar |
+| Yangi ishlab chiqarish qadami | `production/cli.py` + `production/README.md` | `itemgen` generatorlari |
 
 ## 6. Bog'liqliklar (dependency inversion)
 

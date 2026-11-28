@@ -1,0 +1,96 @@
+# Production CLI (3 000 000 savol quvuri)
+
+```bash
+python -m content.tools.production status                # haqiqiy sonlar + checkpoint
+python -m content.tools.production run --batch 1         # N ta bajarish birligini yurgizish
+python -m content.tools.production resume                # checkpointdagi keyingi birlikdan davom
+python -m content.tools.production audit                 # shard butunligi + mavzu qamrovi
+python -m content.tools.production run-all               # to'xtash shartigacha birliklarni aylantirish
+python -m content.tools.production approve --batch 1 --file approvals.json --approver "ism"
+```
+
+## Hisoblagichlar (faqat oxirgisi 3 mln ga kiradi)
+
+| Hisoblagich | Ma'nosi | Qayerdan olinadi |
+|---|---|---|
+| `candidate_count` | generatsiya qilingan barcha qatorlar | `candidates/` + `rejected/` |
+| `verified_count` | mustaqil tekshiruvdan o'tganlari | `candidates/unit-*.jsonl` |
+| `approved_count` | **muharrir** tasdiqlaganlari | `approvals.json` ∩ verified |
+| `released_count` | `.jsonl.xz` shardga chiqarilganlari | `shards/**/shard-*.jsonl.xz` |
+
+`status` va `audit` bu sonlarni har safar **fayllardan qayta sanaydi**;
+checkpointdagi raqamga ishonmaydi.
+
+## Fayl tuzilmasi
+
+```
+content/batches/
+  PRODUCTION_STATE.json            # davomiylik fayli (atomik yangilanadi)
+  index/keys.txt                   # batchlararo dublikat indeksi (item_key)
+  logs/production.log              # bajarilish jurnali
+  batch-1/
+    plan.json                      # unit -> (fan, algoritm) barqaror xaritasi
+    coverage.json                  # algoritm urinishlari va bo'shliqlar (gap)
+    candidates/unit-0000.jsonl     # verified candidate'lar
+    rejected/unit-0000.jsonl       # rad etilganlar + sabab
+    reports/unit-0000.json         # birlik hisoboti (davomiylik, sabablar, mavzular)
+    approvals.json                 # muharrir tasdig'i (faqat `approve` yozadi)
+    shards/matematika-05/shard-0001.jsonl.xz
+    manifest.json                  # har shard: sha256, soni, kitoblar kesimi
+```
+
+**Shard tartibi:** fan + sinf papkasi (`shards/matematika-05/`), ichida qatorlar
+kitob va sahifa bo'yicha tartiblangan. Shunday qilib 5-sinf matematikasi bir
+papkada turadi, lekin batch manifesti umumiy sonlarni saqlaydi.
+
+**Bajarish birligi (unit)** — checkpoint birligi, bank tuzilmasi emas: bitta
+`(fan, algoritm)` dan `--unit-size` (default 250) savol. Birlik tugagach
+`PRODUCTION_STATE.json` atomik almashtiriladi; yarim birlik hech qachon qolmaydi.
+
+## Nima tekshiriladi (`verify.py`)
+
+1. **Kontrakt** — 4 ta noyob variant, sahifa ≥ 1, iqtibos ≥ 12 belgi, izoh ≥ 40 belgi.
+2. **Teglardan qayta yechish** — algoritm validatorining o'zi (`fx`/`vals`).
+3. **Matndan qayta yechish** — `curriculum.resolve_from_text` savoldagi sonlarni
+   qayta o'qib, **savolda so'ralgan** kattalikni yechadi.
+4. **Chalg'ituvchilar** — har bir noto'g'ri variant e'lon qilingan xato modeli
+   (`d1..d5`) bilan qayta hisoblanadi; variantlar orasida "javobga juda yaqin"
+   yoki nol bo'lganlari rad etiladi.
+5. **Manba** — iqtibos kitobning o'sha sahifasida **so'zma-so'z** uchraydi
+   (kitob matni qayta o'qiladi) va `pin=` mavzu oralig'i ichida yotadi.
+
+Faqat pinlangan oilalar (`itemgen/curriculum.py`) shu darajada tekshiriladi.
+Shu sababli `run` sukut bo'yicha faqat ularni ishlatadi; `--allow-legacy` va
+`--allow-generic` — ongli ravishda past sifat darajasi.
+
+## Muharrir tasdig'i
+
+Kod hech qachon o'z mahsulotini VERIFIED qilib belgilamaydi. Tasdiq alohida fayl
+bilan beriladi:
+
+```json
+{"approver": "M. Karimov", "notes": "5-sinf 1-qism, 1-10 mavzu ko'rildi",
+ "approved": ["<item_key>", "..."]}
+```
+
+`approve` faylni o'qiydi, faqat verified va noma'lum bo'lmagan kalitlarni qabul
+qiladi, keyin `--package` bilan shardni yozadi. Shard **bir marta** yoziladi:
+mavjud faylni qayta yozish `StorageError` beradi.
+
+## To'xtash shartlari
+
+- `BLOCKED_SOURCE_COVERAGE` — barcha rejalashtirilgan algoritmlar `gap` bo'ldi
+  (manba yetmadi). Savol o'ylab topilmaydi, bo'shliq `coverage.json` ga yoziladi.
+- `BLOCKED_AWAITING_APPROVAL` — verified candidate'lar bor, tasdiq yo'q.
+- `COMPLETE` — batch shardlari to'ldi.
+- `NO_UNITS_LEFT`, `UNIT_BUDGET` — reja/limit tugadi.
+
+## Testlar
+
+```bash
+python manage.py test catalog.tests.test_production
+```
+
+15 test: kalit mosligi (app importer bilan bir xil), verifier rad etishlari,
+birlik atomligi + resume, dublikat indeksi, tasdiqsiz shard chiqmasligi, shard
+qayta yozilmasligi, audit butunligi, CLI `status`/`run`/`resume`/`audit`/`approve`.

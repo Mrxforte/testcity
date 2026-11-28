@@ -1,0 +1,32 @@
+{
+ "batch": "1",
+ "unit_size": 42,
+ "shard_size": 5000,
+ "codes": [
+  {
+   "code": "matematika-25",
+   "subject": "matematika"
+  },
+  {
+   "code": "matematika-26",
+   "subject": "matematika"
+  },
+  {
+   "code": "matematika-27",
+   "subject": "matematika"
+  },
+  {
+   "code": "matematika-28",
+   "subject": "matematika"
+  },
+  {
+   "code": "matematika-29",
+   "subject": "matematika"
+  },
+  {
+   "code": "matematika-30",
+   "subject": "matematika"
+  }
+ ],
+ "created_at": "2026-11-28T12:15:19+00:00"
+}

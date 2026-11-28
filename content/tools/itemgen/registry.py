@@ -19,6 +19,7 @@ Builder = Callable[..., Item]
 
 _CATALOG: dict[str, dict[str, "Algorithm"]] = {}
 _PLANNED: dict[str, list[str]] = {}
+_LOADED: set[str] = set()
 
 
 @dataclass(frozen=True)
@@ -107,9 +108,15 @@ def load_all() -> None:
 
 
 def load_subject(subject: str) -> None:
-    """Import the subject module (if any) and always add the structure shapes."""
+    """Import the subject module (if any) and always add the structure shapes.
+
+    Memoised: the structure layers (topic/matching/facts) scan every topic of the
+    subject, which costs seconds; a production run calls this once per unit.
+    """
     import importlib
 
+    if subject in _LOADED:
+        return
     module = f"itemgen.subjects.{subject.replace('-', '_')}"
     try:
         importlib.import_module(module)
@@ -129,3 +136,4 @@ def load_subject(subject: str) -> None:
         raise ValueError(
             f"{subject}: na algoritm moduli, na mavzu/fakt topildi ? "
             f"content/{subject} strukturasini tekshiring")
+    _LOADED.add(subject)

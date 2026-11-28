@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated": "2026-11-21",
+  "updated": "2026-11-28",
   "note": "Savol generatorlari registri (RULES.md 3.6). Profil `generators` maydoni shu kodlardan tanlaydi; har generator qaysi `knowledge.layout` ni talab qilishi va qaysi artefaktni yozishi shu yerda e'lon qilinadi.",
   "generators": {
     "book_bank": {
@@ -96,6 +96,22 @@
         "mcq"
       ],
       "summary": "Xarita/jadval asosidagi savol; javob jadvaldagi qiymatdan tekshiriladi."
+    },
+    "curriculum_pinned": {
+      "name": "Darslik mavzusiga bog'langan oila",
+      "layout": "graph",
+      "artifact": "generated/units/*.jsonl",
+      "produces": "seeds",
+      "tool": "content/tools/itemgen/curriculum.py",
+      "inputs": [
+        "source/topics",
+        "source/text",
+        "PROFILE.directions"
+      ],
+      "modes": [
+        "mcq"
+      ],
+      "summary": "Bitta darslik mavzusi va sahifasiga bog'langan, yo'nalishli (forward/reverse) masala; iqtibos o'sha mavzu sahifalaridan, chalg'ituvchilar e'lon qilingan xato modellari."
     }
   }
 }

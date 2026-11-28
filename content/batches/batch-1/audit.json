@@ -1,0 +1,1483 @@
+{
+ "batch": "1",
+ "counts": {
+  "units": 6,
+  "candidate_count": 347,
+  "verified_count": 252,
+  "rejected_count": 95,
+  "approved_count": 0,
+  "approved_unknown": 0,
+  "released_count": 0,
+  "released_verified": 0,
+  "batch_target": 100000,
+  "target_total": 3000000
+ },
+ "integrity": {
+  "shard_files": 0,
+  "released_rows": 0,
+  "duplicates": 0,
+  "problems": [],
+  "manifest_released": 0,
+  "ok": true
+ },
+ "coverage": [
+  {
+   "subject": "matematika",
+   "topics_total": 451,
+   "topics_covered": 6,
+   "items": 252,
+   "by_grade": {
+    "1": {
+     "topics": 29,
+     "items": 0
+    },
+    "2": {
+     "topics": 26,
+     "items": 0
+    },
+    "3": {
+     "topics": 27,
+     "items": 0
+    },
+    "4": {
+     "topics": 27,
+     "items": 0
+    },
+    "5": {
+     "topics": 58,
+     "items": 252
+    },
+    "6": {
+     "topics": 30,
+     "items": 0
+    },
+    "7": {
+     "topics": 79,
+     "items": 0
+    },
+    "8": {
+     "topics": 50,
+     "items": 0
+    },
+    "9": {
+     "topics": 75,
+     "items": 0
+    },
+    "10": {
+     "topics": 18,
+     "items": 0
+    },
+    "11": {
+     "topics": 32,
+     "items": 0
+    }
+   },
+   "gaps": [
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "1–8-betlar",
+     "page": 1
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "9–16-betlar",
+     "page": 9
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "17–24-betlar",
+     "page": 17
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "25–32-betlar",
+     "page": 25
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "33–40-betlar",
+     "page": 33
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "41–48-betlar",
+     "page": 41
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "49–56-betlar",
+     "page": 49
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "57–64-betlar",
+     "page": 57
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "65–72-betlar",
+     "page": 65
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "73–80-betlar",
+     "page": 73
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "81–88-betlar",
+     "page": 81
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "89–96-betlar",
+     "page": 89
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "97–104-betlar",
+     "page": 97
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "105–112-betlar",
+     "page": 105
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "113–120-betlar",
+     "page": 113
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "121–128-betlar",
+     "page": 121
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "129–136-betlar",
+     "page": 129
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "137–144-betlar",
+     "page": 137
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "145–152-betlar",
+     "page": 145
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topic": "153–160-betlar",
+     "page": 153
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika-daftari",
+     "grade": 1,
+     "topic": "1–8-betlar",
+     "page": 1
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika-daftari",
+     "grade": 1,
+     "topic": "9–16-betlar",
+     "page": 9
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika-daftari",
+     "grade": 1,
+     "topic": "17–24-betlar",
+     "page": 17
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika-daftari",
+     "grade": 1,
+     "topic": "25–32-betlar",
+     "page": 25
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika-daftari",
+     "grade": 1,
+     "topic": "33–40-betlar",
+     "page": 33
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika-daftari",
+     "grade": 1,
+     "topic": "41–48-betlar",
+     "page": 41
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika-daftari",
+     "grade": 1,
+     "topic": "49–56-betlar",
+     "page": 49
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika-daftari",
+     "grade": 1,
+     "topic": "57–64-betlar",
+     "page": 57
+    },
+    {
+     "subject": "matematika",
+     "book": "1-sinf-matematika-daftari",
+     "grade": 1,
+     "topic": "65–72-betlar",
+     "page": 65
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "1–8-betlar",
+     "page": 1
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "9–16-betlar",
+     "page": 9
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "17–24-betlar",
+     "page": 17
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "25–32-betlar",
+     "page": 25
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "33–40-betlar",
+     "page": 33
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "41–48-betlar",
+     "page": 41
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "49–56-betlar",
+     "page": 49
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "57–64-betlar",
+     "page": 57
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "65–72-betlar",
+     "page": 65
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "73–80-betlar",
+     "page": 73
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "81–88-betlar",
+     "page": 81
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "89–96-betlar",
+     "page": 89
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "97–104-betlar",
+     "page": 97
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "105–112-betlar",
+     "page": 105
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "113–120-betlar",
+     "page": 113
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "121–128-betlar",
+     "page": 121
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "129–136-betlar",
+     "page": 129
+    },
+    {
+     "subject": "matematika",
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topic": "137–144-betlar",
+     "page": 137
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "1–8-betlar",
+     "page": 1
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "9–16-betlar",
+     "page": 9
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "17–24-betlar",
+     "page": 17
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "25–32-betlar",
+     "page": 25
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "33–40-betlar",
+     "page": 33
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "41–48-betlar",
+     "page": 41
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "49–56-betlar",
+     "page": 49
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "57–64-betlar",
+     "page": 57
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "65–72-betlar",
+     "page": 65
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "73–80-betlar",
+     "page": 73
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "81–88-betlar",
+     "page": 81
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "89–96-betlar",
+     "page": 89
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "97–104-betlar",
+     "page": 97
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "105–112-betlar",
+     "page": 105
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "113–120-betlar",
+     "page": 113
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "121–128-betlar",
+     "page": 121
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "129–136-betlar",
+     "page": 129
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "137–144-betlar",
+     "page": 137
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "145–152-betlar",
+     "page": 145
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "153–160-betlar",
+     "page": 153
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "161–168-betlar",
+     "page": 161
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "169–176-betlar",
+     "page": 169
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "177–184-betlar",
+     "page": 177
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topic": "185–192-betlar",
+     "page": 185
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-2-qism",
+     "grade": 11,
+     "topic": "Piramida va kesik piramida",
+     "page": 113
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-2-qism",
+     "grade": 11,
+     "topic": "Konus va kesik konus",
+     "page": 127
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-2-qism",
+     "grade": 11,
+     "topic": "Bobni takrorlashga doir amaliy mashqlar",
+     "page": 140
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-2-qism",
+     "grade": 11,
+     "topic": "Shar va uning elementlari",
+     "page": 146
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-2-qism",
+     "grade": 11,
+     "topic": "Shar va uning bo'laklari hajmi",
+     "page": 155
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-2-qism",
+     "grade": 11,
+     "topic": "Sfera sirtining yuzi",
+     "page": 165
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-2-qism",
+     "grade": 11,
+     "topic": "Bobni takrorlashga doir amaliy mashqlar",
+     "page": 165
+    },
+    {
+     "subject": "matematika",
+     "book": "11-sinf-matematika-2-qism",
+     "grade": 11,
+     "topic": "Stereometriyani takrorlashga doir test topshiriqlari",
+     "page": 177
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "1–8-betlar",
+     "page": 1
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "9–16-betlar",
+     "page": 9
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "17–24-betlar",
+     "page": 17
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "25–32-betlar",
+     "page": 25
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "33–40-betlar",
+     "page": 33
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "41–48-betlar",
+     "page": 41
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "49–56-betlar",
+     "page": 49
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "57–64-betlar",
+     "page": 57
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "65–72-betlar",
+     "page": 65
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "73–80-betlar",
+     "page": 73
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "81–88-betlar",
+     "page": 81
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "89–96-betlar",
+     "page": 89
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "97–104-betlar",
+     "page": 97
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "105–112-betlar",
+     "page": 105
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "113–120-betlar",
+     "page": 113
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "121–128-betlar",
+     "page": 121
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "129–136-betlar",
+     "page": 129
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "137–144-betlar",
+     "page": 137
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "145–152-betlar",
+     "page": 145
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "153–160-betlar",
+     "page": 153
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "161–168-betlar",
+     "page": 161
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "169–176-betlar",
+     "page": 169
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "177–184-betlar",
+     "page": 177
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "185–192-betlar",
+     "page": 185
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "193–200-betlar",
+     "page": 193
+    },
+    {
+     "subject": "matematika",
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topic": "201–208-betlar",
+     "page": 201
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "1–8-betlar",
+     "page": 1
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "9–16-betlar",
+     "page": 9
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "17–24-betlar",
+     "page": 17
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "25–32-betlar",
+     "page": 25
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "33–40-betlar",
+     "page": 33
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "41–48-betlar",
+     "page": 41
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "49–56-betlar",
+     "page": 49
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "57–64-betlar",
+     "page": 57
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "65–72-betlar",
+     "page": 65
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "73–80-betlar",
+     "page": 73
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "81–88-betlar",
+     "page": 81
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "89–96-betlar",
+     "page": 89
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "97–104-betlar",
+     "page": 97
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "105–112-betlar",
+     "page": 105
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "113–120-betlar",
+     "page": 113
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "121–128-betlar",
+     "page": 121
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "129–136-betlar",
+     "page": 129
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "137–144-betlar",
+     "page": 137
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "145–152-betlar",
+     "page": 145
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "153–160-betlar",
+     "page": 153
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "161–168-betlar",
+     "page": 161
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "169–176-betlar",
+     "page": 169
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "177–184-betlar",
+     "page": 177
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "185–192-betlar",
+     "page": 185
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "193–200-betlar",
+     "page": 193
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "201–208-betlar",
+     "page": 201
+    },
+    {
+     "subject": "matematika",
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topic": "209–213-betlar",
+     "page": 209
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "1–8-betlar",
+     "page": 1
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "9–16-betlar",
+     "page": 9
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "17–24-betlar",
+     "page": 17
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "25–32-betlar",
+     "page": 25
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "33–40-betlar",
+     "page": 33
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "41–48-betlar",
+     "page": 41
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "49–56-betlar",
+     "page": 49
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "57–64-betlar",
+     "page": 57
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "65–72-betlar",
+     "page": 65
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "73–80-betlar",
+     "page": 73
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "81–88-betlar",
+     "page": 81
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "89–96-betlar",
+     "page": 89
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "97–104-betlar",
+     "page": 97
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "105–112-betlar",
+     "page": 105
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "113–120-betlar",
+     "page": 113
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "121–128-betlar",
+     "page": 121
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "129–136-betlar",
+     "page": 129
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "137–144-betlar",
+     "page": 137
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "145–152-betlar",
+     "page": 145
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "153–160-betlar",
+     "page": 153
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "161–168-betlar",
+     "page": 161
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "169–176-betlar",
+     "page": 169
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "177–184-betlar",
+     "page": 177
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "185–192-betlar",
+     "page": 185
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "193–200-betlar",
+     "page": 193
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "201–208-betlar",
+     "page": 201
+    },
+    {
+     "subject": "matematika",
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topic": "209–212-betlar",
+     "page": 209
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Natural sonlar va nol",
+     "page": 6
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Sodda geometrik shakllar",
+     "page": 6
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Shkalalar va sonlar nuri",
+     "page": 16
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Natural sonlarni taqqoslash",
+     "page": 20
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Natural sonlarni yaxlitlash",
+     "page": 22
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Natural sonlarni qo'shish",
+     "page": 22
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Natural sonlarni ayirish",
+     "page": 28
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Sonli va harfli ifodalar",
+     "page": 28
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Matematik masala va tenglamalar",
+     "page": 34
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "I bobni takrorlashga doir masalalar",
+     "page": 40
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Natural sonlarni ko'paytirish",
+     "page": 43
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Natural sonlarni bo'lish",
+     "page": 48
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Qoldiqli bo'lish",
+     "page": 54
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Qulay va tezkor hisoblash usullari",
+     "page": 58
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Ifodalarni soddalashtirish",
+     "page": 60
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "O'tilganlarni takrorlashga doir masalalar",
+     "page": 64
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Murakkabroq masalalarni yechish",
+     "page": 66
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Ma'lumotlar bilan ishlash",
+     "page": 66
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Loyiha ishi namunasi",
+     "page": 86
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "II bobni takrorlashga doir masalalar",
+     "page": 88
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Matnli masalalar",
+     "page": 91
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Qismlarga doir masalalar",
+     "page": 91
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Geometrik mazmundagi matnli masalalar",
+     "page": 91
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Ikki jism harakatiga doir masalalar",
+     "page": 106
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Iqtisodiy mazmundagi matnli masalalar",
+     "page": 110
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Bajarilgan ishga doir masalalar",
+     "page": 110
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "III bobni takrorlashga doir masalalar",
+     "page": 114
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Burchaklar",
+     "page": 127
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Parallel va perpendikulyar to'g'ri chiziqlar",
+     "page": 127
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "Siniq chiziq va uning uzunligi",
+     "page": 128
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topic": "O'tilganlarni takrorlashga doir masalalar",
+     "page": 134
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-2-qism",
+     "grade": 5,
+     "topic": "Murakkab shakllarning yuzi",
+     "page": 5
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-2-qism",
+     "grade": 5,
+     "topic": "Yuzni chamalab taqribiy hisoblash",
+     "page": 13
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-2-qism",
+     "grade": 5,
+     "topic": "IV bobni takrorlashga doir masalalar",
+     "page": 15
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-2-qism",
+     "grade": 5,
+     "topic": "Ulushlar va oddiy kasrlar",
+     "page": 17
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-2-qism",
+     "grade": 5,
+     "topic": "Kasrlarni taqqoslash ........................p",
+     "page": 24
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-2-qism",
+     "grade": 5,
+     "topic": "To'g'ri va noto'g'ri kasrlar",
+     "page": 24
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-2-qism",
+     "grade": 5,
+     "topic": "Bir xil maxrajli kasrlarni qo'shuish va ayirish",
+     "page": 31
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-2-qism",
+     "grade": 5,
+     "topic": "Bo'lish va kasrlar",
+     "page": 35
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-2-qism",
+     "grade": 5,
+     "topic": "O'tilganlarni takrorlashga doir masalalar",
+     "page": 38
+    },
+    {
+     "subject": "matematika",
+     "book": "5-sinf-matematika-2-qism",
+     "grade": 5,
+     "topic": "Aralash sonlar",
+     "page": 38
+    }
+   ],
+   "gap_count": 445
+  }
+ ],
+ "exhausted_algorithms": [],
+ "gaps": [],
+ "ok": true
+}

@@ -1,279 +1,285 @@
 {
-  "code": "matematika",
-  "name": "Matematika",
-  "version": "1.7.0",
-  "updated": "2026-11-27",
-  "status": "questions",
-  "category": "exact",
-  "catalog_subject": "matematika",
-  "archetype": "problem_solving",
-  "evidence_policy": "textbook",
-  "grades": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11
+ "code": "matematika",
+ "name": "Matematika",
+ "version": "1.8.0",
+ "updated": "2026-11-28",
+ "status": "questions",
+ "category": "exact",
+ "catalog_subject": "matematika",
+ "archetype": "problem_solving",
+ "evidence_policy": "textbook",
+ "grades": [
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "facts_layout": "kind_files",
+ "books": [
+  "1-sinf-matematika",
+  "1-sinf-matematika-daftari",
+  "10-sinf-matematika",
+  "11-sinf-matematika-1-qism",
+  "11-sinf-matematika-2-qism",
+  "2-sinf-matematika",
+  "3-sinf-matematika",
+  "4-sinf-matematika",
+  "5-sinf-matematika-1-qism",
+  "5-sinf-matematika-2-qism",
+  "6-sinf-matematika",
+  "7-sinf-algebra",
+  "7-sinf-geometriya",
+  "8-sinf-algebra",
+  "8-sinf-geometriya",
+  "9-sinf-algebra",
+  "9-sinf-geometriya"
+ ],
+ "source_requirements": {
+  "text": true,
+  "topics": true,
+  "note": "matn va topics TOC bo'yicha ajratildi (8 kitob)."
+ },
+ "record_contract": {
+  "required": [
+   "kind",
+   "page",
+   "evidence",
+   "book"
   ],
-  "facts_layout": "kind_files",
-  "books": [
-    "1-sinf-matematika",
-    "1-sinf-matematika-daftari",
-    "10-sinf-matematika",
-    "11-sinf-matematika-1-qism",
-    "11-sinf-matematika-2-qism",
-    "2-sinf-matematika",
-    "3-sinf-matematika",
-    "4-sinf-matematika",
-    "5-sinf-matematika-1-qism",
-    "5-sinf-matematika-2-qism",
-    "6-sinf-matematika",
-    "7-sinf-algebra",
-    "7-sinf-geometriya",
-    "8-sinf-algebra",
-    "8-sinf-geometriya",
-    "9-sinf-algebra",
-    "9-sinf-geometriya"
+  "evidence_min_chars": 12,
+  "blocked_quality": [
+   "ocr"
+  ]
+ },
+ "fact_kinds": {
+  "definition": {
+   "required": [
+    "term",
+    "definition"
+   ],
+   "questionable": true
+  },
+  "figure": {
+   "required": [
+    "caption"
+   ],
+   "questionable": true
+  },
+  "formula": {
+   "required": [
+    "expression"
+   ],
+   "questionable": true
+  },
+  "problem": {
+   "required": [
+    "prompt"
+   ],
+   "questionable": true
+  },
+  "rule": {
+   "required": [
+    "rule",
+    "statement"
+   ],
+   "questionable": true
+  },
+  "section": {
+   "required": [
+    "title"
+   ],
+   "questionable": false
+  },
+  "theorem": {
+   "required": [
+    "name",
+    "statement"
+   ],
+   "questionable": true
+  },
+  "unit": {
+   "required": [
+    "value",
+    "unit"
+   ],
+   "questionable": true
+  }
+ },
+ "directions": [
+  {
+   "code": "NUMBER",
+   "name": "Sonlar va hisoblash",
+   "source_kinds": [
+    "definition",
+    "problem",
+    "unit",
+    "formula"
+   ]
+  },
+  {
+   "code": "ALGEBRA",
+   "name": "Algebra va tenglamalar",
+   "source_kinds": [
+    "formula",
+    "rule",
+    "theorem"
+   ]
+  },
+  {
+   "code": "GEOMETRY",
+   "name": "Geometrik shakllar",
+   "source_kinds": [
+    "figure",
+    "definition",
+    "theorem",
+    "formula"
+   ]
+  },
+  {
+   "code": "THEOREM",
+   "name": "Qoidalar va teoremalar",
+   "source_kinds": [
+    "rule",
+    "theorem"
+   ]
+  },
+  {
+   "code": "PRACTICE",
+   "name": "Masala va mashqlar",
+   "source_kinds": [
+    "problem",
+    "figure"
+   ]
+  },
+  {
+   "code": "TOPIC",
+   "name": "Mavzular",
+   "source_kinds": [
+    "section"
+   ]
+  }
+ ],
+ "generators": [
+  "numeric_variants",
+  "seed_templates",
+  "curriculum_pinned"
+ ],
+ "knowledge": {
+  "layout": "graph",
+  "artifacts": [
+   "entities.jsonl",
+   "relations.jsonl",
+   "seeds.jsonl",
+   "stats.json"
   ],
-  "source_requirements": {
-    "text": true,
-    "topics": true,
-    "note": "matn va topics TOC bo'yicha ajratildi (8 kitob)."
-  },
-  "record_contract": {
-    "required": [
-      "kind",
-      "page",
-      "evidence",
-      "book"
-    ],
-    "evidence_min_chars": 12,
-    "blocked_quality": [
-      "ocr"
-    ]
-  },
-  "fact_kinds": {
-    "definition": {
-      "required": [
-        "term",
-        "definition"
-      ],
-      "questionable": true
-    },
-    "figure": {
-      "required": [
-        "caption"
-      ],
-      "questionable": true
-    },
-    "formula": {
-      "required": [
-        "expression"
-      ],
-      "questionable": true
-    },
-    "problem": {
-      "required": [
-        "prompt"
-      ],
-      "questionable": true
-    },
-    "rule": {
-      "required": [
-        "rule",
-        "statement"
-      ],
-      "questionable": true
-    },
-    "section": {
-      "required": [
-        "title"
-      ],
-      "questionable": false
-    },
-    "theorem": {
-      "required": [
-        "name",
-        "statement"
-      ],
-      "questionable": true
-    },
-    "unit": {
-      "required": [
-        "value",
-        "unit"
-      ],
-      "questionable": true
-    }
-  },
-  "directions": [
-    {
-      "code": "NUMBER",
-      "name": "Sonlar va hisoblash",
-      "source_kinds": [
-        "definition",
-        "problem",
-        "unit",
-        "formula"
-      ]
-    },
-    {
-      "code": "ALGEBRA",
-      "name": "Algebra va tenglamalar",
-      "source_kinds": [
-        "formula",
-        "rule",
-        "theorem"
-      ]
-    },
-    {
-      "code": "GEOMETRY",
-      "name": "Geometrik shakllar",
-      "source_kinds": [
-        "figure",
-        "definition",
-        "theorem",
-        "formula"
-      ]
-    },
-    {
-      "code": "THEOREM",
-      "name": "Qoidalar va teoremalar",
-      "source_kinds": [
-        "rule",
-        "theorem"
-      ]
-    },
-    {
-      "code": "PRACTICE",
-      "name": "Masala va mashqlar",
-      "source_kinds": [
-        "problem",
-        "figure"
-      ]
-    },
-    {
-      "code": "TOPIC",
-      "name": "Mavzular",
-      "source_kinds": [
-        "section"
-      ]
-    }
+  "book_artifacts": [
+   "entities.jsonl",
+   "quiz_items.jsonl",
+   "relations.jsonl",
+   "seeds.jsonl",
+   "stats.json"
   ],
-  "generators": [
-    "numeric_variants",
-    "seed_templates"
+  "seed_templates": [
+   "definition_term",
+   "rule_topic",
+   "term_definition"
+  ]
+ },
+ "references": [],
+ "certificates": [
+  "milliy-sertifikat-matematika"
+ ],
+ "sources": {
+  "extractor": "content/tools/extract_structural_facts.py",
+  "graph": "content/tools/build_knowledge_graph.py",
+  "commands": [
+   "python content/tools/pdf_to_text.py --pdf <pdf> --subject matematika --book <kitob>",
+   "python content/tools/extract_structural_facts.py --subject matematika --book <kitob>",
+   "python content/tools/build_knowledge_graph.py --subject matematika",
+   "python content/tools/build_book_structure.py --subject matematika"
+  ]
+ },
+ "quality": {
+  "ocr_books": [
+   "1-sinf-matematika-daftari"
   ],
-  "knowledge": {
-    "layout": "graph",
-    "artifacts": [
-      "entities.jsonl",
-      "relations.jsonl",
-      "seeds.jsonl",
-      "stats.json"
-    ],
-    "book_artifacts": [
-      "entities.jsonl",
-      "quiz_items.jsonl",
-      "relations.jsonl",
-      "seeds.jsonl",
-      "stats.json"
-    ],
-    "seed_templates": [
-      "definition_term",
-      "rule_topic",
-      "term_definition"
-    ]
+  "notes": [
+   "Reja profili: `milliy-sertifikat-matematika` uchun kontent kutilmoqda.",
+   "PDF kelganda RULES.md 5-bo'lim checklist bo'yicha `fact_kinds`, `directions` va `knowledge` to'ldiriladi.",
+   "Bilim grafi qurildi: 3441 entity, 3242 relation, 426 seed (G4).",
+   "Faktlar generic extract_structural_facts.py orqali ajratildi; knowledge/ qatlami build_knowledge_graph.py bilan qurildi (G4).",
+   "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-matematika-daftari. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
+  ]
+ },
+ "change_log": [
+  {
+   "version": "0.1.0",
+   "date": "2026-11-21",
+   "change": "Reja profili ochildi: sertifikat mavjud, fan kontenti hali yo'q."
   },
-  "references": [],
-  "certificates": [
-    "milliy-sertifikat-matematika"
-  ],
-  "sources": {
-    "extractor": "content/tools/extract_structural_facts.py",
-    "graph": "content/tools/build_knowledge_graph.py",
-    "commands": [
-      "python content/tools/pdf_to_text.py --pdf <pdf> --subject matematika --book <kitob>",
-      "python content/tools/extract_structural_facts.py --subject matematika --book <kitob>",
-      "python content/tools/build_knowledge_graph.py --subject matematika",
-      "python content/tools/build_book_structure.py --subject matematika"
-    ]
+  {
+   "version": "1.1.0",
+   "date": "2026-11-21",
+   "change": "Arxetip `problem_solving` va generatorlar registrga bog'landi (RULES.md 3.5-3.6)."
   },
-  "quality": {
-    "ocr_books": [
-      "1-sinf-matematika-daftari"
-    ],
-    "notes": [
-      "Reja profili: `milliy-sertifikat-matematika` uchun kontent kutilmoqda.",
-      "PDF kelganda RULES.md 5-bo'lim checklist bo'yicha `fact_kinds`, `directions` va `knowledge` to'ldiriladi.",
-      "Bilim grafi qurildi: 3441 entity, 3242 relation, 426 seed (G4).",
-      "Faktlar generic extract_structural_facts.py orqali ajratildi; knowledge/ qatlami build_knowledge_graph.py bilan qurildi (G4).",
-      "Bloklangan kitoblar (matn qatlami yo'q yoki glif kodlari): 1-sinf-matematika-daftari. OCR: content/tools/ocr_pdf_book.py (RULES.md G1)."
-    ]
+  {
+   "version": "1.1.0",
+   "date": "2026-11-21",
+   "change": "`archetype` va `generators` maydonlari qo'shildi (RULES.md 3.5?3.6)"
   },
-  "change_log": [
-    {
-      "version": "0.1.0",
-      "date": "2026-11-21",
-      "change": "Reja profili ochildi: sertifikat mavjud, fan kontenti hali yo'q."
-    },
-    {
-      "version": "1.1.0",
-      "date": "2026-11-21",
-      "change": "Arxetip `problem_solving` va generatorlar registrga bog'landi (RULES.md 3.5-3.6)."
-    },
-    {
-      "version": "1.1.0",
-      "date": "2026-11-21",
-      "change": "`archetype` va `generators` maydonlari qo'shildi (RULES.md 3.5?3.6)"
-    },
-    {
-      "version": "1.2.0",
-      "date": "2026-11-25",
-      "change": "8 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
-    },
-    {
-      "version": "1.3.0",
-      "date": "2026-11-25",
-      "change": "8 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
-    },
-    {
-      "version": "1.4.0",
-      "date": "2026-11-25",
-      "change": "8 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
-    },
-    {
-      "version": "1.5.0",
-      "date": "2026-11-25",
-      "change": "8 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
-    },
-    {
-      "version": "1.6.0",
-      "date": "2026-11-25",
-      "change": "8 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
-    },
-    {
-      "version": "1.7.0",
-      "date": "2026-11-25",
-      "change": "G4 bajarildi: bilim grafi va seedlar qurildi, struktura qayta yig'ildi; ekstraktor sifati (ta'rif, birlik) yaxshilandi."
-    },
-    {
-      "version": "1.7.0",
-      "date": "2026-11-28",
-      "change": "Math number-unit conversion and geometry formula objects mapped to NUMBER/GEOMETRY filters; preserve exact source-topic checks."
-    }
-  ],
-  "structure": {
-    "artifact": "structure/structure.json",
-    "chunks": "structure/chunks.jsonl",
-    "index": "structure/index.json",
-    "chunk_unit": "section",
-    "min_page_coverage": 0.4,
-    "min_fact_kinds": 4
+  {
+   "version": "1.2.0",
+   "date": "2026-11-25",
+   "change": "8 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
   },
-  "catalog": true,
-  "deviations": [],
-  "family": "problem"
+  {
+   "version": "1.3.0",
+   "date": "2026-11-25",
+   "change": "8 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+  },
+  {
+   "version": "1.4.0",
+   "date": "2026-11-25",
+   "change": "8 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+  },
+  {
+   "version": "1.5.0",
+   "date": "2026-11-25",
+   "change": "8 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+  },
+  {
+   "version": "1.6.0",
+   "date": "2026-11-25",
+   "change": "8 kitob matni (G0), TOC-asosli topics (G2) va fanga xos faktlar (G3) qo'shildi; structure (U10) yozildi."
+  },
+  {
+   "version": "1.7.0",
+   "date": "2026-11-25",
+   "change": "G4 bajarildi: bilim grafi va seedlar qurildi, struktura qayta yig'ildi; ekstraktor sifati (ta'rif, birlik) yaxshilandi."
+  },
+  {
+   "version": "1.7.0",
+   "date": "2026-11-28",
+   "change": "Math number-unit conversion and geometry formula objects mapped to NUMBER/GEOMETRY filters; preserve exact source-topic checks."
+  },
+  {
+   "version": "1.8.0",
+   "date": "2026-11-28",
+   "change": "5-sinf mavzulariga bog'langan 6 oila (matematika-25..30: harakat, yuza, yuz birliklari, hajm, o'nli kasrlar, perimetr). Har biri `TopicPin` bilan bitta mavzu/sahifa oralig'iga bog'langan, yo'nalish (forward/reverse) tegga yoziladi, chalg'ituvchilar e'lon qilingan xato modellari bilan qayta hisoblanadi. Generatorlar registriga `curriculum_pinned` qo'shildi."
+  }
+ ],
+ "structure": {
+  "artifact": "structure/structure.json",
+  "chunks": "structure/chunks.jsonl",
+  "index": "structure/index.json",
+  "chunk_unit": "section",
+  "min_page_coverage": 0.4,
+  "min_fact_kinds": 4
+ },
+ "catalog": true,
+ "deviations": [],
+ "family": "problem"
 }
