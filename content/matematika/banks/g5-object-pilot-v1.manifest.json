@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "subject": "matematika",
+  "grade": 5,
+  "bank": "g5-object-pilot-v1.jsonl",
+  "record_count": 123,
+  "unique_question_count": 123,
+  "skills": {
+    "matematika-object-addition-equation": 17,
+    "matematika-object-combine-like-terms": 14,
+    "matematika-object-square-perimeter": 12,
+    "matematika-object-square-area": 12,
+    "matematika-object-distance": 13,
+    "matematika-object-dm-to-cm": 10,
+    "matematika-object-cm-to-mm": 10,
+    "matematika-object-ha-to-ar": 10,
+    "matematika-object-rectangular-volume": 13,
+    "matematika-object-rectangular-surface": 12
+  },
+  "source_objects": [
+    "5-sinf-matematika-1-qism/formula/1",
+    "5-sinf-matematika-1-qism/formula/6",
+    "5-sinf-matematika-1-qism/formula/20",
+    "5-sinf-matematika-1-qism/formula/22",
+    "5-sinf-matematika-2-qism/formula/1",
+    "5-sinf-matematika-2-qism/formula/2",
+    "5-sinf-matematika-2-qism/formula/3",
+    "5-sinf-matematika-2-qism/formula/13",
+    "5-sinf-matematika-2-qism/formula/12"
+  ],
+  "source_books": [
+    "5-sinf-matematika-1-qism",
+    "5-sinf-matematika-2-qism"
+  ],
+  "source_index_errors": 0,
+  "duplicate_questions": 0,
+  "numeric_distractor_distance_warning_count": 106,
+  "qa": "CANDIDATE",
+  "verified_count": 0,
+  "editorial_review": "PENDING",
+  "notes": [
+    "All rows are practice variants derived from genuine textbook formula objects; they are NOT quoted original exam questions.",
+    "Arithmetic recomputation and option uniqueness checked during creation. Independent auditing code is included.",
+    "Near-distractor distance warnings require per-skill review; not all distractors should be numerically nearby.",
+    "Grade 5 pilot, not 1000 verified questions; no SQL used."
+  ]
+}
