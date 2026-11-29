@@ -16,6 +16,7 @@ from presentation.http.auth_views import (
     RegisterView,
 )
 from presentation.http.leaderboard_views import LeaderboardViewSet
+from presentation.http.external_exam_views import ExternalExamProvidersView, ExternalExamSourceView
 from presentation.http.views import (
     CertificateProgramViewSet,
     InternationalCertificateViewSet,
@@ -33,6 +34,8 @@ router.register(r"international", InternationalCertificateViewSet, basename="int
 router.register(r"leaderboard", LeaderboardViewSet, basename="leaderboard")
 
 urlpatterns = [
+    path("external-exams/providers/", ExternalExamProvidersView.as_view(), name="external-exam-providers"),
+    path("external-exams/sources/<str:provider>/", ExternalExamSourceView.as_view(), name="external-exam-source"),
     path("auth/register/", RegisterView.as_view(), name="auth-register"),
     path("auth/login/", LoginView.as_view(), name="auth-login"),
     path("auth/google/", GoogleLoginView.as_view(), name="auth-google"),
