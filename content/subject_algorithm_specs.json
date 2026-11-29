@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "origin": "TarixUstoz 20 combination-type principles; distinct subject-native competencies, not cloned history algorithms",
-  "notice": "SPEC_ONLY entries are not implemented generators and MUST NOT count toward implemented or verified totals.",
+  "notice": "SPEC_ONLY are definitions, NOT runnable generators; no automatic promotion to VERIFIED",
   "requirements": {
     "min_algorithms_per_subject": 20,
     "source_provenance": true,
@@ -2009,6 +2009,4007 @@
       "status": "SPEC_ONLY",
       "implementation": "",
       "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fransuz-tili-spec-01",
+      "subject": "fransuz-tili",
+      "domain": "gender",
+      "competence": "gender_article",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-02",
+      "subject": "fransuz-tili",
+      "domain": "article",
+      "competence": "article_elision",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-03",
+      "subject": "fransuz-tili",
+      "domain": "present",
+      "competence": "present_conjugation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-04",
+      "subject": "fransuz-tili",
+      "domain": "passe",
+      "competence": "passe_compose",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-05",
+      "subject": "fransuz-tili",
+      "domain": "imparfait",
+      "competence": "imparfait",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-06",
+      "subject": "fransuz-tili",
+      "domain": "future",
+      "competence": "future_simple",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-07",
+      "subject": "fransuz-tili",
+      "domain": "negative",
+      "competence": "negative_construction",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-08",
+      "subject": "fransuz-tili",
+      "domain": "question",
+      "competence": "question_inversion",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-09",
+      "subject": "fransuz-tili",
+      "domain": "pronominal",
+      "competence": "pronominal_verbs",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-10",
+      "subject": "fransuz-tili",
+      "domain": "direct",
+      "competence": "direct_object_pronoun",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-11",
+      "subject": "fransuz-tili",
+      "domain": "indirect",
+      "competence": "indirect_object_pronoun",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-12",
+      "subject": "fransuz-tili",
+      "domain": "adjective",
+      "competence": "adjective_agreement",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-13",
+      "subject": "fransuz-tili",
+      "domain": "partitive",
+      "competence": "partitive_article",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-14",
+      "subject": "fransuz-tili",
+      "domain": "prepositions",
+      "competence": "prepositions_of_place",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-15",
+      "subject": "fransuz-tili",
+      "domain": "relative",
+      "competence": "relative_pronouns",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-16",
+      "subject": "fransuz-tili",
+      "domain": "subjunctive",
+      "competence": "subjunctive_mood",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-17",
+      "subject": "fransuz-tili",
+      "domain": "vocabulary",
+      "competence": "vocabulary_collocation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-18",
+      "subject": "fransuz-tili",
+      "domain": "reading",
+      "competence": "reading_inference",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-19",
+      "subject": "fransuz-tili",
+      "domain": "listening",
+      "competence": "listening_detail",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "fransuz-tili-spec-20",
+      "subject": "fransuz-tili",
+      "domain": "formal",
+      "competence": "formal_register",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-01",
+      "subject": "nemis-tili",
+      "domain": "noun",
+      "competence": "noun_gender",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-02",
+      "subject": "nemis-tili",
+      "domain": "definite",
+      "competence": "definite_article_cases",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-03",
+      "subject": "nemis-tili",
+      "domain": "indefinite",
+      "competence": "indefinite_article_cases",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-04",
+      "subject": "nemis-tili",
+      "domain": "verb",
+      "competence": "verb_second_position",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-05",
+      "subject": "nemis-tili",
+      "domain": "separable",
+      "competence": "separable_verbs",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-06",
+      "subject": "nemis-tili",
+      "domain": "modal",
+      "competence": "modal_verbs",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-07",
+      "subject": "nemis-tili",
+      "domain": "present",
+      "competence": "present_conjugation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-08",
+      "subject": "nemis-tili",
+      "domain": "perfect",
+      "competence": "perfect_tense",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-09",
+      "subject": "nemis-tili",
+      "domain": "preterite",
+      "competence": "preterite_tense",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-10",
+      "subject": "nemis-tili",
+      "domain": "dative",
+      "competence": "dative_verbs",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-11",
+      "subject": "nemis-tili",
+      "domain": "accusative",
+      "competence": "accusative_prepositions",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-12",
+      "subject": "nemis-tili",
+      "domain": "two",
+      "competence": "two_way_prepositions",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-13",
+      "subject": "nemis-tili",
+      "domain": "adjective",
+      "competence": "adjective_declension",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-14",
+      "subject": "nemis-tili",
+      "domain": "plural",
+      "competence": "plural_forms",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-15",
+      "subject": "nemis-tili",
+      "domain": "negation",
+      "competence": "negation_nicht_kein",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-16",
+      "subject": "nemis-tili",
+      "domain": "subordinate",
+      "competence": "subordinate_clause_order",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-17",
+      "subject": "nemis-tili",
+      "domain": "relative",
+      "competence": "relative_clauses",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-18",
+      "subject": "nemis-tili",
+      "domain": "compound",
+      "competence": "compound_nouns",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-19",
+      "subject": "nemis-tili",
+      "domain": "reading",
+      "competence": "reading_inference",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "nemis-tili-spec-20",
+      "subject": "nemis-tili",
+      "domain": "listening",
+      "competence": "listening_context",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-01",
+      "subject": "ozbek-tili",
+      "domain": "tovush",
+      "competence": "tovush_harf",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-02",
+      "subject": "ozbek-tili",
+      "domain": "unli",
+      "competence": "unli_undosh",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-03",
+      "subject": "ozbek-tili",
+      "domain": "bogin",
+      "competence": "bogin_tuzilishi",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-04",
+      "subject": "ozbek-tili",
+      "domain": "urg'u",
+      "competence": "urg'u",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-05",
+      "subject": "ozbek-tili",
+      "domain": "imlo",
+      "competence": "imlo_qoidalari",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-06",
+      "subject": "ozbek-tili",
+      "domain": "tutuq",
+      "competence": "tutuq_belgisi",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-07",
+      "subject": "ozbek-tili",
+      "domain": "soz",
+      "competence": "soz_yasalishi",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-08",
+      "subject": "ozbek-tili",
+      "domain": "soz",
+      "competence": "soz_turkumlari",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-09",
+      "subject": "ozbek-tili",
+      "domain": "ot",
+      "competence": "ot_kelishiklari",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-10",
+      "subject": "ozbek-tili",
+      "domain": "egalik",
+      "competence": "egalik_qoshimchalari",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-11",
+      "subject": "ozbek-tili",
+      "domain": "fel",
+      "competence": "fel_zamonlari",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-12",
+      "subject": "ozbek-tili",
+      "domain": "mayl",
+      "competence": "mayl_shakllari",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-13",
+      "subject": "ozbek-tili",
+      "domain": "gap",
+      "competence": "gap_bolaklari",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-14",
+      "subject": "ozbek-tili",
+      "domain": "sodda",
+      "competence": "sodda_qoshma_gap",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-15",
+      "subject": "ozbek-tili",
+      "domain": "uyushiq",
+      "competence": "uyushiq_bolaklar",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-16",
+      "subject": "ozbek-tili",
+      "domain": "kochirma",
+      "competence": "kochirma_gap",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-17",
+      "subject": "ozbek-tili",
+      "domain": "tinish",
+      "competence": "tinish_belgilari",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-18",
+      "subject": "ozbek-tili",
+      "domain": "sinonim",
+      "competence": "sinonim_antonim",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-19",
+      "subject": "ozbek-tili",
+      "domain": "uslubiy",
+      "competence": "uslubiy_xato",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "ozbek-tili-spec-20",
+      "subject": "ozbek-tili",
+      "domain": "matn",
+      "competence": "matn_mantiqi",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-01",
+      "subject": "astronomiya",
+      "domain": "kepler",
+      "competence": "kepler_first_law",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-02",
+      "subject": "astronomiya",
+      "domain": "kepler",
+      "competence": "kepler_second_law",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-03",
+      "subject": "astronomiya",
+      "domain": "kepler",
+      "competence": "kepler_third_law",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-04",
+      "subject": "astronomiya",
+      "domain": "orbital",
+      "competence": "orbital_period",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-05",
+      "subject": "astronomiya",
+      "domain": "orbital",
+      "competence": "orbital_speed",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-06",
+      "subject": "astronomiya",
+      "domain": "planetary",
+      "competence": "planetary_order",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-07",
+      "subject": "astronomiya",
+      "domain": "planetary",
+      "competence": "planetary_rotation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-08",
+      "subject": "astronomiya",
+      "domain": "earth",
+      "competence": "earth_seasons",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-09",
+      "subject": "astronomiya",
+      "domain": "lunar",
+      "competence": "lunar_phases",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-10",
+      "subject": "astronomiya",
+      "domain": "solar",
+      "competence": "solar_eclipse",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-11",
+      "subject": "astronomiya",
+      "domain": "lunar",
+      "competence": "lunar_eclipse",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-12",
+      "subject": "astronomiya",
+      "domain": "parallax",
+      "competence": "parallax_distance",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-13",
+      "subject": "astronomiya",
+      "domain": "stellar",
+      "competence": "stellar_magnitude",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-14",
+      "subject": "astronomiya",
+      "domain": "spectral",
+      "competence": "spectral_classification",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-15",
+      "subject": "astronomiya",
+      "domain": "star",
+      "competence": "star_lifecycle",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-16",
+      "subject": "astronomiya",
+      "domain": "constellation",
+      "competence": "constellation_position",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-17",
+      "subject": "astronomiya",
+      "domain": "celestial",
+      "competence": "celestial_coordinates",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-18",
+      "subject": "astronomiya",
+      "domain": "telescope",
+      "competence": "telescope_optics",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-19",
+      "subject": "astronomiya",
+      "domain": "light",
+      "competence": "light_year_conversion",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "astronomiya-spec-20",
+      "subject": "astronomiya",
+      "domain": "redshift",
+      "competence": "redshift_interpretation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-01",
+      "subject": "tabiatshunoslik",
+      "domain": "observation",
+      "competence": "observation_hypothesis",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-02",
+      "subject": "tabiatshunoslik",
+      "domain": "living",
+      "competence": "living_nonliving",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-03",
+      "subject": "tabiatshunoslik",
+      "domain": "plant",
+      "competence": "plant_parts",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-04",
+      "subject": "tabiatshunoslik",
+      "domain": "plant",
+      "competence": "plant_growth",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-05",
+      "subject": "tabiatshunoslik",
+      "domain": "animal",
+      "competence": "animal_habitats",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-06",
+      "subject": "tabiatshunoslik",
+      "domain": "food",
+      "competence": "food_chain",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-07",
+      "subject": "tabiatshunoslik",
+      "domain": "water",
+      "competence": "water_cycle",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-08",
+      "subject": "tabiatshunoslik",
+      "domain": "weather",
+      "competence": "weather_patterns",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-09",
+      "subject": "tabiatshunoslik",
+      "domain": "seasonal",
+      "competence": "seasonal_change",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-10",
+      "subject": "tabiatshunoslik",
+      "domain": "soil",
+      "competence": "soil_types",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-11",
+      "subject": "tabiatshunoslik",
+      "domain": "rock",
+      "competence": "rock_types",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-12",
+      "subject": "tabiatshunoslik",
+      "domain": "water",
+      "competence": "water_properties",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-13",
+      "subject": "tabiatshunoslik",
+      "domain": "light",
+      "competence": "light_shadow",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-14",
+      "subject": "tabiatshunoslik",
+      "domain": "sound",
+      "competence": "sound_sources",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-15",
+      "subject": "tabiatshunoslik",
+      "domain": "magnetism",
+      "competence": "magnetism",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-16",
+      "subject": "tabiatshunoslik",
+      "domain": "simple",
+      "competence": "simple_machines",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-17",
+      "subject": "tabiatshunoslik",
+      "domain": "human",
+      "competence": "human_senses",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-18",
+      "subject": "tabiatshunoslik",
+      "domain": "hygiene",
+      "competence": "hygiene",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-19",
+      "subject": "tabiatshunoslik",
+      "domain": "resource",
+      "competence": "resource_conservation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiatshunoslik-spec-20",
+      "subject": "tabiatshunoslik",
+      "domain": "environmental",
+      "competence": "environmental_causality",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-01",
+      "subject": "tabiiy-fanlar",
+      "domain": "measurement",
+      "competence": "measurement_units",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-02",
+      "subject": "tabiiy-fanlar",
+      "domain": "experimental",
+      "competence": "experimental_controls",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-03",
+      "subject": "tabiiy-fanlar",
+      "domain": "states",
+      "competence": "states_of_matter",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-04",
+      "subject": "tabiiy-fanlar",
+      "domain": "mixtures",
+      "competence": "mixtures_separation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-05",
+      "subject": "tabiiy-fanlar",
+      "domain": "energy",
+      "competence": "energy_forms",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-06",
+      "subject": "tabiiy-fanlar",
+      "domain": "heat",
+      "competence": "heat_transfer",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-07",
+      "subject": "tabiiy-fanlar",
+      "domain": "electric",
+      "competence": "electric_circuits",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-08",
+      "subject": "tabiiy-fanlar",
+      "domain": "forces",
+      "competence": "forces_motion",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-09",
+      "subject": "tabiiy-fanlar",
+      "domain": "plant",
+      "competence": "plant_photosynthesis",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-10",
+      "subject": "tabiiy-fanlar",
+      "domain": "cell",
+      "competence": "cell_structure",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-11",
+      "subject": "tabiiy-fanlar",
+      "domain": "animal",
+      "competence": "animal_classification",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-12",
+      "subject": "tabiiy-fanlar",
+      "domain": "food",
+      "competence": "food_webs",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-13",
+      "subject": "tabiiy-fanlar",
+      "domain": "earth",
+      "competence": "earth_layers",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-14",
+      "subject": "tabiiy-fanlar",
+      "domain": "rock",
+      "competence": "rock_cycle",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-15",
+      "subject": "tabiiy-fanlar",
+      "domain": "water",
+      "competence": "water_cycle",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-16",
+      "subject": "tabiiy-fanlar",
+      "domain": "weather",
+      "competence": "weather_data",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-17",
+      "subject": "tabiiy-fanlar",
+      "domain": "solar",
+      "competence": "solar_system",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-18",
+      "subject": "tabiiy-fanlar",
+      "domain": "ecosystem",
+      "competence": "ecosystem_changes",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-19",
+      "subject": "tabiiy-fanlar",
+      "domain": "data",
+      "competence": "data_graph_interpretation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tabiiy-fanlar-spec-20",
+      "subject": "tabiiy-fanlar",
+      "domain": "scientific",
+      "competence": "scientific_inference",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-01",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "world",
+      "competence": "world_religions_overview",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-02",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "religious",
+      "competence": "religious_geography",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-03",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "religion",
+      "competence": "religion_chronology",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-04",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "founders",
+      "competence": "founders_texts",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-05",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "sacred",
+      "competence": "sacred_texts",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-06",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "rituals",
+      "competence": "rituals_practices",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-07",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "ethical",
+      "competence": "ethical_principles",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-08",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "historical",
+      "competence": "historical_spread",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-09",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "regional",
+      "competence": "regional_traditions",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-10",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "branches",
+      "competence": "branches_comparison",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-11",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "religious",
+      "competence": "religious_art",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-12",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "architecture",
+      "competence": "architecture_symbols",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-13",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "reformation",
+      "competence": "reformation_movements",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-14",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "religious",
+      "competence": "religious_philosophy",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-15",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "interfaith",
+      "competence": "interfaith_dialogue",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-16",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "source",
+      "competence": "source_attribution",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-17",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "contextual",
+      "competence": "contextual_interpretation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-18",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "historical",
+      "competence": "historical_personages",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-19",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "cause",
+      "competence": "cause_effect",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "dunyo-dinlari-tarixi-spec-20",
+      "subject": "dunyo-dinlari-tarixi",
+      "domain": "chronological",
+      "competence": "chronological_matching",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-01",
+      "subject": "huquq",
+      "domain": "constitution",
+      "competence": "constitution_structure",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-02",
+      "subject": "huquq",
+      "domain": "rights",
+      "competence": "rights_duties",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-03",
+      "subject": "huquq",
+      "domain": "law",
+      "competence": "law_hierarchy",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-04",
+      "subject": "huquq",
+      "domain": "legal",
+      "competence": "legal_capacity",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-05",
+      "subject": "huquq",
+      "domain": "civil",
+      "competence": "civil_contracts",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-06",
+      "subject": "huquq",
+      "domain": "property",
+      "competence": "property_rights",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-07",
+      "subject": "huquq",
+      "domain": "labor",
+      "competence": "labor_rights",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-08",
+      "subject": "huquq",
+      "domain": "family",
+      "competence": "family_law",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-09",
+      "subject": "huquq",
+      "domain": "administrative",
+      "competence": "administrative_law",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-10",
+      "subject": "huquq",
+      "domain": "criminal",
+      "competence": "criminal_liability",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-11",
+      "subject": "huquq",
+      "domain": "procedural",
+      "competence": "procedural_rights",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-12",
+      "subject": "huquq",
+      "domain": "juvenile",
+      "competence": "juvenile_rights",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-13",
+      "subject": "huquq",
+      "domain": "state",
+      "competence": "state_institutions",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-14",
+      "subject": "huquq",
+      "domain": "judicial",
+      "competence": "judicial_roles",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-15",
+      "subject": "huquq",
+      "domain": "consumer",
+      "competence": "consumer_rights",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-16",
+      "subject": "huquq",
+      "domain": "international",
+      "competence": "international_law",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-17",
+      "subject": "huquq",
+      "domain": "legal",
+      "competence": "legal_case_classification",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-18",
+      "subject": "huquq",
+      "domain": "legal",
+      "competence": "legal_reasoning",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-19",
+      "subject": "huquq",
+      "domain": "norm",
+      "competence": "norm_exception",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "huquq-spec-20",
+      "subject": "huquq",
+      "domain": "evidence",
+      "competence": "evidence_evaluation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-01",
+      "subject": "manaviyat-asoslari",
+      "domain": "ethical",
+      "competence": "ethical_concepts",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-02",
+      "subject": "manaviyat-asoslari",
+      "domain": "values",
+      "competence": "values_hierarchy",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-03",
+      "subject": "manaviyat-asoslari",
+      "domain": "civic",
+      "competence": "civic_responsibility",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-04",
+      "subject": "manaviyat-asoslari",
+      "domain": "social",
+      "competence": "social_cohesion",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-05",
+      "subject": "manaviyat-asoslari",
+      "domain": "moral",
+      "competence": "moral_dilemmas",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-06",
+      "subject": "manaviyat-asoslari",
+      "domain": "historical",
+      "competence": "historical_thinkers",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-07",
+      "subject": "manaviyat-asoslari",
+      "domain": "cultural",
+      "competence": "cultural_heritage",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-08",
+      "subject": "manaviyat-asoslari",
+      "domain": "national",
+      "competence": "national_values",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-09",
+      "subject": "manaviyat-asoslari",
+      "domain": "universal",
+      "competence": "universal_values",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-10",
+      "subject": "manaviyat-asoslari",
+      "domain": "family",
+      "competence": "family_values",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-11",
+      "subject": "manaviyat-asoslari",
+      "domain": "respect",
+      "competence": "respect_dialogue",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-12",
+      "subject": "manaviyat-asoslari",
+      "domain": "tolerance",
+      "competence": "tolerance",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-13",
+      "subject": "manaviyat-asoslari",
+      "domain": "integrity",
+      "competence": "integrity",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-14",
+      "subject": "manaviyat-asoslari",
+      "domain": "community",
+      "competence": "community_service",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-15",
+      "subject": "manaviyat-asoslari",
+      "domain": "decision",
+      "competence": "decision_consequences",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-16",
+      "subject": "manaviyat-asoslari",
+      "domain": "media",
+      "competence": "media_literacy",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-17",
+      "subject": "manaviyat-asoslari",
+      "domain": "personal",
+      "competence": "personal_responsibility",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-18",
+      "subject": "manaviyat-asoslari",
+      "domain": "case",
+      "competence": "case_analysis",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-19",
+      "subject": "manaviyat-asoslari",
+      "domain": "concept",
+      "competence": "concept_comparison",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "manaviyat-asoslari-spec-20",
+      "subject": "manaviyat-asoslari",
+      "domain": "ethical",
+      "competence": "ethical_argument",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-01",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "ideology",
+      "competence": "ideology_concepts",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-02",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "independence",
+      "competence": "independence_principles",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-03",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "national",
+      "competence": "national_identity",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-04",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "state",
+      "competence": "state_symbols",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-05",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "historical",
+      "competence": "historical_stages",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-06",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "civic",
+      "competence": "civic_values",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-07",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "social",
+      "competence": "social_responsibility",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-08",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "cultural",
+      "competence": "cultural_heritage",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-09",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "legal",
+      "competence": "legal_civic_basics",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-10",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "community",
+      "competence": "community_participation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-11",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "institutional",
+      "competence": "institutional_roles",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-12",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "national",
+      "competence": "national_universal_values",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-13",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "idea",
+      "competence": "idea_comparison",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-14",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "cause",
+      "competence": "cause_consequence",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-15",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "historical",
+      "competence": "historical_documents",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-16",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "term",
+      "competence": "term_definition",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-17",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "logical",
+      "competence": "logical_argument",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-18",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "situation",
+      "competence": "situation_application",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-19",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "chronology",
+      "competence": "chronology",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "milliy-istiqlol-goyasi-spec-20",
+      "subject": "milliy-istiqlol-goyasi",
+      "domain": "source",
+      "competence": "source_interpretation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-01",
+      "subject": "odobnoma",
+      "domain": "politeness",
+      "competence": "politeness_context",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-02",
+      "subject": "odobnoma",
+      "domain": "greeting",
+      "competence": "greeting_etiquette",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-03",
+      "subject": "odobnoma",
+      "domain": "communication",
+      "competence": "communication_style",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-04",
+      "subject": "odobnoma",
+      "domain": "respect",
+      "competence": "respect_elders",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-05",
+      "subject": "odobnoma",
+      "domain": "peer",
+      "competence": "peer_interaction",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-06",
+      "subject": "odobnoma",
+      "domain": "conflict",
+      "competence": "conflict_resolution",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-07",
+      "subject": "odobnoma",
+      "domain": "empathy",
+      "competence": "empathy",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-08",
+      "subject": "odobnoma",
+      "domain": "honesty",
+      "competence": "honesty",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-09",
+      "subject": "odobnoma",
+      "domain": "responsibility",
+      "competence": "responsibility",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-10",
+      "subject": "odobnoma",
+      "domain": "family",
+      "competence": "family_duties",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-11",
+      "subject": "odobnoma",
+      "domain": "school",
+      "competence": "school_etiquette",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-12",
+      "subject": "odobnoma",
+      "domain": "public",
+      "competence": "public_behavior",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-13",
+      "subject": "odobnoma",
+      "domain": "digital",
+      "competence": "digital_etiquette",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-14",
+      "subject": "odobnoma",
+      "domain": "hygiene",
+      "competence": "hygiene",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-15",
+      "subject": "odobnoma",
+      "domain": "helping",
+      "competence": "helping_others",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-16",
+      "subject": "odobnoma",
+      "domain": "cooperation",
+      "competence": "cooperation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-17",
+      "subject": "odobnoma",
+      "domain": "promise",
+      "competence": "promise_keeping",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-18",
+      "subject": "odobnoma",
+      "domain": "decision",
+      "competence": "decision_consequences",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-19",
+      "subject": "odobnoma",
+      "domain": "scenario",
+      "competence": "scenario_choice",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "odobnoma-spec-20",
+      "subject": "odobnoma",
+      "domain": "behavior",
+      "competence": "behavior_reflection",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-01",
+      "subject": "tarbiya",
+      "domain": "civic",
+      "competence": "civic_virtues",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-02",
+      "subject": "tarbiya",
+      "domain": "emotional",
+      "competence": "emotional_self_regulation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-03",
+      "subject": "tarbiya",
+      "domain": "social",
+      "competence": "social_skills",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-04",
+      "subject": "tarbiya",
+      "domain": "peer",
+      "competence": "peer_pressure",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-05",
+      "subject": "tarbiya",
+      "domain": "critical",
+      "competence": "critical_thinking",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-06",
+      "subject": "tarbiya",
+      "domain": "media",
+      "competence": "media_literacy",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-07",
+      "subject": "tarbiya",
+      "domain": "healthy",
+      "competence": "healthy_routine",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-08",
+      "subject": "tarbiya",
+      "domain": "family",
+      "competence": "family_relationships",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-09",
+      "subject": "tarbiya",
+      "domain": "school",
+      "competence": "school_cooperation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-10",
+      "subject": "tarbiya",
+      "domain": "conflict",
+      "competence": "conflict_mediation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-11",
+      "subject": "tarbiya",
+      "domain": "personal",
+      "competence": "personal_safety",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-12",
+      "subject": "tarbiya",
+      "domain": "financial",
+      "competence": "financial_responsibility",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-13",
+      "subject": "tarbiya",
+      "domain": "environmental",
+      "competence": "environmental_ethics",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-14",
+      "subject": "tarbiya",
+      "domain": "online",
+      "competence": "online_safety",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-15",
+      "subject": "tarbiya",
+      "domain": "career",
+      "competence": "career_guidance",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-16",
+      "subject": "tarbiya",
+      "domain": "self",
+      "competence": "self_assessment",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-17",
+      "subject": "tarbiya",
+      "domain": "case",
+      "competence": "case_reasoning",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-18",
+      "subject": "tarbiya",
+      "domain": "value",
+      "competence": "value_conflicts",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-19",
+      "subject": "tarbiya",
+      "domain": "community",
+      "competence": "community_project",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tarbiya-spec-20",
+      "subject": "tarbiya",
+      "domain": "responsible",
+      "competence": "responsible_choice",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-01",
+      "subject": "vatan-tuygusi",
+      "domain": "homeland",
+      "competence": "homeland_concepts",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-02",
+      "subject": "vatan-tuygusi",
+      "domain": "geographical",
+      "competence": "geographical_identity",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-03",
+      "subject": "vatan-tuygusi",
+      "domain": "historical",
+      "competence": "historical_personages",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-04",
+      "subject": "vatan-tuygusi",
+      "domain": "national",
+      "competence": "national_symbols",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-05",
+      "subject": "vatan-tuygusi",
+      "domain": "cultural",
+      "competence": "cultural_monuments",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-06",
+      "subject": "vatan-tuygusi",
+      "domain": "traditions",
+      "competence": "traditions",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-07",
+      "subject": "vatan-tuygusi",
+      "domain": "citizenship",
+      "competence": "citizenship",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-08",
+      "subject": "vatan-tuygusi",
+      "domain": "civic",
+      "competence": "civic_duty",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-09",
+      "subject": "vatan-tuygusi",
+      "domain": "regional",
+      "competence": "regional_heritage",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-10",
+      "subject": "vatan-tuygusi",
+      "domain": "national",
+      "competence": "national_holidays",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-11",
+      "subject": "vatan-tuygusi",
+      "domain": "historical",
+      "competence": "historical_events",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-12",
+      "subject": "vatan-tuygusi",
+      "domain": "landscape",
+      "competence": "landscape_recognition",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-13",
+      "subject": "vatan-tuygusi",
+      "domain": "arts",
+      "competence": "arts_culture",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-14",
+      "subject": "vatan-tuygusi",
+      "domain": "community",
+      "competence": "community_identity",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-15",
+      "subject": "vatan-tuygusi",
+      "domain": "document",
+      "competence": "document_interpretation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-16",
+      "subject": "vatan-tuygusi",
+      "domain": "chronology",
+      "competence": "chronology",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-17",
+      "subject": "vatan-tuygusi",
+      "domain": "comparison",
+      "competence": "comparison",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-18",
+      "subject": "vatan-tuygusi",
+      "domain": "cause",
+      "competence": "cause_effect",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-19",
+      "subject": "vatan-tuygusi",
+      "domain": "value",
+      "competence": "value_based_cases",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "vatan-tuygusi-spec-20",
+      "subject": "vatan-tuygusi",
+      "domain": "source",
+      "competence": "source_evidence",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-01",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "safety",
+      "competence": "safety_procedures",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-02",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "civil",
+      "competence": "civil_defense",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-03",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "emergency",
+      "competence": "emergency_response",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-04",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "first",
+      "competence": "first_aid",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-05",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "risk",
+      "competence": "risk_assessment",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-06",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "protective",
+      "competence": "protective_equipment",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-07",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "topographic",
+      "competence": "topographic_signs",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-08",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "compass",
+      "competence": "compass_orientation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-09",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "distance",
+      "competence": "distance_estimation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-10",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "communication",
+      "competence": "communication_protocol",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-11",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "physical",
+      "competence": "physical_readiness",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-12",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "team",
+      "competence": "team_roles",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-13",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "discipline",
+      "competence": "discipline",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-14",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "legal",
+      "competence": "legal_duties",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-15",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "hazard",
+      "competence": "hazard_recognition",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-16",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "evacuation",
+      "competence": "evacuation_order",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-17",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "rescue",
+      "competence": "rescue_priorities",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-18",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "scenario",
+      "competence": "scenario_judgment",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-19",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "equipment",
+      "competence": "equipment_identification",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chaqiruv-tayyorgarligi-spec-20",
+      "subject": "chaqiruv-tayyorgarligi",
+      "domain": "field",
+      "competence": "field_navigation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-01",
+      "subject": "chizmachilik",
+      "domain": "line",
+      "competence": "line_types",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-02",
+      "subject": "chizmachilik",
+      "domain": "projection",
+      "competence": "projection_views",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-03",
+      "subject": "chizmachilik",
+      "domain": "orthographic",
+      "competence": "orthographic_projection",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-04",
+      "subject": "chizmachilik",
+      "domain": "isometric",
+      "competence": "isometric_projection",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-05",
+      "subject": "chizmachilik",
+      "domain": "dimension",
+      "competence": "dimension_rules",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-06",
+      "subject": "chizmachilik",
+      "domain": "scale",
+      "competence": "scale_conversion",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-07",
+      "subject": "chizmachilik",
+      "domain": "section",
+      "competence": "section_views",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-08",
+      "subject": "chizmachilik",
+      "domain": "cross",
+      "competence": "cross_sections",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-09",
+      "subject": "chizmachilik",
+      "domain": "symbol",
+      "competence": "symbol_reading",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-10",
+      "subject": "chizmachilik",
+      "domain": "technical",
+      "competence": "technical_lettering",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-11",
+      "subject": "chizmachilik",
+      "domain": "geometric",
+      "competence": "geometric_construction",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-12",
+      "subject": "chizmachilik",
+      "domain": "tangency",
+      "competence": "tangency",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-13",
+      "subject": "chizmachilik",
+      "domain": "auxiliary",
+      "competence": "auxiliary_views",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-14",
+      "subject": "chizmachilik",
+      "domain": "surface",
+      "competence": "surface_development",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-15",
+      "subject": "chizmachilik",
+      "domain": "assembly",
+      "competence": "assembly_drawing",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-16",
+      "subject": "chizmachilik",
+      "domain": "tolerances",
+      "competence": "tolerances",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-17",
+      "subject": "chizmachilik",
+      "domain": "drawing",
+      "competence": "drawing_errors",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-18",
+      "subject": "chizmachilik",
+      "domain": "spatial",
+      "competence": "spatial_rotation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-19",
+      "subject": "chizmachilik",
+      "domain": "solid",
+      "competence": "solid_reconstruction",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "chizmachilik-spec-20",
+      "subject": "chizmachilik",
+      "domain": "cad",
+      "competence": "cad_basic_commands",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-01",
+      "subject": "jismoniy-tarbiya",
+      "domain": "warmup",
+      "competence": "warmup_sequence",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-02",
+      "subject": "jismoniy-tarbiya",
+      "domain": "movement",
+      "competence": "movement_mechanics",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-03",
+      "subject": "jismoniy-tarbiya",
+      "domain": "exercise",
+      "competence": "exercise_form",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-04",
+      "subject": "jismoniy-tarbiya",
+      "domain": "fitness",
+      "competence": "fitness_components",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-05",
+      "subject": "jismoniy-tarbiya",
+      "domain": "heart",
+      "competence": "heart_rate",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-06",
+      "subject": "jismoniy-tarbiya",
+      "domain": "endurance",
+      "competence": "endurance_training",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-07",
+      "subject": "jismoniy-tarbiya",
+      "domain": "strength",
+      "competence": "strength_training",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-08",
+      "subject": "jismoniy-tarbiya",
+      "domain": "flexibility",
+      "competence": "flexibility",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-09",
+      "subject": "jismoniy-tarbiya",
+      "domain": "coordination",
+      "competence": "coordination",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-10",
+      "subject": "jismoniy-tarbiya",
+      "domain": "sport",
+      "competence": "sport_rules",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-11",
+      "subject": "jismoniy-tarbiya",
+      "domain": "team",
+      "competence": "team_positions",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-12",
+      "subject": "jismoniy-tarbiya",
+      "domain": "scoring",
+      "competence": "scoring_systems",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-13",
+      "subject": "jismoniy-tarbiya",
+      "domain": "injury",
+      "competence": "injury_prevention",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-14",
+      "subject": "jismoniy-tarbiya",
+      "domain": "hydration",
+      "competence": "hydration",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-15",
+      "subject": "jismoniy-tarbiya",
+      "domain": "nutrition",
+      "competence": "nutrition",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-16",
+      "subject": "jismoniy-tarbiya",
+      "domain": "recovery",
+      "competence": "recovery",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-17",
+      "subject": "jismoniy-tarbiya",
+      "domain": "safety",
+      "competence": "safety_protocols",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-18",
+      "subject": "jismoniy-tarbiya",
+      "domain": "sport",
+      "competence": "sport_history",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-19",
+      "subject": "jismoniy-tarbiya",
+      "domain": "tactics",
+      "competence": "tactics",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "jismoniy-tarbiya-spec-20",
+      "subject": "jismoniy-tarbiya",
+      "domain": "performance",
+      "competence": "performance_data",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-01",
+      "subject": "musiqa",
+      "domain": "note",
+      "competence": "note_names",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-02",
+      "subject": "musiqa",
+      "domain": "rhythm",
+      "competence": "rhythm_values",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-03",
+      "subject": "musiqa",
+      "domain": "time",
+      "competence": "time_signatures",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-04",
+      "subject": "musiqa",
+      "domain": "meter",
+      "competence": "meter_detection",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-05",
+      "subject": "musiqa",
+      "domain": "interval",
+      "competence": "interval_recognition",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-06",
+      "subject": "musiqa",
+      "domain": "scale",
+      "competence": "scale_structure",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-07",
+      "subject": "musiqa",
+      "domain": "key",
+      "competence": "key_signatures",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-08",
+      "subject": "musiqa",
+      "domain": "chord",
+      "competence": "chord_quality",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-09",
+      "subject": "musiqa",
+      "domain": "triad",
+      "competence": "triad_inversion",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-10",
+      "subject": "musiqa",
+      "domain": "cadence",
+      "competence": "cadence",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-11",
+      "subject": "musiqa",
+      "domain": "tempo",
+      "competence": "tempo_terms",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-12",
+      "subject": "musiqa",
+      "domain": "dynamics",
+      "competence": "dynamics",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-13",
+      "subject": "musiqa",
+      "domain": "timbre",
+      "competence": "timbre",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-14",
+      "subject": "musiqa",
+      "domain": "instrument",
+      "competence": "instrument_families",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-15",
+      "subject": "musiqa",
+      "domain": "musical",
+      "competence": "musical_forms",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-16",
+      "subject": "musiqa",
+      "domain": "genre",
+      "competence": "genre_classification",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-17",
+      "subject": "musiqa",
+      "domain": "composer",
+      "competence": "composer_work",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-18",
+      "subject": "musiqa",
+      "domain": "score",
+      "competence": "score_reading",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-19",
+      "subject": "musiqa",
+      "domain": "aural",
+      "competence": "aural_pattern",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "musiqa-spec-20",
+      "subject": "musiqa",
+      "domain": "harmonic",
+      "competence": "harmonic_function",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-01",
+      "subject": "tasviriy-sanat",
+      "domain": "color",
+      "competence": "color_wheel",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-02",
+      "subject": "tasviriy-sanat",
+      "domain": "complementary",
+      "competence": "complementary_colors",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-03",
+      "subject": "tasviriy-sanat",
+      "domain": "warm",
+      "competence": "warm_cool_colors",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-04",
+      "subject": "tasviriy-sanat",
+      "domain": "composition",
+      "competence": "composition_balance",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-05",
+      "subject": "tasviriy-sanat",
+      "domain": "perspective",
+      "competence": "perspective_one_point",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-06",
+      "subject": "tasviriy-sanat",
+      "domain": "perspective",
+      "competence": "perspective_two_point",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-07",
+      "subject": "tasviriy-sanat",
+      "domain": "light",
+      "competence": "light_shadow",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-08",
+      "subject": "tasviriy-sanat",
+      "domain": "proportion",
+      "competence": "proportion",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-09",
+      "subject": "tasviriy-sanat",
+      "domain": "shape",
+      "competence": "shape_volume",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-10",
+      "subject": "tasviriy-sanat",
+      "domain": "texture",
+      "competence": "texture",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-11",
+      "subject": "tasviriy-sanat",
+      "domain": "art",
+      "competence": "art_media",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-12",
+      "subject": "tasviriy-sanat",
+      "domain": "brush",
+      "competence": "brush_techniques",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-13",
+      "subject": "tasviriy-sanat",
+      "domain": "printmaking",
+      "competence": "printmaking",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-14",
+      "subject": "tasviriy-sanat",
+      "domain": "sculptural",
+      "competence": "sculptural_form",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-15",
+      "subject": "tasviriy-sanat",
+      "domain": "genre",
+      "competence": "genre",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-16",
+      "subject": "tasviriy-sanat",
+      "domain": "art",
+      "competence": "art_periods",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-17",
+      "subject": "tasviriy-sanat",
+      "domain": "artist",
+      "competence": "artist_work",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-18",
+      "subject": "tasviriy-sanat",
+      "domain": "symbol",
+      "competence": "symbol_interpretation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-19",
+      "subject": "tasviriy-sanat",
+      "domain": "visual",
+      "competence": "visual_analysis",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "tasviriy-sanat-spec-20",
+      "subject": "tasviriy-sanat",
+      "domain": "design",
+      "competence": "design_critique",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-01",
+      "subject": "texnologiya",
+      "domain": "tool",
+      "competence": "tool_selection",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-02",
+      "subject": "texnologiya",
+      "domain": "material",
+      "competence": "material_properties",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-03",
+      "subject": "texnologiya",
+      "domain": "measurement",
+      "competence": "measurement_tolerance",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-04",
+      "subject": "texnologiya",
+      "domain": "cutting",
+      "competence": "cutting_sequence",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-05",
+      "subject": "texnologiya",
+      "domain": "joining",
+      "competence": "joining_methods",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-06",
+      "subject": "texnologiya",
+      "domain": "woodworking",
+      "competence": "woodworking",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-07",
+      "subject": "texnologiya",
+      "domain": "metalworking",
+      "competence": "metalworking",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-08",
+      "subject": "texnologiya",
+      "domain": "textile",
+      "competence": "textile_stitches",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-09",
+      "subject": "texnologiya",
+      "domain": "electrical",
+      "competence": "electrical_safety",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-10",
+      "subject": "texnologiya",
+      "domain": "workplace",
+      "competence": "workplace_safety",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-11",
+      "subject": "texnologiya",
+      "domain": "circuit",
+      "competence": "circuit_components",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-12",
+      "subject": "texnologiya",
+      "domain": "technical",
+      "competence": "technical_drawing",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-13",
+      "subject": "texnologiya",
+      "domain": "manufacturing",
+      "competence": "manufacturing_steps",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-14",
+      "subject": "texnologiya",
+      "domain": "quality",
+      "competence": "quality_control",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-15",
+      "subject": "texnologiya",
+      "domain": "ergonomics",
+      "competence": "ergonomics",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-16",
+      "subject": "texnologiya",
+      "domain": "resource",
+      "competence": "resource_efficiency",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-17",
+      "subject": "texnologiya",
+      "domain": "maintenance",
+      "competence": "maintenance",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-18",
+      "subject": "texnologiya",
+      "domain": "mechanism",
+      "competence": "mechanism_identification",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-19",
+      "subject": "texnologiya",
+      "domain": "project",
+      "competence": "project_planning",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "texnologiya-spec-20",
+      "subject": "texnologiya",
+      "domain": "fault",
+      "competence": "fault_diagnosis",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-01",
+      "subject": "iqtisod",
+      "domain": "scarcity",
+      "competence": "scarcity_choice",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-02",
+      "subject": "iqtisod",
+      "domain": "opportunity",
+      "competence": "opportunity_cost",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-03",
+      "subject": "iqtisod",
+      "domain": "supply",
+      "competence": "supply_demand",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-04",
+      "subject": "iqtisod",
+      "domain": "equilibrium",
+      "competence": "equilibrium_price",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-05",
+      "subject": "iqtisod",
+      "domain": "elasticity",
+      "competence": "elasticity",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-06",
+      "subject": "iqtisod",
+      "domain": "market",
+      "competence": "market_structure",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-07",
+      "subject": "iqtisod",
+      "domain": "inflation",
+      "competence": "inflation_rate",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-08",
+      "subject": "iqtisod",
+      "domain": "real",
+      "competence": "real_nominal",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-09",
+      "subject": "iqtisod",
+      "domain": "unemployment",
+      "competence": "unemployment_rate",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-10",
+      "subject": "iqtisod",
+      "domain": "gdp",
+      "competence": "gdp_calculation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-11",
+      "subject": "iqtisod",
+      "domain": "productivity",
+      "competence": "productivity",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-12",
+      "subject": "iqtisod",
+      "domain": "revenue",
+      "competence": "revenue_profit",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-13",
+      "subject": "iqtisod",
+      "domain": "break",
+      "competence": "break_even",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-14",
+      "subject": "iqtisod",
+      "domain": "taxes",
+      "competence": "taxes",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-15",
+      "subject": "iqtisod",
+      "domain": "budget",
+      "competence": "budget_balance",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-16",
+      "subject": "iqtisod",
+      "domain": "compound",
+      "competence": "compound_interest",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-17",
+      "subject": "iqtisod",
+      "domain": "exchange",
+      "competence": "exchange_rates",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-18",
+      "subject": "iqtisod",
+      "domain": "trade",
+      "competence": "trade_advantage",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-19",
+      "subject": "iqtisod",
+      "domain": "data",
+      "competence": "data_interpretation",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
+    },
+    {
+      "code": "iqtisod-spec-20",
+      "subject": "iqtisod",
+      "domain": "policy",
+      "competence": "policy_tradeoffs",
+      "misconception": "requires_subject_native_misconception_model",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Create curriculum-grounded builder, 3 provably wrong subject-specific options and independent validator; ensure accurate ticket filters"
     }
-  ]
+  ],
+  "scope": "30 non-History subjects, 20 competency specs each; NOT 600 implemented algorithms"
 }
