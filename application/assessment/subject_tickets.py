@@ -15,10 +15,37 @@ from dataclasses import dataclass, field
 from typing import Any, Iterable
 
 NON_HISTORY = frozenset({
-    "matematika", "ona-tili", "adabiyot", "ingliz-tili", "rus-tili",
-    "fizika", "kimyo", "biologiya", "geografiya", "informatika",
+    "informatika",
+    "matematika",
+    "fransuz-tili",
+    "ingliz-tili",
+    "nemis-tili",
+    "ona-tili",
+    "ozbek-tili",
+    "rus-tili",
+    "astronomiya",
+    "biologiya",
+    "fizika",
+    "geografiya",
+    "kimyo",
+    "tabiatshunoslik",
+    "tabiiy-fanlar",
+    "adabiyot",
+    "dunyo-dinlari-tarixi",
+    "huquq",
+    "manaviyat-asoslari",
+    "milliy-istiqlol-goyasi",
+    "odobnoma",
+    "tarbiya",
+    "vatan-tuygusi",
+    "chaqiruv-tayyorgarligi",
+    "chizmachilik",
+    "jismoniy-tarbiya",
+    "musiqa",
+    "tasviriy-sanat",
+    "texnologiya",
+    "iqtisod",
 })
-
 
 @dataclass(frozen=True)
 class SubjectTicketRequest:
@@ -63,7 +90,7 @@ def build_subject_ticket(
     items: Iterable[dict[str, Any]], request: SubjectTicketRequest
 ) -> SubjectTicketResult:
     if request.subject not in NON_HISTORY:
-        raise ValueError("Only the 10 explicitly supported non-History subjects are allowed")
+        raise ValueError("Only the 30 registered non-History content subjects are allowed")
     if request.kind not in {"topic", "direction", "book", "mixed"}:
         raise ValueError("Unsupported ticket kind")
     if not 1 <= request.size <= 100:
