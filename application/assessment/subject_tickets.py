@@ -9,43 +9,20 @@ this service after importing genuinely verified subject banks.
 """
 from __future__ import annotations
 
-import hashlib
 import random
 from dataclasses import dataclass, field
 from typing import Any, Iterable
 
-NON_HISTORY = frozenset({
-    "informatika",
-    "matematika",
-    "fransuz-tili",
-    "ingliz-tili",
-    "nemis-tili",
-    "ona-tili",
-    "ozbek-tili",
-    "rus-tili",
-    "astronomiya",
-    "biologiya",
-    "fizika",
-    "geografiya",
-    "kimyo",
-    "tabiatshunoslik",
-    "tabiiy-fanlar",
-    "adabiyot",
-    "dunyo-dinlari-tarixi",
-    "huquq",
-    "manaviyat-asoslari",
-    "milliy-istiqlol-goyasi",
-    "odobnoma",
-    "tarbiya",
-    "vatan-tuygusi",
-    "chaqiruv-tayyorgarligi",
-    "chizmachilik",
-    "jismoniy-tarbiya",
-    "musiqa",
-    "tasviriy-sanat",
-    "texnologiya",
-    "iqtisod",
-})
+from domain.assessment.subject_ticket_policy import (
+    NON_HISTORY_SUBJECTS,
+    SubjectTicketCriteria,
+    VerifiedSubjectQuestionPolicy,
+    normalized_question,
+    stable_identity,
+)
+
+# Preserve the legacy name for existing callers.
+NON_HISTORY = NON_HISTORY_SUBJECTS
 
 @dataclass(frozen=True)
 class SubjectTicketRequest:
@@ -70,22 +47,6 @@ class SubjectTicketResult:
     diagnostics: list[str] = field(default_factory=list)
 
 
-def _identity(item: dict[str, Any]) -> str:
-    return str(
-        item.get("item_key")
-        or item.get("id")
-        or hashlib.sha256(
-            (str(item.get("subject", "")) + "|" + str(item.get("question", "")).casefold())
-            .encode("utf-8")
-        ).hexdigest()
-    )
-
-
-def _is_verified(item: dict[str, Any]) -> bool:
-    # A review-status string alone cannot be promoted by this builder.
-    return str(item.get("review_status") or item.get("verification_status") or "").upper() == "VERIFIED"
-
-
 def build_subject_ticket(
     items: Iterable[dict[str, Any]], request: SubjectTicketRequest
 ) -> SubjectTicketResult:
@@ -102,39 +63,24 @@ def build_subject_ticket(
     if request.kind == "book" and not request.book:
         raise ValueError("Book ticket requires an exact textbook")
 
+    # Domain rules decide eligibility; the use case deduplicates and samples.
+    policy = VerifiedSubjectQuestionPolicy()
+    criteria = SubjectTicketCriteria(
+        subject=request.subject, grade=request.grade, book=request.book,
+        chapter=request.chapter, topic=request.topic, direction=request.direction,
+    )
     matching: list[dict[str, Any]] = []
     seen: set[str] = set()
     seen_questions: set[str] = set()
     for row in items:
-        if row.get("subject") != request.subject or not _is_verified(row):
+        if not policy.eligible(row, criteria):
             continue
-        if request.grade is not None and row.get("grade") != request.grade:
-            continue
-        source = row.get("evidence") or {}
-        if request.book and source.get("book") != request.book:
-            continue
-        if request.chapter and row.get("chapter") != request.chapter:
-            continue
-        if request.topic and row.get("topic") != request.topic:
-            continue
-        if request.direction and row.get("direction_code") != request.direction:
-            continue
-        if not source.get("book") or not isinstance(source.get("page"), int) or source.get("page") < 1:
-            continue
-        if not row.get("algorithm") or not row.get("topic"):
-            continue
-        if not isinstance(row.get("options"), (list, tuple)) or len(row["options"]) != 4:
-            continue
-        if not isinstance(row.get("answer_index"), int) or row["answer_index"] not in range(4):
-            continue
-        key = _identity(row)
-        # Stable IDs alone do not prevent the same question from appearing in
-        # multiple imports. Collapse normalized duplicates across different IDs.
-        normalized_question = " ".join(str(row.get("question") or "").casefold().split())
-        if not normalized_question or key in seen or normalized_question in seen_questions:
+        key = stable_identity(row)
+        question_key = normalized_question(row)
+        if key in seen or question_key in seen_questions:
             continue
         seen.add(key)
-        seen_questions.add(normalized_question)
+        seen_questions.add(question_key)
         matching.append(row)
 
     # Seeded deterministic sampling across algorithm/grade/difficulty, without
@@ -147,7 +93,7 @@ def build_subject_ticket(
     keys = sorted(groups)
     rng.shuffle(keys)
     for key in keys:
-        groups[key].sort(key=_identity)
+        groups[key].sort(key=stable_identity)
         rng.shuffle(groups[key])
 
     selected: list[dict[str, Any]] = []
