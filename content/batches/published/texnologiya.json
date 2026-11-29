@@ -1,0 +1,4167 @@
+[
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «o'rnatilgan bo'lib, agar u tushirilmagan bo'lsa, ______ ishga»",
+  "options": [
+   "Asbob",
+   "qalam",
+   "stanok",
+   "igna"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «o'rnatilgan bo'lib, agar u tushirilmagan bo'lsa, stanok ishga» — shu yerda «stanok» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 21,
+   "quote": "o'rnatilgan bo'lib, agar u tushirilmagan bo'lsa, stanok ishga"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=stanok",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5. Simlarni bukishning turli ______ tushuntiring va ko'rsating.»",
+  "options": [
+   "usullarda",
+   "usulidir",
+   "usullarini",
+   "Texnikaning"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «5. Simlarni bukishning turli usullarini tushuntiring va ko'rsating.» — shu yerda «usullarini» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 31,
+   "quote": "5. Simlarni bukishning turli usullarini tushuntiring va ko'rsating."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarini",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «javoni; 7, 8, 9, 10, 11 – frezerlash, parmalash, ______ ishlash»",
+  "options": [
+   "Loy",
+   "metall",
+   "Shisha",
+   "yog'och"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «javoni; 7, 8, 9, 10, 11 – frezerlash, parmalash, yog'och ishlash» — shu yerda «yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 38,
+   "quote": "javoni; 7, 8, 9, 10, 11 – frezerlash, parmalash, yog'och ishlash"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «yuvgich moslamasi; 3 – dori-darmon qutisi; 4 – ______-uskuna va»",
+  "options": [
+   "Halqa",
+   "cholg'u",
+   "qalam",
+   "asbob"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «yuvgich moslamasi; 3 – dori-darmon qutisi; 4 – asbob-uskuna va» — shu yerda «asbob» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 38,
+   "quote": "yuvgich moslamasi; 3 – dori-darmon qutisi; 4 – asbob-uskuna va"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=asbob",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. ______ namunalarini tahlil qilish orqali ular qaysi daraxtdan tay­»",
+  "options": [
+   "mato",
+   "Yog'och",
+   "Shisha",
+   "bo'yoq"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «4. Yog'och namunalarini tahlil qilish orqali ular qaysi daraxtdan tay­» — shu yerda «Yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 50,
+   "quote": "4. Yog'och namunalarini tahlil qilish orqali ular qaysi daraxtdan tay­"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. ______ yordamida turli aylanalar, aylana yoylari chizish hamda»",
+  "options": [
+   "Halqa",
+   "Asbob",
+   "Sirkul",
+   "stanok"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «4. Sirkul yordamida turli aylanalar, aylana yoylari chizish hamda» — shu yerda «Sirkul» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 58,
+   "quote": "4. Sirkul yordamida turli aylanalar, aylana yoylari chizish hamda"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Sirkul",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «pardozlashning eng keng tarqalgan ______ biri bo'lib, bu»",
+  "options": [
+   "usulidir",
+   "usuliga",
+   "usullaridan",
+   "bosqichlar"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «pardozlashning eng keng tarqalgan usullaridan biri bo'lib, bu» — shu yerda «usullaridan» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 81,
+   "quote": "pardozlashning eng keng tarqalgan usullaridan biri bo'lib, bu"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullaridan",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. Randalash, qirqish, egovlash va pardozlash ishlari ______»",
+  "options": [
+   "yasaladi",
+   "usullaridan",
+   "ketma-ketlikda",
+   "usullar"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «4. Randalash, qirqish, egovlash va pardozlash ishlari ketma-ketlikda» — shu yerda «ketma-ketlikda» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 84,
+   "quote": "4. Randalash, qirqish, egovlash va pardozlash ishlari ketma-ketlikda"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=ketma-ketlikda",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. ______ yuzalariga maxsus ishlov beruvchi kimyoviy vositalar»",
+  "options": [
+   "Shisha",
+   "Loy",
+   "yelim",
+   "Yog'och"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «2. Yog'och yuzalariga maxsus ishlov beruvchi kimyoviy vositalar» — shu yerda «Yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 96,
+   "quote": "2. Yog'och yuzalariga maxsus ishlov beruvchi kimyoviy vositalar"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3. Oyna romlarini kichik ta'mirlash va qishda issiqlikni saqlash ______-»",
+  "options": [
+   "texnikaning",
+   "usul",
+   "texnikaviy",
+   "bosqichlarga"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «3. Oyna romlarini kichik ta'mirlash va qishda issiqlikni saqlash usul-» — shu yerda «usul» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 98,
+   "quote": "3. Oyna romlarini kichik ta'mirlash va qishda issiqlikni saqlash usul-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usul",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. Pazandachilik o'quv xonasida qanday ______ xavfsizligi qoidalari-»",
+  "options": [
+   "usullarni",
+   "bajarish tartibi",
+   "texnikani",
+   "texnika"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «2. Pazandachilik o'quv xonasida qanday texnika xavfsizligi qoidalari-» — shu yerda «texnika» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 103,
+   "quote": "2. Pazandachilik o'quv xonasida qanday texnika xavfsizligi qoidalari-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnika",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3. Oshxona ______ va idish-tovoqlaridan foydalanishda qanday sani-»",
+  "options": [
+   "qaychi",
+   "jihoz",
+   "Asbob",
+   "Sirkul"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «3. Oshxona jihoz va idish-tovoqlaridan foydalanishda qanday sani-» — shu yerda «jihoz» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 113,
+   "quote": "3. Oshxona jihoz va idish-tovoqlaridan foydalanishda qanday sani-"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=jihoz",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Ishni ______: 1. Pishirilgan qizil lavlagi, kartosh-»",
+  "options": [
+   "usullari",
+   "bajarish tartibi",
+   "bosqichma",
+   "bo'yaladi"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Ishni bajarish tartibi: 1. Pishirilgan qizil lavlagi, kartosh-» — shu yerda «bajarish tartibi» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 122,
+   "quote": "Ishni bajarish tartibi: 1. Pishirilgan qizil lavlagi, kartosh-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bajarish tartibi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5. Qo'l ishlarini bajarishda qanday ______ xavfsizligi qoidalari va»",
+  "options": [
+   "bosqichlar",
+   "texnika",
+   "usullarni",
+   "bosqichma"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «5. Qo'l ishlarini bajarishda qanday texnika xavfsizligi qoidalari va» — shu yerda «texnika» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 142,
+   "quote": "5. Qo'l ishlarini bajarishda qanday texnika xavfsizligi qoidalari va"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnika",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «mashinada bostirib ______, ko'klov ipla­ri olib tashlanadi (48-»",
+  "options": [
+   "yasaladi",
+   "texnikasida",
+   "yopishtiriladi",
+   "tikiladi"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «mashinada bostirib tikiladi, ko'klov ipla­ri olib tashlanadi (48-» — shu yerda «tikiladi» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 172,
+   "quote": "mashinada bostirib tikiladi, ko'klov ipla­ri olib tashlanadi (48-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=tikiladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______. Belbog'da gulning naqshi, asosan, 4 ta chetki qis-»",
+  "options": [
+   "bosqichda",
+   "bo'yaladi",
+   "chiziladi",
+   "usullarni"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «chiziladi. Belbog'da gulning naqshi, asosan, 4 ta chetki qis-» — shu yerda «chiziladi» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 177,
+   "quote": "chiziladi. Belbog'da gulning naqshi, asosan, 4 ta chetki qis-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=chiziladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Yog'ochga ishlov berishda ______ xavfsizligi qoidalari........ 39»",
+  "options": [
+   "bosqichma",
+   "yopishtiriladi",
+   "bosqichlarida",
+   "texnika"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Yog'ochga ishlov berishda texnika xavfsizligi qoidalari........ 39» — shu yerda «texnika» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 234,
+   "quote": "Yog'ochga ishlov berishda texnika xavfsizligi qoidalari . . . . . . . . . . . . . . . 39"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnika",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «simlarining turlari. Elektr asboblari va ular bilan ishlash ______.... 90»",
+  "options": [
+   "usullari",
+   "usullar",
+   "bosqichlarga",
+   "usuliga"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «simlarining turlari. Elektr asboblari va ular bilan ishlash usullari.... 90» — shu yerda «usullari» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 235,
+   "quote": "simlarining turlari. Elektr asboblari va ular bilan ishlash usullari . . . . . . . 90"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullari",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Oyna romlarini kichik ta'mirlash va qishda issiqlikni saqlash ______.. 96»",
+  "options": [
+   "texnikasining",
+   "usuliga",
+   "usulida",
+   "usullari"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Oyna romlarini kichik ta'mirlash va qishda issiqlikni saqlash usullari.. 96» — shu yerda «usullari» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 236,
+   "quote": "Oyna romlarini kichik ta'mirlash va qishda issiqlikni saqlash usullari . . . 96"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullari",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Qo'l ishlari. ______-uskunalar haqida umumiy ma'lumot....... 138»",
+  "options": [
+   "qaychi",
+   "Asbob",
+   "Halqa",
+   "Sirkul"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Qo'l ishlari. Asbob-uskunalar haqida umumiy ma'lumot....... 138» — shu yerda «Asbob» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 236,
+   "quote": "Qo'l ishlari. Asbob-uskunalar haqida umumiy ma'lumot . . . . . . . . . . . . . 138"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Asbob",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Ushlagich tayyorlash. Dazmollash ______............ 142»",
+  "options": [
+   "bosqichlarga",
+   "usullari",
+   "usuliga",
+   "usulida"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Ushlagich tayyorlash. Dazmollash usullari............ 142» — shu yerda «usullari» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 236,
+   "quote": "Ushlagich tayyorlash. Dazmollash usullari . . . . . . . . . . . . . . . . . . . . . . . . 142"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullari",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «damlash ______....................... 118»",
+  "options": [
+   "usullari",
+   "chiziladi",
+   "usullar",
+   "usuldagi"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «damlash usullari....................... 118» — shu yerda «usullari» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 236,
+   "quote": "damlash usullari . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 118"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullari",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «tarixi va ish ______..................... 172»",
+  "options": [
+   "texnikaviy",
+   "usullari",
+   "bosqichlarga",
+   "texnikaga"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «tarixi va ish usullari..................... 172» — shu yerda «usullari» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-texnologiya",
+   "page": 237,
+   "quote": "tarixi va ish usullari . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 172"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullari",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «li bo'lib bormoqda. Sizni o'rab turgan barcha buyumlar, ______ va uskunalar»",
+  "options": [
+   "igna",
+   "halqa",
+   "jihoz",
+   "Sirkul"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «li bo'lib bormoqda. Sizni o'rab turgan barcha buyumlar, jihoz va uskunalar» — shu yerda «jihoz» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 3,
+   "quote": "li bo'lib bormoqda. Sizni o'rab turgan barcha buyumlar, jihoz va uskunalar"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=jihoz",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «changlardan tozalanishi lozim. Buyumning sirtiga moy ______ cho'tkalar»",
+  "options": [
+   "mato",
+   "plastik",
+   "bo'yoq",
+   "Metall"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «changlardan tozalanishi lozim. Buyumning sirtiga moy bo'yoq cho'tkalar» — shu yerda «bo'yoq» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 9,
+   "quote": "changlardan tozalanishi lozim. Buyumning sirtiga moy bo'yoq cho'tkalar"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bo'yoq",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «lash hamda yog'och bo'laklarini yelim yordamida biriktirish ______ mashq qilish.»",
+  "options": [
+   "ketma-ketlik",
+   "bosqichini",
+   "usullarda",
+   "usullarini"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «lash hamda yog'och bo'laklarini yelim yordamida biriktirish usullarini mashq qilish.» — shu yerda «usullarini» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 10,
+   "quote": "lash hamda yog'och bo'laklarini yelim yordamida biriktirish usullarini mashq qilish."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarini",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. Yog'ochni ______lashda yelim qotib qolsa amalga oshiriladigan ishlarni»",
+  "options": [
+   "yelim",
+   "Yog'och",
+   "Metall",
+   "bo'yoq"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «1. Yog'ochni yelimlashda yelim qotib qolsa amalga oshiriladigan ishlarni» — shu yerda «yelim» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 11,
+   "quote": "1. Yog'ochni yelimlashda yelim qotib qolsa amalga oshiriladigan ishlarni"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yelim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «metr, o'ramametr, go'niyalar, xatkash, ______, shtangensirkul va o'lchov»",
+  "options": [
+   "sirkul",
+   "cholg'u",
+   "qaychi",
+   "jihoz"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «metr, o'ramametr, go'niyalar, xatkash, sirkul, shtangensirkul va o'lchov» — shu yerda «sirkul» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 11,
+   "quote": "metr, o'ramametr, go'niyalar, xatkash, sirkul, shtangensirkul va o'lchov"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=sirkul",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ turli aylanalar, aylana yoylari chizish hamda uzunliklarni»",
+  "options": [
+   "asbob",
+   "Stanok",
+   "Sirkul",
+   "igna"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Sirkul turli aylanalar, aylana yoylari chizish hamda uzunliklarni» — shu yerda «Sirkul» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 12,
+   "quote": "Sirkul turli aylanalar, aylana yoylari chizish hamda uzunliklarni"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Sirkul",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______, ikki tezlikli reduktor, qo'shimcha dasta, parmalash patroni va shtep-»",
+  "options": [
+   "bosqichli",
+   "texnikaga",
+   "bosqichini",
+   "bosqichga"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «bosqichli, ikki tezlikli reduktor, qo'shimcha dasta, parmalash patroni va shtep-» — shu yerda «bosqichli» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 16,
+   "quote": "bosqichli, ikki tezlikli reduktor, qo'shimcha dasta, parmalash patroni va shtep-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichli",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «6. ______ bo'lagi duradgorlik dastgohiga qotiriladi. Randa yordamida»",
+  "options": [
+   "shisha",
+   "Yog'och",
+   "sim",
+   "mato"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «6. Yog'och bo'lagi duradgorlik dastgohiga qotiriladi. Randa yordamida» — shu yerda «Yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 20,
+   "quote": "6. Yog'och bo'lagi duradgorlik dastgohiga qotiriladi. Randa yordamida"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «8. Yog'ochga teshik ochish ishlari parmalash stanogida ______. Te-»",
+  "options": [
+   "usullar",
+   "bajariladi",
+   "bosqich",
+   "usuliga"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «8. Yog'ochga teshik ochish ishlari parmalash stanogida bajariladi. Te-» — shu yerda «bajariladi» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 20,
+   "quote": "8. Yog'ochga teshik ochish ishlari parmalash stanogida bajariladi. Te-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bajariladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «lanadigan ______ materialni tutib turish imkonini beradigan vilka, plan-»",
+  "options": [
+   "Yelim",
+   "jun",
+   "yog'och",
+   "Shisha"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «lanadigan yog'och materialni tutib turish imkonini beradigan vilka, plan-» — shu yerda «yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 33,
+   "quote": "lanadigan yog'och materialni tutib turish imkonini beradigan vilka, plan-"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Yog'och va boshqa materiallardan xalq hunarmandchiligi ish ______»",
+  "options": [
+   "texnika",
+   "bajariladi",
+   "usullari",
+   "bosqichlarini"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Yog'och va boshqa materiallardan xalq hunarmandchiligi ish usullari» — shu yerda «usullari» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 44,
+   "quote": "Yog'och va boshqa materiallardan xalq hunarmandchiligi ish usullari"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullari",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «merlarga selluloza, ______, ipak, tabiiy kauchuk va boshqalar, sun'iylariga»",
+  "options": [
+   "yog'och",
+   "sim",
+   "jun",
+   "plastik"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «merlarga selluloza, jun, ipak, tabiiy kauchuk va boshqalar, sun'iylariga» — shu yerda «jun» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 47,
+   "quote": "merlarga selluloza, jun, ipak, tabiiy kauchuk va boshqalar, sun'iylariga"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=jun",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______, poliamid, polietilen faqat polimerlarning o'zidangina iborat bo'ladi.»",
+  "options": [
+   "Yog'och",
+   "Yelim",
+   "shisha",
+   "Qog'oz"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «shisha, poliamid, polietilen faqat polimerlarning o'zidangina iborat bo'ladi.» — shu yerda «shisha» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 48,
+   "quote": "shisha, poliamid, polietilen faqat polimerlarning o'zidangina iborat bo'ladi."
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=shisha",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «larining bezagida quyidagi ______ qo'llaniladi: bo'yash, qisish, shtamplash,»",
+  "options": [
+   "usulda",
+   "texnikasiga",
+   "texnikasi",
+   "usullar"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «larining bezagida quyidagi usullar qo'llaniladi: bo'yash, qisish, shtamplash,» — shu yerda «usullar» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 49,
+   "quote": "larining bezagida quyidagi usullar qo'llaniladi: bo'yash, qisish, shtamplash,"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullar",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Rezinalar. Hozirgi zamon ______ yuqori elastiklikka ega bo'lgan»",
+  "options": [
+   "tikiladi",
+   "ketma-ketlikka",
+   "texnikasida",
+   "usullaridan"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Rezinalar. Hozirgi zamon texnikasida yuqori elastiklikka ega bo'lgan» — shu yerda «texnikasida» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 50,
+   "quote": "Rezinalar. Hozirgi zamon texnikasida yuqori elastiklikka ega bo'lgan"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikasida",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «yum ishlab chiqariladi. Bu ______ olingan buyumlar zich, tekis va aniq»",
+  "options": [
+   "usulda",
+   "bajarish tartibi",
+   "usulini",
+   "Texnikadan"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «yum ishlab chiqariladi. Bu usulda olingan buyumlar zich, tekis va aniq» — shu yerda «usulda» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 50,
+   "quote": "yum ishlab chiqariladi. Bu usulda olingan buyumlar zich, tekis va aniq"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulda",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ bilan ishlaganda xavfli holatlar kuzatilmagan. Lekin toza va ozoda ish»",
+  "options": [
+   "yog'och",
+   "Loy",
+   "Shisha",
+   "Sim"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Loy bilan ishlaganda xavfli holatlar kuzatilmagan. Lekin toza va ozoda ish» — shu yerda «Loy» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 53,
+   "quote": "Loy bilan ishlaganda xavfli holatlar kuzatilmagan. Lekin toza va ozoda ish"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Loy",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5. Polimer loyi yaxshi turishi uchun ______ xaltada saqlanadi.»",
+  "options": [
+   "plastik",
+   "Metall",
+   "Sim",
+   "yelim"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «5. Polimer loyi yaxshi turishi uchun yelim xaltada saqlanadi.» — shu yerda «yelim» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 54,
+   "quote": "5. Polimer loyi yaxshi turishi uchun yelim xaltada saqlanadi."
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yelim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «qayishqoq, ayrimlari esa qattiq, bukiluvchan yoki mo'rt bo'ladi. ______-»",
+  "options": [
+   "sim",
+   "qog'oz",
+   "bo'yoq",
+   "Metall"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «qayishqoq, ayrimlari esa qattiq, bukiluvchan yoki mo'rt bo'ladi. Metall-» — shu yerda «Metall» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 58,
+   "quote": "qayishqoq, ayrimlari esa qattiq, bukiluvchan yoki mo'rt bo'ladi. Metall-"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Metall",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. Chizg'ich va burchaklik yordamida rejalash ______ tushuntiring va ko'rsating.»",
+  "options": [
+   "bosqichlarga",
+   "usullarda",
+   "usullarini",
+   "usullaridan"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «4. Chizg'ich va burchaklik yordamida rejalash usullarini tushuntiring va ko'rsating.» — shu yerda «usullarini» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 65,
+   "quote": "4. Chizg'ich va burchaklik yordamida rejalash usullarini tushuntiring va ko'rsating."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarini",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5.Yupqa ______ listi va trubalarni chilangarlik arrasi bilan kesish usullarini tushuntiring­»",
+  "options": [
+   "jun",
+   "metall",
+   "yelim",
+   "plastik"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «5.Yupqa metall listi va trubalarni chilangarlik arrasi bilan kesish usullarini tushuntiring­» — shu yerda «metall» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 74,
+   "quote": "5.Yupqa metall listi va trubalarni chilangarlik arrasi bilan kesish usullarini tushuntiring­"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=metall",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. Metallni plitada qirqish ______ tushuntiring va ko'rsating.»",
+  "options": [
+   "chiziladi",
+   "usullarini",
+   "ketma-ketlik",
+   "bosqichli"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «1. Metallni plitada qirqish usullarini tushuntiring va ko'rsating.» — shu yerda «usullarini» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 76,
+   "quote": "1. Metallni plitada qirqish usullarini tushuntiring va ko'rsating."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarini",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. Egovni ushlash qoidasini va sirtlarni egovlash ______ tu­shun­ti­ring va ko'rsating.»",
+  "options": [
+   "usullari",
+   "texnikaga",
+   "usuliga",
+   "usullarini"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «2. Egovni ushlash qoidasini va sirtlarni egovlash usullarini tu­shun­ti­ring va ko'rsating.» — shu yerda «usullarini» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 78,
+   "quote": "2. Egovni ushlash qoidasini va sirtlarni egovlash usullarini tu­shun­ti­ring va ko'rsating."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarini",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3. Yassi sirtlarni egovlashda ishning sifatini nazorat qilish ______ tushuntiring va»",
+  "options": [
+   "bo'yaladi",
+   "usuliga",
+   "usullarini",
+   "bajariladi"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «3. Yassi sirtlarni egovlashda ishning sifatini nazorat qilish usullarini tushuntiring va» — shu yerda «usullarini» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 78,
+   "quote": "3. Yassi sirtlarni egovlashda ishning sifatini nazorat qilish usullarini tushuntiring va"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarini",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. Yassi sirtlarni egovlashdagi xavfsizlik ______ qoidalarini ayting.»",
+  "options": [
+   "texnikasida",
+   "texnikasi",
+   "bajarish tartibi",
+   "ketma-ketlikda"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «4. Yassi sirtlarni egovlashdagi xavfsizlik texnikasi qoidalarini ayting.» — shu yerda «texnikasi» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 78,
+   "quote": "4. Yassi sirtlarni egovlashdagi xavfsizlik texnikasi qoidalarini ayting."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikasi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Juda ham yupqa (0,2 mm) listlar ______ plita ustida yog'och brusok yor-»",
+  "options": [
+   "Shisha",
+   "Sim",
+   "plastik",
+   "metall"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Juda ham yupqa (0,2 mm) listlar metall plita ustida yog'och brusok yor-» — shu yerda «metall» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 79,
+   "quote": "Juda ham yupqa (0,2 mm) listlar metall plita ustida yog'och brusok yor-"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=metall",
+   "fact_kind=material"
+  ],
+  "objects": [
+   {
+    "type": "quantity",
+    "value": "0.2 mm",
+    "normalized": "0.2|mm"
+   }
+  ]
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «7. Qirqib olingan ______ idish bo'lagi tayyor holatga keltirilgan buyum»",
+  "options": [
+   "charm",
+   "yelim",
+   "bo'yoq",
+   "yog'och"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «7. Qirqib olingan yelim idish bo'lagi tayyor holatga keltirilgan buyum» — shu yerda «yelim» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 85,
+   "quote": "7. Qirqib olingan yelim idish bo'lagi tayyor holatga keltirilgan buyum"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yelim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Kerakli asbob va moslamalar: qaychi, qalam, chizg'ich, fen, ______»",
+  "options": [
+   "qog'oz",
+   "Metall",
+   "Yelim",
+   "charm"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Kerakli asbob va moslamalar: qaychi, qalam, chizg'ich, fen, qog'oz» — shu yerda «qog'oz» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 85,
+   "quote": "Kerakli asbob va moslamalar: qaychi, qalam, chizg'ich, fen, qog'oz"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=qog'oz",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Quvvatiga qarab kavsharlagichlar 10–250 Vt li bo'lishi mumkin. ______ va»",
+  "options": [
+   "Qog'oz",
+   "Sim",
+   "Loy",
+   "charm"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Quvvatiga qarab kavsharlagichlar 10–250 Vt li bo'lishi mumkin. Sim va» — shu yerda «Sim» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 93,
+   "quote": "Quvvatiga qarab kavsharlagichlar 10–250 Vt li bo'lishi mumkin. Sim va"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Sim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ va tunuka kavsharlash uchun. Bu konstruksiyalardan tashqari sotuvda»",
+  "options": [
+   "Loy",
+   "karton",
+   "qog'oz",
+   "sim"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «sim va tunuka kavsharlash uchun. Bu konstruksiyalardan tashqari sotuvda» — shu yerda «sim» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 93,
+   "quote": "sim va tunuka kavsharlash uchun. Bu konstruksiyalardan tashqari sotuvda"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=sim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. Kavsharlash asosida elektromontaj ishlarini bajarish ______ haqida ma'lumot»",
+  "options": [
+   "usullar",
+   "bosqichlarini",
+   "usullari",
+   "bosqichlar"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «4. Kavsharlash asosida elektromontaj ishlarini bajarish usullari haqida ma'lumot» — shu yerda «usullari» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 95,
+   "quote": "4. Kavsharlash asosida elektromontaj ishlarini bajarish usullari haqida ma'lumot"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullari",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «temirlardan ______. Pichoqning uchi o'tkir bo'lishi mumkin emas.»",
+  "options": [
+   "texnikaning",
+   "texnikaviy",
+   "Texnikadan",
+   "yasaladi"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «temirlardan yasaladi. Pichoqning uchi o'tkir bo'lishi mumkin emas.» — shu yerda «yasaladi» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 95,
+   "quote": "temirlardan yasaladi. Pichoqning uchi o'tkir bo'lishi mumkin emas."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yasaladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Amaliy ish jarayonida o'quvchilarning mehnat va ______ xavfsizligi»",
+  "options": [
+   "usulidir",
+   "bosqichlarida",
+   "texnika",
+   "usullarini"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Amaliy ish jarayonida o'quvchilarning mehnat va texnika xavfsizligi» — shu yerda «texnika» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 96,
+   "quote": "Amaliy ish jarayonida o'quvchilarning mehnat va texnika xavfsizligi"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnika",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «6. Eshik qulflarini tuzatishdagi xavfsizlik ______ qoidalarini so'zlab bering.»",
+  "options": [
+   "usullarini",
+   "texnikasi",
+   "texnikani",
+   "Texnika"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «6. Eshik qulflarini tuzatishdagi xavfsizlik texnikasi qoidalarini so'zlab bering.» — shu yerda «texnikasi» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-texnologiya",
+   "page": 108,
+   "quote": "6. Eshik qulflarini tuzatishdagi xavfsizlik texnikasi qoidalarini so'zlab bering."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikasi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «0,3 foizi azoddan tarkib topadi. ______ yondirilganda uning noorganik»",
+  "options": [
+   "Yelim",
+   "Sim",
+   "Yog'och",
+   "Loy"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «0,3 foizi azoddan tarkib topadi. Yog'och yondirilganda uning noorganik» — shu yerda «Yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 4,
+   "quote": "0,3 foizi azoddan tarkib topadi. Yog'och yondirilganda uning noorganik"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ o'rtacha 49 foizi uglerod, 44 foizi kislorod, 6 foizi vodorod, 0,1–»",
+  "options": [
+   "charm",
+   "jun",
+   "qog'oz",
+   "yog'och"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «yog'och o'rtacha 49 foizi uglerod, 44 foizi kislorod, 6 foizi vodorod, 0,1–» — shu yerda «yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 4,
+   "quote": "yog'och o'rtacha 49 foizi uglerod, 44 foizi kislorod, 6 foizi vodorod, 0,1–"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «50 m uzoqlikda bo'lib, panjara yoki ______ to'siq bilan o'ralgan bo'lishi»",
+  "options": [
+   "Loy",
+   "sim",
+   "plastik",
+   "bo'yoq"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «50 m uzoqlikda bo'lib, panjara yoki sim to'siq bilan o'ralgan bo'lishi» — shu yerda «sim» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 9,
+   "quote": "50 m uzoqlikda bo'lib, panjara yoki sim to'siq bilan o'ralgan bo'lishi"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=sim",
+   "fact_kind=material"
+  ],
+  "objects": [
+   {
+    "type": "quantity",
+    "value": "50 m",
+    "normalized": "50|m"
+   }
+  ]
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Sarjin arra ______ g'o'lalarini 2 kishi bo'lib arralash uchun»",
+  "options": [
+   "karton",
+   "jun",
+   "Shisha",
+   "yog'och"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Sarjin arra yog'och g'o'lalarini 2 kishi bo'lib arralash uchun» — shu yerda «yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 16,
+   "quote": "Sarjin arra yog'och g'o'lalarini 2 kishi bo'lib arralash uchun"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «biriktirilib, bunda o'yish-teshish ishlari ______. Bu maqsadda har hil»",
+  "options": [
+   "usuldagi",
+   "bajariladi",
+   "Texnikaning",
+   "usullarning"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «biriktirilib, bunda o'yish-teshish ishlari bajariladi. Bu maqsadda har hil» — shu yerda «bajariladi» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 16,
+   "quote": "biriktirilib, bunda o'yish-teshish ishlari bajariladi. Bu maqsadda har hil"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bajariladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «kabi pishiq yog'ochlardan tayyorlanib, uchiga ______ halqa kiydiriladi.»",
+  "options": [
+   "metall",
+   "Sim",
+   "Loy",
+   "mato"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «kabi pishiq yog'ochlardan tayyorlanib, uchiga metall halqa kiydiriladi.» — shu yerda «metall» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 17,
+   "quote": "kabi pishiq yog'ochlardan tayyorlanib, uchiga metall halqa kiydiriladi."
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=metall",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Jihozlar: Faner bo'laklari, lobzik arra, yelim, shablonlar, ______, chizg'ich,»",
+  "options": [
+   "Sirkul",
+   "qalam",
+   "Qaychi",
+   "halqa"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Jihozlar: Faner bo'laklari, lobzik arra, yelim, shablonlar, qalam, chizg'ich,» — shu yerda «qalam» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 21,
+   "quote": "Jihozlar: Faner bo'laklari, lobzik arra, yelim, shablonlar, qalam, chizg'ich,"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=qalam",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Jihozlar: Faner bo'laklari, lobzik arra, ______, shablonlar, qalam,»",
+  "options": [
+   "Loy",
+   "metall",
+   "karton",
+   "yelim"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Jihozlar: Faner bo'laklari, lobzik arra, yelim, shablonlar, qalam,» — shu yerda «yelim» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 24,
+   "quote": "Jihozlar: Faner bo'laklari, lobzik arra, yelim, shablonlar, qalam,"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yelim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «6. ______ qurigach bo'yoq sepiladi. Buyum yuzasiga bo'yoq bir tekis»",
+  "options": [
+   "sim",
+   "Loy",
+   "Yelim",
+   "Qog'oz"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «6. Yelim qurigach bo'yoq sepiladi. Buyum yuzasiga bo'yoq bir tekis» — shu yerda «Yelim» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 25,
+   "quote": "6. Yelim qurigach bo'yoq sepiladi. Buyum yuzasiga bo'yoq bir tekis"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Yelim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «quyidagi xavfsizlik ______ qoidalariga rioya qilish talab etiladi. 1.»",
+  "options": [
+   "bajariladi",
+   "texnikaning",
+   "usulda",
+   "texnikasi"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «quyidagi xavfsizlik texnikasi qoidalariga rioya qilish talab etiladi. 1.» — shu yerda «texnikasi» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 31,
+   "quote": "quyidagi xavfsizlik texnikasi qoidalariga rioya qilish talab etiladi. 1."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikasi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «uchun parmalanuvchi ______ ostiga ehtiyot taxtasi o'rnatiladi. 5.»",
+  "options": [
+   "yog'och",
+   "Loy",
+   "Qog'oz",
+   "Yelim"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «uchun parmalanuvchi yog'och ostiga ehtiyot taxtasi o'rnatiladi. 5.» — shu yerda «yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 31,
+   "quote": "uchun parmalanuvchi yog'och ostiga ehtiyot taxtasi o'rnatiladi. 5."
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «plyonka shaklida ishlab chiqariladi. Bu ______ birinchi bor 1936 yil olim»",
+  "options": [
+   "texnikasi",
+   "usullari",
+   "usullar",
+   "usulni"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «plyonka shaklida ishlab chiqariladi. Bu usulni birinchi bor 1936 yil olim» — shu yerda «usulni» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 45,
+   "quote": "plyonka shaklida ishlab chiqariladi. Bu usulni birinchi bor 1936 yil olim"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulni",
+   "fact_kind=technique"
+  ],
+  "objects": [
+   {
+    "type": "year",
+    "value": "1936",
+    "normalized": "1936"
+   }
+  ]
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. Karbolit, Fenoformaldegid qatroniga bo'r va to'yilgan ______»",
+  "options": [
+   "Loy",
+   "bo'yoq",
+   "yog'och",
+   "charm"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «1. Karbolit, Fenoformaldegid qatroniga bo'r va to'yilgan yog'och» — shu yerda «yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 47,
+   "quote": "1. Karbolit, Fenoformaldegid qatroniga bo'r va to'yilgan yog'och"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3. ______ shifer. Shisha tolalarini glitserin va malein kislotasini»",
+  "options": [
+   "Loy",
+   "mato",
+   "Shisha",
+   "bo'yoq"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «3. Shisha shifer. Shisha tolalarini glitserin va malein kislotasini» — shu yerda «Shisha» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 48,
+   "quote": "3. Shisha shifer. Shisha tolalarini glitserin va malein kislotasini"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Shisha",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. ______ tola anizotrop material plastmassasi. Shisha tolalarini»",
+  "options": [
+   "plastik",
+   "yog'och",
+   "Shisha",
+   "metall"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «4. Shisha tola anizotrop material plastmassasi. Shisha tolalarini» — shu yerda «Shisha» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 48,
+   "quote": "4. Shisha tola anizotrop material plastmassasi. Shisha tolalarini"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Shisha",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «detallar esa dumaloq jag'li omburlar bilan yasaladi. ______ shaklidagi»",
+  "options": [
+   "asbob",
+   "qaychi",
+   "Halqa",
+   "cholg'u"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «detallar esa dumaloq jag'li omburlar bilan yasaladi. Halqa shaklidagi» — shu yerda «Halqa» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 55,
+   "quote": "detallar esa dumaloq jag'li omburlar bilan yasaladi. Halqa shaklidagi"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Halqa",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3. Spiral prujinani va zanjir uchun halqalarni qanday ______ bilan»",
+  "options": [
+   "Texnikaning",
+   "ketma-ketlik",
+   "bajariladi",
+   "usullar"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «3. Spiral prujinani va zanjir uchun halqalarni qanday usullar bilan» — shu yerda «usullar» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 56,
+   "quote": "3. Spiral prujinani va zanjir uchun halqalarni qanday usullar bilan"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullar",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3. Tunukalarni bukish, to'g'rilash, belgilash va qirqish ______ ko'r­»",
+  "options": [
+   "chiziladi",
+   "bosqich",
+   "texnikaviy",
+   "usullarni"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «3. Tunukalarni bukish, to'g'rilash, belgilash va qirqish usullarni ko'r­» — shu yerda «usullarni» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 63,
+   "quote": "3. Tunukalarni bukish, to'g'rilash, belgilash va qirqish usullarni ko'r­"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarni",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ustini maxsus zar ______ bilan yopilib duxovkaga 40 daqiqaga past»",
+  "options": [
+   "qog'oz",
+   "jun",
+   "plastik",
+   "yog'och"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «ustini maxsus zar qog'oz bilan yopilib duxovkaga 40 daqiqaga past» — shu yerda «qog'oz» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 118,
+   "quote": "ustini maxsus zar qog'oz bilan yopilib duxovkaga 40 daqiqaga past"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=qog'oz",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «yo'rmash, tugma shatish, yashirin baxyaqator yuritish, qo'sh ______»",
+  "options": [
+   "Stanok",
+   "Halqa",
+   "Qaychi",
+   "igna"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «yo'rmash, tugma shatish, yashirin baxyaqator yuritish, qo'sh igna» — shu yerda «igna» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 166,
+   "quote": "yo'rmash, tugma shatish, yashirin baxyaqator yuritish, qo'sh igna"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=igna",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Zoxidov N.M. Yog'ochsozlik va ______ bilan ishlash. Mehnat ta'limi 5–7 sinflar.–»",
+  "options": [
+   "metall",
+   "Loy",
+   "charm",
+   "jun"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Zoxidov N.M. Yog'ochsozlik va metall bilan ishlash. Mehnat ta'limi 5–7 sinflar.–» — shu yerda «metall» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-texnologiya",
+   "page": 233,
+   "quote": "Zoxidov N.M. Yog'ochsozlik va metall bilan ishlash. Mehnat ta'limi 5–7 sinflar.–"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=metall",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «lar (ko'nchilik, etikdo'zlik); o'ymakorlik va naqqoshlik ______ ishlangan»",
+  "options": [
+   "usullarida",
+   "usullar",
+   "usulidir",
+   "texnikaga"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «lar (ko'nchilik, etikdo'zlik); o'ymakorlik va naqqoshlik usullarida ishlangan» — shu yerda «usullarida» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 5,
+   "quote": "lar (ko'nchilik, etikdo'zlik); o'ymakorlik va naqqoshlik usullarida ishlangan"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarida",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «da ortadi. Juda yumshoq, bolg'alanuvchan, ______ va cho'ziluvchan metall.»",
+  "options": [
+   "plastik",
+   "yelim",
+   "Loy",
+   "Shisha"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «da ortadi. Juda yumshoq, bolg'alanuvchan, plastik va cho'ziluvchan metall.» — shu yerda «plastik» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 7,
+   "quote": "da ortadi. Juda yumshoq, bolg'alanuvchan, plastik va cho'ziluvchan metall."
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=plastik",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «prokatlab 0,0025 mm li varaq hamda ingichka ______ hosil qilish mumkin.»",
+  "options": [
+   "yelim",
+   "metall",
+   "sim",
+   "yog'och"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «prokatlab 0,0025 mm li varaq hamda ingichka sim hosil qilish mumkin.» — shu yerda «sim» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 8,
+   "quote": "prokatlab 0,0025 mm li varaq hamda ingichka sim hosil qilish mumkin."
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=sim",
+   "fact_kind=material"
+  ],
+  "objects": [
+   {
+    "type": "quantity",
+    "value": "0.0025 mm",
+    "normalized": "0.0025|mm"
+   }
+  ]
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «barcha ______ o'quvchilarni mustaqil ishlash va ijod qilishga o'rgatadi.»",
+  "options": [
+   "usullarida",
+   "usulidir",
+   "texnikasi",
+   "bosqichlarida"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «barcha bosqichlarida o'quvchilarni mustaqil ishlash va ijod qilishga o'rgatadi.» — shu yerda «bosqichlarida» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 14,
+   "quote": "barcha bosqichlarida o'quvchilarni mustaqil ishlash va ijod qilishga o'rgatadi."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichlarida",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. Qirqib olingan faner bo'lagini mayda donali jilvir ______ bilan par-»",
+  "options": [
+   "yelim",
+   "plastik",
+   "karton",
+   "qog'oz"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «2. Qirqib olingan faner bo'lagini mayda donali jilvir qog'oz bilan par-» — shu yerda «qog'oz» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 18,
+   "quote": "2. Qirqib olingan faner bo'lagini mayda donali jilvir qog'oz bilan par-"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=qog'oz",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «8. Keyingi ______ o'tishdan oldin qolgan kataklardagi skotchlarning»",
+  "options": [
+   "texnikaga",
+   "usulidir",
+   "bosqichga",
+   "usuliga"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «8. Keyingi bosqichga o'tishdan oldin qolgan kataklardagi skotchlarning» — shu yerda «bosqichga» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 18,
+   "quote": "8. Keyingi bosqichga o'tishdan oldin qolgan kataklardagi skotchlarning"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichga",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5. Yo'nish va shakl berish ishlari ______ olib boriladi.»",
+  "options": [
+   "ketma-ketlikda",
+   "texnikada",
+   "texnikasining",
+   "usulini"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «5. Yo'nish va shakl berish ishlari ketma-ketlikda olib boriladi.» — shu yerda «ketma-ketlikda» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 21,
+   "quote": "5. Yo'nish va shakl berish ishlari ketma-ketlikda olib boriladi."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=ketma-ketlikda",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ning bilimi va ishlab chiqarish tajribasi ______ mujassamlanadi. Texnika»",
+  "options": [
+   "texnikada",
+   "usullar",
+   "bosqichi",
+   "usulni"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «ning bilimi va ishlab chiqarish tajribasi texnikada mujassamlanadi. Texnika» — shu yerda «texnikada» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 26,
+   "quote": "ning bilimi va ishlab chiqarish tajribasi texnikada mujassamlanadi. Texnika"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikada",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ va metallga ishlov beruvchi zamonaviy ishlab chiqarishda bozor»",
+  "options": [
+   "Qog'oz",
+   "Shisha",
+   "Yog'och",
+   "charm"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Yog'och va metallga ishlov beruvchi zamonaviy ishlab chiqarishda bozor» — shu yerda «Yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 28,
+   "quote": "Yog'och va metallga ishlov beruvchi zamonaviy ishlab chiqarishda bozor"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «yuksak samarali ______ yangi avlodlarini yaratish va joriy etishni ja-»",
+  "options": [
+   "bosqichma",
+   "Texnikadan",
+   "texnikaviy",
+   "texnikaning"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «yuksak samarali texnikaning yangi avlodlarini yaratish va joriy etishni ja-» — shu yerda «texnikaning» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 30,
+   "quote": "yuksak samarali texnikaning yangi avlodlarini yaratish va joriy etishni ja-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikaning",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «zamon ______ asosini mashinalar tashkil etadi. Ular qanday ishni»",
+  "options": [
+   "bosqichma",
+   "Texnikaning",
+   "texnikasining",
+   "bosqichda"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «zamon texnikasining asosini mashinalar tashkil etadi. Ular qanday ishni» — shu yerda «texnikasining» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 31,
+   "quote": "zamon texnikasining asosini mashinalar tashkil etadi. Ular qanday ishni"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikasining",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3. Fan-______ taraqqiyoti jamiyatimizni, uning har bir a'zosi hayotini yuksaltirishga»",
+  "options": [
+   "texnikasining",
+   "usulidir",
+   "texnikaga",
+   "texnika"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «3. Fan-texnika taraqqiyoti jamiyatimizni, uning har bir a'zosi hayotini yuksaltirishga» — shu yerda «texnika» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 33,
+   "quote": "3. Fan-texnika taraqqiyoti jamiyatimizni, uning har bir a'zosi hayotini yuksaltirishga"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnika",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «qish bilan ishlash o'rniga chiqindisiz va kam chiqindili texnologik ______»",
+  "options": [
+   "bo'yaladi",
+   "bosqichlarida",
+   "texnikasida",
+   "usullarni"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «qish bilan ishlash o'rniga chiqindisiz va kam chiqindili texnologik usullarni» — shu yerda «usullarni» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 33,
+   "quote": "qish bilan ishlash o'rniga chiqindisiz va kam chiqindili texnologik usullarni"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarni",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «10. ______lash puxta bo'lishi uchun issiq holatdagi yelim eritmasidan foy-»",
+  "options": [
+   "sim",
+   "yelim",
+   "yog'och",
+   "Loy"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «10. Yelimlash puxta bo'lishi uchun issiq holatdagi yelim eritmasidan foy-» — shu yerda «yelim» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 36,
+   "quote": "10. Yelimlash puxta bo'lishi uchun issiq holatdagi yelim eritmasidan foy-"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yelim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «11. Mebellarning sirtiga qoplangan faner ko'chib ketgan bo'lsa, eski ______»",
+  "options": [
+   "yelim",
+   "yog'och",
+   "Qog'oz",
+   "Metall"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «11. Mebellarning sirtiga qoplangan faner ko'chib ketgan bo'lsa, eski yelim» — shu yerda «yelim» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 36,
+   "quote": "11. Mebellarning sirtiga qoplangan faner ko'chib ketgan bo'lsa, eski yelim"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yelim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «qoldiqlari tozalanadi, keyin 50° C dan past haroratli ______ eritmasi bilan»",
+  "options": [
+   "charm",
+   "yelim",
+   "karton",
+   "yog'och"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «qoldiqlari tozalanadi, keyin 50° C dan past haroratli yelim eritmasi bilan» — shu yerda «yelim» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 36,
+   "quote": "qoldiqlari tozalanadi, keyin 50° C dan past haroratli yelim eritmasi bilan"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yelim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Kir yuvish mashinasi elektr tarmog'iga bir necha ______ ulanadi. Agar»",
+  "options": [
+   "usullar",
+   "usullari",
+   "usullarda",
+   "bosqichda"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Kir yuvish mashinasi elektr tarmog'iga bir necha usullarda ulanadi. Agar» — shu yerda «usullarda» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 39,
+   "quote": "Kir yuvish mashinasi elektr tarmog'iga bir necha usullarda ulanadi. Agar"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarda",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «miy-______ ishlarning amaliy qismini bajarishda datchiklardan keng foy-»",
+  "options": [
+   "Texnikani",
+   "texnikaviy",
+   "usullaridan",
+   "usullarni"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «miy-texnikaviy ishlarning amaliy qismini bajarishda datchiklardan keng foy-» — shu yerda «texnikaviy» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 45,
+   "quote": "miy-texnikaviy ishlarning amaliy qismini bajarishda datchiklardan keng foy-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikaviy",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Triggerlar hisoblash ______ va avtomatikada qutblangan rele xotira katagi,»",
+  "options": [
+   "usullar",
+   "usullarning",
+   "texnikasi",
+   "texnikada"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Triggerlar hisoblash texnikasi va avtomatikada qutblangan rele xotira katagi,» — shu yerda «texnikasi» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 53,
+   "quote": "Triggerlar hisoblash texnikasi va avtomatikada qutblangan rele xotira katagi,"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikasi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «invers chiqishga ega. Ularning birortasida yuqori ______ bo'lsa, ikkinchisida,»",
+  "options": [
+   "bosqich",
+   "ketma-ketlik",
+   "tikiladi",
+   "bosqichlarini"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «invers chiqishga ega. Ularning birortasida yuqori bosqich bo'lsa, ikkinchisida,» — shu yerda «bosqich» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 53,
+   "quote": "invers chiqishga ega. Ularning birortasida yuqori bosqich bo'lsa, ikkinchisida,"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqich",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Konstruktorlash ______ estetik va dizayn bo'yicha izlanishdan boshlana-»",
+  "options": [
+   "bosqichi",
+   "bajariladi",
+   "texnikasida",
+   "chiziladi"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Konstruktorlash bosqichi estetik va dizayn bo'yicha izlanishdan boshlana-» — shu yerda «bosqichi» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 63,
+   "quote": "Konstruktorlash bosqichi estetik va dizayn bo'yicha izlanishdan boshlana-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. Tayyorlash ______. Shamchiroq turli ko'rinishda va turli shaklda»",
+  "options": [
+   "tikiladi",
+   "bajarish tartibi",
+   "bosqichlarini",
+   "bosqichi"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «1. Tayyorlash bosqichi. Shamchiroq turli ko'rinishda va turli shaklda» — shu yerda «bosqichi» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 66,
+   "quote": "1. Tayyorlash bosqichi. Shamchiroq turli ko'rinishda va turli shaklda"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2-______. Tayyorlanmaga turli ko'rinishda dizayn berish mumkin. Ma-»",
+  "options": [
+   "texnikasi",
+   "usullariga",
+   "texnikaviy",
+   "bosqich"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «2-bosqich. Tayyorlanmaga turli ko'rinishda dizayn berish mumkin. Ma-» — shu yerda «bosqich» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 66,
+   "quote": "2-bosqich. Tayyorlanmaga turli ko'rinishda dizayn berish mumkin. Ma-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqich",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. Chilangarlik stanogi, ______-uskunalar va moslamalarning holatini tek-»",
+  "options": [
+   "asbob",
+   "halqa",
+   "cholg'u",
+   "Qaychi"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «2. Chilangarlik stanogi, asbob-uskunalar va moslamalarning holatini tek-» — shu yerda «asbob» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 68,
+   "quote": "2. Chilangarlik stanogi, asbob-uskunalar va moslamalarning holatini tek-"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=asbob",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «adraslarni unutilib ketgan «kudin» ______ ishlab chiqarishni yo'lga qo'ydilar.»",
+  "options": [
+   "Texnikaning",
+   "bosqich",
+   "usulida",
+   "usullaridan"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «adraslarni unutilib ketgan «kudin» usulida ishlab chiqarishni yo'lga qo'ydilar.» — shu yerda «usulida» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 72,
+   "quote": "adraslarni unutilib ketgan «kudin» usulida ishlab chiqarishni yo'lga qo'ydilar."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulida",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ip. Oq ipak ipdan kumushrang gullar ______. XIX asrning 90-yillari bo-»",
+  "options": [
+   "Texnikani",
+   "tikiladi",
+   "bosqichlar",
+   "usullarida"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «ip. Oq ipak ipdan kumushrang gullar tikiladi. XIX asrning 90-yillari bo-» — shu yerda «tikiladi» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 75,
+   "quote": "ip. Oq ipak ipdan kumushrang gullar tikiladi. XIX asrning 90-yillari bo-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=tikiladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______, tosh, yog'och, metallga badiiy ishlov berish kabi turlarini saqlab»",
+  "options": [
+   "Loy",
+   "mato",
+   "charm",
+   "Qog'oz"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «charm, tosh, yog'och, metallga badiiy ishlov berish kabi turlarini saqlab» — shu yerda «charm» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 76,
+   "quote": "charm, tosh, yog'och, metallga badiiy ishlov berish kabi turlarini saqlab"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=charm",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «va qattiq qora qalamlar, daftar, albom, o'chirg'ichlar, shaffof ______ qog'ozlar»",
+  "options": [
+   "karton",
+   "Loy",
+   "yog'och",
+   "shisha"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «va qattiq qora qalamlar, daftar, albom, o'chirg'ichlar, shaffof karton qog'ozlar» — shu yerda «karton» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 76,
+   "quote": "va qattiq qora qalamlar, daftar, albom, o'chirg'ichlar, shaffof karton qog'ozlar"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=karton",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «asosiy ______ – tahlil va sintezga bo'linadi. Odam buyumni avval o'rgana-»",
+  "options": [
+   "bosqichga",
+   "bosqichda",
+   "usullari",
+   "bosqichlarga"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «asosiy bosqichga – tahlil va sintezga bo'linadi. Odam buyumni avval o'rgana-» — shu yerda «bosqichga» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 78,
+   "quote": "asosiy bosqichga – tahlil va sintezga bo'linadi. Odam buyumni avval o'rgana-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichga",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ayrim qismlarni guruhlarga birlashtirishga harakat qilinadi. Bu ______ nazariy»",
+  "options": [
+   "usul",
+   "bajariladi",
+   "bosqichda",
+   "usullarni"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «ayrim qismlarni guruhlarga birlashtirishga harakat qilinadi. Bu usul nazariy» — shu yerda «usul» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 78,
+   "quote": "ayrim qismlarni guruhlarga birlashtirishga harakat qilinadi. Bu usul nazariy"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usul",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «qo'lda, keyin esa tikuv mashinasida ______ (chok yo'rmalanadi). Astar-»",
+  "options": [
+   "texnikaviy",
+   "tikiladi",
+   "bosqich",
+   "usullarni"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «qo'lda, keyin esa tikuv mashinasida tikiladi (chok yo'rmalanadi). Astar-» — shu yerda «tikiladi» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 87,
+   "quote": "qo'lda, keyin esa tikuv mashinasida tikiladi (chok yo'rmalanadi). Astar-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=tikiladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «9. 2-______ shim yuqori qirqimi avval 0,5 sm, keyin 2,5–3 sm buklab»",
+  "options": [
+   "ketma-ketlikda",
+   "usullarda",
+   "usulda",
+   "bosqichini"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «9. 2-usulda shim yuqori qirqimi avval 0,5 sm, keyin 2,5–3 sm buklab» — shu yerda «usulda» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 88,
+   "quote": "9. 2-usulda shim yuqori qirqimi avval 0,5 sm, keyin 2,5–3 sm buklab"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulda",
+   "fact_kind=technique"
+  ],
+  "objects": [
+   {
+    "type": "quantity",
+    "value": "0.5 sm",
+    "normalized": "0.5|sm"
+   },
+   {
+    "type": "quantity",
+    "value": "3 sm",
+    "normalized": "3|sm"
+   }
+  ]
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. Keyingi bufni tikish uchun gazlamaning o'ng tomoniga ______ yordami-»",
+  "options": [
+   "sirkul",
+   "stanok",
+   "jihoz",
+   "qalam"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «2. Keyingi bufni tikish uchun gazlamaning o'ng tomoniga qalam yordami-» — shu yerda «qalam» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 91,
+   "quote": "2. Keyingi bufni tikish uchun gazlamaning o'ng tomoniga qalam yordami-"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=qalam",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «tomoniga ______ va qo'lda gazlama rangidagi ip bilan tikiladi.»",
+  "options": [
+   "usuli",
+   "bosqich",
+   "usuliga",
+   "chiziladi"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «tomoniga chiziladi va qo'lda gazlama rangidagi ip bilan tikiladi.» — shu yerda «chiziladi» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 92,
+   "quote": "tomoniga chiziladi va qo'lda gazlama rangidagi ip bilan tikiladi."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=chiziladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «chiqarish qurollari va ______ yaratilishi; 2 – murakkabroq ishlab chiqarish»",
+  "options": [
+   "texnikaviy",
+   "usulini",
+   "usullari",
+   "bosqichi"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «chiqarish qurollari va usullari yaratilishi; 2 – murakkabroq ishlab chiqarish» — shu yerda «usullari» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 93,
+   "quote": "chiqarish qurollari va usullari yaratilishi; 2 – murakkabroq ishlab chiqarish"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullari",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «gan, tashilgan va boshqalar) mahsulot miqdori bilan aniqlanadi. ______»",
+  "options": [
+   "usulidir",
+   "texnikaga",
+   "bosqichlarini",
+   "Texnikaning"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «gan, tashilgan va boshqalar) mahsulot miqdori bilan aniqlanadi. Texnikaning» — shu yerda «Texnikaning» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 93,
+   "quote": "gan, tashilgan va boshqalar) mahsulot miqdori bilan aniqlanadi. Texnikaning"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Texnikaning",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «mashina ______ yaratilishi; 5 – ilg'or mamlakatlarda bug' dvigateli»",
+  "options": [
+   "usullaridan",
+   "tikiladi",
+   "texnikasining",
+   "Texnika"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «mashina texnikasining yaratilishi; 5 – ilg'or mamlakatlarda bug' dvigateli» — shu yerda «texnikasining» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 93,
+   "quote": "mashina texnikasining yaratilishi; 5 – ilg'or mamlakatlarda bug' dvigateli"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikasining",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «qurollari va ______ yaratilishi; 3 – odam tomonidan boshqariladigan murak-»",
+  "options": [
+   "usullarni",
+   "usullari",
+   "usullarda",
+   "ketma-ketlikda"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «qurollari va usullari yaratilishi; 3 – odam tomonidan boshqariladigan murak-» — shu yerda «usullari» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 93,
+   "quote": "qurollari va usullari yaratilishi; 3 – odam tomonidan boshqariladigan murak-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullari",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «nonchi, ______-uskunalar, mashinalar, yoqilg'i, ishchi kuchi sotib olinib, ish-»",
+  "options": [
+   "qalam",
+   "halqa",
+   "asbob",
+   "igna"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «nonchi, asbob-uskunalar, mashinalar, yoqilg'i, ishchi kuchi sotib olinib, ish-» — shu yerda «asbob» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 95,
+   "quote": "nonchi, asbob-uskunalar, mashinalar, yoqilg'i, ishchi kuchi sotib olinib, ish-"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=asbob",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «dir. ______ rivojlantirishda fan yutuqlaridan keng foydalaniladi. Hozirgi»",
+  "options": [
+   "usullarini",
+   "bosqichma",
+   "usulda",
+   "Texnikani"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «dir. Texnikani rivojlantirishda fan yutuqlaridan keng foydalaniladi. Hozirgi» — shu yerda «Texnikani» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 96,
+   "quote": "dir. Texnikani rivojlantirishda fan yutuqlaridan keng foydalaniladi. Hozirgi"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Texnikani",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ va texnologiyani amalda qo'llashdan oldin bu borada ilmiy»",
+  "options": [
+   "usullariga",
+   "bosqichlarini",
+   "usulidir",
+   "Texnika"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Texnika va texnologiyani amalda qo'llashdan oldin bu borada ilmiy» — shu yerda «Texnika» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 97,
+   "quote": "Texnika va texnologiyani amalda qo'llashdan oldin bu borada ilmiy"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Texnika",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. O'zbekistonda qaysi sohalarda yangi ______ rivojlanib borayotganligini»",
+  "options": [
+   "texnikaning",
+   "bosqichma",
+   "texnikani",
+   "usulda"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «4. O'zbekistonda qaysi sohalarda yangi texnikaning rivojlanib borayotganligini» — shu yerda «texnikaning» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 99,
+   "quote": "4. O'zbekistonda qaysi sohalarda yangi texnikaning rivojlanib borayotganligini"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikaning",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ishlashning eng oddiy ______ – qatorni o'ngdan chapga tomon to'qish»",
+  "options": [
+   "bosqichga",
+   "yopishtiriladi",
+   "usuli",
+   "usullar"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «ishlashning eng oddiy usuli – qatorni o'ngdan chapga tomon to'qish» — shu yerda «usuli» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 104,
+   "quote": "ishlashning eng oddiy usuli – qatorni o'ngdan chapga tomon to'qish"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usuli",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «to'qimalar hosil qilish mumkin. Endi bu ______ ayrimlarini bajarishni»",
+  "options": [
+   "usulida",
+   "texnikasi",
+   "usullarning",
+   "bosqichma"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «to'qimalar hosil qilish mumkin. Endi bu usullarning ayrimlarini bajarishni» — shu yerda «usullarning» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 104,
+   "quote": "to'qimalar hosil qilish mumkin. Endi bu usullarning ayrimlarini bajarishni"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarning",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1-qatorni to'qish uchun ishchi ip ilmoqqa o'ralib, bitta xomaki ______ hosil»",
+  "options": [
+   "qaychi",
+   "halqa",
+   "cholg'u",
+   "sirkul"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «1-qatorni to'qish uchun ishchi ip ilmoqqa o'ralib, bitta xomaki halqa hosil» — shu yerda «halqa» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 105,
+   "quote": "1-qatorni to'qish uchun ishchi ip ilmoqqa o'ralib, bitta xomaki halqa hosil"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=halqa",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «xomakili halqa ikki ______: avvalgi ikki halqadan va yana keyingi ikki»",
+  "options": [
+   "bosqichda",
+   "bajarish tartibi",
+   "bosqichlarga",
+   "usulni"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «xomakili halqa ikki bosqichda: avvalgi ikki halqadan va yana keyingi ikki» — shu yerda «bosqichda» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 106,
+   "quote": "xomakili halqa ikki bosqichda: avvalgi ikki halqadan va yana keyingi ikki"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichda",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5. Keyingi qator gul yaproqlarini hosil qilish uchun 5 tadan havoyi ______»",
+  "options": [
+   "halqa",
+   "Qaychi",
+   "sirkul",
+   "igna"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «5. Keyingi qator gul yaproqlarini hosil qilish uchun 5 tadan havoyi halqa» — shu yerda «halqa» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 109,
+   "quote": "5. Keyingi qator gul yaproqlarini hosil qilish uchun 5 tadan havoyi halqa"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=halqa",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. Asosga gul va barglarni joylashtirib, ______ va ip bilan tikib chiqamiz.»",
+  "options": [
+   "igna",
+   "Stanok",
+   "Halqa",
+   "sirkul"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «2. Asosga gul va barglarni joylashtirib, igna va ip bilan tikib chiqamiz.» — shu yerda «igna» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 111,
+   "quote": "2. Asosga gul va barglarni joylashtirib, igna va ip bilan tikib chiqamiz."
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=igna",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Asosiy andaza chizmasi, tanlangan ______, qaychi, igna, ip, bo'r, to'g'nag'ich,»",
+  "options": [
+   "bo'yoq",
+   "mato",
+   "Yog'och",
+   "qog'oz"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Asosiy andaza chizmasi, tanlangan mato, qaychi, igna, ip, bo'r, to'g'nag'ich,» — shu yerda «mato» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 112,
+   "quote": "Asosiy andaza chizmasi, tanlangan mato, qaychi, igna, ip, bo'r, to'g'nag'ich,"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=mato",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Stol, stul, ______, andaza, bo'r, gazlama, igna, ip, to'g'nag'ich, angishvona,»",
+  "options": [
+   "qaychi",
+   "Asbob",
+   "sirkul",
+   "halqa"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Stol, stul, qaychi, andaza, bo'r, gazlama, igna, ip, to'g'nag'ich, angishvona,» — shu yerda «qaychi» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 114,
+   "quote": "Stol, stul, qaychi, andaza, bo'r, gazlama, igna, ip, to'g'nag'ich, angishvona,"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=qaychi",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. Quti tayyorlash jarayoni bilan tanishib chiqing va o'zingizga yoqqan ______»",
+  "options": [
+   "usuldagi",
+   "usulda",
+   "bajarish tartibi",
+   "bosqichli"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «1. Quti tayyorlash jarayoni bilan tanishib chiqing va o'zingizga yoqqan usuldagi» — shu yerda «usuldagi» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 119,
+   "quote": "1. Quti tayyorlash jarayoni bilan tanishib chiqing va o'zingizga yoqqan usuldagi"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usuldagi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2-______: xuddi shu salatga 100 g marinadlangan qo'ziqorin, o'simlik yog'i»",
+  "options": [
+   "usuli",
+   "bosqichi",
+   "usullaridan",
+   "bosqichma"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «2-usuli: xuddi shu salatga 100 g marinadlangan qo'ziqorin, o'simlik yog'i» — shu yerda «usuli» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 121,
+   "quote": "2-usuli: xuddi shu salatga 100 g marinadlangan qo'ziqorin, o'simlik yog'i"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usuli",
+   "fact_kind=technique"
+  ],
+  "objects": [
+   {
+    "type": "quantity",
+    "value": "100 g",
+    "normalized": "100|g"
+   }
+  ]
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «uchun qalinligi 3–4 mm li alumin yoki mis ______ tanlash kerak), to'qish uchun»",
+  "options": [
+   "Yog'och",
+   "Yelim",
+   "jun",
+   "sim"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «uchun qalinligi 3–4 mm li alumin yoki mis sim tanlash kerak), to'qish uchun» — shu yerda «sim» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 127,
+   "quote": "uchun qalinligi 3–4 mm li alumin yoki mis sim tanlash kerak), to'qish uchun"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=sim",
+   "fact_kind=material"
+  ],
+  "objects": [
+   {
+    "type": "quantity",
+    "value": "4 mm",
+    "normalized": "4|mm"
+   }
+  ]
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. Keyin nozmunchoqli uzun ______ bilan kalta simning 2 tomonini o'rab,»",
+  "options": [
+   "Metall",
+   "sim",
+   "Yelim",
+   "bo'yoq"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «4. Keyin nozmunchoqli uzun sim bilan kalta simning 2 tomonini o'rab,» — shu yerda «sim» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 130,
+   "quote": "4. Keyin nozmunchoqli uzun sim bilan kalta simning 2 tomonini o'rab,"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=sim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «8. Boshqacha ______ to'qiladigan atirgulning 4-qavat yaproqchalari 5 ta»",
+  "options": [
+   "Texnika",
+   "usullar",
+   "usulda",
+   "ketma-ketlik"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «8. Boshqacha usulda to'qiladigan atirgulning 4-qavat yaproqchalari 5 ta» — shu yerda «usulda» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 131,
+   "quote": "8. Boshqacha usulda to'qiladigan atirgulning 4-qavat yaproqchalari 5 ta"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulda",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «har bir qavatda 1 tadan nozmunchoq o'tkazib turish kerak (10–11-______).»",
+  "options": [
+   "usullarida",
+   "texnikasining",
+   "bosqichlar",
+   "Texnikani"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «har bir qavatda 1 tadan nozmunchoq o'tkazib turish kerak (10–11-bosqichlar).» — shu yerda «bosqichlar» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 131,
+   "quote": "har bir qavatda 1 tadan nozmunchoq o'tkazib turish kerak (10–11-bosqichlar)."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichlar",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Yasalgan atirgul uchun 1 quti qizil, 0,5 quti yashil va 2 ta ______ o'rami»",
+  "options": [
+   "mato",
+   "sim",
+   "shisha",
+   "charm"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Yasalgan atirgul uchun 1 quti qizil, 0,5 quti yashil va 2 ta sim o'rami» — shu yerda «sim» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 133,
+   "quote": "Yasalgan atirgul uchun 1 quti qizil, 0,5 quti yashil va 2 ta sim o'rami"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=sim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «kerak bo'ldi. Nozmunchoq narxi 5000 so'mdan bo'lganda 7500, ______ o'rami»",
+  "options": [
+   "Qog'oz",
+   "sim",
+   "Loy",
+   "Yog'och"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «kerak bo'ldi. Nozmunchoq narxi 5000 so'mdan bo'lganda 7500, sim o'rami» — shu yerda «sim» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 133,
+   "quote": "kerak bo'ldi. Nozmunchoq narxi 5000 so'mdan bo'lganda 7500, sim o'rami"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "texnologiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=sim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ushbu bo'limda berilgan ______ siz uchun «qoralama» reja vazifasini»",
+  "options": [
+   "usuldagi",
+   "texnikasiga",
+   "bosqichlar",
+   "usullar"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «ushbu bo'limda berilgan bosqichlar siz uchun «qoralama» reja vazifasini» — shu yerda «bosqichlar» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 141,
+   "quote": "ushbu bo'limda berilgan bosqichlar siz uchun «qoralama» reja vazifasini"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichlar",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «14. Tibbiy ______ sozlashmi (14a) yoki insonlarga tibbiy yordam be-»",
+  "options": [
+   "texnikani",
+   "bo'yaladi",
+   "bosqichli",
+   "texnika"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «14. Tibbiy texnikani sozlashmi (14a) yoki insonlarga tibbiy yordam be-» — shu yerda «texnikani» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 143,
+   "quote": "14. Tibbiy texnikani sozlashmi (14a) yoki insonlarga tibbiy yordam be-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikani",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «necha ______ bo'linadi: qaror qabul qilishning bir necha variantlarini»",
+  "options": [
+   "texnika",
+   "bosqichli",
+   "bosqichlarga",
+   "usullarida"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «necha bosqichlarga bo'linadi: qaror qabul qilishning bir necha variantlarini» — shu yerda «bosqichlarga» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 147,
+   "quote": "necha bosqichlarga bo'linadi: qaror qabul qilishning bir necha variantlarini"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichlarga",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ni to'g'ri ______ joylashtirishi va uni tushunarli qilib o'qituvchisiga»",
+  "options": [
+   "Texnikani",
+   "usullarida",
+   "ketma-ketlikda",
+   "texnikaning"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «ni to'g'ri ketma-ketlikda joylashtirishi va uni tushunarli qilib o'qituvchisiga» — shu yerda «ketma-ketlikda» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 148,
+   "quote": "ni to'g'ri ketma-ketlikda joylashtirishi va uni tushunarli qilib o'qituvchisiga"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=ketma-ketlikda",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Milk (______) – matoning ikki yonidan uzunasiga chiqarilgan qirg'oq.»",
+  "options": [
+   "Qaychi",
+   "sirkul",
+   "halqa",
+   "stanok"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Milk (halqa) – matoning ikki yonidan uzunasiga chiqarilgan qirg'oq.» — shu yerda «halqa» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 153,
+   "quote": "Milk (halqa) – matoning ikki yonidan uzunasiga chiqarilgan qirg'oq."
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "texnologiya.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=halqa",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "texnologiya",
+  "algorithm": "texnologiya-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Ofset qog'ozi. «Times» garniturasida ofset ______ bosildi. Nashr tabog'i 11,48.»",
+  "options": [
+   "usulini",
+   "ketma-ketlikka",
+   "tikiladi",
+   "usulida"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Ofset qog'ozi. «Times» garniturasida ofset usulida bosildi. Nashr tabog'i 11,48.» — shu yerda «usulida» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-texnologiya",
+   "page": 158,
+   "quote": "Ofset qog'ozi. «Times» garniturasida ofset usulida bosildi. Nashr tabog'i 11,48."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "texnologiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulida",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ }
+]

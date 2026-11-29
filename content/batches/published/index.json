@@ -1,0 +1,135 @@
+{
+ "items": 115407,
+ "subjects": 22,
+ "read": 164015,
+ "repaired": 114439,
+ "quarantined": 48608,
+ "quarantine_reasons": {
+  "grade_out_of_scope": 34510,
+  "duplicate_question": 4936,
+  "short_explanation": 4915,
+  "implausible_distractors": 2376,
+  "zero_answer": 1377,
+  "needs_image": 533,
+  "impossible_subtraction": 188,
+  "no_explanation": 180,
+  "unreadable_text": 37,
+  "duplicate_options": 3,
+  "too_short": 2,
+  "option_count": 1
+ },
+ "created_at": "2026-11-29T21:32:36+00:00",
+ "out_dir": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\batches\\published",
+ "files": [
+  {
+   "subject": "adabiyot",
+   "items": 52,
+   "archive_bytes": 6448
+  },
+  {
+   "subject": "astronomiya",
+   "items": 6947,
+   "archive_bytes": 332716
+  },
+  {
+   "subject": "biologiya",
+   "items": 7602,
+   "archive_bytes": 412616
+  },
+  {
+   "subject": "chaqiruv-tayyorgarligi",
+   "items": 80,
+   "archive_bytes": 6448
+  },
+  {
+   "subject": "chizmachilik",
+   "items": 63,
+   "archive_bytes": 5456
+  },
+  {
+   "subject": "dunyo-dinlari-tarixi",
+   "items": 27,
+   "archive_bytes": 2532
+  },
+  {
+   "subject": "fizika",
+   "items": 25952,
+   "archive_bytes": 1373936
+  },
+  {
+   "subject": "geografiya",
+   "items": 9679,
+   "archive_bytes": 505672
+  },
+  {
+   "subject": "huquq",
+   "items": 34,
+   "archive_bytes": 3256
+  },
+  {
+   "subject": "informatika",
+   "items": 110,
+   "archive_bytes": 8344
+  },
+  {
+   "subject": "iqtisod",
+   "items": 104,
+   "archive_bytes": 7440
+  },
+  {
+   "subject": "jismoniy-tarbiya",
+   "items": 11,
+   "archive_bytes": 1200
+  },
+  {
+   "subject": "kimyo",
+   "items": 15825,
+   "archive_bytes": 926600
+  },
+  {
+   "subject": "manaviyat-asoslari",
+   "items": 17,
+   "archive_bytes": 1792
+  },
+  {
+   "subject": "matematika",
+   "items": 48585,
+   "archive_bytes": 1736640
+  },
+  {
+   "subject": "milliy-istiqlol-goyasi",
+   "items": 36,
+   "archive_bytes": 3004
+  },
+  {
+   "subject": "musiqa",
+   "items": 21,
+   "archive_bytes": 1968
+  },
+  {
+   "subject": "tabiiy-fanlar",
+   "items": 14,
+   "archive_bytes": 1600
+  },
+  {
+   "subject": "tarbiya",
+   "items": 34,
+   "archive_bytes": 2992
+  },
+  {
+   "subject": "tasviriy-sanat",
+   "items": 53,
+   "archive_bytes": 4380
+  },
+  {
+   "subject": "texnologiya",
+   "items": 142,
+   "archive_bytes": 10264
+  },
+  {
+   "subject": "vatan-tuygusi",
+   "items": 19,
+   "archive_bytes": 1780
+  }
+ ]
+}

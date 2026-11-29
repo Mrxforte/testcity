@@ -100,13 +100,13 @@
  "released": 0,
  "shard_size": 5000,
  "production": {
-  "candidate_count": 69818,
-  "verified_mechanical": 13262,
-  "rejected": 56556,
+  "candidate_count": 421436,
+  "verified_mechanical": 100016,
+  "rejected": 321420,
   "released": 0,
   "gate": "APPROVAL_REQUIRED",
   "shard_layout": "shards/<fan>-<sinf>/shard-NNNN.jsonl.xz",
-  "updated_at": "2026-11-29T05:58:19+00:00"
+  "updated_at": "2026-11-29T20:22:30+00:00"
  },
- "updated_at": "2026-11-29T05:58:19+00:00"
+ "updated_at": "2026-11-29T20:22:30+00:00"
 }

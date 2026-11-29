@@ -1,0 +1,43 @@
+{
+ "batch": "1",
+ "unit": 2244,
+ "round": 49,
+ "subject": "matematika",
+ "algorithm": "matematika-topics",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 8,
+ "rejected": 992,
+ "new_keys": 8,
+ "reasons": {
+  "duplicate-text": 992
+ },
+ "topics": [
+  "113–120-betlar",
+  "153–160-betlar",
+  "Bilimingizni sinab ko'ring",
+  "I bobni takrorlashga doir masalalar",
+  "Ma'lumotlar bilan ishlash",
+  "Natural sonlarni bo'lish",
+  "Natural sonlarni qo'shish",
+  "O'nli kasrlarni qo'shish va ayirish"
+ ],
+ "books": [
+  "11-sinf-matematika-1-qism",
+  "5-sinf-matematika-1-qism",
+  "5-sinf-matematika-2-qism",
+  "9-sinf-geometriya"
+ ],
+ "directions": {
+  "-": 8
+ },
+ "gap": false,
+ "duration_s": 0.2,
+ "created_at": "2026-11-29T19:50:07+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-2244.jsonl",
+  "rejected": "round-01\\rejected\\unit-2244.jsonl",
+  "report": "round-01\\reports\\unit-2244.json"
+ }
+}

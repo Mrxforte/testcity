@@ -1,0 +1,49 @@
+{
+ "batch": "1",
+ "unit": 2379,
+ "round": 52,
+ "subject": "matematika",
+ "algorithm": "matematika-topics",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 11,
+ "rejected": 989,
+ "new_keys": 11,
+ "reasons": {
+  "duplicate-key": 1,
+  "duplicate-text": 988
+ },
+ "topics": [
+  "113–120-betlar",
+  "161–168-betlar",
+  "25–32-betlar",
+  "41–48-betlar",
+  "Bilimingizni sinab ko'ring",
+  "Bob bo4yicha takrorlash",
+  "Oilada tejamkorlik va matematika",
+  "Qo4shni va vertikal burchaklar hamda ularning xossalari",
+  "Sodda geometrik shakllar",
+  "To4g4ri chiziqlarning parallelligi"
+ ],
+ "books": [
+  "10-sinf-matematika",
+  "11-sinf-matematika-1-qism",
+  "5-sinf-matematika-1-qism",
+  "5-sinf-matematika-2-qism",
+  "7-sinf-geometriya",
+  "9-sinf-algebra",
+  "9-sinf-geometriya"
+ ],
+ "directions": {
+  "-": 11
+ },
+ "gap": false,
+ "duration_s": 0.2,
+ "created_at": "2026-11-29T19:58:24+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-2379.jsonl",
+  "rejected": "round-01\\rejected\\unit-2379.jsonl",
+  "report": "round-01\\reports\\unit-2379.json"
+ }
+}

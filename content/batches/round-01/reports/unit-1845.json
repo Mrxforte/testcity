@@ -1,0 +1,70 @@
+{
+ "batch": "1",
+ "unit": 1845,
+ "round": 43,
+ "subject": "matematika",
+ "algorithm": "matematika-topics",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 56,
+ "rejected": 944,
+ "new_keys": 56,
+ "reasons": {
+  "duplicate-key": 1,
+  "duplicate-text": 943
+ },
+ "topics": [
+  "105–112-betlar",
+  "113–120-betlar",
+  "129–136-betlar",
+  "137–144-betlar",
+  "153–160-betlar",
+  "177–184-betlar",
+  "185–192-betlar",
+  "193–200-betlar",
+  "3D-geometriya - fazoviy jismlarda planimetriya masalalari",
+  "41–48-betlar",
+  "57–64-betlar",
+  "65–72-betlar",
+  "73–80-betlar",
+  "81–88-betlar",
+  "97–104-betlar",
+  "Bilimingizni sinab ko'ring",
+  "Fazoviy sh/akllar. Ko'pyoqlar",
+  "Konus va kesik konus",
+  "Ma'lumotlar bilan ishlash",
+  "Natural sonlarni bo'lish",
+  "O'nli kasrlar",
+  "O'nli kasrlarni qo'shish va ayirish",
+  "O'nli kasrlarni taqqoslash",
+  "O'tilganlarni takrorlashga doir masalalar",
+  "Oilada tejamkorlik va matematika",
+  "To'g'ri to'rtburchakning yuzi",
+  "Uchburchak tengsizligi"
+ ],
+ "books": [
+  "10-sinf-matematika",
+  "11-sinf-matematika-1-qism",
+  "11-sinf-matematika-2-qism",
+  "5-sinf-matematika-1-qism",
+  "5-sinf-matematika-2-qism",
+  "6-sinf-matematika",
+  "7-sinf-algebra",
+  "7-sinf-geometriya",
+  "8-sinf-algebra",
+  "9-sinf-algebra",
+  "9-sinf-geometriya"
+ ],
+ "directions": {
+  "-": 56
+ },
+ "gap": false,
+ "duration_s": 0.2,
+ "created_at": "2026-11-29T19:19:57+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1845.jsonl",
+  "rejected": "round-01\\rejected\\unit-1845.jsonl",
+  "report": "round-01\\reports\\unit-1845.json"
+ }
+}

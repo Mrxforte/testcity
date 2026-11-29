@@ -1,0 +1,35 @@
+{
+ "batch": "1",
+ "unit": 1400,
+ "round": 33,
+ "subject": "fizika",
+ "algorithm": "fizika-7-09",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 7,
+ "rejected": 993,
+ "new_keys": 7,
+ "reasons": {
+  "builder": 5,
+  "duplicate-key": 36,
+  "duplicate-text": 952
+ },
+ "topics": [
+  "Tabiatda energiyaning saqlanishi. Foydali ish koeffitsiyenti"
+ ],
+ "books": [
+  "7-sinf_Fizika"
+ ],
+ "directions": {
+  "CALCULATION": 7
+ },
+ "gap": false,
+ "duration_s": 6.2,
+ "created_at": "2026-11-29T18:43:46+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1400.jsonl",
+  "rejected": "round-01\\rejected\\unit-1400.jsonl",
+  "report": "round-01\\reports\\unit-1400.json"
+ }
+}

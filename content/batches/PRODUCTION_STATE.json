@@ -4,38 +4,38 @@
  "batch_target": 100000,
  "batch_total": 30,
  "target_total": 3000000,
- "current_subject": "fizika",
- "current_grade": 5,
- "current_book": "7-sinf_Fizika",
- "current_topic": "Tabiatda energiyaning saqlanishi. Foydali ish koeffitsiyenti",
+ "current_subject": "matematika",
+ "current_grade": 1,
+ "current_book": "10-sinf-matematika",
+ "current_topic": "moslashtirish",
  "last_completed_execution_unit": {
-  "unit": 1304,
-  "algorithm": "fizika-7-09",
-  "subject": "fizika",
-  "verified": 15,
-  "rejected": 153,
-  "finished_at": "2026-11-29T05:55:56+00:00"
+  "unit": 2785,
+  "algorithm": "matematika-matching",
+  "subject": "matematika",
+  "verified": 250,
+  "rejected": 32,
+  "finished_at": "2026-11-29T20:22:10+00:00"
  },
  "next_execution_unit": {
-  "unit": 1311,
-  "algorithm": "fizika-7-01",
+  "unit": 2805,
+  "algorithm": "matematika-01",
   "command": "python -m content.tools.production run --batch 1"
  },
- "candidate_count": 69818,
- "verified_count": 13262,
+ "candidate_count": 421436,
+ "verified_count": 100016,
  "approved_count": 0,
  "released_count": 0,
  "target_counted": 0,
  "last_successful_commit": "999a35f",
- "status": "IN_PROGRESS",
+ "status": "BLOCKED_AWAITING_APPROVAL",
  "blockers": [
-  "release gate: 13262 verified candidates await editorial approval (content/batches/round-01/approvals.json)"
+  "editorial approval required: content/batches/round-01/approvals.json"
  ],
  "shard": {
   "size": 5000,
   "per_batch": 20
  },
- "updated_at": "2026-11-29T05:58:22+00:00",
+ "updated_at": "2026-11-29T20:22:41+00:00",
  "subjects": [
   "matematika",
   "fizika"

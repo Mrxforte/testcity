@@ -10,6 +10,28 @@ TELEGRAM KANALIDAN HAMMA FAYLLARNI YUKLASH (WINDOWS)
    Kirish ma'lumotlarini faqat o'zingizning kompyuteringizda kiriting.
 5) Natija 'DTM_Barcha_Fanlardan' papkasiga turiga qarab saqlanadi.
 
+KANAL HAVOLASI QANDAY QABUL QILINADI:
+  @username, username, https://t.me/username, https://t.me/s/username,
+  https://t.me/c/1234567890/45 (ichki id) va https://t.me/+AbCdEf (taklif havolasi).
+  Taklif havolasi bo'yicha faqat a'zo bo'lgan kanalga kiradi — skript o'zi
+  kanalga QO'SHILMAYDI.
+
+BOT TOKENI BILAN NIMA QILSA BO'LADI (tekshirish):
+  py -3 bot_check.py 123456:AA... https://t.me/KANAL --file-size-mb 85
+  Bot token bilan kanal TARIXINI yuklab bo'lmaydi: Bot API'da tarix endpointi
+  yo'q, yuklash chegarasi 20 MB, va bot faqat o'zi ADMIN bo'lgan kanalning
+  YANGI postlarini ko'radi. To'liq arxiv uchun QR login kerak.
+  DIQQAT: token chatda/ochiq joyda ko'ringan bo'lsa, BotFather -> /mybots ->
+  token -> Revoke orqali darhol bekor qiling.
+
+LOGINSIZ INVENTAR (fayllar ro'yxati, yuklash emas):
+  py -3 public_inventory.py https://t.me/KANAL --out ..\..\exams\_inbox
+  Natija: KANAL.posts.json, KANAL.documents.ndjson, KANAL.summary.json
+
+QR BILAN KIRISH (SMS kod o'rniga, telefon bilan skanerlanadi):
+  py -3 download_channel.py --qr-login --channel https://t.me/KANAL
+  login_qr.png / login_qr.txt maqsad papkada chiqadi.
+
 ASOSIY BUYRUQLAR:
   Faqat hujjatlar:  py -3 download_channel.py
   Hamma media:      py -3 download_channel.py --all-media

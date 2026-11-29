@@ -1,0 +1,3204 @@
+[
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 10,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «MS Excel 2010 da ______ grafiklarini hosil qilish BcTaBHTb»",
+  "options": [
+   "while",
+   "Massiv",
+   "Input",
+   "funksiya"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «MS Excel 2010 da funksiya grafiklarini hosil qilish BcTaBHTb» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "10-sinf-informatika",
+   "page": 14,
+   "quote": "MS Excel 2010 da funksiya grafiklarini hosil qilish BcTaBHTb"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 10,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. Turbo Pascal da a) tarmoqlanuvchi ______, b) sikl operatori»",
+  "options": [
+   "operator",
+   "sikl",
+   "funksiya",
+   "Print"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «4. Turbo Pascal da a) tarmoqlanuvchi operator, b) sikl operatori» — shu yerda «operator» ishlatilgan.",
+  "evidence": {
+   "book": "10-sinf-informatika",
+   "page": 83,
+   "quote": "4. Turbo Pascal da a) tarmoqlanuvchi operator, b) sikl operatori"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=operator",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 10,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5. Turbo Pascal da yangi ______ va protsedura qatnashgan ikkita»",
+  "options": [
+   "fayl",
+   "funksiya",
+   "Dastur",
+   "Sikl"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «5. Turbo Pascal da yangi funksiya va protsedura qatnashgan ikkita» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "10-sinf-informatika",
+   "page": 86,
+   "quote": "5. Turbo Pascal da yangi funksiya va protsedura qatnashgan ikkita"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 10,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1.1. Delphini ishga tushiring va asosiy menyuning ______ bo'limidagi»",
+  "options": [
+   "Massiv",
+   "funksiya",
+   "Buyruq",
+   "fayl"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «1.1. Delphini ishga tushiring va asosiy menyuning fayl bo'limidagi» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "10-sinf-informatika",
+   "page": 105,
+   "quote": "1.1. Delphini ishga tushiring va asosiy menyuning fayl bo'limidagi"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 10,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «qiymat: 0 beriladi. Yettinchi satrdagi ______ kerakli yigindini topadi.»",
+  "options": [
+   "buyruq",
+   "sikl",
+   "operator",
+   "Funksiya"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «qiymat: 0 beriladi. Yettinchi satrdagi sikl kerakli yigindini topadi.» — shu yerda «sikl» ishlatilgan.",
+  "evidence": {
+   "book": "10-sinf-informatika",
+   "page": 109,
+   "quote": "qiymat: 0 beriladi. Yettinchi satrdagi sikl kerakli yigindini topadi."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=sikl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 10,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «tavsiflash operatorini,undan keyin ______ i:to 4do n[i]:; sikl operatorini»",
+  "options": [
+   "sikl",
+   "fayl",
+   "for",
+   "input"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «tavsiflash operatorini,undan keyin for i:to 4do n[i]:; sikl operatorini» — shu yerda «for» ishlatilgan.",
+  "evidence": {
+   "book": "10-sinf-informatika",
+   "page": 113,
+   "quote": "tavsiflash operatorini,undan keyin for i:-0to 4do n[i]:-0; sikl operatorini"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=for",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «• F(cid:28)I (cid:1755) ______ your information (ma'lumotingiz uchun);»",
+  "options": [
+   "Dastur",
+   "Operator",
+   "Massiv",
+   "for"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «• F(cid:28)I (cid:1755) for your information (ma'lumotingiz uchun);» — shu yerda «for» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 14,
+   "quote": "• F(cid:28)I (cid:1755) for your information (ma'lumotingiz uchun);"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=for",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «kodlash uslubiga ASCII (American Standard Code ______ • 1 (cid:1755) monoxrom»",
+  "options": [
+   "Operator",
+   "for",
+   "sikl",
+   "fayl"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «kodlash uslubiga ASCII (American Standard Code for • 1 (cid:1755) monoxrom» — shu yerda «for» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 16,
+   "quote": "kodlash uslubiga ASCII (American Standard Code for • 1 (cid:1755) monoxrom"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=for",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Siqilgan ______ hajmi (cid:1755) 37 (cid:1753) 1 411 200 (cid:1752) 128 000 (cid:1755) hatto efi rga uzatish uchun ham juda kattalik qiladi.»",
+  "options": [
+   "buyruq",
+   "fayl",
+   "Sikl",
+   "Operator"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Siqilgan fayl hajmi (cid:1755) 37 (cid:1753) 1 411 200 (cid:1752) 128 000 (cid:1755) hatto efi rga uzatish uchun ham juda kattalik qiladi.» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 18,
+   "quote": "Siqilgan fayl hajmi (cid:1755) 37 (cid:1753) 1 411 200 (cid:1752) 128 000 (cid:1755) hatto efi rga uzatish uchun ham juda kattalik qiladi."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ natijasi: 3. Natija (cid:1166) 3 kiritilgan tekshiruv»",
+  "options": [
+   "ketma-ketlik",
+   "qadamlar",
+   "Algoritm",
+   "blok-sxema"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Algoritm natijasi: 3. Natija (cid:1166) 3 kiritilgan tekshiruv» — shu yerda «Algoritm» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 26,
+   "quote": "Algoritm natijasi: 3. Natija (cid:1166) 3 kiritilgan tekshiruv"
+  },
+  "difficulty": "medium",
+  "topic": "algorithm",
+  "competency": "informatika.algorithm",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Algoritm",
+   "fact_kind=algorithm"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3f. Veb saytdagi tasvirlarning ______ o'lchamiga ta'sir qiluvchi ikkita omilni aniqlang va»",
+  "options": [
+   "Input",
+   "Else",
+   "fayl",
+   "dastur"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «3f. Veb saytdagi tasvirlarning fayl o'lchamiga ta'sir qiluvchi ikkita omilni aniqlang va» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 28,
+   "quote": "3f. Veb saytdagi tasvirlarning fayl o'lchamiga ta'sir qiluvchi ikkita omilni aniqlang va"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2.02. Tizim(cid:1144) ______ va • kiritish qurilmalariga, masalan, tugma bosilganda»",
+  "options": [
+   "sikl",
+   "while",
+   "dastur",
+   "funksiya"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «2.02. Tizim(cid:1144) dastur va • kiritish qurilmalariga, masalan, tugma bosilganda» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 41,
+   "quote": "2.02. Tizim(cid:1144) dastur va • kiritish qurilmalariga, masalan, tugma bosilganda"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «(cid:28)angi U ______ini saqlash kerak, ammo u to'rtta • So'ng olovrang fayl 1 dan 7 gacha bo'lgan»",
+  "options": [
+   "else",
+   "sikl",
+   "Input",
+   "fayl"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «(cid:28)angi U faylini saqlash kerak, ammo u to'rtta • So'ng olovrang fayl 1 dan 7 gacha bo'lgan» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 56,
+   "quote": "(cid:28)angi U faylini saqlash kerak, ammo u to'rtta • So'ng olovrang fayl 1 dan 7 gacha bo'lgan"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «butun ______ saqlanadigan joyga ko'chiradi. Fayldan nusxa olish»",
+  "options": [
+   "Dastur",
+   "buyruq",
+   "fayl",
+   "for"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «butun fayl saqlanadigan joyga ko'chiradi. Fayldan nusxa olish» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 56,
+   "quote": "butun fayl saqlanadigan joyga ko'chiradi. Fayldan nusxa olish"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «veb saytiga bog'lanadi. ______ orqali odamlar muammolar haqida(cid:1144) masalan(cid:1144)»",
+  "options": [
+   "buyruq",
+   "funksiya",
+   "Dastur",
+   "Operator"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «veb saytiga bog'lanadi. Dastur orqali odamlar muammolar haqida(cid:1144) masalan(cid:1144)» — shu yerda «Dastur» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 59,
+   "quote": "veb saytiga bog'lanadi. Dastur orqali odamlar muammolar haqida(cid:1144) masalan(cid:1144)"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «• Elektron pochta xabarini yuboruvchi shaxsni telefoniga yuklab olinadi. (cid:29)ararli ______ foydalanuvchi»",
+  "options": [
+   "else",
+   "for",
+   "Operator",
+   "dastur"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «• Elektron pochta xabarini yuboruvchi shaxsni telefoniga yuklab olinadi. (cid:29)ararli dastur foydalanuvchi» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 70,
+   "quote": "• Elektron pochta xabarini yuboruvchi shaxsni telefoniga yuklab olinadi. (cid:29)ararli dastur foydalanuvchi"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «• to'plash va saqlash; • saralash va qidirish; vaqt rejimida(cid:1157) ______ tomonidan bittalab bajarilmaydi,»",
+  "options": [
+   "funksiya",
+   "operator",
+   "while",
+   "Massiv"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «• to'plash va saqlash; • saralash va qidirish; vaqt rejimida(cid:1157) operator tomonidan bittalab bajarilmaydi,» — shu yerda «operator» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 105,
+   "quote": "• to'plash va saqlash; • saralash va qidirish; vaqt rejimida(cid:1157) operator tomonidan bittalab bajarilmaydi,"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=operator",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Tranzaksiya ______i asosiy fayl bilan bir xil tartibda saralanadi. Ushbu misolda u (cid:1156)Mijoz(cid:1174)identifikatori(cid:1157) maydoniga»",
+  "options": [
+   "Print",
+   "funksiya",
+   "fayl",
+   "Operator"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Tranzaksiya fayli asosiy fayl bilan bir xil tartibda saralanadi. Ushbu misolda u (cid:1156)Mijoz(cid:1174)identifikatori(cid:1157) maydoniga» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 106,
+   "quote": "Tranzaksiya fayli asosiy fayl bilan bir xil tartibda saralanadi. Ushbu misolda u (cid:1156)Mijoz(cid:1174)identifikatori(cid:1157) maydoniga"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______: murakkab hisoblashni ifodalovchi B21: C24 kataklar diapazoniga»",
+  "options": [
+   "Funksiya",
+   "Operator",
+   "sikl",
+   "fayl"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Funksiya: murakkab hisoblashni ifodalovchi B21: C24 kataklar diapazoniga» — shu yerda «Funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 110,
+   "quote": "Funksiya: murakkab hisoblashni ifodalovchi B21: C24 kataklar diapazoniga"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «bahoni bilish talab etiladi. 3-qatorda O(cid:1802)rtacha ball tayyor ______dan foydalanib hisoblangan. Bu funksiya»",
+  "options": [
+   "fayl",
+   "buyruq",
+   "funksiya",
+   "Sikl"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «bahoni bilish talab etiladi. 3-qatorda O(cid:1802)rtacha ball tayyor funksiyadan foydalanib hisoblangan. Bu funksiya» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 122,
+   "quote": "bahoni bilish talab etiladi. 3-qatorda O(cid:1802)rtacha ball tayyor funksiyadan foydalanib hisoblangan. Bu funksiya"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Ichki formula (cid:1167) o'z ichiga birdan ortiq ______ yoki»",
+  "options": [
+   "else",
+   "funksiya",
+   "DASTUR",
+   "sikl"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Ichki formula (cid:1167) o'z ichiga birdan ortiq funksiya yoki» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 126,
+   "quote": "Ichki formula (cid:1167) o'z ichiga birdan ortiq funksiya yoki"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «topishi zarur. Dastlab jadvaldagi narxlar ortib ko'rsatadi. ______ 4 qiymatga qaytadi, u 10»",
+  "options": [
+   "fayl",
+   "dastur",
+   "while",
+   "Funksiya"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «topishi zarur. Dastlab jadvaldagi narxlar ortib ko'rsatadi. Funksiya 4 qiymatga qaytadi, u 10» — shu yerda «Funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 130,
+   "quote": "topishi zarur. Dastlab jadvaldagi narxlar ortib ko'rsatadi. Funksiya 4 qiymatga qaytadi, u 10"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «bo'lsin. 2 Formula va ______ o'rtasidagi farqni tushuntirib»",
+  "options": [
+   "Else",
+   "sikl",
+   "while",
+   "funksiya"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «bo'lsin. 2 Formula va funksiya o'rtasidagi farqni tushuntirib» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 139,
+   "quote": "bo'lsin. 2 Formula va funksiya o'rtasidagi farqni tushuntirib"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «txt(cid:1157) ______i txt kengaytmasiga ega, bu uning matnli fayl»",
+  "options": [
+   "Funksiya",
+   "Operator",
+   "fayl",
+   "else"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «txt(cid:1157) fayli txt kengaytmasiga ega, bu uning matnli fayl» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 183,
+   "quote": "txt(cid:1157) fayli txt kengaytmasiga ega, bu uning matnli fayl"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «saytlardagi ko'plab videolar (cid:1943) esh ______ bo'lgan. Biroq»",
+  "options": [
+   "Print",
+   "DASTUR",
+   "Input",
+   "fayl"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «saytlardagi ko'plab videolar (cid:1943) esh fayl bo'lgan. Biroq» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 197,
+   "quote": "saytlardagi ko'plab videolar (cid:1943) esh fayl bo'lgan. Biroq"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Audiokliplarni ham videokliplar kabi turli ______ deb ham ataladi. Juda sodda misolda 2 bitli sempl»",
+  "options": [
+   "DASTUR",
+   "fayl",
+   "operator",
+   "for"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Audiokliplarni ham videokliplar kabi turli fayl deb ham ataladi. Juda sodda misolda 2 bitli sempl» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 201,
+   "quote": "Audiokliplarni ham videokliplar kabi turli fayl deb ham ataladi. Juda sodda misolda 2 bitli sempl"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «qismi sifatida ham qo'llanadi. Nintendo 3DS o'yin Shu sababli kompyuter ovozli ______ uchun o'rtacha»",
+  "options": [
+   "buyruq",
+   "Massiv",
+   "Input",
+   "funksiya"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «qismi sifatida ham qo'llanadi. Nintendo 3DS o'yin Shu sababli kompyuter ovozli buyruq uchun o'rtacha» — shu yerda «buyruq» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 208,
+   "quote": "qismi sifatida ham qo'llanadi. Nintendo 3DS o'yin Shu sababli kompyuter ovozli buyruq uchun o'rtacha"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=buyruq",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «xavfsiz versiyasi. HTTP (cid:1167) OSI model ______ qatlami tushuntiring.»",
+  "options": [
+   "Operator",
+   "dastur",
+   "while",
+   "funksiya"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «xavfsiz versiyasi. HTTP (cid:1167) OSI model dastur qatlami tushuntiring.» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 238,
+   "quote": "xavfsiz versiyasi. HTTP (cid:1167) OSI model dastur qatlami tushuntiring."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": [
+   {
+    "type": "formula",
+    "value": "OSI",
+    "normalized": "osi"
+   }
+  ]
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Antivirus zararli ______larga qarshi dastur ham o't o'tmas sey(cid:1943) arga qo'yish talab qilinadi. Server xonalari»",
+  "options": [
+   "sikl",
+   "dastur",
+   "Massiv",
+   "Else"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Antivirus zararli dasturlarga qarshi dastur ham o't o'tmas sey(cid:1943) arga qo'yish talab qilinadi. Server xonalari» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 243,
+   "quote": "Antivirus zararli dasturlarga qarshi dastur ham o't o'tmas sey(cid:1943) arga qo'yish talab qilinadi. Server xonalari"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Malware ______ bo(cid:1802)yicha xavfsizlik (cid:1177)antivirus va Shuningdek, xonaga yong'inga chidamli eshiklar, karbonat»",
+  "options": [
+   "dastur",
+   "Massiv",
+   "Print",
+   "while"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Malware dastur bo(cid:1802)yicha xavfsizlik (cid:1177)antivirus va Shuningdek, xonaga yong'inga chidamli eshiklar, karbonat» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 243,
+   "quote": "Malware dastur bo(cid:1802)yicha xavfsizlik (cid:1177)antivirus va Shuningdek, xonaga yong'inga chidamli eshiklar, karbonat"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «7. Kritik sinov ma'lumotlaridan foydalanish yangi ______ ishga tushgan vaqtda ustma-ust»",
+  "options": [
+   "dastur",
+   "Sikl",
+   "Funksiya",
+   "Operator"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «7. Kritik sinov ma'lumotlaridan foydalanish yangi dastur ishga tushgan vaqtda ustma-ust» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 280,
+   "quote": "7. Kritik sinov ma'lumotlaridan foydalanish yangi dastur ishga tushgan vaqtda ustma-ust"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Ustma-ust Bunday implementatsiya usulida ishni (cid:28)uz bergan xatolar ______ favqulodda ishdan»",
+  "options": [
+   "funksiya",
+   "dastur",
+   "Operator",
+   "Buyruq"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Ustma-ust Bunday implementatsiya usulida ishni (cid:28)uz bergan xatolar dastur favqulodda ishdan» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 281,
+   "quote": "Ustma-ust Bunday implementatsiya usulida ishni (cid:28)uz bergan xatolar dastur favqulodda ishdan"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ (cid:1167) harakatni bajaruvchi belgi yoki belgilar ikkinchisi satr»",
+  "options": [
+   "Massiv",
+   "sikl",
+   "Operator",
+   "Dastur"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Operator (cid:1167) harakatni bajaruvchi belgi yoki belgilar ikkinchisi satr» — shu yerda «Operator» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 316,
+   "quote": "Operator (cid:1167) harakatni bajaruvchi belgi yoki belgilar ikkinchisi satr"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Operator",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ buyrug'i shart xato bo'lsa, kodni ishga tushirish message = \"It's 6\";»",
+  "options": [
+   "Else",
+   "Operator",
+   "print",
+   "buyruq"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Else buyrug'i shart xato bo'lsa, kodni ishga tushirish message = \"It's 6\";» — shu yerda «Else» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 319,
+   "quote": "Else buyrug'i shart xato bo'lsa, kodni ishga tushirish message = \"It's 6\";"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Else",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. Avvalgi vazifada yaratgan veb sahifani ______ (count = 1; count <= 12; count++)»",
+  "options": [
+   "Buyruq",
+   "print",
+   "Sikl",
+   "for"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «2. Avvalgi vazifada yaratgan veb sahifani for (count = 1; count <= 12; count++)» — shu yerda «for» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 320,
+   "quote": "2. Avvalgi vazifada yaratgan veb sahifani for (count = 1; count <= 12; count++)"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=for",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Ushbu ______ number o'zgaruvchisida saqlangan (cid:1167) lup uchun e'lon qilingan o'zgaruvchi.»",
+  "options": [
+   "Dastur",
+   "print",
+   "buyruq",
+   "fayl"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Ushbu buyruq number o'zgaruvchisida saqlangan (cid:1167) lup uchun e'lon qilingan o'zgaruvchi.» — shu yerda «buyruq» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 320,
+   "quote": "Ushbu buyruq number o'zgaruvchisida saqlangan (cid:1167) lup uchun e'lon qilingan o'zgaruvchi."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=buyruq",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «(cid:1167) maxsus vazifani bajaruvchi ko'rsatmalar Iteratsiya metodi (cid:1167) takrorlanadigan ______ (yoki»",
+  "options": [
+   "Buyruq",
+   "funksiya",
+   "while",
+   "print"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «(cid:1167) maxsus vazifani bajaruvchi ko'rsatmalar Iteratsiya metodi (cid:1167) takrorlanadigan funksiya (yoki» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 321,
+   "quote": "(cid:1167) maxsus vazifani bajaruvchi ko'rsatmalar Iteratsiya metodi (cid:1167) takrorlanadigan funksiya (yoki"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «yarating. Numberni 12 marta jadvalda qiladigan ______ yarating. Raqamlarning eng»",
+  "options": [
+   "funksiya",
+   "print",
+   "for",
+   "else"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «yarating. Numberni 12 marta jadvalda qiladigan funksiya yarating. Raqamlarning eng» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 321,
+   "quote": "yarating. Numberni 12 marta jadvalda qiladigan funksiya yarating. Raqamlarning eng"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «yaratiladi. ______ ichida deklaratsiyasi (item, return (item == 10);»",
+  "options": [
+   "for",
+   "Operator",
+   "Funksiya",
+   "print"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «yaratiladi. Funksiya ichida deklaratsiyasi (item, return (item == 10);» — shu yerda «Funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 322,
+   "quote": "yaratiladi. Funksiya ichida deklaratsiyasi (item, return (item == 10);"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3G tar. 3G 3G – uchinchi avlod. Uyali aloqa vositasi Amaliy ______ Application program xat, hisob ishlari,»",
+  "options": [
+   "Operator",
+   "dastur",
+   "print",
+   "Massiv"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «3G tar. 3G 3G – uchinchi avlod. Uyali aloqa vositasi Amaliy dastur Application program xat, hisob ishlari,» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 327,
+   "quote": "3G tar. 3G 3G – uchinchi avlod. Uyali aloqa vositasi Amaliy dastur Application program xat, hisob ishlari,"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Chegara diz. Borders matn yoki kontentni 4 ______ kodini yozish mb. Coding ma'lumotni»",
+  "options": [
+   "Massiv",
+   "Else",
+   "Dastur",
+   "input"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Chegara diz. Borders matn yoki kontentni 4 Dastur kodini yozish mb. Coding ma'lumotni» — shu yerda «Dastur» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 330,
+   "quote": "Chegara diz. Borders matn yoki kontentni 4 Dastur kodini yozish mb. Coding ma'lumotni"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «tomoniga avtomatik tarzda chop etish. EQU(cid:4)LS atm. dast. EQUALS mantiqiy ______ yoki»",
+  "options": [
+   "funksiya",
+   "sikl",
+   "Fayl",
+   "operator"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «tomoniga avtomatik tarzda chop etish. EQU(cid:4)LS atm. dast. EQUALS mantiqiy funksiya yoki» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 331,
+   "quote": "tomoniga avtomatik tarzda chop etish. EQU(cid:4)LS atm. dast. EQUALS mantiqiy funksiya yoki"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ kengaytmasi Extension (cid:539)(cid:412)le(cid:540) fayl nomi oxirida o'sha xatni bir yoki bir nechta insonga yuborish.»",
+  "options": [
+   "for",
+   "Sikl",
+   "Fayl",
+   "buyruq"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Fayl kengaytmasi Extension (cid:539)(cid:412)le(cid:540) fayl nomi oxirida o'sha xatni bir yoki bir nechta insonga yuborish.» — shu yerda «Fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 332,
+   "quote": "Fayl kengaytmasi Extension (cid:539)(cid:412)le(cid:540) fayl nomi oxirida o'sha xatni bir yoki bir nechta insonga yuborish."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ nomi File name hujjatning (faylning) Foyda Pro(cid:412)t muayyan faoliyat natijasida kirim qilingan»",
+  "options": [
+   "dastur",
+   "sikl",
+   "Operator",
+   "Fayl"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Fayl nomi File name hujjatning (faylning) Foyda Pro(cid:412)t muayyan faoliyat natijasida kirim qilingan» — shu yerda «Fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 332,
+   "quote": "Fayl nomi File name hujjatning (faylning) Foyda Pro(cid:412)t muayyan faoliyat natijasida kirim qilingan"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «zarar yetkazmaydigan ma'lumot olingan joy. Kalit (maydon) mb. Key (cid:539)(cid:412)eld(cid:540) ______ ichidagi yozuvni»",
+  "options": [
+   "fayl",
+   "funksiya",
+   "input",
+   "Sikl"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «zarar yetkazmaydigan ma'lumot olingan joy. Kalit (maydon) mb. Key (cid:539)(cid:412)eld(cid:540) fayl ichidagi yozuvni» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 335,
+   "quote": "zarar yetkazmaydigan ma'lumot olingan joy. Kalit (maydon) mb. Key (cid:539)(cid:412)eld(cid:540) fayl ichidagi yozuvni"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ dast. Sequence yozilgan tartibda buyruq kabi boshqaruv tuzilmasi.»",
+  "options": [
+   "algoritm",
+   "blok-sxema",
+   "Ketma-ketlik",
+   "Qadamlar"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Ketma-ketlik dast. Sequence yozilgan tartibda buyruq kabi boshqaruv tuzilmasi.» — shu yerda «Ketma-ketlik» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 336,
+   "quote": "Ketma-ketlik dast. Sequence yozilgan tartibda buyruq kabi boshqaruv tuzilmasi."
+  },
+  "difficulty": "medium",
+  "topic": "algorithm",
+  "competency": "informatika.algorithm",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Ketma-ketlik",
+   "fact_kind=algorithm"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «bajariluvchi ______ yoki harakatlar to'plami; algoritm Kontaktsiz to(cid:1802)lov xavf. Contactless payment xavfsiz»",
+  "options": [
+   "algoritm",
+   "ketma-ketlik",
+   "qadamlar",
+   "blok-sxema"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «bajariluvchi qadamlar yoki harakatlar to'plami; algoritm Kontaktsiz to(cid:1802)lov xavf. Contactless payment xavfsiz» — shu yerda «qadamlar» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 336,
+   "quote": "bajariluvchi qadamlar yoki harakatlar to'plami; algoritm Kontaktsiz to(cid:1802)lov xavf. Contactless payment xavfsiz"
+  },
+  "difficulty": "medium",
+  "topic": "algorithm",
+  "competency": "informatika.algorithm",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=qadamlar",
+   "fact_kind=algorithm"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Lokal saqlash Local storage ______ va ma'lumotlarni bo'lmagan raqam, so'z yoki fakt (cid:1167) matn, tasvir, ovoz,»",
+  "options": [
+   "print",
+   "funksiya",
+   "fayl",
+   "while"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Lokal saqlash Local storage fayl va ma'lumotlarni bo'lmagan raqam, so'z yoki fakt (cid:1167) matn, tasvir, ovoz,» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 337,
+   "quote": "Lokal saqlash Local storage fayl va ma'lumotlarni bo'lmagan raqam, so'z yoki fakt (cid:1167) matn, tasvir, ovoz,"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ mb. Array bitta identifikator ostida ko'plab Merge & Center diz. Merge & Center bir nechta»",
+  "options": [
+   "Print",
+   "sikl",
+   "operator",
+   "Massiv"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Massiv mb. Array bitta identifikator ostida ko'plab Merge & Center diz. Merge & Center bir nechta» — shu yerda «Massiv» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 338,
+   "quote": "Massiv mb. Array bitta identifikator ostida ko'plab Merge & Center diz. Merge & Center bir nechta"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Massiv",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Patch uskunasi diz. Patch tool tasvirlar bilan ishlash ______ Print elektron hujjatning qog'oz nusxasini»",
+  "options": [
+   "Print",
+   "Input",
+   "Massiv",
+   "while"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Patch uskunasi diz. Patch tool tasvirlar bilan ishlash Print Print elektron hujjatning qog'oz nusxasini» — shu yerda «Print» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 342,
+   "quote": "Patch uskunasi diz. Patch tool tasvirlar bilan ishlash Print Print elektron hujjatning qog'oz nusxasini"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Print",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «beruvchi zararli dasturlar. Seriyali ______ mb. Serial (cid:412)le ma'lumotlari qabul»",
+  "options": [
+   "operator",
+   "fayl",
+   "DASTUR",
+   "funksiya"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «beruvchi zararli dasturlar. Seriyali fayl mb. Serial (cid:412)le ma'lumotlari qabul» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 344,
+   "quote": "beruvchi zararli dasturlar. Seriyali fayl mb. Serial (cid:412)le ma'lumotlari qabul"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. ______ formatini tanlash; belgilangan uzunlik yoki 13. Kalit ustunida kerakli ma'lumotlar»",
+  "options": [
+   "Input",
+   "Else",
+   "Dastur",
+   "Fayl"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «4. Fayl formatini tanlash; belgilangan uzunlik yoki 13. Kalit ustunida kerakli ma'lumotlar» — shu yerda «Fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 359,
+   "quote": "4. Fayl formatini tanlash; belgilangan uzunlik yoki 13. Kalit ustunida kerakli ma'lumotlar"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. ______ serveri; printer serveri; pochta serveri; kelgan xatlar e-mail dasturiga yuklanadi.»",
+  "options": [
+   "buyruq",
+   "Dastur",
+   "funksiya",
+   "Fayl"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «2. Fayl serveri; printer serveri; pochta serveri; kelgan xatlar e-mail dasturiga yuklanadi.» — shu yerda «Fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 363,
+   "quote": "2. Fayl serveri; printer serveri; pochta serveri; kelgan xatlar e-mail dasturiga yuklanadi."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «nuqtasi (wireless access point) [1]; shaxsiy bajarilayotgan loyiha uchun ______ ochish, o'qish va»",
+  "options": [
+   "Buyruq",
+   "Funksiya",
+   "operator",
+   "fayl"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «nuqtasi (wireless access point) [1]; shaxsiy bajarilayotgan loyiha uchun fayl ochish, o'qish va» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 364,
+   "quote": "nuqtasi (wireless access point) [1]; shaxsiy bajarilayotgan loyiha uchun fayl ochish, o'qish va"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «faqat bir kishi foydalanadi; bulutli ______ 8. Modelni yaratish uchun tayyor obyektlar»",
+  "options": [
+   "Massiv",
+   "Operator",
+   "else",
+   "dastur"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «faqat bir kishi foydalanadi; bulutli dastur 8. Modelni yaratish uchun tayyor obyektlar» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 365,
+   "quote": "faqat bir kishi foydalanadi; bulutli dastur 8. Modelni yaratish uchun tayyor obyektlar"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «aqlli soatlar, 355 CLI (______ satri interfeysi), 43 foydalanuvchi interfeysi, 35, 43,»",
+  "options": [
+   "sikl",
+   "for",
+   "Else",
+   "buyruq"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «aqlli soatlar, 355 CLI (buyruq satri interfeysi), 43 foydalanuvchi interfeysi, 35, 43,» — shu yerda «buyruq» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 371,
+   "quote": "aqlli soatlar, 355 CLI (buyruq satri interfeysi), 43 foydalanuvchi interfeysi, 35, 43,"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=buyruq",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 11,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ISP, 84-5, 224-5 maydon, 96, 145, 298, 300 oddiy yozuvli ______, 150-2»",
+  "options": [
+   "Operator",
+   "while",
+   "DASTUR",
+   "fayl"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «ISP, 84-5, 224-5 maydon, 96, 145, 298, 300 oddiy yozuvli fayl, 150-2» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "11-sinf-informatika",
+   "page": 372,
+   "quote": "ISP, 84-5, 224-5 maydon, 96, 145, 298, 300 oddiy yozuvli fayl, 150-2"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": [
+   {
+    "type": "formula",
+    "value": "ISP",
+    "normalized": "isp"
+   }
+  ]
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «hisoblanadi. Chunki keyingi versiyalarda ish stoli \"______\"lar deb»",
+  "options": [
+   "funksiya",
+   "Fayl",
+   "for",
+   "print"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «hisoblanadi. Chunki keyingi versiyalarda ish stoli \"Fayl\"lar deb» — shu yerda «Fayl» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-informatika",
+   "page": 40,
+   "quote": "hisoblanadi. Chunki keyingi versiyalarda ish stoli \"Fayl\"lar deb"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ nomi 2 qismdan iborat bo'lib, bir-biridan nuqta bilan ajralib turadi. 1-qism uning nomi,»",
+  "options": [
+   "print",
+   "else",
+   "Fayl",
+   "Buyruq"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Fayl nomi 2 qismdan iborat bo'lib, bir-biridan nuqta bilan ajralib turadi. 1-qism uning nomi,» — shu yerda «Fayl» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-informatika",
+   "page": 43,
+   "quote": "Fayl nomi 2 qismdan iborat bo'lib, bir-biridan nuqta bilan ajralib turadi. 1-qism uning nomi,"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. ______ yoki papkani o'chirish uchun papka yoki faylni kursor bilan belgilab, sichqonchaning»",
+  "options": [
+   "DASTUR",
+   "Fayl",
+   "Print",
+   "Operator"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «4. Fayl yoki papkani o'chirish uchun papka yoki faylni kursor bilan belgilab, sichqonchaning» — shu yerda «Fayl» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-informatika",
+   "page": 44,
+   "quote": "4. Fayl yoki papkani o'chirish uchun papka yoki faylni kursor bilan belgilab, sichqonchaning"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5. ______ yoki Papkani qayta nomlash uchun uni kursor bilan belgilab, sichqonchaning o'ng»",
+  "options": [
+   "Sikl",
+   "Operator",
+   "Fayl",
+   "Funksiya"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «5. Fayl yoki Papkani qayta nomlash uchun uni kursor bilan belgilab, sichqonchaning o'ng» — shu yerda «Fayl» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-informatika",
+   "page": 45,
+   "quote": "5. Fayl yoki Papkani qayta nomlash uchun uni kursor bilan belgilab, sichqonchaning o'ng"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «6. ______ yoki Papkani nusxalash uchun uni kursor bilan belgilab, sichqonchaning o'ng»",
+  "options": [
+   "DASTUR",
+   "Operator",
+   "Fayl",
+   "Else"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «6. Fayl yoki Papkani nusxalash uchun uni kursor bilan belgilab, sichqonchaning o'ng» — shu yerda «Fayl» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-informatika",
+   "page": 45,
+   "quote": "6. Fayl yoki Papkani nusxalash uchun uni kursor bilan belgilab, sichqonchaning o'ng"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Eslatma. Kompyuterda ______ nomi 255 ta belgidan oshmasligi, kengaytmalar esa 3–5»",
+  "options": [
+   "dastur",
+   "Input",
+   "print",
+   "fayl"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Eslatma. Kompyuterda fayl nomi 255 ta belgidan oshmasligi, kengaytmalar esa 3–5» — shu yerda «fayl» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-informatika",
+   "page": 45,
+   "quote": "Eslatma. Kompyuterda fayl nomi 255 ta belgidan oshmasligi, kengaytmalar esa 3–5"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=fayl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «mumkin. ______ interfeysida 3 xil usulda belgilab olish imkoni mavjud:»",
+  "options": [
+   "while",
+   "Dastur",
+   "Massiv",
+   "Sikl"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «mumkin. Dastur interfeysida 3 xil usulda belgilab olish imkoni mavjud:» — shu yerda «Dastur» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-informatika",
+   "page": 77,
+   "quote": "mumkin. Dastur interfeysida 3 xil usulda belgilab olish imkoni mavjud:"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Skript (______) — ma'lum algoritm asosida ketma-ket taxlangan rangli bloklar.»",
+  "options": [
+   "Massiv",
+   "Buyruq",
+   "dastur",
+   "funksiya"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Skript (dastur) — ma'lum algoritm asosida ketma-ket taxlangan rangli bloklar.» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-informatika",
+   "page": 89,
+   "quote": "Skript (dastur) — ma'lum algoritm asosida ketma-ket taxlangan rangli bloklar."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1-mashq. ______ ishga tushirilganda, ismingizni so'raydigan va ovoz beradigan skriptni»",
+  "options": [
+   "fayl",
+   "Dastur",
+   "Sikl",
+   "while"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «1-mashq. Dastur ishga tushirilganda, ismingizni so'raydigan va ovoz beradigan skriptni» — shu yerda «Dastur» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-informatika",
+   "page": 101,
+   "quote": "1-mashq. Dastur ishga tushirilganda, ismingizni so'raydigan va ovoz beradigan skriptni"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «10. Obyekt bajara oladigan ______ va ko'rsatmalar ketma-ketligi bu – ….»",
+  "options": [
+   "dastur",
+   "Print",
+   "buyruq",
+   "Funksiya"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «10. Obyekt bajara oladigan buyruq va ko'rsatmalar ketma-ketligi bu – ….» — shu yerda «buyruq» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-informatika",
+   "page": 110,
+   "quote": "10. Obyekt bajara oladigan buyruq va ko'rsatmalar ketma-ketligi bu – … ."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=buyruq",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1 Sodda takroriy shakl yoki naqsh chizish uchun ______ tuzish»",
+  "options": [
+   "algoritm",
+   "ketma-ketlik",
+   "blok-sxema",
+   "qadamlar"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «1 Sodda takroriy shakl yoki naqsh chizish uchun algoritm tuzish» — shu yerda «algoritm» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-informatika",
+   "page": 122,
+   "quote": "1 Sodda takroriy shakl yoki naqsh chizish uchun algoritm tuzish"
+  },
+  "difficulty": "medium",
+  "topic": "algorithm",
+  "competency": "informatika.algorithm",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=algoritm",
+   "fact_kind=algorithm"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3 Takrorlanuvchi ______ asosida yaratilgan dastur natijasini taxmin qilish»",
+  "options": [
+   "Ketma-ketlik",
+   "qadamlar",
+   "blok-sxema",
+   "algoritm"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «3 Takrorlanuvchi algoritm asosida yaratilgan dastur natijasini taxmin qilish» — shu yerda «algoritm» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-informatika",
+   "page": 122,
+   "quote": "3 Takrorlanuvchi algoritm asosida yaratilgan dastur natijasini taxmin qilish"
+  },
+  "difficulty": "medium",
+  "topic": "algorithm",
+  "competency": "informatika.algorithm",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=algoritm",
+   "fact_kind=algorithm"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3-mashg(cid:1154)ulotda yaratilgan har bir ______ uchun protsedura ishlab»",
+  "options": [
+   "blok-sxema",
+   "Ketma-ketlik",
+   "Algoritm",
+   "Qadamlar"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «3-mashg(cid:1154)ulotda yaratilgan har bir blok-sxema uchun protsedura ishlab» — shu yerda «blok-sxema» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-informatika",
+   "page": 154,
+   "quote": "3-mashg(cid:1154)ulotda yaratilgan har bir blok-sxema uchun protsedura ishlab"
+  },
+  "difficulty": "medium",
+  "topic": "algorithm",
+  "competency": "informatika.algorithm",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=blok-sxema",
+   "fact_kind=algorithm"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Shahzoda tasvirning bir qismini chizish uchun ______ rejalashtirdi.»",
+  "options": [
+   "blok-sxema",
+   "Algoritm",
+   "ketma-ketlik",
+   "qadamlar"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Shahzoda tasvirning bir qismini chizish uchun blok-sxema rejalashtirdi.» — shu yerda «blok-sxema» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-informatika",
+   "page": 157,
+   "quote": "Shahzoda tasvirning bir qismini chizish uchun blok-sxema rejalashtirdi."
+  },
+  "difficulty": "medium",
+  "topic": "algorithm",
+  "competency": "informatika.algorithm",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=blok-sxema",
+   "fact_kind=algorithm"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «imkoniyatidan foydalaniladi (hozircha o'zbek tilida bu ______ mavjud»",
+  "options": [
+   "Print",
+   "Else",
+   "fayl",
+   "funksiya"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «imkoniyatidan foydalaniladi (hozircha o'zbek tilida bu funksiya mavjud» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-informatika",
+   "page": 185,
+   "quote": "imkoniyatidan foydalaniladi (hozircha o'zbek tilida bu funksiya mavjud"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «qo'l barmoqlari uchun A, S, D, F va o'ng qo'l \"joylash(cid:1157) dan hosil bo'lgan formula(cid:1183)______.»",
+  "options": [
+   "funksiya",
+   "Dastur",
+   "Buyruq",
+   "sikl"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «qo'l barmoqlari uchun A, S, D, F va o'ng qo'l \"joylash(cid:1157) dan hosil bo'lgan formula(cid:1183)funksiya.» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-informatika",
+   "page": 240,
+   "quote": "qo'l barmoqlari uchun A, S, D, F va o'ng qo'l \"joylash(cid:1157) dan hosil bo'lgan formula(cid:1183)funksiya."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5-bosqichda ______lash tili yordamida tuzilgan dastur kompyuter xotirasiga kiritiladi.»",
+  "options": [
+   "Fayl",
+   "dastur",
+   "buyruq",
+   "sikl"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «5-bosqichda dasturlash tili yordamida tuzilgan dastur kompyuter xotirasiga kiritiladi.» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 18,
+   "quote": "5-bosqichda dasturlash tili yordamida tuzilgan dastur kompyuter xotirasiga kiritiladi."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ bajarilishi zarur qadamlar ketma-ketligidan iborat bo'ladi. Algoritm to'g'ri tuzilgan»",
+  "options": [
+   "Ketma-ketlik",
+   "Blok-sxema",
+   "Algoritm",
+   "qadamlar"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Algoritm bajarilishi zarur qadamlar ketma-ketligidan iborat bo'ladi. Algoritm to'g'ri tuzilgan» — shu yerda «Algoritm» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 29,
+   "quote": "Algoritm bajarilishi zarur qadamlar ketma-ketligidan iborat bo'ladi. Algoritm to'g'ri tuzilgan"
+  },
+  "difficulty": "medium",
+  "topic": "algorithm",
+  "competency": "informatika.algorithm",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Algoritm",
+   "fact_kind=algorithm"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «tushunarli bo'lishi lozim. ______ yoki ko'rsatmalar ketma-ketligi qanchalik aniq va tushunarli»",
+  "options": [
+   "Buyruq",
+   "sikl",
+   "Print",
+   "else"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «tushunarli bo'lishi lozim. Buyruq yoki ko'rsatmalar ketma-ketligi qanchalik aniq va tushunarli» — shu yerda «Buyruq» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 29,
+   "quote": "tushunarli bo'lishi lozim. Buyruq yoki ko'rsatmalar ketma-ketligi qanchalik aniq va tushunarli"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Buyruq",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Blok-sxemalar yo'nalish chiziqlari orqali tutashtirilgan ma'lum ______ yoki ko'rsatmani aks»",
+  "options": [
+   "Operator",
+   "buyruq",
+   "Input",
+   "Fayl"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Blok-sxemalar yo'nalish chiziqlari orqali tutashtirilgan ma'lum buyruq yoki ko'rsatmani aks» — shu yerda «buyruq» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 33,
+   "quote": "Blok-sxemalar yo'nalish chiziqlari orqali tutashtirilgan ma'lum buyruq yoki ko'rsatmani aks"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=buyruq",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3. MS Excel dasturida y = x2 + 3 ______ grafigini hosil qilish algoritmini so'zlar»",
+  "options": [
+   "buyruq",
+   "Operator",
+   "sikl",
+   "funksiya"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «3. MS Excel dasturida y = x2 + 3 funksiya grafigini hosil qilish algoritmini so'zlar» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 35,
+   "quote": "3. MS Excel dasturida y = x2 + 3 funksiya grafigini hosil qilish algoritmini so'zlar"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «hisoblanishi hamda ______ natijaga erishish uchun zarur harakatlar»",
+  "options": [
+   "Qadamlar",
+   "Ketma-ketlik",
+   "blok-sxema",
+   "algoritm"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «hisoblanishi hamda algoritm natijaga erishish uchun zarur harakatlar» — shu yerda «algoritm» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 36,
+   "quote": "hisoblanishi hamda algoritm natijaga erishish uchun zarur harakatlar"
+  },
+  "difficulty": "medium",
+  "topic": "algorithm",
+  "competency": "informatika.algorithm",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=algoritm",
+   "fact_kind=algorithm"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «odatiy hol bo'lib qolgan quyidagi ishlarni ______ tartibida bajarishi lozim:»",
+  "options": [
+   "Blok-sxema",
+   "algoritm",
+   "Qadamlar",
+   "ketma-ketlik"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «odatiy hol bo'lib qolgan quyidagi ishlarni ketma-ketlik tartibida bajarishi lozim:» — shu yerda «ketma-ketlik» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 37,
+   "quote": "odatiy hol bo'lib qolgan quyidagi ishlarni ketma-ketlik tartibida bajarishi lozim:"
+  },
+  "difficulty": "medium",
+  "topic": "algorithm",
+  "competency": "informatika.algorithm",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=ketma-ketlik",
+   "fact_kind=algorithm"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. Algoritm uchun quyidagi jadvalda keltirilgan harakat (______)lar to'g'ri tartibini»",
+  "options": [
+   "else",
+   "Fayl",
+   "Sikl",
+   "buyruq"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «1. Algoritm uchun quyidagi jadvalda keltirilgan harakat (buyruq)lar to'g'ri tartibini» — shu yerda «buyruq» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 38,
+   "quote": "1. Algoritm uchun quyidagi jadvalda keltirilgan harakat (buyruq)lar to'g'ri tartibini"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=buyruq",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. ______ uchun quyidagi jadvalda keltirilgan harakat (buyruq)lar to'g'ri tartibini»",
+  "options": [
+   "Ketma-ketlik",
+   "blok-sxema",
+   "Qadamlar",
+   "Algoritm"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «1. Algoritm uchun quyidagi jadvalda keltirilgan harakat (buyruq)lar to'g'ri tartibini» — shu yerda «Algoritm» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 38,
+   "quote": "1. Algoritm uchun quyidagi jadvalda keltirilgan harakat (buyruq)lar to'g'ri tartibini"
+  },
+  "difficulty": "medium",
+  "topic": "algorithm",
+  "competency": "informatika.algorithm",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Algoritm",
+   "fact_kind=algorithm"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «b) a=10 va b=1,5 qiymatlar uchun quyidagi ______ qiymatini hisoblash algoritmini»",
+  "options": [
+   "Fayl",
+   "Sikl",
+   "funksiya",
+   "operator"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «b) a=10 va b=1,5 qiymatlar uchun quyidagi funksiya qiymatini hisoblash algoritmini» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 40,
+   "quote": "b) a=10 va b=1,5 qiymatlar uchun quyidagi funksiya qiymatini hisoblash algoritmini"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Takrorlanadigan harakat (ko'rsatma)larni amalga oshirish uchun ______ yoki takrorlash»",
+  "options": [
+   "sikl",
+   "while",
+   "Input",
+   "operator"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Takrorlanadigan harakat (ko'rsatma)larni amalga oshirish uchun sikl yoki takrorlash» — shu yerda «sikl» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 41,
+   "quote": "Takrorlanadigan harakat (ko'rsatma)larni amalga oshirish uchun sikl yoki takrorlash"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=sikl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Katta yoki kichik harflar. Agar dasturda bir vaqtda ______ va Print so'zlari ishlatilsa,»",
+  "options": [
+   "dastur",
+   "print",
+   "sikl",
+   "operator"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Katta yoki kichik harflar. Agar dasturda bir vaqtda print va Print so'zlari ishlatilsa,» — shu yerda «print» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 59,
+   "quote": "Katta yoki kichik harflar. Agar dasturda bir vaqtda print va Print so'zlari ishlatilsa,"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=print",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. MS Excel dasturida y = x2 + 3 ______ grafigini hosil qilish algoritmini so'zlar»",
+  "options": [
+   "DASTUR",
+   "print",
+   "while",
+   "funksiya"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «2. MS Excel dasturida y = x2 + 3 funksiya grafigini hosil qilish algoritmini so'zlar» — shu yerda «funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 63,
+   "quote": "2. MS Excel dasturida y = x2 + 3 funksiya grafigini hosil qilish algoritmini so'zlar"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5. Quyidagi funksiyalar qiymatini hisoblovchi ______ blok-sxemasini tuzing:»",
+  "options": [
+   "algoritm",
+   "qadamlar",
+   "Ketma-ketlik",
+   "Blok-sxema"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «5. Quyidagi funksiyalar qiymatini hisoblovchi algoritm blok-sxemasini tuzing:» — shu yerda «algoritm» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 63,
+   "quote": "5. Quyidagi funksiyalar qiymatini hisoblovchi algoritm blok-sxemasini tuzing:"
+  },
+  "difficulty": "medium",
+  "topic": "algorithm",
+  "competency": "informatika.algorithm",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=algoritm",
+   "fact_kind=algorithm"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. TUZAMAN, PYTHON, ______, TILIDA, MEN. Ushbu so'zlardan jumla tuzuvchi»",
+  "options": [
+   "DASTUR",
+   "Massiv",
+   "Print",
+   "Else"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «2. TUZAMAN, PYTHON, DASTUR, TILIDA, MEN. Ushbu so'zlardan jumla tuzuvchi» — shu yerda «DASTUR» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 68,
+   "quote": "2. TUZAMAN, PYTHON, DASTUR, TILIDA, MEN. Ushbu so'zlardan jumla tuzuvchi"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=DASTUR",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. Kiritilgan a soni to'rt xonali son ekanligini aniqlovchi ______ tuzing.»",
+  "options": [
+   "for",
+   "else",
+   "dastur",
+   "Funksiya"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «4. Kiritilgan a soni to'rt xonali son ekanligini aniqlovchi dastur tuzing.» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 79,
+   "quote": "4. Kiritilgan a soni to'rt xonali son ekanligini aniqlovchi dastur tuzing."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3. a va b sondan qaysi biri juft ekanligini aniqlovchi ______ tuzing.»",
+  "options": [
+   "dastur",
+   "while",
+   "funksiya",
+   "Massiv"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «3. a va b sondan qaysi biri juft ekanligini aniqlovchi dastur tuzing.» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 81,
+   "quote": "3. a va b sondan qaysi biri juft ekanligini aniqlovchi dastur tuzing."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. 3 ta butun son kiritildi. Qaysi biri juft ekanligini aniqlovchi ______ tuzing.»",
+  "options": [
+   "else",
+   "for",
+   "dastur",
+   "print"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «4. 3 ta butun son kiritildi. Qaysi biri juft ekanligini aniqlovchi dastur tuzing.» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 81,
+   "quote": "4. 3 ta butun son kiritildi. Qaysi biri juft ekanligini aniqlovchi dastur tuzing."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «6. Hafta raqami 1–7 oraliqda kiritilganda, hafta kunini ekranga chiqaruvchi ______»",
+  "options": [
+   "dastur",
+   "Input",
+   "while",
+   "for"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «6. Hafta raqami 1–7 oraliqda kiritilganda, hafta kunini ekranga chiqaruvchi dastur» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 82,
+   "quote": "6. Hafta raqami 1–7 oraliqda kiritilganda, hafta kunini ekranga chiqaruvchi dastur"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5. Ichma-ich joylashgan sikllarda ikkala ______ operatori bir chiziqda joylashsa, dastur»",
+  "options": [
+   "Operator",
+   "for",
+   "Input",
+   "Sikl"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «5. Ichma-ich joylashgan sikllarda ikkala for operatori bir chiziqda joylashsa, dastur» — shu yerda «for» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 85,
+   "quote": "5. Ichma-ich joylashgan sikllarda ikkala for operatori bir chiziqda joylashsa, dastur"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=for",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3. n>=2 shartni qanoatlantiruvchi n soni berilgan. Ushbu ifodani hisoblovchi ______»",
+  "options": [
+   "Massiv",
+   "dastur",
+   "for",
+   "Input"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «3. n>=2 shartni qanoatlantiruvchi n soni berilgan. Ushbu ifodani hisoblovchi dastur» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 86,
+   "quote": "3. n>=2 shartni qanoatlantiruvchi n soni berilgan. Ushbu ifodani hisoblovchi dastur"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. Bir nechta son berilgan. Ular orasida qancha 2 soni bor ekanligini aniqlovchi ______»",
+  "options": [
+   "Funksiya",
+   "Massiv",
+   "dastur",
+   "Sikl"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «4. Bir nechta son berilgan. Ular orasida qancha 2 soni bor ekanligini aniqlovchi dastur» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 86,
+   "quote": "4. Bir nechta son berilgan. Ular orasida qancha 2 soni bor ekanligini aniqlovchi dastur"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «6. Ismingizni kiritganda quyidagi xabarni chiqaruvchi ______ni tuzing. Dastur tuzishda»",
+  "options": [
+   "funksiya",
+   "else",
+   "Sikl",
+   "Dastur"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «6. Ismingizni kiritganda quyidagi xabarni chiqaruvchi dasturni tuzing. Dastur tuzishda» — shu yerda «Dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 87,
+   "quote": "6. Ismingizni kiritganda quyidagi xabarni chiqaruvchi dasturni tuzing. Dastur tuzishda"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ sikl operatorini avvaldan takrorlanishlari soni aniq bo'lgan masalalarni yechish»",
+  "options": [
+   "Input",
+   "sikl",
+   "funksiya",
+   "for"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «for sikl operatorini avvaldan takrorlanishlari soni aniq bo'lgan masalalarni yechish» — shu yerda «for» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 87,
+   "quote": "for sikl operatorini avvaldan takrorlanishlari soni aniq bo'lgan masalalarni yechish"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=for",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «xulosa qilish uchun ______ sikl operatoridan foydalangan ma'qul.»",
+  "options": [
+   "operator",
+   "fayl",
+   "funksiya",
+   "while"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «xulosa qilish uchun while sikl operatoridan foydalangan ma'qul.» — shu yerda «while» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 87,
+   "quote": "xulosa qilish uchun while sikl operatoridan foydalangan ma'qul."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=while",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. 0 dan 20 gacha bo'lgan juft sonlarni ekranga chiqaruvchi ______ tuzing.»",
+  "options": [
+   "while",
+   "fayl",
+   "dastur",
+   "Massiv"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «1. 0 dan 20 gacha bo'lgan juft sonlarni ekranga chiqaruvchi dastur tuzing.» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 89,
+   "quote": "1. 0 dan 20 gacha bo'lgan juft sonlarni ekranga chiqaruvchi dastur tuzing."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. Shart bo'yicha ______ operatorining hisoblagich ko'rinishidagi sikl operatoridan farqi»",
+  "options": [
+   "buyruq",
+   "Operator",
+   "for",
+   "sikl"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «2. Shart bo'yicha sikl operatorining hisoblagich ko'rinishidagi sikl operatoridan farqi» — shu yerda «sikl» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 89,
+   "quote": "2. Shart bo'yicha sikl operatorining hisoblagich ko'rinishidagi sikl operatoridan farqi"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=sikl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. n natural sonining barcha bo'luvchilarini chiqaruvchi ______ tuzing.»",
+  "options": [
+   "Print",
+   "fayl",
+   "Massiv",
+   "dastur"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «2. n natural sonining barcha bo'luvchilarini chiqaruvchi dastur tuzing.» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 90,
+   "quote": "2. n natural sonining barcha bo'luvchilarini chiqaruvchi dastur tuzing."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «jarayonni davom ettirish mumkin. Agar ushbu ______ sikl o'rtasida uchrasa, sikl oxirigacha»",
+  "options": [
+   "Dastur",
+   "print",
+   "operator",
+   "Input"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «jarayonni davom ettirish mumkin. Agar ushbu operator sikl o'rtasida uchrasa, sikl oxirigacha» — shu yerda «operator» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 91,
+   "quote": "jarayonni davom ettirish mumkin. Agar ushbu operator sikl o'rtasida uchrasa, sikl oxirigacha"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=operator",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ nomi orqali chaqirilganda uning tarkibidagi buyruqlar ketma-ketligi bajariladi.»",
+  "options": [
+   "Funksiya",
+   "Input",
+   "operator",
+   "Sikl"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Funksiya nomi orqali chaqirilganda uning tarkibidagi buyruqlar ketma-ketligi bajariladi.» — shu yerda «Funksiya» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 93,
+   "quote": "Funksiya nomi orqali chaqirilganda uning tarkibidagi buyruqlar ketma-ketligi bajariladi."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Funksiya",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______() – print() funksiyasining zidi, foydalanuvchilar kiritgan ma'lumotlarni dasturga»",
+  "options": [
+   "for",
+   "buyruq",
+   "input",
+   "Massiv"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «input() – print() funksiyasining zidi, foydalanuvchilar kiritgan ma'lumotlarni dasturga» — shu yerda «input» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 93,
+   "quote": "input() – print() funksiyasining zidi, foydalanuvchilar kiritgan ma'lumotlarni dasturga"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=input",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «6. Berilgan n soni xonalari raqamlarining sonini chiqaruvchi ______ tuzing.»",
+  "options": [
+   "buyruq",
+   "dastur",
+   "Massiv",
+   "operator"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «6. Berilgan n soni xonalari raqamlarining sonini chiqaruvchi dastur tuzing.» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 97,
+   "quote": "6. Berilgan n soni xonalari raqamlarining sonini chiqaruvchi dastur tuzing."
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ tanasi buyruqlari a va b 0 ga teng bo'lguncha takrorlanadi:»",
+  "options": [
+   "operator",
+   "Sikl",
+   "Input",
+   "fayl"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Sikl tanasi buyruqlari a va b 0 ga teng bo'lguncha takrorlanadi:» — shu yerda «Sikl» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 100,
+   "quote": "Sikl tanasi buyruqlari a va b 0 ga teng bo'lguncha takrorlanadi:"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Sikl",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. Berilgan burchak yoyining uzunligini hisoblovchi ______ tuzing. Yoyning burchagi»",
+  "options": [
+   "Funksiya",
+   "sikl",
+   "dastur",
+   "for"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «1. Berilgan burchak yoyining uzunligini hisoblovchi dastur tuzing. Yoyning burchagi» — shu yerda «dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 104,
+   "quote": "1. Berilgan burchak yoyining uzunligini hisoblovchi dastur tuzing. Yoyning burchagi"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ ilovalarida foydalaniladigan barcha vijetlar window = Tk() va window.mainloop()»",
+  "options": [
+   "Dastur",
+   "operator",
+   "Fayl",
+   "print"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Dastur ilovalarida foydalaniladigan barcha vijetlar window = Tk() va window.mainloop()» — shu yerda «Dastur» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 106,
+   "quote": "Dastur ilovalarida foydalaniladigan barcha vijetlar window = Tk() va window.mainloop()"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Dastur",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. Chris Roffey. Computer science. Programming book ______ Python. – USA: Cambridge»",
+  "options": [
+   "for",
+   "sikl",
+   "Print",
+   "Else"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «2. Chris Roffey. Computer science. Programming book for Python. – USA: Cambridge» — shu yerda «for» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 111,
+   "quote": "2. Chris Roffey. Computer science. Programming book for Python. – USA: Cambridge"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=for",
+   "fact_kind=command"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "informatika",
+  "algorithm": "informatika-facts",
+  "grade": 9,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «9. Carol Vorderman. Computer Coding ______ Kids: A unique step-by-step visual guide,»",
+  "options": [
+   "operator",
+   "Print",
+   "for",
+   "input"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «9. Carol Vorderman. Computer Coding for Kids: A unique step-by-step visual guide,» — shu yerda «for» ishlatilgan.",
+  "evidence": {
+   "book": "9-sinf-informatika",
+   "page": 111,
+   "quote": "9. Carol Vorderman. Computer Coding for Kids: A unique step-by-step visual guide,"
+  },
+  "difficulty": "medium",
+  "topic": "command",
+  "competency": "informatika.command",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=for",
+   "fact_kind=command"
+  ],
+  "objects": []
+ }
+]

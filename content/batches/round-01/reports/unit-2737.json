@@ -1,0 +1,36 @@
+{
+ "batch": "1",
+ "unit": 2737,
+ "round": 60,
+ "subject": "matematika",
+ "algorithm": "matematika-23",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 228,
+ "rejected": 772,
+ "new_keys": 228,
+ "reasons": {
+  "duplicate-key": 26,
+  "duplicate-text": 746
+ },
+ "topics": [
+  "ko'paytirish"
+ ],
+ "books": [
+  "2-sinf-matematika",
+  "3-sinf-matematika",
+  "4-sinf-matematika"
+ ],
+ "directions": {
+  "-": 228
+ },
+ "gap": false,
+ "duration_s": 1.8,
+ "created_at": "2026-11-29T20:19:34+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-2737.jsonl",
+  "rejected": "round-01\\rejected\\unit-2737.jsonl",
+  "report": "round-01\\reports\\unit-2737.json"
+ }
+}

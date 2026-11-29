@@ -1,0 +1,408 @@
+[
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «atrofingizdagi olamda sodir bo'layotgan ______ va jarayonlar mohiyatini tushunish uchun zarur»",
+  "options": [
+   "Bug'lanish",
+   "tarqalish",
+   "Erish",
+   "hodisa"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «atrofingizdagi olamda sodir bo'layotgan hodisa va jarayonlar mohiyatini tushunish uchun zarur» — shu yerda «hodisa» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 4,
+   "quote": "atrofingizdagi olamda sodir bo'layotgan hodisa va jarayonlar mohiyatini tushunish uchun zarur"
+  },
+  "difficulty": "medium",
+  "topic": "process",
+  "competency": "tabiiy-fanlar.process",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=hodisa",
+   "fact_kind=process"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Shakarning suvda ______ tezligiga haroratning ta'sirini aniqlash bo'yicha o'tkaziladigan tajribada»",
+  "options": [
+   "hodisa",
+   "erish",
+   "aylanish",
+   "bug'lanish"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Shakarning suvda erish tezligiga haroratning ta'sirini aniqlash bo'yicha o'tkaziladigan tajribada» — shu yerda «erish» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 20,
+   "quote": "Shakarning suvda erish tezligiga haroratning ta'sirini aniqlash bo'yicha o'tkaziladigan tajribada"
+  },
+  "difficulty": "medium",
+  "topic": "process",
+  "competency": "tabiiy-fanlar.process",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=erish",
+   "fact_kind=process"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «o'rgansangiz, muayyan ______ (masalan, bog'liqlik, izchillik, takrorlanish)ni aniqlaysiz.»",
+  "options": [
+   "qonuniyat",
+   "Erish",
+   "tarqalish",
+   "bug'lanish"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «o'rgansangiz, muayyan qonuniyat (masalan, bog'liqlik, izchillik, takrorlanish)ni aniqlaysiz.» — shu yerda «qonuniyat» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 21,
+   "quote": "o'rgansangiz, muayyan qonuniyat (masalan, bog'liqlik, izchillik, takrorlanish)ni aniqlaysiz."
+  },
+  "difficulty": "medium",
+  "topic": "law",
+  "competency": "tabiiy-fanlar.law",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=qonuniyat",
+   "fact_kind=law"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «urug'chi tumshuqchasiga tushganidan so'ng sodir bo' lad igan ______ tasvirlangan.»",
+  "options": [
+   "hodisa",
+   "jarayon",
+   "aylanish",
+   "Erish"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «urug'chi tumshuqchasiga tushganidan so'ng sodir bo' lad igan jarayon tasvirlangan.» — shu yerda «jarayon» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 30,
+   "quote": "urug'chi tumshuqchasiga tushganidan so'ng sodir bo' lad igan jarayon tasvirlangan."
+  },
+  "difficulty": "medium",
+  "topic": "process",
+  "competency": "tabiiy-fanlar.process",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=jarayon",
+   "fact_kind=process"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Ushbu o'simliklarni urunning ______ usullariga muvofiq tarzda jadvaldagidek»",
+  "options": [
+   "bug'lanish",
+   "kondensatsiya",
+   "hodisa",
+   "tarqalish"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Ushbu o'simliklarni urunning tarqalish usullariga muvofiq tarzda jadvaldagidek» — shu yerda «tarqalish» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 33,
+   "quote": "Ushbu o'simliklarni urunning tarqalish usullariga muvofiq tarzda jadvaldagidek"
+  },
+  "difficulty": "medium",
+  "topic": "process",
+  "competency": "tabiiy-fanlar.process",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=tarqalish",
+   "fact_kind=process"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «• bug ' la n ish va ______ jarayon la ri n i tavsiflaysiz;»",
+  "options": [
+   "kondensatsiya",
+   "hodisa",
+   "erish",
+   "Bug'lanish"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «• bug ' la n ish va kondensatsiya jarayon la ri n i tavsiflaysiz;» — shu yerda «kondensatsiya» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 64,
+   "quote": "• bug ' la n ish va kondensatsiya jarayon la ri n i tavsiflaysiz;"
+  },
+  "difficulty": "medium",
+  "topic": "process",
+  "competency": "tabiiy-fanlar.process",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=kondensatsiya",
+   "fact_kind=process"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Ko'lmaklar ______ tufayli ma'lum vaqtdan so'ng qurib qoladi.»",
+  "options": [
+   "Erish",
+   "aylanish",
+   "kondensatsiya",
+   "bug'lanish"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Ko'lmaklar bug'lanish tufayli ma'lum vaqtdan so'ng qurib qoladi.» — shu yerda «bug'lanish» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 65,
+   "quote": "Ko'lmaklar bug'lanish tufayli ma'lum vaqtdan so'ng qurib qoladi."
+  },
+  "difficulty": "medium",
+  "topic": "process",
+  "competency": "tabiiy-fanlar.process",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bug'lanish",
+   "fact_kind=process"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «aniqlanadi. ______ tezligiga turli omillar ta'sir qilishi mumkin.»",
+  "options": [
+   "erish",
+   "Bug'lanish",
+   "jarayon",
+   "reaksiya"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «aniqlanadi. Bug'lanish tezligiga turli omillar ta'sir qilishi mumkin.» — shu yerda «Bug'lanish» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 67,
+   "quote": "aniqlanadi. Bug'lanish tezligiga turli omillar ta'sir qilishi mumkin."
+  },
+  "difficulty": "medium",
+  "topic": "process",
+  "competency": "tabiiy-fanlar.process",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Bug'lanish",
+   "fact_kind=process"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. Qattiq modda suvga solinganda qanday ______ sodir bo'lishini bashorat qiling.»",
+  "options": [
+   "erish",
+   "reaksiya",
+   "aylanish",
+   "jarayon"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «1. Qattiq modda suvga solinganda qanday jarayon sodir bo'lishini bashorat qiling.» — shu yerda «jarayon» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 82,
+   "quote": "1. Qattiq modda suvga solinganda qanday jarayon sodir bo'lishini bashorat qiling."
+  },
+  "difficulty": "medium",
+  "topic": "process",
+  "competency": "tabiiy-fanlar.process",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=jarayon",
+   "fact_kind=process"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ - qaytar jarayon. Bu erigan moddani eritmadan ajratib olish mumkinligini»",
+  "options": [
+   "hodisa",
+   "Erish",
+   "tarqalish",
+   "Bug'lanish"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Erish - qaytar jarayon. Bu erigan moddani eritmadan ajratib olish mumkinligini» — shu yerda «Erish» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 84,
+   "quote": "Erish - qaytar jarayon. Bu erigan moddani eritmadan ajratib olish mumkinligini"
+  },
+  "difficulty": "medium",
+  "topic": "process",
+  "competency": "tabiiy-fanlar.process",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Erish",
+   "fact_kind=process"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Gravitatsiya kuchi pastga, tayanchning ______ kuchi esa yuqoriga»",
+  "options": [
+   "aylanish",
+   "tarqalish",
+   "reaksiya",
+   "kondensatsiya"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Gravitatsiya kuchi pastga, tayanchning reaksiya kuchi esa yuqoriga» — shu yerda «reaksiya» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 97,
+   "quote": "Gravitatsiya kuchi pastga, tayanchning reaksiya kuchi esa yuqoriga"
+  },
+  "difficulty": "medium",
+  "topic": "process",
+  "competency": "tabiiy-fanlar.process",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=reaksiya",
+   "fact_kind=process"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. ______ 5 minut shu holatda qoldiring. Idish ichiga sellofan parchasidan»",
+  "options": [
+   "Bug'lanish",
+   "Tajriba qurilmasini",
+   "jarayon",
+   "kondensatsiya"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «4. Tajriba qurilmasini 5 minut shu holatda qoldiring. Idish ichiga sellofan parchasidan» — shu yerda «Tajriba qurilmasini» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 130,
+   "quote": "4. Tajriba qurilmasini 5 minut shu holatda qoldiring. Idish ichiga sellofan parchasidan"
+  },
+  "difficulty": "medium",
+  "topic": "quantity",
+  "competency": "tabiiy-fanlar.quantity",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Tajriba qurilmasini",
+   "fact_kind=quantity"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Siz 3-bobda ______ va kondensatsiya haqida bilib oldingiz. Bu jarayon lar Yer»",
+  "options": [
+   "jarayon",
+   "bug'lanish",
+   "hodisa",
+   "kondensatsiya"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Siz 3-bobda bug'lanish va kondensatsiya haqida bilib oldingiz. Bu jarayon lar Yer» — shu yerda «bug'lanish» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 131,
+   "quote": "Siz 3-bobda bug'lanish va kondensatsiya haqida bilib oldingiz. Bu jarayon lar Yer"
+  },
+  "difficulty": "medium",
+  "topic": "process",
+  "competency": "tabiiy-fanlar.process",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bug'lanish",
+   "fact_kind=process"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tabiiy-fanlar",
+  "algorithm": "tabiiy-fanlar-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Yer ______ o'qining Yer sirti bilan tutashgan qo'zg'almas ikki nuqtasi geografik»",
+  "options": [
+   "jarayon",
+   "bug'lanish",
+   "tarqalish",
+   "aylanish"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Yer aylanish o'qining Yer sirti bilan tutashgan qo'zg'almas ikki nuqtasi geografik» — shu yerda «aylanish» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tabiiy-fanlar",
+   "page": 154,
+   "quote": "Yer aylanish o'qining Yer sirti bilan tutashgan qo'zg'almas ikki nuqtasi geografik"
+  },
+  "difficulty": "medium",
+  "topic": "process",
+  "competency": "tabiiy-fanlar.process",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=aylanish",
+   "fact_kind=process"
+  ],
+  "objects": []
+ }
+]

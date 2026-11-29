@@ -1,0 +1,35 @@
+{
+ "batch": "1",
+ "unit": 1398,
+ "round": 33,
+ "subject": "fizika",
+ "algorithm": "fizika-7-07",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 45,
+ "rejected": 955,
+ "new_keys": 45,
+ "reasons": {
+  "builder": 1,
+  "duplicate-key": 42,
+  "duplicate-text": 912
+ },
+ "topics": [
+  "Kinetik energiya"
+ ],
+ "books": [
+  "7-sinf_Fizika"
+ ],
+ "directions": {
+  "CALCULATION": 45
+ },
+ "gap": false,
+ "duration_s": 6.1,
+ "created_at": "2026-11-29T18:43:25+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1398.jsonl",
+  "rejected": "round-01\\rejected\\unit-1398.jsonl",
+  "report": "round-01\\reports\\unit-1398.json"
+ }
+}

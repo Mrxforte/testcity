@@ -155,20 +155,26 @@
    ]
   },
   "fizika-7-01": {
-   "attempts": 2268,
-   "generated": 2268,
-   "verified": 772,
-   "units": 20,
-   "gap": false,
-   "last_unit": 1296
+   "attempts": 17268,
+   "generated": 17268,
+   "verified": 1073,
+   "units": 35,
+   "gap": true,
+   "last_unit": 1896,
+   "gap_units": [
+    1896
+   ]
   },
   "fizika-7-02": {
-   "attempts": 1005,
-   "generated": 1005,
-   "verified": 840,
-   "units": 20,
-   "gap": false,
-   "last_unit": 1297
+   "attempts": 13757,
+   "generated": 13757,
+   "verified": 4416,
+   "units": 37,
+   "gap": true,
+   "last_unit": 1987,
+   "gap_units": [
+    1987
+   ]
   },
   "fizika-7-03": {
    "attempts": 1176,
@@ -193,44 +199,366 @@
    ]
   },
   "fizika-7-05": {
-   "attempts": 1980,
-   "generated": 1980,
-   "verified": 808,
-   "units": 20,
-   "gap": false,
-   "last_unit": 1300
+   "attempts": 15980,
+   "generated": 15980,
+   "verified": 1127,
+   "units": 34,
+   "gap": true,
+   "last_unit": 1858,
+   "gap_units": [
+    1858
+   ]
   },
   "fizika-7-06": {
-   "attempts": 1841,
-   "generated": 1841,
-   "verified": 823,
-   "units": 20,
-   "gap": false,
-   "last_unit": 1301
+   "attempts": 17841,
+   "generated": 17841,
+   "verified": 1246,
+   "units": 36,
+   "gap": true,
+   "last_unit": 1943,
+   "gap_units": [
+    1943
+   ]
   },
   "fizika-7-07": {
-   "attempts": 2012,
-   "generated": 2012,
-   "verified": 783,
-   "units": 20,
-   "gap": false,
-   "last_unit": 1302
+   "attempts": 15012,
+   "generated": 15012,
+   "verified": 1068,
+   "units": 33,
+   "gap": true,
+   "last_unit": 1818,
+   "gap_units": [
+    1818
+   ]
   },
   "fizika-7-08": {
-   "attempts": 2167,
-   "generated": 2167,
-   "verified": 791,
-   "units": 20,
-   "gap": false,
-   "last_unit": 1303
+   "attempts": 17167,
+   "generated": 17167,
+   "verified": 1081,
+   "units": 35,
+   "gap": true,
+   "last_unit": 1903,
+   "gap_units": [
+    1903
+   ]
   },
   "fizika-7-09": {
-   "attempts": 2676,
-   "generated": 2676,
-   "verified": 561,
-   "units": 20,
+   "attempts": 7676,
+   "generated": 7676,
+   "verified": 655,
+   "units": 25,
+   "gap": true,
+   "last_unit": 1484,
+   "gap_units": [
+    1484
+   ]
+  },
+  "matematika-01": {
+   "attempts": 21150,
+   "generated": 21150,
+   "verified": 7921,
+   "units": 34,
    "gap": false,
-   "last_unit": 1304
+   "last_unit": 2760
+  },
+  "matematika-02": {
+   "attempts": 11973,
+   "generated": 11973,
+   "verified": 8500,
+   "units": 34,
+   "gap": false,
+   "last_unit": 2761
+  },
+  "matematika-03": {
+   "attempts": 2000,
+   "generated": 2000,
+   "verified": 78,
+   "units": 2,
+   "gap": true,
+   "last_unit": 1361,
+   "gap_units": [
+    1361
+   ]
+  },
+  "matematika-04": {
+   "attempts": 3577,
+   "generated": 3577,
+   "verified": 330,
+   "units": 4,
+   "gap": true,
+   "last_unit": 1446,
+   "gap_units": [
+    1446
+   ]
+  },
+  "matematika-05": {
+   "attempts": 12398,
+   "generated": 12398,
+   "verified": 2795,
+   "units": 17,
+   "gap": true,
+   "last_unit": 1999,
+   "gap_units": [
+    1999
+   ]
+  },
+  "matematika-06": {
+   "attempts": 2000,
+   "generated": 2000,
+   "verified": 56,
+   "units": 2,
+   "gap": true,
+   "last_unit": 1364,
+   "gap_units": [
+    1364
+   ]
+  },
+  "matematika-07": {
+   "attempts": 2000,
+   "generated": 2000,
+   "verified": 120,
+   "units": 2,
+   "gap": true,
+   "last_unit": 1365,
+   "gap_units": [
+    1365
+   ]
+  },
+  "matematika-08": {
+   "attempts": 2000,
+   "generated": 2000,
+   "verified": 15,
+   "units": 2,
+   "gap": true,
+   "last_unit": 1366,
+   "gap_units": [
+    1366
+   ]
+  },
+  "matematika-09": {
+   "attempts": 4538,
+   "generated": 4538,
+   "verified": 328,
+   "units": 5,
+   "gap": true,
+   "last_unit": 1493,
+   "gap_units": [
+    1493
+   ]
+  },
+  "matematika-10": {
+   "attempts": 14519,
+   "generated": 14519,
+   "verified": 2440,
+   "units": 17,
+   "gap": true,
+   "last_unit": 2004,
+   "gap_units": [
+    2004
+   ]
+  },
+  "matematika-11": {
+   "attempts": 13871,
+   "generated": 13871,
+   "verified": 1913,
+   "units": 17,
+   "gap": true,
+   "last_unit": 2005,
+   "gap_units": [
+    2005
+   ]
+  },
+  "matematika-12": {
+   "attempts": 2000,
+   "generated": 2000,
+   "verified": 24,
+   "units": 2,
+   "gap": true,
+   "last_unit": 1370,
+   "gap_units": [
+    1370
+   ]
+  },
+  "matematika-13": {
+   "attempts": 4000,
+   "generated": 4000,
+   "verified": 14,
+   "units": 4,
+   "gap": true,
+   "last_unit": 1455,
+   "gap_units": [
+    1455
+   ]
+  },
+  "matematika-14": {
+   "attempts": 5354,
+   "generated": 5354,
+   "verified": 484,
+   "units": 6,
+   "gap": true,
+   "last_unit": 1540,
+   "gap_units": [
+    1540
+   ]
+  },
+  "matematika-15": {
+   "attempts": 2000,
+   "generated": 2000,
+   "verified": 32,
+   "units": 2,
+   "gap": true,
+   "last_unit": 1373,
+   "gap_units": [
+    1373
+   ]
+  },
+  "matematika-16": {
+   "attempts": 3000,
+   "generated": 3000,
+   "verified": 23,
+   "units": 3,
+   "gap": true,
+   "last_unit": 1458,
+   "gap_units": [
+    1458
+   ]
+  },
+  "matematika-17": {
+   "attempts": 4000,
+   "generated": 4000,
+   "verified": 7,
+   "units": 4,
+   "gap": true,
+   "last_unit": 1459,
+   "gap_units": [
+    1459
+   ]
+  },
+  "matematika-18": {
+   "attempts": 9319,
+   "generated": 9319,
+   "verified": 8500,
+   "units": 34,
+   "gap": false,
+   "last_unit": 2777
+  },
+  "matematika-19": {
+   "attempts": 2000,
+   "generated": 2000,
+   "verified": 23,
+   "units": 2,
+   "gap": true,
+   "last_unit": 1377,
+   "gap_units": [
+    1377
+   ]
+  },
+  "matematika-20": {
+   "attempts": 3820,
+   "generated": 3820,
+   "verified": 274,
+   "units": 4,
+   "gap": true,
+   "last_unit": 1462,
+   "gap_units": [
+    1462
+   ]
+  },
+  "matematika-21": {
+   "attempts": 21335,
+   "generated": 21335,
+   "verified": 8371,
+   "units": 34,
+   "gap": false,
+   "last_unit": 2780
+  },
+  "matematika-22": {
+   "attempts": 22566,
+   "generated": 22566,
+   "verified": 8623,
+   "units": 35,
+   "gap": false,
+   "last_unit": 2781
+  },
+  "matematika-23": {
+   "attempts": 21971,
+   "generated": 21971,
+   "verified": 8710,
+   "units": 35,
+   "gap": false,
+   "last_unit": 2782
+  },
+  "matematika-24": {
+   "attempts": 10053,
+   "generated": 10053,
+   "verified": 8750,
+   "units": 35,
+   "gap": false,
+   "last_unit": 2783
+  },
+  "matematika-topics": {
+   "attempts": 26866,
+   "generated": 26866,
+   "verified": 2894,
+   "units": 31,
+   "gap": true,
+   "last_unit": 2649,
+   "gap_units": [
+    2649
+   ]
+  },
+  "matematika-matching": {
+   "attempts": 11068,
+   "generated": 11068,
+   "verified": 7773,
+   "units": 33,
+   "gap": false,
+   "last_unit": 2785,
+   "gap_units": []
+  },
+  "matematika-facts": {
+   "attempts": 1000,
+   "generated": 1000,
+   "verified": 0,
+   "units": 1,
+   "gap": true,
+   "last_unit": 1343,
+   "gap_units": [
+    1343
+   ]
+  },
+  "matematika-31": {
+   "attempts": 6435,
+   "generated": 6435,
+   "verified": 612,
+   "units": 7,
+   "gap": true,
+   "last_unit": 2247,
+   "gap_units": [
+    2247
+   ]
+  },
+  "matematika-32": {
+   "attempts": 10774,
+   "generated": 10774,
+   "verified": 1543,
+   "units": 13,
+   "gap": true,
+   "last_unit": 2518,
+   "gap_units": [
+    2518
+   ]
+  },
+  "matematika-33": {
+   "attempts": 3000,
+   "generated": 3000,
+   "verified": 63,
+   "units": 3,
+   "gap": true,
+   "last_unit": 2069,
+   "gap_units": [
+    2069
+   ]
   }
  },
  "gaps": [
@@ -1303,7 +1631,341 @@
     "duplicate-text": 164
    },
    "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-facts",
+   "subject": "matematika",
+   "unit": 1343,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 1000
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-03",
+   "subject": "matematika",
+   "unit": 1361,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 81,
+    "duplicate-key": 29,
+    "duplicate-text": 890
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-06",
+   "subject": "matematika",
+   "unit": 1364,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 130,
+    "duplicate-key": 34,
+    "duplicate-text": 836
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-07",
+   "subject": "matematika",
+   "unit": 1365,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 228,
+    "duplicate-key": 31,
+    "duplicate-text": 741
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-08",
+   "subject": "matematika",
+   "unit": 1366,
+   "attempts": 1000,
+   "reasons": {
+    "duplicate-key": 35,
+    "duplicate-text": 965
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-12",
+   "subject": "matematika",
+   "unit": 1370,
+   "attempts": 1000,
+   "reasons": {
+    "duplicate-key": 30,
+    "duplicate-text": 970
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-15",
+   "subject": "matematika",
+   "unit": 1373,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 210,
+    "duplicate-key": 40,
+    "duplicate-text": 750
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-19",
+   "subject": "matematika",
+   "unit": 1377,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 49,
+    "duplicate-key": 34,
+    "duplicate-text": 917
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-04",
+   "subject": "matematika",
+   "unit": 1446,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 165,
+    "duplicate-key": 43,
+    "duplicate-text": 792
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-13",
+   "subject": "matematika",
+   "unit": 1455,
+   "attempts": 1000,
+   "reasons": {
+    "duplicate-key": 15,
+    "duplicate-text": 985
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-16",
+   "subject": "matematika",
+   "unit": 1458,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 51,
+    "duplicate-key": 39,
+    "duplicate-text": 910
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-17",
+   "subject": "matematika",
+   "unit": 1459,
+   "attempts": 1000,
+   "reasons": {
+    "duplicate-key": 31,
+    "duplicate-text": 969
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-20",
+   "subject": "matematika",
+   "unit": 1462,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 245,
+    "duplicate-key": 34,
+    "duplicate-text": 721
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "fizika-7-09",
+   "subject": "fizika",
+   "unit": 1484,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 12,
+    "duplicate-key": 33,
+    "duplicate-text": 955
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-09",
+   "subject": "matematika",
+   "unit": 1493,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 184,
+    "duplicate-key": 36,
+    "duplicate-text": 780
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-14",
+   "subject": "matematika",
+   "unit": 1540,
+   "attempts": 1000,
+   "reasons": {
+    "duplicate-key": 48,
+    "duplicate-text": 952
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "fizika-7-07",
+   "subject": "fizika",
+   "unit": 1818,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 5,
+    "duplicate-key": 37,
+    "duplicate-text": 958
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "fizika-7-05",
+   "subject": "fizika",
+   "unit": 1858,
+   "attempts": 1000,
+   "reasons": {
+    "duplicate-key": 52,
+    "duplicate-text": 948
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "fizika-7-01",
+   "subject": "fizika",
+   "unit": 1896,
+   "attempts": 1000,
+   "reasons": {
+    "duplicate-key": 35,
+    "duplicate-text": 965
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "fizika-7-08",
+   "subject": "fizika",
+   "unit": 1903,
+   "attempts": 1000,
+   "reasons": {
+    "duplicate-key": 38,
+    "duplicate-text": 962
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "fizika-7-06",
+   "subject": "fizika",
+   "unit": 1943,
+   "attempts": 1000,
+   "reasons": {
+    "duplicate-key": 44,
+    "duplicate-text": 956
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "fizika-7-02",
+   "subject": "fizika",
+   "unit": 1987,
+   "attempts": 1000,
+   "reasons": {
+    "balance": 4,
+    "builder": 41,
+    "duplicate-key": 203,
+    "duplicate-text": 752
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-05",
+   "subject": "matematika",
+   "unit": 1999,
+   "attempts": 1000,
+   "reasons": {
+    "duplicate-key": 80,
+    "duplicate-text": 920
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-10",
+   "subject": "matematika",
+   "unit": 2004,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 373,
+    "duplicate-key": 77,
+    "duplicate-text": 550
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-11",
+   "subject": "matematika",
+   "unit": 2005,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 10,
+    "duplicate-key": 59,
+    "duplicate-text": 931
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-33",
+   "subject": "matematika",
+   "unit": 2069,
+   "attempts": 1000,
+   "reasons": {
+    "duplicate-key": 42,
+    "duplicate-text": 958
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-31",
+   "subject": "matematika",
+   "unit": 2247,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 99,
+    "duplicate-key": 29,
+    "duplicate-text": 872
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-32",
+   "subject": "matematika",
+   "unit": 2518,
+   "attempts": 1000,
+   "reasons": {
+    "builder": 96,
+    "duplicate-key": 36,
+    "duplicate-text": 868
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
+  },
+  {
+   "algorithm": "matematika-topics",
+   "subject": "matematika",
+   "unit": 2649,
+   "attempts": 1000,
+   "reasons": {
+    "duplicate-text": 1000
+   },
+   "detail": "unit bo'yicha tasdiqlangan savol chiqmadi"
   }
  ],
- "updated_at": "2026-11-29T05:55:56+00:00"
+ "updated_at": "2026-11-29T20:22:10+00:00"
 }

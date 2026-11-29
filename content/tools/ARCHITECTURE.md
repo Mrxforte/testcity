@@ -277,3 +277,37 @@ CLI matni o'zgarsa — test yozilmaydi.**
 - Foydalanuvchiga chiqadigan matn **o'zbek tilida**, kod/dokstring **ingliz tilida**.
 - Determinzim (U5): tartiblangan `sorted(...)`, `json.dumps(..., ensure_ascii=False)`,
   barqaror `id` (`<fan>:<kitob>:chunk:NNNN`).
+
+## Kitoblar reyestri (`books_manifest.json`)
+
+Qaysi kitob ishlangani **markaziy faylda** turadi, har bir papkada emas:
+
+```bash
+python content/tools/book_registry.py --update    # reyestrni yangilash
+python content/tools/book_registry.py --report    # jadval: mavzu/chunk/fakt/savol
+python content/tools/book_registry.py --pending   # navbatdagi PDF va qismiy kitoblar
+```
+
+Fayl: `content/books_manifest.json`. Har bir kitob uchun:
+
+| Maydon | Ma'nosi |
+|---|---|
+| `status` | `PROCESSED` (5 bosqich to'liq) ? `PARTIAL` (nimadir yetishmaydi) ? `MISSING` (papka yo'q) |
+| `stages` | `source` ? `topics` ? `structure` ? `facts` ? `knowledge` |
+| `counts` | `topics`, `chunks`, `facts`, `quiz_items`, `published_items` |
+| `source_sha256` | manba matnining fingerprint'i ? o'zgargan kitob darhol ko'rinadi |
+| `first_seen` / `processed_at` | faqat haqiqiy o'zgarishda yangilanadi |
+
+Qoidalar:
+
+* **Yangi kitob** ? PDF yoki `content/<fan>/books/<kitob>/source/` paydo bo'lsa,
+  `--update` uni `pending` yoki `PARTIAL` sifatida qo'shadi (hech narsa
+  o'chirilmaydi).
+* **Qayta yurgizish** ? o'zgarish bo'lmasa fayl **bayt-baytiga bir xil** qoladi
+  (`content_digest`), shuning uchun git diff shovqin qilmaydi.
+* **PDF navbati** ? `content/<fan>/pdfs/*.pdf` uchun kitob papkasi bo'lmasa,
+  `pending` ga `PDF_ONLY` bo'lib tushadi.
+* **O'chirilgan kitob** ? yozuv `MISSING` bo'lib qoladi, jimgina yo'qolmaydi.
+
+`published_items` ? `batches/published/*.ndjson.xz` dagi `evidence.book` bo'yicha
+sanaladi: qaysi kitob bankka nechta savol bergani ko'rinadi.

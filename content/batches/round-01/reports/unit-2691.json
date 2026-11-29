@@ -1,0 +1,35 @@
+{
+ "batch": "1",
+ "unit": 2691,
+ "round": 59,
+ "subject": "matematika",
+ "algorithm": "matematika-22",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 239,
+ "rejected": 761,
+ "new_keys": 239,
+ "reasons": {
+  "duplicate-key": 31,
+  "duplicate-text": 730
+ },
+ "topics": [
+  "ayirish"
+ ],
+ "books": [
+  "1-sinf-matematika",
+  "2-sinf-matematika"
+ ],
+ "directions": {
+  "-": 239
+ },
+ "gap": false,
+ "duration_s": 1.7,
+ "created_at": "2026-11-29T20:17:07+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-2691.jsonl",
+  "rejected": "round-01\\rejected\\unit-2691.jsonl",
+  "report": "round-01\\reports\\unit-2691.json"
+ }
+}

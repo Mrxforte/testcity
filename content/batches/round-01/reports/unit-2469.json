@@ -1,0 +1,37 @@
+{
+ "batch": "1",
+ "unit": 2469,
+ "round": 54,
+ "subject": "matematika",
+ "algorithm": "matematika-topics",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 4,
+ "rejected": 996,
+ "new_keys": 4,
+ "reasons": {
+  "duplicate-text": 996
+ },
+ "topics": [
+  "137–144-betlar",
+  "Amaliy mashg4ulot",
+  "Masalalar yechish",
+  "Siniq chiziq. Ko4pburchak"
+ ],
+ "books": [
+  "10-sinf-matematika",
+  "7-sinf-geometriya"
+ ],
+ "directions": {
+  "-": 4
+ },
+ "gap": false,
+ "duration_s": 0.2,
+ "created_at": "2026-11-29T20:05:21+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-2469.jsonl",
+  "rejected": "round-01\\rejected\\unit-2469.jsonl",
+  "report": "round-01\\reports\\unit-2469.json"
+ }
+}

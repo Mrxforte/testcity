@@ -7,10 +7,16 @@ git'ga tushmaydi (`content/tools/telegram_fetch` orqali yuklanadi).
 
 ```bat
 cd content\tools\telegram_fetch
+pip install -r requirements.txt
 set TG_API_ID=<my.telegram.org dan>
 set TG_API_HASH=<my.telegram.org dan>
-python download_channel.py --output ..\..\exams\_inbox --all-media
+python download_channel.py --channel <havola> --output ..\..\exams\_inbox --all-media
 ```
+
+Yoki `START_WINDOWS.bat` ni ikki marta bosing — u havolani so'raydi, avval
+20 postlik ro'yxatni (`--dry-run`) ko'rsatadi, keyin tasdiqlaganingizda yuklaydi.
+Havola sifatida `@username`, `t.me/username`, `t.me/s/username`, `t.me/c/<id>`
+va `t.me/+taklif` qabul qilinadi.
 
 Telefon raqami va Telegram kodini **faqat o'zingiz** kiritasiz. `telegram_user_session`
 fayli akkauntingizga kirish huquqini beradi — uni hech kimga yubormang, git'ga qo'shmang.

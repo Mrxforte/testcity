@@ -1,20 +1,30 @@
 {
  "batch": "1",
  "subjects": 2,
- "items": 10363,
+ "items": 60059,
  "duplicates_dropped": 2899,
- "created_at": "2026-11-29T06:28:59+00:00",
+ "quarantined": 37058,
+ "quarantine_reasons": {
+  "grade_out_of_scope": 34458,
+  "too_short": 12289,
+  "implausible_distractors": 6390,
+  "impossible_subtraction": 2513,
+  "needs_image": 470,
+  "unreadable_text": 37,
+  "short_explanation": 16
+ },
+ "created_at": "2026-11-29T21:14:18+00:00",
  "files": [
   {
    "subject": "fizika",
-   "items": 5533,
+   "items": 10821,
    "duplicates_dropped": 0,
    "json": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\batches\\round-01\\export\\fizika.json",
    "jsonl": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\batches\\round-01\\export\\fizika.jsonl"
   },
   {
    "subject": "matematika",
-   "items": 4830,
+   "items": 49238,
    "duplicates_dropped": 2899,
    "json": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\batches\\round-01\\export\\matematika.json",
    "jsonl": "C:\\Users\\Azamat\\BackendApps\\testcity\\content\\batches\\round-01\\export\\matematika.jsonl"

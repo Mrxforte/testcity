@@ -1,0 +1,35 @@
+{
+ "batch": "1",
+ "unit": 1410,
+ "round": 33,
+ "subject": "matematika",
+ "algorithm": "matematika-10",
+ "unit_size": 250,
+ "attempts": 500,
+ "generated": 500,
+ "verified": 250,
+ "rejected": 250,
+ "new_keys": 250,
+ "reasons": {
+  "builder": 166,
+  "duplicate-key": 6,
+  "duplicate-text": 78
+ },
+ "topics": [
+  "9-sinf-geometriya"
+ ],
+ "books": [
+  "9-sinf-geometriya"
+ ],
+ "directions": {
+  "-": 250
+ },
+ "gap": false,
+ "duration_s": 0.8,
+ "created_at": "2026-11-29T18:44:35+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1410.jsonl",
+  "rejected": "round-01\\rejected\\unit-1410.jsonl",
+  "report": "round-01\\reports\\unit-1410.json"
+ }
+}

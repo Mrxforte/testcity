@@ -1,0 +1,35 @@
+{
+ "batch": "1",
+ "unit": 1621,
+ "round": 38,
+ "subject": "matematika",
+ "algorithm": "matematika-11",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 95,
+ "rejected": 905,
+ "new_keys": 95,
+ "reasons": {
+  "builder": 7,
+  "duplicate-key": 35,
+  "duplicate-text": 863
+ },
+ "topics": [
+  "10-sinf-matematika"
+ ],
+ "books": [
+  "10-sinf-matematika"
+ ],
+ "directions": {
+  "-": 95
+ },
+ "gap": false,
+ "duration_s": 0.3,
+ "created_at": "2026-11-29T18:59:52+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1621.jsonl",
+  "rejected": "round-01\\rejected\\unit-1621.jsonl",
+  "report": "round-01\\reports\\unit-1621.json"
+ }
+}

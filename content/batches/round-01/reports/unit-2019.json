@@ -1,0 +1,55 @@
+{
+ "batch": "1",
+ "unit": 2019,
+ "round": 44,
+ "subject": "matematika",
+ "algorithm": "matematika-topics",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 18,
+ "rejected": 982,
+ "new_keys": 18,
+ "reasons": {
+  "duplicate-key": 51,
+  "duplicate-text": 930,
+  "source": 1
+ },
+ "topics": [
+  "129–136-betlar",
+  "137–144-betlar",
+  "161–168-betlar",
+  "185–192-betlar",
+  "1–8-betlar",
+  "201–208-betlar",
+  "33–40-betlar",
+  "49–56-betlar",
+  "6-nazorat ishi",
+  "89–96-betlar",
+  "Bob bo4yicha takrorlash",
+  "Ikki parallel to4g4ri chiziq va kesuvchi hosil qilgan burchaklar",
+  "Kesma va nur",
+  "Masalalar yechish",
+  "Natural sonlarni qo'shish",
+  "Uchburchakning tomonlari va burchaklari orasidagi munosabatlar"
+ ],
+ "books": [
+  "11-sinf-matematika-1-qism",
+  "5-sinf-matematika-1-qism",
+  "6-sinf-matematika",
+  "7-sinf-geometriya",
+  "8-sinf-algebra",
+  "9-sinf-algebra"
+ ],
+ "directions": {
+  "-": 18
+ },
+ "gap": false,
+ "duration_s": 0.5,
+ "created_at": "2026-11-29T19:37:06+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-2019.jsonl",
+  "rejected": "round-01\\rejected\\unit-2019.jsonl",
+  "report": "round-01\\reports\\unit-2019.json"
+ }
+}

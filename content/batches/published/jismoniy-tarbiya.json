@@ -1,0 +1,321 @@
+[
+ {
+  "subject": "jismoniy-tarbiya",
+  "algorithm": "jismoniy-tarbiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «bo'yi bajarish kerak. Bunda turli narsalardan: nayza, ______,»",
+  "options": [
+   "chiziladi",
+   "yog'och",
+   "usullarini",
+   "To'p"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «bo'yi bajarish kerak. Bunda turli narsalardan: nayza, yog'och,» — shu yerda «yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-jismoniy-tarbiya-5-6",
+   "page": 29,
+   "quote": "bo'yi bajarish kerak. Bunda turli narsalardan: nayza, yog'och,"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "jismoniy-tarbiya.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "jismoniy-tarbiya",
+  "algorithm": "jismoniy-tarbiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «chiziq ______. Trapetsiyalarning yon chiziqlariga 3 ta 10»",
+  "options": [
+   "usulidir",
+   "usulida",
+   "chiziladi",
+   "usuli"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «chiziq chiziladi. Trapetsiyalarning yon chiziqlariga 3 ta 10» — shu yerda «chiziladi» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-jismoniy-tarbiya-5-6",
+   "page": 32,
+   "quote": "chiziq chiziladi. Trapetsiyalarning yon chiziqlariga 3 ta 10"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "jismoniy-tarbiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=chiziladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "jismoniy-tarbiya",
+  "algorithm": "jismoniy-tarbiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «bajaradilar. Ushbu ______ bilan to'p tashlash texnikasi shunday»",
+  "options": [
+   "usullarini",
+   "usulida",
+   "usul",
+   "bajariladi"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «bajaradilar. Ushbu usul bilan to'p tashlash texnikasi shunday» — shu yerda «usul» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-jismoniy-tarbiya-5-6",
+   "page": 39,
+   "quote": "bajaradilar. Ushbu usul bilan to'p tashlash texnikasi shunday"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "jismoniy-tarbiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usul",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "jismoniy-tarbiya",
+  "algorithm": "jismoniy-tarbiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «bir joyda, harakatdalik paytda, sakrab turib ______. Asosiy»",
+  "options": [
+   "usullarini",
+   "usuldir",
+   "bajariladi",
+   "chiziladi"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «bir joyda, harakatdalik paytda, sakrab turib bajariladi. Asosiy» — shu yerda «bajariladi» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-jismoniy-tarbiya-5-6",
+   "page": 40,
+   "quote": "bir joyda, harakatdalik paytda, sakrab turib bajariladi. Asosiy"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "jismoniy-tarbiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bajariladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "jismoniy-tarbiya",
+  "algorithm": "jismoniy-tarbiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «falardan turib savatga hujum qilishning asosiy ______. Buni»",
+  "options": [
+   "chiziladi",
+   "usuldir",
+   "usulidir",
+   "usullarini"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «falardan turib savatga hujum qilishning asosiy usulidir. Buni» — shu yerda «usulidir» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-jismoniy-tarbiya-5-6",
+   "page": 40,
+   "quote": "falardan turib savatga hujum qilishning asosiy usulidir. Buni"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "jismoniy-tarbiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulidir",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "jismoniy-tarbiya",
+  "algorithm": "jismoniy-tarbiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «sish) bajariladigan o'yin ______ to'g'ri harakat qila olish»",
+  "options": [
+   "usullari",
+   "usuldir",
+   "usullarini",
+   "usulida"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «sish) bajariladigan o'yin usullari to'g'ri harakat qila olish» — shu yerda «usullari» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-jismoniy-tarbiya-5-6",
+   "page": 46,
+   "quote": "sish) bajariladigan o'yin usullari to'g'ri harakat qila olish"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "jismoniy-tarbiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullari",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "jismoniy-tarbiya",
+  "algorithm": "jismoniy-tarbiya-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «8. To'pni tutib olish va olib qo'yishning asosiy ______ ayting.»",
+  "options": [
+   "usuli",
+   "usuldir",
+   "usullarini",
+   "bajariladi"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «8. To'pni tutib olish va olib qo'yishning asosiy usullarini ayting.» — shu yerda «usullarini» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-jismoniy-tarbiya-5-6",
+   "page": 63,
+   "quote": "8. To'pni tutib olish va olib qo'yishning asosiy usullarini ayting."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "jismoniy-tarbiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarini",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "jismoniy-tarbiya",
+  "algorithm": "jismoniy-tarbiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ikki qo'llab ko'krakdan to'p uzatish ______ ko'p qo'llaniladi»",
+  "options": [
+   "usuli",
+   "usulida",
+   "usulidir",
+   "bajariladi"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «ikki qo'llab ko'krakdan to'p uzatish usuli ko'p qo'llaniladi» — shu yerda «usuli» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-jismoniy-tarbiya",
+   "page": 36,
+   "quote": "ikki qo'llab ko'krakdan to'p uzatish usuli ko'p qo'llaniladi"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "jismoniy-tarbiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usuli",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "jismoniy-tarbiya",
+  "algorithm": "jismoniy-tarbiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «bolda asosiy ______. U hujum paytida, kuchli zarb vaqtidagi»",
+  "options": [
+   "usullarini",
+   "bajariladi",
+   "usulida",
+   "usuldir"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «bolda asosiy usuldir. U hujum paytida, kuchli zarb vaqtidagi» — shu yerda «usuldir» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-jismoniy-tarbiya",
+   "page": 49,
+   "quote": "bolda asosiy usuldir. U hujum paytida, kuchli zarb vaqtidagi"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "jismoniy-tarbiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usuldir",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "jismoniy-tarbiya",
+  "algorithm": "jismoniy-tarbiya-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Tayms garniturasi. Ofset bosma ______ bosildi. Shartli b. t. 10,0.»",
+  "options": [
+   "usullari",
+   "bajariladi",
+   "usuli",
+   "usulida"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Tayms garniturasi. Ofset bosma usulida bosildi. Shartli b. t. 10,0.» — shu yerda «usulida» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-jismoniy-tarbiya",
+   "page": 159,
+   "quote": "Tayms garniturasi. Ofset bosma usulida bosildi. Shartli b. t. 10,0."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "jismoniy-tarbiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulida",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "jismoniy-tarbiya",
+  "algorithm": "jismoniy-tarbiya-facts",
+  "grade": 8,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Kegli 10, 11 shponli. Tayms garniturasi. Ofset bosma ______ bosildi.»",
+  "options": [
+   "usullarini",
+   "usullari",
+   "usulida",
+   "chiziladi"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Kegli 10, 11 shponli. Tayms garniturasi. Ofset bosma usulida bosildi.» — shu yerda «usulida» ishlatilgan.",
+  "evidence": {
+   "book": "8-sinf-jismoniy-tarbiya",
+   "page": 152,
+   "quote": "Kegli 10, 11 shponli. Tayms garniturasi. Ofset bosma usulida bosildi."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "jismoniy-tarbiya.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulida",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ }
+]

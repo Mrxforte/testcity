@@ -1,0 +1,42 @@
+{
+ "batch": "1",
+ "unit": 1720,
+ "round": 40,
+ "subject": "matematika",
+ "algorithm": "matematika-matching",
+ "unit_size": 250,
+ "attempts": 275,
+ "generated": 275,
+ "verified": 250,
+ "rejected": 25,
+ "new_keys": 250,
+ "reasons": {
+  "duplicate-text": 25
+ },
+ "topics": [
+  "moslashtirish"
+ ],
+ "books": [
+  "10-sinf-matematika",
+  "11-sinf-matematika-1-qism",
+  "11-sinf-matematika-2-qism",
+  "5-sinf-matematika-1-qism",
+  "5-sinf-matematika-2-qism",
+  "7-sinf-algebra",
+  "7-sinf-geometriya",
+  "8-sinf-algebra",
+  "9-sinf-algebra",
+  "9-sinf-geometriya"
+ ],
+ "directions": {
+  "-": 250
+ },
+ "gap": false,
+ "duration_s": 0.2,
+ "created_at": "2026-11-29T19:08:32+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1720.jsonl",
+  "rejected": "round-01\\rejected\\unit-1720.jsonl",
+  "report": "round-01\\reports\\unit-1720.json"
+ }
+}

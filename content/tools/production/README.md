@@ -7,6 +7,7 @@ python -m content.tools.production resume                # checkpointdagi keying
 python -m content.tools.production audit                 # shard butunligi + mavzu qamrovi
 python -m content.tools.production run-all               # to'xtash shartigacha birliklarni aylantirish
 python -m content.tools.production export --batch 1      # export/<fan>.json + export/banks/<kitob>.ndjson.xz
+python -m content.tools.production publish               # published/<fan>.json — tozalangan, darvozadan o'tgan bank
 python -m content.tools.production approve --batch 1 --file approvals.json --approver "ism"
 ```
 
@@ -69,6 +70,21 @@ fayl qolmaydi):
   uchun bir kitob = bitta arxiv, xotirada faqat bitta batch turadi.
 
 `--layout subject|book|both` bilan tanlanadi (default: `both`).
+
+**Nashr (`publish`):** barcha manbalardan (`batches/*/candidates`, `<fan>/generated/items.jsonl`,
+`books/*/knowledge/quiz_items.jsonl`) savollarni yig'ib, **matnni tuzatadi va sifat
+darvozasidan o'tkazadi**, keyin `batches/published/<fan>.{json,jsonl,ndjson.xz}` yozadi
+(`index.json` — sonlar va sabablar, `quarantine.ndjson` — rad etilganlar sababi bilan).
+
+Tuzatish (`content/tools/repair_bank.py`, manba fayllar **o'zgarmaydi**):
+`bo4lgani` → `bo'lgani` (formuladagi `KMnO4` tegilmaydi), `+0`/`*1` atamalari,
+`A)` prefiksli variantlar, ortiqcha bo'shliqlar. Raqamli variantlar 6x dan katta
+farq qilsa — javobga yaqin noto'g'ri qiymatlar bilan qayta yasaladi
+(`distractor_source=rebuilt_near_miss`), javob matni va mazmuni o'zgarmaydi.
+
+Darvozadan rad etiladi: sinf 5–11 dan tashqari, savol < 25 belgi, `rasm/grafik`
+havolasi (rasm yo'q), `25 - 72` kabi imkonsiz ayirish, o'qilmaydigan matn,
+takror variant, javob kaliti yo'q, izoh < 40 belgi, 6x dan katta raqamli farq.
 
 **Shard tartibi:** fan + sinf papkasi (`shards/matematika-05/`), ichida qatorlar
 kitob va sahifa bo'yicha tartiblangan. Shunday qilib 5-sinf matematikasi bir

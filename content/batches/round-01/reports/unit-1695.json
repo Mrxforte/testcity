@@ -1,0 +1,35 @@
+{
+ "batch": "1",
+ "unit": 1695,
+ "round": 40,
+ "subject": "matematika",
+ "algorithm": "matematika-01",
+ "unit_size": 250,
+ "attempts": 326,
+ "generated": 326,
+ "verified": 250,
+ "rejected": 76,
+ "new_keys": 250,
+ "reasons": {
+  "builder": 2,
+  "duplicate-key": 4,
+  "duplicate-text": 70
+ },
+ "topics": [
+  "5-sinf-matematika-2-qism"
+ ],
+ "books": [
+  "5-sinf-matematika-2-qism"
+ ],
+ "directions": {
+  "-": 250
+ },
+ "gap": false,
+ "duration_s": 0.8,
+ "created_at": "2026-11-29T19:06:27+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1695.jsonl",
+  "rejected": "round-01\\rejected\\unit-1695.jsonl",
+  "report": "round-01\\reports\\unit-1695.json"
+ }
+}

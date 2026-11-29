@@ -1,0 +1,60 @@
+{
+ "batch": "1",
+ "unit": 1929,
+ "round": 45,
+ "subject": "matematika",
+ "algorithm": "matematika-topics",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 26,
+ "rejected": 974,
+ "new_keys": 26,
+ "reasons": {
+  "duplicate-key": 1,
+  "duplicate-text": 973
+ },
+ "topics": [
+  "113–120-betlar",
+  "129–136-betlar",
+  "137–144-betlar",
+  "193–200-betlar",
+  "201–208-betlar",
+  "25–32-betlar",
+  "41–48-betlar",
+  "49–56-betlar",
+  "73–80-betlar",
+  "89–96-betlar",
+  "97–104-betlar",
+  "Aralash sonlarni qo'shish va ayirish",
+  "Bo'lish va kasrlar",
+  "Burchaklarni o4lchash. Transportir",
+  "Konus va kesik konus",
+  "Ma'lumotlar bilan ishlash",
+  "Oilada tejamkorlik va matematika",
+  "Sodda geometrik shakllar",
+  "To'g'ri to'rtburchakning yuzi",
+  "To'g'ri va noto'g'ri kasrlar"
+ ],
+ "books": [
+  "10-sinf-matematika",
+  "11-sinf-matematika-2-qism",
+  "5-sinf-matematika-1-qism",
+  "5-sinf-matematika-2-qism",
+  "6-sinf-matematika",
+  "7-sinf-geometriya",
+  "8-sinf-algebra",
+  "9-sinf-algebra"
+ ],
+ "directions": {
+  "-": 26
+ },
+ "gap": false,
+ "duration_s": 0.2,
+ "created_at": "2026-11-29T19:27:27+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1929.jsonl",
+  "rejected": "round-01\\rejected\\unit-1929.jsonl",
+  "report": "round-01\\reports\\unit-1929.json"
+ }
+}

@@ -1,0 +1,611 @@
+[
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Musiqada 10 ta kalit bor. Ular ______ sozlari va inson ovozi»",
+  "options": [
+   "yog'och",
+   "qalam",
+   "to'p",
+   "cholg'u"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Musiqada 10 ta kalit bor. Ular cholg'u sozlari va inson ovozi» — shu yerda «cholg'u» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-musiqa",
+   "page": 12,
+   "quote": "Musiqada 10 ta kalit bor. Ular cholg'u sozlari va inson ovozi"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "musiqa.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=cholg'u",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. Simfonik orkestr va uning tarkibiga kiruvchi ______ guruhlari»",
+  "options": [
+   "qalam",
+   "to'p",
+   "cholg'u",
+   "usulida"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «1. Simfonik orkestr va uning tarkibiga kiruvchi cholg'u guruhlari» — shu yerda «cholg'u» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-musiqa",
+   "page": 21,
+   "quote": "1. Simfonik orkestr va uning tarkibiga kiruvchi cholg'u guruhlari"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "musiqa.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=cholg'u",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. Simfonik orkestr tarkibiga kiruvchi ______ va mis damli cholg'ular»",
+  "options": [
+   "usul",
+   "yog'och",
+   "usullar",
+   "bosqichni"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «1. Simfonik orkestr tarkibiga kiruvchi yog'och va mis damli cholg'ular» — shu yerda «yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-musiqa",
+   "page": 26,
+   "quote": "1. Simfonik orkestr tarkibiga kiruvchi yog'och va mis damli cholg'ular"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "musiqa.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «La - la - la-la-la, la - la -la-la-la, Qo'-zi - qo -rin ______-to'p-to'p,»",
+  "options": [
+   "cholg'u",
+   "to'p",
+   "usul",
+   "qalam"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «La - la - la-la-la, la - la -la-la-la, Qo'-zi - qo -rin to'p-to'p-to'p,» — shu yerda «to'p» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-musiqa",
+   "page": 31,
+   "quote": "La - la - la-la-la, la - la -la-la-la, Qo'-zi - qo -rin to'p-to'p-to'p,"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "musiqa.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=to'p",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «pozitorlar dunyoga kelib, shu janrda ______ tebratib ko'rishgan.»",
+  "options": [
+   "usul",
+   "to'p",
+   "qalam",
+   "cholg'u"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «pozitorlar dunyoga kelib, shu janrda qalam tebratib ko'rishgan.» — shu yerda «qalam» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-musiqa",
+   "page": 79,
+   "quote": "pozitorlar dunyoga kelib, shu janrda qalam tebratib ko'rishgan."
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "musiqa.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=qalam",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3 ta balet, 2 ta simfoniya va boshqa ko'pgina kamer-______,»",
+  "options": [
+   "qalam",
+   "to'p",
+   "cholg'u",
+   "bosqichni"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «3 ta balet, 2 ta simfoniya va boshqa ko'pgina kamer-cholg'u,» — shu yerda «cholg'u» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-musiqa",
+   "page": 83,
+   "quote": "3 ta balet, 2 ta simfoniya va boshqa ko'pgina kamer-cholg'u,"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "musiqa.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=cholg'u",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Kegli 18 shponli. Arial garniturasi. Ofset bosma ______ bosildi.»",
+  "options": [
+   "usulida",
+   "usullari",
+   "usul",
+   "usulini"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Kegli 18 shponli. Arial garniturasi. Ofset bosma usulida bosildi.» — shu yerda «usulida» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-musiqa",
+   "page": 96,
+   "quote": "Kegli 18 shponli. Arial garniturasi. Ofset bosma usulida bosildi."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "musiqa.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulida",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «keng ko'lamli ohangi, ______ jihatidan erkinligi, faqat Farg'ona»",
+  "options": [
+   "usulga",
+   "bosqichni",
+   "usulini",
+   "usul"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «keng ko'lamli ohangi, usul jihatidan erkinligi, faqat Farg'ona» — shu yerda «usul» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-musiqa",
+   "page": 16,
+   "quote": "keng ko'lamli ohangi, usul jihatidan erkinligi, faqat Farg'ona"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "musiqa.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usul",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «an'analarida ochiq ovoz bilan ______. Odatga ko'ra, nasriy matn»",
+  "options": [
+   "kuylanadi",
+   "usuli",
+   "usullari",
+   "bosqichni"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «an'analarida ochiq ovoz bilan kuylanadi. Odatga ko'ra, nasriy matn» — shu yerda «kuylanadi» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-musiqa",
+   "page": 19,
+   "quote": "an'analarida ochiq ovoz bilan kuylanadi. Odatga ko'ra, nasriy matn"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "musiqa.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=kuylanadi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «yoshlar orasida ommalashgan, so'zni ritmik ______ asosida aytishga»",
+  "options": [
+   "usuli",
+   "bosqichlarni",
+   "usullar",
+   "bosqichni"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «yoshlar orasida ommalashgan, so'zni ritmik usullar asosida aytishga» — shu yerda «usullar» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-musiqa",
+   "page": 38,
+   "quote": "yoshlar orasida ommalashgan, so'zni ritmik usullar asosida aytishga"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "musiqa.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullar",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Quyidagi erkin ______ asoslangan kuyni dirijorlik qilib, notalarni»",
+  "options": [
+   "usulini",
+   "kuylanadi",
+   "usulga",
+   "usuli"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Quyidagi erkin usulga asoslangan kuyni dirijorlik qilib, notalarni» — shu yerda «usulga» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-musiqa",
+   "page": 50,
+   "quote": "Quyidagi erkin usulga asoslangan kuyni dirijorlik qilib, notalarni"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "musiqa.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulga",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ bosib o'tgan va hozirga qadar rivojlanib kelmoqda.»",
+  "options": [
+   "kuylanadi",
+   "bosqichlarni",
+   "bosqichni",
+   "usul"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «bosqichni bosib o'tgan va hozirga qadar rivojlanib kelmoqda.» — shu yerda «bosqichni» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-musiqa",
+   "page": 84,
+   "quote": "bosqichni bosib o'tgan va hozirga qadar rivojlanib kelmoqda."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "musiqa.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichni",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «14. Kompozitorlik ijodiyotidan keng o'rin olgan ______ janrlaridan biri.»",
+  "options": [
+   "qalam",
+   "cholg'u",
+   "yog'och",
+   "to'p"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «14. Kompozitorlik ijodiyotidan keng o'rin olgan cholg'u janrlaridan biri.» — shu yerda «cholg'u» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-musiqa",
+   "page": 86,
+   "quote": "14. Kompozitorlik ijodiyotidan keng o'rin olgan cholg'u janrlaridan biri."
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "musiqa.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=cholg'u",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «foydalangan. Band-naqarot shakliga ega bu qo'shiqning bandi \"rekelib, 2 va 3 ovozda ______. Shu asosda ijodkor qo'shiqda ilgari»",
+  "options": [
+   "usulga",
+   "kuylanadi",
+   "usullari",
+   "bosqichni"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «foydalangan. Band-naqarot shakliga ega bu qo'shiqning bandi \"rekelib, 2 va 3 ovozda kuylanadi. Shu asosda ijodkor qo'shiqda ilgari» — shu yerda «kuylanadi» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-musiqa",
+   "page": 17,
+   "quote": "foydalangan. Band-naqarot shakliga ega bu qo'shiqning bandi \"rekelib, 2 va 3 ovozda kuylanadi. Shu asosda ijodkor qo'shiqda ilgari"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "musiqa.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=kuylanadi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ritm o'lchovlari va ularga muvofiq doira ______ qo'llaniladi.»",
+  "options": [
+   "usul",
+   "usullari",
+   "bosqichlarni",
+   "usulga"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «ritm o'lchovlari va ularga muvofiq doira usullari qo'llaniladi.» — shu yerda «usullari» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-musiqa",
+   "page": 44,
+   "quote": "ritm o'lchovlari va ularga muvofiq doira usullari qo'llaniladi."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "musiqa.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullari",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «qatorida doira ______ hamda tanbur va dutor ijrochiligini»",
+  "options": [
+   "bosqichni",
+   "usuli",
+   "usul",
+   "usullarini"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «qatorida doira usullarini hamda tanbur va dutor ijrochiligini» — shu yerda «usullarini» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-musiqa",
+   "page": 50,
+   "quote": "qatorida doira usullarini hamda tanbur va dutor ijrochiligini"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "musiqa.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarini",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ qo'llaniladi. Ustozlar an'anasida bu usul \"bak-bak, bumbum, bak-ist, bum-ist\", deb ifoda etiladi. Bir chiziqli nota»",
+  "options": [
+   "bosqichni",
+   "bosqichlarni",
+   "usuli",
+   "usul"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «usuli qo'llaniladi. Ustozlar an'anasida bu usul \"bak-bak, bumbum, bak-ist, bum-ist\", deb ifoda etiladi. Bir chiziqli nota» — shu yerda «usuli» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-musiqa",
+   "page": 51,
+   "quote": "usuli qo'llaniladi. Ustozlar an'anasida bu usul \"bak-bak, bumbum, bak-ist, bum-ist\", deb ifoda etiladi. Bir chiziqli nota"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "musiqa.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usuli",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. \"Tasnif' doira ______ \"bum-bak\" bo'g'inlarida ifoda eting»",
+  "options": [
+   "usullar",
+   "usulini",
+   "usuli",
+   "bosqichni"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «4. \"Tasnif' doira usulini \"bum-bak\" bo'g'inlarida ifoda eting» — shu yerda «usulini» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-musiqa",
+   "page": 77,
+   "quote": "4. \"Tasnif' doira usulini \"bum-bak\" bo'g'inlarida ifoda eting"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "musiqa.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulini",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5. \"Mushkilot\" bo'limi tarkibidagi beshta asosiy ______ kuylari»",
+  "options": [
+   "bosqichlarni",
+   "qalam",
+   "to'p",
+   "cholg'u"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «5. \"Mushkilot\" bo'limi tarkibidagi beshta asosiy cholg'u kuylari» — shu yerda «cholg'u» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-musiqa",
+   "page": 77,
+   "quote": "5. \"Mushkilot\" bo'limi tarkibidagi beshta asosiy cholg'u kuylari"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "musiqa.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=cholg'u",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «yetib kelish jarayonida bir necha tarixiy ______ boshdan»",
+  "options": [
+   "kuylanadi",
+   "usul",
+   "usullari",
+   "bosqichlarni"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «yetib kelish jarayonida bir necha tarixiy bosqichlarni boshdan» — shu yerda «bosqichlarni» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-musiqa",
+   "page": 84,
+   "quote": "yetib kelish jarayonida bir necha tarixiy bosqichlarni boshdan"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "musiqa.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichlarni",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "musiqa",
+  "algorithm": "musiqa-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «bisotida (repertuarida) 200 dan ziyod ashula va ______ kuylari»",
+  "options": [
+   "bosqichni",
+   "qalam",
+   "cholg'u",
+   "to'p"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «bisotida (repertuarida) 200 dan ziyod ashula va cholg'u kuylari» — shu yerda «cholg'u» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-musiqa",
+   "page": 102,
+   "quote": "bisotida (repertuarida) 200 dan ziyod ashula va cholg'u kuylari"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "musiqa.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=cholg'u",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ }
+]

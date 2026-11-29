@@ -1,0 +1,36 @@
+{
+ "batch": "1",
+ "unit": 1939,
+ "round": 46,
+ "subject": "fizika",
+ "algorithm": "fizika-7-02",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 145,
+ "rejected": 855,
+ "new_keys": 145,
+ "reasons": {
+  "balance": 3,
+  "builder": 53,
+  "duplicate-key": 33,
+  "duplicate-text": 766
+ },
+ "topics": [
+  "Tekis o‘zgaruvchan harakatda tezlanish"
+ ],
+ "books": [
+  "7-sinf_Fizika"
+ ],
+ "directions": {
+  "CALCULATION": 145
+ },
+ "gap": false,
+ "duration_s": 11.0,
+ "created_at": "2026-11-29T19:28:04+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1939.jsonl",
+  "rejected": "round-01\\rejected\\unit-1939.jsonl",
+  "report": "round-01\\reports\\unit-1939.json"
+ }
+}

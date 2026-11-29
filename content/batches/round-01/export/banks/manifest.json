@@ -2,40 +2,182 @@
  "batch": "1",
  "books": [
   {
+   "folder": "10-sinf-matematika",
+   "grade": 0,
+   "subject": "matematika",
+   "prefix": "10",
+   "count": 11531,
+   "raw_bytes": 8223563,
+   "raw_sha256": "f24f10c37aea26e11be695bde7116419b3963682be1b4d5b1dba8fb9ef135c8c",
+   "archive": "10-sinf-matematika.ndjson.xz",
+   "archive_bytes": 266688
+  },
+  {
+   "folder": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "subject": "matematika",
+   "prefix": "11",
+   "count": 1146,
+   "raw_bytes": 1319315,
+   "raw_sha256": "9cde07b6fb73116feda9fcc7e96b902e26a72f793d0e88e4095bf6070634a125",
+   "archive": "11-sinf-matematika-1-qism.ndjson.xz",
+   "archive_bytes": 85524
+  },
+  {
+   "folder": "11-sinf-matematika-2-qism",
+   "grade": 11,
+   "subject": "matematika",
+   "prefix": "11",
+   "count": 641,
+   "raw_bytes": 853867,
+   "raw_sha256": "dc880cbf30e6a9c2d671eff8fe174e522fe0e7fee1624a36a27aad08a70e83e0",
+   "archive": "11-sinf-matematika-2-qism.ndjson.xz",
+   "archive_bytes": 60980
+  },
+  {
+   "folder": "3-sinf-matematika",
+   "grade": 0,
+   "subject": "matematika",
+   "prefix": "3",
+   "count": 14,
+   "raw_bytes": 20393,
+   "raw_sha256": "50c452c1f04d2b193347a1f5ea0e6cddccf878d3bf08492de7b09d3afdd96c96",
+   "archive": "3-sinf-matematika.ndjson.xz",
+   "archive_bytes": 3284
+  },
+  {
+   "folder": "4-sinf-matematika",
+   "grade": 0,
+   "subject": "matematika",
+   "prefix": "4",
+   "count": 10,
+   "raw_bytes": 14975,
+   "raw_sha256": "1b7c5dba6c100ddeed6167c284d4413b28c6d9e9e68c9c9ef604616d63c21901",
+   "archive": "4-sinf-matematika.ndjson.xz",
+   "archive_bytes": 2528
+  },
+  {
    "folder": "5-sinf-matematika-1-qism",
-   "grade": 5,
+   "grade": 0,
    "subject": "matematika",
    "prefix": "5",
-   "count": 1366,
-   "raw_bytes": 1658496,
-   "raw_sha256": "2d0bed45e4768dbd5a980c8398d06af52e16bf7a47f082cf5c98d2dca885f1d4",
+   "count": 2951,
+   "raw_bytes": 3452318,
+   "raw_sha256": "43b3ee1209c5846ce2182d6424c2a0cda2df2676e5771949a337b84d87ee13c7",
    "archive": "5-sinf-matematika-1-qism.ndjson.xz",
-   "archive_bytes": 50904
+   "archive_bytes": 158292
   },
   {
    "folder": "5-sinf-matematika-2-qism",
-   "grade": 5,
+   "grade": 0,
    "subject": "matematika",
    "prefix": "5",
-   "count": 3464,
-   "raw_bytes": 4838847,
-   "raw_sha256": "5d05a63d144a159203000c401094b77496d78629acd283ce88f9b90042b7b91e",
+   "count": 14552,
+   "raw_bytes": 13095305,
+   "raw_sha256": "b4813db665c49e0c293bd0b46c52cd756bf3df04bf9b8e112394ead83f8c2d37",
    "archive": "5-sinf-matematika-2-qism.ndjson.xz",
-   "archive_bytes": 143128
+   "archive_bytes": 461732
+  },
+  {
+   "folder": "6-sinf-matematika",
+   "grade": 0,
+   "subject": "matematika",
+   "prefix": "6",
+   "count": 148,
+   "raw_bytes": 139586,
+   "raw_sha256": "3d5db501e9e9e8860c6c83420d9392668ca7a2ae027a5ee73ca67391435bec91",
+   "archive": "6-sinf-matematika.ndjson.xz",
+   "archive_bytes": 10336
+  },
+  {
+   "folder": "7-sinf-algebra",
+   "grade": 0,
+   "subject": "matematika",
+   "prefix": "7",
+   "count": 8805,
+   "raw_bytes": 5967294,
+   "raw_sha256": "60526793445515648d4d32a9e04a4d4fd217a59469961cfbd941bbf09c60621e",
+   "archive": "7-sinf-algebra.ndjson.xz",
+   "archive_bytes": 213436
+  },
+  {
+   "folder": "7-sinf-geometriya",
+   "grade": 0,
+   "subject": "matematika",
+   "prefix": "7",
+   "count": 1280,
+   "raw_bytes": 1720255,
+   "raw_sha256": "5fe747eaedf3eceeecdde8332e07364ad9eebd395cc49443056386f9f124e6d2",
+   "archive": "7-sinf-geometriya.ndjson.xz",
+   "archive_bytes": 107836
   },
   {
    "folder": "7-sinf_Fizika",
    "grade": 7,
    "subject": "fizika",
    "prefix": "7",
-   "count": 5533,
-   "raw_bytes": 7616711,
-   "raw_sha256": "8226fa1835c416f7a97d31a3dde4d14286843e44620080584aec9fb385cc95ef",
+   "count": 10821,
+   "raw_bytes": 14338485,
+   "raw_sha256": "b4907e01c0e9a9ee23b9a9ab0034b564c826fdbb5a9074894c2974f7348dc833",
    "archive": "7-sinf_Fizika.ndjson.xz",
-   "archive_bytes": 281632
+   "archive_bytes": 466896
+  },
+  {
+   "folder": "8-sinf-algebra",
+   "grade": 0,
+   "subject": "matematika",
+   "prefix": "8",
+   "count": 1048,
+   "raw_bytes": 1371219,
+   "raw_sha256": "1c28a16abf5bfa702e98c9298f5437fce7bfcefc7621e481c2777813c9f872b4",
+   "archive": "8-sinf-algebra.ndjson.xz",
+   "archive_bytes": 92168
+  },
+  {
+   "folder": "8-sinf-geometriya",
+   "grade": 8,
+   "subject": "matematika",
+   "prefix": "8",
+   "count": 22,
+   "raw_bytes": 21556,
+   "raw_sha256": "8b23732e1d10968d2e945a662e38e1483cf23f609f0cd4ddae5353a3b952fecc",
+   "archive": "8-sinf-geometriya.ndjson.xz",
+   "archive_bytes": 1988
+  },
+  {
+   "folder": "9-sinf-algebra",
+   "grade": 0,
+   "subject": "matematika",
+   "prefix": "9",
+   "count": 1022,
+   "raw_bytes": 1331550,
+   "raw_sha256": "95f551a5fd86ce2115779026f02ff10de550a1e5540f1c73562a4a3b626fdce2",
+   "archive": "9-sinf-algebra.ndjson.xz",
+   "archive_bytes": 89624
+  },
+  {
+   "folder": "9-sinf-geometriya",
+   "grade": 0,
+   "subject": "matematika",
+   "prefix": "9",
+   "count": 6068,
+   "raw_bytes": 4677225,
+   "raw_sha256": "e16ed057b8a5e239ce82509e3cc4bb8491a88dbd4beb2bea64dbf13d418e487e",
+   "archive": "9-sinf-geometriya.ndjson.xz",
+   "archive_bytes": 167672
   }
  ],
- "count": 10363,
- "created_at": "2026-11-29T06:27:35+00:00",
+ "count": 60059,
+ "quarantined": 37058,
+ "quarantine_reasons": {
+  "grade_out_of_scope": 34458,
+  "too_short": 12289,
+  "implausible_distractors": 6390,
+  "impossible_subtraction": 2513,
+  "needs_image": 470,
+  "unreadable_text": 37,
+  "short_explanation": 16
+ },
+ "created_at": "2026-11-29T21:16:00+00:00",
  "layout": "books/<book>.ndjson.xz"
 }

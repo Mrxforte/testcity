@@ -14,7 +14,7 @@ from .engine import (DEFAULT_UNIT_SIZE, algorithm_codes, ensure_plan, load_candi
                      next_runnable_index, next_unit_index, run_unit, seed_existing)
 from .index import KeyIndex
 from .keys import item_key
-from .packaging import export_bank, export_book_banks, package, shard_summary
+from .packaging import export_bank, export_book_banks, package, publish, shard_summary
 from . import state as state_module
 from .state import (BATCHES, BATCH_TARGET, SHARD_SIZE, TARGET_TOTAL, batch_dir,
                     load_coverage, load_plan, load_state, log, now, save_plan, save_state)
@@ -297,6 +297,12 @@ def cmd_export(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_publish(args: argparse.Namespace) -> int:
+    out = Path(args.out) if args.out else None
+    _emit({"command": "publish", **publish(out)})
+    return 0
+
+
 def cmd_approve(args: argparse.Namespace) -> int:
     batch = args.batch if args.batch is not None else load_state().get("batch", 1)
     path = Path(args.file)
@@ -375,6 +381,11 @@ def build_parser() -> argparse.ArgumentParser:
     export.add_argument("--out", default="", help="subject eksporti papkasi (default: <round>/export)")
     export.add_argument("--banks-out", default="", help="kitob arxivlari papkasi (default: <round>/export/banks)")
     export.set_defaults(func=cmd_export)
+
+    publish_cmd = sub.add_parser("publish", parents=[common],
+                                 help="tozalangan fan bankini yozish (published/<fan>.json)")
+    publish_cmd.add_argument("--out", default="", help="boshqa papka (default: batches/published)")
+    publish_cmd.set_defaults(func=cmd_publish)
 
     approve = sub.add_parser("approve", parents=[common], help="editorial approval inbox")
     approve.add_argument("--file", required=True, help="JSON/JSONL of approved item keys")

@@ -111,6 +111,36 @@ class ExportTests(SimpleTestCase):
             _ = batches
 
 
+class PublishTests(SimpleTestCase):
+    def test_publish_writes_one_clean_file_per_subject_and_quarantines_the_rest(self):
+        with TemporaryBatches() as batches:
+            content = Path(batches.root).parent / "content"
+            source = content / "fizika" / "generated" / "items.jsonl"
+            source.parent.mkdir(parents=True)
+            storage.write_jsonl_atomic(source, [
+                {"subject": "fizika", "grade": 7, "question": "Jism 10 m yo'lni 2 s da bosib o'tdi, tezligini toping.",
+                 "options": ["20", "5", "12", "8"], "answer_index": 1,
+                 "explanation": "Tezlik = yo'l / vaqt = 10 / 2 = 5 m/s, javob 5."},
+                {"subject": "fizika", "grade": 2, "question": "22 ga 10 ni qo'shing va javobni yozing.",
+                 "options": ["32", "12", "3", "312"], "answer_index": 0,
+                 "explanation": "22 + 10 = 32, shuning uchun javob 32 bo'ladi."},
+            ])
+            saved = state_module.paths.CONTENT
+            state_module.paths.CONTENT = content
+            try:
+                report = packaging.publish(batches.root / "published")
+            finally:
+                state_module.paths.CONTENT = saved
+
+            self.assertEqual(1, report["items"])
+            self.assertEqual(1, report["quarantined"])
+            self.assertEqual(["grade_out_of_scope"], list(report["quarantine_reasons"]))
+            bank = json.loads((batches.root / "published" / "fizika.json").read_text(encoding="utf-8"))
+            self.assertEqual(1, len(bank))
+            self.assertEqual({"20", "12", "8"}, set(bank[0]["distractor_analysis"]))
+            self.assertTrue((batches.root / "published" / "fizika.ndjson.xz").exists())
+
+
 class ResumePointTests(SimpleTestCase):
     def test_next_runnable_index_skips_exhausted_algorithms(self):
         with TemporaryBatches():

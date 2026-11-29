@@ -1,0 +1,35 @@
+{
+ "batch": "1",
+ "unit": 2240,
+ "round": 49,
+ "subject": "matematika",
+ "algorithm": "matematika-21",
+ "unit_size": 250,
+ "attempts": 535,
+ "generated": 535,
+ "verified": 250,
+ "rejected": 285,
+ "new_keys": 250,
+ "reasons": {
+  "duplicate-key": 8,
+  "duplicate-text": 277
+ },
+ "topics": [
+  "qo'shish"
+ ],
+ "books": [
+  "1-sinf-matematika",
+  "2-sinf-matematika"
+ ],
+ "directions": {
+  "-": 250
+ },
+ "gap": false,
+ "duration_s": 2.0,
+ "created_at": "2026-11-29T19:49:03+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-2240.jsonl",
+  "rejected": "round-01\\rejected\\unit-2240.jsonl",
+  "report": "round-01\\reports\\unit-2240.json"
+ }
+}

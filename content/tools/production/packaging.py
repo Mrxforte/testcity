@@ -17,7 +17,7 @@ import lzma
 import os
 import tempfile
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterator
 
 from .approval import load_approvals
 from .engine import load_candidates
@@ -185,6 +185,47 @@ def package(batch, *, shard_size: int | None = None, allow_partial: bool = False
     }
 
 
+def _clean(rows: list[dict]) -> tuple[list[dict], list[dict], dict[str, int]]:
+    """Repair what is safely repairable, quarantine the rest with its reasons."""
+    from repair_bank import gate_row, repair_row
+
+    kept: list[dict] = []
+    quarantined: list[dict] = []
+    reasons: dict[str, int] = {}
+    for row in rows:
+        fixed, _changes = repair_row(row)
+        problems = gate_row(fixed)
+        if problems:
+            for problem in problems:
+                reasons[problem] = reasons.get(problem, 0) + 1
+            quarantined.append({**fixed, "_reasons": problems})
+            continue
+        kept.append(fixed)
+    return kept, quarantined, reasons
+
+
+def _write_quarantine(target: Path, rows: list[dict]) -> int:
+    if not rows:
+        return 0
+    write_jsonl_atomic(target / "quarantine.ndjson", rows)
+    return len(rows)
+
+
+def _numeric_analysis(row: dict) -> dict[str, str]:
+    """Items without misconception tags still get a per-option note when numeric."""
+    options = [str(option) for option in row.get("options") or ()]
+    index = row.get("answer_index")
+    if len(options) != 4 or not isinstance(index, int) or not 0 <= index < 4:
+        return {}
+    try:
+        for option in options:
+            float(option.replace(",", "."))
+    except ValueError:
+        return {}
+    return {option: "javobga yaqin, lekin noto'g'ri qiymat"
+            for position, option in enumerate(options) if position != index}
+
+
 def _with_analysis(rows: list[dict]) -> list[dict]:
     """Attach `option text -> why it is wrong` so a wrong answer can be explained."""
     from itemgen.curriculum import distractor_analysis
@@ -203,6 +244,8 @@ def _with_analysis(rows: list[dict]) -> list[dict]:
         options = {str(option) for option in row.get("options") or ()}
         analysis = {text: reason for text, reason in distractor_analysis(row).items()
                     if text in options}
+        if not analysis:
+            analysis = _numeric_analysis(row)
         enriched.append({**row, "distractor_analysis": analysis} if analysis else row)
     return enriched
 
@@ -235,8 +278,10 @@ def export_bank(batch, out_dir: Path | None = None) -> dict:
     """
     target = Path(out_dir) if out_dir else batch_dir(batch) / "export"
     target.mkdir(parents=True, exist_ok=True)
+    candidates = load_candidates(batch)
+    cleaned, quarantined, reasons = _clean(candidates)
     grouped: dict[str, list[dict]] = {}
-    for row in load_candidates(batch):
+    for row in cleaned:
         grouped.setdefault(str(row.get("subject") or "noma-lum"), []).append(row)
     files: list[dict] = []
     total = 0
@@ -253,8 +298,11 @@ def export_bank(batch, out_dir: Path | None = None) -> dict:
         files.append({"subject": subject, "items": len(unique),
                       "duplicates_dropped": dropped,
                       "json": str(json_path), "jsonl": str(jsonl_path)})
+    quarantined_count = _write_quarantine(target, quarantined)
     index = {"batch": batch, "subjects": len(files), "items": total,
-             "duplicates_dropped": dropped_total, "created_at": now(), "files": files}
+             "duplicates_dropped": dropped_total, "quarantined": quarantined_count,
+             "quarantine_reasons": dict(sorted(reasons.items(), key=lambda kv: -kv[1])),
+             "created_at": now(), "files": files}
     write_json_atomic(target / "index.json", index)
     return {**index, "out_dir": str(target)}
 
@@ -269,8 +317,9 @@ def export_book_banks(batch, out_dir: Path | None = None) -> dict:
     """
     target = Path(out_dir) if out_dir else batch_dir(batch) / "export" / "banks"
     target.mkdir(parents=True, exist_ok=True)
+    cleaned, quarantined, reasons = _clean(load_candidates(batch))
     grouped: dict[str, list[dict]] = {}
-    for row in load_candidates(batch):
+    for row in cleaned:
         book = str((row.get("evidence") or {}).get("book") or "noma-lum")
         grouped.setdefault(book, []).append(row)
 
@@ -316,11 +365,134 @@ def export_book_banks(batch, out_dir: Path | None = None) -> dict:
         files.append({**entry, "path": str(path), "duplicates_dropped": dropped})
         total += len(unique)
 
+    quarantined_count = _write_quarantine(target, quarantined)
     manifest = {"batch": batch, "books": books, "count": total,
+                "quarantined": quarantined_count,
+                "quarantine_reasons": dict(sorted(reasons.items(), key=lambda kv: -kv[1])),
                 "created_at": now(), "layout": "books/<book>.ndjson.xz"}
     write_json_atomic(target / "manifest.json", manifest)
     return {"batch": batch, "books": len(books), "items": total,
-            "out_dir": str(target), "files": files}
+            "quarantined": quarantined_count, "out_dir": str(target), "files": files}
+
+
+PUBLISH_SOURCES = (
+    "batches/*/candidates/unit-*.jsonl",
+    "*/generated/items.jsonl",
+    "*/books/*/knowledge/quiz_items.jsonl",
+)
+PUBLISH_SKIP_PARTS = {"tarix", "batches"}
+
+
+def _publish_rows() -> Iterator[dict]:
+    """Every *question* row on disk, whatever shape its source used.
+
+    `books/*/knowledge/quiz_items.jsonl` also stores raw exercises (`kind:
+    task|prompt|caption`) with no options and no answer key — source material for
+    a generator, not something a student can be tested with. Those are skipped
+    here rather than reported as defects.
+    """
+    content = state_module.paths.CONTENT
+    for pattern in PUBLISH_SOURCES:
+        for path in sorted(content.glob(pattern)):
+            if not pattern.startswith("batches/"):
+                if set(path.relative_to(content).parts) & PUBLISH_SKIP_PARTS:
+                    continue
+            with path.open(encoding="utf-8", errors="replace") as handle:
+                for line in handle:
+                    line = line.strip()
+                    if not line:
+                        continue
+                    try:
+                        row = json.loads(line)
+                    except json.JSONDecodeError:
+                        continue
+                    if not isinstance(row, dict):
+                        continue
+                    if not (row.get("question") or row.get("text")):
+                        continue
+                    yield row
+
+
+def publish(out_dir: Path | None = None) -> dict:
+    """One clean, per-subject bank for the app: repaired, gated, deduplicated.
+
+    Reads every generated source (batch candidates, `generated/items.jsonl`,
+    book quizzes), applies the text repair and the readability gate, and writes
+    `<fan>.json`, `<fan>.jsonl`, `<fan>.ndjson.xz` plus `quarantine.ndjson` and
+    `index.json`. The source files are never modified.
+    """
+    from repair_bank import gate_row, repair_row
+
+    target = Path(out_dir) if out_dir else state_module.BATCHES / "published"
+    target.mkdir(parents=True, exist_ok=True)
+
+    kept: dict[str, list[dict]] = {}
+    seen: set[tuple[str, str]] = set()
+    quarantined: list[dict] = []
+    reasons: dict[str, int] = {}
+    read = repaired = 0
+
+    for row in _publish_rows():
+        read += 1
+        fixed, changes = repair_row(row)
+        if changes:
+            repaired += 1
+        problems = gate_row(fixed)
+        if problems:
+            for problem in problems:
+                reasons[problem] = reasons.get(problem, 0) + 1
+            quarantined.append({**fixed, "_reasons": problems})
+            continue
+        subject = str(fixed.get("subject") or "noma-lum")
+        text = str(fixed.get("question") or "").strip().casefold()
+        if (subject, text) in seen:
+            problems = ["duplicate_question"]
+            reasons["duplicate_question"] = reasons.get("duplicate_question", 0) + 1
+            quarantined.append({**fixed, "_reasons": problems})
+            continue
+        seen.add((subject, text))
+        kept.setdefault(subject, []).append(fixed)
+
+    files: list[dict] = []
+    total = 0
+    for subject, rows in sorted(kept.items()):
+        rows.sort(key=_sort_key)
+        rows = _with_analysis(rows)
+        write_json_atomic(target / f"{subject}.json", rows)
+        write_jsonl_atomic(target / f"{subject}.jsonl", rows)
+        archive = target / f"{subject}.ndjson.xz"
+        write_xz_shard_for_publish(archive, rows)
+        total += len(rows)
+        files.append({"subject": subject, "items": len(rows),
+                      "archive_bytes": archive.stat().st_size})
+
+    if quarantined:
+        write_jsonl_atomic(target / "quarantine.ndjson", quarantined)
+    index = {"items": total, "subjects": len(files), "read": read,
+             "repaired": repaired, "quarantined": len(quarantined),
+             "quarantine_reasons": dict(sorted(reasons.items(), key=lambda kv: -kv[1])),
+             "created_at": now(), "out_dir": str(target), "files": files}
+    write_json_atomic(target / "index.json", index)
+    return index
+
+
+def write_xz_shard_for_publish(path: Path, rows: list[dict]) -> int:
+    """Publish archives are rebuilt on every run, so the write is plain atomic."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    handle = tempfile.NamedTemporaryFile("wb", dir=path.parent, prefix=path.name,
+                                         suffix=".tmp", delete=False)
+    written = 0
+    try:
+        with lzma.open(handle, "wt", encoding="utf-8", preset=6) as stream:
+            for row in rows:
+                stream.write(json.dumps(row, ensure_ascii=False) + "\n")
+                written += 1
+        handle.flush()
+        os.fsync(handle.fileno())
+    finally:
+        handle.close()
+    os.replace(handle.name, path)
+    return written
 
 
 def shard_summary(batch) -> dict[str, Any]:
@@ -338,4 +510,4 @@ def shard_summary(batch) -> dict[str, Any]:
 
 
 __all__ = ["export_bank", "export_book_banks", "group_key", "package", "pending_approved",
-           "release_payload", "shard_dir", "shard_summary", "shipped_keys"]
+           "publish", "release_payload", "shard_dir", "shard_summary", "shipped_keys"]

@@ -1,2 +1,4 @@
 telethon>=1.42,<2
 cryptg>=0.5,<1
+qrcode>=7.4,<9
+pillow>=10.0,<14.0

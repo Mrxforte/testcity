@@ -1,17 +1,20 @@
 """Solve DTM questions where the pattern is provable, and prove it by option match.
 
-No answer is written unless the independently computed number equals one printed
-option. A solver therefore does two jobs at once: it fills `answer`, and its
-match proves the pattern is implementable — the same pattern then becomes an
-infinite generator family.
+No answer is written unless an independently computed number equals exactly one
+printed option. A generic "the units fit, therefore the formula fits" solver was
+tried and removed: it matched F = m·g for every question that merely mentioned a
+mass, which is wrong more often than right. Only solvers that encode the whole
+question may answer.
 
 Answer metadata written per question:
 
-    answer: "B"                # matched option letter
-    answer_value: 60           # computed value
-    answer_method: "om_qonuni" # solver that produced it
-    answer_source: "computed"  # never "guessed"
-    answer_options_matched: 1  # must be exactly 1; ambiguity -> unresolved
+    answer: "B"                 # matched option letter
+    answer_value: 60            # computed value
+    answer_method: "om_qonuni"  # solver that produced it
+    answer_source: "computed"   # never "guessed"
+    answer_options_matched: 1   # exactly one; ambiguity -> unresolved
+
+Questions that no solver proves stay `answer = null` instead of being guessed.
 
 Usage:
     python content/tools/dtm_solve.py content/exams/dtm-2019 --subject fizika
@@ -22,6 +25,7 @@ import argparse
 import json
 import re
 import sys
+from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable
@@ -56,9 +60,7 @@ def parse_number(text: str) -> float | None:
         except ZeroDivisionError:
             return None
     number = NUM.fullmatch(raw)
-    if number:
-        return float(number.group(0).replace(",", "."))
-    return None
+    return float(number.group(0).replace(",", ".")) if number else None
 
 
 def option_values(options: list[str]) -> list[float | None]:
@@ -90,7 +92,8 @@ class Solution:
 Solver = Callable[[str, str], Solution | None]
 
 
-def _s_extraction_heat(text: str, topic: str) -> Solution | None:
+# Each solver encodes one complete question shape; none is guessed from units.
+def _s_isochoric_heat(text: str, topic: str) -> Solution | None:
     """Q = ΔU for an isochoric process."""
     if "izoxorik" not in text.lower():
         return None
@@ -99,7 +102,7 @@ def _s_extraction_heat(text: str, topic: str) -> Solution | None:
 
 
 def _s_jet_thrust(text: str, topic: str) -> Solution | None:
-    """F = (dm/dt)·v, answer in kN: 'har sekundda 12 kg gaz 3200 m/s ... tortish kuchi (kN)'."""
+    """F = (dm/dt)·v in kN: 'har sekundda 12 kg gaz 3200 m/s ... (kN)'."""
     if "har sekundda" not in text.lower() or "tezlik" not in text.lower():
         return None
     mass = _num(text, r"har sekundda\s+([\d.,]+)\s*kg")
@@ -107,13 +110,13 @@ def _s_jet_thrust(text: str, topic: str) -> Solution | None:
     if mass is None or speed is None:
         return None
     value = mass * speed
-    if "(kn)" in text.lower() or "kn)" in text.lower():
+    if "kn" in text.lower():
         value /= 1000
     return Solution(value, "reaktiv_tortish")
 
 
 def _s_lens_magnified_image(text: str, topic: str) -> Solution | None:
-    """Virtual, k-times magnified image of a converging lens: d = f(1-1/k), L = d(1+k)."""
+    """Virtual k-times magnified image: d = f(1-1/k), L = d(1+k)."""
     lowered = text.lower()
     if "linza" not in lowered or "mavhum tasvir" not in lowered:
         return None
@@ -126,7 +129,7 @@ def _s_lens_magnified_image(text: str, topic: str) -> Solution | None:
 
 
 def _s_harmonic_velocity(text: str, topic: str) -> Solution | None:
-    """v_max = A·ω from x = A·sin(k·t) — ω = k (coefficient of t)."""
+    """v_max = A·ω from x = A·sin(k·t)."""
     lowered = text.lower()
     if "garmonik tebranish" not in lowered or "maksimal tezlik" not in lowered:
         return None
@@ -135,21 +138,19 @@ def _s_harmonic_velocity(text: str, topic: str) -> Solution | None:
         return None
     coefficient = match.group(1).strip()
     if coefficient in ("", "π", "pi"):
-        omega = 3.141592653589793
-    else:
-        fraction = re.fullmatch(r"(π|pi)?\s*/?\s*(\d+)", coefficient)
-        if fraction:
-            omega = 3.141592653589793 / float(fraction.group(2))
-        else:
-            value = _num(coefficient, r"([\d.,]+)")
-            if value is None:
-                return None
-            omega = value * 3.141592653589793 if "π" in coefficient else value
-    return Solution(omega, "garmonik_v_max")
+        return Solution(3.141592653589793, "garmonik_v_max")
+    fraction = re.fullmatch(r"(π|pi)?\s*/?\s*(\d+)", coefficient)
+    if fraction:
+        return Solution(3.141592653589793 / float(fraction.group(2)), "garmonik_v_max")
+    value = _num(coefficient, r"([\d.,]+)")
+    if value is None:
+        return None
+    return Solution(value * 3.141592653589793 if "π" in coefficient else value,
+                    "garmonik_v_max")
 
 
 def _s_ohm(text: str, topic: str) -> Solution | None:
-    """U = I·R with I = q/t (time converted from minutes)."""
+    """U = (q/t)·R — charge, resistance and a time are all named."""
     lowered = text.lower()
     if "kuchlanish" not in lowered or "zaryad" not in lowered or "qarshilig" not in lowered:
         return None
@@ -164,7 +165,7 @@ def _s_ohm(text: str, topic: str) -> Solution | None:
 
 
 def _s_power(text: str, topic: str) -> Solution | None:
-    """P = U·I — kuchlanish (V) and tok kuchi (A) given."""
+    """P = U·I when both the voltage and the current are given."""
     lowered = text.lower()
     if "quvvat" not in lowered:
         return None
@@ -188,7 +189,7 @@ def _s_wave_length(text: str, topic: str) -> Solution | None:
 
 
 def _s_weight(text: str, topic: str) -> Solution | None:
-    """F = m·g."""
+    """F = m·g, and the question must name the weight force and g."""
     lowered = text.lower()
     if "og'irlik kuchi" not in lowered and "og‘irlik kuchi" not in lowered:
         return None
@@ -200,7 +201,7 @@ def _s_weight(text: str, topic: str) -> Solution | None:
 
 
 def _s_molar_volume(text: str, topic: str) -> Solution | None:
-    """V = n·M/ρ (litres) for 'necha hajmni (l)' questions."""
+    """V = n·M/ρ (litres) when mol, M and ρ are all printed."""
     lowered = text.lower()
     if "mol" not in lowered or "hajm" not in lowered:
         return None
@@ -212,8 +213,8 @@ def _s_molar_volume(text: str, topic: str) -> Solution | None:
     return Solution(moles * molar / density, "mol_hajm")
 
 
-def _s_density_mass(text: str, topic: str) -> Solution | None:
-    """ρ = m/V when mass (kg) and volume (m³) are given."""
+def _s_density(text: str, topic: str) -> Solution | None:
+    """ρ = m/V when mass (kg) and volume (m³) are both printed."""
     lowered = text.lower()
     if "zichlig" not in lowered or "hajm" not in lowered:
         return None
@@ -225,9 +226,9 @@ def _s_density_mass(text: str, topic: str) -> Solution | None:
 
 
 SOLVERS: dict[str, tuple[Solver, ...]] = {
-    "fizika": (_s_extraction_heat, _s_jet_thrust, _s_lens_magnified_image,
+    "fizika": (_s_isochoric_heat, _s_jet_thrust, _s_lens_magnified_image,
                _s_harmonic_velocity, _s_ohm, _s_power, _s_wave_length, _s_weight,
-               _s_molar_volume, _s_density_mass),
+               _s_molar_volume, _s_density),
 }
 
 
@@ -261,25 +262,12 @@ def solve_question(question: dict) -> dict | None:
     return None
 
 
-def solve_file(path: Path) -> dict:
-    payload = json.loads(path.read_text(encoding="utf-8"))
-    solved = 0
-    for row in payload.get("questions", []):
-        result = solve_question(row)
-        if result:
-            row.update(result)
-            solved += 1
-    payload["answered"] = solved
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
-    return payload
-
-
 def run(folder: Path, subject: str = "") -> dict:
     total = solved = 0
-    methods: dict[str, int] = {}
-    by_topic: dict[str, int] = {}
+    methods: Counter[str] = Counter()
+    by_topic: Counter[str] = Counter()
     for path in sorted(folder.rglob("*.json")):
-        if path.name in ("index.json",) or "by-topic" in path.parts or "by-direction" in path.parts:
+        if path.name == "index.json" or "by-topic" in path.parts or "by-direction" in path.parts:
             continue
         payload = json.loads(path.read_text(encoding="utf-8"))
         if subject and payload.get("subject") != subject:
@@ -291,17 +279,16 @@ def run(folder: Path, subject: str = "") -> dict:
                 continue
             row.update(result)
             solved += 1
-            methods[result["answer_method"]] = methods.get(result["answer_method"], 0) + 1
-            by_topic[row.get("topic", "")] = by_topic.get(row.get("topic", ""), 0) + 1
+            methods[result["answer_method"]] += 1
+            by_topic[row.get("topic", "")] += 1
         payload["answered"] = sum(1 for row in payload["questions"] if row.get("answer"))
         path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
-    return {"questions": total, "solved": solved, "methods": methods, "by_topic": by_topic}
+    return {"questions": total, "solved": solved, "methods": dict(methods),
+            "by_topic": dict(by_topic)}
 
 
 def regroup(folder: Path) -> dict:
     """Rebuild by-topic/by-direction files and the `answered` counter after solving."""
-    from collections import Counter
-
     from dtm_ingest import _write_group
 
     index_path = folder / "index.json"

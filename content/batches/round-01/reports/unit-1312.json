@@ -1,0 +1,34 @@
+{
+ "batch": "1",
+ "unit": 1312,
+ "round": 31,
+ "subject": "fizika",
+ "algorithm": "fizika-7-05",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 111,
+ "rejected": 889,
+ "new_keys": 111,
+ "reasons": {
+  "duplicate-key": 31,
+  "duplicate-text": 858
+ },
+ "topics": [
+  "Mexanik ish"
+ ],
+ "books": [
+  "7-sinf_Fizika"
+ ],
+ "directions": {
+  "CALCULATION": 111
+ },
+ "gap": false,
+ "duration_s": 7.3,
+ "created_at": "2026-11-29T18:33:04+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1312.jsonl",
+  "rejected": "round-01\\rejected\\unit-1312.jsonl",
+  "report": "round-01\\reports\\unit-1312.json"
+ }
+}

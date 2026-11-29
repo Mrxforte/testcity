@@ -1,0 +1,28 @@
+{
+ "batch": "1",
+ "unit": 1858,
+ "round": 44,
+ "subject": "fizika",
+ "algorithm": "fizika-7-05",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 0,
+ "rejected": 1000,
+ "new_keys": 0,
+ "reasons": {
+  "duplicate-key": 52,
+  "duplicate-text": 948
+ },
+ "topics": [],
+ "books": [],
+ "directions": {},
+ "gap": true,
+ "duration_s": 6.5,
+ "created_at": "2026-11-29T19:21:01+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1858.jsonl",
+  "rejected": "round-01\\rejected\\unit-1858.jsonl",
+  "report": "round-01\\reports\\unit-1858.json"
+ }
+}

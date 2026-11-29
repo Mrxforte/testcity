@@ -1,0 +1,6133 @@
+{
+ "schema_version": 1,
+ "description": "Qaysi kitob ishlangan: bosqichlar, sonlar, fingerprint. Yangi kitob qo'shilsa, --update bilan shu faylga qo'shiladi.",
+ "stages": [
+  "source",
+  "topics",
+  "structure",
+  "facts",
+  "knowledge"
+ ],
+ "updated_at": "2026-11-29T21:38:14+00:00",
+ "totals": {
+  "books": 219,
+  "processed": 197,
+  "partial": 22,
+  "missing": 0,
+  "pdf_only": 0,
+  "published_items": 115407
+ },
+ "content_digest": "5c652af0818bb36d3b38ef6b90e065265756630dd2b4be9199fa3193b3ea94a7",
+ "books": {
+  "adabiyot/10-sinf-adabiyot-1-qism": {
+   "id": "adabiyot/10-sinf-adabiyot-1-qism",
+   "subject": "adabiyot",
+   "book": "10-sinf-adabiyot-1-qism",
+   "grade": 10,
+   "path": "content/adabiyot/books/10-sinf-adabiyot-1-qism",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 17,
+    "facts": 178,
+    "quiz_items": 55,
+    "entities": 193,
+    "published_items": 8
+   },
+   "source_sha256": "a60a31cce1d02607eff44cd02e4bba5fbd49f58367e8e87e83aa52e1bd50633e",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "adabiyot/10-sinf-adabiyot-2-qism": {
+   "id": "adabiyot/10-sinf-adabiyot-2-qism",
+   "subject": "adabiyot",
+   "book": "10-sinf-adabiyot-2-qism",
+   "grade": 10,
+   "path": "content/adabiyot/books/10-sinf-adabiyot-2-qism",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 23,
+    "facts": 192,
+    "quiz_items": 87,
+    "entities": 213,
+    "published_items": 3
+   },
+   "source_sha256": "221000591fe534ff8ba785c77d995ed2a14b13899ae0f4e46ec51baf89f9ebc7",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "adabiyot/11-sinf-adabiyot": {
+   "id": "adabiyot/11-sinf-adabiyot",
+   "subject": "adabiyot",
+   "book": "11-sinf-adabiyot",
+   "grade": 11,
+   "path": "content/adabiyot/books/11-sinf-adabiyot",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 25,
+    "facts": 351,
+    "quiz_items": 212,
+    "entities": 350,
+    "published_items": 5
+   },
+   "source_sha256": "f062aea22f34090c04598d3abd1558f9e75c440edcbe8a23dd825e83de1a1f21",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "adabiyot/5-sinf-adabiyot": {
+   "id": "adabiyot/5-sinf-adabiyot",
+   "subject": "adabiyot",
+   "book": "5-sinf-adabiyot",
+   "grade": 5,
+   "path": "content/adabiyot/books/5-sinf-adabiyot",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 11,
+    "chunks": 58,
+    "facts": 332,
+    "quiz_items": 17,
+    "entities": 376,
+    "published_items": 2
+   },
+   "source_sha256": "f39627ff33bdc65ffd3028e63b1ccbc115fad86493c61c2287b807c4edb2af7e",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "adabiyot/6-sinf-adabiyot-1-qism": {
+   "id": "adabiyot/6-sinf-adabiyot-1-qism",
+   "subject": "adabiyot",
+   "book": "6-sinf-adabiyot-1-qism",
+   "grade": 6,
+   "path": "content/adabiyot/books/6-sinf-adabiyot-1-qism",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 16,
+    "facts": 166,
+    "quiz_items": 10,
+    "entities": 179,
+    "published_items": 2
+   },
+   "source_sha256": "91e11b0050db96342d2def87c0ecf6819602b2fc39a380e090c207291da4395f",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "adabiyot/6-sinf-adabiyot-2-qism": {
+   "id": "adabiyot/6-sinf-adabiyot-2-qism",
+   "subject": "adabiyot",
+   "book": "6-sinf-adabiyot-2-qism",
+   "grade": 6,
+   "path": "content/adabiyot/books/6-sinf-adabiyot-2-qism",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 29,
+    "facts": 163,
+    "quiz_items": 6,
+    "entities": 187,
+    "published_items": 4
+   },
+   "source_sha256": "96adac11dd8e2b7aa38f778c6999243fc3feb19dbe5d98efcaa67d820479a030",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "adabiyot/7-sinf-adabiyot": {
+   "id": "adabiyot/7-sinf-adabiyot",
+   "subject": "adabiyot",
+   "book": "7-sinf-adabiyot",
+   "grade": 7,
+   "path": "content/adabiyot/books/7-sinf-adabiyot",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 48,
+    "facts": 317,
+    "quiz_items": 0,
+    "entities": 362,
+    "published_items": 5
+   },
+   "source_sha256": "68b148226ae317c4832b90dacde58829c05bbef8b1525c0a98b3b097a0c88797",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "adabiyot/8-sinf-adabiyot": {
+   "id": "adabiyot/8-sinf-adabiyot",
+   "subject": "adabiyot",
+   "book": "8-sinf-adabiyot",
+   "grade": 8,
+   "path": "content/adabiyot/books/8-sinf-adabiyot",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 26,
+    "facts": 490,
+    "quiz_items": 174,
+    "entities": 513,
+    "published_items": 12
+   },
+   "source_sha256": "ce22a539490e7d547fbb10030721a9cf841ecdc2f3efd85fbeb697041389f347",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "adabiyot/9-sinf-adabiyot": {
+   "id": "adabiyot/9-sinf-adabiyot",
+   "subject": "adabiyot",
+   "book": "9-sinf-adabiyot",
+   "grade": 9,
+   "path": "content/adabiyot/books/9-sinf-adabiyot",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 23,
+    "chunks": 37,
+    "facts": 660,
+    "quiz_items": 315,
+    "entities": 693,
+    "published_items": 6
+   },
+   "source_sha256": "7aeb8517d886e574a089ff9987fc552af7764e19e3be27a7958431ac83d6efc2",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "adabiyot/adabiyot-11-sinf-2-qism": {
+   "id": "adabiyot/adabiyot-11-sinf-2-qism",
+   "subject": "adabiyot",
+   "book": "adabiyot-11-sinf-2-qism",
+   "grade": 11,
+   "path": "content/adabiyot/books/adabiyot-11-sinf-2-qism",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 6,
+    "facts": 220,
+    "quiz_items": 88,
+    "entities": 224,
+    "published_items": 5
+   },
+   "source_sha256": "baead43b685989492255f96abeace683e81abb369dd869cc97b91ba7bd9d6b23",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "astronomiya/11-sinf-astronomiya": {
+   "id": "astronomiya/11-sinf-astronomiya",
+   "subject": "astronomiya",
+   "book": "11-sinf-astronomiya",
+   "grade": 11,
+   "path": "content/astronomiya/books/11-sinf-astronomiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 22,
+    "chunks": 22,
+    "facts": 952,
+    "quiz_items": 471,
+    "entities": 270,
+    "published_items": 6947
+   },
+   "source_sha256": "bd9661e0311ffa835e655b43016d35117972c24536809f63f1baf2c84a2d4d8a",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "biologiya/10-sinf-biologiya": {
+   "id": "biologiya/10-sinf-biologiya",
+   "subject": "biologiya",
+   "book": "10-sinf-biologiya",
+   "grade": 10,
+   "path": "content/biologiya/books/10-sinf-biologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 58,
+    "chunks": 61,
+    "facts": 1190,
+    "quiz_items": 365,
+    "entities": 657,
+    "published_items": 2200
+   },
+   "source_sha256": "ab69a6062b96c28d7963bae95e92005760b9b76b6a3eb0bedc9ff2b04d2130d0",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "biologiya/11-sinf-biologiya": {
+   "id": "biologiya/11-sinf-biologiya",
+   "subject": "biologiya",
+   "book": "11-sinf-biologiya",
+   "grade": 11,
+   "path": "content/biologiya/books/11-sinf-biologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 44,
+    "chunks": 46,
+    "facts": 272,
+    "quiz_items": 49,
+    "entities": 240,
+    "published_items": 4172
+   },
+   "source_sha256": "0b615b84c9c0e6851f64244d0fa452c70cf6b02196a0400d46e6c28b5dd38193",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "biologiya/5-sinf-biologiya": {
+   "id": "biologiya/5-sinf-biologiya",
+   "subject": "biologiya",
+   "book": "5-sinf-biologiya",
+   "grade": 5,
+   "path": "content/biologiya/books/5-sinf-biologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 18,
+    "chunks": 17,
+    "facts": 163,
+    "quiz_items": 47,
+    "entities": 156,
+    "published_items": 0
+   },
+   "source_sha256": "e9caaabb6a66dcf0c0d5cd54d27947924c75e1f905e8c0ecf12cc3bfe5655a0e",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "biologiya/6-sinf-botanika": {
+   "id": "biologiya/6-sinf-botanika",
+   "subject": "biologiya",
+   "book": "6-sinf-botanika",
+   "grade": 6,
+   "path": "content/biologiya/books/6-sinf-botanika",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 118,
+    "facts": 285,
+    "quiz_items": 44,
+    "entities": 211,
+    "published_items": 0
+   },
+   "source_sha256": "e14ae9569765c5ff5573dafc6cc4a6ad218bcf9feeeebf4eae915e6692eef383",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "biologiya/8-sinf-odam-va-uning-salomatligi": {
+   "id": "biologiya/8-sinf-odam-va-uning-salomatligi",
+   "subject": "biologiya",
+   "book": "8-sinf-odam-va-uning-salomatligi",
+   "grade": 8,
+   "path": "content/biologiya/books/8-sinf-odam-va-uning-salomatligi",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 140,
+    "facts": 405,
+    "quiz_items": 30,
+    "entities": 228,
+    "published_items": 0
+   },
+   "source_sha256": "c56da84e77869182fcf0ede53d56198fc3f9da863fd60302cb2c1556a48380fb",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "biologiya/9-sinf-biologiya": {
+   "id": "biologiya/9-sinf-biologiya",
+   "subject": "biologiya",
+   "book": "9-sinf-biologiya",
+   "grade": 9,
+   "path": "content/biologiya/books/9-sinf-biologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 67,
+    "chunks": 83,
+    "facts": 520,
+    "quiz_items": 14,
+    "entities": 303,
+    "published_items": 1230
+   },
+   "source_sha256": "bf7a0b3968219e22f389fb235f04475ea93015c033e1ec25822a34865d2ddd16",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "biologiya/biologiya-7-sinf": {
+   "id": "biologiya/biologiya-7-sinf",
+   "subject": "biologiya",
+   "book": "biologiya-7-sinf",
+   "grade": 7,
+   "path": "content/biologiya/books/biologiya-7-sinf",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 59,
+    "chunks": 93,
+    "facts": 300,
+    "quiz_items": 72,
+    "entities": 267,
+    "published_items": 0
+   },
+   "source_sha256": "c7be017af0b32f9380088e9ca823758f7633c4d015464c361fd6b912069609cf",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "chaqiruv-tayyorgarligi/10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik": {
+   "id": "chaqiruv-tayyorgarligi/10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+   "subject": "chaqiruv-tayyorgarligi",
+   "book": "10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+   "grade": 10,
+   "path": "content/chaqiruv-tayyorgarligi/books/10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 479,
+    "quiz_items": 282,
+    "entities": 161,
+    "published_items": 25
+   },
+   "source_sha256": "3f6640ab4b6fa0343c276d12a1cdb3c5630e7f122e7893d01daba02ed677b1f8",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "chaqiruv-tayyorgarligi/10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik-2017-1nashr": {
+   "id": "chaqiruv-tayyorgarligi/10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik-2017-1nashr",
+   "subject": "chaqiruv-tayyorgarligi",
+   "book": "10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik-2017-1nashr",
+   "grade": 10,
+   "path": "content/chaqiruv-tayyorgarligi/books/10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik-2017-1nashr",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 24,
+    "chunks": 24,
+    "facts": 674,
+    "quiz_items": 375,
+    "entities": 212,
+    "published_items": 40
+   },
+   "source_sha256": "6b2e1d32fb85686ff4a20d2d94d093c08d266232a468ccfd688f4f41c7d8212c",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "chaqiruv-tayyorgarligi/11-sinf-chaquvga-qadar-boshlangich-tayyorgarlik": {
+   "id": "chaqiruv-tayyorgarligi/11-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+   "subject": "chaqiruv-tayyorgarligi",
+   "book": "11-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+   "grade": 11,
+   "path": "content/chaqiruv-tayyorgarligi/books/11-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 25,
+    "chunks": 25,
+    "facts": 257,
+    "quiz_items": 126,
+    "entities": 123,
+    "published_items": 15
+   },
+   "source_sha256": "a8052ffdfc2edae1c01fd7988d0453eeff9a7814c283f14fc9238bfb0ece8619",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "chizmachilik/8-sinf-chizmachilik": {
+   "id": "chizmachilik/8-sinf-chizmachilik",
+   "subject": "chizmachilik",
+   "book": "8-sinf-chizmachilik",
+   "grade": 8,
+   "path": "content/chizmachilik/books/8-sinf-chizmachilik",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 12,
+    "chunks": 12,
+    "facts": 1031,
+    "quiz_items": 743,
+    "entities": 114,
+    "published_items": 37
+   },
+   "source_sha256": "1614a81aae57fc884086cd9a16fd3cc49c7ab183c235ad60f23c779c9a1538a2",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "chizmachilik/9-sinf-chizmachilik": {
+   "id": "chizmachilik/9-sinf-chizmachilik",
+   "subject": "chizmachilik",
+   "book": "9-sinf-chizmachilik",
+   "grade": 9,
+   "path": "content/chizmachilik/books/9-sinf-chizmachilik",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 14,
+    "chunks": 14,
+    "facts": 817,
+    "quiz_items": 639,
+    "entities": 95,
+    "published_items": 26
+   },
+   "source_sha256": "ffedccf7894c967681cd9f9dacc285866402c3fa3f5d033cbb58f2a6e8333913",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "dunyo-dinlari-tarixi/10-sinf-dunyo-dinlari-tarixi": {
+   "id": "dunyo-dinlari-tarixi/10-sinf-dunyo-dinlari-tarixi",
+   "subject": "dunyo-dinlari-tarixi",
+   "book": "10-sinf-dunyo-dinlari-tarixi",
+   "grade": 10,
+   "path": "content/dunyo-dinlari-tarixi/books/10-sinf-dunyo-dinlari-tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 18,
+    "chunks": 18,
+    "facts": 635,
+    "quiz_items": 247,
+    "entities": 121,
+    "published_items": 17
+   },
+   "source_sha256": "7aba993e1cbb232f4d3b9e227ffcadab2d4f37ae6f8b2354017cb0b26d101f5a",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "dunyo-dinlari-tarixi/11-sinf-dunyo-dinlari-tarixi": {
+   "id": "dunyo-dinlari-tarixi/11-sinf-dunyo-dinlari-tarixi",
+   "subject": "dunyo-dinlari-tarixi",
+   "book": "11-sinf-dunyo-dinlari-tarixi",
+   "grade": 11,
+   "path": "content/dunyo-dinlari-tarixi/books/11-sinf-dunyo-dinlari-tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 18,
+    "chunks": 18,
+    "facts": 552,
+    "quiz_items": 151,
+    "entities": 116,
+    "published_items": 10
+   },
+   "source_sha256": "ecb07f122328e2fddcef87431a45b5317f93f48898475e28e50e8914005aff9d",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fizika/10-sinf_Fizika": {
+   "id": "fizika/10-sinf_Fizika",
+   "subject": "fizika",
+   "book": "10-sinf_Fizika",
+   "grade": 10,
+   "path": "content/fizika/books/10-sinf_Fizika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 45,
+    "chunks": 45,
+    "facts": 441,
+    "quiz_items": 114,
+    "entities": 316,
+    "published_items": 0
+   },
+   "source_sha256": "0a8efd04587dfc9fa1d62fbbd509de264df7f498078a203c46c438a427b704a8",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fizika/11-sinf_Fizika": {
+   "id": "fizika/11-sinf_Fizika",
+   "subject": "fizika",
+   "book": "11-sinf_Fizika",
+   "grade": 11,
+   "path": "content/fizika/books/11-sinf_Fizika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 45,
+    "chunks": 45,
+    "facts": 628,
+    "quiz_items": 133,
+    "entities": 378,
+    "published_items": 0
+   },
+   "source_sha256": "fa5754ed646c84ef6eccab217a855ca0e2cdecabdb527c412d2002d6e43889f6",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fizika/6-sinf-fizika-afudm": {
+   "id": "fizika/6-sinf-fizika-afudm",
+   "subject": "fizika",
+   "book": "6-sinf-fizika-afudm",
+   "grade": 6,
+   "path": "content/fizika/books/6-sinf-fizika-afudm",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 64,
+    "chunks": 64,
+    "facts": 495,
+    "quiz_items": 174,
+    "entities": 258,
+    "published_items": 0
+   },
+   "source_sha256": "5bf6207b13a2b889afc40514c2a6a790cc72f9f002478d66e08e039e21a35651",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fizika/6-sinf_Fizika": {
+   "id": "fizika/6-sinf_Fizika",
+   "subject": "fizika",
+   "book": "6-sinf_Fizika",
+   "grade": 6,
+   "path": "content/fizika/books/6-sinf_Fizika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 53,
+    "chunks": 53,
+    "facts": 417,
+    "quiz_items": 123,
+    "entities": 240,
+    "published_items": 0
+   },
+   "source_sha256": "6dfa934012f77917f7eecf75a676af5e4140ed6511808007deb110d362ac1f39",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fizika/7-sinf_Fizika": {
+   "id": "fizika/7-sinf_Fizika",
+   "subject": "fizika",
+   "book": "7-sinf_Fizika",
+   "grade": 7,
+   "path": "content/fizika/books/7-sinf_Fizika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 35,
+    "chunks": 35,
+    "facts": 388,
+    "quiz_items": 85,
+    "entities": 285,
+    "published_items": 21253
+   },
+   "source_sha256": "9179ef04f724caa197479bb03e4dfa5f5d273b280978ec5db0731c9fde38381c",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fizika/8-sinf_Fizika": {
+   "id": "fizika/8-sinf_Fizika",
+   "subject": "fizika",
+   "book": "8-sinf_Fizika",
+   "grade": 8,
+   "path": "content/fizika/books/8-sinf_Fizika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 54,
+    "chunks": 54,
+    "facts": 583,
+    "quiz_items": 215,
+    "entities": 302,
+    "published_items": 4699
+   },
+   "source_sha256": "056b754d046779ef362bf4a736a6e063de7d3c2c3394d6c256df7712470c74a4",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fizika/9-sinf_Fizika": {
+   "id": "fizika/9-sinf_Fizika",
+   "subject": "fizika",
+   "book": "9-sinf_Fizika",
+   "grade": 9,
+   "path": "content/fizika/books/9-sinf_Fizika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 54,
+    "chunks": 54,
+    "facts": 587,
+    "quiz_items": 158,
+    "entities": 386,
+    "published_items": 0
+   },
+   "source_sha256": "7b6a4c6e048acb0abc1a120f17ce3d4eaadfcd1cdbee2420c161745bfa0dcaf3",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/1-sinf-fransuz-tili": {
+   "id": "fransuz-tili/1-sinf-fransuz-tili",
+   "subject": "fransuz-tili",
+   "book": "1-sinf-fransuz-tili",
+   "grade": 1,
+   "path": "content/fransuz-tili/books/1-sinf-fransuz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 13,
+    "chunks": 13,
+    "facts": 94,
+    "quiz_items": 4,
+    "entities": 94,
+    "published_items": 0
+   },
+   "source_sha256": "8fe5cf08122eab8a569979ad54aecb286130d8f2ffa3120cfb284edb5d6cefc6",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/10-sinf-fransuz-tili": {
+   "id": "fransuz-tili/10-sinf-fransuz-tili",
+   "subject": "fransuz-tili",
+   "book": "10-sinf-fransuz-tili",
+   "grade": 10,
+   "path": "content/fransuz-tili/books/10-sinf-fransuz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 28,
+    "chunks": 28,
+    "facts": 1747,
+    "quiz_items": 600,
+    "entities": 1699,
+    "published_items": 0
+   },
+   "source_sha256": "132c771c41223ceea8906e07ee55ca5101f839d41156eb94b8f70fe107b287e1",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/11-sinf-fransuz-tili": {
+   "id": "fransuz-tili/11-sinf-fransuz-tili",
+   "subject": "fransuz-tili",
+   "book": "11-sinf-fransuz-tili",
+   "grade": 11,
+   "path": "content/fransuz-tili/books/11-sinf-fransuz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 28,
+    "chunks": 28,
+    "facts": 1789,
+    "quiz_items": 364,
+    "entities": 1663,
+    "published_items": 0
+   },
+   "source_sha256": "2df73f0decd190a6da34eab6405a095d354a40df9b7d4d14099c352b9dae8d62",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/2-sinf-fransuz-tili-daftar": {
+   "id": "fransuz-tili/2-sinf-fransuz-tili-daftar",
+   "subject": "fransuz-tili",
+   "book": "2-sinf-fransuz-tili-daftar",
+   "grade": 2,
+   "path": "content/fransuz-tili/books/2-sinf-fransuz-tili-daftar",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 10,
+    "chunks": 10,
+    "facts": 231,
+    "quiz_items": 46,
+    "entities": 203,
+    "published_items": 0
+   },
+   "source_sha256": "1becb307059f9adf5c0d9e3f8b7ffc5fb955fe213f66298b3d8f84988da38701",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/3-sinf-fransuz-tili": {
+   "id": "fransuz-tili/3-sinf-fransuz-tili",
+   "subject": "fransuz-tili",
+   "book": "3-sinf-fransuz-tili",
+   "grade": 3,
+   "path": "content/fransuz-tili/books/3-sinf-fransuz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 543,
+    "quiz_items": 47,
+    "entities": 374,
+    "published_items": 0
+   },
+   "source_sha256": "c8618f758c48584fb6939fca9ebf1fc8c69e0e0b157f7f300e11cea2c214ddbb",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/3-sinf-fransuz-tili-daftar": {
+   "id": "fransuz-tili/3-sinf-fransuz-tili-daftar",
+   "subject": "fransuz-tili",
+   "book": "3-sinf-fransuz-tili-daftar",
+   "grade": 3,
+   "path": "content/fransuz-tili/books/3-sinf-fransuz-tili-daftar",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 10,
+    "chunks": 10,
+    "facts": 312,
+    "quiz_items": 105,
+    "entities": 185,
+    "published_items": 0
+   },
+   "source_sha256": "7d2e55bca1be82aed0b8c2450aa13b4aa06ae44be421f76d8561d80b2aeae8a7",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/4-sinf-fransuz-tili": {
+   "id": "fransuz-tili/4-sinf-fransuz-tili",
+   "subject": "fransuz-tili",
+   "book": "4-sinf-fransuz-tili",
+   "grade": 4,
+   "path": "content/fransuz-tili/books/4-sinf-fransuz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 11,
+    "chunks": 11,
+    "facts": 424,
+    "quiz_items": 170,
+    "entities": 386,
+    "published_items": 0
+   },
+   "source_sha256": "04b9b833253f243d0e3ea197f86a9740120a9eac08d1f9df0bf595fc6cecb208",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/5-sinf-fransuz-tili": {
+   "id": "fransuz-tili/5-sinf-fransuz-tili",
+   "subject": "fransuz-tili",
+   "book": "5-sinf-fransuz-tili",
+   "grade": 5,
+   "path": "content/fransuz-tili/books/5-sinf-fransuz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 216,
+    "quiz_items": 9,
+    "entities": 218,
+    "published_items": 0
+   },
+   "source_sha256": "95730eca0bf487c7dd4567f87ec163ca1e0b28eef4bd0310fd9f0ac5746baf5a",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/5-sinf-fransuz-tili-daftar": {
+   "id": "fransuz-tili/5-sinf-fransuz-tili-daftar",
+   "subject": "fransuz-tili",
+   "book": "5-sinf-fransuz-tili-daftar",
+   "grade": 5,
+   "path": "content/fransuz-tili/books/5-sinf-fransuz-tili-daftar",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 219,
+    "quiz_items": 9,
+    "entities": 221,
+    "published_items": 0
+   },
+   "source_sha256": "523e4dcc17d3a7290b361fbded14637b78b2c821b682b9a9f5b1f54a3d8a3abd",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/5-sinf-fransuz-tili-metodika": {
+   "id": "fransuz-tili/5-sinf-fransuz-tili-metodika",
+   "subject": "fransuz-tili",
+   "book": "5-sinf-fransuz-tili-metodika",
+   "grade": 5,
+   "path": "content/fransuz-tili/books/5-sinf-fransuz-tili-metodika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 2107,
+    "quiz_items": 1082,
+    "entities": 1615,
+    "published_items": 0
+   },
+   "source_sha256": "aaab08ca91500e0479659368b92381ff18cc4bf6ffdc7011b27f70f2dfa0d6fa",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/6-sinf-fransuz-tili": {
+   "id": "fransuz-tili/6-sinf-fransuz-tili",
+   "subject": "fransuz-tili",
+   "book": "6-sinf-fransuz-tili",
+   "grade": 6,
+   "path": "content/fransuz-tili/books/6-sinf-fransuz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 21,
+    "chunks": 21,
+    "facts": 1448,
+    "quiz_items": 363,
+    "entities": 1204,
+    "published_items": 0
+   },
+   "source_sha256": "48e15cbc92321c47626b8800c60ecb2b1547de3cfa0555baf7a33702ce0ea9f5",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/6-sinf-fransuz-tili-metodika": {
+   "id": "fransuz-tili/6-sinf-fransuz-tili-metodika",
+   "subject": "fransuz-tili",
+   "book": "6-sinf-fransuz-tili-metodika",
+   "grade": 6,
+   "path": "content/fransuz-tili/books/6-sinf-fransuz-tili-metodika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 24,
+    "chunks": 24,
+    "facts": 1064,
+    "quiz_items": 34,
+    "entities": 842,
+    "published_items": 0
+   },
+   "source_sha256": "5750198b892bc771d361c798d756006d8c754b654c290a36811432b9c7fe3337",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/7-sinf-fransuz-tili": {
+   "id": "fransuz-tili/7-sinf-fransuz-tili",
+   "subject": "fransuz-tili",
+   "book": "7-sinf-fransuz-tili",
+   "grade": 7,
+   "path": "content/fransuz-tili/books/7-sinf-fransuz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 2057,
+    "quiz_items": 718,
+    "entities": 1532,
+    "published_items": 0
+   },
+   "source_sha256": "26883ab9e8844c5462c40b47d7ffac809fd1892e8f3bfae824fb0022c810e6f0",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/8-sinf-fransuz-tili": {
+   "id": "fransuz-tili/8-sinf-fransuz-tili",
+   "subject": "fransuz-tili",
+   "book": "8-sinf-fransuz-tili",
+   "grade": 8,
+   "path": "content/fransuz-tili/books/8-sinf-fransuz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 1755,
+    "quiz_items": 604,
+    "entities": 1586,
+    "published_items": 0
+   },
+   "source_sha256": "df63b3770fb4dbdbfe235e02a43208b7b06991fc8ef3d1c320b5aa2ceb618a0e",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "fransuz-tili/9-sinf-fransuz-tili": {
+   "id": "fransuz-tili/9-sinf-fransuz-tili",
+   "subject": "fransuz-tili",
+   "book": "9-sinf-fransuz-tili",
+   "grade": 9,
+   "path": "content/fransuz-tili/books/9-sinf-fransuz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 2535,
+    "quiz_items": 793,
+    "entities": 2251,
+    "published_items": 0
+   },
+   "source_sha256": "d32ac1e214331d65ad194b1151576b15a170816371203ceac3ea338b9c632e0d",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "geografiya/10-sinf-geografiya": {
+   "id": "geografiya/10-sinf-geografiya",
+   "subject": "geografiya",
+   "book": "10-sinf-geografiya",
+   "grade": 10,
+   "path": "content/geografiya/books/10-sinf-geografiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 34,
+    "chunks": 36,
+    "facts": 512,
+    "quiz_items": 94,
+    "entities": 530,
+    "published_items": 0
+   },
+   "source_sha256": "c6a51bfde376a0e5a93c8c9b538989f1760acef5a8fb414e6068c9932fa03ee6",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "geografiya/5-sinf-geografiya": {
+   "id": "geografiya/5-sinf-geografiya",
+   "subject": "geografiya",
+   "book": "5-sinf-geografiya",
+   "grade": 5,
+   "path": "content/geografiya/books/5-sinf-geografiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 3,
+    "chunks": 29,
+    "facts": 327,
+    "quiz_items": 70,
+    "entities": 348,
+    "published_items": 5724
+   },
+   "source_sha256": "66eed549c93eeb08534fcd66b14355ae86065c6628ecd5effd86af91aca676c5",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "geografiya/6-sinf-geografiya": {
+   "id": "geografiya/6-sinf-geografiya",
+   "subject": "geografiya",
+   "book": "6-sinf-geografiya",
+   "grade": 6,
+   "path": "content/geografiya/books/6-sinf-geografiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 64,
+    "chunks": 70,
+    "facts": 564,
+    "quiz_items": 151,
+    "entities": 587,
+    "published_items": 3128
+   },
+   "source_sha256": "eec3057a8834cca39a6274c9ec12fd04971b5d097c1352a9aa10ef768c9f74f9",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "geografiya/7-sinf-geografiya": {
+   "id": "geografiya/7-sinf-geografiya",
+   "subject": "geografiya",
+   "book": "7-sinf-geografiya",
+   "grade": 7,
+   "path": "content/geografiya/books/7-sinf-geografiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 68,
+    "chunks": 75,
+    "facts": 576,
+    "quiz_items": 221,
+    "entities": 591,
+    "published_items": 827
+   },
+   "source_sha256": "1af3a096bbb32ed67bd24ca9b10be4de3cb9943ac1ec85f709c44c0758daaa88",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "geografiya/8-sinf-ijtimoiy-iqtisodiy-geografiya": {
+   "id": "geografiya/8-sinf-ijtimoiy-iqtisodiy-geografiya",
+   "subject": "geografiya",
+   "book": "8-sinf-ijtimoiy-iqtisodiy-geografiya",
+   "grade": 8,
+   "path": "content/geografiya/books/8-sinf-ijtimoiy-iqtisodiy-geografiya",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 42,
+    "facts": 561,
+    "quiz_items": 185,
+    "entities": 589,
+    "published_items": 0
+   },
+   "source_sha256": "a309e249eef2399be749f62255d163995acd2467cd8ba7bf364dcbe41bfe9333",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "geografiya/9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi": {
+   "id": "geografiya/9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi",
+   "subject": "geografiya",
+   "book": "9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi",
+   "grade": 9,
+   "path": "content/geografiya/books/9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 60,
+    "chunks": 61,
+    "facts": 1104,
+    "quiz_items": 163,
+    "entities": 1036,
+    "published_items": 0
+   },
+   "source_sha256": "d75b1ccab2b7edcbae3f5017908cf77963e57e187bd06ebc4ed3efe118cb7ea8",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "huquq/10-sinf-davlat-va-huquq": {
+   "id": "huquq/10-sinf-davlat-va-huquq",
+   "subject": "huquq",
+   "book": "10-sinf-davlat-va-huquq",
+   "grade": 10,
+   "path": "content/huquq/books/10-sinf-davlat-va-huquq",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 18,
+    "chunks": 18,
+    "facts": 697,
+    "quiz_items": 224,
+    "entities": 139,
+    "published_items": 10
+   },
+   "source_sha256": "c43ac7e30a2085b7045f4db604a42a1844ee9d1fc9a7fcc9dae7578f56b3ec04",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "huquq/11-sinf-davlat-va-huquq": {
+   "id": "huquq/11-sinf-davlat-va-huquq",
+   "subject": "huquq",
+   "book": "11-sinf-davlat-va-huquq",
+   "grade": 11,
+   "path": "content/huquq/books/11-sinf-davlat-va-huquq",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 18,
+    "chunks": 18,
+    "facts": 560,
+    "quiz_items": 207,
+    "entities": 70,
+    "published_items": 1
+   },
+   "source_sha256": "725ad1088df97cf513706aa1c95ef1296375e2e8ad8840e94a1eba5517988a26",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "huquq/8-sinf-ozbekiston-davlati-va-huquqi-asoslari": {
+   "id": "huquq/8-sinf-ozbekiston-davlati-va-huquqi-asoslari",
+   "subject": "huquq",
+   "book": "8-sinf-ozbekiston-davlati-va-huquqi-asoslari",
+   "grade": 8,
+   "path": "content/huquq/books/8-sinf-ozbekiston-davlati-va-huquqi-asoslari",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 24,
+    "chunks": 24,
+    "facts": 1573,
+    "quiz_items": 826,
+    "entities": 198,
+    "published_items": 17
+   },
+   "source_sha256": "deb4867ec77f68d95cce5cdcdf6cdefb9a84d292a24cae30f5b9e06ff1677dd3",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "huquq/9-sinf-konstitutsiyaviy-huquq-asoslari": {
+   "id": "huquq/9-sinf-konstitutsiyaviy-huquq-asoslari",
+   "subject": "huquq",
+   "book": "9-sinf-konstitutsiyaviy-huquq-asoslari",
+   "grade": 9,
+   "path": "content/huquq/books/9-sinf-konstitutsiyaviy-huquq-asoslari",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 26,
+    "chunks": 26,
+    "facts": 1528,
+    "quiz_items": 655,
+    "entities": 138,
+    "published_items": 6
+   },
+   "source_sha256": "573497ce138bdb37f4b59284f4b5e1b93915a9a93c9cf3bf59b130e9d9bd9a03",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "informatika/10-sinf-informatika": {
+   "id": "informatika/10-sinf-informatika",
+   "subject": "informatika",
+   "book": "10-sinf-informatika",
+   "grade": 10,
+   "path": "content/informatika/books/10-sinf-informatika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 531,
+    "quiz_items": 276,
+    "entities": 314,
+    "published_items": 6
+   },
+   "source_sha256": "570b28a7f4e00481d6efd8625b032ac487cb6182a9657f8a7c44c2bf7f22c86b",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "informatika/11-sinf-informatika": {
+   "id": "informatika/11-sinf-informatika",
+   "subject": "informatika",
+   "book": "11-sinf-informatika",
+   "grade": 11,
+   "path": "content/informatika/books/11-sinf-informatika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 47,
+    "chunks": 47,
+    "facts": 2441,
+    "quiz_items": 1498,
+    "entities": 1496,
+    "published_items": 51
+   },
+   "source_sha256": "7d36d1c5ef4313a497a45a73356c778513922f6746c41f0e491d28780c54b7b1",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "informatika/5-sinf-informatika": {
+   "id": "informatika/5-sinf-informatika",
+   "subject": "informatika",
+   "book": "5-sinf-informatika",
+   "grade": 5,
+   "path": "content/informatika/books/5-sinf-informatika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 761,
+    "quiz_items": 529,
+    "entities": 321,
+    "published_items": 10
+   },
+   "source_sha256": "d92d6a2a31c0ac0ddf4df10b01ebfe86abb255de913a7afa69985571656c07c1",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "informatika/6-sinf-informatika": {
+   "id": "informatika/6-sinf-informatika",
+   "subject": "informatika",
+   "book": "6-sinf-informatika",
+   "grade": 6,
+   "path": "content/informatika/books/6-sinf-informatika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 8,
+    "chunks": 8,
+    "facts": 611,
+    "quiz_items": 371,
+    "entities": 315,
+    "published_items": 6
+   },
+   "source_sha256": "926287e72c09efa767bf55f803092fcde4b085c09a2441f3773249f9b10726d5",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "informatika/7-sinf-informatika": {
+   "id": "informatika/7-sinf-informatika",
+   "subject": "informatika",
+   "book": "7-sinf-informatika",
+   "grade": 7,
+   "path": "content/informatika/books/7-sinf-informatika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 12,
+    "chunks": 12,
+    "facts": 466,
+    "quiz_items": 320,
+    "entities": 171,
+    "published_items": 0
+   },
+   "source_sha256": "832b2e524b4af1e75ae38cbc76f3f9216ad167ac839993d56a15bfc14a0a6c49",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "informatika/8-sinf-informatika": {
+   "id": "informatika/8-sinf-informatika",
+   "subject": "informatika",
+   "book": "8-sinf-informatika",
+   "grade": 8,
+   "path": "content/informatika/books/8-sinf-informatika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 14,
+    "chunks": 14,
+    "facts": 558,
+    "quiz_items": 519,
+    "entities": 81,
+    "published_items": 0
+   },
+   "source_sha256": "23202f6c5a0ac59c9423ff2933ee366de1453539c9cdd15404092e840f6cdda6",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "informatika/9-sinf-informatika": {
+   "id": "informatika/9-sinf-informatika",
+   "subject": "informatika",
+   "book": "9-sinf-informatika",
+   "grade": 9,
+   "path": "content/informatika/books/9-sinf-informatika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 1846,
+    "quiz_items": 880,
+    "entities": 857,
+    "published_items": 37
+   },
+   "source_sha256": "f84ccfabf55448e20ff06da53bceb65eb4f41657f9e95b6ee05ad790aa9ca97e",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/1-sinf-ingliz-tili": {
+   "id": "ingliz-tili/1-sinf-ingliz-tili",
+   "subject": "ingliz-tili",
+   "book": "1-sinf-ingliz-tili",
+   "grade": 1,
+   "path": "content/ingliz-tili/books/1-sinf-ingliz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 13,
+    "chunks": 13,
+    "facts": 720,
+    "quiz_items": 305,
+    "entities": 243,
+    "published_items": 0
+   },
+   "source_sha256": "1e513d40a46ac709dda3379c25efb4342c9b63b800ec2e6652cf3acd587e88c4",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/10-sinf-ingliz-tili": {
+   "id": "ingliz-tili/10-sinf-ingliz-tili",
+   "subject": "ingliz-tili",
+   "book": "10-sinf-ingliz-tili",
+   "grade": 10,
+   "path": "content/ingliz-tili/books/10-sinf-ingliz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 28,
+    "chunks": 28,
+    "facts": 3531,
+    "quiz_items": 1900,
+    "entities": 3135,
+    "published_items": 0
+   },
+   "source_sha256": "6333767b61ca1e38e8b6e924cbc1fa442b26ee454b7a0513adbfb64648c5f299",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/11-sinf-ingliz-tili": {
+   "id": "ingliz-tili/11-sinf-ingliz-tili",
+   "subject": "ingliz-tili",
+   "book": "11-sinf-ingliz-tili",
+   "grade": 11,
+   "path": "content/ingliz-tili/books/11-sinf-ingliz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 28,
+    "chunks": 28,
+    "facts": 3452,
+    "quiz_items": 1697,
+    "entities": 3211,
+    "published_items": 0
+   },
+   "source_sha256": "6536efcc9b103c182c51c3f1d09e479ac474daa7ff2032e83aeb243f2c0f0aef",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/2-sinf-ingliz-tili": {
+   "id": "ingliz-tili/2-sinf-ingliz-tili",
+   "subject": "ingliz-tili",
+   "book": "2-sinf-ingliz-tili",
+   "grade": 2,
+   "path": "content/ingliz-tili/books/2-sinf-ingliz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 16,
+    "chunks": 16,
+    "facts": 320,
+    "quiz_items": 82,
+    "entities": 299,
+    "published_items": 0
+   },
+   "source_sha256": "9a2b2c518f56508517f4d3572d5610fcd60541b0361605007ef5c5eb2ab6f91d",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/2-sinf-ingliz-tili-daftar": {
+   "id": "ingliz-tili/2-sinf-ingliz-tili-daftar",
+   "subject": "ingliz-tili",
+   "book": "2-sinf-ingliz-tili-daftar",
+   "grade": 2,
+   "path": "content/ingliz-tili/books/2-sinf-ingliz-tili-daftar",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 10,
+    "chunks": 10,
+    "facts": 108,
+    "quiz_items": 33,
+    "entities": 114,
+    "published_items": 0
+   },
+   "source_sha256": "1ade004d16675eb59cc3aad96303134db543ba509a57de226d80b21c7e41f592",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/3-sinf-ingliz-tili": {
+   "id": "ingliz-tili/3-sinf-ingliz-tili",
+   "subject": "ingliz-tili",
+   "book": "3-sinf-ingliz-tili",
+   "grade": 3,
+   "path": "content/ingliz-tili/books/3-sinf-ingliz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 881,
+    "quiz_items": 448,
+    "entities": 641,
+    "published_items": 0
+   },
+   "source_sha256": "2ea38ea111c4cc01607e3fa2cb558c2f676ffb614d26cb8280a2d33034aa2d1f",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/3-sinf-ingliz-tili-daftar": {
+   "id": "ingliz-tili/3-sinf-ingliz-tili-daftar",
+   "subject": "ingliz-tili",
+   "book": "3-sinf-ingliz-tili-daftar",
+   "grade": 3,
+   "path": "content/ingliz-tili/books/3-sinf-ingliz-tili-daftar",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 11,
+    "chunks": 11,
+    "facts": 483,
+    "quiz_items": 201,
+    "entities": 390,
+    "published_items": 0
+   },
+   "source_sha256": "e174ecf2b2edafd84c1eb4c4d6f2f6a2689dbcbd0648206df4bf32bd6637eb44",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/4-sinf-ingliz-tili": {
+   "id": "ingliz-tili/4-sinf-ingliz-tili",
+   "subject": "ingliz-tili",
+   "book": "4-sinf-ingliz-tili",
+   "grade": 4,
+   "path": "content/ingliz-tili/books/4-sinf-ingliz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 11,
+    "chunks": 11,
+    "facts": 617,
+    "quiz_items": 293,
+    "entities": 524,
+    "published_items": 0
+   },
+   "source_sha256": "cf179afb87084023bcae54ddbe9a2b91ae57ecdeb1f4ca86129ecca1ea5585b1",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/4-sinf-ingliz-tili-daftar": {
+   "id": "ingliz-tili/4-sinf-ingliz-tili-daftar",
+   "subject": "ingliz-tili",
+   "book": "4-sinf-ingliz-tili-daftar",
+   "grade": 4,
+   "path": "content/ingliz-tili/books/4-sinf-ingliz-tili-daftar",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 11,
+    "chunks": 11,
+    "facts": 827,
+    "quiz_items": 403,
+    "entities": 627,
+    "published_items": 0
+   },
+   "source_sha256": "a9051aab56463453b832aabd4b28c6fd9989159c3e1a9c95469c0ce8b22906c3",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/5-sinf-ingliz-tili": {
+   "id": "ingliz-tili/5-sinf-ingliz-tili",
+   "subject": "ingliz-tili",
+   "book": "5-sinf-ingliz-tili",
+   "grade": 5,
+   "path": "content/ingliz-tili/books/5-sinf-ingliz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 1990,
+    "quiz_items": 970,
+    "entities": 1705,
+    "published_items": 0
+   },
+   "source_sha256": "aae4f0064b86afd626de69c84b2fd062b5c849cdcebba1804fc0d13a1fdb3e44",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/5-sinf-ingliz-tili-metodika": {
+   "id": "ingliz-tili/5-sinf-ingliz-tili-metodika",
+   "subject": "ingliz-tili",
+   "book": "5-sinf-ingliz-tili-metodika",
+   "grade": 5,
+   "path": "content/ingliz-tili/books/5-sinf-ingliz-tili-metodika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 4992,
+    "quiz_items": 2579,
+    "entities": 3075,
+    "published_items": 0
+   },
+   "source_sha256": "dd3e54a66f1a2211a084dbe00cc13aa5626fee532e51ea2fb06c9a4515e3bda5",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/6-sinf-ingliz-tili": {
+   "id": "ingliz-tili/6-sinf-ingliz-tili",
+   "subject": "ingliz-tili",
+   "book": "6-sinf-ingliz-tili",
+   "grade": 6,
+   "path": "content/ingliz-tili/books/6-sinf-ingliz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 2994,
+    "quiz_items": 1380,
+    "entities": 2445,
+    "published_items": 0
+   },
+   "source_sha256": "b5c52d3ae1bb0339a699bc645ca52415c64bd91690e070bf9268da9eb9ddd60b",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/6-sinf-ingliz-tili-metodika": {
+   "id": "ingliz-tili/6-sinf-ingliz-tili-metodika",
+   "subject": "ingliz-tili",
+   "book": "6-sinf-ingliz-tili-metodika",
+   "grade": 6,
+   "path": "content/ingliz-tili/books/6-sinf-ingliz-tili-metodika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 24,
+    "chunks": 24,
+    "facts": 6078,
+    "quiz_items": 3203,
+    "entities": 3932,
+    "published_items": 0
+   },
+   "source_sha256": "346c4c2d1afcd2d0467cd08eda4ef37413866d82532fed14be78556e32d9ede6",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/7-sinf-ingliz-tili": {
+   "id": "ingliz-tili/7-sinf-ingliz-tili",
+   "subject": "ingliz-tili",
+   "book": "7-sinf-ingliz-tili",
+   "grade": 7,
+   "path": "content/ingliz-tili/books/7-sinf-ingliz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 2878,
+    "quiz_items": 984,
+    "entities": 2361,
+    "published_items": 0
+   },
+   "source_sha256": "095f51a6d1589f375b4970308d0795a4fd593f10e40c49cd409a7fec9bd427f1",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/8-sinf-ingliz-tili": {
+   "id": "ingliz-tili/8-sinf-ingliz-tili",
+   "subject": "ingliz-tili",
+   "book": "8-sinf-ingliz-tili",
+   "grade": 8,
+   "path": "content/ingliz-tili/books/8-sinf-ingliz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 4439,
+    "quiz_items": 2130,
+    "entities": 3825,
+    "published_items": 0
+   },
+   "source_sha256": "8e582d2041f1d713c092e254d3eff5b5c75e011ec932646b04e3c4ed9dfb6cb9",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ingliz-tili/9-sinf-ingliz-tili": {
+   "id": "ingliz-tili/9-sinf-ingliz-tili",
+   "subject": "ingliz-tili",
+   "book": "9-sinf-ingliz-tili",
+   "grade": 9,
+   "path": "content/ingliz-tili/books/9-sinf-ingliz-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 22,
+    "chunks": 22,
+    "facts": 3077,
+    "quiz_items": 1508,
+    "entities": 2803,
+    "published_items": 0
+   },
+   "source_sha256": "40fc04db8fcaf637a2dbe093ffe061ddd48e5f1a0f6c38741dfa961fd63026d3",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "iqtisod/11-sinf-tadbirkorlik": {
+   "id": "iqtisod/11-sinf-tadbirkorlik",
+   "subject": "iqtisod",
+   "book": "11-sinf-tadbirkorlik",
+   "grade": 11,
+   "path": "content/iqtisod/books/11-sinf-tadbirkorlik",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 18,
+    "chunks": 18,
+    "facts": 817,
+    "quiz_items": 310,
+    "entities": 211,
+    "published_items": 32
+   },
+   "source_sha256": "60acf105ce640abb97ec4d3aaa660236acd197e05dfddbd0ecee66dc556f355d",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "iqtisod/8-sinf-iqtisodiy-bilim-asoslari": {
+   "id": "iqtisod/8-sinf-iqtisodiy-bilim-asoslari",
+   "subject": "iqtisod",
+   "book": "8-sinf-iqtisodiy-bilim-asoslari",
+   "grade": 8,
+   "path": "content/iqtisod/books/8-sinf-iqtisodiy-bilim-asoslari",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 1358,
+    "quiz_items": 666,
+    "entities": 218,
+    "published_items": 37
+   },
+   "source_sha256": "30c725217cf57a65374ca525b89f1ee37fd331be8cb8825af4c88df71f6dccf9",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "iqtisod/9-sinf-iqtisodiy-bilimlar": {
+   "id": "iqtisod/9-sinf-iqtisodiy-bilimlar",
+   "subject": "iqtisod",
+   "book": "9-sinf-iqtisodiy-bilimlar",
+   "grade": 9,
+   "path": "content/iqtisod/books/9-sinf-iqtisodiy-bilimlar",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 1183,
+    "quiz_items": 655,
+    "entities": 200,
+    "published_items": 35
+   },
+   "source_sha256": "a8017257c27d3cfe8edff56b70b33713ae530cd58ca2905d06e74cea3c37972c",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "jismoniy-tarbiya/1-sinf-jismoniy-tarbiya": {
+   "id": "jismoniy-tarbiya/1-sinf-jismoniy-tarbiya",
+   "subject": "jismoniy-tarbiya",
+   "book": "1-sinf-jismoniy-tarbiya",
+   "grade": 1,
+   "path": "content/jismoniy-tarbiya/books/1-sinf-jismoniy-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 8,
+    "chunks": 8,
+    "facts": 84,
+    "quiz_items": 65,
+    "entities": 24,
+    "published_items": 0
+   },
+   "source_sha256": "e1af1524343662a0706ec9cb0efa20307dc0c5bc93f572c58d8af7ba78f901ca",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "jismoniy-tarbiya/2-sinf-jismoniy-tarbiya": {
+   "id": "jismoniy-tarbiya/2-sinf-jismoniy-tarbiya",
+   "subject": "jismoniy-tarbiya",
+   "book": "2-sinf-jismoniy-tarbiya",
+   "grade": 2,
+   "path": "content/jismoniy-tarbiya/books/2-sinf-jismoniy-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 17,
+    "chunks": 17,
+    "facts": 393,
+    "quiz_items": 322,
+    "entities": 56,
+    "published_items": 0
+   },
+   "source_sha256": "a125d3daea27c88a2a0ae0f1005f15bdba1a4e34cddfd0c82cc54c070370b924",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "jismoniy-tarbiya/3-sinf-jismoniy-tarbiya": {
+   "id": "jismoniy-tarbiya/3-sinf-jismoniy-tarbiya",
+   "subject": "jismoniy-tarbiya",
+   "book": "3-sinf-jismoniy-tarbiya",
+   "grade": 3,
+   "path": "content/jismoniy-tarbiya/books/3-sinf-jismoniy-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 23,
+    "chunks": 23,
+    "facts": 731,
+    "quiz_items": 544,
+    "entities": 82,
+    "published_items": 0
+   },
+   "source_sha256": "d263bb273565946ba9eb620e759ec0e782313803aad936bf276cf041c6a1c104",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "jismoniy-tarbiya/4-sinf-jismoniy-tarbiya": {
+   "id": "jismoniy-tarbiya/4-sinf-jismoniy-tarbiya",
+   "subject": "jismoniy-tarbiya",
+   "book": "4-sinf-jismoniy-tarbiya",
+   "grade": 4,
+   "path": "content/jismoniy-tarbiya/books/4-sinf-jismoniy-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 22,
+    "chunks": 22,
+    "facts": 660,
+    "quiz_items": 358,
+    "entities": 103,
+    "published_items": 0
+   },
+   "source_sha256": "db2d987fbc3f8da49f4ff2214dcd33ae5e28cbb792f97e6d093e4637f66a4f87",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "jismoniy-tarbiya/5-sinf-jismoniy-tarbiya-5-6": {
+   "id": "jismoniy-tarbiya/5-sinf-jismoniy-tarbiya-5-6",
+   "subject": "jismoniy-tarbiya",
+   "book": "5-sinf-jismoniy-tarbiya-5-6",
+   "grade": 5,
+   "path": "content/jismoniy-tarbiya/books/5-sinf-jismoniy-tarbiya-5-6",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 950,
+    "quiz_items": 435,
+    "entities": 124,
+    "published_items": 7
+   },
+   "source_sha256": "7cc31675d5fb5d4e28f0933af0894eeb4c339459c5ae1f85d24c53d73b2d273a",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "jismoniy-tarbiya/6-sinf-jismoniy-tarbiya": {
+   "id": "jismoniy-tarbiya/6-sinf-jismoniy-tarbiya",
+   "subject": "jismoniy-tarbiya",
+   "book": "6-sinf-jismoniy-tarbiya",
+   "grade": 6,
+   "path": "content/jismoniy-tarbiya/books/6-sinf-jismoniy-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 950,
+    "quiz_items": 435,
+    "entities": 124,
+    "published_items": 3
+   },
+   "source_sha256": "60ba8783690cca0517508b79dd85e4728cda60468c2de0ee97dd67c55dc2c5ae",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "jismoniy-tarbiya/7-sinf-jismoniy-tarbiya": {
+   "id": "jismoniy-tarbiya/7-sinf-jismoniy-tarbiya",
+   "subject": "jismoniy-tarbiya",
+   "book": "7-sinf-jismoniy-tarbiya",
+   "grade": 7,
+   "path": "content/jismoniy-tarbiya/books/7-sinf-jismoniy-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 19,
+    "chunks": 19,
+    "facts": 711,
+    "quiz_items": 446,
+    "entities": 89,
+    "published_items": 0
+   },
+   "source_sha256": "673dd81df099d7bf40f6fb8c6c1e8aaf3218cb5d31479109e91fe76e2511fcb7",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "jismoniy-tarbiya/8-sinf-jismoniy-tarbiya": {
+   "id": "jismoniy-tarbiya/8-sinf-jismoniy-tarbiya",
+   "subject": "jismoniy-tarbiya",
+   "book": "8-sinf-jismoniy-tarbiya",
+   "grade": 8,
+   "path": "content/jismoniy-tarbiya/books/8-sinf-jismoniy-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 19,
+    "chunks": 19,
+    "facts": 711,
+    "quiz_items": 446,
+    "entities": 89,
+    "published_items": 1
+   },
+   "source_sha256": "fecea1f8c0ca918de67defef8f1b7e3e909d18846f216d833095428547a70cd4",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "kimyo/10-sinf_Kimyo": {
+   "id": "kimyo/10-sinf_Kimyo",
+   "subject": "kimyo",
+   "book": "10-sinf_Kimyo",
+   "grade": 10,
+   "path": "content/kimyo/books/10-sinf_Kimyo",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 35,
+    "chunks": 35,
+    "facts": 466,
+    "quiz_items": 6,
+    "entities": 391,
+    "published_items": 0
+   },
+   "source_sha256": "c21feef8c6371512b2b252142dd25246c871769f5279bbcd3dbeb8a3191baf28",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "kimyo/11-sinf_Kimyo": {
+   "id": "kimyo/11-sinf_Kimyo",
+   "subject": "kimyo",
+   "book": "11-sinf_Kimyo",
+   "grade": 11,
+   "path": "content/kimyo/books/11-sinf_Kimyo",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 26,
+    "chunks": 26,
+    "facts": 755,
+    "quiz_items": 57,
+    "entities": 510,
+    "published_items": 4573
+   },
+   "source_sha256": "d8c5e97b4a5187722442af40ac82c5c7f632488953b402cb3cfc917207cb4e1a",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "kimyo/7-sinf_Kimyo": {
+   "id": "kimyo/7-sinf_Kimyo",
+   "subject": "kimyo",
+   "book": "7-sinf_Kimyo",
+   "grade": 7,
+   "path": "content/kimyo/books/7-sinf_Kimyo",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 50,
+    "chunks": 50,
+    "facts": 920,
+    "quiz_items": 74,
+    "entities": 655,
+    "published_items": 8069
+   },
+   "source_sha256": "5c6b75d44a0b9a506fc02cc9264b8b0330f9e3e7e1d70b20744be253677d5b35",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "kimyo/8-sinf_Kimyo": {
+   "id": "kimyo/8-sinf_Kimyo",
+   "subject": "kimyo",
+   "book": "8-sinf_Kimyo",
+   "grade": 8,
+   "path": "content/kimyo/books/8-sinf_Kimyo",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 44,
+    "chunks": 44,
+    "facts": 1158,
+    "quiz_items": 170,
+    "entities": 806,
+    "published_items": 3183
+   },
+   "source_sha256": "f9fabf648ad19a2e9ccd73309272ac123d971852fb421824d64368e26d148830",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "kimyo/9-sinf_Kimyo": {
+   "id": "kimyo/9-sinf_Kimyo",
+   "subject": "kimyo",
+   "book": "9-sinf_Kimyo",
+   "grade": 9,
+   "path": "content/kimyo/books/9-sinf_Kimyo",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 41,
+    "chunks": 41,
+    "facts": 1233,
+    "quiz_items": 12,
+    "entities": 1060,
+    "published_items": 0
+   },
+   "source_sha256": "d1e230d8e73b4812caf9e0698e9498f397bae75b74c04803573cc7c51d25bfe9",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "manaviyat-asoslari/10-sinf-manaviyat-asoslari": {
+   "id": "manaviyat-asoslari/10-sinf-manaviyat-asoslari",
+   "subject": "manaviyat-asoslari",
+   "book": "10-sinf-manaviyat-asoslari",
+   "grade": 10,
+   "path": "content/manaviyat-asoslari/books/10-sinf-manaviyat-asoslari",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 18,
+    "chunks": 18,
+    "facts": 533,
+    "quiz_items": 314,
+    "entities": 78,
+    "published_items": 7
+   },
+   "source_sha256": "82763359ee85630da685f0cefb8634a7c9da4cfdd81d2a0f4105e8f543df5591",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "manaviyat-asoslari/11-sinf-manaviyat-asoslari": {
+   "id": "manaviyat-asoslari/11-sinf-manaviyat-asoslari",
+   "subject": "manaviyat-asoslari",
+   "book": "11-sinf-manaviyat-asoslari",
+   "grade": 11,
+   "path": "content/manaviyat-asoslari/books/11-sinf-manaviyat-asoslari",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 18,
+    "chunks": 18,
+    "facts": 533,
+    "quiz_items": 314,
+    "entities": 78,
+    "published_items": 10
+   },
+   "source_sha256": "f6c1bc888c74c06c6c11909184b2d909987cd27e4de04ba69777a7df58cf6d85",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/1-sinf-matematika": {
+   "id": "matematika/1-sinf-matematika",
+   "subject": "matematika",
+   "book": "1-sinf-matematika",
+   "grade": 1,
+   "path": "content/matematika/books/1-sinf-matematika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 743,
+    "quiz_items": 642,
+    "entities": 125,
+    "published_items": 0
+   },
+   "source_sha256": "5fea97cd2069a6d6d1d6fd874880a9e028c03bb458f6bfd58b6ff3e0e69b1b25",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/1-sinf-matematika-daftari": {
+   "id": "matematika/1-sinf-matematika-daftari",
+   "subject": "matematika",
+   "book": "1-sinf-matematika-daftari",
+   "grade": 1,
+   "path": "content/matematika/books/1-sinf-matematika-daftari",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 9,
+    "chunks": 9,
+    "facts": 9,
+    "quiz_items": 0,
+    "entities": 18,
+    "published_items": 0
+   },
+   "source_sha256": "5d68c5525228b61639f00f88e6025f0430263285e582c8fa9991b9c6ef24d9af",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/10-sinf-matematika": {
+   "id": "matematika/10-sinf-matematika",
+   "subject": "matematika",
+   "book": "10-sinf-matematika",
+   "grade": 10,
+   "path": "content/matematika/books/10-sinf-matematika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 18,
+    "chunks": 18,
+    "facts": 1079,
+    "quiz_items": 638,
+    "entities": 453,
+    "published_items": 11090
+   },
+   "source_sha256": "51ca0f7d2bfb4775df59a909301fabf12e63dca1c994af0b885509c311782a85",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/11-sinf-matematika-1-qism": {
+   "id": "matematika/11-sinf-matematika-1-qism",
+   "subject": "matematika",
+   "book": "11-sinf-matematika-1-qism",
+   "grade": 11,
+   "path": "content/matematika/books/11-sinf-matematika-1-qism",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 24,
+    "chunks": 24,
+    "facts": 2499,
+    "quiz_items": 1708,
+    "entities": 928,
+    "published_items": 1143
+   },
+   "source_sha256": "788823c9e618dd9bb1d53ff4e290e3fb6c35e644ba0e7e177bf902f1255670ec",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/11-sinf-matematika-2-qism": {
+   "id": "matematika/11-sinf-matematika-2-qism",
+   "subject": "matematika",
+   "book": "11-sinf-matematika-2-qism",
+   "grade": 11,
+   "path": "content/matematika/books/11-sinf-matematika-2-qism",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 8,
+    "chunks": 8,
+    "facts": 1965,
+    "quiz_items": 1700,
+    "entities": 437,
+    "published_items": 641
+   },
+   "source_sha256": "fff97f28662a8e5fbdb14eac641dddb09cf15e423f66a513a002e67ca7bd3022",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/2-sinf-matematika": {
+   "id": "matematika/2-sinf-matematika",
+   "subject": "matematika",
+   "book": "2-sinf-matematika",
+   "grade": 2,
+   "path": "content/matematika/books/2-sinf-matematika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 26,
+    "chunks": 26,
+    "facts": 1629,
+    "quiz_items": 1305,
+    "entities": 293,
+    "published_items": 0
+   },
+   "source_sha256": "71d966ca255ac9544fbcc2ed508726f772913dc190fed50f94b391f83125bffa",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/3-sinf-matematika": {
+   "id": "matematika/3-sinf-matematika",
+   "subject": "matematika",
+   "book": "3-sinf-matematika",
+   "grade": 3,
+   "path": "content/matematika/books/3-sinf-matematika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 27,
+    "chunks": 27,
+    "facts": 1462,
+    "quiz_items": 1120,
+    "entities": 284,
+    "published_items": 14
+   },
+   "source_sha256": "37ccc2809fffdc180bf35757bc9c27a14d80ecfe3e9e8a578159e2b8024834cc",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/4-sinf-matematika": {
+   "id": "matematika/4-sinf-matematika",
+   "subject": "matematika",
+   "book": "4-sinf-matematika",
+   "grade": 4,
+   "path": "content/matematika/books/4-sinf-matematika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 27,
+    "chunks": 27,
+    "facts": 1776,
+    "quiz_items": 1320,
+    "entities": 303,
+    "published_items": 10
+   },
+   "source_sha256": "f0d5c80c0ac1c6d2121a9b8b92f953870f372caac97c3c57ae6f8b7be87ea903",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/5-sinf-matematika-1-qism": {
+   "id": "matematika/5-sinf-matematika-1-qism",
+   "subject": "matematika",
+   "book": "5-sinf-matematika-1-qism",
+   "grade": 5,
+   "path": "content/matematika/books/5-sinf-matematika-1-qism",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 34,
+    "chunks": 34,
+    "facts": 1888,
+    "quiz_items": 1457,
+    "entities": 499,
+    "published_items": 3015
+   },
+   "source_sha256": "20aae5d813327e9a4d56b970e0caf51578575f6490b093425e3b6e1484c8aa06",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/5-sinf-matematika-2-qism": {
+   "id": "matematika/5-sinf-matematika-2-qism",
+   "subject": "matematika",
+   "book": "5-sinf-matematika-2-qism",
+   "grade": 5,
+   "path": "content/matematika/books/5-sinf-matematika-2-qism",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 24,
+    "chunks": 24,
+    "facts": 1831,
+    "quiz_items": 1381,
+    "entities": 451,
+    "published_items": 14695
+   },
+   "source_sha256": "9fd8c705763d8a3fbade70819141e96461b0c71af76bb2c53e29326a7b9f477b",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/6-sinf-matematika": {
+   "id": "matematika/6-sinf-matematika",
+   "subject": "matematika",
+   "book": "6-sinf-matematika",
+   "grade": 6,
+   "path": "content/matematika/books/6-sinf-matematika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 30,
+    "chunks": 30,
+    "facts": 4092,
+    "quiz_items": 4002,
+    "entities": 118,
+    "published_items": 148
+   },
+   "source_sha256": "87b76716ca38eee053aaa76b7df0321ec12598b42ebd2d30e71fc2c6441e8e15",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/7-sinf-algebra": {
+   "id": "matematika/7-sinf-algebra",
+   "subject": "matematika",
+   "book": "7-sinf-algebra",
+   "grade": 7,
+   "path": "content/matematika/books/7-sinf-algebra",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 24,
+    "chunks": 24,
+    "facts": 2698,
+    "quiz_items": 2139,
+    "entities": 541,
+    "published_items": 8817
+   },
+   "source_sha256": "e5baa69d79c22b4a18483b2e742f732e5e7c6e0d954eb34811476cd60465c49d",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/7-sinf-geometriya": {
+   "id": "matematika/7-sinf-geometriya",
+   "subject": "matematika",
+   "book": "7-sinf-geometriya",
+   "grade": 7,
+   "path": "content/matematika/books/7-sinf-geometriya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 55,
+    "chunks": 55,
+    "facts": 2157,
+    "quiz_items": 1631,
+    "entities": 646,
+    "published_items": 1280
+   },
+   "source_sha256": "c03b092b21a71f90d1cccc20c4b0c8756742b9b5ea23145ab2d099c35295ac58",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/8-sinf-algebra": {
+   "id": "matematika/8-sinf-algebra",
+   "subject": "matematika",
+   "book": "8-sinf-algebra",
+   "grade": 8,
+   "path": "content/matematika/books/8-sinf-algebra",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 30,
+    "chunks": 30,
+    "facts": 2301,
+    "quiz_items": 1610,
+    "entities": 656,
+    "published_items": 1048
+   },
+   "source_sha256": "3c3334448535bb9514b05d7f629679fcedff3bc897db56e30672f64bbf20876b",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/8-sinf-geometriya": {
+   "id": "matematika/8-sinf-geometriya",
+   "subject": "matematika",
+   "book": "8-sinf-geometriya",
+   "grade": 8,
+   "path": "content/matematika/books/8-sinf-geometriya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 3219,
+    "quiz_items": 3131,
+    "entities": 104,
+    "published_items": 22
+   },
+   "source_sha256": "83d18370090fbb1825e03c5dabfcece5efbec83f71fae9d62960deb16392242c",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/9-sinf-algebra": {
+   "id": "matematika/9-sinf-algebra",
+   "subject": "matematika",
+   "book": "9-sinf-algebra",
+   "grade": 9,
+   "path": "content/matematika/books/9-sinf-algebra",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 30,
+    "chunks": 30,
+    "facts": 2748,
+    "quiz_items": 1969,
+    "entities": 866,
+    "published_items": 1022
+   },
+   "source_sha256": "2e288fd1dbb3418c663d58988097150bcdac757f71cbbd40e735bbcf2d4a5a62",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "matematika/9-sinf-geometriya": {
+   "id": "matematika/9-sinf-geometriya",
+   "subject": "matematika",
+   "book": "9-sinf-geometriya",
+   "grade": 9,
+   "path": "content/matematika/books/9-sinf-geometriya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 45,
+    "chunks": 45,
+    "facts": 1736,
+    "quiz_items": 1227,
+    "entities": 685,
+    "published_items": 5640
+   },
+   "source_sha256": "5ed76cce59ef68ecc01f6cef436c28451686cf42186217b674d5e860a5ccb228",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "milliy-istiqlol-goyasi/7-sinf-milliy-istiqlol-goyasi": {
+   "id": "milliy-istiqlol-goyasi/7-sinf-milliy-istiqlol-goyasi",
+   "subject": "milliy-istiqlol-goyasi",
+   "book": "7-sinf-milliy-istiqlol-goyasi",
+   "grade": 7,
+   "path": "content/milliy-istiqlol-goyasi/books/7-sinf-milliy-istiqlol-goyasi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 399,
+    "quiz_items": 133,
+    "entities": 84,
+    "published_items": 15
+   },
+   "source_sha256": "56dec358cf71f4f273ce3c5f6c5a6fe062685e9180c312d8c9bdfb1dcc7d9274",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "milliy-istiqlol-goyasi/8-sinf-milliy-istiqlol-goyasi": {
+   "id": "milliy-istiqlol-goyasi/8-sinf-milliy-istiqlol-goyasi",
+   "subject": "milliy-istiqlol-goyasi",
+   "book": "8-sinf-milliy-istiqlol-goyasi",
+   "grade": 8,
+   "path": "content/milliy-istiqlol-goyasi/books/8-sinf-milliy-istiqlol-goyasi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 16,
+    "chunks": 16,
+    "facts": 404,
+    "quiz_items": 143,
+    "entities": 84,
+    "published_items": 13
+   },
+   "source_sha256": "e9368a5d08b2ab336c2e199e6082b642021929fee2dfce50e658ec0a89f85250",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "milliy-istiqlol-goyasi/9-sinf-milliy-istiqlol-goyasi": {
+   "id": "milliy-istiqlol-goyasi/9-sinf-milliy-istiqlol-goyasi",
+   "subject": "milliy-istiqlol-goyasi",
+   "book": "9-sinf-milliy-istiqlol-goyasi",
+   "grade": 9,
+   "path": "content/milliy-istiqlol-goyasi/books/9-sinf-milliy-istiqlol-goyasi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 16,
+    "chunks": 16,
+    "facts": 384,
+    "quiz_items": 118,
+    "entities": 82,
+    "published_items": 8
+   },
+   "source_sha256": "d047ea69005b03880d1b740405ed877706bd67566dbee568315553ed2848a3d7",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "musiqa/1-sinf-musiqa": {
+   "id": "musiqa/1-sinf-musiqa",
+   "subject": "musiqa",
+   "book": "1-sinf-musiqa",
+   "grade": 1,
+   "path": "content/musiqa/books/1-sinf-musiqa",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 8,
+    "chunks": 8,
+    "facts": 25,
+    "quiz_items": 15,
+    "entities": 18,
+    "published_items": 0
+   },
+   "source_sha256": "ea701f4037708a53f47354237b344bf8d0526ba6e6bc7a38d4ed0bee0958ce95",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "musiqa/2-sinf-musiqa": {
+   "id": "musiqa/2-sinf-musiqa",
+   "subject": "musiqa",
+   "book": "2-sinf-musiqa",
+   "grade": 2,
+   "path": "content/musiqa/books/2-sinf-musiqa",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 9,
+    "chunks": 9,
+    "facts": 60,
+    "quiz_items": 42,
+    "entities": 22,
+    "published_items": 0
+   },
+   "source_sha256": "b76a70c8f9c849ca97b1d69f3447d07a9698fbb14e85988dbc3b7cad79130437",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "musiqa/3-sinf-musiqa": {
+   "id": "musiqa/3-sinf-musiqa",
+   "subject": "musiqa",
+   "book": "3-sinf-musiqa",
+   "grade": 3,
+   "path": "content/musiqa/books/3-sinf-musiqa",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 14,
+    "chunks": 14,
+    "facts": 123,
+    "quiz_items": 86,
+    "entities": 48,
+    "published_items": 0
+   },
+   "source_sha256": "0ce4249adf605696813618f0b1560933ad0b2f3aeb96cd3bd1acbbb138c4050f",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "musiqa/4-sinf-musiqa": {
+   "id": "musiqa/4-sinf-musiqa",
+   "subject": "musiqa",
+   "book": "4-sinf-musiqa",
+   "grade": 4,
+   "path": "content/musiqa/books/4-sinf-musiqa",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 278,
+    "quiz_items": 90,
+    "entities": 138,
+    "published_items": 0
+   },
+   "source_sha256": "c73653433e44e7c32c8b66f234b1a78b97200522a313751a89da84f35c5d8e84",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "musiqa/5-sinf-musiqa": {
+   "id": "musiqa/5-sinf-musiqa",
+   "subject": "musiqa",
+   "book": "5-sinf-musiqa",
+   "grade": 5,
+   "path": "content/musiqa/books/5-sinf-musiqa",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 12,
+    "chunks": 12,
+    "facts": 212,
+    "quiz_items": 149,
+    "entities": 53,
+    "published_items": 7
+   },
+   "source_sha256": "a04632c8a71c2437b29f6b664a49744955ab2ced21286cd0e9f6767950a7c962",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "musiqa/6-sinf-musiqa": {
+   "id": "musiqa/6-sinf-musiqa",
+   "subject": "musiqa",
+   "book": "6-sinf-musiqa",
+   "grade": 6,
+   "path": "content/musiqa/books/6-sinf-musiqa",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 11,
+    "chunks": 11,
+    "facts": 246,
+    "quiz_items": 182,
+    "entities": 39,
+    "published_items": 6
+   },
+   "source_sha256": "a3d3c204709edee0625721a5d03c465121690779ce30cd3218543cdc044f70d7",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "musiqa/7-sinf-musiqa": {
+   "id": "musiqa/7-sinf-musiqa",
+   "subject": "musiqa",
+   "book": "7-sinf-musiqa",
+   "grade": 7,
+   "path": "content/musiqa/books/7-sinf-musiqa",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 330,
+    "quiz_items": 176,
+    "entities": 70,
+    "published_items": 8
+   },
+   "source_sha256": "b8a0579939288137d5bdfd692fb938a37ff7e6a34abe2612a92afedacba70a70",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/1-sinf-nemis-tili": {
+   "id": "nemis-tili/1-sinf-nemis-tili",
+   "subject": "nemis-tili",
+   "book": "1-sinf-nemis-tili",
+   "grade": 1,
+   "path": "content/nemis-tili/books/1-sinf-nemis-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 13,
+    "chunks": 13,
+    "facts": 184,
+    "quiz_items": 59,
+    "entities": 176,
+    "published_items": 0
+   },
+   "source_sha256": "12bccf1cea647979aaa1904a4985d013691eeb9d03d7213d281470ec7451db23",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/11-sinf-nemis-tili": {
+   "id": "nemis-tili/11-sinf-nemis-tili",
+   "subject": "nemis-tili",
+   "book": "11-sinf-nemis-tili",
+   "grade": 11,
+   "path": "content/nemis-tili/books/11-sinf-nemis-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 28,
+    "chunks": 28,
+    "facts": 3813,
+    "quiz_items": 1137,
+    "entities": 3406,
+    "published_items": 0
+   },
+   "source_sha256": "77060869bb2662c4d7d8a63161faf023c0deb822d979d35bb38cb937293c22ff",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/2-sinf-nemis-tili": {
+   "id": "nemis-tili/2-sinf-nemis-tili",
+   "subject": "nemis-tili",
+   "book": "2-sinf-nemis-tili",
+   "grade": 2,
+   "path": "content/nemis-tili/books/2-sinf-nemis-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 576,
+    "quiz_items": 277,
+    "entities": 435,
+    "published_items": 0
+   },
+   "source_sha256": "30bb8fb48739c93ac0fe1fb5775006f20ac64f4fb5713d0e44bbe8bdc028e5e9",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/2-sinf-nemis-tili-daftar": {
+   "id": "nemis-tili/2-sinf-nemis-tili-daftar",
+   "subject": "nemis-tili",
+   "book": "2-sinf-nemis-tili-daftar",
+   "grade": 2,
+   "path": "content/nemis-tili/books/2-sinf-nemis-tili-daftar",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 10,
+    "chunks": 10,
+    "facts": 398,
+    "quiz_items": 107,
+    "entities": 265,
+    "published_items": 0
+   },
+   "source_sha256": "27c87abdf4697e12c264349ade098608d7047727150c0e59031fd48a7e0fd2d3",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/3-sinf-nemis-tili": {
+   "id": "nemis-tili/3-sinf-nemis-tili",
+   "subject": "nemis-tili",
+   "book": "3-sinf-nemis-tili",
+   "grade": 3,
+   "path": "content/nemis-tili/books/3-sinf-nemis-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 874,
+    "quiz_items": 235,
+    "entities": 613,
+    "published_items": 0
+   },
+   "source_sha256": "ff9b726ab4aacf77fd573c8ed91730615caae414fc50a47e11ba367f0f4a1f00",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/3-sinf-nemis-tili-daftar": {
+   "id": "nemis-tili/3-sinf-nemis-tili-daftar",
+   "subject": "nemis-tili",
+   "book": "3-sinf-nemis-tili-daftar",
+   "grade": 3,
+   "path": "content/nemis-tili/books/3-sinf-nemis-tili-daftar",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 10,
+    "chunks": 10,
+    "facts": 503,
+    "quiz_items": 190,
+    "entities": 406,
+    "published_items": 0
+   },
+   "source_sha256": "54edfff74e733d41400921c8ba6ff58004a3477864707e7eeaa1c30e43668fcd",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/4-sinf-nemis-tili": {
+   "id": "nemis-tili/4-sinf-nemis-tili",
+   "subject": "nemis-tili",
+   "book": "4-sinf-nemis-tili",
+   "grade": 4,
+   "path": "content/nemis-tili/books/4-sinf-nemis-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 965,
+    "quiz_items": 255,
+    "entities": 651,
+    "published_items": 0
+   },
+   "source_sha256": "656c3e6ceac54663fc3a4ded8294bd65d4d225a4bb4b8a698b0dcca1396c15fa",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/4-sinf-nemis-tili-daftar": {
+   "id": "nemis-tili/4-sinf-nemis-tili-daftar",
+   "subject": "nemis-tili",
+   "book": "4-sinf-nemis-tili-daftar",
+   "grade": 4,
+   "path": "content/nemis-tili/books/4-sinf-nemis-tili-daftar",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 10,
+    "chunks": 10,
+    "facts": 586,
+    "quiz_items": 270,
+    "entities": 458,
+    "published_items": 0
+   },
+   "source_sha256": "77fec9b49b5b26668caa75fb4be5b2219a831b3fd639263f7de3ab80f7a782e9",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/5-sinf-nemis-tili": {
+   "id": "nemis-tili/5-sinf-nemis-tili",
+   "subject": "nemis-tili",
+   "book": "5-sinf-nemis-tili",
+   "grade": 5,
+   "path": "content/nemis-tili/books/5-sinf-nemis-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 2188,
+    "quiz_items": 1320,
+    "entities": 1631,
+    "published_items": 0
+   },
+   "source_sha256": "537efdf301bd96fc99505dd47518e321bd93d3022567832729ff2d37f95ea8ee",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/5-sinf-nemis-tili-metodika": {
+   "id": "nemis-tili/5-sinf-nemis-tili-metodika",
+   "subject": "nemis-tili",
+   "book": "5-sinf-nemis-tili-metodika",
+   "grade": 5,
+   "path": "content/nemis-tili/books/5-sinf-nemis-tili-metodika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 24,
+    "chunks": 24,
+    "facts": 2674,
+    "quiz_items": 970,
+    "entities": 1404,
+    "published_items": 0
+   },
+   "source_sha256": "07b31887b85a141647d9ea2d9ef5c26c4b334b1f0869026c63784e34447f02fb",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/6-sinf-nemis-tili": {
+   "id": "nemis-tili/6-sinf-nemis-tili",
+   "subject": "nemis-tili",
+   "book": "6-sinf-nemis-tili",
+   "grade": 6,
+   "path": "content/nemis-tili/books/6-sinf-nemis-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 1105,
+    "quiz_items": 591,
+    "entities": 1087,
+    "published_items": 0
+   },
+   "source_sha256": "e0b2691ac44212cb1b13e13f1b685d4d5bcd6660c4de5f250de16c20a59b1a48",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/7-sinf-nemis-tili": {
+   "id": "nemis-tili/7-sinf-nemis-tili",
+   "subject": "nemis-tili",
+   "book": "7-sinf-nemis-tili",
+   "grade": 7,
+   "path": "content/nemis-tili/books/7-sinf-nemis-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 21,
+    "chunks": 21,
+    "facts": 1267,
+    "quiz_items": 413,
+    "entities": 1218,
+    "published_items": 0
+   },
+   "source_sha256": "f6a914302c5f57d7131c026ebca9fb49a493c5504730b2222bf8a94f444b0962",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/8-sinf-nemis-tili": {
+   "id": "nemis-tili/8-sinf-nemis-tili",
+   "subject": "nemis-tili",
+   "book": "8-sinf-nemis-tili",
+   "grade": 8,
+   "path": "content/nemis-tili/books/8-sinf-nemis-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 1462,
+    "quiz_items": 354,
+    "entities": 1436,
+    "published_items": 0
+   },
+   "source_sha256": "306b07832774955b75dfa7b005f235aed0a9df6ab6aecd02491e3e2f1a44249c",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "nemis-tili/9-sinf-nemis-tili": {
+   "id": "nemis-tili/9-sinf-nemis-tili",
+   "subject": "nemis-tili",
+   "book": "9-sinf-nemis-tili",
+   "grade": 9,
+   "path": "content/nemis-tili/books/9-sinf-nemis-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 1838,
+    "quiz_items": 849,
+    "entities": 1819,
+    "published_items": 0
+   },
+   "source_sha256": "bcb3044dfc05650855121ce614e4d9d02c58cdaea26a8ab8c5828576a9e26f25",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "odobnoma/1-sinf-odobnoma": {
+   "id": "odobnoma/1-sinf-odobnoma",
+   "subject": "odobnoma",
+   "book": "1-sinf-odobnoma",
+   "grade": 1,
+   "path": "content/odobnoma/books/1-sinf-odobnoma",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 8,
+    "chunks": 8,
+    "facts": 56,
+    "quiz_items": 31,
+    "entities": 21,
+    "published_items": 0
+   },
+   "source_sha256": "56c1ec81fd58f97b4ed7215dcfc5037338ef0baca88e2a956236cda2425ca855",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "odobnoma/2-sinf-odobnoma": {
+   "id": "odobnoma/2-sinf-odobnoma",
+   "subject": "odobnoma",
+   "book": "2-sinf-odobnoma",
+   "grade": 2,
+   "path": "content/odobnoma/books/2-sinf-odobnoma",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 10,
+    "chunks": 10,
+    "facts": 121,
+    "quiz_items": 82,
+    "entities": 33,
+    "published_items": 0
+   },
+   "source_sha256": "aa6f7d518f33f544330a15ce2ba08a872f7598d165709b667b87e3c287a19463",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "odobnoma/3-sinf-odobnoma": {
+   "id": "odobnoma/3-sinf-odobnoma",
+   "subject": "odobnoma",
+   "book": "3-sinf-odobnoma",
+   "grade": 3,
+   "path": "content/odobnoma/books/3-sinf-odobnoma",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 12,
+    "chunks": 12,
+    "facts": 220,
+    "quiz_items": 147,
+    "entities": 55,
+    "published_items": 0
+   },
+   "source_sha256": "91458dbfcba30ab38f66f0273d8b9e0d12119d40f8925a2b0cbb149bc0b9a7b1",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "odobnoma/4-sinf-odobnoma": {
+   "id": "odobnoma/4-sinf-odobnoma",
+   "subject": "odobnoma",
+   "book": "4-sinf-odobnoma",
+   "grade": 4,
+   "path": "content/odobnoma/books/4-sinf-odobnoma",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 12,
+    "chunks": 12,
+    "facts": 291,
+    "quiz_items": 158,
+    "entities": 69,
+    "published_items": 0
+   },
+   "source_sha256": "879a0594fbad43fb645392c6d8d8cc64b852db0456d2fe9150e3357e2a8da261",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/1-sinf-alifbe": {
+   "id": "ona-tili/1-sinf-alifbe",
+   "subject": "ona-tili",
+   "book": "1-sinf-alifbe",
+   "grade": 1,
+   "path": "content/ona-tili/books/1-sinf-alifbe",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 2,
+    "facts": 2,
+    "quiz_items": 0,
+    "entities": 3,
+    "published_items": 0
+   },
+   "source_sha256": "63b243a1c2c768bca6ca07bc8ff9017b4050e806f2ac2ff31c97ce9f6dab3c24",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/1-sinf-nutq-ostirish-maxsus": {
+   "id": "ona-tili/1-sinf-nutq-ostirish-maxsus",
+   "subject": "ona-tili",
+   "book": "1-sinf-nutq-ostirish-maxsus",
+   "grade": 1,
+   "path": "content/ona-tili/books/1-sinf-nutq-ostirish-maxsus",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 47,
+    "facts": 65,
+    "quiz_items": 0,
+    "entities": 107,
+    "published_items": 0
+   },
+   "source_sha256": "a1ef3c391edd5efaeea0d2aaf18ba4741dfaaf4e63464f03b427f1ff12c0af60",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/1-sinf-ona-tili": {
+   "id": "ona-tili/1-sinf-ona-tili",
+   "subject": "ona-tili",
+   "book": "1-sinf-ona-tili",
+   "grade": 1,
+   "path": "content/ona-tili/books/1-sinf-ona-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 7,
+    "chunks": 3,
+    "facts": 140,
+    "quiz_items": 87,
+    "entities": 143,
+    "published_items": 0
+   },
+   "source_sha256": "dfe897d95c485de073f2c370864ddb9e8dcec17d9279bf882cd927506e15ef05",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/1-sinf-oqish": {
+   "id": "ona-tili/1-sinf-oqish",
+   "subject": "ona-tili",
+   "book": "1-sinf-oqish",
+   "grade": 1,
+   "path": "content/ona-tili/books/1-sinf-oqish",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 6,
+    "facts": 57,
+    "quiz_items": 0,
+    "entities": 63,
+    "published_items": 0
+   },
+   "source_sha256": "56a6db7664cec84294b55cbc24f8abfd8f629d99b98f140e34bb00dc305fdb79",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/1-sinf-yozuv-daftari": {
+   "id": "ona-tili/1-sinf-yozuv-daftari",
+   "subject": "ona-tili",
+   "book": "1-sinf-yozuv-daftari",
+   "grade": 1,
+   "path": "content/ona-tili/books/1-sinf-yozuv-daftari",
+   "stages": [
+    "source",
+    "structure",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 12,
+    "facts": 0,
+    "quiz_items": 0,
+    "entities": 0,
+    "published_items": 0
+   },
+   "source_sha256": "e33ab237235c3b7e7f57a81e98b2002e964e724d00592a46b22b76672bb64e5d",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/10-sinf-ona-tili": {
+   "id": "ona-tili/10-sinf-ona-tili",
+   "subject": "ona-tili",
+   "book": "10-sinf-ona-tili",
+   "grade": 10,
+   "path": "content/ona-tili/books/10-sinf-ona-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 8,
+    "chunks": 42,
+    "facts": 280,
+    "quiz_items": 157,
+    "entities": 308,
+    "published_items": 0
+   },
+   "source_sha256": "d2a33392080b7c75ab5ca4b3a6bc0046439e4dd896fcd2a05e31d5c35a40f030",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/11-sinf-ona-tili-1-qism": {
+   "id": "ona-tili/11-sinf-ona-tili-1-qism",
+   "subject": "ona-tili",
+   "book": "11-sinf-ona-tili-1-qism",
+   "grade": 11,
+   "path": "content/ona-tili/books/11-sinf-ona-tili-1-qism",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 2,
+    "facts": 16,
+    "quiz_items": 6,
+    "entities": 18,
+    "published_items": 0
+   },
+   "source_sha256": "6cfc60aa734e4f81b83f4972dcc0d5d1b7c732d4c98a3dbbda240084f059d2f3",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/11-sinf-ona-tili-2-qism": {
+   "id": "ona-tili/11-sinf-ona-tili-2-qism",
+   "subject": "ona-tili",
+   "book": "11-sinf-ona-tili-2-qism",
+   "grade": 11,
+   "path": "content/ona-tili/books/11-sinf-ona-tili-2-qism",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 4,
+    "chunks": 33,
+    "facts": 269,
+    "quiz_items": 174,
+    "entities": 292,
+    "published_items": 0
+   },
+   "source_sha256": "7b53df9c64e36ab3d10009efb04027eb9a8385a9206c1b100668a4fb3a0afa12",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/2-sinf-ona-tili": {
+   "id": "ona-tili/2-sinf-ona-tili",
+   "subject": "ona-tili",
+   "book": "2-sinf-ona-tili",
+   "grade": 2,
+   "path": "content/ona-tili/books/2-sinf-ona-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 13,
+    "chunks": 38,
+    "facts": 175,
+    "quiz_items": 74,
+    "entities": 208,
+    "published_items": 0
+   },
+   "source_sha256": "758b4b582bfba13169d82415403e211ed6e17ce28f49ed486b7df5edcbcb2d18",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/2-sinf-oqish": {
+   "id": "ona-tili/2-sinf-oqish",
+   "subject": "ona-tili",
+   "book": "2-sinf-oqish",
+   "grade": 2,
+   "path": "content/ona-tili/books/2-sinf-oqish",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 41,
+    "chunks": 48,
+    "facts": 172,
+    "quiz_items": 0,
+    "entities": 219,
+    "published_items": 0
+   },
+   "source_sha256": "13aa6ceef5f596a331bc79464b9b242ef90215ea656ccd0d4e9f56ad17e56c77",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/3-sinf-ona-tili": {
+   "id": "ona-tili/3-sinf-ona-tili",
+   "subject": "ona-tili",
+   "book": "3-sinf-ona-tili",
+   "grade": 3,
+   "path": "content/ona-tili/books/3-sinf-ona-tili",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 11,
+    "facts": 195,
+    "quiz_items": 83,
+    "entities": 201,
+    "published_items": 0
+   },
+   "source_sha256": "b59869c0c044c3a9e2f4a5d3ae16431bc046fc4dee5effade10e666a4b750cf6",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/3-sinf-oqish": {
+   "id": "ona-tili/3-sinf-oqish",
+   "subject": "ona-tili",
+   "book": "3-sinf-oqish",
+   "grade": 3,
+   "path": "content/ona-tili/books/3-sinf-oqish",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 48,
+    "facts": 149,
+    "quiz_items": 0,
+    "entities": 150,
+    "published_items": 0
+   },
+   "source_sha256": "142abfbc0a7b13dde9d003fe69971fb7685d461375e8784f73ebb912ae0b0f8d",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/3-sinf-oqish-metodika": {
+   "id": "ona-tili/3-sinf-oqish-metodika",
+   "subject": "ona-tili",
+   "book": "3-sinf-oqish-metodika",
+   "grade": 3,
+   "path": "content/ona-tili/books/3-sinf-oqish-metodika",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 36,
+    "facts": 352,
+    "quiz_items": 2,
+    "entities": 385,
+    "published_items": 0
+   },
+   "source_sha256": "23a2b6e75b089d59e026e5b750f4713300773a753c45e166a3eb728970071d4f",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/4-sinf-ona-tili": {
+   "id": "ona-tili/4-sinf-ona-tili",
+   "subject": "ona-tili",
+   "book": "4-sinf-ona-tili",
+   "grade": 4,
+   "path": "content/ona-tili/books/4-sinf-ona-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 3,
+    "chunks": 43,
+    "facts": 166,
+    "quiz_items": 99,
+    "entities": 206,
+    "published_items": 0
+   },
+   "source_sha256": "687d91c36632e63e204deb503306a2826c0cb7a7b2ded3973ea6b1fdcebd1540",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/4-sinf-oqish": {
+   "id": "ona-tili/4-sinf-oqish",
+   "subject": "ona-tili",
+   "book": "4-sinf-oqish",
+   "grade": 4,
+   "path": "content/ona-tili/books/4-sinf-oqish",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 14,
+    "chunks": 39,
+    "facts": 145,
+    "quiz_items": 0,
+    "entities": 183,
+    "published_items": 0
+   },
+   "source_sha256": "2b80fa041ce07a44ec27e4aadafd454aaa906de758700176f17b8312852b8934",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/4-sinf-oqish-metodika": {
+   "id": "ona-tili/4-sinf-oqish-metodika",
+   "subject": "ona-tili",
+   "book": "4-sinf-oqish-metodika",
+   "grade": 4,
+   "path": "content/ona-tili/books/4-sinf-oqish-metodika",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 13,
+    "chunks": 9,
+    "facts": 512,
+    "quiz_items": 0,
+    "entities": 515,
+    "published_items": 0
+   },
+   "source_sha256": "a83966d6fb65b8bc63eef7a310dad9738ab38284f08dc65a503b81265ffd4d08",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/5-sinf-ona-tili": {
+   "id": "ona-tili/5-sinf-ona-tili",
+   "subject": "ona-tili",
+   "book": "5-sinf-ona-tili",
+   "grade": 5,
+   "path": "content/ona-tili/books/5-sinf-ona-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 33,
+    "chunks": 67,
+    "facts": 460,
+    "quiz_items": 116,
+    "entities": 522,
+    "published_items": 0
+   },
+   "source_sha256": "2e8118c5b3bdc9dcbcfc0381bfe4318efd257a640e4564226e7f3f5f7954056d",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/6-sinf-ona-tili": {
+   "id": "ona-tili/6-sinf-ona-tili",
+   "subject": "ona-tili",
+   "book": "6-sinf-ona-tili",
+   "grade": 6,
+   "path": "content/ona-tili/books/6-sinf-ona-tili",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 82,
+    "facts": 965,
+    "quiz_items": 267,
+    "entities": 1042,
+    "published_items": 0
+   },
+   "source_sha256": "216d07cdd61291986e1ca4ec7967dfd35cf162f2e4f46d34565ba70bbd118ca2",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/7-sinf-ona-tili": {
+   "id": "ona-tili/7-sinf-ona-tili",
+   "subject": "ona-tili",
+   "book": "7-sinf-ona-tili",
+   "grade": 7,
+   "path": "content/ona-tili/books/7-sinf-ona-tili",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 49,
+    "facts": 517,
+    "quiz_items": 243,
+    "entities": 563,
+    "published_items": 0
+   },
+   "source_sha256": "5170ff7afaa307bb83b4269b60f9a0c225e56dfa1b2d0fe09bf5d8bd8b3329c0",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/8-sinf-ona-tili": {
+   "id": "ona-tili/8-sinf-ona-tili",
+   "subject": "ona-tili",
+   "book": "8-sinf-ona-tili",
+   "grade": 8,
+   "path": "content/ona-tili/books/8-sinf-ona-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 27,
+    "chunks": 93,
+    "facts": 716,
+    "quiz_items": 185,
+    "entities": 790,
+    "published_items": 0
+   },
+   "source_sha256": "2c4e0e9fd8342da941a3d2d1948de98570f4338d4b405f6b6d192ed8e40cd7f2",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ona-tili/9-sinf-ona-tili": {
+   "id": "ona-tili/9-sinf-ona-tili",
+   "subject": "ona-tili",
+   "book": "9-sinf-ona-tili",
+   "grade": 9,
+   "path": "content/ona-tili/books/9-sinf-ona-tili",
+   "stages": [
+    "source",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PARTIAL",
+   "missing_stage": "topics",
+   "counts": {
+    "topics": 0,
+    "chunks": 46,
+    "facts": 504,
+    "quiz_items": 217,
+    "entities": 539,
+    "published_items": 0
+   },
+   "source_sha256": "11c42fe3197bba7d1fb3dac5f098b0e436d223cc6a69ebb43c1715a6ad41e3b3",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ozbek-tili/5-sinf-ozbek-tili": {
+   "id": "ozbek-tili/5-sinf-ozbek-tili",
+   "subject": "ozbek-tili",
+   "book": "5-sinf-ozbek-tili",
+   "grade": 5,
+   "path": "content/ozbek-tili/books/5-sinf-ozbek-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 21,
+    "chunks": 21,
+    "facts": 1145,
+    "quiz_items": 512,
+    "entities": 978,
+    "published_items": 0
+   },
+   "source_sha256": "2e299468239627022cf3466673d2a6ed5274c6adc3fc9b4f1ae8f35f13eb218f",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ozbek-tili/6-sinf-ozbek-tili": {
+   "id": "ozbek-tili/6-sinf-ozbek-tili",
+   "subject": "ozbek-tili",
+   "book": "6-sinf-ozbek-tili",
+   "grade": 6,
+   "path": "content/ozbek-tili/books/6-sinf-ozbek-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 22,
+    "chunks": 22,
+    "facts": 1781,
+    "quiz_items": 971,
+    "entities": 1427,
+    "published_items": 0
+   },
+   "source_sha256": "d33d691ecc1578ac8e0246c5d4a4c89f6876c09721a28bbbadc989472632f27a",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ozbek-tili/8-sinf-ozbek-tili": {
+   "id": "ozbek-tili/8-sinf-ozbek-tili",
+   "subject": "ozbek-tili",
+   "book": "8-sinf-ozbek-tili",
+   "grade": 8,
+   "path": "content/ozbek-tili/books/8-sinf-ozbek-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 16,
+    "chunks": 16,
+    "facts": 1206,
+    "quiz_items": 268,
+    "entities": 1101,
+    "published_items": 0
+   },
+   "source_sha256": "032b5573801c20e48f2aff9b4b4a186a993b7df70786a0e51fa22fcad7b57058",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "ozbek-tili/9-sinf-ozbek-tili": {
+   "id": "ozbek-tili/9-sinf-ozbek-tili",
+   "subject": "ozbek-tili",
+   "book": "9-sinf-ozbek-tili",
+   "grade": 9,
+   "path": "content/ozbek-tili/books/9-sinf-ozbek-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 16,
+    "chunks": 16,
+    "facts": 1983,
+    "quiz_items": 504,
+    "entities": 1781,
+    "published_items": 0
+   },
+   "source_sha256": "f239bd99ef84e0035210e0b64ebe3332096509a7e94150772bef705243dc3423",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "rus-tili/10-sinf-rus-tili": {
+   "id": "rus-tili/10-sinf-rus-tili",
+   "subject": "rus-tili",
+   "book": "10-sinf-rus-tili",
+   "grade": 10,
+   "path": "content/rus-tili/books/10-sinf-rus-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 24,
+    "chunks": 24,
+    "facts": 1557,
+    "quiz_items": 484,
+    "entities": 1337,
+    "published_items": 0
+   },
+   "source_sha256": "5aaf24392f630c6f320ce31dede632b14214d709c56994850b1840716270d3cf",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "rus-tili/11-sinf-rus-tili": {
+   "id": "rus-tili/11-sinf-rus-tili",
+   "subject": "rus-tili",
+   "book": "11-sinf-rus-tili",
+   "grade": 11,
+   "path": "content/rus-tili/books/11-sinf-rus-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 24,
+    "chunks": 24,
+    "facts": 1165,
+    "quiz_items": 711,
+    "entities": 1086,
+    "published_items": 0
+   },
+   "source_sha256": "3917d3359bcdd662d5ca41a922d598d6dd5ecce70b4439289d321ec6b3450cc2",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "rus-tili/2-sinf-rus-tili": {
+   "id": "rus-tili/2-sinf-rus-tili",
+   "subject": "rus-tili",
+   "book": "2-sinf-rus-tili",
+   "grade": 2,
+   "path": "content/rus-tili/books/2-sinf-rus-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 16,
+    "chunks": 16,
+    "facts": 364,
+    "quiz_items": 2,
+    "entities": 369,
+    "published_items": 0
+   },
+   "source_sha256": "b89556f4f2d553be6c3d94a1239eef8df0dbfc09a59ada6a915574bdfcb53a3c",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "rus-tili/3-sinf-rus-tili": {
+   "id": "rus-tili/3-sinf-rus-tili",
+   "subject": "rus-tili",
+   "book": "3-sinf-rus-tili",
+   "grade": 3,
+   "path": "content/rus-tili/books/3-sinf-rus-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 24,
+    "chunks": 24,
+    "facts": 808,
+    "quiz_items": 496,
+    "entities": 584,
+    "published_items": 0
+   },
+   "source_sha256": "9336ddbe515211884a8189453c1f1232045627083bbc9aa1b678618dc0c03f14",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "rus-tili/4-sinf-rus-tili": {
+   "id": "rus-tili/4-sinf-rus-tili",
+   "subject": "rus-tili",
+   "book": "4-sinf-rus-tili",
+   "grade": 4,
+   "path": "content/rus-tili/books/4-sinf-rus-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 1425,
+    "quiz_items": 669,
+    "entities": 1289,
+    "published_items": 0
+   },
+   "source_sha256": "ef3a622a65d3314a0a0151e8112a9a7e76fe49566336374249cb98410decb9fd",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "rus-tili/5-sinf-rus-tili": {
+   "id": "rus-tili/5-sinf-rus-tili",
+   "subject": "rus-tili",
+   "book": "5-sinf-rus-tili",
+   "grade": 5,
+   "path": "content/rus-tili/books/5-sinf-rus-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 34,
+    "chunks": 34,
+    "facts": 1303,
+    "quiz_items": 503,
+    "entities": 1153,
+    "published_items": 0
+   },
+   "source_sha256": "75f3f67bf11f901c586ce7340892e8e29fc1d0b6ec2152824a863de32286caf5",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "rus-tili/6-sinf-rus-tili": {
+   "id": "rus-tili/6-sinf-rus-tili",
+   "subject": "rus-tili",
+   "book": "6-sinf-rus-tili",
+   "grade": 6,
+   "path": "content/rus-tili/books/6-sinf-rus-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 19,
+    "chunks": 19,
+    "facts": 932,
+    "quiz_items": 394,
+    "entities": 843,
+    "published_items": 0
+   },
+   "source_sha256": "ed3e012e0a3708f76361f6f9e1844a05fa9b2cc0b7e597118fa4d3540cf6a5bc",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "rus-tili/7-sinf-rus-tili": {
+   "id": "rus-tili/7-sinf-rus-tili",
+   "subject": "rus-tili",
+   "book": "7-sinf-rus-tili",
+   "grade": 7,
+   "path": "content/rus-tili/books/7-sinf-rus-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 22,
+    "chunks": 22,
+    "facts": 1325,
+    "quiz_items": 478,
+    "entities": 1280,
+    "published_items": 0
+   },
+   "source_sha256": "5c95596787969ae8225de47928ef61b8d5556a7f278bb349bb65506b1015ee0a",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "rus-tili/8-sinf-rus-tili-uz": {
+   "id": "rus-tili/8-sinf-rus-tili-uz",
+   "subject": "rus-tili",
+   "book": "8-sinf-rus-tili-uz",
+   "grade": 8,
+   "path": "content/rus-tili/books/8-sinf-rus-tili-uz",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 18,
+    "chunks": 18,
+    "facts": 1129,
+    "quiz_items": 930,
+    "entities": 1066,
+    "published_items": 0
+   },
+   "source_sha256": "d9169fdbbdfb6e4bc2a8466c35fbfbada3a4240e438d4344e62d72e2814a146d",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "rus-tili/9-sinf-rus-tili": {
+   "id": "rus-tili/9-sinf-rus-tili",
+   "subject": "rus-tili",
+   "book": "9-sinf-rus-tili",
+   "grade": 9,
+   "path": "content/rus-tili/books/9-sinf-rus-tili",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 1138,
+    "quiz_items": 585,
+    "entities": 964,
+    "published_items": 0
+   },
+   "source_sha256": "025c0a4e90c74404f9b36fdc7e7d1672848979cd9893f7aa07460dd2777be7c2",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tabiatshunoslik/1-sinf-atrofimizdagi-olam": {
+   "id": "tabiatshunoslik/1-sinf-atrofimizdagi-olam",
+   "subject": "tabiatshunoslik",
+   "book": "1-sinf-atrofimizdagi-olam",
+   "grade": 1,
+   "path": "content/tabiatshunoslik/books/1-sinf-atrofimizdagi-olam",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 31,
+    "chunks": 31,
+    "facts": 67,
+    "quiz_items": 33,
+    "entities": 63,
+    "published_items": 0
+   },
+   "source_sha256": "2affaa9b9f252de9163df79853de377f84db99e4c31eda2ba1728f888ec78ea9",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tabiatshunoslik/2-sinf-atrofimizdagi-olam": {
+   "id": "tabiatshunoslik/2-sinf-atrofimizdagi-olam",
+   "subject": "tabiatshunoslik",
+   "book": "2-sinf-atrofimizdagi-olam",
+   "grade": 2,
+   "path": "content/tabiatshunoslik/books/2-sinf-atrofimizdagi-olam",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 13,
+    "chunks": 13,
+    "facts": 284,
+    "quiz_items": 247,
+    "entities": 47,
+    "published_items": 0
+   },
+   "source_sha256": "0cd956a7beb96aebe151ec66a48a4077c136bdafa82927f9c3f51a0d481c043d",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tabiatshunoslik/3-sinf-tabiatshunoslik": {
+   "id": "tabiatshunoslik/3-sinf-tabiatshunoslik",
+   "subject": "tabiatshunoslik",
+   "book": "3-sinf-tabiatshunoslik",
+   "grade": 3,
+   "path": "content/tabiatshunoslik/books/3-sinf-tabiatshunoslik",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 16,
+    "chunks": 16,
+    "facts": 459,
+    "quiz_items": 388,
+    "entities": 74,
+    "published_items": 0
+   },
+   "source_sha256": "0046e577e16f52ed2b8dad756e31d463cf31004de3c18e188e1d941620619a22",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tabiatshunoslik/4-sinf-tabiatshunoslik": {
+   "id": "tabiatshunoslik/4-sinf-tabiatshunoslik",
+   "subject": "tabiatshunoslik",
+   "book": "4-sinf-tabiatshunoslik",
+   "grade": 4,
+   "path": "content/tabiatshunoslik/books/4-sinf-tabiatshunoslik",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 331,
+    "quiz_items": 269,
+    "entities": 60,
+    "published_items": 0
+   },
+   "source_sha256": "823be439660626ec9c153a3ecf4bd65fa344e1ec6a6d5ab013f682e412f73d53",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tabiiy-fanlar/5-sinf-tabiiy-fanlar": {
+   "id": "tabiiy-fanlar/5-sinf-tabiiy-fanlar",
+   "subject": "tabiiy-fanlar",
+   "book": "5-sinf-tabiiy-fanlar",
+   "grade": 5,
+   "path": "content/tabiiy-fanlar/books/5-sinf-tabiiy-fanlar",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 21,
+    "chunks": 21,
+    "facts": 532,
+    "quiz_items": 331,
+    "entities": 141,
+    "published_items": 14
+   },
+   "source_sha256": "5f439bf330f086cdab0501eb014f87052d3c8f09adc369f798f43a0dc1083c5a",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarbiya/1-sinf-tarbiya": {
+   "id": "tarbiya/1-sinf-tarbiya",
+   "subject": "tarbiya",
+   "book": "1-sinf-tarbiya",
+   "grade": 1,
+   "path": "content/tarbiya/books/1-sinf-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 8,
+    "chunks": 8,
+    "facts": 74,
+    "quiz_items": 60,
+    "entities": 19,
+    "published_items": 0
+   },
+   "source_sha256": "c380e01ef0577b6b28f4cfed1ca177d9b839a3b84fa881d1018b8ffde8fe9f83",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarbiya/10-sinf-tarbiya": {
+   "id": "tarbiya/10-sinf-tarbiya",
+   "subject": "tarbiya",
+   "book": "10-sinf-tarbiya",
+   "grade": 10,
+   "path": "content/tarbiya/books/10-sinf-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 16,
+    "chunks": 16,
+    "facts": 655,
+    "quiz_items": 480,
+    "entities": 72,
+    "published_items": 15
+   },
+   "source_sha256": "bfefa61d851724032abc6af23d2ec997055a7c4dff35112cc622e0b3f3b754d4",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarbiya/2-sinf-tarbiya": {
+   "id": "tarbiya/2-sinf-tarbiya",
+   "subject": "tarbiya",
+   "book": "2-sinf-tarbiya",
+   "grade": 2,
+   "path": "content/tarbiya/books/2-sinf-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 10,
+    "chunks": 10,
+    "facts": 265,
+    "quiz_items": 204,
+    "entities": 26,
+    "published_items": 0
+   },
+   "source_sha256": "014c8506ba6fdbcb0c8718142f7ff8842552446202f230019d22809acf601a1d",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarbiya/3-sinf-tarbiya": {
+   "id": "tarbiya/3-sinf-tarbiya",
+   "subject": "tarbiya",
+   "book": "3-sinf-tarbiya",
+   "grade": 3,
+   "path": "content/tarbiya/books/3-sinf-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 12,
+    "chunks": 12,
+    "facts": 379,
+    "quiz_items": 295,
+    "entities": 36,
+    "published_items": 0
+   },
+   "source_sha256": "2aa9628c42dd50ea7249e040c200d931e29faa525962750b7b6c4359fb413191",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarbiya/7-sinf-tarbiya": {
+   "id": "tarbiya/7-sinf-tarbiya",
+   "subject": "tarbiya",
+   "book": "7-sinf-tarbiya",
+   "grade": 7,
+   "path": "content/tarbiya/books/7-sinf-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 459,
+    "quiz_items": 346,
+    "entities": 64,
+    "published_items": 5
+   },
+   "source_sha256": "4f175c4205adc3599841263723db8528e3ee4e3520db44785ea497311496fc5b",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarbiya/8-sinf-tarbiya": {
+   "id": "tarbiya/8-sinf-tarbiya",
+   "subject": "tarbiya",
+   "book": "8-sinf-tarbiya",
+   "grade": 8,
+   "path": "content/tarbiya/books/8-sinf-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 467,
+    "quiz_items": 326,
+    "entities": 85,
+    "published_items": 7
+   },
+   "source_sha256": "2af9242f4db2f2cb9cc6b1e5fb2b73123f701012276e7506f1f93c0d20db8ab3",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarbiya/9-sinf-tarbiya": {
+   "id": "tarbiya/9-sinf-tarbiya",
+   "subject": "tarbiya",
+   "book": "9-sinf-tarbiya",
+   "grade": 9,
+   "path": "content/tarbiya/books/9-sinf-tarbiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 16,
+    "chunks": 16,
+    "facts": 433,
+    "quiz_items": 280,
+    "entities": 48,
+    "published_items": 7
+   },
+   "source_sha256": "55bec121d9dc54cc1f8ea2532efd1750cc11f22f70042ee79b169bdc161f2742",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarix/10-sinf_Jahon_tarixi": {
+   "id": "tarix/10-sinf_Jahon_tarixi",
+   "subject": "tarix",
+   "book": "10-sinf_Jahon_tarixi",
+   "grade": 10,
+   "path": "content/tarix/books/10-sinf_Jahon_tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 22,
+    "chunks": 22,
+    "facts": 0,
+    "quiz_items": 0,
+    "entities": 0,
+    "published_items": 0
+   },
+   "source_sha256": "e57cdaff8bc0af90aa607fb53011924291854860653916b2a592dfe2e989c00c",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarix/10-sinf_Ozbekiston_tarixi": {
+   "id": "tarix/10-sinf_Ozbekiston_tarixi",
+   "subject": "tarix",
+   "book": "10-sinf_Ozbekiston_tarixi",
+   "grade": 10,
+   "path": "content/tarix/books/10-sinf_Ozbekiston_tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 28,
+    "chunks": 28,
+    "facts": 0,
+    "quiz_items": 0,
+    "entities": 0,
+    "published_items": 0
+   },
+   "source_sha256": "c35c1b4089256bcf8d389b11b4164fb0112ec8d1d96821adb029d0b5035016e0",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarix/11-sinf_Jahon_tarixi": {
+   "id": "tarix/11-sinf_Jahon_tarixi",
+   "subject": "tarix",
+   "book": "11-sinf_Jahon_tarixi",
+   "grade": 11,
+   "path": "content/tarix/books/11-sinf_Jahon_tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 29,
+    "chunks": 29,
+    "facts": 0,
+    "quiz_items": 0,
+    "entities": 0,
+    "published_items": 0
+   },
+   "source_sha256": "c1dfc274fa1ed7d4a7aa7def92e865acd64ce64431fbcba63b4cc9646a257774",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarix/11-sinf_Ozbekiston_tarixi": {
+   "id": "tarix/11-sinf_Ozbekiston_tarixi",
+   "subject": "tarix",
+   "book": "11-sinf_Ozbekiston_tarixi",
+   "grade": 11,
+   "path": "content/tarix/books/11-sinf_Ozbekiston_tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 22,
+    "chunks": 22,
+    "facts": 0,
+    "quiz_items": 0,
+    "entities": 0,
+    "published_items": 0
+   },
+   "source_sha256": "3e9b856b69de4b280cf98ee4bf8f30a4494eab4eab9303c1fb54d8b0fe3010c1",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarix/6-sinf_Qadimgi_dunyo_tarixi": {
+   "id": "tarix/6-sinf_Qadimgi_dunyo_tarixi",
+   "subject": "tarix",
+   "book": "6-sinf_Qadimgi_dunyo_tarixi",
+   "grade": 6,
+   "path": "content/tarix/books/6-sinf_Qadimgi_dunyo_tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 44,
+    "chunks": 44,
+    "facts": 0,
+    "quiz_items": 0,
+    "entities": 0,
+    "published_items": 0
+   },
+   "source_sha256": "88cfcff9926bd9a382c4f84406d92bfea107efc78ef5a881b2b9cb70347a236e",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarix/7-sinf_Jahon_tarixi": {
+   "id": "tarix/7-sinf_Jahon_tarixi",
+   "subject": "tarix",
+   "book": "7-sinf_Jahon_tarixi",
+   "grade": 7,
+   "path": "content/tarix/books/7-sinf_Jahon_tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 44,
+    "chunks": 44,
+    "facts": 0,
+    "quiz_items": 0,
+    "entities": 0,
+    "published_items": 0
+   },
+   "source_sha256": "e667da81a7b403298d46550d78211423bf3ebf044450f1e4624e199e3d02f423",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarix/7-sinf_Ozbekiston_tarixi": {
+   "id": "tarix/7-sinf_Ozbekiston_tarixi",
+   "subject": "tarix",
+   "book": "7-sinf_Ozbekiston_tarixi",
+   "grade": 7,
+   "path": "content/tarix/books/7-sinf_Ozbekiston_tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 42,
+    "chunks": 42,
+    "facts": 0,
+    "quiz_items": 0,
+    "entities": 0,
+    "published_items": 0
+   },
+   "source_sha256": "4a5f821e88463cfad1dbb232cc54f10d0d27c7efd8d22d77e1a099d8cee5ac7e",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarix/8-sinf_Jahon_tarixi": {
+   "id": "tarix/8-sinf_Jahon_tarixi",
+   "subject": "tarix",
+   "book": "8-sinf_Jahon_tarixi",
+   "grade": 8,
+   "path": "content/tarix/books/8-sinf_Jahon_tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 32,
+    "chunks": 32,
+    "facts": 0,
+    "quiz_items": 0,
+    "entities": 0,
+    "published_items": 0
+   },
+   "source_sha256": "6e5a4f9dd9cd1430294ebc7b35d01428a8ba75bb2f03ad15085a466b53a93a14",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarix/8-sinf_Ozbekiston_tarixi": {
+   "id": "tarix/8-sinf_Ozbekiston_tarixi",
+   "subject": "tarix",
+   "book": "8-sinf_Ozbekiston_tarixi",
+   "grade": 8,
+   "path": "content/tarix/books/8-sinf_Ozbekiston_tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 40,
+    "chunks": 40,
+    "facts": 0,
+    "quiz_items": 0,
+    "entities": 0,
+    "published_items": 0
+   },
+   "source_sha256": "bdf91316bad432dafd6386b7f3894bfcc69737d9b26c907a675e53f239d63d22",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarix/9-sinf_Jahon_tarixi": {
+   "id": "tarix/9-sinf_Jahon_tarixi",
+   "subject": "tarix",
+   "book": "9-sinf_Jahon_tarixi",
+   "grade": 9,
+   "path": "content/tarix/books/9-sinf_Jahon_tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 41,
+    "chunks": 41,
+    "facts": 0,
+    "quiz_items": 0,
+    "entities": 0,
+    "published_items": 0
+   },
+   "source_sha256": "ef52a535a679602006bb5cad4cc665f780aa64725f93c669d8f3af42de778bbc",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tarix/9-sinf_Ozbekiston_tarixi": {
+   "id": "tarix/9-sinf_Ozbekiston_tarixi",
+   "subject": "tarix",
+   "book": "9-sinf_Ozbekiston_tarixi",
+   "grade": 9,
+   "path": "content/tarix/books/9-sinf_Ozbekiston_tarixi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 37,
+    "chunks": 37,
+    "facts": 0,
+    "quiz_items": 0,
+    "entities": 0,
+    "published_items": 0
+   },
+   "source_sha256": "bd0af0a0662c9b38b6c955acb9f3ebaf4af7630655029bda1793f16a44d29bbb",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tasviriy-sanat/1-sinf-tasviriy-sanat": {
+   "id": "tasviriy-sanat/1-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "book": "1-sinf-tasviriy-sanat",
+   "grade": 1,
+   "path": "content/tasviriy-sanat/books/1-sinf-tasviriy-sanat",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 7,
+    "chunks": 7,
+    "facts": 35,
+    "quiz_items": 12,
+    "entities": 21,
+    "published_items": 0
+   },
+   "source_sha256": "d67528b04e36a794e5cbb06b16bc18c0403e613569b33fa65d6e9329f49a1bbb",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tasviriy-sanat/2-sinf-tasviriy-sanat": {
+   "id": "tasviriy-sanat/2-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "book": "2-sinf-tasviriy-sanat",
+   "grade": 2,
+   "path": "content/tasviriy-sanat/books/2-sinf-tasviriy-sanat",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 16,
+    "chunks": 16,
+    "facts": 241,
+    "quiz_items": 172,
+    "entities": 46,
+    "published_items": 0
+   },
+   "source_sha256": "9afff09e8e7f955825ed2bedb71bb9a8b7223928684fc8e5e1563cf2b32a2efb",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tasviriy-sanat/3-sinf-tasviriy-sanat": {
+   "id": "tasviriy-sanat/3-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "book": "3-sinf-tasviriy-sanat",
+   "grade": 3,
+   "path": "content/tasviriy-sanat/books/3-sinf-tasviriy-sanat",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 21,
+    "chunks": 21,
+    "facts": 302,
+    "quiz_items": 217,
+    "entities": 66,
+    "published_items": 0
+   },
+   "source_sha256": "f0e316ec6898e5c6a6cc1300b17e60812513fa25bcbf21adbf6d005b783823b4",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tasviriy-sanat/4-sinf-tasviriy-sanat": {
+   "id": "tasviriy-sanat/4-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "book": "4-sinf-tasviriy-sanat",
+   "grade": 4,
+   "path": "content/tasviriy-sanat/books/4-sinf-tasviriy-sanat",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 392,
+    "quiz_items": 294,
+    "entities": 61,
+    "published_items": 0
+   },
+   "source_sha256": "1c8a13155dd300b9cda5360c4356fddd03845f3626a869990ba47640ef3611c1",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tasviriy-sanat/5-sinf-tasviriy-sanat": {
+   "id": "tasviriy-sanat/5-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "book": "5-sinf-tasviriy-sanat",
+   "grade": 5,
+   "path": "content/tasviriy-sanat/books/5-sinf-tasviriy-sanat",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 16,
+    "chunks": 16,
+    "facts": 394,
+    "quiz_items": 193,
+    "entities": 105,
+    "published_items": 24
+   },
+   "source_sha256": "3cc03cfb4ec443f63257982d1328977ae95b0544d134ae6e60924178a29a8eb4",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tasviriy-sanat/6-sinf-tasviriy-sanat": {
+   "id": "tasviriy-sanat/6-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "book": "6-sinf-tasviriy-sanat",
+   "grade": 6,
+   "path": "content/tasviriy-sanat/books/6-sinf-tasviriy-sanat",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 460,
+    "quiz_items": 356,
+    "entities": 59,
+    "published_items": 14
+   },
+   "source_sha256": "50a75a100fa423c42a57b7c7f9cfcd5518c8a11f732c651c2bb80bc686ecbcb3",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "tasviriy-sanat/7-sinf-tasviriy-sanat": {
+   "id": "tasviriy-sanat/7-sinf-tasviriy-sanat",
+   "subject": "tasviriy-sanat",
+   "book": "7-sinf-tasviriy-sanat",
+   "grade": 7,
+   "path": "content/tasviriy-sanat/books/7-sinf-tasviriy-sanat",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 10,
+    "chunks": 10,
+    "facts": 253,
+    "quiz_items": 175,
+    "entities": 56,
+    "published_items": 15
+   },
+   "source_sha256": "fef504c54b7edddfb17fef2e33c7a31ac10383316412aece5826db7cb568dc51",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "texnologiya/1-sinf-texnologiya": {
+   "id": "texnologiya/1-sinf-texnologiya",
+   "subject": "texnologiya",
+   "book": "1-sinf-texnologiya",
+   "grade": 1,
+   "path": "content/texnologiya/books/1-sinf-texnologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 10,
+    "chunks": 10,
+    "facts": 51,
+    "quiz_items": 2,
+    "entities": 35,
+    "published_items": 0
+   },
+   "source_sha256": "53b38146436865332115b74405ca00e579e4ea322eeedb5e03aa360a91ae580f",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "texnologiya/2-sinf-texnologiya": {
+   "id": "texnologiya/2-sinf-texnologiya",
+   "subject": "texnologiya",
+   "book": "2-sinf-texnologiya",
+   "grade": 2,
+   "path": "content/texnologiya/books/2-sinf-texnologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 11,
+    "chunks": 11,
+    "facts": 75,
+    "quiz_items": 29,
+    "entities": 38,
+    "published_items": 0
+   },
+   "source_sha256": "9750f964362c56dce89873633f0612ec3333a600c2eb955a8c0f34dc5d88cc54",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "texnologiya/3-sinf-texnologiya": {
+   "id": "texnologiya/3-sinf-texnologiya",
+   "subject": "texnologiya",
+   "book": "3-sinf-texnologiya",
+   "grade": 3,
+   "path": "content/texnologiya/books/3-sinf-texnologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 10,
+    "chunks": 10,
+    "facts": 55,
+    "quiz_items": 7,
+    "entities": 33,
+    "published_items": 0
+   },
+   "source_sha256": "2a7b6bc5a69e550f3193154519bbfcbba398153e2f55bd19c7d2864ddc8c2443",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "texnologiya/4-sinf-texnologiya": {
+   "id": "texnologiya/4-sinf-texnologiya",
+   "subject": "texnologiya",
+   "book": "4-sinf-texnologiya",
+   "grade": 4,
+   "path": "content/texnologiya/books/4-sinf-texnologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 14,
+    "chunks": 14,
+    "facts": 289,
+    "quiz_items": 60,
+    "entities": 92,
+    "published_items": 0
+   },
+   "source_sha256": "404a43e937bf2c809f53597153e26a9133d94831967cebfd5455855d029b3243",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "texnologiya/5-sinf-texnologiya": {
+   "id": "texnologiya/5-sinf-texnologiya",
+   "subject": "texnologiya",
+   "book": "5-sinf-texnologiya",
+   "grade": 5,
+   "path": "content/texnologiya/books/5-sinf-texnologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 30,
+    "chunks": 30,
+    "facts": 2128,
+    "quiz_items": 1209,
+    "entities": 280,
+    "published_items": 23
+   },
+   "source_sha256": "afde2c351d3749cf01ff0432385b4475c8579403595de62c2d3505ebb4ee563c",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "texnologiya/6-sinf-texnologiya": {
+   "id": "texnologiya/6-sinf-texnologiya",
+   "subject": "texnologiya",
+   "book": "6-sinf-texnologiya",
+   "grade": 6,
+   "path": "content/texnologiya/books/6-sinf-texnologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 30,
+    "chunks": 30,
+    "facts": 1664,
+    "quiz_items": 875,
+    "entities": 242,
+    "published_items": 34
+   },
+   "source_sha256": "07ba641dfc5ba4389be18ca27f17dfdcb5469ee36331ea5dda3caafbcb73bd89",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "texnologiya/7-sinf-texnologiya": {
+   "id": "texnologiya/7-sinf-texnologiya",
+   "subject": "texnologiya",
+   "book": "7-sinf-texnologiya",
+   "grade": 7,
+   "path": "content/texnologiya/books/7-sinf-texnologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 30,
+    "chunks": 30,
+    "facts": 1623,
+    "quiz_items": 893,
+    "entities": 246,
+    "published_items": 21
+   },
+   "source_sha256": "86f90c5d3ff74cefcfa039f134538f588edf97fcae93d7a02e205ecc66ac7131",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "texnologiya/8-sinf-texnologiya": {
+   "id": "texnologiya/8-sinf-texnologiya",
+   "subject": "texnologiya",
+   "book": "8-sinf-texnologiya",
+   "grade": 8,
+   "path": "content/texnologiya/books/8-sinf-texnologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 19,
+    "chunks": 19,
+    "facts": 44,
+    "quiz_items": 19,
+    "entities": 43,
+    "published_items": 0
+   },
+   "source_sha256": "721a745c89443237dfd4cd8bfce3b8fd346989371118e3f8220203223e1895da",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "texnologiya/9-sinf-texnologiya": {
+   "id": "texnologiya/9-sinf-texnologiya",
+   "subject": "texnologiya",
+   "book": "9-sinf-texnologiya",
+   "grade": 9,
+   "path": "content/texnologiya/books/9-sinf-texnologiya",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 20,
+    "chunks": 20,
+    "facts": 1337,
+    "quiz_items": 697,
+    "entities": 215,
+    "published_items": 64
+   },
+   "source_sha256": "1d95ecc53875ae060e624c13d6fb822907b797050f7fcea811b074b6cbb93a89",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "vatan-tuygusi/5-sinf-vatan-tuygusi": {
+   "id": "vatan-tuygusi/5-sinf-vatan-tuygusi",
+   "subject": "vatan-tuygusi",
+   "book": "5-sinf-vatan-tuygusi",
+   "grade": 5,
+   "path": "content/vatan-tuygusi/books/5-sinf-vatan-tuygusi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 14,
+    "chunks": 14,
+    "facts": 410,
+    "quiz_items": 194,
+    "entities": 62,
+    "published_items": 8
+   },
+   "source_sha256": "700c272ac6a9750a70b6a7046363982c79b61ad24608ad0df92d6375a6078484",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  },
+  "vatan-tuygusi/6-sinf-vatan-tuygusi": {
+   "id": "vatan-tuygusi/6-sinf-vatan-tuygusi",
+   "subject": "vatan-tuygusi",
+   "book": "6-sinf-vatan-tuygusi",
+   "grade": 6,
+   "path": "content/vatan-tuygusi/books/6-sinf-vatan-tuygusi",
+   "stages": [
+    "source",
+    "topics",
+    "structure",
+    "facts",
+    "knowledge"
+   ],
+   "status": "PROCESSED",
+   "missing_stage": "",
+   "counts": {
+    "topics": 15,
+    "chunks": 15,
+    "facts": 545,
+    "quiz_items": 318,
+    "entities": 65,
+    "published_items": 11
+   },
+   "source_sha256": "99b6559c37e0dc7b28af60e4f549932ef11a428293b2398b017133040fc1294a",
+   "first_seen": "2026-11-29T21:36:35+00:00",
+   "processed_at": "2026-11-29T21:36:35+00:00",
+   "updated_at": "2026-11-29T21:37:02+00:00"
+  }
+ },
+ "pending": []
+}

@@ -1,0 +1,1545 @@
+[
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «dida qog'ozda tush bilan ishlash ______ ham foydalanish mumkin.»",
+  "options": [
+   "bosqichga",
+   "texnikasidan",
+   "usullariga",
+   "yasaladi"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «dida qog'ozda tush bilan ishlash texnikasidan ham foydalanish mumkin.» — shu yerda «texnikasidan» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 7,
+   "quote": "dida qog'ozda tush bilan ishlash texnikasidan ham foydalanish mumkin."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikasidan",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Masalan, bronza materiali ko'proq mayda qismlar; ______ esa, mayinlik»",
+  "options": [
+   "yog'och",
+   "metall",
+   "Qog'oz",
+   "plastilin"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Masalan, bronza materiali ko'proq mayda qismlar; yog'och esa, mayinlik» — shu yerda «yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 12,
+   "quote": "Masalan, bronza materiali ko'proq mayda qismlar; yog'och esa, mayinlik"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «haykaltarosh o'z ﬁ krlarini qog'ozda aniqlaydi, keyin uni loydan, ______-»",
+  "options": [
+   "loy",
+   "plastilin",
+   "plastik",
+   "Bo'yoq"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «haykaltarosh o'z ﬁ krlarini qog'ozda aniqlaydi, keyin uni loydan, plastilin-» — shu yerda «plastilin» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 12,
+   "quote": "haykaltarosh o'z ﬁ krlarini qog'ozda aniqlaydi, keyin uni loydan, plastilin-"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=plastilin",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «likda sariq va qizil mis ______, kulolchilikda loy, kashtachilikda ipak iplar,»",
+  "options": [
+   "bo'yoq",
+   "yelim",
+   "metall",
+   "mato"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «likda sariq va qizil mis metall, kulolchilikda loy, kashtachilikda ipak iplar,» — shu yerda «metall» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 14,
+   "quote": "likda sariq va qizil mis metall, kulolchilikda loy, kashtachilikda ipak iplar,"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=metall",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ o'ymakorligida ritm aniqlik, zebolilik va jozibadorlikka eri-»",
+  "options": [
+   "qog'oz",
+   "yelim",
+   "Yog'och",
+   "Bo'yoq"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Yog'och o'ymakorligida ritm aniqlik, zebolilik va jozibadorlikka eri-» — shu yerda «Yog'och» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 18,
+   "quote": "Yog'och o'ymakorligida ritm aniqlik, zebolilik va jozibadorlikka eri-"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Yog'och",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «shaharlarida ko'proq ______. Miskarlik bo'yicha bu shahar ustalarining»",
+  "options": [
+   "usullariga",
+   "yasaladi",
+   "usul",
+   "bosqichda"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «shaharlarida ko'proq yasaladi. Miskarlik bo'yicha bu shahar ustalarining» — shu yerda «yasaladi» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 19,
+   "quote": "shaharlarida ko'proq yasaladi. Miskarlik bo'yicha bu shahar ustalarining"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yasaladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «yuqori dina mik harakatni, ______ egiluvchanlik, odamlarning ichki ruhiy»",
+  "options": [
+   "plastilin",
+   "plastik",
+   "qog'oz",
+   "mato"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «yuqori dina mik harakatni, plastik egiluvchanlik, odamlarning ichki ruhiy» — shu yerda «plastik» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 31,
+   "quote": "yuqori dina mik harakatni, plastik egiluvchanlik, odamlarning ichki ruhiy"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=plastik",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4-______. Shakllarning xarakteri, fakturasi ko'rsatiladi va ish butun bir»",
+  "options": [
+   "bosqich",
+   "yopishtiriladi",
+   "bosqichda",
+   "usuli"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «4-bosqich. Shakllarning xarakteri, fakturasi ko'rsatiladi va ish butun bir» — shu yerda «bosqich» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 34,
+   "quote": "4-bosqich. Shakllarning xarakteri, fakturasi ko'rsatiladi va ish butun bir"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqich",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ramka shaklidagi qurilma (karton yoki qog'ozdan yasalgan maxsus ______)»",
+  "options": [
+   "qalam",
+   "qaychi",
+   "asbob",
+   "Mo'yqalam"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «ramka shaklidagi qurilma (karton yoki qog'ozdan yasalgan maxsus asbob)» — shu yerda «asbob» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 41,
+   "quote": "ramka shaklidagi qurilma (karton yoki qog'ozdan yasalgan maxsus asbob)"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "tasviriy-sanat.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=asbob",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «O'rta Osiyoning go'zal va naﬁ s tabiat manzaralarini ______ yor-»",
+  "options": [
+   "qaychi",
+   "ruchka",
+   "mo'yqalam",
+   "qalam"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «O'rta Osiyoning go'zal va naﬁ s tabiat manzaralarini mo'yqalam yor-» — shu yerda «mo'yqalam» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 62,
+   "quote": "O'rta Osiyoning go'zal va naﬁ s tabiat manzaralarini mo'yqalam yor-"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "tasviriy-sanat.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=mo'yqalam",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «tuzilish shakllari ______. Shuningdek, manzarani chizishda tabiatni sin-»",
+  "options": [
+   "usullari",
+   "chiziladi",
+   "usulidagi",
+   "yasaladi"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «tuzilish shakllari chiziladi. Shuningdek, manzarani chizishda tabiatni sin-» — shu yerda «chiziladi» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 64,
+   "quote": "tuzilish shakllari chiziladi. Shuningdek, manzarani chizishda tabiatni sin-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=chiziladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «tasvirlangan. ______ sohiblari asar mazmunini ochishda iliq sarg'ish,»",
+  "options": [
+   "qaychi",
+   "asbob",
+   "Mo'yqalam",
+   "qalam"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «tasvirlangan. Mo'yqalam sohiblari asar mazmunini ochishda iliq sarg'ish,» — shu yerda «Mo'yqalam» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 81,
+   "quote": "tasvirlangan. Mo'yqalam sohiblari asar mazmunini ochishda iliq sarg'ish,"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "tasviriy-sanat.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Mo'yqalam",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ surtmasi beriladi yoki quruq mo'yqalamda aniq rangli chegaraning»",
+  "options": [
+   "Loy",
+   "plastilin",
+   "Karton",
+   "bo'yoq"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «bo'yoq surtmasi beriladi yoki quruq mo'yqalamda aniq rangli chegaraning» — shu yerda «bo'yoq» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 89,
+   "quote": "bo'yoq surtmasi beriladi yoki quruq mo'yqalamda aniq rangli chegaraning"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bo'yoq",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «bo'ladi. Aynan shu joyda namligicha ishlash ______ qo'llagan ma'qul. Ish-»",
+  "options": [
+   "usulini",
+   "yasaladi",
+   "texnikalarining",
+   "chiziladi"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «bo'ladi. Aynan shu joyda namligicha ishlash usulini qo'llagan ma'qul. Ish-» — shu yerda «usulini» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 89,
+   "quote": "bo'ladi. Aynan shu joyda namligicha ishlash usulini qo'llagan ma'qul. Ish-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulini",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «mib olgach, akvarel bilan ishni boshlash mumkin. ______ surtmalari nam»",
+  "options": [
+   "plastik",
+   "Bo'yoq",
+   "Loy",
+   "yog'och"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «mib olgach, akvarel bilan ishni boshlash mumkin. Bo'yoq surtmalari nam» — shu yerda «Bo'yoq» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 89,
+   "quote": "mib olgach, akvarel bilan ishni boshlash mumkin. Bo'yoq surtmalari nam"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Bo'yoq",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «talab etilgan joylari to'qlashtiriladi. Namligicha ishlash ______ tasvirni niho-»",
+  "options": [
+   "usullarni",
+   "bo'yaladi",
+   "texnikalarining",
+   "usuli"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «talab etilgan joylari to'qlashtiriladi. Namligicha ishlash usuli tasvirni niho-» — shu yerda «usuli» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 89,
+   "quote": "talab etilgan joylari to'qlashtiriladi. Namligicha ishlash usuli tasvirni niho-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usuli",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «hamda ikki-uch dona yorqin qizil, zarg'aldoq va och pushti rangli ______-»",
+  "options": [
+   "mato",
+   "plastik",
+   "metall",
+   "Loy"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «hamda ikki-uch dona yorqin qizil, zarg'aldoq va och pushti rangli mato-» — shu yerda «mato» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 90,
+   "quote": "hamda ikki-uch dona yorqin qizil, zarg'aldoq va och pushti rangli mato-"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=mato",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «shib chiqishlari uchun tasvir ishlash alohida-alohida ______ bo'linadi.»",
+  "options": [
+   "bosqichlarga",
+   "usul",
+   "chiziladi",
+   "usulidagi"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «shib chiqishlari uchun tasvir ishlash alohida-alohida bosqichlarga bo'linadi.» — shu yerda «bosqichlarga» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 112,
+   "quote": "shib chiqishlari uchun tasvir ishlash alohida-alohida bosqichlarga bo'linadi."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichlarga",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «yengilgina chizish lozimmi, deb so'raydilar. Bu o'rinda ______ bilan ma'lum»",
+  "options": [
+   "Mo'yqalam",
+   "qaychi",
+   "qalam",
+   "asbob"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «yengilgina chizish lozimmi, deb so'raydilar. Bu o'rinda qalam bilan ma'lum» — shu yerda «qalam» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 112,
+   "quote": "yengilgina chizish lozimmi, deb so'raydilar. Bu o'rinda qalam bilan ma'lum"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "tasviriy-sanat.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=qalam",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Karkasga loy yoki plastilin shakl bo'yicha ______. Yog'ochdan»",
+  "options": [
+   "bosqichli",
+   "chiziladi",
+   "yopishtiriladi",
+   "tikiladi"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Karkasga loy yoki plastilin shakl bo'yicha yopishtiriladi. Yog'ochdan» — shu yerda «yopishtiriladi» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 116,
+   "quote": "Karkasga loy yoki plastilin shakl bo'yicha yopishtiriladi. Yog'ochdan"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=yopishtiriladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «mon shaklning ichini ______ yog'ochlar bilan tugib, temir ushlagichga karkas»",
+  "options": [
+   "sim",
+   "yelim",
+   "Loy",
+   "Karton"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «mon shaklning ichini sim yog'ochlar bilan tugib, temir ushlagichga karkas» — shu yerda «sim» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 116,
+   "quote": "mon shaklning ichini sim yog'ochlar bilan tugib, temir ushlagichga karkas"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=sim",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Portret chizishning birinchi ______ muhim ahamiyat kasb etadi. Portret-»",
+  "options": [
+   "chiziladi",
+   "usulidagi",
+   "usullariga",
+   "bosqichi"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Portret chizishning birinchi bosqichi muhim ahamiyat kasb etadi. Portret-» — shu yerda «bosqichi» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 121,
+   "quote": "Portret chizishning birinchi bosqichi muhim ahamiyat kasb etadi. Portret-"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ning mazmunli chiqishi shu ______ to'g'ri bajarishga bog'liq. Chunki bu»",
+  "options": [
+   "bosqichni",
+   "yopishtiriladi",
+   "texnikasi",
+   "bosqichli"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «ning mazmunli chiqishi shu bosqichni to'g'ri bajarishga bog'liq. Chunki bu» — shu yerda «bosqichni» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 121,
+   "quote": "ning mazmunli chiqishi shu bosqichni to'g'ri bajarishga bog'liq. Chunki bu"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichni",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 5,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «lida bajarish kabi rangtasvirda ham ______ tasvirlar ishlash mumkin.»",
+  "options": [
+   "bosqichli",
+   "bo'yaladi",
+   "usullariga",
+   "texnikaviy"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «lida bajarish kabi rangtasvirda ham bosqichli tasvirlar ishlash mumkin.» — shu yerda «bosqichli» ishlatilgan.",
+  "evidence": {
+   "book": "5-sinf-tasviriy-sanat",
+   "page": 123,
+   "quote": "lida bajarish kabi rangtasvirda ham bosqichli tasvirlar ishlash mumkin."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichli",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «asosiy ______ hisoblanadi. Shu davrdan boshlab milliy o'ziga xos»",
+  "options": [
+   "bosqichlarga",
+   "bosqich",
+   "bosqichli",
+   "usulini"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «asosiy bosqich hisoblanadi. Shu davrdan boshlab milliy o'ziga xos» — shu yerda «bosqich» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 6,
+   "quote": "asosiy bosqich hisoblanadi. Shu davrdan boshlab milliy o'ziga xos"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqich",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «X-XII asrlarda san'at taraqqiyoti yangi ______ ko'tarila boshladi.»",
+  "options": [
+   "texnikalarining",
+   "bo'yaladi",
+   "bosqichga",
+   "usul"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «X-XII asrlarda san'at taraqqiyoti yangi bosqichga ko'tarila boshladi.» — shu yerda «bosqichga» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 7,
+   "quote": "X-XII asrlarda san'at taraqqiyoti yangi bosqichga ko'tarila boshladi."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichga",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «boshladi. Bino qurish ______ mukammallashdi. Pishiq g'isht keng»",
+  "options": [
+   "usullariga",
+   "usullarni",
+   "texnikasi",
+   "bosqich"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «boshladi. Bino qurish texnikasi mukammallashdi. Pishiq g'isht keng» — shu yerda «texnikasi» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 10,
+   "quote": "boshladi. Bino qurish texnikasi mukammallashdi. Pishiq g'isht keng"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikasi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «tekislik yuzasida ______. Bularga grafika, rangtasvir va relefli»",
+  "options": [
+   "bosqichga",
+   "bajariladi",
+   "usulda",
+   "bosqich"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «tekislik yuzasida bajariladi. Bularga grafika, rangtasvir va relefli» — shu yerda «bajariladi» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 27,
+   "quote": "tekislik yuzasida bajariladi. Bularga grafika, rangtasvir va relefli"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bajariladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «O'zbek va Sharq ertaklari sujetlari asosida miniatyura ______»",
+  "options": [
+   "usulida",
+   "tikiladi",
+   "usullarini",
+   "usulini"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «O'zbek va Sharq ertaklari sujetlari asosida miniatyura usulida» — shu yerda «usulida» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 35,
+   "quote": "O'zbek va Sharq ertaklari sujetlari asosida miniatyura usulida"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulida",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «1. Yaqindagi narsalar ______ pastiga, uzoqdagi narsalar qog'ozning»",
+  "options": [
+   "qog'oz",
+   "Karton",
+   "yog'och",
+   "bo'yoq"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «1. Yaqindagi narsalar qog'oz pastiga, uzoqdagi narsalar qog'ozning» — shu yerda «qog'oz» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 52,
+   "quote": "1. Yaqindagi narsalar qog'oz pastiga, uzoqdagi narsalar qog'ozning"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=qog'oz",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «5. Yorqin ranglar bilan bo'yab, gelli to'q rangdagi ______ yordamida»",
+  "options": [
+   "qalam",
+   "qaychi",
+   "Mo'yqalam",
+   "ruchka"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «5. Yorqin ranglar bilan bo'yab, gelli to'q rangdagi ruchka yordamida» — shu yerda «ruchka» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 55,
+   "quote": "5. Yorqin ranglar bilan bo'yab, gelli to'q rangdagi ruchka yordamida"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "tasviriy-sanat.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=ruchka",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «3. 3 sm chiziqlar ustidan yozmaydigan ______ yoki temir chizg'ich»",
+  "options": [
+   "qaychi",
+   "asbob",
+   "ruchka",
+   "qalam"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «3. 3 sm chiziqlar ustidan yozmaydigan ruchka yoki temir chizg'ich» — shu yerda «ruchka» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 58,
+   "quote": "3. 3 sm chiziqlar ustidan yozmaydigan ruchka yoki temir chizg'ich"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "tasviriy-sanat.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=ruchka",
+   "fact_kind=tool"
+  ],
+  "objects": [
+   {
+    "type": "quantity",
+    "value": "3 sm",
+    "normalized": "3|sm"
+   }
+  ]
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Ish qutisini tayyorlash uchun oddiy ______ qog'ozi kerak bo'ladi.»",
+  "options": [
+   "sim",
+   "yog'och",
+   "yelim",
+   "karton"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «Ish qutisini tayyorlash uchun oddiy karton qog'ozi kerak bo'ladi.» — shu yerda «karton» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 58,
+   "quote": "Ish qutisini tayyorlash uchun oddiy karton qog'ozi kerak bo'ladi."
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=karton",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «o'rtadan tik simmetriya chizig'i ______. Maktab so'zi 6 ta harfdan»",
+  "options": [
+   "chiziladi",
+   "bosqichlarga",
+   "bosqichida",
+   "usulini"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «o'rtadan tik simmetriya chizig'i chiziladi. Maktab so'zi 6 ta harfdan» — shu yerda «chiziladi» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 95,
+   "quote": "o'rtadan tik simmetriya chizig'i chiziladi. Maktab so'zi 6 ta harfdan"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=chiziladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Birinchi ______ - suratning umumiy ma'nosi bilan tanishish»",
+  "options": [
+   "bosqichga",
+   "bosqichda",
+   "tikiladi",
+   "bosqich"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «Birinchi bosqichda - suratning umumiy ma'nosi bilan tanishish» — shu yerda «bosqichda» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 100,
+   "quote": "Birinchi bosqichda - suratning umumiy ma'nosi bilan tanishish"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichda",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. Tarixiy portretni chizishda birinchi va ikkinchi ______»",
+  "options": [
+   "bosqichida",
+   "bosqichi",
+   "usullarini",
+   "bo'yaladi"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «2. Tarixiy portretni chizishda birinchi va ikkinchi bosqichida» — shu yerda «bosqichida» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 104,
+   "quote": "2. Tarixiy portretni chizishda birinchi va ikkinchi bosqichida"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichida",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «4. Xomaki tarzda yengil chiziqlar bilan chizish nechanchi ______»",
+  "options": [
+   "bosqichda",
+   "bosqichi",
+   "bosqichlarga",
+   "bosqich"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «4. Xomaki tarzda yengil chiziqlar bilan chizish nechanchi bosqichda» — shu yerda «bosqichda» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 104,
+   "quote": "4. Xomaki tarzda yengil chiziqlar bilan chizish nechanchi bosqichda"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bosqichda",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 6,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «2. ______ markazidan yuqoriroq joyga simmetriya chizig'i ustiga»",
+  "options": [
+   "Karton",
+   "plastik",
+   "Qog'oz",
+   "metall"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «2. Qog'oz markazidan yuqoriroq joyga simmetriya chizig'i ustiga» — shu yerda «Qog'oz» ishlatilgan.",
+  "evidence": {
+   "book": "6-sinf-tasviriy-sanat",
+   "page": 109,
+   "quote": "2. Qog'oz markazidan yuqoriroq joyga simmetriya chizig'i ustiga"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Qog'oz",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «zardo'zlik buyumlari sifatli, qalin matolarga ______. Odatda, baxmal, velyur»",
+  "options": [
+   "tikiladi",
+   "usuli",
+   "usullariga",
+   "texnika"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «zardo'zlik buyumlari sifatli, qalin matolarga tikiladi. Odatda, baxmal, velyur» — shu yerda «tikiladi» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 24,
+   "quote": "zardo'zlik buyumlari sifatli, qalin matolarga tikiladi. Odatda, baxmal, velyur"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=tikiladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «uchun amaliy san'atda qo'llaniladigan ramziy shakllar, rang va tasvir ______»",
+  "options": [
+   "bo'yaladi",
+   "bosqichni",
+   "usullari",
+   "usulda"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «uchun amaliy san'atda qo'llaniladigan ramziy shakllar, rang va tasvir usullari» — shu yerda «usullari» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 28,
+   "quote": "uchun amaliy san'atda qo'llaniladigan ramziy shakllar, rang va tasvir usullari"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullari",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ranglar esa qizil va yashil bo'yoqlarining to'yingan tuslari bilan ______.»",
+  "options": [
+   "bo'yaladi",
+   "usulidagi",
+   "usul",
+   "usulda"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «ranglar esa qizil va yashil bo'yoqlarining to'yingan tuslari bilan bo'yaladi.» — shu yerda «bo'yaladi» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 30,
+   "quote": "ranglar esa qizil va yashil bo'yoqlarining to'yingan tuslari bilan bo'yaladi."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=bo'yaladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «esa zamonaviy ______ va texnologiyalar bu vazifalar uchun qulay idishlar»",
+  "options": [
+   "texnika",
+   "usulidagi",
+   "usullari",
+   "yopishtiriladi"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «esa zamonaviy texnika va texnologiyalar bu vazifalar uchun qulay idishlar» — shu yerda «texnika» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 33,
+   "quote": "esa zamonaviy texnika va texnologiyalar bu vazifalar uchun qulay idishlar"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnika",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «______ va turli shakldagi xom g'ishtdan foydalanib uylar qurishgan, bino»",
+  "options": [
+   "Loy",
+   "qog'oz",
+   "yelim",
+   "Yog'och"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «Loy va turli shakldagi xom g'ishtdan foydalanib uylar qurishgan, bino» — shu yerda «Loy» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 42,
+   "quote": "Loy va turli shakldagi xom g'ishtdan foydalanib uylar qurishgan, bino"
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=Loy",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «ettirilgan bo'lsa, boshqa obidalarda islomiy va girix ______ naqshlar,»",
+  "options": [
+   "chiziladi",
+   "texnikasidan",
+   "usulidagi",
+   "yopishtiriladi"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «ettirilgan bo'lsa, boshqa obidalarda islomiy va girix usulidagi naqshlar,» — shu yerda «usulidagi» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 49,
+   "quote": "ettirilgan bo'lsa, boshqa obidalarda islomiy va girix usulidagi naqshlar,"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulidagi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «47-a rasmdagi yoyilmasi ______ va qirqib olinadi. Qog'ozning bu»",
+  "options": [
+   "usulini",
+   "chiziladi",
+   "usullariga",
+   "bosqichni"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «47-a rasmdagi yoyilmasi chiziladi va qirqib olinadi. Qog'ozning bu» — shu yerda «chiziladi» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 52,
+   "quote": "47-a rasmdagi yoyilmasi chiziladi va qirqib olinadi. Qog'ozning bu"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=chiziladi",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «karton, ______, yelim, pichoqcha, chizg'ich va shu kabi ish qurollari kerak»",
+  "options": [
+   "qaychi",
+   "ruchka",
+   "qalam",
+   "Mo'yqalam"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «karton, qaychi, yelim, pichoqcha, chizg'ich va shu kabi ish qurollari kerak» — shu yerda «qaychi» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 52,
+   "quote": "karton, qaychi, yelim, pichoqcha, chizg'ich va shu kabi ish qurollari kerak"
+  },
+  "difficulty": "medium",
+  "topic": "tool",
+  "competency": "tasviriy-sanat.tool",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=qaychi",
+   "fact_kind=tool"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «mumkin. Agar bu rasmlar sizni qiziqtirgan bo'lsa, shu ______ manzara»",
+  "options": [
+   "usulda",
+   "usulida",
+   "yasaladi",
+   "texnikasidan"
+  ],
+  "answer_index": 0,
+  "explanation": "Manba gap: «mumkin. Agar bu rasmlar sizni qiziqtirgan bo'lsa, shu usulda manzara» — shu yerda «usulda» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 56,
+   "quote": "mumkin. Agar bu rasmlar sizni qiziqtirgan bo'lsa, shu usulda manzara"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usulda",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «yevropacha kitob nashr qilish ______ kirib kelishi, shuningdek,»",
+  "options": [
+   "usullariga",
+   "texnikalarining",
+   "texnikasi",
+   "texnika"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «yevropacha kitob nashr qilish texnikalarining kirib kelishi, shuningdek,» — shu yerda «texnikalarining» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 59,
+   "quote": "yevropacha kitob nashr qilish texnikalarining kirib kelishi, shuningdek,"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikalarining",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «Kitob bezash san'ati ham tasviriy san'at sohasi, ham ______ soha.»",
+  "options": [
+   "texnikasidan",
+   "texnikalarining",
+   "texnikaviy",
+   "tikiladi"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «Kitob bezash san'ati ham tasviriy san'at sohasi, ham texnikaviy soha.» — shu yerda «texnikaviy» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 63,
+   "quote": "Kitob bezash san'ati ham tasviriy san'at sohasi, ham texnikaviy soha."
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=texnikaviy",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «vosita va ______ asoslanadi. Ikkinchi tomondan, kitob bezovchi rassom»",
+  "options": [
+   "bosqichni",
+   "texnikasi",
+   "tikiladi",
+   "usullariga"
+  ],
+  "answer_index": 3,
+  "explanation": "Manba gap: «vosita va usullariga asoslanadi. Ikkinchi tomondan, kitob bezovchi rassom» — shu yerda «usullariga» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 63,
+   "quote": "vosita va usullariga asoslanadi. Ikkinchi tomondan, kitob bezovchi rassom"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullariga",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «V e 1 u r (fr.) - zardo'zlikda qo'llaniladigan baxmalsimon qalin ______.»",
+  "options": [
+   "Qog'oz",
+   "yelim",
+   "mato",
+   "plastik"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «V e 1 u r (fr.) - zardo'zlikda qo'llaniladigan baxmalsimon qalin mato.» — shu yerda «mato» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 75,
+   "quote": "V e 1 u r (fr.) - zardo'zlikda qo'llaniladigan baxmalsimon qalin mato."
+  },
+  "difficulty": "medium",
+  "topic": "material",
+  "competency": "tasviriy-sanat.material",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=mato",
+   "fact_kind=material"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «S i n t e z (yunon.) - san'atda uning bir necha turlari, ______ birlashtirgan»",
+  "options": [
+   "bosqichli",
+   "usullarini",
+   "bajariladi",
+   "usulini"
+  ],
+  "answer_index": 1,
+  "explanation": "Manba gap: «S i n t e z (yunon.) - san'atda uning bir necha turlari, usullarini birlashtirgan» — shu yerda «usullarini» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 77,
+   "quote": "S i n t e z (yunon.) - san'atda uning bir necha turlari, usullarini birlashtirgan"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarini",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ },
+ {
+  "subject": "tasviriy-sanat",
+  "algorithm": "tasviriy-sanat-facts",
+  "grade": 7,
+  "question": "Bo'sh joyga mos tushunchani tanlang: «san'at oqimi. Uning vakillari realistik ______ inkor etgan holda voqelikni sodda,»",
+  "options": [
+   "bajariladi",
+   "chiziladi",
+   "usullarni",
+   "usullari"
+  ],
+  "answer_index": 2,
+  "explanation": "Manba gap: «san'at oqimi. Uning vakillari realistik usullarni inkor etgan holda voqelikni sodda,» — shu yerda «usullarni» ishlatilgan.",
+  "evidence": {
+   "book": "7-sinf-tasviriy-sanat",
+   "page": 77,
+   "quote": "san'at oqimi. Uning vakillari realistik usullarni inkor etgan holda voqelikni sodda,"
+  },
+  "difficulty": "medium",
+  "topic": "technique",
+  "competency": "tasviriy-sanat.technique",
+  "seed": "",
+  "item_format": "mcq4",
+  "tags": [
+   "fact_name=usullarni",
+   "fact_kind=technique"
+  ],
+  "objects": []
+ }
+]

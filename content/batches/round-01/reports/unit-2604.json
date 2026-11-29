@@ -1,0 +1,35 @@
+{
+ "batch": "1",
+ "unit": 2604,
+ "round": 57,
+ "subject": "matematika",
+ "algorithm": "matematika-topics",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 2,
+ "rejected": 998,
+ "new_keys": 2,
+ "reasons": {
+  "duplicate-text": 998
+ },
+ "topics": [
+  "105–112-betlar",
+  "Bob bo4yicha takrorlash"
+ ],
+ "books": [
+  "7-sinf-geometriya",
+  "8-sinf-algebra"
+ ],
+ "directions": {
+  "-": 2
+ },
+ "gap": false,
+ "duration_s": 0.1,
+ "created_at": "2026-11-29T20:13:22+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-2604.jsonl",
+  "rejected": "round-01\\rejected\\unit-2604.jsonl",
+  "report": "round-01\\reports\\unit-2604.json"
+ }
+}

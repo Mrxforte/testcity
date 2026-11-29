@@ -1,0 +1,44 @@
+{
+ "batch": "1",
+ "unit": 2424,
+ "round": 53,
+ "subject": "matematika",
+ "algorithm": "matematika-topics",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 7,
+ "rejected": 993,
+ "new_keys": 7,
+ "reasons": {
+  "duplicate-key": 1,
+  "duplicate-text": 992
+ },
+ "topics": [
+  "49–56-betlar",
+  "6-nazorat ishi",
+  "73–80-betlar",
+  "Ikki parallel to4g4ri chiziq va kesuvchi hosil qilgan burchaklar",
+  "Oilada tejamkorlik va matematika",
+  "Qulay va tezkor hisoblash usullari",
+  "Uchburchakning tomonlari va burchaklari orasidagi munosabatlar"
+ ],
+ "books": [
+  "10-sinf-matematika",
+  "11-sinf-matematika-1-qism",
+  "5-sinf-matematika-1-qism",
+  "5-sinf-matematika-2-qism",
+  "7-sinf-geometriya"
+ ],
+ "directions": {
+  "-": 7
+ },
+ "gap": false,
+ "duration_s": 0.2,
+ "created_at": "2026-11-29T20:01:14+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-2424.jsonl",
+  "rejected": "round-01\\rejected\\unit-2424.jsonl",
+  "report": "round-01\\reports\\unit-2424.json"
+ }
+}

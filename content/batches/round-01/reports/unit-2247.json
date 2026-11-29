@@ -1,0 +1,29 @@
+{
+ "batch": "1",
+ "unit": 2247,
+ "round": 49,
+ "subject": "matematika",
+ "algorithm": "matematika-31",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 0,
+ "rejected": 1000,
+ "new_keys": 0,
+ "reasons": {
+  "builder": 99,
+  "duplicate-key": 29,
+  "duplicate-text": 872
+ },
+ "topics": [],
+ "books": [],
+ "directions": {},
+ "gap": true,
+ "duration_s": 0.3,
+ "created_at": "2026-11-29T19:51:21+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-2247.jsonl",
+  "rejected": "round-01\\rejected\\unit-2247.jsonl",
+  "report": "round-01\\reports\\unit-2247.json"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "batch": "1",
+ "unit": 2199,
+ "round": 48,
+ "subject": "matematika",
+ "algorithm": "matematika-topics",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 13,
+ "rejected": 987,
+ "new_keys": 13,
+ "reasons": {
+  "duplicate-text": 987
+ },
+ "topics": [
+  "1-nazorat ishi",
+  "113–120-betlar",
+  "209–216-betlar",
+  "217–224-betlar",
+  "33–40-betlar",
+  "57–64-betlar",
+  "Bilimingizni sinab ko'ring",
+  "I bobni takrorlashga doir masalalar",
+  "III bobni takrorlashga doir masalalar",
+  "Matematik masala va tenglamalar",
+  "O'nli kasrlarni qo'shish va ayirish",
+  "Oilada tejamkorlik va matematika",
+  "Sirkul va chizg4ich yordamida yasashga doir masalalar"
+ ],
+ "books": [
+  "11-sinf-matematika-1-qism",
+  "5-sinf-matematika-1-qism",
+  "5-sinf-matematika-2-qism",
+  "7-sinf-geometriya",
+  "8-sinf-algebra",
+  "9-sinf-algebra",
+  "9-sinf-geometriya"
+ ],
+ "directions": {
+  "-": 13
+ },
+ "gap": false,
+ "duration_s": 0.2,
+ "created_at": "2026-11-29T19:47:29+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-2199.jsonl",
+  "rejected": "round-01\\rejected\\unit-2199.jsonl",
+  "report": "round-01\\reports\\unit-2199.json"
+ }
+}

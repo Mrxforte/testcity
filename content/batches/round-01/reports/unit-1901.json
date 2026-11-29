@@ -1,0 +1,35 @@
+{
+ "batch": "1",
+ "unit": 1901,
+ "round": 45,
+ "subject": "fizika",
+ "algorithm": "fizika-7-06",
+ "unit_size": 250,
+ "attempts": 1000,
+ "generated": 1000,
+ "verified": 3,
+ "rejected": 997,
+ "new_keys": 3,
+ "reasons": {
+  "builder": 2,
+  "duplicate-key": 30,
+  "duplicate-text": 965
+ },
+ "topics": [
+  "Quvvat"
+ ],
+ "books": [
+  "7-sinf_Fizika"
+ ],
+ "directions": {
+  "CALCULATION": 3
+ },
+ "gap": false,
+ "duration_s": 6.7,
+ "created_at": "2026-11-29T19:24:59+00:00",
+ "files": {
+  "candidates": "round-01\\candidates\\unit-1901.jsonl",
+  "rejected": "round-01\\rejected\\unit-1901.jsonl",
+  "report": "round-01\\reports\\unit-1901.json"
+ }
+}
