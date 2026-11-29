@@ -446,4 +446,5 @@ def validate_matematika(item: Item) -> str:
 # here keeps one subject entry point for the registry. Grade-5 curriculum-pinned
 # families (matematika-25..30) are imported the same way.
 from itemgen.subjects import matematika_boshlangich  # noqa: E402,F401
+from itemgen.subjects import matematika_multistep  # noqa: E402,F401
 from itemgen.subjects import matematika_5sinf  # noqa: E402,F401

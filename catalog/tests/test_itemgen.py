@@ -31,6 +31,37 @@ class CatalogTests(SimpleTestCase):
             self.assertIsNotNone(entry.validator, entry.code)
 
 
+class ExamStyleFizikaTests(SimpleTestCase):
+    def test_exam_style_families_build_and_recompute(self):
+        from itemgen.rng import rng_for
+
+        registry.load_subject("fizika")
+        catalog = {entry.code: entry for entry in registry.algorithms_for("fizika")}
+        for number in range(31, 40):
+            code = f"fizika-{number}"
+            entry = catalog[code]
+            item = entry.builder(rng_for("exam", "fizika", code, "1", {"level": "hard"}),
+                                 level="hard")
+            contracts.validate_item(item, recompute=entry.validator)
+            self.assertEqual(4, len(item.options))
+            self.assertEqual("hard", item.difficulty)
+
+
+class MultistepTests(SimpleTestCase):
+    def test_multistep_algorithms_are_hard_and_independently_solvable(self):
+        from itemgen.rng import rng_for
+
+        registry.load_subject("matematika")
+        catalog = {entry.code: entry for entry in registry.algorithms_for("matematika")}
+        for code in ("matematika-31", "matematika-32", "matematika-33"):
+            entry = catalog[code]
+            item = entry.builder(rng_for("ms-test", "matematika", code, "1",
+                                         {"level": "hard"}), level="hard")
+            contracts.validate_item(item, recompute=entry.validator)
+            self.assertEqual(4, len(item.options))
+            self.assertEqual("hard", item.difficulty)
+
+
 class GenerationTests(SimpleTestCase):
     @classmethod
     def setUpClass(cls):

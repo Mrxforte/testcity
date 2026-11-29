@@ -1,0 +1,545 @@
+{
+ "exam": "fizika-2019-06-30",
+ "specs": [
+  {
+   "key": "atom.massa",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "atom",
+   "subtopic": "massa",
+   "directions": [
+    "COMPARISON"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    15
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "elektr.elektrostatika",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "elektr",
+   "subtopic": "elektrostatika",
+   "directions": [
+    "COMPARISON"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    5
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "elektr.ichki_qarshilik",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "elektr",
+   "subtopic": "ichki_qarshilik",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    24
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "elektr.kondensator",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "elektr",
+   "subtopic": "kondensator",
+   "directions": [
+    "DIAGRAM"
+   ],
+   "requires_image": true,
+   "exam_questions": [
+    12
+   ],
+   "implemented_as": "fizika-38"
+  },
+  {
+   "key": "elektr.om_qonuni",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "elektr",
+   "subtopic": "om_qonuni",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    2
+   ],
+   "implemented_as": "fizika-31"
+  },
+  {
+   "key": "elektr.ozgaruvchan_tok",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "elektr",
+   "subtopic": "ozgaruvchan_tok",
+   "directions": [
+    "FORMULA_SELECT"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    22
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "elektr.qarshilik_zanjiri",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "elektr",
+   "subtopic": "qarshilik_zanjiri",
+   "directions": [
+    "DIAGRAM"
+   ],
+   "requires_image": true,
+   "exam_questions": [
+    29
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "gidrostatika.bosim",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "gidrostatika",
+   "subtopic": "bosim",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    28
+   ],
+   "implemented_as": "fizika-35"
+  },
+  {
+   "key": "gidrostatika.suyuqlik_ustuni",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "gidrostatika",
+   "subtopic": "suyuqlik_ustuni",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    26
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "gidrostatika.zichlik_hajm",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "gidrostatika",
+   "subtopic": "zichlik_hajm",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    10
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "magnit.lorens",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "magnit",
+   "subtopic": "lorens",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    16
+   ],
+   "implemented_as": "fizika-33"
+  },
+  {
+   "key": "mexanika.dinamika",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "mexanika",
+   "subtopic": "dinamika",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    11
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "mexanika.grafik",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "mexanika",
+   "subtopic": "grafik",
+   "directions": [
+    "GRAPH"
+   ],
+   "requires_image": true,
+   "exam_questions": [
+    7
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "mexanika.ishqalanish",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "mexanika",
+   "subtopic": "ishqalanish",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    18
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "mexanika.noinersial",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "mexanika",
+   "subtopic": "noinersial",
+   "directions": [
+    "MULTI_SELECT"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    19
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "mexanika.nyuton_2",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "mexanika",
+   "subtopic": "nyuton_2",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    17
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "mexanika.ogirlik",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "mexanika",
+   "subtopic": "ogirlik",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    20
+   ],
+   "implemented_as": "fizika-37"
+  },
+  {
+   "key": "mexanika.tezlanish",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "mexanika",
+   "subtopic": "tezlanish",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    4
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "molekulyar.gaz_razryadi",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "molekulyar",
+   "subtopic": "gaz_razryadi",
+   "directions": [
+    "CONCEPT"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    6
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "molekulyar.ichki_energiya",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "molekulyar",
+   "subtopic": "ichki_energiya",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    14
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "molekulyar.izotermik",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "molekulyar",
+   "subtopic": "izotermik",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    9
+   ],
+   "implemented_as": "fizika-32"
+  },
+  {
+   "key": "molekulyar.mol_hajm",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "molekulyar",
+   "subtopic": "mol_hajm",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    27
+   ],
+   "implemented_as": "fizika-39"
+  },
+  {
+   "key": "molekulyar.pufakcha",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "molekulyar",
+   "subtopic": "pufakcha",
+   "directions": [
+    "FORMULA_SELECT"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    8
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "molekulyar.termodinamika_1",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "molekulyar",
+   "subtopic": "termodinamika_1",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    23
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "optika.fotoeffekt",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "optika",
+   "subtopic": "fotoeffekt",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    21
+   ],
+   "implemented_as": "fizika-34"
+  },
+  {
+   "key": "optika.linza",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "optika",
+   "subtopic": "linza",
+   "directions": [
+    "CONCEPT"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    1
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "optika.rang",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "optika",
+   "subtopic": "rang",
+   "directions": [
+    "CONCEPT"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    3
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "relyativistik.massa",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "relyativistik",
+   "subtopic": "massa",
+   "directions": [
+    "FORMULA_SELECT"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    13
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "tebranish.lc_kontur",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "tebranish",
+   "subtopic": "lc_kontur",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    25
+   ],
+   "implemented_as": ""
+  },
+  {
+   "key": "tebranish.tovush",
+   "subject": "fizika",
+   "grade": [
+    10,
+    11
+   ],
+   "topic": "tebranish",
+   "subtopic": "tovush",
+   "directions": [
+    "CALCULATION"
+   ],
+   "requires_image": false,
+   "exam_questions": [
+    30
+   ],
+   "implemented_as": "fizika-36"
+  }
+ ]
+}

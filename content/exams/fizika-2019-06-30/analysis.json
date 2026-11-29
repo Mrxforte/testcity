@@ -1,0 +1,33 @@
+{
+ "exam": "fizika-2019-06-30",
+ "subject": "fizika",
+ "questions": 30,
+ "topics": {
+  "mexanika": 7,
+  "elektr": 6,
+  "molekulyar": 6,
+  "optika": 3,
+  "gidrostatika": 3,
+  "tebranish": 2,
+  "relyativistik": 1,
+  "atom": 1,
+  "magnit": 1
+ },
+ "directions": {
+  "CALCULATION": 18,
+  "CONCEPT": 3,
+  "FORMULA_SELECT": 3,
+  "COMPARISON": 2,
+  "DIAGRAM": 2,
+  "GRAPH": 1,
+  "MULTI_SELECT": 1
+ },
+ "answer_coverage": 22,
+ "needs_image": 3,
+ "grade_band": [
+  10,
+  11
+ ],
+ "specs": 30,
+ "specs_implemented": 9
+}
