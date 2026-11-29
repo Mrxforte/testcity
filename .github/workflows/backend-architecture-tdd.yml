@@ -7,6 +7,9 @@ on:
       - "domain/**"
       - "application/**"
       - "catalog/tests/**"
+      - "data/external_exams.py"
+      - "presentation/http/external_exam_views.py"
+      - "presentation/http/urls.py"
       - "docs/BACKEND_REFACTOR_TDD.md"
       - ".github/workflows/backend-architecture-tdd.yml"
   pull_request:
@@ -41,4 +44,5 @@ jobs:
           python manage.py test \
             catalog.tests.test_architecture \
             catalog.tests.test_subject_ticket_policy \
-            catalog.tests.test_subject_tickets
+            catalog.tests.test_subject_tickets \
+            catalog.tests.test_external_exam_sources
