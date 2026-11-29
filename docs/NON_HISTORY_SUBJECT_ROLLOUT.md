@@ -3,7 +3,18 @@
 History is explicitly OUT OF SCOPE: never mutate its existing question archive, imports,
 verified records, or category logic during this program.
 
-## Order of work
+> **Scope correction (2026-11-29):** `content/README.md` lists **31**
+> subject directories (219 textbooks): **30 non-History subjects**.
+> The ten subjects below are the **currently app-catalog-visible first wave**,
+> not all content subjects. The full list lives in
+> `content/non_history_subject_inventory.json`. The minimum target is
+> **20 genuinely distinct implemented algorithms per subject, i.e. 600
+> across 30 subjects**. These are planned counts, not achieved counts.
+> The previous 200 `SPEC_ONLY` rows are first-wave specifications;
+> the other 20 content subjects require their own domain-specific designs.
+> History remains excluded and untouched.
+
+## First-wave order of work
 
 1. matematika
 2. ona-tili
