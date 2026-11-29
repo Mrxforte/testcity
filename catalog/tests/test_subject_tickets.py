@@ -106,3 +106,46 @@ class SubjectTicketTests(SimpleTestCase):
         with self.assertRaises(ValueError):
             build_subject_ticket([], SubjectTicketRequest(
                 subject="matematika", kind="direction"))
+
+
+    def test_conflicting_review_status_must_not_leak_into_verified_ticket(self):
+        row = question(50)
+        row["verification_status"] = "CANDIDATE"
+        result = build_subject_ticket(
+            [row], SubjectTicketRequest(subject="matematika", kind="mixed", size=1)
+        )
+        self.assertEqual(0, result.available)
+
+    def test_malformed_distractors_are_rejected(self):
+        duplicate_options = question(51)
+        duplicate_options["options"] = ["1", " 1 ", "3", "4"]
+        duplicate_options["answer_index"] = 0
+        boolean_answer = question(52)
+        boolean_answer["answer_index"] = True
+        result = build_subject_ticket(
+            [duplicate_options, boolean_answer],
+            SubjectTicketRequest(subject="matematika", kind="mixed", size=2)
+        )
+        self.assertEqual(0, result.available)
+        self.assertEqual(2, result.missing)
+
+    def test_malformed_evidence_and_text_are_rejected(self):
+        missing_page = question(53)
+        missing_page["evidence"] = {"book": "Matematika-5", "page": True}
+        empty_question = question(54)
+        empty_question["question"] = "   "
+        result = build_subject_ticket(
+            [missing_page, empty_question],
+            SubjectTicketRequest(subject="matematika", kind="mixed", size=2)
+        )
+        self.assertEqual(0, result.available)
+
+    def test_same_logical_question_is_selected_once_even_with_different_ids(self):
+        a = question(55)
+        b = question(56)
+        b["question"] = " ".join(a["question"].upper().split())
+        result = build_subject_ticket(
+            [a, b], SubjectTicketRequest(subject="matematika", kind="mixed", size=2)
+        )
+        self.assertEqual(1, result.available)
+        self.assertEqual(1, result.missing)
