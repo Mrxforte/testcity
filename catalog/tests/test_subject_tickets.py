@@ -54,6 +54,17 @@ class SubjectTicketTests(SimpleTestCase):
         self.assertEqual(8, ticket.missing)
         self.assertEqual(2, len(ticket.questions))
 
+    def test_same_question_text_different_ids_is_not_repeated(self):
+        first = question(1)
+        second = question(2)
+        second["question"] = "  " + first["question"].upper() + "  "
+        ticket = build_subject_ticket(
+            [first, second],
+            SubjectTicketRequest(subject="matematika", kind="mixed", size=2),
+        )
+        self.assertEqual(1, ticket.available)
+        self.assertEqual(1, ticket.missing)
+
     def test_deterministic_seed_and_algorithm_diversity(self):
         rows = [question(i, algorithm="math-a" if i < 20 else "math-b")
                 for i in range(40)]
