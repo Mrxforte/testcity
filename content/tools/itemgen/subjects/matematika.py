@@ -36,27 +36,38 @@ def _fmt(value) -> str:
 
 
 def _options(answer, wrong, rng) -> tuple[tuple[str, ...], int]:
-    seen = {answer}
-    picked = []
+    """Select three independently proposed, distinct mathematical mistakes.
+
+    Never manufacture unrelated filler such as 101/102/103. Reject an item
+    when its algorithm cannot produce three defensible wrong results.
+    Comparable numeric mistakes are preferred in order of distance from the
+    correct answer, without inventing artificial nearby numbers.
+    """
+    correct = _fmt(answer)
+    unique = {}
     for candidate in wrong:
         text = _fmt(candidate)
-        if text in seen:
-            continue
-        seen.add(text)
-        picked.append(text)
-        if len(picked) == 3:
-            break
-    index = 1
-    while len(picked) < 3:  # degenerate input safety
-        filler = _fmt(int(str(index)) + 100)
-        if filler not in seen:
-            seen.add(filler)
-            picked.append(filler)
-        index += 1
-    options = [answer] + picked
-    rng.shuffle(options)
-    return tuple(options), options.index(answer)
+        if text != correct and text not in unique:
+            unique[text] = candidate
 
+    if len(unique) < 3:
+        raise ItemError(
+            "matematika: three distinct, justified distractors required; "
+            "algorithm must regenerate or reject the question"
+        )
+
+    try:
+        target = sp.Rational(correct)
+        ranked = sorted(
+            unique,
+            key=lambda text: (abs(sp.Rational(text) - target), text),
+        )
+    except (TypeError, ValueError, sp.SympifyError):
+        ranked = list(unique)
+    picked = ranked[:3]
+    options = [correct, *picked]
+    rng.shuffle(options)
+    return tuple(options), options.index(correct)
 
 def _item(algorithm_code: str, question: str, answer, wrong, rng, explanation: str,
           keywords, difficulty: str, tags: tuple[str, ...] = ()) -> Item:
