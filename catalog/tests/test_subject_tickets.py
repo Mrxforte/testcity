@@ -76,6 +76,21 @@ class SubjectTicketTests(SimpleTestCase):
         self.assertEqual({"math-a", "math-b"},
                          {x["algorithm"] for x in first.questions})
 
+    def test_non_catalog_subjects_have_isolated_ticket_banks(self):
+        rows = [
+            question(1, subject="iqtisod", topic="Talab va taklif"),
+            question(2, subject="iqtisod", topic="Talab va taklif"),
+            question(3, subject="musiqa", topic="Talab va taklif"),
+            question(4, subject="tarix", topic="Talab va taklif"),
+        ]
+        ticket = build_subject_ticket(
+            rows, SubjectTicketRequest(
+                subject="iqtisod", kind="topic",
+                topic="Talab va taklif", size=3),
+        )
+        self.assertEqual({1, 2}, {item["id"] for item in ticket.questions})
+        self.assertEqual(1, ticket.missing)
+
     def test_history_cannot_be_requested(self):
         with self.assertRaises(ValueError):
             build_subject_ticket([question(1, subject="tarix")],
