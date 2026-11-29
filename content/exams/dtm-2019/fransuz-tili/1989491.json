@@ -1,0 +1,612 @@
+{
+ "file": "1989491.pdf",
+ "subject": "fransuz-tili",
+ "subject_title": "Fransuz tili",
+ "variant": 1989491,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Choisissez la variante correcte. −Peux-tu me raconter le sujet de ce ﬁlm? −Oui, je peux . . . raconter.",
+   "options": [
+    "te la",
+    "te le",
+    "vous la",
+    "te les"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 19,
+    "number": 28
+   }
+  },
+  {
+   "id": 2,
+   "question": "Choisissez le subjonctif. Je d´efends que tu me . . . sur ce ton.",
+   "options": [
+    "r´eponds",
+    "r´eponde",
+    "r´epondes",
+    "r´epondis"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 33,
+    "number": 24
+   }
+  },
+  {
+   "id": 3,
+   "question": "Posez la question. −. . . vous voyez? −Je vois Louis et Louise.",
+   "options": [
+    "Qu’est-ce qui",
+    "Qui est-ce qui",
+    "Qui est-ce que",
+    "Qu’est-ce que"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 38,
+    "number": 65
+   }
+  },
+  {
+   "id": 4,
+   "question": "Trouvez la r´eplique correcte. −Il y avait du monde au cin´ema? −. . .",
+   "options": [
+    "Si, ses valises ne sont plus l`a.",
+    "Non, il n’y avait personne.",
+    "Oui, il y a dix minutes, je l’ai mˆeme essuy´ee.",
+    "Un peu, j’adore le vin."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 43,
+    "number": 12
+   }
+  },
+  {
+   "id": 5,
+   "question": "Choisissez le temps qui convient. S’ils . . . plus, ils r´eussiraient dans la vie.",
+   "options": [
+    "travaillait",
+    "travaillera",
+    "travaillaient",
+    "travaillent"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 40,
+    "number": 32
+   }
+  },
+  {
+   "id": 6,
+   "question": "Remplacez les points par le mot convenable d’apr`es son genre. Ils sont deux m´edecins dans ce . . ., duquel parlez-vous?",
+   "options": [
+    "cabinet",
+    "clinique",
+    "ville",
+    "pi`ece"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 10,
+    "number": 65
+   }
+  },
+  {
+   "id": 7,
+   "question": "Choisissez la variante correcte. Je veux bien comprendre . . . qui t’inqui`ete.",
+   "options": [
+    "cela",
+    "celles",
+    "ceux",
+    "ce"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 16,
+    "number": 21
+   }
+  },
+  {
+   "id": 8,
+   "question": "Choisissez la forme correcte du verbe. Il est d’accord avec les id´ees que nous . . . .",
+   "options": [
+    "avons d´efendue",
+    "avons d´efendues",
+    "avons d´efendu",
+    "avons d´efendus"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 29,
+    "number": 35
+   }
+  },
+  {
+   "id": 9,
+   "question": "Choisissez la variante correcte. C’est un peintre . . . je connais tous les tableaux.",
+   "options": [
+    "qui",
+    "dont",
+    "o`u",
+    "que"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 23,
+    "number": 60
+   }
+  },
+  {
+   "id": 10,
+   "question": "Choisissez la variante correcte. La dict´ee d’aujourd’hui est (diﬃcile) que la dict´ee d’hier.",
+   "options": [
+    "la plus diﬃcile",
+    "la moins diﬃcile",
+    "plus diﬃcile",
+    "le plus diﬃcile"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 13,
+    "number": 17
+   }
+  },
+  {
+   "id": 11,
+   "question": "Choisissez la variante correcte. . . . `a mon ami j’ai eu une petite id´ee.",
+   "options": [
+    "T´el´ephoner",
+    "T´el´ephon´e",
+    "En t´el´ephonant",
+    "T´el´ephonant"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 27,
+    "number": 57
+   }
+  },
+  {
+   "id": 12,
+   "question": "Choisissez la variante correcte. Tu verras une maison . . . est entour´ee d’un grand jardin.",
+   "options": [
+    "qui",
+    "dont",
+    "o`u",
+    "que"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 20,
+    "number": 17
+   }
+  },
+  {
+   "id": 13,
+   "question": "Choisissez le futur simple. Quand . . .-t-on ce pont?",
+   "options": [
+    "bˆatirait",
+    "bˆatissait",
+    "bˆatis",
+    "bˆatira"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 29,
+    "number": 23
+   }
+  },
+  {
+   "id": 14,
+   "question": "Tournez le discours direct en discours indirect. Mon p`ere m’a demand´e: \"O`u allez-vous?\" Il m’a demand´e . . . .",
+   "options": [
+    "o`u nous sommes all´es",
+    "o`u nous allions",
+    "o`u nous allons",
+    "o`u nous irons"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 42,
+    "number": 21
+   }
+  },
+  {
+   "id": 15,
+   "question": "Choisissez la variante correcte. Les grands philosophes font . . . le monde.",
+   "options": [
+    "avanc´es",
+    "avan¸cant",
+    "avanc´e",
+    "avancer"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 25,
+    "number": 18
+   }
+  },
+  {
+   "id": 16,
+   "question": "Choisissez la variante correcte. Apr`es le sport, on a toujours . . . soif.",
+   "options": [
+    "une",
+    "la",
+    "le",
+    "−"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 7,
+    "number": 11
+   }
+  },
+  {
+   "id": 17,
+   "question": "Choisissez la variante correcte. Est-ce qu’il vous plaˆıt . . . programme du gouvernement?",
+   "options": [
+    "mon",
+    "ce",
+    "ton",
+    "cette"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 11,
+    "number": 12
+   }
+  },
+  {
+   "id": 18,
+   "question": "Choisissez la variante correcte. . . . de ces pommes viennent de Normandie?",
+   "options": [
+    "Lequel",
+    "Lesquels",
+    "Lesquelles",
+    "Laquelle"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 34,
+    "number": 9
+   }
+  },
+  {
+   "id": 19,
+   "question": "De qui est constitu´ee la L´egion ´etrang`ere?",
+   "options": [
+    "Elle est constitu´ee de Fran¸cais qui habitent `a",
+    "Elle ne se compose que des Fran¸cais qui",
+    "Elle est constitu´ee de femmes Fran¸caises.",
+    "Elle se compose de soldats qui ne sont pas"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 52,
+    "number": 41
+   }
+  },
+  {
+   "id": 20,
+   "question": "Quand la L´egion a ´et´e cr´e´ee?",
+   "options": [
+    "Pendant la conquˆete de l’Alg´erie au",
+    "Au moment de la conquˆete de l’Alg´erie au",
+    "Apr`es la conquˆete de l’Alg´erie au",
+    "Pendant la conquˆete de l’Alg´erie au"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 52,
+    "number": 42
+   }
+  },
+  {
+   "id": 21,
+   "question": "Quelle est la raison de la cr´eation de L´egion?",
+   "options": [
+    "Pendant la conquˆete de l’Alg´erie il n’y avait",
+    "Pendant la conquˆete de l’Alg´erie tous les",
+    "Pendant la conquˆete de l’Alg´erie les ´etrangers",
+    "Pendant la conquˆete de l’Alg´erie les Fran¸cais"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 52,
+    "number": 43
+   }
+  },
+  {
+   "id": 22,
+   "question": "Pourquoi ces l´egionnaires quittaient-ils leurs pays d’origine?",
+   "options": [
+    "Apr`es les guerres certains soldats restaient",
+    "Pendant les guerres certains soldats perdaient",
+    "Le gouvernement fran¸cais leur proposait",
+    "Ils aimaient beaucoup leurs pays d’origine et"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 52,
+    "number": 44
+   }
+  },
+  {
+   "id": 23,
+   "question": "Choisissez la phrase qui correspond bien au texte.",
+   "options": [
+    "Le professeur a dessin´e une carte de m´emoire",
+    "Le professeur ´etait un homme tr`es s´ev`ere.",
+    "Il parlait sans cesse sur chaque pays du",
+    "Dans ce texte il s’agit de la le¸con de"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 71,
+    "number": 1
+   }
+  },
+  {
+   "id": 24,
+   "question": "Choisissez la question `a laquelle il n’y a pas de r´eponse dans ce texte.",
+   "options": [
+    "Pourquoi ce professeur mentait toujours ses",
+    "Qu’est-ce que le professeur a propos´e `a ses",
+    "Pourqoui il s’est tourn´e vers le tableau?",
+    "Qu’est-ce qu’il y avait sur le tableau?"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 71,
+    "number": 2
+   }
+  },
+  {
+   "id": 25,
+   "question": "Choisissez l’acception correcte du mot soulign´e dans le texte.",
+   "options": [
+    "la carte",
+    "les champs",
+    "les r´egions",
+    "la capitale"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 71,
+    "number": 3
+   }
+  },
+  {
+   "id": 26,
+   "question": "Choisissez la suite correcte. Le professeur a imagin´e un cycliste pour . . . .",
+   "options": [
+    "bien expliquer aux ´el`eves l’itin´eraire des",
+    "bien expliquer le th`eme sur les r´egions",
+    "bien expliquer comment participer au Tour",
+    "bien expliquer les r`egles du Tour de France"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 71,
+    "number": 4
+   }
+  },
+  {
+   "id": 27,
+   "question": "Choisissez la phrase qui correspond bien au sens du texte.",
+   "options": [
+    "Le p`ere a mis le fer `a cheval dans sa poche et",
+    "Le paysan a vu un fer `a cheval par terre et a",
+    "Son ﬁls a ramass´e tout de suite le fer `a",
+    "Pour cet argent ils ont achet´e du pain et du"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 105,
+    "number": 41
+   }
+  },
+  {
+   "id": 28,
+   "question": "Choisissez la suite correcte. Si Thomas avait voulu se baisser une seule fois pour ramasser le fer `a cheval . . . .",
+   "options": [
+    "il n’aurait pas ´et´e oblig´e de demander de",
+    "il n’aurait pas ´et´e oblig´e de demander des",
+    "il n’aurait pas ´et´e oblig´e de le faire trente fois",
+    "il n’aurait pas ´et´e oblig´e d’aller chez le"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 105,
+    "number": 42
+   }
+  },
+  {
+   "id": 29,
+   "question": "Choisissez la phrase qui ne correspond pas bien au sens du texte.",
+   "options": [
+    "Thomas avait trop soif et il suivait `a peine",
+    "Il n’y avait ni maisons, ni bois, ni source `a",
+    "Thomas a ramass´e avec avidit´e la premi`ere",
+    "Le jour o`u le paysan s’est mis en route avec"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 106,
+    "number": 43
+   }
+  },
+  {
+   "id": 30,
+   "question": "Choisissez la question `a laquelle il n’y a pas de r´eponse dans le texte.",
+   "options": [
+    "A qui le paysan a-t-il vendu le fer `a cheval?",
+    "Comment ´etait le temps qu’il fait le jour o`u",
+    "Comment s’appelle le p`ere de Thomas?",
+    "Combien de fois Thomas s’est-il baiss´e pour"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 106,
+    "number": 44
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

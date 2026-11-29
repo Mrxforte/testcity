@@ -1,0 +1,612 @@
+{
+ "file": "1914942.pdf",
+ "subject": "matematika",
+ "subject_title": "Matematika",
+ "variant": 1914942,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "f(x) = ln xx−1 funksiyaning hosilasini toping.",
+   "options": [
+    "f′(x) = ln x −1",
+    "f′(x) = ln x −2",
+    "f′(x) = ln x + 1",
+    "f′(x) = ln x + 1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 78,
+    "number": 18
+   }
+  },
+  {
+   "id": 2,
+   "question": "Agar k < 0, b = 0 bo‘lsa, y = kx + b chiziqli funksiyaning graﬁgi qaysi choraklarda yotadi?",
+   "options": [
+    "I va II",
+    "III va IV",
+    "II va IV",
+    "I va III"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 70,
+    "number": 4
+   }
+  },
+  {
+   "id": 3,
+   "question": "Tenglamani yeching: 1, 4 · (2 + 0, 6) · \u00004 + 0, 62\u0001 · \u000016 + 0, 64\u0001 · x = 0, 68 −256",
+   "options": [
+    "1",
+    "−1",
+    "0, 64 −16",
+    "16 −0, 64"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 63,
+    "number": 43
+   }
+  },
+  {
+   "id": 4,
+   "question": "Agar rombning bir diagonalini 50% ga kamaytirib, ikkinchi diagonalini 2 marta uzaytirilsa, rombning yuzi qanday o‘zgaradi?",
+   "options": [
+    "50% ga kamayadi",
+    "aniqlab bo‘lmaydi",
+    "o‘zgarmaydi",
+    "50% ga ortadi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 100,
+    "number": 75
+   }
+  },
+  {
+   "id": 5,
+   "question": "Hisoblang: log3 12 + log4 12 log3 12 · log4 12 + 1 2 · log2 4",
+   "options": [
+    "0",
+    "1",
+    "3",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 57,
+    "number": 25
+   }
+  },
+  {
+   "id": 6,
+   "question": "Agar prizmaning qirralari soni bilan yoqlari soni yig‘indisi 38 bo‘lsa, uning uchlari sonini toping.",
+   "options": [
+    "10",
+    "20",
+    "18",
+    "9"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 107,
+    "number": 4
+   }
+  },
+  {
+   "id": 7,
+   "question": "Tog‘ning cho‘qqisiga 8 ta yo‘l olib boradi. Borgan yo‘lidan qaytmaslik sharti bilan tog‘ning cho‘qqisiga jami necha xil usulda borib kelish mumkin?",
+   "options": [
+    "21",
+    "28",
+    "42",
+    "56"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 6
+   }
+  },
+  {
+   "id": 8,
+   "question": "y = f(x) funksiya (−∞; +∞) da aniqlangan va hosilaga ega bo‘lsin. Agar f(1) = 0 va f(3) = 2 bo‘lsa, 3R (f(x))3 · f′(x)dx integralni hisoblang.",
+   "options": [
+    "16",
+    "4",
+    "8",
+    "20"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 88,
+    "number": 27
+   }
+  },
+  {
+   "id": 9,
+   "question": "√ 6x −x2 · (2x −5) > 0 tengsizlikni nechta butun son qanoatlantiradi?",
+   "options": [
+    "3",
+    "4",
+    "cheksiz ko‘p",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 52,
+    "number": 7
+   }
+  },
+  {
+   "id": 10,
+   "question": "Qirralari 4 dm, 5 dm va 8 dm bo‘lgan to‘g‘ri burchakli parallelepipedni tashqi tomonidan qirrasi 1 dm bo‘lgan kublarning nechtasini terib, qirralari 6 dm, 7 dm va 10 dm bo‘lgan to‘g‘ri burchakli parallelepiped yasash mumkin?",
+   "options": [
+    "184",
+    "192",
+    "252",
+    "260"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 111,
+    "number": 35
+   }
+  },
+  {
+   "id": 11,
+   "question": "Ko‘phadlarni ko‘paytiring: \u0000x2 + 2x + 1 \u0001 · (x −1)",
+   "options": [
+    "x3 + x2 −x −1",
+    "x3 + x2 + x −1",
+    "x3 −x2 + x −1",
+    "x3 −x2 −x −1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 46,
+    "number": 12
+   }
+  },
+  {
+   "id": 12,
+   "question": "Hisoblang: \u0000 6√ 4 −1 \u0001 \u0000 3√ 4 + 3√ 2 + 1 \u0001",
+   "options": [
+    "2",
+    "1",
+    "√",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 2
+   }
+  },
+  {
+   "id": 13,
+   "question": "[1; 200] sonlar to‘plamida nechta natural son 6 ga (qoldiqsiz) bo‘linib, 9 ga (qoldiqsiz) bo‘linmaydi?",
+   "options": [
+    "33",
+    "11",
+    "22",
+    "44"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 8
+   }
+  },
+  {
+   "id": 14,
+   "question": "Rasmda A va B nuqtalar son o‘qida tasvirlangan. 2A + B ning son qiymatini toping. 9, 5 birlik 7 birlik B -3 2,5 A",
+   "options": [
+    "8",
+    "12,5",
+    "6,5",
+    "9,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 12,
+    "number": 24
+   }
+  },
+  {
+   "id": 15,
+   "question": "Tenglamani yeching: tg (2x + 3) = tg (3x −2)",
+   "options": [
+    "x = 1 + πk, k ∈Z",
+    "x = 5 + πk, k ∈Z",
+    "x = 1 + πk",
+    "x = πk, k ∈Z"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 36,
+    "number": 26
+   }
+  },
+  {
+   "id": 16,
+   "question": "Ifodani soddalashtiring: (b > 0; b̸ = 81) \u0010 b 12 −3b \u0011 \u0010 4b 4 + 12 \u0011 b 6 −9b",
+   "options": [
+    "4b",
+    "−4",
+    "4b",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 28,
+    "number": 55
+   }
+  },
+  {
+   "id": 17,
+   "question": "6x −9 = x2 (|x −3| + 1) tenglama nechta haqiqiy ildizga ega?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 47
+   }
+  },
+  {
+   "id": 18,
+   "question": "a sonining 24%i 108 ning 18%iga teng bo‘lsa, a ni toping.",
+   "options": [
+    "76",
+    "88",
+    "81",
+    "72"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 17,
+    "number": 17
+   }
+  },
+  {
+   "id": 19,
+   "question": "Agar qo‘shni burchaklar o‘zaro 13:17 nisbatda bo‘lsa, shu qo‘shni burchaklardan kattasini toping.",
+   "options": [
+    "112◦",
+    "102◦",
+    "68◦",
+    "78◦"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 90,
+    "number": 2
+   }
+  },
+  {
+   "id": 20,
+   "question": "sin2 x −1 1 −tg x = 0 tenglamaning [0; π] kesmadagi ildizlari yig‘indisini toping.",
+   "options": [
+    "tenglama ildizga ega emas.",
+    "π",
+    "π",
+    "3π"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 44,
+    "number": 95
+   }
+  },
+  {
+   "id": 21,
+   "question": "Yog‘liligi 5% bo‘lgan 12 litr sut bilan yog‘liligi 2% bo‘lgan necha litr sut aralashtirilsa, yog‘liligi 4,4% bo‘lgan sut hosil bo‘ladi?",
+   "options": [
+    "2,5",
+    "3",
+    "2",
+    "4,2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 52
+   }
+  },
+  {
+   "id": 22,
+   "question": "y = −3x + 7 chiziqli funksiyaning y = x to‘g‘ri chiziqqa nisbatan simmetrigini toping.",
+   "options": [
+    "y = −7 −x",
+    "y = −7 + x",
+    "y = 7 + x",
+    "y = 7 −x"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 74,
+    "number": 50
+   }
+  },
+  {
+   "id": 23,
+   "question": "f (x) = 24tgx −24x + 6π + 11 funksiyaning \u0014 −π 4 ; π \u0015 kesmadagi eng katta qiymatini toping.",
+   "options": [
+    "12",
+    "35",
+    "24",
+    "14"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 84,
+    "number": 65
+   }
+  },
+  {
+   "id": 24,
+   "question": "Agar a = √ 3 · \u0010 3 + 2 √ \u0011 bo‘lsa, 1 − 2 + a −2 ifodaning qiymatini toping.",
+   "options": [
+    "3",
+    "3",
+    "√",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 50,
+    "number": 47
+   }
+  },
+  {
+   "id": 25,
+   "question": "2 · 116 −5 natural son qaysi raqam bilan tugaydi?",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 14
+   }
+  },
+  {
+   "id": 26,
+   "question": "Hisoblang: \u0012 1, 08 −2 \u0013 : 4 7 −0, 25 : 0, (33) + 0, (8)",
+   "options": [
+    "18",
+    "12",
+    "2",
+    "38"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 15,
+    "number": 59
+   }
+  },
+  {
+   "id": 27,
+   "question": "ABCD trapetsiyaning AB katta asosida E nuqta olingan. DE kesma BC yon tomoniga parallel. Agar BCDE to‘rtburchak yuzining AED uchburchak yuziga nisbati 6:5 kabi bo‘lsa, AE:EB nisbatni toping.",
+   "options": [
+    "3",
+    "3",
+    "5",
+    "5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 102,
+    "number": 92
+   }
+  },
+  {
+   "id": 28,
+   "question": "√ 4x −x2 ≤x −5 tengsizlik nechta butun yechimga ega?",
+   "options": [
+    "yechimga ega emas",
+    "2",
+    "6",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 69,
+    "number": 34
+   }
+  },
+  {
+   "id": 29,
+   "question": "A, B, C nuqtalar uchun −−→ CB(−3; 5; −4) va −→ CA(4; 3; −5). ABC uchburchakning C uchidan AB tomoniga tushirilgan balandlik uzunligini toping.",
+   "options": [
+    "√36, 5",
+    "√",
+    "6",
+    "6, 04"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 117,
+    "number": 28
+   }
+  },
+  {
+   "id": 30,
+   "question": "41; 39; 37; ...; 25; 23 sonlar arifmetik progressiyaning hadlari bo‘lsa, 412 −392 + 372 −352 + ... + 252 −232 ni hisoblang.",
+   "options": [
+    "620",
+    "680",
+    "580",
+    "640"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 32,
+    "number": 28
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

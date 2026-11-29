@@ -1,0 +1,612 @@
+{
+ "file": "1918941.pdf",
+ "subject": "matematika",
+ "subject_title": "Matematika",
+ "variant": 1918941,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Tengsizlikni yeching: (3x −12)2 · (4x −12) ≥(3x −12) · (4x −12)2",
+   "options": [
+    "[0; 3] ∪[4; +∞)",
+    "(−∞; 0]",
+    "[4; +∞)",
+    "(−∞; 0] ∪[3; 4]"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 68,
+    "number": 24
+   }
+  },
+  {
+   "id": 2,
+   "question": "x = 3, 61(91), y = 3, 62, z = 3, 6(191) va t = 3, 619(1) sonlarini kamaytirish tartibida yozing.",
+   "options": [
+    "y > x > t > z",
+    "x > z > y > t",
+    "y > x > z > t",
+    "y > t > z > x"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 10,
+    "number": 8
+   }
+  },
+  {
+   "id": 3,
+   "question": "Hisoblang: 512 · \u000024\u00013 \u000027\u00012 · 128 · \u00002−4\u0001−3 · 4−5",
+   "options": [
+    "1",
+    "4",
+    "1",
+    "8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 25,
+    "number": 32
+   }
+  },
+  {
+   "id": 4,
+   "question": "Matematikadan yozma ish topshirgan o‘quvchilarning 1 8 qismi \"5\" baho, 7 12 qismi \"4\" baho olgan. \"3\" baho olganlar esa \"5\" baho olganlar sonidan 6 taga ko‘p. Agar 2 ta o‘quvchi \"2\" baho olgan bo‘lsa, nechta o‘quvchi \"4\" baho olgan?",
+   "options": [
+    "28",
+    "35",
+    "14",
+    "12"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 20,
+    "number": 42
+   }
+  },
+  {
+   "id": 5,
+   "question": "SABC uchburchakli piramidaning yon qirralari SA = 8 dm, SB = 10 dm va SC = 12 dm. Agar ∠ASB=30◦, ∠BSC=45◦va ∠ASC=60◦ bo‘lsa, piramidaning yon sirti yuzini (dm2) toping.",
+   "options": [
+    "20",
+    "20",
+    "20",
+    "20 + 30"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 22
+   }
+  },
+  {
+   "id": 6,
+   "question": "f(x) = (k + 2) x + 2 funksiya k ning qanday qiymatlarida o‘suvchi bo‘ladi?",
+   "options": [
+    "k > −2",
+    "k ∈R",
+    "k < −2",
+    "k < 0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 71,
+    "number": 13
+   }
+  },
+  {
+   "id": 7,
+   "question": "sin 2x = cos4 x −sin4 x tenglamaning eng kichik musbat yechimini toping.",
+   "options": [
+    "π",
+    "3π",
+    "5π",
+    "3π"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 42,
+    "number": 77
+   }
+  },
+  {
+   "id": 8,
+   "question": "y ning qanday qiymatlarida a (−2; y; −9) vektorning uzunligi 11 ga teng bo‘ladi?",
+   "options": [
+    "y = ±7",
+    "y = ±9",
+    "y = ±6",
+    "y = ±2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 117,
+    "number": 30
+   }
+  },
+  {
+   "id": 9,
+   "question": "30 ta o‘quvchidan 3x + 1 tasi rus tilini, 2x −1 tasi ingliz tilini, x −1 tasi rus tilini ham ingliz tilini ham biladi. 5 tasi esa rus tilini ham ingliz tilini ham bilmaydi. Nechta o‘quvchi rus tilini biladi?",
+   "options": [
+    "19",
+    "13",
+    "17",
+    "11"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 122,
+    "number": 26
+   }
+  },
+  {
+   "id": 10,
+   "question": "Ifodani soddalashtiring: a−7 2 −1 a2 a−5 2 −a−1 + a2 −1 a −1.",
+   "options": [
+    "a −1",
+    "a2 −1",
+    "a + 1",
+    "1 −a2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 27,
+    "number": 53
+   }
+  },
+  {
+   "id": 11,
+   "question": "a soni quyidagilardan qaysi biriga teng bo‘lganda a; a + 6 va a + 14 sonlar tub sonlar bo‘ladi?",
+   "options": [
+    "19",
+    "17",
+    "13",
+    "11"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 23
+   }
+  },
+  {
+   "id": 12,
+   "question": "x2 + y2 −2 √ 3x + 4y −1 = 0 tenglama bilan berilgan aylananing markazi koordinata tekisligining qaysi choragida joylashgan?",
+   "options": [
+    "IV",
+    "I",
+    "III",
+    "II"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 93,
+    "number": 24
+   }
+  },
+  {
+   "id": 13,
+   "question": "q (x2 −121)2 · (32 −14x −x2) = = \u0000121 −x2\u0001 · √ 32 −14x −x2 tenglikni nechta butun son qanoatlantiradi?",
+   "options": [
+    "14",
+    "16",
+    "18",
+    "15"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 66,
+    "number": 71
+   }
+  },
+  {
+   "id": 14,
+   "question": "f(x) = x · cos x2 funksiyaning x0=0 nuqtadagi hosilasini toping.",
+   "options": [
+    "−1",
+    "0",
+    "2",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 77,
+    "number": 3
+   }
+  },
+  {
+   "id": 15,
+   "question": "a3b + 2a2b −3ab a3 + 5a2 + 6a · \u0012 1 −a2 a2 + 3a + 2 \u0013−1 + 2b ifodaning a = 1 3, b = −6 dagi qiymatini toping.",
+   "options": [
+    "−6",
+    "1",
+    "−61",
+    "9"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 51,
+    "number": 60
+   }
+  },
+  {
+   "id": 16,
+   "question": "f(x) = ax2 + bx + c funksiyaning graﬁgi A(−2; 5), B(3; 10) va C(−1; −2) nuqtalardan o‘tadi. f′ (3) −2f (2) ning qiymatini toping.",
+   "options": [
+    "9",
+    "−3",
+    "6",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 84,
+    "number": 64
+   }
+  },
+  {
+   "id": 17,
+   "question": "log2 2 x + 2 ≥3 log2 x tengsizlikni yeching.",
+   "options": [
+    "(0; 2] ∪[4; ∞)",
+    "\u0012",
+    "[2; 4]",
+    "(−∞; 2] ∪[4; ∞)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 57,
+    "number": 22
+   }
+  },
+  {
+   "id": 18,
+   "question": "Integralni hisoblang: R (7x −3) cos 4xdx.",
+   "options": [
+    "(7x −3) sin 4x",
+    "(7x −3) cos 4x",
+    "(7x −3) sin 4x",
+    "(7x −3) sin 4x"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 89,
+    "number": 38
+   }
+  },
+  {
+   "id": 19,
+   "question": "Ikki shahar orasidagi masofa 126 km. Bu masofa 1:6000000 masshtabli xaritada necha millimetrga teng bo‘ladi?",
+   "options": [
+    "210",
+    "2,1",
+    "21",
+    "0,21"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 18,
+    "number": 19
+   }
+  },
+  {
+   "id": 20,
+   "question": "11 6; 11 2; 15 6; ... sonlar arifmetik progressiyaning hadlari bo‘lsa, uchinchi hadi o‘ninchi hadining necha foizini tashkil etadi?",
+   "options": [
+    "24",
+    "52",
+    "44",
+    "66"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 15
+   }
+  },
+  {
+   "id": 21,
+   "question": "85−x2 3 < 1 2 tengsizlikning eng kichik natural yechimini toping.",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 53,
+    "number": 17
+   }
+  },
+  {
+   "id": 22,
+   "question": "Hisoblang: log0,25 tg π 4 + log0,25 cos π 4 + log0,25 ctg π 4 .",
+   "options": [
+    "1",
+    "−1",
+    "0",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 34,
+    "number": 3
+   }
+  },
+  {
+   "id": 23,
+   "question": "Tekislikda ixtiyoriy uchtasi bitta to‘g‘ri chiziqda yotmaydigan 8 ta nuqta berilgan. Uchlari shu nuqtalarda bo‘lgan jami nechta har xil uchburchak mavjud?",
+   "options": [
+    "56",
+    "50",
+    "52",
+    "54"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 12
+   }
+  },
+  {
+   "id": 24,
+   "question": "\u00003x2 −48 \u0001 (x + 3) = (6x + 18) (x −4) tenglamaning barcha ildizlari yig‘indisini toping.",
+   "options": [
+    "2",
+    "−1",
+    "−5",
+    "5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 60,
+    "number": 11
+   }
+  },
+  {
+   "id": 25,
+   "question": "ABCD parallelogrammning BC va CD tomonlaridan mos ravishda M va N nuqtalar shunday tanlab olinganki C uchidan boshlab hisoblaganda (BC va CD tomonlarini) 2:1 nisbatda bo‘ladi. Agar parallelogrammning yuzi 54 ga teng bo‘lsa, AMN uchburchakning yuzini toping.",
+   "options": [
+    "12",
+    "24",
+    "18",
+    "36"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 103,
+    "number": 95
+   }
+  },
+  {
+   "id": 26,
+   "question": "y = p 2x + 24 −x2 7(x+2)2−4 −1 funksiyaning aniqlanish sohasiga nechta butun son tegishli?",
+   "options": [
+    "10",
+    "8",
+    "11",
+    "9"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 39
+   }
+  },
+  {
+   "id": 27,
+   "question": "Agar x=3, y=4 bo‘lsa, xy2x2y −13xyxy ifodaning qiymatini toping.",
+   "options": [
+    "−144",
+    "72",
+    "144",
+    "−72"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 45,
+    "number": 9
+   }
+  },
+  {
+   "id": 28,
+   "question": "a va b natural sonlar uchun a 5 = b + 2 bo‘lsa, u holda a + b ifodaning eng katta qiymatini toping.",
+   "options": [
+    "45",
+    "16",
+    "44",
+    "12"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 14,
+    "number": 45
+   }
+  },
+  {
+   "id": 29,
+   "question": "Markazi (0; 0) nuqtada bo‘lgan aylanadagi A √ 2 ; 1 ! nuqtani soat mili harakatiga qarama-qarshi yo‘nalishida aylana bo‘ylab 120◦ga burish natijasida hosil bo‘lgan nuqtaning koordinatalari yig‘indisini toping.",
+   "options": [
+    "−",
+    "√",
+    "−1",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 97,
+    "number": 54
+   }
+  },
+  {
+   "id": 30,
+   "question": "To‘la sirtining yuzi 54π ga teng silindrning hajmi eng ko‘pi bilan qanchaga teng bo‘lishi mumkin?",
+   "options": [
+    "54π",
+    "52π",
+    "56π",
+    "58π"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 114,
+    "number": 59
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

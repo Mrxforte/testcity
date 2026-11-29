@@ -1,0 +1,612 @@
+{
+ "file": "1986992.pdf",
+ "subject": "nemis-tili",
+ "subject_title": "Nemis tili",
+ "variant": 1986992,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Erg¨anzen Sie. −Wann hat ihr Kind mit dem Tennisspielen begonnen? −. . . einem Jahr.",
+   "options": [
+    "In",
+    "Vor",
+    "Seit",
+    "Nach"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 28,
+    "number": 11
+   }
+  },
+  {
+   "id": 2,
+   "question": "Erg¨anzen Sie. −Erika, wieso bist du noch hier? Ich dachte, du bist . . . zu Hause.",
+   "options": [
+    "noch genau",
+    "schon l¨angst",
+    "fast bestimmt",
+    "aber fast"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 44,
+    "number": 13
+   }
+  },
+  {
+   "id": 3,
+   "question": "Erg¨anzen Sie. Es ist notwendig, die Verkehrsregeln . . . .",
+   "options": [
+    "befolgen",
+    "befolgt",
+    "befolgen w¨urden",
+    "zu befolgen"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 41,
+    "number": 6
+   }
+  },
+  {
+   "id": 4,
+   "question": "Erg¨anzen Sie. Das sind . . . Kirschen. . . . Kirschen sind s¨uß.",
+   "options": [
+    "−/Die",
+    "die/Die",
+    "−/−",
+    "die/−"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 46
+   }
+  },
+  {
+   "id": 5,
+   "question": "Erg¨anzen Sie. −Kinder, beeilt euch . . . , seid aufmerksam!",
+   "options": [
+    "nichts",
+    "nein",
+    "kein",
+    "nicht"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 35,
+    "number": 16
+   }
+  },
+  {
+   "id": 6,
+   "question": "Erg¨anzen Sie. Ist der Mann, . . . uns gegr¨ußt hat, der ber¨uhmte Professor?",
+   "options": [
+    "der",
+    "dessen",
+    "den",
+    "deren"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 13,
+    "number": 51
+   }
+  },
+  {
+   "id": 7,
+   "question": "Erg¨anzen Sie. Der Kaﬀee ist nicht so . . . wie der Tee, sondern . . . als er.",
+   "options": [
+    "kalt/w¨armer",
+    "k¨alter/warm",
+    "kalt/warm",
+    "k¨alter/w¨armer"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 16,
+    "number": 20
+   }
+  },
+  {
+   "id": 8,
+   "question": "Erg¨anzen Sie. Es ist ganz normal, . . . er am Sonntag allein seinen Kaﬀee trinkt.",
+   "options": [
+    "dass",
+    "weil",
+    "als",
+    "damit"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 40,
+    "number": 26
+   }
+  },
+  {
+   "id": 9,
+   "question": "Erg¨anzen Sie. Er hat beim Polizisten Strafe . . . .",
+   "options": [
+    "bezahlen sollen",
+    "sollen bezahlen",
+    "bezahlt sollen",
+    "sollen bezahlt"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 26,
+    "number": 53
+   }
+  },
+  {
+   "id": 10,
+   "question": "Erg¨anzen Sie. −. . . wen wartest du hier?",
+   "options": [
+    "An",
+    "Von",
+    "Auf",
+    "Nach"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 30,
+    "number": 55
+   }
+  },
+  {
+   "id": 11,
+   "question": "Erg¨anzen Sie. In der Stadt begegnete er Klaus. Mit Klaus . . . .",
+   "options": [
+    "ist er fr¨uher an der Universit¨at studiert",
+    "hatte er fr¨uher an der Universit¨at studiert",
+    "hat er fr¨uher an der Universit¨at studiert",
+    "studierte er fr¨uher an der Universit¨at"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 66
+   }
+  },
+  {
+   "id": 12,
+   "question": "Erg¨anzen Sie. Florian m¨ochte Betriebswirtschaft studieren und sp¨ater als . . . arbeiten.",
+   "options": [
+    "Angestellten",
+    "Angestelltes",
+    "Angestellte",
+    "Angestellter"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 18,
+    "number": 68
+   }
+  },
+  {
+   "id": 13,
+   "question": "W¨ahlen Sie die richtige Pr¨ateritum-Form. Das M¨adchen . . . vor Angst weg.",
+   "options": [
+    "lauft",
+    "l¨auft",
+    "lieft",
+    "lief"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 19,
+    "number": 16
+   }
+  },
+  {
+   "id": 14,
+   "question": "Erg¨anzen Sie. Er ¨uberlebte den Unfall nur, weil er auf dem R¨ucksitz saß. . . . er vorne gesessen, . . . er ums Leben gekommen.",
+   "options": [
+    "W¨are/h¨atte",
+    "H¨atte/h¨atte",
+    "W¨urde/w¨are",
+    "H¨atte/w¨are"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 32,
+    "number": 5
+   }
+  },
+  {
+   "id": 15,
+   "question": "Erg¨anzen Sie. Ich . . . diese Zeitschrift nirgends ﬁnden.",
+   "options": [
+    "sollte",
+    "durfte",
+    "wollte",
+    "konnte"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 23,
+    "number": 7
+   }
+  },
+  {
+   "id": 16,
+   "question": "Erg¨anzen Sie. −An . . . Tagen ist der Botanische Garten geschlossen? −Nur am Montag.",
+   "options": [
+    "welchen",
+    "was f¨ur",
+    "wessen",
+    "wie viel"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 12,
+    "number": 32
+   }
+  },
+  {
+   "id": 17,
+   "question": "Welches Substantiv passt nicht in die Reihe nach seinem Geschlecht?",
+   "options": [
+    "Tomate",
+    "Zwiebel",
+    "Aubergine",
+    "Knoblauch"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 7,
+    "number": 16
+   }
+  },
+  {
+   "id": 18,
+   "question": "Erg¨anzen Sie. . . . ¨ofter ich ¨uber diese Geschichte nachdenke, . . . besser verstehe ich, warum er so gehandelt hat.",
+   "options": [
+    "Je/desto",
+    "Weder/noch",
+    "Sowohl/als auch",
+    "Entweder/oder"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 37,
+    "number": 44
+   }
+  },
+  {
+   "id": 19,
+   "question": "W¨ahlen Sie die dem Textinhalt nicht entsprechende Variante.",
+   "options": [
+    "Bei Berlin gibt es einen Ort, den die",
+    "In Deutschland gibt es viele Orte, die keine",
+    "Im Landkreis Teltow-Fl¨aming gibt es einen",
+    "Inline-Skater und Radfahrer tr¨aumen oft von"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 67,
+    "number": 129
+   }
+  },
+  {
+   "id": 20,
+   "question": "W¨ahlen Sie die dem Textinhalt nicht entsprechende Variante.",
+   "options": [
+    "L¨angs der ganzen Strecke kann man keine",
+    "Fast die ganze Strecke ist ﬂach.",
+    "Die Strecke ist mit dem Material von hoher",
+    "Es gibt Schutzmittel vor Verletzungen."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 67,
+    "number": 130
+   }
+  },
+  {
+   "id": 21,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante.",
+   "options": [
+    "Beim Kurs muss man nur eigene Skates und",
+    "Die fortgeschrittenen Skater unterrichten die",
+    "Die Sanit¨ater sorgen t¨aglich f¨ur den Schutz",
+    "Die Benutzung des Rundkurses ist"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 67,
+    "number": 131
+   }
+  },
+  {
+   "id": 22,
+   "question": "Auf welche Frage gibt es eine Antwort im Text?",
+   "options": [
+    "Wie viel kostet Unterkunft mit Verpﬂegung?",
+    "Wie kann man sich zum Inline- und",
+    "Mit wie viel Jahren kann man am Inline- und",
+    "Was steht noch den Inline-Skatern und"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 67,
+    "number": 132
+   }
+  },
+  {
+   "id": 23,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Der Stadtgast wollte Genf . . . .",
+   "options": [
+    "gesch¨aftlich besuchen",
+    "mit Hilfe eines Reisef¨uhrers entdecken",
+    "nach seinem eigenem Plan besichtigen",
+    "mit einer Reisegruppe besuchen"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 79,
+    "number": 49
+   }
+  },
+  {
+   "id": 24,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Die \"Kathedrale St. Peter\" . . . .",
+   "options": [
+    "hat einen Fahrstuhl f¨ur das Turmsteigen",
+    "steht im Zentrum der Stadt",
+    "hat einen hohen Aussichtsturm",
+    "beﬁndet sich außerhalb der Altstadt"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 79,
+    "number": 50
+   }
+  },
+  {
+   "id": 25,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Der Stadtgast . . . .",
+   "options": [
+    "wollte unbedingt in einem",
+    "konnte nirgendwo ein Restaurant mit seinem",
+    "aß lecker in einem italienischen Restaurant",
+    "musste eine Stunde auf sein Lieblingsgericht"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 79,
+    "number": 51
+   }
+  },
+  {
+   "id": 26,
+   "question": "W¨ahlen Sie die dem Textinhalt nicht entsprechende Variante.",
+   "options": [
+    "Nicht alles, was sehenswert ist, konnte der",
+    "Die Blumenuhr wird alle drei Monate mit",
+    "Der Stadtgast konnte wegen Zeitmangel die",
+    "Die Blumenuhr beﬁndet sich im Englischen"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 79,
+    "number": 52
+   }
+  },
+  {
+   "id": 27,
+   "question": "W¨ahlen Sie die dem Textinhalt nicht entsprechende Variante. Der Traum der Leute, wie ein Vogel zu ﬂiegen, . . . .",
+   "options": [
+    "bleibt bis heute nur ein Traum.",
+    "verwirklichte als erster Otto Lilienthal.",
+    "ging vor etwa hundert Jahren in",
+    "konnte der Konstrukteur Otto Lilienthal ins"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 115,
+    "number": 89
+   }
+  },
+  {
+   "id": 28,
+   "question": "W¨ahlen Sie die dem Textinhalt nicht entsprechende Variante. Otto Lilienthal . . . .",
+   "options": [
+    "konstruierte verschiedene Flugapparate schon",
+    "konstruierte verschiedene Flugapparate",
+    "stieg als erster in den Himmel mit einem",
+    "konnte beim ersten Flug f¨unfzehn Meter weit"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 115,
+    "number": 90
+   }
+  },
+  {
+   "id": 29,
+   "question": "W¨ahlen Sie die dem Textinhalt nicht entsprechende Variante.",
+   "options": [
+    "Obwohl die Br¨uder 1891 Gl¨uck hatten, waren",
+    "Die Br¨uder waren mit ihrem gelungenen Flug",
+    "Trotz des ersten Erfolgs setzten die Br¨uder",
+    "Alle Flugversuche von beiden Br¨udern waren"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 115,
+    "number": 91
+   }
+  },
+  {
+   "id": 30,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante.",
+   "options": [
+    "Das Lilienthal-Museum mit Teilen des",
+    "Das Buch von Lilienthal \"Der Vogelﬂug als",
+    "An den Folgen des Unfalls ging Otto",
+    "Das Buch von Lilienthal \"Der Vogelﬂug als"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 115,
+    "number": 92
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

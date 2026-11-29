@@ -1,0 +1,612 @@
+{
+ "file": "1991492.pdf",
+ "subject": "fransuz-tili",
+ "subject_title": "Fransuz tili",
+ "variant": 1991492,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Choisissez la forme correcte du verbe. Je vous . . . mon ami Pascal.",
+   "options": [
+    "avez pr´esent´es",
+    "ai pr´esent´e",
+    "avez pr´esent´e",
+    "ai pr´esent´es"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 62
+   }
+  },
+  {
+   "id": 2,
+   "question": "Choisissez le temps qui convient. S’ils ´etaient plus attentifs, ils . . . tant de fautes.",
+   "options": [
+    "ne feraient pas",
+    "ne feront pas",
+    "n’ont pas fait",
+    "n’auraient pas fait"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 38,
+    "number": 10
+   }
+  },
+  {
+   "id": 3,
+   "question": "Choisissez la variante correcte. J’ai vu trois gar¸cons . . . autour du sapin.",
+   "options": [
+    "courante",
+    "courantes",
+    "courant",
+    "courir"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 24,
+    "number": 4
+   }
+  },
+  {
+   "id": 4,
+   "question": "Choisissez la variante correcte. Voil`a . . . je suis content.",
+   "options": [
+    "sur quoi",
+    "de quoi",
+    "`a quoi",
+    "sur qui"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 51
+   }
+  },
+  {
+   "id": 5,
+   "question": "Choisissez la variante correcte. Le silence est un ami . . . ne trahit jamais. (Confucius)",
+   "options": [
+    "o`u",
+    "dont",
+    "qui",
+    "que"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 21,
+    "number": 22
+   }
+  },
+  {
+   "id": 6,
+   "question": "Choisissez le mot convenable. Je conduis bien cette . . . .",
+   "options": [
+    "voiture",
+    "paquebot",
+    "avion",
+    "v´elo"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 45,
+    "number": 32
+   }
+  },
+  {
+   "id": 7,
+   "question": "Choisissez le degr´e positif. Dans ma famille, nous chantons tous vraiment tr`es . . . .",
+   "options": [
+    "mal",
+    "le plus mal",
+    "plus mal",
+    "plus"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 14,
+    "number": 31
+   }
+  },
+  {
+   "id": 8,
+   "question": "Choisissez la variante correcte. Christophe et Sophie . . . l`event d`es le chant du coq.",
+   "options": [
+    "ils",
+    "me",
+    "se",
+    "elles"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 17,
+    "number": 5
+   }
+  },
+  {
+   "id": 9,
+   "question": "Choisissez la variante correcte. . . . les lois, tu ne fais pas ton devoir.",
+   "options": [
+    "Violante",
+    "En violant",
+    "Violer",
+    "Viol´e"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 26,
+    "number": 44
+   }
+  },
+  {
+   "id": 10,
+   "question": "Choisissez la variante correcte. . . . de ces musiciens participent au concours?",
+   "options": [
+    "Lesquels",
+    "Laquelle",
+    "Lequel",
+    "Lesquelles"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 34,
+    "number": 5
+   }
+  },
+  {
+   "id": 11,
+   "question": "Trouvez le nom qui diﬀ`ere d’apr`es le genre.",
+   "options": [
+    "chauss´ee",
+    "chaussette",
+    "chariot",
+    "vedette"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 57
+   }
+  },
+  {
+   "id": 12,
+   "question": "Choisissez le subjonctif. Bien qu’il . . . beau, je reste `a la maison.",
+   "options": [
+    "fait",
+    "fera",
+    "fasses",
+    "fasse"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 33,
+    "number": 20
+   }
+  },
+  {
+   "id": 13,
+   "question": "Choisissez la variante correcte. Le fondateur de . . . hˆopital africain est un chr´etien.",
+   "options": [
+    "ces",
+    "cette",
+    "ce",
+    "cet"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 11,
+    "number": 19
+   }
+  },
+  {
+   "id": 14,
+   "question": "Remplacez le nom soulign´e par le pronom possessif. Ma ﬁlle a le mˆeme ˆage que sa ﬁlle.",
+   "options": [
+    "la mienne",
+    "la tienne",
+    "la nˆotre",
+    "la sienne"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 17,
+    "number": 33
+   }
+  },
+  {
+   "id": 15,
+   "question": "Choisissez la variante correcte. Quelle est . . . hauteur de la Tour Eiﬀel.",
+   "options": [
+    "la",
+    "le",
+    "un",
+    "une"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 20
+   }
+  },
+  {
+   "id": 16,
+   "question": "Choisissez le futur simple. Combien de cours . . .-vous demain?",
+   "options": [
+    "aviez",
+    "aurez",
+    "avez",
+    "auriez"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 29,
+    "number": 25
+   }
+  },
+  {
+   "id": 17,
+   "question": "Tournez le discours indirect en discours direct. Il nous demande ce qui lui est arriv´e. Il nous demande: «. . .»",
+   "options": [
+    "Qu’est-ce qui lui est arriv´e.",
+    "Qu’est-ce qui lui arrive.",
+    "Qu’est-ce qui lui arrivera.",
+    "Qu’est-ce qui lui arrivait."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 41,
+    "number": 16
+   }
+  },
+  {
+   "id": 18,
+   "question": "Choisissez la variante correcte. −De . . . s’agit-il dans ce texte? −D’un ma¸con.",
+   "options": [
+    "que",
+    "comment",
+    "quand",
+    "qui"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 36,
+    "number": 44
+   }
+  },
+  {
+   "id": 19,
+   "question": "Choisissez la question `a laquelle il y a la r´eponse dans ce texte.",
+   "options": [
+    "Combien de monuments y a-t-il en Bretagne?",
+    "Quelle est la montagne qui se trouve au Nord",
+    "Sur quoi peut-on voir les monuments de la",
+    "Quel est le territoire de la Bretagne?"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 48,
+    "number": 17
+   }
+  },
+  {
+   "id": 20,
+   "question": "Choisissez la question `a laquelle il n’y a pas de r´eponse dans ce texte.",
+   "options": [
+    "Est-ce que l’image que donne la r´egion a",
+    "Quel est le ﬂeuve de la Bretagne o`u on peut",
+    "Quelle ´etait l’activit´e traditionnelle en",
+    "Pourquoi les touristes appr´ecient-ils cette"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 48,
+    "number": 18
+   }
+  },
+  {
+   "id": 21,
+   "question": "Choisissez la phrase qui correspond bien au sens du texte.",
+   "options": [
+    "Elle est une r´egion tr`es moderne o`u il n’y a",
+    "Dans cette r´egion il y a une typographie qui",
+    "En Bretagne il y a des plages et des petits",
+    "La Bretagne est une r´egion qui ne change pas"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 48,
+    "number": 19
+   }
+  },
+  {
+   "id": 22,
+   "question": "Choisissez la phrase qui ne correspond pas au sens du texte.",
+   "options": [
+    "Dans cette r´egion on ne peut pas trouver des",
+    "L’agriculture est bien d´evelopp´ee en",
+    "Rennes est la capitale de la Bretagne.",
+    "Son agriculture est devenue la premi`ere de"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 48,
+    "number": 20
+   }
+  },
+  {
+   "id": 23,
+   "question": "Choisissez la question `a laquelle il n’y a pas de r´eponse dans le texte?",
+   "options": [
+    "Quel est le slogan de \"la fˆete des voisins\"?",
+    "Qui est le fondateur de l’association",
+    "Quelle organisation organise-t-elle \"la fˆete",
+    "Depuis quand on organise \"la fˆete des"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 81,
+    "number": 57
+   }
+  },
+  {
+   "id": 24,
+   "question": "Choisissez la phrase qui correspond bien au texte.",
+   "options": [
+    "Il est interdit de parquer dans la rue, sur le",
+    "Il est interdit de se r´eunir dans la cour de",
+    "Le jour de la fˆete on oﬀre des ﬂeurs l’un `a",
+    "Le jour de la fˆete on invite les voisins chez"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 81,
+    "number": 58
+   }
+  },
+  {
+   "id": 25,
+   "question": "Choisissez la suite correcte. Le jour de la fˆete il est tr`es important . . . .",
+   "options": [
+    "d’organiser des manifestations culturelles",
+    "de faire connaissance, de se parler",
+    "d’oﬀrir des cadeaux aux voisins",
+    "d’am´eliorer la qualit´e de vie des habitants"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 81,
+    "number": 59
+   }
+  },
+  {
+   "id": 26,
+   "question": "Choisissez la suite de la phrase qui ne correspond pas au texte. Grˆace `a \"la fˆete des voisins\" . . . .",
+   "options": [
+    "on lutte contre l’individualisme et",
+    "on fait connaissance et on se parle",
+    "on lutte contre la peur de l’autre",
+    "les habitants de la ville ont un jour f´eri´e"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 81,
+    "number": 60
+   }
+  },
+  {
+   "id": 27,
+   "question": "Quelle phrase n’appartient pas au texte?",
+   "options": [
+    "Les troubadours chantaient pour les gens qui",
+    "Les trouv`eres et les troubadours sont les",
+    "Les trouv`eres chantaient pour les gens du",
+    "Les plus anciennes chansons fran¸caises"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 101,
+    "number": 17
+   }
+  },
+  {
+   "id": 28,
+   "question": "Quels sont les noms qu’on donnait aux chanteurs du Moyen Age?",
+   "options": [
+    "Les facteurs et les troubadours",
+    "Les gens du peuple et les trouv`eres",
+    "Les trouv`eres et les troubadours",
+    "Les gens du peuple et les facteurs"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 101,
+    "number": 18
+   }
+  },
+  {
+   "id": 29,
+   "question": "Quelle phrase appartient au texte?",
+   "options": [
+    "Les gens du peuple, les pauvres n’avaient",
+    "Les trouv`eres et les troubadours allaient de",
+    "En mille huit cent quatre-vingt-douze Rouget",
+    "Les troubadours nourrissaient et payaient les"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 101,
+    "number": 19
+   }
+  },
+  {
+   "id": 30,
+   "question": "Pourquoi le peuple se sert de la chanson?",
+   "options": [
+    "Il s’en sert pour aider le roi et le",
+    "Il s’en sert pour raconter les moments",
+    "Il s’en sert pour am´eliorer les conditions",
+    "Il s’en sert pour oublier les moments diﬃciles"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 101,
+    "number": 20
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

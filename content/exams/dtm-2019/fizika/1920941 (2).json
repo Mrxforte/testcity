@@ -1,0 +1,612 @@
+{
+ "file": "1920941 (2).pdf",
+ "subject": "fizika",
+ "subject_title": "Fizika",
+ "variant": 1920941,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Qarshiligi 1 Ωbo‘lgan silindrsimon o‘tkazgich uchlariga 16 V kuchlanish qo‘yilgan. Bu o‘tkazgichning ko‘ndalang kesimidan 5 s da nechta elektron o‘tadi? e = 1, 6 · 10−19 C",
+   "options": [
+    "5 · 1019",
+    "500 · 1019",
+    "50 · 1019",
+    "50 · 1017"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 84,
+    "number": 26
+   }
+  },
+  {
+   "id": 2,
+   "question": "Quyida jism koordinatasining vaqtga bog‘lanish graﬁgi berilgan. Jismning ko‘chishini (m) aniqlang. t,s x,m −6",
+   "options": [
+    "−6",
+    "12",
+    "36",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 11
+   }
+  },
+  {
+   "id": 3,
+   "question": "Elektroliz jarayoni ikki bosqichda amalga oshirildi. Birinchi bosqichda 2 A tok o‘tkazildi va 1 soat davom etdi. Ikkinchi bosqichda esa 3 A tok o‘tkazildi. Agar katodda har ikki bosqichda ham bir xil massali modda ajralib chiqqan bo‘lsa, ikkinchi bosqich qancha vaqt (h) davom etganini aniqlang.",
+   "options": [
+    "4",
+    "6",
+    "3/2",
+    "2/3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 34
+   }
+  },
+  {
+   "id": 4,
+   "question": "Massalari m1=2 kg va m2=4 kg bo‘lgan jismlar rasmda ko‘rsatilganidek muvozanatda turibdi. Agar prujinalarning bikrliklari uchun k1=k2=2 kN/m munosabat o‘rinli bo‘lsa, ularning mos holdagi cho‘zilishlarining yig‘indisi ∆x1 + ∆x2 ni (cm) aniqlang. g=10 m/s2 m1 m2 k2 k1",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 29,
+    "number": 65
+   }
+  },
+  {
+   "id": 5,
+   "question": "60 kg massali bola tinch turgan 150 kg massali qayiqning bir uchidan ikkinchi uchiga o‘tdi. Qayiqning uzunligi 3 m bo‘lsa, u suvda qanday masofaga (m) siljigan?",
+   "options": [
+    "6/7",
+    "5/6",
+    "7/6",
+    "6/5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 36,
+    "number": 39
+   }
+  },
+  {
+   "id": 6,
+   "question": "Magnit maydon induksiyasi x o‘qi bo‘ylab yo‘nalgan bo‘lsa, Lorens kuchi y o‘qi bo‘ylab yo‘nalishi uchun bu maydondagi protonning tezligi qanday yo‘nalgan bo‘lishi kerak?",
+   "options": [
+    "z o‘qi bo‘ylab",
+    "z o‘qiga qarshi",
+    "y o‘qiga qarshi",
+    "x o‘qi bo‘ylab"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "magnit",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 98,
+    "number": 13
+   }
+  },
+  {
+   "id": 7,
+   "question": "6 kg massali yuk AB va BC chilvirlar bilan osib qo‘yilgan. BC chilvirning tarangligi (N) topilsin. α=150◦, g=10 m/s2. α m A B C",
+   "options": [
+    "128",
+    "93",
+    "104",
+    "141"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 23,
+    "number": 27
+   }
+  },
+  {
+   "id": 8,
+   "question": "Garmonik tebranish x = A · sin(πt/3) qonuniyat bo‘yicha ro‘y beradi. Tebranishdagi maksimal tezlik nimaga teng?",
+   "options": [
+    "2πA/3",
+    "πA/3",
+    "4πA/5",
+    "4πA/3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "tebranish",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 40,
+    "number": 8
+   }
+  },
+  {
+   "id": 9,
+   "question": "Ideal gazning ichki energiyasi 144 kJ ga ortishi uchun gazga izoxorik ravishda qancha issiqlik miqdori (kJ) berilishi kerak?",
+   "options": [
+    "288",
+    "144",
+    "360",
+    "240"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 8
+   }
+  },
+  {
+   "id": 10,
+   "question": "Ideal tebranish konturidagi erkin elektromagnit tebranishlar davri 2,5 µs. Agar konturdagi yassi kondensator qoplamalari orasidan dielektrik singdiruvchanligi 6,25 bo‘lgan modda chiqarib olinsa, konturdagi erkin elektromagnit tebranishlar chastotasi (MHz) qanday bo‘ladi?",
+   "options": [
+    "1,2",
+    "1",
+    "1,6",
+    "0,8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 107,
+    "number": 27
+   }
+  },
+  {
+   "id": 11,
+   "question": "A va B zaryadlangan, C neytral sfera. B sfera A sferaning ichida, ularning radiuslari uchun RA=2RB=2RC munosabat o‘rinli. Zaryadlari mos ravishda qA=+6q, qB=+3q, qC=0 ga teng. Dastlab, B sferani A sferaga ichkaridan tekkizib olinsa, so‘ngra C sferani tashqaridan tekkizib olinsa jarayon oxirida A, B, C sferalarning zaryadi qanday bo‘ladi? B A C",
+   "options": [
+    "+7q, +q, +q",
+    "+4q, +3q, +2q",
+    "+5q, +2q, +2q",
+    "+6q, 0, +3q"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 80,
+    "number": 54
+   }
+  },
+  {
+   "id": 12,
+   "question": "Tok o‘tayotgan silindrsimon o‘tkazgich pressda siqilmoqda. Agar press o‘tkazgichning uzunligini 0,2 % kamaytirgan bo‘lsa, undagi tok kuchi necha foiz ortgan? (O‘tkazgich yasalgan moddaning zichligi o‘zgarmas)",
+   "options": [
+    "0,8",
+    "0,4",
+    "1,2",
+    "0,2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 85,
+    "number": 40
+   }
+  },
+  {
+   "id": 13,
+   "question": "Tezligi 0,1c bo‘lgan zarraning to‘liq energiyasi E ga teng. Zarraning tezligi uch marta ortsa, to‘liq energiyasi qanday bo‘ladi? c - yorug‘lik tezligi.",
+   "options": [
+    "√1, 09E",
+    "√1, 15E",
+    "9E",
+    "√1, 06E"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 12
+   }
+  },
+  {
+   "id": 14,
+   "question": "Ikki nuqtaviy zaryad o‘zaro itarishadi. Ularning ta’sirlashuv potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "nolga teng",
+    "musbat",
+    "manﬁy",
+    "turli ishorali bo‘lishi mumkin"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 2
+   }
+  },
+  {
+   "id": 15,
+   "question": "Kapillar qisman suvga tushurilgan. Suv kapillarni ho‘llab 10 mm balandlikka ko‘tarilgan bo‘lsa kapillarning ichki radiusi (mm) qanday? Suvning sirt taranglik koeﬃtsiyenti 0,073 N/m. g=10 m/s2",
+   "options": [
+    "1,46",
+    "14,6",
+    "0,18",
+    "0,36"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 59,
+    "number": 19
+   }
+  },
+  {
+   "id": 16,
+   "question": "Rasmda sirpanmasdan dumalayotgan disk tasvirlangan. Agar uning O nuqtasining yerga nisbatan tezligi 6 m/s bo‘lsa, B nuqtasining D nuqtasiga nisbatan tezligi (m/s) qanday? O D A B C",
+   "options": [
+    "12",
+    "12",
+    "6",
+    "24"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 17,
+    "number": 75
+   }
+  },
+  {
+   "id": 17,
+   "question": "Fokus masofasi 15 cm bo‘lgan yupqa yig‘uvchi linza yordamida buyumning 3 marta kattalashgan mavhum tasviri hosil qilindi. Buyumdan tasvirgacha bo‘lgan masofani (cm) aniqlang.",
+   "options": [
+    "20",
+    "10",
+    "30",
+    "40"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 116,
+    "number": 23
+   }
+  },
+  {
+   "id": 18,
+   "question": "Protonning tezligi 3v, alfa zarraning tezligi v, tezliklar o‘zaro tik yo‘nalgan. Sistema og‘irlik markazining tezligi nimaga teng? 4mp = mα",
+   "options": [
+    "3v",
+    "5v",
+    "v",
+    "4v"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 30,
+    "number": 72
+   }
+  },
+  {
+   "id": 19,
+   "question": "Ideal gaz ustida ABCA sikl bajarildi. Agar C va B nuqtalardagi gaz ichki energiyalarining nisbati UC/UB=6 bo‘lsa, C va A nuqtalardagi gaz hajmlarining nisbati VC/VA ni aniqlang. T V A C B",
+   "options": [
+    "12",
+    "36",
+    "6",
+    "√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 68,
+    "number": 39
+   }
+  },
+  {
+   "id": 20,
+   "question": "Reaktiv dvigateldan har sekundda 12 kg gaz 3200 m/s tezlik bilan chiqmoqda. Dvigatelning tortish kuchi (kN) qanday?",
+   "options": [
+    "57,6",
+    "70,4",
+    "38,4",
+    "40,8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 33,
+    "number": 9
+   }
+  },
+  {
+   "id": 21,
+   "question": "6 kg massali havo shari 2 m/s2 tezlanish bilan pastga tushmoqda. Undan qanday massali (kg) yuk tashlab yuborilsa, u havoda shunday tezlanish bilan yuqoriga ko‘tariladi? Havoning qarshilik kuchini hisobga olmang. g=10 m/s2",
+   "options": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 47,
+    "number": 27
+   }
+  },
+  {
+   "id": 22,
+   "question": "Ko‘lning tubiga qoqilgan vertikal holatdagi yog‘ochning √ 3 m qismi suvdan (nsuv=4/3) chiqib turibdi. Yog‘och suv tubida 2,6 m uzunlikdagi soya hosil qilgan. Agar quyoshning gorizontdan balandligi 60◦bo‘lsa, ko‘lning chuqurligini (m) aniqlang. sin 22◦=3/8, tg 22◦=0,4",
+   "options": [
+    "3",
+    "5",
+    "2",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 119,
+    "number": 45
+   }
+  },
+  {
+   "id": 23,
+   "question": "Tadqiqotchi olim o‘ziga noma’lum bo‘lgan moddada yorug‘lik nurining tarqalish tezligi 1,24·108 m/s ekanligini o‘lchadi. Quyidagi jadvaldan foydalangan holda bu qanday modda ekanligini aniqlang. Jadvalda moddalar va ularning nur sindirish ko‘rsatkichlari berilgan. Yorug‘likning vakuumdagi tezligi 3·108 m/s. modda n suv 1,33 shisha 1,5 yoqut 1,76 olmos 2,42",
+   "options": [
+    "yoqut",
+    "olmos",
+    "shisha",
+    "suv"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 114,
+    "number": 5
+   }
+  },
+  {
+   "id": 24,
+   "question": "C sig‘imli birinchi kondensatordagi kuchlanish U, 2C sig‘imli ikkinchi kondensatordagi kuchlanish 2U. Kondensatorlarning qoplamalari to‘g‘ri (zaryadlari moslab) ulansa, batareyaning natijaviy energiyasi qanday bo‘ladi?",
+   "options": [
+    "20CU2/3",
+    "16CU2/5",
+    "25CU2/6",
+    "32CU2/5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 78,
+    "number": 40
+   }
+  },
+  {
+   "id": 25,
+   "question": "Moddiy nuqta x = A sin(πt/8 + π/2) qonun bo‘yicha tebranmoqda. Vaqt o‘lchovi t=0 dan boshlansa qanday t vaqtda (s) moddiy nuqta bosgan yo‘l 1,5A ga yetadi?",
+   "options": [
+    "5",
+    "23/3",
+    "20/3",
+    "16/3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 42,
+    "number": 22
+   }
+  },
+  {
+   "id": 26,
+   "question": "Graﬁkda berilgan ma’lumotlardan foydalanib A va C oraliqda ideal gaz bajargan ishni (kJ) aniqlang. V ,m3 p,kPa 0,3 0,4 0,6 A B C",
+   "options": [
+    "60",
+    "45",
+    "72",
+    "63"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 69,
+    "number": 47
+   }
+  },
+  {
+   "id": 27,
+   "question": "Ideal gazning absolyut temperaturasi 2 marta ortganda uning bosimi 50 % ga ortdi. Gazning hajmi necha marta o‘zgargan?",
+   "options": [
+    "4/3 marta ortgan",
+    "5/3 marta kamaygan",
+    "4/3 marta kamaygan",
+    "5/3 marta ortgan"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "COMPARISON",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 45
+   }
+  },
+  {
+   "id": 28,
+   "question": "Zarraning impulsi p, to‘liq energiyasi E bo‘lsa, tezligi qanday? c - yorug‘lik tezligi.",
+   "options": [
+    "E",
+    "3pc2",
+    "pc2",
+    "5E"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 112,
+    "number": 43
+   }
+  },
+  {
+   "id": 29,
+   "question": "Quvvati 100 W bo‘lgan yorug‘lik nuri shishaga tik tushmoqda. Nurning 80 %i undan qaytib, qolgan qismi yutilmoqda. Shishaga ta’sir etayotgan bosim kuchini (µN) aniqlang.",
+   "options": [
+    "0,52",
+    "0,33",
+    "0,6",
+    "0,45"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 122,
+    "number": 29
+   }
+  },
+  {
+   "id": 30,
+   "question": "Yerga nisbatan v1=4 m/s, v2=3 m/s tezliklar bilan harakatlanayotgan platformalar ustida platformalarga nisbatan v1O=3 m/s, v2O=4 m/s tezliklar bilan ikki odam rasmda ko‘rsatilganidek harakatlanmoqda. Odamlarning nisbiy tezligi (m/s) qanday? (odamning harakati platformaning harakatiga ta’sir ko‘rsatmaydi) v1 v2 v1O v2O",
+   "options": [
+    "7",
+    "2",
+    "0",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 16,
+    "number": 69
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

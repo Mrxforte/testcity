@@ -1,0 +1,1213 @@
+{
+ "files": 167,
+ "questions": 5090,
+ "with_source_map": 5010,
+ "four_options": 5005,
+ "by_subject": {
+  "geografiya": 540,
+  "biologiya": 537,
+  "ona-tili": 520,
+  "nemis-tili": 511,
+  "matematika": 510,
+  "fizika": 510,
+  "kimyo": 510,
+  "tarix": 492,
+  "ingliz-tili": 480,
+  "fransuz-tili": 480
+ },
+ "variants": [
+  {
+   "file": "1900891.pdf",
+   "subject": "ona-tili",
+   "variant": 1900891,
+   "questions": 30
+  },
+  {
+   "file": "1900892.pdf",
+   "subject": "ona-tili",
+   "variant": 1900892,
+   "questions": 32
+  },
+  {
+   "file": "1901891 (2).pdf",
+   "subject": "ona-tili",
+   "variant": 1901891,
+   "questions": 30
+  },
+  {
+   "file": "1901891.pdf",
+   "subject": "ona-tili",
+   "variant": 1901891,
+   "questions": 30
+  },
+  {
+   "file": "1901892.pdf",
+   "subject": "ona-tili",
+   "variant": 1901892,
+   "questions": 30
+  },
+  {
+   "file": "1902891 (2).pdf",
+   "subject": "ona-tili",
+   "variant": 1902891,
+   "questions": 30
+  },
+  {
+   "file": "1902891.pdf",
+   "subject": "ona-tili",
+   "variant": 1902891,
+   "questions": 30
+  },
+  {
+   "file": "1902892.pdf",
+   "subject": "ona-tili",
+   "variant": 1902892,
+   "questions": 37
+  },
+  {
+   "file": "1903891 (2).pdf",
+   "subject": "ona-tili",
+   "variant": 1903891,
+   "questions": 30
+  },
+  {
+   "file": "1903891.pdf",
+   "subject": "ona-tili",
+   "variant": 1903891,
+   "questions": 30
+  },
+  {
+   "file": "1903892.pdf",
+   "subject": "ona-tili",
+   "variant": 1903892,
+   "questions": 30
+  },
+  {
+   "file": "1904891 (2).pdf",
+   "subject": "ona-tili",
+   "variant": 1904891,
+   "questions": 30
+  },
+  {
+   "file": "1904891.pdf",
+   "subject": "ona-tili",
+   "variant": 1904891,
+   "questions": 30
+  },
+  {
+   "file": "1904892.pdf",
+   "subject": "ona-tili",
+   "variant": 1904892,
+   "questions": 30
+  },
+  {
+   "file": "1905891.pdf",
+   "subject": "ona-tili",
+   "variant": 1905891,
+   "questions": 31
+  },
+  {
+   "file": "1906891.pdf",
+   "subject": "ona-tili",
+   "variant": 1906891,
+   "questions": 30
+  },
+  {
+   "file": "1908891.pdf",
+   "subject": "ona-tili",
+   "variant": 1908891,
+   "questions": 30
+  },
+  {
+   "file": "1910941 (2).pdf",
+   "subject": "matematika",
+   "variant": 1910941,
+   "questions": 30
+  },
+  {
+   "file": "1910941 (3).pdf",
+   "subject": "matematika",
+   "variant": 1910941,
+   "questions": 30
+  },
+  {
+   "file": "1910941.pdf",
+   "subject": "matematika",
+   "variant": 1910941,
+   "questions": 30
+  },
+  {
+   "file": "1910942.pdf",
+   "subject": "matematika",
+   "variant": 1910942,
+   "questions": 30
+  },
+  {
+   "file": "1911941 (2).pdf",
+   "subject": "matematika",
+   "variant": 1911941,
+   "questions": 30
+  },
+  {
+   "file": "1911941.pdf",
+   "subject": "matematika",
+   "variant": 1911941,
+   "questions": 30
+  },
+  {
+   "file": "1911942.pdf",
+   "subject": "matematika",
+   "variant": 1911942,
+   "questions": 30
+  },
+  {
+   "file": "1912935 (2).pdf",
+   "subject": "matematika",
+   "variant": 1912935,
+   "questions": 30
+  },
+  {
+   "file": "1912935.pdf",
+   "subject": "matematika",
+   "variant": 1912935,
+   "questions": 30
+  },
+  {
+   "file": "1912942.pdf",
+   "subject": "matematika",
+   "variant": 1912942,
+   "questions": 30
+  },
+  {
+   "file": "1913941 (2).pdf",
+   "subject": "matematika",
+   "variant": 1913941,
+   "questions": 30
+  },
+  {
+   "file": "1913941.pdf",
+   "subject": "matematika",
+   "variant": 1913941,
+   "questions": 30
+  },
+  {
+   "file": "1913942.pdf",
+   "subject": "matematika",
+   "variant": 1913942,
+   "questions": 30
+  },
+  {
+   "file": "1914941 (2).pdf",
+   "subject": "matematika",
+   "variant": 1914941,
+   "questions": 30
+  },
+  {
+   "file": "1914941.pdf",
+   "subject": "matematika",
+   "variant": 1914941,
+   "questions": 30
+  },
+  {
+   "file": "1914942.pdf",
+   "subject": "matematika",
+   "variant": 1914942,
+   "questions": 30
+  },
+  {
+   "file": "1918941.pdf",
+   "subject": "matematika",
+   "variant": 1918941,
+   "questions": 30
+  },
+  {
+   "file": "1920941 (2).pdf",
+   "subject": "fizika",
+   "variant": 1920941,
+   "questions": 30
+  },
+  {
+   "file": "1920941.pdf",
+   "subject": "fizika",
+   "variant": 1920941,
+   "questions": 30
+  },
+  {
+   "file": "1920942.pdf",
+   "subject": "fizika",
+   "variant": 1920942,
+   "questions": 30
+  },
+  {
+   "file": "1921916 (2).pdf",
+   "subject": "fizika",
+   "variant": 1921916,
+   "questions": 30
+  },
+  {
+   "file": "1921916.pdf",
+   "subject": "fizika",
+   "variant": 1921916,
+   "questions": 30
+  },
+  {
+   "file": "1921917.pdf",
+   "subject": "fizika",
+   "variant": 1921917,
+   "questions": 30
+  },
+  {
+   "file": "1922941 (2).pdf",
+   "subject": "fizika",
+   "variant": 1922941,
+   "questions": 30
+  },
+  {
+   "file": "1922941.pdf",
+   "subject": "fizika",
+   "variant": 1922941,
+   "questions": 30
+  },
+  {
+   "file": "1922942.pdf",
+   "subject": "fizika",
+   "variant": 1922942,
+   "questions": 30
+  },
+  {
+   "file": "1923941 (2).pdf",
+   "subject": "fizika",
+   "variant": 1923941,
+   "questions": 30
+  },
+  {
+   "file": "1923941.pdf",
+   "subject": "fizika",
+   "variant": 1923941,
+   "questions": 30
+  },
+  {
+   "file": "1923942.pdf",
+   "subject": "fizika",
+   "variant": 1923942,
+   "questions": 30
+  },
+  {
+   "file": "1924941 (2).pdf",
+   "subject": "fizika",
+   "variant": 1924941,
+   "questions": 30
+  },
+  {
+   "file": "1924941.pdf",
+   "subject": "fizika",
+   "variant": 1924941,
+   "questions": 30
+  },
+  {
+   "file": "1924942.pdf",
+   "subject": "fizika",
+   "variant": 1924942,
+   "questions": 30
+  },
+  {
+   "file": "1925912.pdf",
+   "subject": "fizika",
+   "variant": 1925912,
+   "questions": 30
+  },
+  {
+   "file": "1928864.pdf",
+   "subject": "fizika",
+   "variant": 1928864,
+   "questions": 30
+  },
+  {
+   "file": "1930991.pdf",
+   "subject": "ingliz-tili",
+   "variant": 1930991,
+   "questions": 30
+  },
+  {
+   "file": "1931991.pdf",
+   "subject": "ingliz-tili",
+   "variant": 1931991,
+   "questions": 30
+  },
+  {
+   "file": "1931992 (2).pdf",
+   "subject": "ingliz-tili",
+   "variant": 1931992,
+   "questions": 30
+  },
+  {
+   "file": "1931992.pdf",
+   "subject": "ingliz-tili",
+   "variant": 1931992,
+   "questions": 30
+  },
+  {
+   "file": "1932991.pdf",
+   "subject": "ingliz-tili",
+   "variant": 1932991,
+   "questions": 30
+  },
+  {
+   "file": "1932992 (2).pdf",
+   "subject": "ingliz-tili",
+   "variant": 1932992,
+   "questions": 30
+  },
+  {
+   "file": "1932992.pdf",
+   "subject": "ingliz-tili",
+   "variant": 1932992,
+   "questions": 30
+  },
+  {
+   "file": "1933991.pdf",
+   "subject": "ingliz-tili",
+   "variant": 1933991,
+   "questions": 30
+  },
+  {
+   "file": "1933992 (2).pdf",
+   "subject": "ingliz-tili",
+   "variant": 1933992,
+   "questions": 30
+  },
+  {
+   "file": "1933992.pdf",
+   "subject": "ingliz-tili",
+   "variant": 1933992,
+   "questions": 30
+  },
+  {
+   "file": "1934991.pdf",
+   "subject": "ingliz-tili",
+   "variant": 1934991,
+   "questions": 30
+  },
+  {
+   "file": "1934992.pdf",
+   "subject": "ingliz-tili",
+   "variant": 1934992,
+   "questions": 30
+  },
+  {
+   "file": "1935991.pdf",
+   "subject": "ingliz-tili",
+   "variant": 1935991,
+   "questions": 30
+  },
+  {
+   "file": "1936491.pdf",
+   "subject": "ingliz-tili",
+   "variant": 1936491,
+   "questions": 30
+  },
+  {
+   "file": "1936991 (2).pdf",
+   "subject": "ingliz-tili",
+   "variant": 1936991,
+   "questions": 30
+  },
+  {
+   "file": "1936991.pdf",
+   "subject": "ingliz-tili",
+   "variant": 1936991,
+   "questions": 30
+  },
+  {
+   "file": "1938483 (2).pdf",
+   "subject": "biologiya",
+   "variant": 1938483,
+   "questions": 30
+  },
+  {
+   "file": "1938483.pdf",
+   "subject": "biologiya",
+   "variant": 1938483,
+   "questions": 30
+  },
+  {
+   "file": "1938484.pdf",
+   "subject": "biologiya",
+   "variant": 1938484,
+   "questions": 30
+  },
+  {
+   "file": "1939492 (2).pdf",
+   "subject": "biologiya",
+   "variant": 1939492,
+   "questions": 36
+  },
+  {
+   "file": "1939492.pdf",
+   "subject": "biologiya",
+   "variant": 1939492,
+   "questions": 36
+  },
+  {
+   "file": "1939493.pdf",
+   "subject": "biologiya",
+   "variant": 1939493,
+   "questions": 31
+  },
+  {
+   "file": "1940492 (2).pdf",
+   "subject": "biologiya",
+   "variant": 1940492,
+   "questions": 30
+  },
+  {
+   "file": "1940492.pdf",
+   "subject": "biologiya",
+   "variant": 1940492,
+   "questions": 30
+  },
+  {
+   "file": "1940493.pdf",
+   "subject": "biologiya",
+   "variant": 1940493,
+   "questions": 30
+  },
+  {
+   "file": "1941492 (2).pdf",
+   "subject": "biologiya",
+   "variant": 1941492,
+   "questions": 31
+  },
+  {
+   "file": "1941492.pdf",
+   "subject": "biologiya",
+   "variant": 1941492,
+   "questions": 31
+  },
+  {
+   "file": "1941493.pdf",
+   "subject": "biologiya",
+   "variant": 1941493,
+   "questions": 36
+  },
+  {
+   "file": "1942492 (2).pdf",
+   "subject": "biologiya",
+   "variant": 1942492,
+   "questions": 30
+  },
+  {
+   "file": "1942492.pdf",
+   "subject": "biologiya",
+   "variant": 1942492,
+   "questions": 30
+  },
+  {
+   "file": "1942493.pdf",
+   "subject": "biologiya",
+   "variant": 1942493,
+   "questions": 30
+  },
+  {
+   "file": "1942992.pdf",
+   "subject": "biologiya",
+   "variant": 1942992,
+   "questions": 30
+  },
+  {
+   "file": "1944292.pdf",
+   "subject": "biologiya",
+   "variant": 1944292,
+   "questions": 36
+  },
+  {
+   "file": "1945483 (2).pdf",
+   "subject": "kimyo",
+   "variant": 1945483,
+   "questions": 30
+  },
+  {
+   "file": "1945483.pdf",
+   "subject": "kimyo",
+   "variant": 1945483,
+   "questions": 30
+  },
+  {
+   "file": "1945493.pdf",
+   "subject": "kimyo",
+   "variant": 1945493,
+   "questions": 30
+  },
+  {
+   "file": "1946492 (2).pdf",
+   "subject": "kimyo",
+   "variant": 1946492,
+   "questions": 30
+  },
+  {
+   "file": "1946492.pdf",
+   "subject": "kimyo",
+   "variant": 1946492,
+   "questions": 30
+  },
+  {
+   "file": "1946493.pdf",
+   "subject": "kimyo",
+   "variant": 1946493,
+   "questions": 30
+  },
+  {
+   "file": "1947492 (2).pdf",
+   "subject": "kimyo",
+   "variant": 1947492,
+   "questions": 30
+  },
+  {
+   "file": "1947492.pdf",
+   "subject": "kimyo",
+   "variant": 1947492,
+   "questions": 30
+  },
+  {
+   "file": "1947493.pdf",
+   "subject": "kimyo",
+   "variant": 1947493,
+   "questions": 30
+  },
+  {
+   "file": "1948492 (2).pdf",
+   "subject": "kimyo",
+   "variant": 1948492,
+   "questions": 30
+  },
+  {
+   "file": "1948492.pdf",
+   "subject": "kimyo",
+   "variant": 1948492,
+   "questions": 30
+  },
+  {
+   "file": "1948493.pdf",
+   "subject": "kimyo",
+   "variant": 1948493,
+   "questions": 30
+  },
+  {
+   "file": "1949492 (2).pdf",
+   "subject": "kimyo",
+   "variant": 1949492,
+   "questions": 30
+  },
+  {
+   "file": "1949492.pdf",
+   "subject": "kimyo",
+   "variant": 1949492,
+   "questions": 30
+  },
+  {
+   "file": "1949493.pdf",
+   "subject": "kimyo",
+   "variant": 1949493,
+   "questions": 30
+  },
+  {
+   "file": "1949992.pdf",
+   "subject": "kimyo",
+   "variant": 1949992,
+   "questions": 30
+  },
+  {
+   "file": "1951492.pdf",
+   "subject": "kimyo",
+   "variant": 1951492,
+   "questions": 30
+  },
+  {
+   "file": "1952891.pdf",
+   "subject": "tarix",
+   "variant": 1952891,
+   "questions": 36
+  },
+  {
+   "file": "1953891.pdf",
+   "subject": "tarix",
+   "variant": 1953891,
+   "questions": 36
+  },
+  {
+   "file": "1953894.pdf",
+   "subject": "tarix",
+   "variant": 1953894,
+   "questions": 36
+  },
+  {
+   "file": "1954891.pdf",
+   "subject": "tarix",
+   "variant": 1954891,
+   "questions": 30
+  },
+  {
+   "file": "1955891.pdf",
+   "subject": "tarix",
+   "variant": 1955891,
+   "questions": 30
+  },
+  {
+   "file": "1956891.pdf",
+   "subject": "tarix",
+   "variant": 1956891,
+   "questions": 30
+  },
+  {
+   "file": "1956896.pdf",
+   "subject": "tarix",
+   "variant": 1956896,
+   "questions": 30
+  },
+  {
+   "file": "1957396.pdf",
+   "subject": "tarix",
+   "variant": 1957396,
+   "questions": 30
+  },
+  {
+   "file": "1957896.pdf",
+   "subject": "tarix",
+   "variant": 1957896,
+   "questions": 30
+  },
+  {
+   "file": "1958396.pdf",
+   "subject": "tarix",
+   "variant": 1958396,
+   "questions": 36
+  },
+  {
+   "file": "1958892.pdf",
+   "subject": "tarix",
+   "variant": 1958892,
+   "questions": 30
+  },
+  {
+   "file": "1958893.pdf",
+   "subject": "tarix",
+   "variant": 1958893,
+   "questions": 30
+  },
+  {
+   "file": "1958896.pdf",
+   "subject": "tarix",
+   "variant": 1958896,
+   "questions": 36
+  },
+  {
+   "file": "1959392.pdf",
+   "subject": "tarix",
+   "variant": 1959392,
+   "questions": 36
+  },
+  {
+   "file": "1959396.pdf",
+   "subject": "tarix",
+   "variant": 1959396,
+   "questions": 36
+  },
+  {
+   "file": "1985991 (2).pdf",
+   "subject": "nemis-tili",
+   "variant": 1985991,
+   "questions": 30
+  },
+  {
+   "file": "1985991.pdf",
+   "subject": "nemis-tili",
+   "variant": 1985991,
+   "questions": 30
+  },
+  {
+   "file": "1985992.pdf",
+   "subject": "nemis-tili",
+   "variant": 1985992,
+   "questions": 30
+  },
+  {
+   "file": "1986491 (2).pdf",
+   "subject": "nemis-tili",
+   "variant": 1986491,
+   "questions": 30
+  },
+  {
+   "file": "1986491.pdf",
+   "subject": "nemis-tili",
+   "variant": 1986491,
+   "questions": 30
+  },
+  {
+   "file": "1986492.pdf",
+   "subject": "nemis-tili",
+   "variant": 1986492,
+   "questions": 31
+  },
+  {
+   "file": "1986991 (2).pdf",
+   "subject": "nemis-tili",
+   "variant": 1986991,
+   "questions": 30
+  },
+  {
+   "file": "1986991.pdf",
+   "subject": "nemis-tili",
+   "variant": 1986991,
+   "questions": 30
+  },
+  {
+   "file": "1986992.pdf",
+   "subject": "nemis-tili",
+   "variant": 1986992,
+   "questions": 30
+  },
+  {
+   "file": "1987491 (2).pdf",
+   "subject": "nemis-tili",
+   "variant": 1987491,
+   "questions": 30
+  },
+  {
+   "file": "1987491.pdf",
+   "subject": "nemis-tili",
+   "variant": 1987491,
+   "questions": 30
+  },
+  {
+   "file": "1987492.pdf",
+   "subject": "nemis-tili",
+   "variant": 1987492,
+   "questions": 30
+  },
+  {
+   "file": "1987991 (2).pdf",
+   "subject": "nemis-tili",
+   "variant": 1987991,
+   "questions": 30
+  },
+  {
+   "file": "1987991.pdf",
+   "subject": "nemis-tili",
+   "variant": 1987991,
+   "questions": 30
+  },
+  {
+   "file": "1987992.pdf",
+   "subject": "nemis-tili",
+   "variant": 1987992,
+   "questions": 30
+  },
+  {
+   "file": "1988191.pdf",
+   "subject": "nemis-tili",
+   "variant": 1988191,
+   "questions": 30
+  },
+  {
+   "file": "1988791.pdf",
+   "subject": "nemis-tili",
+   "variant": 1988791,
+   "questions": 30
+  },
+  {
+   "file": "1989491 (2).pdf",
+   "subject": "fransuz-tili",
+   "variant": 1989491,
+   "questions": 30
+  },
+  {
+   "file": "1989491.pdf",
+   "subject": "fransuz-tili",
+   "variant": 1989491,
+   "questions": 30
+  },
+  {
+   "file": "1989991 (2).pdf",
+   "subject": "fransuz-tili",
+   "variant": 1989991,
+   "questions": 30
+  },
+  {
+   "file": "1989991.pdf",
+   "subject": "fransuz-tili",
+   "variant": 1989991,
+   "questions": 30
+  },
+  {
+   "file": "1989992.pdf",
+   "subject": "fransuz-tili",
+   "variant": 1989992,
+   "questions": 30
+  },
+  {
+   "file": "1990491 (2).pdf",
+   "subject": "fransuz-tili",
+   "variant": 1990491,
+   "questions": 30
+  },
+  {
+   "file": "1990491.pdf",
+   "subject": "fransuz-tili",
+   "variant": 1990491,
+   "questions": 30
+  },
+  {
+   "file": "1990492.pdf",
+   "subject": "fransuz-tili",
+   "variant": 1990492,
+   "questions": 30
+  },
+  {
+   "file": "1990991.pdf",
+   "subject": "fransuz-tili",
+   "variant": 1990991,
+   "questions": 30
+  },
+  {
+   "file": "1990992.pdf",
+   "subject": "fransuz-tili",
+   "variant": 1990992,
+   "questions": 30
+  },
+  {
+   "file": "1991491 (2).pdf",
+   "subject": "fransuz-tili",
+   "variant": 1991491,
+   "questions": 30
+  },
+  {
+   "file": "1991491.pdf",
+   "subject": "fransuz-tili",
+   "variant": 1991491,
+   "questions": 30
+  },
+  {
+   "file": "1991492.pdf",
+   "subject": "fransuz-tili",
+   "variant": 1991492,
+   "questions": 30
+  },
+  {
+   "file": "1991691.pdf",
+   "subject": "fransuz-tili",
+   "variant": 1991691,
+   "questions": 30
+  },
+  {
+   "file": "1991891.pdf",
+   "subject": "fransuz-tili",
+   "variant": 1991891,
+   "questions": 30
+  },
+  {
+   "file": "1992291.pdf",
+   "subject": "fransuz-tili",
+   "variant": 1992291,
+   "questions": 30
+  },
+  {
+   "file": "1996191 (2).pdf",
+   "subject": "geografiya",
+   "variant": 1996191,
+   "questions": 30
+  },
+  {
+   "file": "1996191.pdf",
+   "subject": "geografiya",
+   "variant": 1996191,
+   "questions": 30
+  },
+  {
+   "file": "1996192.pdf",
+   "subject": "geografiya",
+   "variant": 1996192,
+   "questions": 30
+  },
+  {
+   "file": "1996691 (2).pdf",
+   "subject": "geografiya",
+   "variant": 1996691,
+   "questions": 30
+  },
+  {
+   "file": "1996691.pdf",
+   "subject": "geografiya",
+   "variant": 1996691,
+   "questions": 30
+  },
+  {
+   "file": "1996692.pdf",
+   "subject": "geografiya",
+   "variant": 1996692,
+   "questions": 30
+  },
+  {
+   "file": "1997191 (2).pdf",
+   "subject": "geografiya",
+   "variant": 1997191,
+   "questions": 30
+  },
+  {
+   "file": "1997191.pdf",
+   "subject": "geografiya",
+   "variant": 1997191,
+   "questions": 30
+  },
+  {
+   "file": "1997192.pdf",
+   "subject": "geografiya",
+   "variant": 1997192,
+   "questions": 30
+  },
+  {
+   "file": "1997691 (2).pdf",
+   "subject": "geografiya",
+   "variant": 1997691,
+   "questions": 30
+  },
+  {
+   "file": "1997691.pdf",
+   "subject": "geografiya",
+   "variant": 1997691,
+   "questions": 30
+  },
+  {
+   "file": "1997692.pdf",
+   "subject": "geografiya",
+   "variant": 1997692,
+   "questions": 30
+  },
+  {
+   "file": "1998191 (2).pdf",
+   "subject": "geografiya",
+   "variant": 1998191,
+   "questions": 30
+  },
+  {
+   "file": "1998191.pdf",
+   "subject": "geografiya",
+   "variant": 1998191,
+   "questions": 30
+  },
+  {
+   "file": "1998192.pdf",
+   "subject": "geografiya",
+   "variant": 1998192,
+   "questions": 30
+  },
+  {
+   "file": "1998691.pdf",
+   "subject": "geografiya",
+   "variant": 1998691,
+   "questions": 30
+  },
+  {
+   "file": "1998692.pdf",
+   "subject": "geografiya",
+   "variant": 1998692,
+   "questions": 30
+  },
+  {
+   "file": "1999591.pdf",
+   "subject": "geografiya",
+   "variant": 1999591,
+   "questions": 30
+  }
+ ],
+ "analysis": {
+  "biologiya": {
+   "questions": 537,
+   "variants": 12,
+   "topics": {
+    "odam": 208,
+    "boshqa": 182,
+    "genetika": 87,
+    "ekologiya": 21,
+    "o'simlik": 21,
+    "hayvon": 18
+   },
+   "directions": {
+    "CALCULATION": 364,
+    "CONCEPT": 151,
+    "DIAGRAM": 15,
+    "MULTI_SELECT": 7
+   },
+   "with_source": 537,
+   "four_options": 510
+  },
+  "fizika": {
+   "questions": 510,
+   "variants": 12,
+   "topics": {
+    "elektr": 144,
+    "mexanika": 125,
+    "molekulyar": 59,
+    "boshqa": 55,
+    "optika": 53,
+    "atom": 30,
+    "tebranish": 17,
+    "gidrostatika": 16,
+    "magnit": 11
+   },
+   "directions": {
+    "CALCULATION": 328,
+    "CONCEPT": 109,
+    "DIAGRAM": 62,
+    "COMPARISON": 8,
+    "MULTI_SELECT": 3
+   },
+   "with_source": 510,
+   "four_options": 509
+  },
+  "fransuz-tili": {
+   "questions": 480,
+   "variants": 12,
+   "topics": {
+    "boshqa": 354,
+    "reading": 110,
+    "grammar": 15,
+    "vocabulary": 1
+   },
+   "directions": {
+    "CONCEPT": 479,
+    "CALCULATION": 1
+   },
+   "with_source": 480,
+   "four_options": 480
+  },
+  "geografiya": {
+   "questions": 540,
+   "variants": 13,
+   "topics": {
+    "boshqa": 313,
+    "suv": 95,
+    "iqlim": 47,
+    "aholi": 35,
+    "xo'jalik": 33,
+    "relyef": 17
+   },
+   "directions": {
+    "CONCEPT": 422,
+    "CALCULATION": 110,
+    "DIAGRAM": 4,
+    "GRAPH": 3,
+    "COMPARISON": 1
+   },
+   "with_source": 540,
+   "four_options": 537
+  },
+  "ingliz-tili": {
+   "questions": 480,
+   "variants": 12,
+   "topics": {
+    "grammar": 288,
+    "reading": 136,
+    "boshqa": 52,
+    "vocabulary": 4
+   },
+   "directions": {
+    "CONCEPT": 480
+   },
+   "with_source": 480,
+   "four_options": 480
+  },
+  "kimyo": {
+   "questions": 510,
+   "variants": 12,
+   "topics": {
+    "boshqa": 142,
+    "organik": 96,
+    "eritma": 77,
+    "reaksiya": 73,
+    "elektroliz": 63,
+    "tuzilish": 59
+   },
+   "directions": {
+    "CALCULATION": 421,
+    "CONCEPT": 85,
+    "MULTI_SELECT": 4
+   },
+   "with_source": 510,
+   "four_options": 510
+  },
+  "matematika": {
+   "questions": 510,
+   "variants": 11,
+   "topics": {
+    "boshqa": 190,
+    "algebra": 163,
+    "geometriya": 94,
+    "sonlar": 46,
+    "masala": 17
+   },
+   "directions": {
+    "CALCULATION": 325,
+    "CONCEPT": 154,
+    "DIAGRAM": 27,
+    "COMPARISON": 2,
+    "MULTI_SELECT": 2
+   },
+   "with_source": 510,
+   "four_options": 510
+  },
+  "nemis-tili": {
+   "questions": 511,
+   "variants": 12,
+   "topics": {
+    "boshqa": 301,
+    "reading": 205,
+    "grammar": 5
+   },
+   "directions": {
+    "CONCEPT": 505,
+    "CALCULATION": 6
+   },
+   "with_source": 510,
+   "four_options": 510
+  },
+  "ona-tili": {
+   "questions": 520,
+   "variants": 13,
+   "topics": {
+    "sintaksis": 216,
+    "boshqa": 132,
+    "adabiyot": 80,
+    "morfologiya": 67,
+    "imlo": 13,
+    "fonetika": 12
+   },
+   "directions": {
+    "CONCEPT": 415,
+    "CALCULATION": 103,
+    "MULTI_SELECT": 2
+   },
+   "with_source": 520,
+   "four_options": 510
+  },
+  "tarix": {
+   "questions": 492,
+   "variants": 15,
+   "topics": {
+    "boshqa": 271,
+    "o'rta_asrlar": 139,
+    "shaxslar": 37,
+    "mustaqillik": 24,
+    "qadimgi": 14,
+    "yangi": 7
+   },
+   "directions": {
+    "CONCEPT": 295,
+    "CALCULATION": 177,
+    "DIAGRAM": 14,
+    "MULTI_SELECT": 6
+   },
+   "with_source": 492,
+   "four_options": 449
+  }
+ }
+}

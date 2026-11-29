@@ -1,0 +1,612 @@
+{
+ "file": "1997692.pdf",
+ "subject": "geografiya",
+ "subject_title": "GEOGRAFIYA",
+ "variant": 1997692,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Diametrining o‘rtacha kattaligiga ko‘ra eng yirik sayyorani belgilang.",
+   "options": [
+    "Yer",
+    "Yupiter",
+    "Saturn",
+    "Merkuriy"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 12
+   }
+  },
+  {
+   "id": 2,
+   "question": "Shimoliy Amerika materigida tashkil etilgan yirik milliy park va qo‘riqxona nomlarini belgilang.",
+   "options": [
+    "Jasper, Laguna-San-Rafael",
+    "Upemba, Los-Glasyaros",
+    "Katmay, El-Viskaino",
+    "Nauel-Uapi, Araguaya"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 24,
+    "number": 40
+   }
+  },
+  {
+   "id": 3,
+   "question": "Germaniya quyidagi qaysi davlat bilan chegaradosh?",
+   "options": [
+    "Shvetsiya",
+    "Andorra",
+    "Lyuksemburg",
+    "Monako"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 72,
+    "number": 24
+   }
+  },
+  {
+   "id": 4,
+   "question": "O‘rta Osiyoning janubiy qismi qaysi tog‘lar bilan o‘ralgan?",
+   "options": [
+    "Turkman-Xuroson",
+    "Oloy-Xontangri",
+    "Qarat-Xoliqtog‘",
+    "O‘rkashir-Moylitog‘"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 39,
+    "number": 64
+   }
+  },
+  {
+   "id": 5,
+   "question": "Rivojlangan davlatlar ichida ko‘chirilgan kapitalizm davlatlarini belgilang. 1) Avstraliya; 2) Kuba; 3) Meksika; 4) JAR; 5) Yangi Zelandiya; 6) Braziliya",
+   "options": [
+    "1, 4, 5",
+    "2, 3, 5",
+    "2, 4, 6",
+    "1, 3, 4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 40
+   }
+  },
+  {
+   "id": 6,
+   "question": "Surxon-Sherobod vodiysiga qaysi tomondan chang-to‘zonli quruq afg‘on shamoli esadi?",
+   "options": [
+    "shimoli-g‘arbdan",
+    "janubi-g‘arbdan",
+    "shimoli-sharqdan",
+    "janubi-sharqdan"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "iqlim",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 45,
+    "number": 19
+   }
+  },
+  {
+   "id": 7,
+   "question": "Atmosferada sodir bo‘ladigan qaysi tabiiy geograﬁk hodisa (jarayon)lar “okean ↔ atmosfera ↔quruqlik” tizimidagi modda va energiyaning almashinuvi tufayli ro‘y beradi? 1) shamol; 2) bo‘ron; 3) quyun; 4) siklonlar; 5) qutb yog‘dulari; 6) yulduz uchishi; 7) zilzilalar.",
+   "options": [
+    "6, 5, 4",
+    "4, 7, 6",
+    "4, 5, 7",
+    "1, 2, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "iqlim",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 19,
+    "number": 39
+   }
+  },
+  {
+   "id": 8,
+   "question": "Afrikaning yozuvsiz xaritasida Iskandariya va Dar-us-Salom dengiz port shaharlari qaysi raqamlar bilan ko‘rsatilgan?",
+   "options": [
+    "4, 6",
+    "3, 5",
+    "2, 5",
+    "1, 4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "suv",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 81,
+    "number": 1
+   }
+  },
+  {
+   "id": 9,
+   "question": "Yozda O‘zbekiston hududida termik o‘choqning vujudga kelishi natijasida atmosferada qanday ob-havo sharoiti tarkib topadi? 1) ob-havo o‘ta qizib, siyraklashadi; 2) o‘rta kengliklarning havo massalari kirib keladi; 3) mahalliy kontinental Turon tropik havosi shakllanadi; 4) siklonlar faoliyati kuchayadi; 5) tropik oqimlar bilan to‘qnashadi.",
+   "options": [
+    "3, 4",
+    "2, 5",
+    "4, 5",
+    "1, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 47,
+    "number": 33
+   }
+  },
+  {
+   "id": 10,
+   "question": "O‘rta Osiyoning qaysi hududlarida rangli metall konlari bor (tarqalgan)?",
+   "options": [
+    "Nurota va Qoratov tog‘ yonbag‘irlarida",
+    "Markaziy Qozog‘istonda, Surxondaryoning",
+    "Pomir tog‘larida, Markaziy Qizilqum past",
+    "Zarafshon vodiysida, Kaspiybo‘yi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 42,
+    "number": 86
+   }
+  },
+  {
+   "id": 11,
+   "question": "Germaniya avtomobilsozlik tarmog‘ining eng yirik markazlarini belgilang. 1) Shtutgart; 2) Kil; 3) Bremen; 4) Darmagen; 5) Kyoln; 6) Ryusselxaym",
+   "options": [
+    "1, 3, 4",
+    "2, 4, 6",
+    "2, 3, 5",
+    "1, 5, 6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 79,
+    "number": 96
+   }
+  },
+  {
+   "id": 12,
+   "question": "Dunyoning qaysi mintaqalarida aholi nihoyatda zich joylashgan?",
+   "options": [
+    "Janubiy Osiyo, Sharqiy Osiyo",
+    "Yevrosiyoning shimoli-sharqiy qismi",
+    "Shimoliy Amerikaning shimoli-g‘arbiy qismi",
+    "Janubi-g‘arbiy Osiyo"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "aholi",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 17
+   }
+  },
+  {
+   "id": 13,
+   "question": "Mirzacho‘l tabiiy geograﬁk okrugi janubi-sharqdan qaysi davlat bilan chegaradosh?",
+   "options": [
+    "Afg‘oniston",
+    "Qirg‘iziston",
+    "Qozog‘iston",
+    "Tojikiston"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 46,
+    "number": 23
+   }
+  },
+  {
+   "id": 14,
+   "question": "O‘zbekistonning adir va tog‘oldi qismlari (hududi)ga yiliga o‘rtacha necha millimetr yog‘in tushadi?",
+   "options": [
+    "550-850",
+    "500-750",
+    "350-700",
+    "300-550"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 45,
+    "number": 13
+   }
+  },
+  {
+   "id": 15,
+   "question": "2013-yil ma’lumotiga ko‘ra respublikamiz aholisining milliy tarkibida qaysi millat vakillarining hissasi 4,8% va 2,7% ni tashkil etgan",
+   "options": [
+    "qoraqalpoq, tojik",
+    "tojik, rus",
+    "qoraqalpoq, qozoq",
+    "qozoq, rus"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "aholi",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 51,
+    "number": 16
+   }
+  },
+  {
+   "id": 16,
+   "question": "Antarktida materigiga xos bo‘lgan asosiy xususiyatlarni belgilang. 1) o‘rtacha balandligi bo‘yicha eng baland materik; 2) Yer yuzidagi eng kuchli shamol shu yerga xos; 3) eng sovuq materik; 4) maydonining kattaligi bo‘yicha materiklar ichida oxirgi o‘rinda turadi; 5) muzsiz zaminining cho‘kmasi bo‘yicha oxirgi o‘rinda turadi, 6) Yerning \"janubiy magnit qutbi\" shu yerda joylashgan",
+   "options": [
+    "3, 4",
+    "1, 6",
+    "2, 5",
+    "4, 6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "iqlim",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 19
+   }
+  },
+  {
+   "id": 17,
+   "question": "Paleozoy erasiga tegishli bo‘lgan davrlarni belgilang.",
+   "options": [
+    "yura, bo‘r",
+    "neogen, antropogen",
+    "kembriy, ordovik",
+    "silur, yura"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 16,
+    "number": 22
+   }
+  },
+  {
+   "id": 18,
+   "question": "Agar havo harorati +30◦C, havoning nisbiy namligi 80% bo‘lsa, 1 m3 havoning to‘yinishi uchun qancha suv bug‘i kerak bo‘ladi?",
+   "options": [
+    "10 g",
+    "6 g",
+    "9 g",
+    "8 g"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "iqlim",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 12,
+    "number": 55
+   }
+  },
+  {
+   "id": 19,
+   "question": "Toshkent iqtisodiy rayoni ehtiyoji uchun quyidagi qaysi sanoat mahsulotlarini chetdan olib keladi?",
+   "options": [
+    "gaz quvurlari, plastmassa",
+    "tabiiy gaz, mashina qismlari",
+    "ekskavatorlar, kabellar",
+    "kanop va kanop mahsulotlari"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "xo'jalik",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 53,
+    "number": 8
+   }
+  },
+  {
+   "id": 20,
+   "question": "Butun yer quruqlik yuzasining necha foiz qismi Afrika materigi hissasiga to‘g‘ri keladi?",
+   "options": [
+    "29",
+    "20",
+    "30",
+    "25"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 98,
+    "number": 11
+   }
+  },
+  {
+   "id": 21,
+   "question": "2013-yil iyul oyi ma’lumotiga ko‘ra qaysi mamlakatning aholisi 6 mln kishini tashkil etgan?",
+   "options": [
+    "Yangi Zelandiya",
+    "Yangi Kaledoniya",
+    "Papua-Yangi Gvineya",
+    "Vanuatu"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "aholi",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 103,
+    "number": 70
+   }
+  },
+  {
+   "id": 22,
+   "question": "Shimoliy Muz okeani to‘g‘risidagi birinchi ma’lumotni kim yozgan?",
+   "options": [
+    "Pifey",
+    "J.Kabot",
+    "Gomer",
+    "F.Dreyk"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "suv",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 18,
+    "number": 26
+   }
+  },
+  {
+   "id": 23,
+   "question": "1909-yilda Shimoliy qutbni kim zabt etgan?",
+   "options": [
+    "R.Piri",
+    "R.Amundsen",
+    "A.Gumboldt",
+    "F.Nansen"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 105,
+    "number": 6
+   }
+  },
+  {
+   "id": 24,
+   "question": "Davlatni boshqarish va idora qilishning respublika shakli qadimda qayerda vujudga kelgan?",
+   "options": [
+    "Qadimgi Vizantiyada",
+    "Qadimgi Vavilonda",
+    "Qadimgi Misrda",
+    "Qadimgi Rimda"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 6
+   }
+  },
+  {
+   "id": 25,
+   "question": "Osiyo qit’asinining maydoni Rossiya davlatining shu qismidagi hududini hisoblamaganda necha mln km2 ni tashkil etadi?",
+   "options": [
+    "39",
+    "43",
+    "31",
+    "44"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 76,
+    "number": 63
+   }
+  },
+  {
+   "id": 26,
+   "question": "\"Pampa\" indeyeslar tilida qanday ma’noni anglatadi?",
+   "options": [
+    "\"daraxtsiz yerlar\"",
+    "\"o‘tloq yerlar\"",
+    "\"qalin o‘rmonlar\"",
+    "\"unumdor yerlar\""
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 28,
+    "number": 10
+   }
+  },
+  {
+   "id": 27,
+   "question": "Karpat tog‘larida yillik yog‘in miqdori necha millimetrni tashkil etadi (tog‘ tepalari bundan mustasno)?",
+   "options": [
+    "1000-1200",
+    "1100-1300",
+    "1200-1500",
+    "800-1000"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 36
+   }
+  },
+  {
+   "id": 28,
+   "question": "Jahonda gazni eksport qilish hajmiga ko‘ra quyidagi qaysi davlatlar oldinda turadi?",
+   "options": [
+    "Misr, Braziliya",
+    "Indoneziya, Kanada",
+    "Xitoy, Malayziya",
+    "Turkmaniston, Ukraina"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "xo'jalik",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 69,
+    "number": 20
+   }
+  },
+  {
+   "id": 29,
+   "question": "Davlat geodeziya to‘ri tayanch nuqtalarining shartli belgisida nima tasvirlangan?",
+   "options": [
+    "aylana",
+    "to‘g‘ri to‘rtburchak",
+    "to‘g‘ri uchburchak",
+    "to‘rtburchak"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 34,
+    "number": 20
+   }
+  },
+  {
+   "id": 30,
+   "question": "Geyzerlar va issiq buloqlar quyidagi qaysi davlatda mavjud?",
+   "options": [
+    "Italiya",
+    "Norvegiya",
+    "Avstriya",
+    "Shvetsiya"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "geografiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 108,
+    "number": 46
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

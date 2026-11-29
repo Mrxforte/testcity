@@ -1,0 +1,612 @@
+{
+ "file": "1949992.pdf",
+ "subject": "kimyo",
+ "subject_title": "Kimyo",
+ "variant": 1949992,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "X2+ ioni tarkibidagi elektronlar soni Y 3−ioni tarkibidagi elektronlar sonidan 2 taga ko‘p. Bunga ko‘ra X3−ioni tarkibidagi elektronlari soni Y atomi tarkibidagi elektronlari sonidan nechtaga ko‘p?",
+   "options": [
+    "10",
+    "8",
+    "3",
+    "5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "elektroliz",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 19,
+    "number": 58
+   }
+  },
+  {
+   "id": 2,
+   "question": "Tarkibi C4H8 bo‘lgan alken izomerlari bromlanganda qanday moddalar hosil bo‘ladi? 1) 1,2-dibrombutan; 2) 2,3-dibrombutan; 3) 1,3-dibrom-2-metilpropan; 4) 1,2-dibrom-2-metilpropan; 5) 1,4-dibrombutan",
+   "options": [
+    "1, 3, 5",
+    "1, 2, 4",
+    "3, 4",
+    "1, 4, 2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 89,
+    "number": 45
+   }
+  },
+  {
+   "id": 3,
+   "question": "Ruxning mol ulushi 75% bo‘lgan rux va xromdan iborat aralashmaga mo‘l miqdorda HCl ta’sir ettirilganda 0,9 mol gaz ajralsa, dastlabki aralashmadagi xromning massasini (g) aniqlang.",
+   "options": [
+    "7,8",
+    "5,2",
+    "10,4",
+    "15,6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 80,
+    "number": 32
+   }
+  },
+  {
+   "id": 4,
+   "question": "Mol nisbati 1:1 bo‘lgan KxXO4 va (NH4)2CO3 aralashmasida kislorod atomlarining soni jami atomlar sonidan 3 marta kam bo‘lsa, KxXO4 molekulasidagi σ-bog‘lar sonini toping.",
+   "options": [
+    "7",
+    "6",
+    "5",
+    "8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 26,
+    "number": 63
+   }
+  },
+  {
+   "id": 5,
+   "question": "Inert gaz va galogendan iborat gazlar (n.sh.) aralashmasining etanga nisbatan zichligi 2,3 ga teng. Aralashma qizdirilganda 20,7 g yagona X modda hosil bo‘lishi ma’lum bo‘lsa, dastlabki aralashmadagi og‘ir gazning massasini (g) toping.",
+   "options": [
+    "39,3",
+    "26,2",
+    "52,4",
+    "13,1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 77,
+    "number": 65
+   }
+  },
+  {
+   "id": 6,
+   "question": "KMnO4 parchalandi, qolgan qoldiq tarkibida kaliy va kislorod atomlari soni 1:3,6 nisbatda bo‘lsa, reaksiya unumini (%) aniqlang.",
+   "options": [
+    "60",
+    "40",
+    "50",
+    "70"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 75,
+    "number": 44
+   }
+  },
+  {
+   "id": 7,
+   "question": "Quyidagi o‘zgarishlar asosida aluminiy tutgan X va xlor tutgan Y moddalarning molar massalari (g/mol) yig‘indisini toping. AlN HClmo‘l −−−−−→↗· · · AgNO3 −−−−−→1 mol A 4 mol,KOH −−−−−−−→X ↘. . . H2SO4(kons) −−−−−−−−→B ↑(mo‘l) C2H2 −−−→Y",
+   "options": [
+    "345",
+    "233",
+    "217",
+    "297"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 66,
+    "number": 5
+   }
+  },
+  {
+   "id": 8,
+   "question": "Qaysi moddalar kumush (I)-oksidning ammiakdagi eritmasi bilan reaksiyaga kirishib oksidlanadi? 1) etanal; 2) sirka kislota; 3) glukoza; 4) saxaroza; 5) etilatsetat; 6) etilformiat.",
+   "options": [
+    "1, 3, 6",
+    "1, 4",
+    "2, 3",
+    "2, 4, 5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 37
+   }
+  },
+  {
+   "id": 9,
+   "question": "Mr(fenol) Mr(o-metilfenol) Mr(m-etilfenol) X Y X va Y ni hisoblang. (Ar(H) = 1; Ar(C) = 12)",
+   "options": [
+    "X - 108; Y - 122",
+    "X - 106; Y - 120",
+    "X - 136; Y - 150",
+    "X - 108; Y - 120"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 16
+   }
+  },
+  {
+   "id": 10,
+   "question": "C + HNO3 →CO2 + NO + H2O Reaksiyada qaytaruvchi element atomlari 0,6·NA dona elektron bergan bo‘lsa, ajralgan gazlarning umumiy hajmini (l, n.sh.) hisoblang.",
+   "options": [
+    "15,68",
+    "16,8",
+    "8,4",
+    "7,84"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 59,
+    "number": 60
+   }
+  },
+  {
+   "id": 11,
+   "question": "15%li tuz eritmasidan 9 g suv bug‘lanishi natijasida to‘yingan eritma (S=25) hosil bo‘ldi. Bunda eritma massasi 2 marta kamaydi. Cho‘kmaga tushgan tuz massasini (g) aniqlang.",
+   "options": [
+    "3",
+    "4",
+    "1",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 43,
+    "number": 59
+   }
+  },
+  {
+   "id": 12,
+   "question": "X1 −CH2 −6e−→CO2 X2 X1 va X2 o‘rinbosarlarni mos ravishda tanlang.",
+   "options": [
+    "X1=H; X2=H",
+    "X1=Cl; X2=Cl",
+    "X1=OH; X2=Cl",
+    "X1=H; X2=Cl"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 47
+   }
+  },
+  {
+   "id": 13,
+   "question": "Rux nitrat tuzi qizdirilganda ma’lum qismi termik parchalandi va 70,2 g qattiq qoldiq olindi. Hosil bo‘lgan qattiq moddalar aralashmasi 320 g 20%li NaOH eritmasi bilan to‘liq ta’sirlashgan bo‘lsa, rux nitratning dastlabki miqdorini (mol) hisoblang.",
+   "options": [
+    "0,7",
+    "0,5",
+    "0,8",
+    "0,6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 84,
+    "number": 69
+   }
+  },
+  {
+   "id": 14,
+   "question": "Noma’lum uglevodorod stexiometrik nisbatdagi kislorodda yondirildi. Olingan mahsulotlar ohakli suvga yuttirilganda 20 g cho‘kma tushdi va eritma massasi 8,5 g ga kamaydi. Noma’lum uglevodorod quyidagilardan qaysi biri bo‘lishi mumkin?",
+   "options": [
+    "propan",
+    "penten-1",
+    "butin-1",
+    "2-metilpropen"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 101,
+    "number": 59
+   }
+  },
+  {
+   "id": 15,
+   "question": "Tarkibida mis (II)-nitrat va kumush nitrat bo‘lgan 400 ml eritma orqali 3860 C elektr zaryadi o‘tkazildi. Katodda har ikki metaldan hammasi bo‘lib 2,8 g ajralib chiqdi. Boshlang‘ich eritmadagi mis (II)-nitratning konsentratsiyasini (mol/l) hisoblang.",
+   "options": [
+    "0,02",
+    "0,01",
+    "0,05",
+    "0,025"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 65,
+    "number": 36
+   }
+  },
+  {
+   "id": 16,
+   "question": "Quyidagi qatorda bog‘ uzunligi qanday o‘zgaradi? a) ortadi; b) kamayadi. CCl4 1→CF4 2→CI4 3→CBr4",
+   "options": [
+    "1-a; 2-b; 3-a",
+    "1-b; 2-b; 3-a",
+    "1-b; 2-a; 3-b",
+    "1-a; 2-a; 3-b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 14
+   }
+  },
+  {
+   "id": 17,
+   "question": "(−CH2 −CH2−)2000 bo‘lgan polietilen molekulasining asosiy uglerod zanjiri uzunligini (nm) hisoblang. l(C −C)=0,154 nm",
+   "options": [
+    "61,6",
+    "30,8",
+    "308",
+    "616"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 122,
+    "number": 13
+   }
+  },
+  {
+   "id": 18,
+   "question": "Quyidagi reaksiyaga ko‘ra 18 g uglerod, 3,6 g vodorod va 13,44 l (1 atm, 273K) kisloroddan foydalanib maksimal qanday massadagi (g) glukoza sintez qilish mumkin? C(q) + H2(g) + O2(g) →C6H12O6(q)",
+   "options": [
+    "72",
+    "45",
+    "36",
+    "54"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 114,
+    "number": 48
+   }
+  },
+  {
+   "id": 19,
+   "question": "11,2 litr (n.sh.) metan xlorlanishi natijasida trixlormetan va tetraxlormetandan iborat 70,1 g aralashma hosil bo‘ldi. Reaksiya uchun sarﬂangan xlor miqdorini (mol) aniqlang. [M(CHCl3)=119,5 g/mol]",
+   "options": [
+    "1,9",
+    "1,5",
+    "1,8",
+    "1,6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 93,
+    "number": 80
+   }
+  },
+  {
+   "id": 20,
+   "question": "Mo‘l miqdordagi is gazi va kisloroddan iborat aralashma (n.sh.) o‘zaro ta’sirlashib, sharoit boshlang‘ich holatga kelganida hajm 25% ga kamaydi. Hosil bo‘lgan gazlar aralashmasi 36 g temir (II)-oksidni qaytarishi ma’lum bo‘lsa, dastlabki aralashmadagi CO hajmini (litr) hisoblang. (η=1)",
+   "options": [
+    "22,4",
+    "44,8",
+    "28",
+    "33,6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 13,
+    "number": 76
+   }
+  },
+  {
+   "id": 21,
+   "question": "Hajmi 5 l bo‘lgan reaktorga 1,4 g etilen va 5,475 g vodorodxlorid joylandi. Oradan 25 sekund vaqt o‘tgach 1,29 g xloretan hosil bo‘ldi. Ushbu vaqt intervalidagi reaksiyaning o‘rtacha tezligini (mol/(l· sek)) aniqlang.",
+   "options": [
+    "8 · 10−4",
+    "1, 6 · 10−4",
+    "3, 2 · 10−4",
+    "4 · 10−4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 29
+   }
+  },
+  {
+   "id": 22,
+   "question": "20◦C dagi eruvchanligi 42 g bo‘lgan tuzning 568 g to‘yingan eritmasi 40◦C gacha isitilganda yana qancha (g) tuz erib, to‘yingan eritma hosil qiladi? S(40◦C)=57",
+   "options": [
+    "60",
+    "66",
+    "33",
+    "45"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 38,
+    "number": 2
+   }
+  },
+  {
+   "id": 23,
+   "question": "Teng mol miqdordagi 13,4 g birlamchi amin va α-aminokislota aralashmasi 0,2 mol HCl bilan ta’sirlashib tuz hosil qiladi. Agar moddalar tarkibida H atomlari soni teng bo‘lsa, aralashmadagi aminning massasini (g) hisoblang.",
+   "options": [
+    "6,2",
+    "4,5",
+    "3,1",
+    "9,0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 25
+   }
+  },
+  {
+   "id": 24,
+   "question": "Teng massada X saqlagan quyidagi birikmalardan qaysi birining massasi eng katta bo‘ladi?",
+   "options": [
+    "X2Y3",
+    "XY2",
+    "X2Y",
+    "XY"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 10,
+    "number": 36
+   }
+  },
+  {
+   "id": 25,
+   "question": "F −ionidagi valent elektronlar sonini aniqlang.",
+   "options": [
+    "7",
+    "10",
+    "9",
+    "8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "elektroliz",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 14,
+    "number": 4
+   }
+  },
+  {
+   "id": 26,
+   "question": "Aseton va asetaldegid aralashmasida vodorod atomlari uglerod atomlaridan 1,6 molga ko‘p. Aralashmadagi umumiy atomlar soni 5,4·NA bo‘lsa, asetonning miqdorini (mol) aniqlang.",
+   "options": [
+    "0,25",
+    "0,3",
+    "0,4",
+    "0,2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 106,
+    "number": 42
+   }
+  },
+  {
+   "id": 27,
+   "question": "Metall sulfat tuzi eritmasida sulfat ionlarining miqdori erigan tuz miqdoridan 0,84 molga ko‘p hamda 0,912 mol Me3+ ionlari bor bo‘lsa, gidrolizlanish darajasini aniqlang. (α=80%)",
+   "options": [
+    "5",
+    "2,5",
+    "10",
+    "7,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "elektroliz",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 52,
+    "number": 62
+   }
+  },
+  {
+   "id": 28,
+   "question": "Mol nisbatlari 6:5 bo‘lgan propan va noma’lum alken aralashmasi yetarli miqdordagi kislorodda yondirildi. Bunda kislorodning 1/3 qismi alken uchun sarf bo‘lgan bo‘lsa, ushbu alkenni aniqlang.",
+   "options": [
+    "eten",
+    "buten",
+    "penten",
+    "propen"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 8
+   }
+  },
+  {
+   "id": 29,
+   "question": "Quyidagi graﬁkda moddalarning miqdorlari (mol) va vaqt o‘rtasidagi bog‘liqlik ifodalangan. X2(g) + 3Y2(g) ↔2XY3(g) reaksiya tenglamasidan foydalanib muvozanat konstantasi va uning birligini aniqlang. (V =8 litr) t mol X2(g) Y2(g) XY3(g)",
+   "options": [
+    "256 litr/mol",
+    "64 mol2/litr2",
+    "32 mol/litr",
+    "128 litr2/mol2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 35,
+    "number": 61
+   }
+  },
+  {
+   "id": 30,
+   "question": "CaCl2 ning dissotsilanishiga oid graﬁkka asosan uning dissotsilanish darajasini (%) toping. t(sekund) n(mol)",
+   "options": [
+    "100",
+    "90",
+    "70",
+    "80"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 48,
+    "number": 25
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

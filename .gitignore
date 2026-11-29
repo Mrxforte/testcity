@@ -63,3 +63,11 @@ temp_topics_seed.kt
 # generated assessment items: full runs stay local, sample + report are committed
 content/*/generated/items.jsonl
 
+
+# Telegram downloader: the session file grants account access, never commit it
+*.session
+*.session-journal
+download_state.sqlite3
+*.partial.*
+content/exams/_inbox/*
+!content/exams/_inbox/README.md

@@ -1,0 +1,3395 @@
+{
+ "subject": "matematika",
+ "direction": "CONCEPT",
+ "count": 154,
+ "questions": [
+  {
+   "id": 2,
+   "question": "Tengsizlikni yeching: 3q (x −2)3 + 4q (x −2)4 ≤2 −x.",
+   "options": [
+    "(−∞; 2]",
+    "∅",
+    "[2; ∞)",
+    "{2}"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 69,
+    "number": 25
+   },
+   "variant": 1910941,
+   "file": "1910941 (2).pdf"
+  },
+  {
+   "id": 3,
+   "question": "6 ta to‘g‘ri chiziqlar ko‘pi bilan tekislikni nechta qismga ajratadi?",
+   "options": [
+    "21",
+    "15",
+    "22",
+    "16"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 4
+   },
+   "variant": 1910941,
+   "file": "1910941 (2).pdf"
+  },
+  {
+   "id": 11,
+   "question": "log2 (x + 1) + log2 (8 −x) > 3 tengsizlikni yeching.",
+   "options": [
+    "(0; 7)",
+    "(−1; 0) ∪(7; 8)",
+    "(−1; 8)",
+    "(7; 8)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 33
+   },
+   "variant": 1910941,
+   "file": "1910941 (2).pdf"
+  },
+  {
+   "id": 12,
+   "question": "Ifodani soddalashtiring: \u0012 4√m −4 4√m + 4 − 4√m + 4 4√m −4 \u0013−1 · \u0012 4 4√m 4√m −4 \u0013",
+   "options": [
+    "−4√m −4",
+    "4√m + 4",
+    "−",
+    "−4 ( 4√m + 4)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 50,
+    "number": 49
+   },
+   "variant": 1910941,
+   "file": "1910941 (2).pdf"
+  },
+  {
+   "id": 15,
+   "question": "Ko‘paytuvchilarga ajrating: ac −bc + b2 −ab",
+   "options": [
+    "(a −b) · (b + c)",
+    "(a −b) · (b −c)",
+    "(a −b) · (c −b)",
+    "(b −a) · (c + b)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 46,
+    "number": 16
+   },
+   "variant": 1910941,
+   "file": "1910941 (2).pdf"
+  },
+  {
+   "id": 22,
+   "question": "Tenglamani yeching. x + 2 −3 2 + 1 − x −6 + 2 4 −21 = x 6 + 41 (1, 2)−1",
+   "options": [
+    "30",
+    "1",
+    "−1",
+    "−30"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 60,
+    "number": 14
+   },
+   "variant": 1910941,
+   "file": "1910941 (2).pdf"
+  },
+  {
+   "id": 28,
+   "question": "f(x) = kx + 2 funksiya k ning qanday qiymatlarida kamayuvchi bo‘ladi?",
+   "options": [
+    "k < 0",
+    "k > 0",
+    "k = 2n −1, n ∈N",
+    "k ∈R"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 71,
+    "number": 12
+   },
+   "variant": 1910941,
+   "file": "1910941 (2).pdf"
+  },
+  {
+   "id": 29,
+   "question": "3q (x + 4)2 + 4 3q (x −3)2 + 5 3√ x2 + x −12 = 0 tenglama nechta haqiqiy ildizga ega?",
+   "options": [
+    "0",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 55
+   },
+   "variant": 1910941,
+   "file": "1910941 (2).pdf"
+  },
+  {
+   "id": 2,
+   "question": "Tengsizlikni yeching: 3q (x −2)3 + 4q (x −2)4 ≤2 −x.",
+   "options": [
+    "(−∞; 2]",
+    "∅",
+    "[2; ∞)",
+    "{2}"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 69,
+    "number": 25
+   },
+   "variant": 1910941,
+   "file": "1910941 (3).pdf"
+  },
+  {
+   "id": 3,
+   "question": "6 ta to‘g‘ri chiziqlar ko‘pi bilan tekislikni nechta qismga ajratadi?",
+   "options": [
+    "21",
+    "15",
+    "22",
+    "16"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 4
+   },
+   "variant": 1910941,
+   "file": "1910941 (3).pdf"
+  },
+  {
+   "id": 11,
+   "question": "log2 (x + 1) + log2 (8 −x) > 3 tengsizlikni yeching.",
+   "options": [
+    "(0; 7)",
+    "(−1; 0) ∪(7; 8)",
+    "(−1; 8)",
+    "(7; 8)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 33
+   },
+   "variant": 1910941,
+   "file": "1910941 (3).pdf"
+  },
+  {
+   "id": 12,
+   "question": "Ifodani soddalashtiring: \u0012 4√m −4 4√m + 4 − 4√m + 4 4√m −4 \u0013−1 · \u0012 4 4√m 4√m −4 \u0013",
+   "options": [
+    "−4√m −4",
+    "4√m + 4",
+    "−",
+    "−4 ( 4√m + 4)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 50,
+    "number": 49
+   },
+   "variant": 1910941,
+   "file": "1910941 (3).pdf"
+  },
+  {
+   "id": 15,
+   "question": "Ko‘paytuvchilarga ajrating: ac −bc + b2 −ab",
+   "options": [
+    "(a −b) · (b + c)",
+    "(a −b) · (b −c)",
+    "(a −b) · (c −b)",
+    "(b −a) · (c + b)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 46,
+    "number": 16
+   },
+   "variant": 1910941,
+   "file": "1910941 (3).pdf"
+  },
+  {
+   "id": 22,
+   "question": "Tenglamani yeching. x + 2 −3 2 + 1 − x −6 + 2 4 −21 = x 6 + 41 (1, 2)−1",
+   "options": [
+    "30",
+    "1",
+    "−1",
+    "−30"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 60,
+    "number": 14
+   },
+   "variant": 1910941,
+   "file": "1910941 (3).pdf"
+  },
+  {
+   "id": 28,
+   "question": "f(x) = kx + 2 funksiya k ning qanday qiymatlarida kamayuvchi bo‘ladi?",
+   "options": [
+    "k < 0",
+    "k > 0",
+    "k = 2n −1, n ∈N",
+    "k ∈R"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 71,
+    "number": 12
+   },
+   "variant": 1910941,
+   "file": "1910941 (3).pdf"
+  },
+  {
+   "id": 29,
+   "question": "3q (x + 4)2 + 4 3q (x −3)2 + 5 3√ x2 + x −12 = 0 tenglama nechta haqiqiy ildizga ega?",
+   "options": [
+    "0",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 55
+   },
+   "variant": 1910941,
+   "file": "1910941 (3).pdf"
+  },
+  {
+   "id": 2,
+   "question": "Tengsizlikni yeching: 3q (x −2)3 + 4q (x −2)4 ≤2 −x.",
+   "options": [
+    "(−∞; 2]",
+    "∅",
+    "[2; ∞)",
+    "{2}"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 69,
+    "number": 25
+   },
+   "variant": 1910941,
+   "file": "1910941.pdf"
+  },
+  {
+   "id": 3,
+   "question": "6 ta to‘g‘ri chiziqlar ko‘pi bilan tekislikni nechta qismga ajratadi?",
+   "options": [
+    "21",
+    "15",
+    "22",
+    "16"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 4
+   },
+   "variant": 1910941,
+   "file": "1910941.pdf"
+  },
+  {
+   "id": 11,
+   "question": "log2 (x + 1) + log2 (8 −x) > 3 tengsizlikni yeching.",
+   "options": [
+    "(0; 7)",
+    "(−1; 0) ∪(7; 8)",
+    "(−1; 8)",
+    "(7; 8)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 33
+   },
+   "variant": 1910941,
+   "file": "1910941.pdf"
+  },
+  {
+   "id": 12,
+   "question": "Ifodani soddalashtiring: \u0012 4√m −4 4√m + 4 − 4√m + 4 4√m −4 \u0013−1 · \u0012 4 4√m 4√m −4 \u0013",
+   "options": [
+    "−4√m −4",
+    "4√m + 4",
+    "−",
+    "−4 ( 4√m + 4)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 50,
+    "number": 49
+   },
+   "variant": 1910941,
+   "file": "1910941.pdf"
+  },
+  {
+   "id": 15,
+   "question": "Ko‘paytuvchilarga ajrating: ac −bc + b2 −ab",
+   "options": [
+    "(a −b) · (b + c)",
+    "(a −b) · (b −c)",
+    "(a −b) · (c −b)",
+    "(b −a) · (c + b)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 46,
+    "number": 16
+   },
+   "variant": 1910941,
+   "file": "1910941.pdf"
+  },
+  {
+   "id": 22,
+   "question": "Tenglamani yeching. x + 2 −3 2 + 1 − x −6 + 2 4 −21 = x 6 + 41 (1, 2)−1",
+   "options": [
+    "30",
+    "1",
+    "−1",
+    "−30"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 60,
+    "number": 14
+   },
+   "variant": 1910941,
+   "file": "1910941.pdf"
+  },
+  {
+   "id": 28,
+   "question": "f(x) = kx + 2 funksiya k ning qanday qiymatlarida kamayuvchi bo‘ladi?",
+   "options": [
+    "k < 0",
+    "k > 0",
+    "k = 2n −1, n ∈N",
+    "k ∈R"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 71,
+    "number": 12
+   },
+   "variant": 1910941,
+   "file": "1910941.pdf"
+  },
+  {
+   "id": 29,
+   "question": "3q (x + 4)2 + 4 3q (x −3)2 + 5 3√ x2 + x −12 = 0 tenglama nechta haqiqiy ildizga ega?",
+   "options": [
+    "0",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 55
+   },
+   "variant": 1910941,
+   "file": "1910941.pdf"
+  },
+  {
+   "id": 3,
+   "question": "Ko‘paytuvchilarga ajrating: ac −bc + b2 −ab",
+   "options": [
+    "(a −b) · (b + c)",
+    "(a −b) · (b −c)",
+    "(a −b) · (c −b)",
+    "(b −a) · (c + b)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 46,
+    "number": 16
+   },
+   "variant": 1910942,
+   "file": "1910942.pdf"
+  },
+  {
+   "id": 4,
+   "question": "|4x −25| = x2 + 3x + 7 tenglama nechta haqiqiy ildizga ega?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 49
+   },
+   "variant": 1910942,
+   "file": "1910942.pdf"
+  },
+  {
+   "id": 15,
+   "question": "Tenglamani yeching. x + 2 −3 2 + 1 − x −6 + 2 4 −21 = x 6 + 41 (1, 2)−1",
+   "options": [
+    "1",
+    "−30",
+    "−1",
+    "30"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 60,
+    "number": 14
+   },
+   "variant": 1910942,
+   "file": "1910942.pdf"
+  },
+  {
+   "id": 16,
+   "question": "6 ta to‘g‘ri chiziqlar ko‘pi bilan tekislikni nechta qismga ajratadi?",
+   "options": [
+    "21",
+    "16",
+    "15",
+    "22"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 4
+   },
+   "variant": 1910942,
+   "file": "1910942.pdf"
+  },
+  {
+   "id": 21,
+   "question": "Agar sin4 x −cos4 x = m bo‘lsa, cos2 x ni m orqali ifodalang.",
+   "options": [
+    "−m + 1",
+    "1 + m",
+    "m −1",
+    "1 −m"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 39,
+    "number": 44
+   },
+   "variant": 1910942,
+   "file": "1910942.pdf"
+  },
+  {
+   "id": 22,
+   "question": "0, 372 + 3, 649 + 4, 8463 yig‘indining qiymatini yuzdan birlar xonasigacha yaxlitlang.",
+   "options": [
+    "8,84",
+    "7,87",
+    "7,84",
+    "8,87"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 12,
+    "number": 20
+   },
+   "variant": 1910942,
+   "file": "1910942.pdf"
+  },
+  {
+   "id": 29,
+   "question": "Tomonlari 4 √ 2; 6 va 8 ga teng bo‘lgan uchburchakka tashqi chizilgan aylana markazi uchburchakning qayerida joylashgan bo‘ladi?",
+   "options": [
+    "eng kichik tomonida",
+    "eng katta tomonida",
+    "ichki sohasida",
+    "tashqi sohasida"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 94,
+    "number": 32
+   },
+   "variant": 1910942,
+   "file": "1910942.pdf"
+  },
+  {
+   "id": 1,
+   "question": "a va b ning qanday qiymatlarida 8x −12 16x2 −9 = a 4x + 3 + b 4x −3 tenglik ayniyat bo‘ladi?",
+   "options": [
+    "a = 1; b = 3",
+    "a = 3; b = −1",
+    "a = −1; b = −3",
+    "a = −3; b = 1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 60,
+    "number": 17
+   },
+   "variant": 1911941,
+   "file": "1911941 (2).pdf"
+  },
+  {
+   "id": 3,
+   "question": "6 ta to‘g‘ri chiziqlar ko‘pi bilan nechta nuqtada kesishadi?",
+   "options": [
+    "12",
+    "21",
+    "15",
+    "28"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 3
+   },
+   "variant": 1911941,
+   "file": "1911941 (2).pdf"
+  },
+  {
+   "id": 7,
+   "question": "Tenglamani yeching: 3 · 2x−2 −5 · 2x−4 = 18 −2x−3",
+   "options": [
+    "−2",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 53,
+    "number": 12
+   },
+   "variant": 1911941,
+   "file": "1911941 (2).pdf"
+  },
+  {
+   "id": 9,
+   "question": "Kasrning maxraji suratidan 8 ga ortiq bo‘lib, ularning yig‘indisi 30 ga teng. Bu kasrning suratidan 1 ni ayirib, maxrajiga 1 ni qo‘shsak, kasrning qiymati quyidagilardan qaysi biriga teng bo‘ladi?",
+   "options": [
+    "5",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 20,
+    "number": 41
+   },
+   "variant": 1911941,
+   "file": "1911941 (2).pdf"
+  },
+  {
+   "id": 11,
+   "question": "Tеng yonli uchburchаkning аsоsi yon tоmоnidаn 6 gа оrtiq. Uchburchаkning asosiga tushirilgan bаlаndligi 6 gа tеng bo‘lsa, uning аsоsini tоping.",
+   "options": [
+    "10",
+    "16",
+    "18",
+    "24"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 47
+   },
+   "variant": 1911941,
+   "file": "1911941 (2).pdf"
+  },
+  {
+   "id": 12,
+   "question": "Agar f (x) = log2 x3 + 1 bo‘lsa, f (2) + f \u00121 x \u0013 = f (x) tenglamani yeching.",
+   "options": [
+    "3√",
+    "2",
+    "2",
+    "4√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 56,
+    "number": 7
+   },
+   "variant": 1911941,
+   "file": "1911941 (2).pdf"
+  },
+  {
+   "id": 13,
+   "question": "Ikkidan katta bo‘lgan barcha tub sonlarni 4 ga bo‘lganda qanday qoldiqlar qoladi?",
+   "options": [
+    "2, 3",
+    "1, 3",
+    "0, 1, 2, 3",
+    "1, 2, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 22
+   },
+   "variant": 1911941,
+   "file": "1911941 (2).pdf"
+  },
+  {
+   "id": 15,
+   "question": "2 10 · 100 · 1000 · . . . · 1 00 . . . 0 | {z } 10 ta : 128 sonni standart shaklga keltiring.",
+   "options": [
+    "8 · 10−54",
+    "8 · 10−44",
+    "8 · 10−55",
+    "8 · 10−45"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 13,
+    "number": 35
+   },
+   "variant": 1911941,
+   "file": "1911941 (2).pdf"
+  },
+  {
+   "id": 16,
+   "question": "Tengsizlikni yeching: x x −2 −1 x ≤0",
+   "options": [
+    "(0; 2)",
+    "(2; +∞)",
+    "(−∞; 0)",
+    "(0; 3)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 68,
+    "number": 15
+   },
+   "variant": 1911941,
+   "file": "1911941 (2).pdf"
+  },
+  {
+   "id": 21,
+   "question": "y = 17x to‘g‘ri chiziqqa parallel bo‘lgan f(x) = \u001211 · 36x + 6x+1 \u0013 · ln 6 funksiyaning urinma tenglamasini tuzing.",
+   "options": [
+    "y = 17x +",
+    "y = 17x +",
+    "y = 17x +",
+    "y = 17x +"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 83,
+    "number": 53
+   },
+   "variant": 1911941,
+   "file": "1911941 (2).pdf"
+  },
+  {
+   "id": 24,
+   "question": "\u0000−1, 5a2b3\u00012 · \u0000−100a3b4\u0001 ifodani soddalashtiring.",
+   "options": [
+    "225a7b9",
+    "−225a7b9",
+    "−225a7b10",
+    "225a7b10"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 45,
+    "number": 8
+   },
+   "variant": 1911941,
+   "file": "1911941 (2).pdf"
+  },
+  {
+   "id": 1,
+   "question": "a va b ning qanday qiymatlarida 8x −12 16x2 −9 = a 4x + 3 + b 4x −3 tenglik ayniyat bo‘ladi?",
+   "options": [
+    "a = 1; b = 3",
+    "a = 3; b = −1",
+    "a = −1; b = −3",
+    "a = −3; b = 1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 60,
+    "number": 17
+   },
+   "variant": 1911941,
+   "file": "1911941.pdf"
+  },
+  {
+   "id": 3,
+   "question": "6 ta to‘g‘ri chiziqlar ko‘pi bilan nechta nuqtada kesishadi?",
+   "options": [
+    "12",
+    "21",
+    "15",
+    "28"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 3
+   },
+   "variant": 1911941,
+   "file": "1911941.pdf"
+  },
+  {
+   "id": 7,
+   "question": "Tenglamani yeching: 3 · 2x−2 −5 · 2x−4 = 18 −2x−3",
+   "options": [
+    "−2",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 53,
+    "number": 12
+   },
+   "variant": 1911941,
+   "file": "1911941.pdf"
+  },
+  {
+   "id": 9,
+   "question": "Kasrning maxraji suratidan 8 ga ortiq bo‘lib, ularning yig‘indisi 30 ga teng. Bu kasrning suratidan 1 ni ayirib, maxrajiga 1 ni qo‘shsak, kasrning qiymati quyidagilardan qaysi biriga teng bo‘ladi?",
+   "options": [
+    "5",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 20,
+    "number": 41
+   },
+   "variant": 1911941,
+   "file": "1911941.pdf"
+  },
+  {
+   "id": 11,
+   "question": "Tеng yonli uchburchаkning аsоsi yon tоmоnidаn 6 gа оrtiq. Uchburchаkning asosiga tushirilgan bаlаndligi 6 gа tеng bo‘lsa, uning аsоsini tоping.",
+   "options": [
+    "10",
+    "16",
+    "18",
+    "24"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 47
+   },
+   "variant": 1911941,
+   "file": "1911941.pdf"
+  },
+  {
+   "id": 12,
+   "question": "Agar f (x) = log2 x3 + 1 bo‘lsa, f (2) + f \u00121 x \u0013 = f (x) tenglamani yeching.",
+   "options": [
+    "3√",
+    "2",
+    "2",
+    "4√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 56,
+    "number": 7
+   },
+   "variant": 1911941,
+   "file": "1911941.pdf"
+  },
+  {
+   "id": 13,
+   "question": "Ikkidan katta bo‘lgan barcha tub sonlarni 4 ga bo‘lganda qanday qoldiqlar qoladi?",
+   "options": [
+    "2, 3",
+    "1, 3",
+    "0, 1, 2, 3",
+    "1, 2, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 22
+   },
+   "variant": 1911941,
+   "file": "1911941.pdf"
+  },
+  {
+   "id": 15,
+   "question": "2 10 · 100 · 1000 · . . . · 1 00 . . . 0 | {z } 10 ta : 128 sonni standart shaklga keltiring.",
+   "options": [
+    "8 · 10−54",
+    "8 · 10−44",
+    "8 · 10−55",
+    "8 · 10−45"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 13,
+    "number": 35
+   },
+   "variant": 1911941,
+   "file": "1911941.pdf"
+  },
+  {
+   "id": 16,
+   "question": "Tengsizlikni yeching: x x −2 −1 x ≤0",
+   "options": [
+    "(0; 2)",
+    "(2; +∞)",
+    "(−∞; 0)",
+    "(0; 3)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 68,
+    "number": 15
+   },
+   "variant": 1911941,
+   "file": "1911941.pdf"
+  },
+  {
+   "id": 21,
+   "question": "y = 17x to‘g‘ri chiziqqa parallel bo‘lgan f(x) = \u001211 · 36x + 6x+1 \u0013 · ln 6 funksiyaning urinma tenglamasini tuzing.",
+   "options": [
+    "y = 17x +",
+    "y = 17x +",
+    "y = 17x +",
+    "y = 17x +"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 83,
+    "number": 53
+   },
+   "variant": 1911941,
+   "file": "1911941.pdf"
+  },
+  {
+   "id": 24,
+   "question": "\u0000−1, 5a2b3\u00012 · \u0000−100a3b4\u0001 ifodani soddalashtiring.",
+   "options": [
+    "225a7b9",
+    "−225a7b9",
+    "−225a7b10",
+    "225a7b10"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 45,
+    "number": 8
+   },
+   "variant": 1911941,
+   "file": "1911941.pdf"
+  },
+  {
+   "id": 6,
+   "question": "6 ta to‘g‘ri chiziqlar ko‘pi bilan nechta nuqtada kesishadi?",
+   "options": [
+    "12",
+    "15",
+    "21",
+    "28"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 3
+   },
+   "variant": 1911942,
+   "file": "1911942.pdf"
+  },
+  {
+   "id": 7,
+   "question": "3 4 + 34 44 + 334 444 + 3334 4444 yig‘indining qiymati qaysi oraliqda yotadi?",
+   "options": [
+    "(1; 2)",
+    "(0; 1)",
+    "(2; 3)",
+    "(3; 4)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 14,
+    "number": 40
+   },
+   "variant": 1911942,
+   "file": "1911942.pdf"
+  },
+  {
+   "id": 11,
+   "question": "Ifodani soddalashtiring: −9a4b3 16c3d2 · \u0012 −22 3 · c3d a3b2 \u0013",
+   "options": [
+    "3ab",
+    "3a2b",
+    "−3ab",
+    "−3a2b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 47,
+    "number": 23
+   },
+   "variant": 1911942,
+   "file": "1911942.pdf"
+  },
+  {
+   "id": 14,
+   "question": "x ning qanday qiymatida y = 2 3x −3 funksiyaning qiymati 5 9 ga teng bo‘ladi?",
+   "options": [
+    "−11",
+    "42",
+    "21",
+    "51"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 38
+   },
+   "variant": 1911942,
+   "file": "1911942.pdf"
+  },
+  {
+   "id": 18,
+   "question": "Tenglamani yeching: (sin (x + 1, 5π) −1) · tg x 2 = 0.",
+   "options": [
+    "π + 2πk, k ∈Z",
+    "π",
+    "2πk, k ∈Z",
+    "πk, k ∈Z"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 44,
+    "number": 96
+   },
+   "variant": 1911942,
+   "file": "1911942.pdf"
+  },
+  {
+   "id": 20,
+   "question": "Qisqarmaydigan oddiy kasrning maxraji suratidan 3 birlikka katta. Agar kasrning suratiga 1, maxrajiga 2 qo‘shilsa, hosil bo‘lgan kasrning qiymati 2 3 ga teng bo‘ladi. Berilgan kasrning maxraji quyidagi sonlardan qaysi biriga qoldiqsiz bo‘linadi?",
+   "options": [
+    "6",
+    "3",
+    "5",
+    "8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 20,
+    "number": 39
+   },
+   "variant": 1911942,
+   "file": "1911942.pdf"
+  },
+  {
+   "id": 23,
+   "question": "Аgаr 4x = 125 vа 8y = 5 bo‘lsа, 2x −y y ni tоping.",
+   "options": [
+    "−8",
+    "6",
+    "8",
+    "−6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 53,
+    "number": 14
+   },
+   "variant": 1911942,
+   "file": "1911942.pdf"
+  },
+  {
+   "id": 5,
+   "question": "Agar ABC uchburchakning tomonlari AB : AC : BC = 5 : 3 : 4 nisbatda bo‘lsa, uchburchakning qaysi burchagi eng katta bo‘ladi?",
+   "options": [
+    "∠ABC",
+    "∠ACB",
+    "aniqlab bo‘lmaydi",
+    "∠BAC"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 91,
+    "number": 10
+   },
+   "variant": 1912935,
+   "file": "1912935 (2).pdf"
+  },
+  {
+   "id": 8,
+   "question": "√ 10 −3x log2 |x −3| < 0 tengsizlikni yeching.",
+   "options": [
+    "\u0012",
+    "\u0012",
+    "(2; 3) ∪",
+    "\u0012"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 57,
+    "number": 17
+   },
+   "variant": 1912935,
+   "file": "1912935 (2).pdf"
+  },
+  {
+   "id": 10,
+   "question": "4√ 1 −x−1 + 3 = 10 4q x(x −1)−1 tenglama nechta haqiqiy ildizga ega?",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 66,
+    "number": 70
+   },
+   "variant": 1912935,
+   "file": "1912935 (2).pdf"
+  },
+  {
+   "id": 17,
+   "question": "Ifodani soddalashtiring: 4a2 −16a + 16 a + 3 : (a −2)2 −a2 + 9",
+   "options": [
+    "6 −2a",
+    "12 −4a",
+    "4a −12",
+    "2a −12"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 47,
+    "number": 25
+   },
+   "variant": 1912935,
+   "file": "1912935 (2).pdf"
+  },
+  {
+   "id": 20,
+   "question": "√ 10 · √ 12 · √ 18 · √ a kasrning qiymati natural son bo‘lishi uchun a quyidagi sonlardan qaysi biriga teng bo‘lishi kerak?",
+   "options": [
+    "√",
+    "√",
+    "√",
+    "√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 24,
+    "number": 24
+   },
+   "variant": 1912935,
+   "file": "1912935 (2).pdf"
+  },
+  {
+   "id": 21,
+   "question": "Agar prizmaning qirralar soni yoqlari sonidan 24 taga ko‘p bo‘lsa, prizmaning diagonallari soni uchlari sonidan nechtaga ko‘p?",
+   "options": [
+    "104",
+    "130",
+    "91",
+    "117"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 107,
+    "number": 7
+   },
+   "variant": 1912935,
+   "file": "1912935 (2).pdf"
+  },
+  {
+   "id": 25,
+   "question": "n natural sonning qanday qiymatida 2 + 1 + 2 n = 13 5 tenglik o‘rinli bo‘ladi?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 11,
+    "number": 18
+   },
+   "variant": 1912935,
+   "file": "1912935 (2).pdf"
+  },
+  {
+   "id": 27,
+   "question": "m ning qanday qiymatida 4x2 −5x + m = 0 tenglamaning x1 va x2 ildizlari 4x1 + 3x2 = 31 tenglikni qanoatlantiradi?",
+   "options": [
+    "−1,5",
+    "1,5",
+    "6",
+    "−6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 63,
+    "number": 36
+   },
+   "variant": 1912935,
+   "file": "1912935 (2).pdf"
+  },
+  {
+   "id": 28,
+   "question": "Markazlari har xil nuqtalarda bo‘lgan 3 ta aylana ko‘pi bilan nechta nuqtada kesishadi?",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 5
+   },
+   "variant": 1912935,
+   "file": "1912935 (2).pdf"
+  },
+  {
+   "id": 5,
+   "question": "Agar ABC uchburchakning tomonlari AB : AC : BC = 5 : 3 : 4 nisbatda bo‘lsa, uchburchakning qaysi burchagi eng katta bo‘ladi?",
+   "options": [
+    "∠ABC",
+    "∠ACB",
+    "aniqlab bo‘lmaydi",
+    "∠BAC"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 91,
+    "number": 10
+   },
+   "variant": 1912935,
+   "file": "1912935.pdf"
+  },
+  {
+   "id": 8,
+   "question": "√ 10 −3x log2 |x −3| < 0 tengsizlikni yeching.",
+   "options": [
+    "\u0012",
+    "\u0012",
+    "(2; 3) ∪",
+    "\u0012"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 57,
+    "number": 17
+   },
+   "variant": 1912935,
+   "file": "1912935.pdf"
+  },
+  {
+   "id": 10,
+   "question": "4√ 1 −x−1 + 3 = 10 4q x(x −1)−1 tenglama nechta haqiqiy ildizga ega?",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 66,
+    "number": 70
+   },
+   "variant": 1912935,
+   "file": "1912935.pdf"
+  },
+  {
+   "id": 17,
+   "question": "Ifodani soddalashtiring: 4a2 −16a + 16 a + 3 : (a −2)2 −a2 + 9",
+   "options": [
+    "6 −2a",
+    "12 −4a",
+    "4a −12",
+    "2a −12"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 47,
+    "number": 25
+   },
+   "variant": 1912935,
+   "file": "1912935.pdf"
+  },
+  {
+   "id": 20,
+   "question": "√ 10 · √ 12 · √ 18 · √ a kasrning qiymati natural son bo‘lishi uchun a quyidagi sonlardan qaysi biriga teng bo‘lishi kerak?",
+   "options": [
+    "√",
+    "√",
+    "√",
+    "√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 24,
+    "number": 24
+   },
+   "variant": 1912935,
+   "file": "1912935.pdf"
+  },
+  {
+   "id": 21,
+   "question": "Agar prizmaning qirralar soni yoqlari sonidan 24 taga ko‘p bo‘lsa, prizmaning diagonallari soni uchlari sonidan nechtaga ko‘p?",
+   "options": [
+    "104",
+    "130",
+    "91",
+    "117"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 107,
+    "number": 7
+   },
+   "variant": 1912935,
+   "file": "1912935.pdf"
+  },
+  {
+   "id": 25,
+   "question": "n natural sonning qanday qiymatida 2 + 1 + 2 n = 13 5 tenglik o‘rinli bo‘ladi?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 11,
+    "number": 18
+   },
+   "variant": 1912935,
+   "file": "1912935.pdf"
+  },
+  {
+   "id": 27,
+   "question": "m ning qanday qiymatida 4x2 −5x + m = 0 tenglamaning x1 va x2 ildizlari 4x1 + 3x2 = 31 tenglikni qanoatlantiradi?",
+   "options": [
+    "−1,5",
+    "1,5",
+    "6",
+    "−6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 63,
+    "number": 36
+   },
+   "variant": 1912935,
+   "file": "1912935.pdf"
+  },
+  {
+   "id": 28,
+   "question": "Markazlari har xil nuqtalarda bo‘lgan 3 ta aylana ko‘pi bilan nechta nuqtada kesishadi?",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 5
+   },
+   "variant": 1912935,
+   "file": "1912935.pdf"
+  },
+  {
+   "id": 3,
+   "question": "43 · 47 · 28 · 32 −18 · 63 · 27 ayirma qanday raqam bilan tugaydi?",
+   "options": [
+    "8",
+    "4",
+    "6",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 12
+   },
+   "variant": 1912942,
+   "file": "1912942.pdf"
+  },
+  {
+   "id": 5,
+   "question": "Tenglamani yeching: x −2 3 · 5 + x −2 5 · 7 + x −2 7 · 9 + x −2 9 · 11 = 1 1",
+   "options": [
+    "14",
+    "8",
+    "11",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 62,
+    "number": 35
+   },
+   "variant": 1912942,
+   "file": "1912942.pdf"
+  },
+  {
+   "id": 10,
+   "question": "4√ 1 −x−1 + 3 = 10 4q x(x −1)−1 tenglama nechta haqiqiy ildizga ega?",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 66,
+    "number": 70
+   },
+   "variant": 1912942,
+   "file": "1912942.pdf"
+  },
+  {
+   "id": 11,
+   "question": "¯a (−1; 2), b (−2; 1) va c (−3; 2) vektorlar berilgan. k ning qanday qiymatida 2¯a −kb vektor c vektorga perpendikulyar bo‘ladi?",
+   "options": [
+    "4",
+    "−4",
+    "7",
+    "−7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 114,
+    "number": 2
+   },
+   "variant": 1912942,
+   "file": "1912942.pdf"
+  },
+  {
+   "id": 13,
+   "question": "Ifodani soddalashtiring: \u00004a2b3\u00013 : \u0000−2a2b3\u00012",
+   "options": [
+    "−16a2b3",
+    "16a2b3",
+    "3a2b3",
+    "−3a2b3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 46,
+    "number": 15
+   },
+   "variant": 1912942,
+   "file": "1912942.pdf"
+  },
+  {
+   "id": 16,
+   "question": "√ 10 −3x log2 |x −3| < 0 tengsizlikni yeching.",
+   "options": [
+    "\u0012",
+    "(2; 3) ∪",
+    "\u0012",
+    "\u0012"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 57,
+    "number": 17
+   },
+   "variant": 1912942,
+   "file": "1912942.pdf"
+  },
+  {
+   "id": 17,
+   "question": "A = {a; b; c; d; e; f} to‘plamning nechta qism to‘plamlarida, b elementi bo‘lib, c elementi qatnashmaydi?",
+   "options": [
+    "32",
+    "8",
+    "28",
+    "16"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 119,
+    "number": 2
+   },
+   "variant": 1912942,
+   "file": "1912942.pdf"
+  },
+  {
+   "id": 19,
+   "question": "x2 · |x + 2| + x2 + 4x + 4 ≤0 tengsizlik nechta butun yechimga ega?",
+   "options": [
+    "0",
+    "3",
+    "cheksiz ko‘p",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 67,
+    "number": 13
+   },
+   "variant": 1912942,
+   "file": "1912942.pdf"
+  },
+  {
+   "id": 25,
+   "question": "Tenglamani yeching: √ 3tg \u0012 4x −π \u0013 = 1",
+   "options": [
+    "x = 5π",
+    "x = 5π",
+    "x = 5π",
+    "x = 5π"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 36,
+    "number": 25
+   },
+   "variant": 1912942,
+   "file": "1912942.pdf"
+  },
+  {
+   "id": 28,
+   "question": "\u0000 4√ \u00014x+5 = \u0000√ \u0001 −2x tenglamani yeching.",
+   "options": [
+    "−17",
+    "−15",
+    "−9",
+    "−21"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 30
+   },
+   "variant": 1912942,
+   "file": "1912942.pdf"
+  },
+  {
+   "id": 29,
+   "question": "0, 009 · 0, 02 · 106 ko‘paytmani standart shaklga keltiring.",
+   "options": [
+    "1, 8 · 10−1",
+    "1, 8 · 10",
+    "1, 8 · 10−2",
+    "1, 8 · 102"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 24,
+    "number": 21
+   },
+   "variant": 1912942,
+   "file": "1912942.pdf"
+  },
+  {
+   "id": 30,
+   "question": "To‘g‘ri chiziqda bir biri bilan ustma-ust tushmaydigan 5 ta nuqta tanlangan. To‘g‘ri chiziqda jami nechta kesma hosil bo‘ladi?",
+   "options": [
+    "10",
+    "9",
+    "4",
+    "7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 91,
+    "number": 9
+   },
+   "variant": 1912942,
+   "file": "1912942.pdf"
+  },
+  {
+   "id": 1,
+   "question": "f (x) = x2 −x va g(x) = x −5 + 5 berilgan. Agar a = f(5), b = g(6) bo‘lsa, quyidagi tengsizlikalardan qaysi biri to‘g‘ri?",
+   "options": [
+    "13a>12b",
+    "12a<11b",
+    "10a<9b",
+    "9a<8b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 76,
+    "number": 66
+   },
+   "variant": 1913941,
+   "file": "1913941 (2).pdf"
+  },
+  {
+   "id": 7,
+   "question": "(5a −3b) −(−4b + 7a) ifodani soddalashtiring.",
+   "options": [
+    "2a −b",
+    "2a + b",
+    "−2a −b",
+    "−2a + b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 45,
+    "number": 6
+   },
+   "variant": 1913941,
+   "file": "1913941 (2).pdf"
+  },
+  {
+   "id": 8,
+   "question": "Agar a ∈(−0, 4; 0, 4) bo‘lsa, x4 + 0, 32 = 2a2 tenglamalar nechtadan haqiqiy ildizlarga ega?",
+   "options": [
+    "0 yoki 2",
+    "0",
+    "2",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 62,
+    "number": 30
+   },
+   "variant": 1913941,
+   "file": "1913941 (2).pdf"
+  },
+  {
+   "id": 10,
+   "question": "Bitta daftar 600 so‘m va u bitta qalamning narxidan 400 so‘mga qimmat. O‘quvchi 3600 so‘mga daftarlar va qalamlar sotib oldi. Quyida keltirilgan sonlardan qaysi biri xarid qilingan qalamlarning soni bo‘la oladi?",
+   "options": [
+    "5",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 21,
+    "number": 47
+   },
+   "variant": 1913941,
+   "file": "1913941 (2).pdf"
+  },
+  {
+   "id": 16,
+   "question": "3|x| −27 x −3 ≥0 tengsizlikni yeching.",
+   "options": [
+    "[−3; +∞)",
+    "[−3; 3) ∪(3; +∞)",
+    "[0; 3) ∪(3; +∞)",
+    "(−∞; 3) ∪(3; +∞)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 54,
+    "number": 22
+   },
+   "variant": 1913941,
+   "file": "1913941 (2).pdf"
+  },
+  {
+   "id": 29,
+   "question": "Tenglamani yeching: x + 3 42 −1 + x + 3 62 −1 + x + 3 82 −1 + ... + x + 3 1002 −1 = 49",
+   "options": [
+    "2",
+    "−3",
+    "−1",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 63,
+    "number": 44
+   },
+   "variant": 1913941,
+   "file": "1913941 (2).pdf"
+  },
+  {
+   "id": 30,
+   "question": "f (x) = 1 3x −2 funksiya uchun quyidagi tengliklardan qaysi biri to‘g‘ri?",
+   "options": [
+    "f (6) = 4",
+    "f (9) = −5",
+    "f (−9) = 1",
+    "f (−6) = −4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 36
+   },
+   "variant": 1913941,
+   "file": "1913941 (2).pdf"
+  },
+  {
+   "id": 1,
+   "question": "f (x) = x2 −x va g(x) = x −5 + 5 berilgan. Agar a = f(5), b = g(6) bo‘lsa, quyidagi tengsizlikalardan qaysi biri to‘g‘ri?",
+   "options": [
+    "13a>12b",
+    "12a<11b",
+    "10a<9b",
+    "9a<8b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 76,
+    "number": 66
+   },
+   "variant": 1913941,
+   "file": "1913941.pdf"
+  },
+  {
+   "id": 7,
+   "question": "(5a −3b) −(−4b + 7a) ifodani soddalashtiring.",
+   "options": [
+    "2a −b",
+    "2a + b",
+    "−2a −b",
+    "−2a + b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 45,
+    "number": 6
+   },
+   "variant": 1913941,
+   "file": "1913941.pdf"
+  },
+  {
+   "id": 8,
+   "question": "Agar a ∈(−0, 4; 0, 4) bo‘lsa, x4 + 0, 32 = 2a2 tenglamalar nechtadan haqiqiy ildizlarga ega?",
+   "options": [
+    "0 yoki 2",
+    "0",
+    "2",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 62,
+    "number": 30
+   },
+   "variant": 1913941,
+   "file": "1913941.pdf"
+  },
+  {
+   "id": 10,
+   "question": "Bitta daftar 600 so‘m va u bitta qalamning narxidan 400 so‘mga qimmat. O‘quvchi 3600 so‘mga daftarlar va qalamlar sotib oldi. Quyida keltirilgan sonlardan qaysi biri xarid qilingan qalamlarning soni bo‘la oladi?",
+   "options": [
+    "5",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 21,
+    "number": 47
+   },
+   "variant": 1913941,
+   "file": "1913941.pdf"
+  },
+  {
+   "id": 16,
+   "question": "3|x| −27 x −3 ≥0 tengsizlikni yeching.",
+   "options": [
+    "[−3; +∞)",
+    "[−3; 3) ∪(3; +∞)",
+    "[0; 3) ∪(3; +∞)",
+    "(−∞; 3) ∪(3; +∞)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 54,
+    "number": 22
+   },
+   "variant": 1913941,
+   "file": "1913941.pdf"
+  },
+  {
+   "id": 29,
+   "question": "Tenglamani yeching: x + 3 42 −1 + x + 3 62 −1 + x + 3 82 −1 + ... + x + 3 1002 −1 = 49",
+   "options": [
+    "2",
+    "−3",
+    "−1",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 63,
+    "number": 44
+   },
+   "variant": 1913941,
+   "file": "1913941.pdf"
+  },
+  {
+   "id": 30,
+   "question": "f (x) = 1 3x −2 funksiya uchun quyidagi tengliklardan qaysi biri to‘g‘ri?",
+   "options": [
+    "f (6) = 4",
+    "f (9) = −5",
+    "f (−9) = 1",
+    "f (−6) = −4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 36
+   },
+   "variant": 1913941,
+   "file": "1913941.pdf"
+  },
+  {
+   "id": 2,
+   "question": "Tengsizlikni yeching: |x −6| · \u0010 log 1 3 (x −2) + 1 \u0011 < 0.",
+   "options": [
+    "(5; 6) ∪(6; ∞)",
+    "(2; 6) ∪(6; ∞)",
+    "(5; ∞)",
+    "(2; 5)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 57,
+    "number": 19
+   },
+   "variant": 1913942,
+   "file": "1913942.pdf"
+  },
+  {
+   "id": 3,
+   "question": "f (x) = x2 −x va g(x) = x −5 + 5 berilgan. Agar a = f(5), b = g(6) bo‘lsa, quyidagi tengsizlikalardan qaysi biri to‘g‘ri?",
+   "options": [
+    "9a<8b",
+    "12a<11b",
+    "10a<9b",
+    "13a>12b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 76,
+    "number": 66
+   },
+   "variant": 1913942,
+   "file": "1913942.pdf"
+  },
+  {
+   "id": 5,
+   "question": "1 dan 1000 gacha bo‘lgan natural sonlarning nechtasi 17 ga qoldiqsiz bo‘linadi?",
+   "options": [
+    "59",
+    "58",
+    "57",
+    "56"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 16,
+    "number": 3
+   },
+   "variant": 1913942,
+   "file": "1913942.pdf"
+  },
+  {
+   "id": 6,
+   "question": "(2x −1)2 · (2x + 1)2 algebraik ifoda quyidagilardan qaysi biriga aynan teng?",
+   "options": [
+    "16x4 −8x2 + 1",
+    "16x4 + 4x2 + 1",
+    "16x4 + 8x2 + 1",
+    "16x4 −4x2 + 1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 46,
+    "number": 20
+   },
+   "variant": 1913942,
+   "file": "1913942.pdf"
+  },
+  {
+   "id": 19,
+   "question": "Bitta daftar 600 so‘m va u bitta qalamning narxidan 400 so‘mga qimmat. O‘quvchi 3600 so‘mga daftarlar va qalamlar sotib oldi. Quyida keltirilgan sonlardan qaysi biri xarid qilingan qalamlarning soni bo‘la oladi?",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 21,
+    "number": 47
+   },
+   "variant": 1913942,
+   "file": "1913942.pdf"
+  },
+  {
+   "id": 21,
+   "question": "Tenglamani yeching: x + 3 42 −1 + x + 3 62 −1 + x + 3 82 −1 + ... + x + 3 1002 −1 = 49",
+   "options": [
+    "0",
+    "−1",
+    "−3",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 63,
+    "number": 44
+   },
+   "variant": 1913942,
+   "file": "1913942.pdf"
+  },
+  {
+   "id": 1,
+   "question": "A, B, C, D, E va F nuqtalar tartib bo‘yicha muntazam oltiburchakning uchlari bo‘lsa, quyidagi vektorlardan qaysi biri AD vektorga teng?",
+   "options": [
+    "−2",
+    "−2",
+    "2",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 117,
+    "number": 26
+   },
+   "variant": 1914941,
+   "file": "1914941 (2).pdf"
+  },
+  {
+   "id": 2,
+   "question": "Soddalashtiring, (a̸ = 0):  (−2a)3 · (−2a)3 · ... · (−2a)3 | {z } 14 marta  : :  (−2a)4 · (−2a)4 · ... · (−2a)4 | {z } 10 marta  ",
+   "options": [
+    "4a2",
+    "1",
+    "−2a",
+    "−8a3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 25,
+    "number": 25
+   },
+   "variant": 1914941,
+   "file": "1914941 (2).pdf"
+  },
+  {
+   "id": 5,
+   "question": "34974 sonning raqamalari joylarini almashtirib jami nechta har xil 5 xonali son hosil qilish mumkin?",
+   "options": [
+    "30",
+    "20",
+    "60",
+    "120"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 13
+   },
+   "variant": 1914941,
+   "file": "1914941 (2).pdf"
+  },
+  {
+   "id": 6,
+   "question": "Qirralari 4 dm, 5 dm va 8 dm bo‘lgan to‘g‘ri burchakli parallelepipedni tashqi tomonidan qirrasi 1 dm bo‘lgan kublarning nechtasini terib, qirralari 6 dm, 7 dm va 10 dm bo‘lgan to‘g‘ri burchakli parallelepiped yasash mumkin?",
+   "options": [
+    "192",
+    "184",
+    "260",
+    "252"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 111,
+    "number": 35
+   },
+   "variant": 1914941,
+   "file": "1914941 (2).pdf"
+  },
+  {
+   "id": 8,
+   "question": "\u001a x2 + 4y = 21 y2 −4x = 21 tenglamalar sistemasi nechta haqiqiy yechimga ega?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 53
+   },
+   "variant": 1914941,
+   "file": "1914941 (2).pdf"
+  },
+  {
+   "id": 9,
+   "question": "Agar k < 0, b = 0 bo‘lsa, y = kx + b chiziqli funksiyaning graﬁgi qaysi choraklarda yotadi?",
+   "options": [
+    "II va IV",
+    "I va III",
+    "I va II",
+    "III va IV"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 70,
+    "number": 4
+   },
+   "variant": 1914941,
+   "file": "1914941 (2).pdf"
+  },
+  {
+   "id": 12,
+   "question": "2x = 2 −x tenglama nechta haqiqiy ildizga ega?",
+   "options": [
+    "aniqlab bo‘lmaydi",
+    "2",
+    "1",
+    "yechimga ega emas"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 33
+   },
+   "variant": 1914941,
+   "file": "1914941 (2).pdf"
+  },
+  {
+   "id": 17,
+   "question": "Ifodani soddalashtiring: sin α + sin \u0012 α −14π \u0013 + sin \u0012 α + 8π \u0013",
+   "options": [
+    "cos α",
+    "1",
+    "sin α",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 41,
+    "number": 69
+   },
+   "variant": 1914941,
+   "file": "1914941 (2).pdf"
+  },
+  {
+   "id": 19,
+   "question": "Tengsizlikni yeching: x · (x −1)2 ≥12 · (x −1)",
+   "options": [
+    "[−3; 4]",
+    "(−∞; −3] ∪[1; 4]",
+    "(−∞; −3] ∪[4; +∞)",
+    "[−3; 1] ∪[4; +∞)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 68,
+    "number": 21
+   },
+   "variant": 1914941,
+   "file": "1914941 (2).pdf"
+  },
+  {
+   "id": 25,
+   "question": "[1; 200] sonlar to‘plamida nechta natural son 6 ga (qoldiqsiz) bo‘linib, 9 ga (qoldiqsiz) bo‘linmaydi?",
+   "options": [
+    "11",
+    "22",
+    "44",
+    "33"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 8
+   },
+   "variant": 1914941,
+   "file": "1914941 (2).pdf"
+  },
+  {
+   "id": 1,
+   "question": "A, B, C, D, E va F nuqtalar tartib bo‘yicha muntazam oltiburchakning uchlari bo‘lsa, quyidagi vektorlardan qaysi biri AD vektorga teng?",
+   "options": [
+    "−2",
+    "−2",
+    "2",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 117,
+    "number": 26
+   },
+   "variant": 1914941,
+   "file": "1914941.pdf"
+  },
+  {
+   "id": 2,
+   "question": "Soddalashtiring, (a̸ = 0):  (−2a)3 · (−2a)3 · ... · (−2a)3 | {z } 14 marta  : :  (−2a)4 · (−2a)4 · ... · (−2a)4 | {z } 10 marta  ",
+   "options": [
+    "4a2",
+    "1",
+    "−2a",
+    "−8a3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 25,
+    "number": 25
+   },
+   "variant": 1914941,
+   "file": "1914941.pdf"
+  },
+  {
+   "id": 5,
+   "question": "34974 sonning raqamalari joylarini almashtirib jami nechta har xil 5 xonali son hosil qilish mumkin?",
+   "options": [
+    "30",
+    "20",
+    "60",
+    "120"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 13
+   },
+   "variant": 1914941,
+   "file": "1914941.pdf"
+  },
+  {
+   "id": 6,
+   "question": "Qirralari 4 dm, 5 dm va 8 dm bo‘lgan to‘g‘ri burchakli parallelepipedni tashqi tomonidan qirrasi 1 dm bo‘lgan kublarning nechtasini terib, qirralari 6 dm, 7 dm va 10 dm bo‘lgan to‘g‘ri burchakli parallelepiped yasash mumkin?",
+   "options": [
+    "192",
+    "184",
+    "260",
+    "252"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 111,
+    "number": 35
+   },
+   "variant": 1914941,
+   "file": "1914941.pdf"
+  },
+  {
+   "id": 8,
+   "question": "\u001a x2 + 4y = 21 y2 −4x = 21 tenglamalar sistemasi nechta haqiqiy yechimga ega?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 53
+   },
+   "variant": 1914941,
+   "file": "1914941.pdf"
+  },
+  {
+   "id": 9,
+   "question": "Agar k < 0, b = 0 bo‘lsa, y = kx + b chiziqli funksiyaning graﬁgi qaysi choraklarda yotadi?",
+   "options": [
+    "II va IV",
+    "I va III",
+    "I va II",
+    "III va IV"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 70,
+    "number": 4
+   },
+   "variant": 1914941,
+   "file": "1914941.pdf"
+  },
+  {
+   "id": 12,
+   "question": "2x = 2 −x tenglama nechta haqiqiy ildizga ega?",
+   "options": [
+    "aniqlab bo‘lmaydi",
+    "2",
+    "1",
+    "yechimga ega emas"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 33
+   },
+   "variant": 1914941,
+   "file": "1914941.pdf"
+  },
+  {
+   "id": 17,
+   "question": "Ifodani soddalashtiring: sin α + sin \u0012 α −14π \u0013 + sin \u0012 α + 8π \u0013",
+   "options": [
+    "cos α",
+    "1",
+    "sin α",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 41,
+    "number": 69
+   },
+   "variant": 1914941,
+   "file": "1914941.pdf"
+  },
+  {
+   "id": 19,
+   "question": "Tengsizlikni yeching: x · (x −1)2 ≥12 · (x −1)",
+   "options": [
+    "[−3; 4]",
+    "(−∞; −3] ∪[1; 4]",
+    "(−∞; −3] ∪[4; +∞)",
+    "[−3; 1] ∪[4; +∞)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 68,
+    "number": 21
+   },
+   "variant": 1914941,
+   "file": "1914941.pdf"
+  },
+  {
+   "id": 25,
+   "question": "[1; 200] sonlar to‘plamida nechta natural son 6 ga (qoldiqsiz) bo‘linib, 9 ga (qoldiqsiz) bo‘linmaydi?",
+   "options": [
+    "11",
+    "22",
+    "44",
+    "33"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 8
+   },
+   "variant": 1914941,
+   "file": "1914941.pdf"
+  },
+  {
+   "id": 2,
+   "question": "Agar k < 0, b = 0 bo‘lsa, y = kx + b chiziqli funksiyaning graﬁgi qaysi choraklarda yotadi?",
+   "options": [
+    "I va II",
+    "III va IV",
+    "II va IV",
+    "I va III"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 70,
+    "number": 4
+   },
+   "variant": 1914942,
+   "file": "1914942.pdf"
+  },
+  {
+   "id": 3,
+   "question": "Tenglamani yeching: 1, 4 · (2 + 0, 6) · \u00004 + 0, 62\u0001 · \u000016 + 0, 64\u0001 · x = 0, 68 −256",
+   "options": [
+    "1",
+    "−1",
+    "0, 64 −16",
+    "16 −0, 64"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 63,
+    "number": 43
+   },
+   "variant": 1914942,
+   "file": "1914942.pdf"
+  },
+  {
+   "id": 9,
+   "question": "√ 6x −x2 · (2x −5) > 0 tengsizlikni nechta butun son qanoatlantiradi?",
+   "options": [
+    "3",
+    "4",
+    "cheksiz ko‘p",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 52,
+    "number": 7
+   },
+   "variant": 1914942,
+   "file": "1914942.pdf"
+  },
+  {
+   "id": 10,
+   "question": "Qirralari 4 dm, 5 dm va 8 dm bo‘lgan to‘g‘ri burchakli parallelepipedni tashqi tomonidan qirrasi 1 dm bo‘lgan kublarning nechtasini terib, qirralari 6 dm, 7 dm va 10 dm bo‘lgan to‘g‘ri burchakli parallelepiped yasash mumkin?",
+   "options": [
+    "184",
+    "192",
+    "252",
+    "260"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 111,
+    "number": 35
+   },
+   "variant": 1914942,
+   "file": "1914942.pdf"
+  },
+  {
+   "id": 11,
+   "question": "Ko‘phadlarni ko‘paytiring: \u0000x2 + 2x + 1 \u0001 · (x −1)",
+   "options": [
+    "x3 + x2 −x −1",
+    "x3 + x2 + x −1",
+    "x3 −x2 + x −1",
+    "x3 −x2 −x −1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 46,
+    "number": 12
+   },
+   "variant": 1914942,
+   "file": "1914942.pdf"
+  },
+  {
+   "id": 13,
+   "question": "[1; 200] sonlar to‘plamida nechta natural son 6 ga (qoldiqsiz) bo‘linib, 9 ga (qoldiqsiz) bo‘linmaydi?",
+   "options": [
+    "33",
+    "11",
+    "22",
+    "44"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 8
+   },
+   "variant": 1914942,
+   "file": "1914942.pdf"
+  },
+  {
+   "id": 15,
+   "question": "Tenglamani yeching: tg (2x + 3) = tg (3x −2)",
+   "options": [
+    "x = 1 + πk, k ∈Z",
+    "x = 5 + πk, k ∈Z",
+    "x = 1 + πk",
+    "x = πk, k ∈Z"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 36,
+    "number": 26
+   },
+   "variant": 1914942,
+   "file": "1914942.pdf"
+  },
+  {
+   "id": 16,
+   "question": "Ifodani soddalashtiring: (b > 0; b̸ = 81) \u0010 b 12 −3b \u0011 \u0010 4b 4 + 12 \u0011 b 6 −9b",
+   "options": [
+    "4b",
+    "−4",
+    "4b",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 28,
+    "number": 55
+   },
+   "variant": 1914942,
+   "file": "1914942.pdf"
+  },
+  {
+   "id": 17,
+   "question": "6x −9 = x2 (|x −3| + 1) tenglama nechta haqiqiy ildizga ega?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 47
+   },
+   "variant": 1914942,
+   "file": "1914942.pdf"
+  },
+  {
+   "id": 25,
+   "question": "2 · 116 −5 natural son qaysi raqam bilan tugaydi?",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 14
+   },
+   "variant": 1914942,
+   "file": "1914942.pdf"
+  },
+  {
+   "id": 28,
+   "question": "√ 4x −x2 ≤x −5 tengsizlik nechta butun yechimga ega?",
+   "options": [
+    "yechimga ega emas",
+    "2",
+    "6",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 69,
+    "number": 34
+   },
+   "variant": 1914942,
+   "file": "1914942.pdf"
+  },
+  {
+   "id": 1,
+   "question": "Tengsizlikni yeching: (3x −12)2 · (4x −12) ≥(3x −12) · (4x −12)2",
+   "options": [
+    "[0; 3] ∪[4; +∞)",
+    "(−∞; 0]",
+    "[4; +∞)",
+    "(−∞; 0] ∪[3; 4]"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 68,
+    "number": 24
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  },
+  {
+   "id": 2,
+   "question": "x = 3, 61(91), y = 3, 62, z = 3, 6(191) va t = 3, 619(1) sonlarini kamaytirish tartibida yozing.",
+   "options": [
+    "y > x > t > z",
+    "x > z > y > t",
+    "y > x > z > t",
+    "y > t > z > x"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 10,
+    "number": 8
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  },
+  {
+   "id": 4,
+   "question": "Matematikadan yozma ish topshirgan o‘quvchilarning 1 8 qismi \"5\" baho, 7 12 qismi \"4\" baho olgan. \"3\" baho olganlar esa \"5\" baho olganlar sonidan 6 taga ko‘p. Agar 2 ta o‘quvchi \"2\" baho olgan bo‘lsa, nechta o‘quvchi \"4\" baho olgan?",
+   "options": [
+    "28",
+    "35",
+    "14",
+    "12"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 20,
+    "number": 42
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  },
+  {
+   "id": 6,
+   "question": "f(x) = (k + 2) x + 2 funksiya k ning qanday qiymatlarida o‘suvchi bo‘ladi?",
+   "options": [
+    "k > −2",
+    "k ∈R",
+    "k < −2",
+    "k < 0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 71,
+    "number": 13
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  },
+  {
+   "id": 8,
+   "question": "y ning qanday qiymatlarida a (−2; y; −9) vektorning uzunligi 11 ga teng bo‘ladi?",
+   "options": [
+    "y = ±7",
+    "y = ±9",
+    "y = ±6",
+    "y = ±2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 117,
+    "number": 30
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  },
+  {
+   "id": 9,
+   "question": "30 ta o‘quvchidan 3x + 1 tasi rus tilini, 2x −1 tasi ingliz tilini, x −1 tasi rus tilini ham ingliz tilini ham biladi. 5 tasi esa rus tilini ham ingliz tilini ham bilmaydi. Nechta o‘quvchi rus tilini biladi?",
+   "options": [
+    "19",
+    "13",
+    "17",
+    "11"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 122,
+    "number": 26
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  },
+  {
+   "id": 10,
+   "question": "Ifodani soddalashtiring: a−7 2 −1 a2 a−5 2 −a−1 + a2 −1 a −1.",
+   "options": [
+    "a −1",
+    "a2 −1",
+    "a + 1",
+    "1 −a2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 27,
+    "number": 53
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  },
+  {
+   "id": 11,
+   "question": "a soni quyidagilardan qaysi biriga teng bo‘lganda a; a + 6 va a + 14 sonlar tub sonlar bo‘ladi?",
+   "options": [
+    "19",
+    "17",
+    "13",
+    "11"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 23
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  },
+  {
+   "id": 12,
+   "question": "x2 + y2 −2 √ 3x + 4y −1 = 0 tenglama bilan berilgan aylananing markazi koordinata tekisligining qaysi choragida joylashgan?",
+   "options": [
+    "IV",
+    "I",
+    "III",
+    "II"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 93,
+    "number": 24
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  },
+  {
+   "id": 13,
+   "question": "q (x2 −121)2 · (32 −14x −x2) = = \u0000121 −x2\u0001 · √ 32 −14x −x2 tenglikni nechta butun son qanoatlantiradi?",
+   "options": [
+    "14",
+    "16",
+    "18",
+    "15"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 66,
+    "number": 71
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  },
+  {
+   "id": 17,
+   "question": "log2 2 x + 2 ≥3 log2 x tengsizlikni yeching.",
+   "options": [
+    "(0; 2] ∪[4; ∞)",
+    "\u0012",
+    "[2; 4]",
+    "(−∞; 2] ∪[4; ∞)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 57,
+    "number": 22
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  },
+  {
+   "id": 23,
+   "question": "Tekislikda ixtiyoriy uchtasi bitta to‘g‘ri chiziqda yotmaydigan 8 ta nuqta berilgan. Uchlari shu nuqtalarda bo‘lgan jami nechta har xil uchburchak mavjud?",
+   "options": [
+    "56",
+    "50",
+    "52",
+    "54"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 12
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  },
+  {
+   "id": 26,
+   "question": "y = p 2x + 24 −x2 7(x+2)2−4 −1 funksiyaning aniqlanish sohasiga nechta butun son tegishli?",
+   "options": [
+    "10",
+    "8",
+    "11",
+    "9"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 39
+   },
+   "variant": 1918941,
+   "file": "1918941.pdf"
+  }
+ ]
+}

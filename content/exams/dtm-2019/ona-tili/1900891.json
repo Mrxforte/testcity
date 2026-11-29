@@ -1,0 +1,612 @@
+{
+ "file": "1900891.pdf",
+ "subject": "ona-tili",
+ "subject_title": "Ona tili va adabiyot",
+ "variant": 1900891,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Faqat hokim qismigina yasama so‘z bilan ifodalangan boshqaruvli so‘z birikmasi qatnashgan gapni aniqlang.",
+   "options": [
+    "Darhaqiqat, shoirning yuragi sof",
+    "Mevali daraxtga tosh otadilar.",
+    "Kitob bilan do‘stlashgan insondan yomonlik",
+    "Sezgir kitobxon kichik soxtalikni ham darrov"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "sintaksis",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 41,
+    "number": 11
+   }
+  },
+  {
+   "id": 2,
+   "question": "Qaysi javobda fe’l nisbatlarining ikki turi qatnashgan?",
+   "options": [
+    "Men yashikdagi shaftolilarni o‘ynab yurgan",
+    "Biror mamlakatda jabr-zulm, ﬁsq-fasod",
+    "Mehmonlar qorovulning qistashiga qaramay",
+    "Hovliga suvlar sepilgan, xontaxta atroﬁga"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "morfologiya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 61
+   }
+  },
+  {
+   "id": 3,
+   "question": "Biz mustaqil O‘zbekistonning farzandlarimiz. Bu yurtda yashashni biz o‘zimizga sharaf deb bilamiz. Ushbu parchadagi ismlarga mansub so‘zlar tarkibidagi munosabat shakllari sonini aniqlang.",
+   "options": [
+    "6ta",
+    "8ta",
+    "9ta",
+    "7ta"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 16
+   }
+  },
+  {
+   "id": 4,
+   "question": "Quyidagi berilgan so‘zlardan qaysilari to‘g‘ri yozilgan? 1) chehra; 2) saxna; 3) xovuz; 4) tuhfa; 5) muxtoj; 6) suhbat",
+   "options": [
+    "1, 3, 6",
+    "1, 4, 6",
+    "2, 3, 5",
+    "1, 2, 5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 10,
+    "number": 6
+   }
+  },
+  {
+   "id": 5,
+   "question": "Ba’zida bir nafas olgulik muddat Ming yulduz so‘nishi uchun yetgulik . . . Ushbu takrorlanmas misralar mualliﬁni aniqlang.",
+   "options": [
+    "Usmon Nosir",
+    "Asqad Muxtor",
+    "Cho‘lpon",
+    "G‘afur G‘ulom"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 19
+   }
+  },
+  {
+   "id": 6,
+   "question": "Ayol kishiga Qo‘l ko‘tarish nimaligin bilurmisan? Ayt! Sen-ku odam bolasisan, Qaysi bir hayvon Emayotib, uzib olar onasin ko‘ksin. Shohlarni-ku qo‘ya turay, payg‘ambarlar ham, Nabilar ham tug‘ilgan-ku ayol zotidan. Unutibsan, Senga bir vaqt aytib bergandim, To‘maris deb atalguvchi yovqur momomiz Turon zamin erki uchun maydonga chiqib, Eron shohin kallasini qonga bo‘ktirgan. u ham ayol bo‘lgan, Bil",
+   "options": [
+    "\"Sohibqiron\"",
+    "\"O‘tkan kunlar\"",
+    "\"Yulduzli tunlar\"",
+    "\"Mirzo Ulug‘bek\""
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 22
+   }
+  },
+  {
+   "id": 7,
+   "question": "Tuttim o‘lmakdin tirilmak hajrida, tengdur manga Emdi gar bergil ziloli Xizr, agar jallod bo‘l. Ushbu baytda quyidagi qaysi she’riy san’atlardan foydalanilmagan? 1) tazod; 2) tajnis; 3) talmeh; 4) tardi aks",
+   "options": [
+    "2, 4",
+    "1, 2",
+    "3, 4",
+    "1, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 24
+   }
+  },
+  {
+   "id": 8,
+   "question": "Qaysi javobda tasavvuﬁy istiloh (atama) mazmuni xato berilgan?",
+   "options": [
+    "Lab −yorning kalomi, ko‘rsatmalari,",
+    "Xaloyiq −dunyoga ko‘ngil bergan nafs",
+    "Jomi Jam −nafsoniy xuruj, shaytoniy",
+    "Tarso −o‘zini Olloh ishqiga yetishmoqqa"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 86,
+    "number": 15
+   }
+  },
+  {
+   "id": 9,
+   "question": "Qaysi javobda asosi omonim bo‘lgan yasama so‘z berilgan?",
+   "options": [
+    "bo‘g‘ma",
+    "chopiq",
+    "ko‘zlamoq",
+    "otilmoq"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 15,
+    "number": 12
+   }
+  },
+  {
+   "id": 10,
+   "question": "Yaxshi kitoblarni o‘qish o‘tmish zamonlarning dono kishilari bilan hamsuhbat bo‘lishdir. Ushbu gap haqida berilgan qaysi ma’lumot to‘g‘ri emas?",
+   "options": [
+    "Gapda hokim qismi hol vazifasida kelgan",
+    "Gapda hokim qismi kesim vazifasida kelgan",
+    "Gapda hokim qismi to‘ldiruvchi vazifasida",
+    "Gapda hokim qismi ega vazifasida kelgan"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "sintaksis",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 51,
+    "number": 37
+   }
+  },
+  {
+   "id": 11,
+   "question": "Tarixiy mavzularda yozilgan \"Tariхi muluki Ajam\", \"Tariхi anbiyo va hukamo\" asarlarining mualliﬁni aniqlang.",
+   "options": [
+    "Zahiriddin Muhammad Bobur",
+    "Alisher Navoiy",
+    "Nosiruddin Rabg‘uziy",
+    "Muhammad Rizo Ogahiy"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "adabiyot",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 84,
+    "number": 27
+   }
+  },
+  {
+   "id": 12,
+   "question": "Qaysi gapda asosi ot turkumiga oid so‘z bilan shakldosh bo‘la oladigan sodda yasama so‘z qatnashgan?",
+   "options": [
+    "Yozgi ta’tilda buvimnikida dam",
+    "Men kasal bo‘lgan yigitni o‘ylab juda",
+    "Jarohati ochilib ketib, qonagani yaxshi",
+    "Ish qurollari sozlanib, hasharga shay qilib"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "sintaksis",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 19,
+    "number": 48
+   }
+  },
+  {
+   "id": 13,
+   "question": "Qaysi gapda fe’lning o‘tgan zamon shakli kelasi zamon ma’nosida qo‘llangan?",
+   "options": [
+    "U shuncha urinsa ham atrofdagilarni bunga",
+    "U do‘stini bekatda ko‘rib qoldi-yu,",
+    "Xo‘p, mayli, hozir boshingizni qotirmay, men",
+    "Bir vaqt qarasam, ko‘zimning yoshini"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "sintaksis",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 36
+   }
+  },
+  {
+   "id": 14,
+   "question": "Yoyiq undalma qatnashgan qo‘shma gapni aniqlang.",
+   "options": [
+    "Darhaqiqat, vatangadolikdan og‘ir dard yo‘q,",
+    "Kamtarlik qilma, Yigitali, buni o‘zingning",
+    "Chimxo‘rsan-da, shirin qizim, shu ham osh",
+    "Mening uchun xo‘p deya qolgin, jon o‘rtoq."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "sintaksis",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 22
+   }
+  },
+  {
+   "id": 15,
+   "question": "Qaysi javobda tinish belgisi bilan bog‘liq xatolik kuzatilmaydi?",
+   "options": [
+    "Avval ular bizga yetib olishsin keyin birga",
+    "Na qor, na yomg‘ir, na to‘fon va na bo‘ron",
+    "Vaqting ketdi −baxting ketdi.",
+    "Yer dehqonning qonidir −suv joni."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "imlo",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 67,
+    "number": 5
+   }
+  },
+  {
+   "id": 16,
+   "question": "Qaysi javobda sof zidlov bog‘lovchisi ishtirok etgan?",
+   "options": [
+    "Nega endi natijalarga baho berishadi-yu,",
+    "Biz o‘sha o‘yinlarda faqat jismonan emas,",
+    "Yosh Farhodning ﬁkri quyosh kabi yorug‘,",
+    "Bir kuni kechasi bir hiyla o‘ylab chiqdim-da,"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 38,
+    "number": 24
+   }
+  },
+  {
+   "id": 17,
+   "question": "Yozuvchi 1917-1918 −yillardan boshlab ushbu roman uchun material yig‘ishga kirishdi. Yozuvchi xalqning hayoti, ahvoli-ruhiyasini yirik badiiy asarda tasvirlash zaruriyatini his etardi. O‘zbekning qanday xalq ekanligini ko‘rsatib beradigan katta hajmli asarga ulkan ehtiyoj borligini sezardi. Adib romanni 1919-yildan yoza boshladi. 1922-yilda birinchi o‘zbek romanining dastlabki boblari \"Inqilob\" ju",
+   "options": [
+    "\"Kecha va kunduz\"",
+    "\"O‘tkan kunlar\"",
+    "\"Mehrobdan chayon\"",
+    "\"Qutlug‘ qon\""
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "adabiyot",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 24
+   }
+  },
+  {
+   "id": 18,
+   "question": "Qaysi qaytorda Ibroyim Yusupovning o‘zbek tilida nashr etilgan kitoblari berilgan?",
+   "options": [
+    "\"Akatsiya gullagan joyda\", \"Gilamchi xotin",
+    "\"Qirq qiz\", \"Aktrisaning iqboli\", \"Umirbek",
+    "\"Kun chiqish yo‘lovchisiga\", \"Qoraqalpoqni",
+    "\"Buloqlar qaynaydi\", \"Oltin qirg‘oq\", \"Dala"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 117,
+    "number": 14
+   }
+  },
+  {
+   "id": 19,
+   "question": "O‘tkir Hoshimovning hikoyalari qaysi javobda berilgan?",
+   "options": [
+    "\"Nur borki, soya bor\", \"Tushda kechgan",
+    "\"Dunyoning ishlari\", \"Oltin zanglamas\"",
+    "\"Odamlar nima derkin?\", \"Odam bo‘lish",
+    "\"Urushning so‘nggi qurboni\", \"Muhabbat\""
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 106,
+    "number": 1
+   }
+  },
+  {
+   "id": 20,
+   "question": "Qaysi gapda imloviy xatolik mavjud emas?",
+   "options": [
+    "Manzilga yetkach sen bilan alohida",
+    "Bolalar uning bo‘shangligini bilib, baravar",
+    "Ular xozir, o‘smirlik chog‘idayoq, qudratli",
+    "Oradan qancha zamonlar o‘tdi, uning nomini"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "sintaksis",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 12,
+    "number": 38
+   }
+  },
+  {
+   "id": 21,
+   "question": "Hamid Olimjonning “Oygul bilan Baxtiyor” ertak-dostoni haqida berilgan qaysi ma’lumot to‘g‘ri emas?",
+   "options": [
+    "Ushbu dostonda Oygul tabiatida o‘zbek",
+    "Ushbu dostonda Oygulning xalqni xon",
+    "Saroyda xizmat qiladigan, xondan juda ko‘p",
+    "Oygul: “Tiriklikda to‘ymovding sira"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "adabiyot",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 98,
+    "number": 4
+   }
+  },
+  {
+   "id": 22,
+   "question": "Ko‘p tilni bilish bitta qulfni ocha oladigan bir nechta kalitga ega bo‘lishdir. Ushbu gapdagi tarkibida jarangsiz lab undoshi qatnashgan so‘zlar qaysi turkumga oid?",
+   "options": [
+    "ravish, fe’l, ot",
+    "ravish, ot",
+    "ot, olmosh",
+    "fe’l, ot, olmosh"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "sintaksis",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 7,
+    "number": 8
+   }
+  },
+  {
+   "id": 23,
+   "question": "Qaysi ijodkor hukmdorlardan biriga jo‘natgan maktubida adolatning qadrini ham, may ichmaslikning foydasini ham Muhammad payg‘ambar(s.a.v.)ning so‘zlari bilan mustahkamlab: \"Bir soatlik adolat ikki dunyo – insonlar va jinlar dunyosi ibodatidan yaxshiroqdir, chog‘ir esa yaramasliklar onasidir, jami yomonliklar undan tug‘iladi, barcha yaxshilik va yomonlik bu ikki narsa ichiga kiradi\", −deya tushunti",
+   "options": [
+    "Imom al-Buxoriy",
+    "Nosiruddin Rabg‘uziy",
+    "Ogahiy",
+    "Alisher Navoiy"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 89,
+    "number": 3
+   }
+  },
+  {
+   "id": 24,
+   "question": "Turli podsholarni ko‘rgan Binoiy yosh Boburning halolligidan qattiq ta’sirlandi. Mazkur gapda qatnashgan so‘z birikmalari haqidagi qaysi ma’lumot to‘g‘ri?",
+   "options": [
+    "Moslashuv usulida birikkan 2ta otli so‘z",
+    "Bitishuv usulida birikkan 2ta fe’lli so‘z",
+    "Boshqaruv usulida birikkan 3ta fe’lli so‘z",
+    "Bitishuv usulida birikkan 3ta otli so‘z"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "sintaksis",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 44,
+    "number": 39
+   }
+  },
+  {
+   "id": 25,
+   "question": "\"Qisasi Rabg‘uziy\"da ifoda etilishicha, \"Yo Rasululloh, manim maqsudim qisos ermas erdi, egningdagi muhri nubuvvatni ko‘rsam. Emdi dastur bergil, ul muhr uza qubla berayin, sandin afv qildim\", deya o‘z maqsadini izhor etgan sahoba nomi qaysi javobda keltirilgan?",
+   "options": [
+    "Abu Bakr",
+    "Ukosha",
+    "Usmon",
+    "Umar"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 77,
+    "number": 12
+   }
+  },
+  {
+   "id": 26,
+   "question": "Yakka shaxsga ishora qilib hurmat ma’nosini ifodalagan ular olmoshi qatnashgan javobni aniqlang.",
+   "options": [
+    "Ularning har ikkisi bugungi musobaqada ilk",
+    "Sakkizinchi sinf o‘quvchilari faol. Ular har",
+    "Yer yuzida tillar ko‘p. Olimlarning",
+    "Sobir tog‘amni yaxshi ko‘raman. Ammo ular"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 61,
+    "number": 13
+   }
+  },
+  {
+   "id": 27,
+   "question": "Qaysi gapda -ir qo‘shimchasi bilan hosil qilingan orttirma nisbatdagi fe’l qatnashgan?",
+   "options": [
+    "Choponiga cho‘nqayib o‘tirdi.",
+    "O‘ta qat’iylik bilan keskin va uzoq gapirdi.",
+    "−Yolg‘on! Yolg‘on! −deb baqirdi.",
+    "Ishni bitirmoqqa kifoyat yaxshi."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "sintaksis",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 27,
+    "number": 21
+   }
+  },
+  {
+   "id": 28,
+   "question": "Gap bo‘laklari joylashuvi quyidagi shartli belgilarga to‘liq mos keladigan gapni aniqlang. ...... ::::: :::::",
+   "options": [
+    "Bu yerga yangi kelganlar tezda moslashib",
+    "Serchang, sershovqin ko‘chalarda odamlar",
+    "Anchagacha kuchli qarsak sadolari tinmadi.",
+    "Birpasda ularning atroﬁni odamlar o‘rab oldi."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "sintaksis",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 47,
+    "number": 3
+   }
+  },
+  {
+   "id": 29,
+   "question": "Ajoyib milliy urf-odatlarimiz odamlarni hamjihatlikka, birodarlikka va samimiyatga chorlaydi. Ushbu gapda ishtirok etgan otlarga oid to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "Ushbu gapda tub va yasama otlarning",
+    "Ushbu gapdagi barcha otlar mavhum otlar",
+    "Ushbu gapdagi so‘z birikmalarida yasama",
+    "Ushbu gapdagi otlar aniqlovchi, ega,"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "sintaksis",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 34,
+    "number": 76
+   }
+  },
+  {
+   "id": 30,
+   "question": "Xalq dostonlaridan birida: “O‘laman, deb mard qavlidan toyama, Yo‘qchilik jo‘mardning ko‘zin o‘yama, Oqsuvdan yilqingni o‘zim haydadim, Qo‘lingdan kelganin qilgin, ayama”, −deya dorga hukm qilinganda ham mardlikni qo‘ldan bermagan, yolg‘on gapirishni o‘ziga ep ko‘rmagan qahramon kim?",
+   "options": [
+    "Ravshan",
+    "Mohiboy",
+    "Kuntug‘mish",
+    "Qorajon"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ona-tili",
+   "topic": "adabiyot",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 74,
+    "number": 25
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

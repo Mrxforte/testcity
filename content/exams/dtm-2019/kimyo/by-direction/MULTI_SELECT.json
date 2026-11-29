@@ -1,0 +1,95 @@
+{
+ "subject": "kimyo",
+ "direction": "MULTI_SELECT",
+ "count": 4,
+ "questions": [
+  {
+   "id": 24,
+   "question": "25◦C da tayyorlangan eritmaning pH qiymati pOH qiymatidan to‘rt birlikka ko‘p bo‘lsa, quyidagi ﬁkrlardan qaysilari to‘g‘ri? a) [H+] = 1 · 10−5; b) [OH−] = 1 · 10−5; c) fenolftalein to‘q qizil ranga kiradi; d) metil zarg‘aldog‘i pushti ranga kiradi; e) pH < 7; f) [OH−] > [H+]",
+   "options": [
+    "b, d, f",
+    "a, c, e",
+    "b, c, f",
+    "a, d, e"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 50,
+    "number": 42
+   },
+   "variant": 1945493,
+   "file": "1945493.pdf"
+  },
+  {
+   "id": 20,
+   "question": "Quyidagilarning qaysilari oksidlanish jarayonini aks ettiradi? 1) CH3CHO →CH3COOH; 2) ClO−→Cl2; 3) CH3CH2OH →CH3COH; 4) NO− 3 →NO",
+   "options": [
+    "2, 4",
+    "1, 3",
+    "1, 4",
+    "2, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "elektroliz",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 14
+   },
+   "variant": 1947493,
+   "file": "1947493.pdf"
+  },
+  {
+   "id": 26,
+   "question": "Quyidagi ma’lumotlarning qaysilarida azot kimyoviy element tarzida ifodalangan? a) chili selitrasi tarkibiga kiradi; b) ammiakni qizdirilgan CuO ustidan o‘tkazib olish mumkin; c) madaniy o‘simliklarning normal o‘sishida muhim ahamiyatga ega; d) rangsiz, hidsiz gaz",
+   "options": [
+    "c, d",
+    "b, d",
+    "a, c",
+    "a, b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 16
+   },
+   "variant": 1949492,
+   "file": "1949492 (2).pdf"
+  },
+  {
+   "id": 26,
+   "question": "Quyidagi ma’lumotlarning qaysilarida azot kimyoviy element tarzida ifodalangan? a) chili selitrasi tarkibiga kiradi; b) ammiakni qizdirilgan CuO ustidan o‘tkazib olish mumkin; c) madaniy o‘simliklarning normal o‘sishida muhim ahamiyatga ega; d) rangsiz, hidsiz gaz",
+   "options": [
+    "c, d",
+    "b, d",
+    "a, c",
+    "a, b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 16
+   },
+   "variant": 1949492,
+   "file": "1949492.pdf"
+  }
+ ]
+}

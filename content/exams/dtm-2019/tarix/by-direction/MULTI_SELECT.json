@@ -1,0 +1,139 @@
+{
+ "subject": "tarix",
+ "direction": "MULTI_SELECT",
+ "count": 6,
+ "questions": [
+  {
+   "id": 11,
+   "question": "Quyidagi voqealardan qaysilari bronza davriga to‘g‘ri keladi? 1) Mesopotamiyada shumer manzilgohlari vujudga kela boshladi; 2) Sargon I Akkad va Shumer shaharlarini o‘z hokimiyati ostida birlashtirdi; 3) Bobil podsholigi Mesopotamiya janubidagi eng yirik davlatga aylandi; 4) Xuanxe daryosining o‘rta oqimida Xitoy hududidagi ilk davlat paydo bo‘ldi; 5) O‘rta Osiyo aholisi to‘rtta guruhga: kohinlar,",
+   "options": [
+    "2, 3, 4",
+    "2, 3, 5",
+    "1, 2, 5",
+    "1, 2, 6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 18,
+    "number": 95
+   },
+   "variant": 1952891,
+   "file": "1952891.pdf"
+  },
+  {
+   "id": 1,
+   "question": "Quyidagilardan qaysilari Aﬁnada Solon hukmronligi davrida sodir bo‘lgan? 1) dehqonlarning qarzlari bekor qilindi; 2) qarzdorlarni qul qilish bekor qilindi; 3) faqat zodagonlar davlat boshqaruviga ishtirok etadigan bo‘ldi; 4) nasl-nasabidan qat’i nazar, aﬁnaliklarga davlat mansablarini egallash imkoniyati berildi; 5) Xalq Majlisi faoliyati tiklandi; 6) Xalq majlisi lavozimlariga ish haqi to‘lash jo",
+   "options": [
+    "2, 3, 5, 6",
+    "1, 2, 4, 5",
+    "2, 3, 4, 6",
+    "1, 3, 4, 6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 16,
+    "number": 82
+   },
+   "variant": 1957396,
+   "file": "1957396.pdf"
+  },
+  {
+   "id": 24,
+   "question": "Quyidagi voqealardan qaysilari o‘rta asrlarning rivojlangan davriga to‘g‘ri keladi? 1) Italiya va Fransiyaning janubidagi shaharlar yuksala boshladi; 2) Vengriya, Boltiqbo‘yi va Rus yerlarida yangi shaharlar vujudga kela boshladi; 3) Grek olovi kashf etildi; 4) Xitoyning shimoli-g‘arbidagi mahalliy hokimlardan biri Li Yuan Tan sulolasiga asos soldi; 5) Salib yurishlari bo‘lib o‘tdi; 6) Yevropada k",
+   "options": [
+    "1, 3, 4",
+    "1, 2, 5",
+    "1, 3, 6",
+    "2, 5, 6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 61,
+    "number": 80
+   },
+   "variant": 1957896,
+   "file": "1957896.pdf"
+  },
+  {
+   "id": 22,
+   "question": "Quyidagilardan qaysilari GSDP faoliyati bilan bog‘liq? (XX asr boshlarida) 1) ishchilar manfaatini parlament yo‘li bilan hal qilish; 2) ishchilar, dehqonlar va savdogarlar o‘rtasida ittifoqni vujudga keltirish; 3) ish kunini 9,5 soatga tushirilishiga erishdi; 4) hukumat tarkibining 1/3 qismini egalladi.",
+   "options": [
+    "1, 4",
+    "2, 3",
+    "1, 3",
+    "2, 4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 79,
+    "number": 47
+   },
+   "variant": 1958396,
+   "file": "1958396.pdf"
+  },
+  {
+   "id": 15,
+   "question": "Quyidagi qo‘zg‘olonlardan qaysilari Arab xalifaligiga qarshi ko‘tarilgan? 1) “Sariq ro‘mollilar”; 2) “Qizil ko‘ylaklilar”; 3) “Qizil qoshlilar”; 4) “Oq kiyimlilar”",
+   "options": [
+    "1, 3",
+    "2, 4",
+    "1, 4",
+    "2, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 57,
+    "number": 41
+   },
+   "variant": 1958893,
+   "file": "1958893.pdf"
+  },
+  {
+   "id": 8,
+   "question": "Quyidagi qo‘zg‘olonlardan qaysilari Arab xalifaligiga qarshi ko‘tarilgan? 1) “Sariq ro‘mollilar”; 2) “Qizil ko‘ylaklilar”; 3) “Qizil qoshlilar”; 4) “Oq kiyimlilar”",
+   "options": [
+    "2, 3",
+    "1, 4",
+    "2, 4",
+    "1, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 57,
+    "number": 41
+   },
+   "variant": 1958896,
+   "file": "1958896.pdf"
+  }
+ ]
+}

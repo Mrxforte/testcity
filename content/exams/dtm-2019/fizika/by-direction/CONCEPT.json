@@ -1,0 +1,2405 @@
+{
+ "subject": "fizika",
+ "direction": "CONCEPT",
+ "count": 109,
+ "questions": [
+  {
+   "id": 6,
+   "question": "Magnit maydon induksiyasi x o‘qi bo‘ylab yo‘nalgan bo‘lsa, Lorens kuchi y o‘qi bo‘ylab yo‘nalishi uchun bu maydondagi protonning tezligi qanday yo‘nalgan bo‘lishi kerak?",
+   "options": [
+    "z o‘qi bo‘ylab",
+    "z o‘qiga qarshi",
+    "y o‘qiga qarshi",
+    "x o‘qi bo‘ylab"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "magnit",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 98,
+    "number": 13
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 13,
+   "question": "Tezligi 0,1c bo‘lgan zarraning to‘liq energiyasi E ga teng. Zarraning tezligi uch marta ortsa, to‘liq energiyasi qanday bo‘ladi? c - yorug‘lik tezligi.",
+   "options": [
+    "√1, 09E",
+    "√1, 15E",
+    "9E",
+    "√1, 06E"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 12
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 14,
+   "question": "Ikki nuqtaviy zaryad o‘zaro itarishadi. Ularning ta’sirlashuv potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "nolga teng",
+    "musbat",
+    "manﬁy",
+    "turli ishorali bo‘lishi mumkin"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 2
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 18,
+   "question": "Protonning tezligi 3v, alfa zarraning tezligi v, tezliklar o‘zaro tik yo‘nalgan. Sistema og‘irlik markazining tezligi nimaga teng? 4mp = mα",
+   "options": [
+    "3v",
+    "5v",
+    "v",
+    "4v"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 30,
+    "number": 72
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 24,
+   "question": "C sig‘imli birinchi kondensatordagi kuchlanish U, 2C sig‘imli ikkinchi kondensatordagi kuchlanish 2U. Kondensatorlarning qoplamalari to‘g‘ri (zaryadlari moslab) ulansa, batareyaning natijaviy energiyasi qanday bo‘ladi?",
+   "options": [
+    "20CU2/3",
+    "16CU2/5",
+    "25CU2/6",
+    "32CU2/5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 78,
+    "number": 40
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 28,
+   "question": "Zarraning impulsi p, to‘liq energiyasi E bo‘lsa, tezligi qanday? c - yorug‘lik tezligi.",
+   "options": [
+    "E",
+    "3pc2",
+    "pc2",
+    "5E"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 112,
+    "number": 43
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 6,
+   "question": "Magnit maydon induksiyasi x o‘qi bo‘ylab yo‘nalgan bo‘lsa, Lorens kuchi y o‘qi bo‘ylab yo‘nalishi uchun bu maydondagi protonning tezligi qanday yo‘nalgan bo‘lishi kerak?",
+   "options": [
+    "z o‘qi bo‘ylab",
+    "z o‘qiga qarshi",
+    "y o‘qiga qarshi",
+    "x o‘qi bo‘ylab"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "magnit",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 98,
+    "number": 13
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 13,
+   "question": "Tezligi 0,1c bo‘lgan zarraning to‘liq energiyasi E ga teng. Zarraning tezligi uch marta ortsa, to‘liq energiyasi qanday bo‘ladi? c - yorug‘lik tezligi.",
+   "options": [
+    "√1, 09E",
+    "√1, 15E",
+    "9E",
+    "√1, 06E"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 12
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 14,
+   "question": "Ikki nuqtaviy zaryad o‘zaro itarishadi. Ularning ta’sirlashuv potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "nolga teng",
+    "musbat",
+    "manﬁy",
+    "turli ishorali bo‘lishi mumkin"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 2
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 18,
+   "question": "Protonning tezligi 3v, alfa zarraning tezligi v, tezliklar o‘zaro tik yo‘nalgan. Sistema og‘irlik markazining tezligi nimaga teng? 4mp = mα",
+   "options": [
+    "3v",
+    "5v",
+    "v",
+    "4v"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 30,
+    "number": 72
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 24,
+   "question": "C sig‘imli birinchi kondensatordagi kuchlanish U, 2C sig‘imli ikkinchi kondensatordagi kuchlanish 2U. Kondensatorlarning qoplamalari to‘g‘ri (zaryadlari moslab) ulansa, batareyaning natijaviy energiyasi qanday bo‘ladi?",
+   "options": [
+    "20CU2/3",
+    "16CU2/5",
+    "25CU2/6",
+    "32CU2/5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 78,
+    "number": 40
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 28,
+   "question": "Zarraning impulsi p, to‘liq energiyasi E bo‘lsa, tezligi qanday? c - yorug‘lik tezligi.",
+   "options": [
+    "E",
+    "3pc2",
+    "pc2",
+    "5E"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 112,
+    "number": 43
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 1,
+   "question": "Ikki nuqtaviy zaryad o‘zaro itarishadi. Ularning ta’sirlashuv potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "nolga teng",
+    "manﬁy",
+    "musbat",
+    "turli ishorali bo‘lishi mumkin"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 2
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 8,
+   "question": "Zarraning impulsi p, to‘liq energiyasi E bo‘lsa, tezligi qanday? c - yorug‘lik tezligi.",
+   "options": [
+    "pc2",
+    "3pc2",
+    "5E",
+    "E"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 112,
+    "number": 43
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 16,
+   "question": "M va N ko‘zgular yordamida K jismning tasvirini ko‘rishimiz mumkin. Agar ko‘zgular orasidagi masofa d bo‘lsa, biz ko‘rayotgan tasvir K jismdan qanday uzoqlikda joylashgan? Ko‘zgular parallel. K M N d",
+   "options": [
+    "4d",
+    "3d",
+    "2d",
+    "d"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 115,
+    "number": 14
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 18,
+   "question": "Quyida kristall jismning erish va qotish jarayonlarini ifodalovchi issiqlik graﬁklari keltirilgan. Qaysi soha kristal jismning qotish jarayoniga mos keladi? Q,kJ T,K A B C",
+   "options": [
+    "AC",
+    "BA",
+    "CB",
+    "AO"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 59,
+    "number": 15
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 19,
+   "question": "“Moddalarda bo‘ladigan issiqlik hodisalarini va bu moddalarning ichki xossalarini barcha moddalar tartibsiz harakat qiluvchi va o‘zaro ta’sirlashuvchi zarralardan iboratdir, degan tasavvur asosida tushuntiradigan nazariya . . . nazariya deb ataladi.” Nuqtalar o‘rnini to‘ldiring.",
+   "options": [
+    "kvant",
+    "issiqlik",
+    "termodinamik",
+    "molekular-kinetik"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 49,
+    "number": 1
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 23,
+   "question": "Tezligi 0,1c bo‘lgan zarraning to‘liq energiyasi E ga teng. Zarraning tezligi uch marta ortsa, to‘liq energiyasi qanday bo‘ladi? c - yorug‘lik tezligi.",
+   "options": [
+    "√1, 06E",
+    "√1, 15E",
+    "√1, 09E",
+    "9E"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 12
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 3,
+   "question": "Fotonning energiyasi hν yorug‘lik tezligiga yaqin tezlik bilan harakatlanayotgan elektronning kinetik energiyasiga teng. Elektronning impulsini fotonning impulsiga nisbati qanday? Elektronning tinchlikdagi massasi m. c - yorug‘lik tezligi.",
+   "options": [
+    "2",
+    "p",
+    "2",
+    "p"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 48
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 4,
+   "question": "Prujina siqilgan holatda bo‘lsa, uning potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "turli ishorali bo‘lishi mumkin",
+    "musbat",
+    "nolga teng",
+    "manﬁy"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 40,
+    "number": 10
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 10,
+   "question": "Ideal gaz A holatdan B holatga AMB, AB va ANB yo‘llar bo‘yicha o‘tdi. Bajarilgan ishlarni taqqoslang. T V A B M N",
+   "options": [
+    "AANB=AAB=AAMB",
+    "AANB=AAMB>AAB",
+    "AANB<AAB<AAMB",
+    "AANB>AAB>AAMB"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 70,
+    "number": 56
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 13,
+   "question": "Radioaktiv preparatning aktivligi 105 Bq, yarim yemirilish davri 3 oy. Bir yildan so‘ng preparatning aktivligi (Bq) qanday bo‘ladi?",
+   "options": [
+    "3500",
+    "8500",
+    "6250",
+    "4750"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 126,
+    "number": 70
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 14,
+   "question": "Nuqtaviy zaryad xuddi shunday boshqa nuqtaviy zaryad bilan ta’sirlashmoqda. Sistemaning ta’sirlashuv potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "musbat",
+    "nolga teng",
+    "turli ishorali bo‘lishi mumkin",
+    "manﬁy"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 1
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 20,
+   "question": "Uran U3+ ioni berilgan. Iondagi barcha elektron, proton va neytronlar soni qanday? (233 92 U)",
+   "options": [
+    "325",
+    "241",
+    "322",
+    "233"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 11
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 25,
+   "question": "Zarraning kinetik energiyasi E, tinchlikdagi massasi m. Uning impulsi nimaga teng? c - yorug‘lik tezligi.",
+   "options": [
+    "p",
+    "√",
+    "p",
+    "p"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 11
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 29,
+   "question": "t, s q, mC -2 π π 3π 2π 5π 3π 7π Tebranish konturidagi kondensator elektr zaryadi tebranishlarining graﬁgi keltirilgan. Qaysi graﬁk konturdagi tokning tebranishlarini to‘g‘ri tasvirlaydi?",
+   "options": [
+    "t, s",
+    "t, s",
+    "t, s",
+    "t, s"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 108,
+    "number": 34
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 3,
+   "question": "Fotonning energiyasi hν yorug‘lik tezligiga yaqin tezlik bilan harakatlanayotgan elektronning kinetik energiyasiga teng. Elektronning impulsini fotonning impulsiga nisbati qanday? Elektronning tinchlikdagi massasi m. c - yorug‘lik tezligi.",
+   "options": [
+    "2",
+    "p",
+    "2",
+    "p"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 48
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 4,
+   "question": "Prujina siqilgan holatda bo‘lsa, uning potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "turli ishorali bo‘lishi mumkin",
+    "musbat",
+    "nolga teng",
+    "manﬁy"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 40,
+    "number": 10
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 10,
+   "question": "Ideal gaz A holatdan B holatga AMB, AB va ANB yo‘llar bo‘yicha o‘tdi. Bajarilgan ishlarni taqqoslang. T V A B M N",
+   "options": [
+    "AANB=AAB=AAMB",
+    "AANB=AAMB>AAB",
+    "AANB<AAB<AAMB",
+    "AANB>AAB>AAMB"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 70,
+    "number": 56
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 13,
+   "question": "Radioaktiv preparatning aktivligi 105 Bq, yarim yemirilish davri 3 oy. Bir yildan so‘ng preparatning aktivligi (Bq) qanday bo‘ladi?",
+   "options": [
+    "3500",
+    "8500",
+    "6250",
+    "4750"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 126,
+    "number": 70
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 14,
+   "question": "Nuqtaviy zaryad xuddi shunday boshqa nuqtaviy zaryad bilan ta’sirlashmoqda. Sistemaning ta’sirlashuv potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "musbat",
+    "nolga teng",
+    "turli ishorali bo‘lishi mumkin",
+    "manﬁy"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 1
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 20,
+   "question": "Uran U3+ ioni berilgan. Iondagi barcha elektron, proton va neytronlar soni qanday? (233 92 U)",
+   "options": [
+    "325",
+    "241",
+    "322",
+    "233"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 11
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 25,
+   "question": "Zarraning kinetik energiyasi E, tinchlikdagi massasi m. Uning impulsi nimaga teng? c - yorug‘lik tezligi.",
+   "options": [
+    "p",
+    "√",
+    "p",
+    "p"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 11
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 29,
+   "question": "t, s q, mC -2 π π 3π 2π 5π 3π 7π Tebranish konturidagi kondensator elektr zaryadi tebranishlarining graﬁgi keltirilgan. Qaysi graﬁk konturdagi tokning tebranishlarini to‘g‘ri tasvirlaydi?",
+   "options": [
+    "t, s",
+    "t, s",
+    "t, s",
+    "t, s"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 108,
+    "number": 34
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 1,
+   "question": "Fotonning energiyasi hν yorug‘lik tezligiga yaqin tezlik bilan harakatlanayotgan elektronning kinetik energiyasiga teng. Elektronning impulsini fotonning impulsiga nisbati qanday? Elektronning tinchlikdagi massasi m. c - yorug‘lik tezligi.",
+   "options": [
+    "2",
+    "p",
+    "2",
+    "p"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 48
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 8,
+   "question": "Vodorod atomlari 8-energetik sathgacha uyg‘otilgan. Bu gazning nurlanishida maksimal nechta spektral chiziqlar kuzatilishi mumkin?",
+   "options": [
+    "15",
+    "10",
+    "28",
+    "21"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 125,
+    "number": 68
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 24,
+   "question": "Tezligi 0,2c bo‘lgan zarraning impulsi p ga teng. Tezligi 2 marta kamaysa, impulsi qanday bo‘ladi? c - yorug‘lik tezligi.",
+   "options": [
+    "√18, 85p",
+    "√0, 24p",
+    "√0, 5p",
+    "√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 110,
+    "number": 16
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 27,
+   "question": "Uran U3+ ioni berilgan. Iondagi barcha elektron, proton va neytronlar soni qanday? (233 92 U)",
+   "options": [
+    "325",
+    "322",
+    "241",
+    "233"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 11
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 2,
+   "question": "m massali jismga ta’sir etuvchi natijaviy kuch⃗ F bo‘lsa, uning tezlanishi qanday?",
+   "options": [
+    "⃗g +⃗F/m",
+    "2⃗F/m",
+    "⃗F/m",
+    "⃗g"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 20,
+    "number": 1
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 5,
+   "question": "233 92 U uran yadrosi alfa parchalanishda qanday yadroga aylanadi?",
+   "options": [
+    "225",
+    "221",
+    "217",
+    "229"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 53
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 12,
+   "question": "Ideal gaz ustida ABCA sikl bajarildi. A, B va C nuqtalardagi gazning ichki energiyalarini taqqoslang. V p adiabata A B C izoterma",
+   "options": [
+    "UA <UC< UB",
+    "UA<UB<UC",
+    "UB =UC < UA",
+    "UA<UB=UC"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 50
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 18,
+   "question": "Fokus masofasi F bo‘lgan yupqa yig‘uvchi linzaga bosh optik o‘qiga nisbatan α burchak ostida nur tushmoqda. Bu nur linzaning orqa fokusida joylashgan shaﬀof E ekranni bosh optik o‘qdan qanday balandlikda kesib o‘tadi? E )α F",
+   "options": [
+    "F · sin α",
+    "F · tgα",
+    "F · cos α",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 115,
+    "number": 10
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 23,
+   "question": "Gorizontal otilgan jismning tangensial tezlanishi √ 3g/2 bo‘lgan paytda uning tezligi gorizont bilan qanday burchak (◦) hosil qilgan?",
+   "options": [
+    "30",
+    "60",
+    "45",
+    "22,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 11,
+    "number": 43
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 25,
+   "question": "209 80 Hg simob va 232 90 Th toriy yadrolarini solishtiring: ikkinchisining protonlari sonini birinchisining nuklonlari soniga nisbati qanday?",
+   "options": [
+    "40/71",
+    "9/8",
+    "90/209",
+    "10/29"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 9
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 27,
+   "question": "Qarshiliklari R1 = 60 Ω, R2 = 20 Ω, R3 = 40 Ω bo‘lgan lampochkalar o‘zgarmas kuchlanish manbayiga parallel ulangan. Ikkinchi lampochka zanjirdan olib tashlansa birinchi va uchinchi lampochkalarning ravshanligi mos tarzda qanday o‘zgaradi?",
+   "options": [
+    "ortadi, ortadi",
+    "ortadi, kamayadi",
+    "kamayadi, ortadi",
+    "o‘zgarmaydi, o‘zgarmaydi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 82,
+    "number": 7
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 28,
+   "question": "0,2c tezlik bilan harakatlanayotgan zarraning impulsi p ga teng. Uning tinch turgan kuzatuvchiga nisbatan massasi qanday? c-yorug‘lik tezligi.",
+   "options": [
+    "5p",
+    "4p",
+    "p",
+    "2p"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 112,
+    "number": 40
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 30,
+   "question": "O‘zgarmas tok manbayiga ulangan yassi kondensator berilgan. Uning qoplamalari orasidagi masofa 2 marta orttirilsa, kondensatorning energiyasi qanday o‘zgaradi?",
+   "options": [
+    "4 marta kamayadi",
+    "2 marta kamayadi",
+    "4 marta ortadi",
+    "2 marta ortadi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 78,
+    "number": 43
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 2,
+   "question": "m massali jismga ta’sir etuvchi natijaviy kuch⃗ F bo‘lsa, uning tezlanishi qanday?",
+   "options": [
+    "⃗g +⃗F/m",
+    "2⃗F/m",
+    "⃗F/m",
+    "⃗g"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 20,
+    "number": 1
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 5,
+   "question": "233 92 U uran yadrosi alfa parchalanishda qanday yadroga aylanadi?",
+   "options": [
+    "225",
+    "221",
+    "217",
+    "229"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 53
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 12,
+   "question": "Ideal gaz ustida ABCA sikl bajarildi. A, B va C nuqtalardagi gazning ichki energiyalarini taqqoslang. V p adiabata A B C izoterma",
+   "options": [
+    "UA <UC< UB",
+    "UA<UB<UC",
+    "UB =UC < UA",
+    "UA<UB=UC"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 50
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 18,
+   "question": "Fokus masofasi F bo‘lgan yupqa yig‘uvchi linzaga bosh optik o‘qiga nisbatan α burchak ostida nur tushmoqda. Bu nur linzaning orqa fokusida joylashgan shaﬀof E ekranni bosh optik o‘qdan qanday balandlikda kesib o‘tadi? E )α F",
+   "options": [
+    "F · sin α",
+    "F · tgα",
+    "F · cos α",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 115,
+    "number": 10
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 23,
+   "question": "Gorizontal otilgan jismning tangensial tezlanishi √ 3g/2 bo‘lgan paytda uning tezligi gorizont bilan qanday burchak (◦) hosil qilgan?",
+   "options": [
+    "30",
+    "60",
+    "45",
+    "22,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 11,
+    "number": 43
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 25,
+   "question": "209 80 Hg simob va 232 90 Th toriy yadrolarini solishtiring: ikkinchisining protonlari sonini birinchisining nuklonlari soniga nisbati qanday?",
+   "options": [
+    "40/71",
+    "9/8",
+    "90/209",
+    "10/29"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 9
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 27,
+   "question": "Qarshiliklari R1 = 60 Ω, R2 = 20 Ω, R3 = 40 Ω bo‘lgan lampochkalar o‘zgarmas kuchlanish manbayiga parallel ulangan. Ikkinchi lampochka zanjirdan olib tashlansa birinchi va uchinchi lampochkalarning ravshanligi mos tarzda qanday o‘zgaradi?",
+   "options": [
+    "ortadi, ortadi",
+    "ortadi, kamayadi",
+    "kamayadi, ortadi",
+    "o‘zgarmaydi, o‘zgarmaydi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 82,
+    "number": 7
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 28,
+   "question": "0,2c tezlik bilan harakatlanayotgan zarraning impulsi p ga teng. Uning tinch turgan kuzatuvchiga nisbatan massasi qanday? c-yorug‘lik tezligi.",
+   "options": [
+    "5p",
+    "4p",
+    "p",
+    "2p"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 112,
+    "number": 40
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 30,
+   "question": "O‘zgarmas tok manbayiga ulangan yassi kondensator berilgan. Uning qoplamalari orasidagi masofa 2 marta orttirilsa, kondensatorning energiyasi qanday o‘zgaradi?",
+   "options": [
+    "4 marta kamayadi",
+    "2 marta kamayadi",
+    "4 marta ortadi",
+    "2 marta ortadi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 78,
+    "number": 43
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 5,
+   "question": "Fokus masofasi −25 cm bo‘lgan sochuvchi linzaga bosh optik o‘qqa parallel bo‘lgan nur 10 cm li diametr hosil qilib tushmoqda. Nur linzadan o‘tgach undan 25 cm masofadagi ekranda qanday yuzali (cm2) yorug‘ dog‘ hosil qiladi? π=3 deb oling.",
+   "options": [
+    "150",
+    "300",
+    "200",
+    "40"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 115,
+    "number": 8
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 7,
+   "question": "Zaryadi 2q, radiusi r va zaryadi q, radiusi 2r bo‘lgan sharlar F kuchi bilan ta’sirlashmoqda. Agar ularni o‘zaro tekkizib, avvalgi joyiga qaytarilsa, qanday kuch bilan ta’sirlashishadi?",
+   "options": [
+    "8F/9",
+    "2F",
+    "9F/8",
+    "F"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 80,
+    "number": 57
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 8,
+   "question": "4 valentli kremniyga birinchi holatda 3 valentli indiy, ikkinchi holatda 5 valentli mishyak qo‘shildi. Bu ikki holatda aralashma qanday o‘tkazuvchanlikka ega bo‘ladi?",
+   "options": [
+    "har ikkala holatda - elektronli",
+    "birinchi holatda - kovakli, ikkinchi holatda -",
+    "har ikkala holatda - kovakli",
+    "birinchi holatda - elektronli, ikkinchi holatda"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 92,
+    "number": 8
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 14,
+   "question": "Ikki foton bor, ikkinchisining impulsi ikki marta ortiq. Birinchi fotonning tezligi c bo‘lsa, ikkinchisiniki qanday?",
+   "options": [
+    "2c",
+    "2,25c",
+    "c",
+    "c/2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 2
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 17,
+   "question": "Ikki kislorod ioni berilgan. Birinchisi bitta, ikkinchisi ikkita elektron yo‘qotgan. Ular bir jinsli magnit maydonga bir xil tezlik bilan induksiya chiziqlariga tik ravishda uchib kirishsa, birinchi va ikkinchi ionlar harakat trayektoriyasining radiuslari r1 va r2 orasidagi munosabat qanday bo‘ladi?",
+   "options": [
+    "r1=4r2",
+    "2r1=r2",
+    "4r1=r2",
+    "r1=2r2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 102,
+    "number": 39
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 18,
+   "question": "213 82 Pb qo‘rg‘oshin yadrosi alfa parchalanishda qanday yadroga aylanadi?",
+   "options": [
+    "217",
+    "225",
+    "209",
+    "213"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 54
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 27,
+   "question": "q zaryadga ega bo‘lgan shar sirtidagi potensial ϕ ga teng. Uning potensialini 3ϕ gacha orttirish uchun sharga qanday zaryad qo‘shish kerak?",
+   "options": [
+    "2q",
+    "4q",
+    "3q",
+    "q"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 75,
+    "number": 19
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 28,
+   "question": "Ideal gaz birinchi holatdan ikkinchi holatga o‘tganda hajmi 6 m3 ga o‘zgardi. Agar T1=900 K, T2=300 K bo‘lsa, gazning dastlabki hajmi (m3) qanday bo‘lgan? p T T2 T1",
+   "options": [
+    "3",
+    "9",
+    "6",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 52,
+    "number": 30
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 29,
+   "question": "Zarraning to‘liq energiyasi tinchlikdagi energiyasidan 5 marta ortiq. Zarraning tezligi topilsin. c −yorug‘lik tezligi.",
+   "options": [
+    "√",
+    "√",
+    "√",
+    "√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 110,
+    "number": 21
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 1,
+   "question": "Vaznsizlik sharoitida kosmik kemada idishdan 5 g ga yaqin suv to‘kildi. Bu suv qanday yakuniy shaklni egallaydi?",
+   "options": [
+    "elipsoid",
+    "silindrsimon",
+    "dodekaedrsimon",
+    "sharsimon"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "gidrostatika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 59,
+    "number": 22
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 5,
+   "question": "Arqonga bog‘langan jism vertikal tekislikda O nuqta atroﬁda aylana bo‘ylab harakatlantirilmoqda. C nuqtada uning og‘irligi qanday yo‘nalgan? O B G D P A F C E",
+   "options": [
+    "↗",
+    "↓",
+    "↙",
+    "↘"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 23,
+    "number": 22
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 8,
+   "question": "Alyuminiy simning uzunligi l ga teng. Cho‘zuvchi F kuch ta’sirida simning uzunligi ∆l ga uzayadigan bo‘lsa, uning ko‘ndalang kesim yuzasi topilsin. Alyuminiyning elastiklik moduli E ga teng.",
+   "options": [
+    "F∆l",
+    "El",
+    "Fl",
+    "F"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 8
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 16,
+   "question": "0,6c tezlik bilan harakatlanayotgan zarraning to‘la energiyasi E ga teng. Agar shu zarra 0,8c tezlik bilan harakatlansa, uning to‘la energiyasi qanday bo‘ladi? c-yorug‘lik tezligi.",
+   "options": [
+    "3E",
+    "5E",
+    "4E",
+    "5E"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 112,
+    "number": 39
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 18,
+   "question": "Avtomobilning I daraxtga nisbatan harakat tenglamasi x = 5 + 6t −2t2 ko‘rinishda. Agar daraxtlar orasidagi masofa 12 m bo‘lsa, II daraxtga nisbatan harakat tenglamasini ko‘rsating. x,m I II",
+   "options": [
+    "x = 7 + 6t −2t2",
+    "x = −7 −6t −2t2",
+    "x = 7 −6t −2t2",
+    "x = −7 + 6t −2t2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 19
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 19,
+   "question": "Zarraning tezligi v, impulsi p bo‘lsa, to‘liq energiyasi nimaga teng? c - yorug‘lik tezligi.",
+   "options": [
+    "2pc2/v",
+    "pc2/v",
+    "0, 5pc2/v",
+    "0, 5pv2/c"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 45
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 25,
+   "question": "142 56 Ba va 139 56 Ba atomlari qanday umumiy nomga ega?",
+   "options": [
+    "bariy izotonlari",
+    "bariy izomerlari",
+    "bariy izobarlari",
+    "bariy izotoplari"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 121,
+    "number": 19
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 28,
+   "question": "Nuqtaviy zaryad atroﬁdagi ikki nuqtada elektr maydon kuchlanganliklari 81 marta farq qiladi. Bu nuqtalardan zaryadgacha bo‘lgan masofalar nisbati qanday?",
+   "options": [
+    "27",
+    "3",
+    "9",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 74,
+    "number": 13
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 1,
+   "question": "Vaznsizlik sharoitida kosmik kemada idishdan 5 g ga yaqin suv to‘kildi. Bu suv qanday yakuniy shaklni egallaydi?",
+   "options": [
+    "elipsoid",
+    "silindrsimon",
+    "dodekaedrsimon",
+    "sharsimon"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "gidrostatika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 59,
+    "number": 22
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 5,
+   "question": "Arqonga bog‘langan jism vertikal tekislikda O nuqta atroﬁda aylana bo‘ylab harakatlantirilmoqda. C nuqtada uning og‘irligi qanday yo‘nalgan? O B G D P A F C E",
+   "options": [
+    "↗",
+    "↓",
+    "↙",
+    "↘"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 23,
+    "number": 22
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 8,
+   "question": "Alyuminiy simning uzunligi l ga teng. Cho‘zuvchi F kuch ta’sirida simning uzunligi ∆l ga uzayadigan bo‘lsa, uning ko‘ndalang kesim yuzasi topilsin. Alyuminiyning elastiklik moduli E ga teng.",
+   "options": [
+    "F∆l",
+    "El",
+    "Fl",
+    "F"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 8
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 16,
+   "question": "0,6c tezlik bilan harakatlanayotgan zarraning to‘la energiyasi E ga teng. Agar shu zarra 0,8c tezlik bilan harakatlansa, uning to‘la energiyasi qanday bo‘ladi? c-yorug‘lik tezligi.",
+   "options": [
+    "3E",
+    "5E",
+    "4E",
+    "5E"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 112,
+    "number": 39
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 18,
+   "question": "Avtomobilning I daraxtga nisbatan harakat tenglamasi x = 5 + 6t −2t2 ko‘rinishda. Agar daraxtlar orasidagi masofa 12 m bo‘lsa, II daraxtga nisbatan harakat tenglamasini ko‘rsating. x,m I II",
+   "options": [
+    "x = 7 + 6t −2t2",
+    "x = −7 −6t −2t2",
+    "x = 7 −6t −2t2",
+    "x = −7 + 6t −2t2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 19
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 19,
+   "question": "Zarraning tezligi v, impulsi p bo‘lsa, to‘liq energiyasi nimaga teng? c - yorug‘lik tezligi.",
+   "options": [
+    "2pc2/v",
+    "pc2/v",
+    "0, 5pc2/v",
+    "0, 5pv2/c"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 45
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 25,
+   "question": "142 56 Ba va 139 56 Ba atomlari qanday umumiy nomga ega?",
+   "options": [
+    "bariy izotonlari",
+    "bariy izomerlari",
+    "bariy izobarlari",
+    "bariy izotoplari"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 121,
+    "number": 19
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 28,
+   "question": "Nuqtaviy zaryad atroﬁdagi ikki nuqtada elektr maydon kuchlanganliklari 81 marta farq qiladi. Bu nuqtalardan zaryadgacha bo‘lgan masofalar nisbati qanday?",
+   "options": [
+    "27",
+    "3",
+    "9",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 74,
+    "number": 13
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 12,
+   "question": "Yer Quyosh atroﬁda aylanma orbita bo‘ylab harakatlanmoqda. Bu harakat nechta kuch ta’sirida amalga oshmoqda?",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 19
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 14,
+   "question": "Ikki azot ioni berilgan. Birinchisi bitta, ikkinchisi ikkita elektron yo‘qotgan. Ular bir jinsli magnit maydonga induksiya chiziqlariga tik ravishda uchib kirishsa, birinchi va ikkinchi ionlar aylanish davrlari T1 va T2 orasidagi munosabat qanday bo‘ladi?",
+   "options": [
+    "2T1=T2",
+    "4T1=T2",
+    "T1=4T2",
+    "T1=2T2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 102,
+    "number": 40
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 21,
+   "question": "Fotonning energiyasi hν yorug‘lik tezligiga yaqin tezlik bilan harakatlanayotgan elektronning kinetik energiyasiga teng. Elektronning to‘liq energiyasini fotonning energiyasiga nisbati qanday? Elektronning tinchlikdagi massasi m. c - yorug‘lik tezligi.",
+   "options": [
+    "1 + mc2/hν",
+    "1 + 2mc2/hν",
+    "0, 5 + mc2/hν",
+    "1/4 + mc2/hν"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 47
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 24,
+   "question": "Yerda radioaktiv moddaning yarim yemirilish davri 5,8 yil ekanligi o‘lchangan. Kosmik kema Yerga nisbatan 0,6c tezlik bilan uchayotgan bo‘lsin. Kemadagi olim Yerda bo‘layotgan bu tajribani kuzatsa, o‘lchagan yarim yemirilish davri (yil) qanday bo‘ladi? c - yorug‘lik tezligi.",
+   "options": [
+    "5, 8",
+    "7, 25",
+    "4, 64",
+    "9, 7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 110,
+    "number": 19
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 27,
+   "question": "142 56 Ba va 139 56 Ba atomlari qanday umumiy nomga ega?",
+   "options": [
+    "bariy izobarlari",
+    "bariy izomerlari",
+    "bariy izotonlari",
+    "bariy izotoplari"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 121,
+    "number": 19
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 9,
+   "question": "Tinch holatda alfa-zarra va protonning to‘liq energiyalari nisbati Eα/Ep = 4 ga teng. Bu zarralar ∆ϕ potensiallar farqiga ega bo‘lgan elektr maydonda tezlatilgach, nisbat Eα/Ep = 3, 75 bo‘lib qoldi. Ikkinchi holda alfa-zarraning kinetik energiyasini tinchlikdagi energiyasiga nisbati topilsin.",
+   "options": [
+    "1/12",
+    "1/16",
+    "1/14",
+    "1/44"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 125,
+    "number": 65
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 16,
+   "question": "Nuqta fokus masofasi 20 cm bo‘lgan yupqa yig‘uvchi linzaning bosh optik o‘qidan 1 cm balandlikda turibdi. Nuqta va linza orasidagi masofa 25 cm. Uning tasviri bu o‘qdan qanday masofada (cm) hosil bo‘lgan?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 116,
+    "number": 24
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 17,
+   "question": "Induksiyasi B bo‘lgan magnit maydonda m massali proton v tezlik bilan aylanma harakatlanmoqda. Uning aylanish davri qaysi formula bilan ifodalanadi?",
+   "options": [
+    "2π",
+    "2m",
+    "2πm",
+    "πm"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "magnit",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 99,
+    "number": 19
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 19,
+   "question": "Radioaktiv preparatning aktivligi sekundiga 12 parchalanish. Yarim yemirilish davri 45 yil. 1,5 minut davomida preperatda nechta parchalanish ro‘y beradi?",
+   "options": [
+    "96",
+    "1080",
+    "108",
+    "18"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 40
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 9,
+   "question": "Tinch holatda alfa-zarra va protonning to‘liq energiyalari nisbati Eα/Ep = 4 ga teng. Bu zarralar ∆ϕ potensiallar farqiga ega bo‘lgan elektr maydonda tezlatilgach, nisbat Eα/Ep = 3, 75 bo‘lib qoldi. Ikkinchi holda alfa-zarraning kinetik energiyasini tinchlikdagi energiyasiga nisbati topilsin.",
+   "options": [
+    "1/12",
+    "1/16",
+    "1/14",
+    "1/44"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 125,
+    "number": 65
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 16,
+   "question": "Nuqta fokus masofasi 20 cm bo‘lgan yupqa yig‘uvchi linzaning bosh optik o‘qidan 1 cm balandlikda turibdi. Nuqta va linza orasidagi masofa 25 cm. Uning tasviri bu o‘qdan qanday masofada (cm) hosil bo‘lgan?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 116,
+    "number": 24
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 17,
+   "question": "Induksiyasi B bo‘lgan magnit maydonda m massali proton v tezlik bilan aylanma harakatlanmoqda. Uning aylanish davri qaysi formula bilan ifodalanadi?",
+   "options": [
+    "2π",
+    "2m",
+    "2πm",
+    "πm"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "magnit",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 99,
+    "number": 19
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 19,
+   "question": "Radioaktiv preparatning aktivligi sekundiga 12 parchalanish. Yarim yemirilish davri 45 yil. 1,5 minut davomida preperatda nechta parchalanish ro‘y beradi?",
+   "options": [
+    "96",
+    "1080",
+    "108",
+    "18"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 40
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 3,
+   "question": "Zarra uchun E ≈1, 002pc munosabat o‘rinli bo‘lsa, zarra tezligi uchun quyidagi munosabatlardan qaysi biri o‘rinli? c - yorug‘lik tezligi, E va p - zarraning to‘liq energiyasi va impulsi.",
+   "options": [
+    "v = 0, 81c",
+    "v = 7c/8",
+    "v = 8c/9",
+    "v ≈c"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 46
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 9,
+   "question": "Berilgan ma’lumotlardan foydalanib zaryadlarning o‘zaro ta’sir potensial energiyalarini taqqoslang. 1) q 4q 2) 2q 2q 3) 3q 6q 2d d d",
+   "options": [
+    "W3 = W2 < W1",
+    "W1 = W2 < W3",
+    "W1 < W2 < W3",
+    "W1 < W2 = W3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 75,
+    "number": 24
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 14,
+   "question": "Ideal gaz ustida ABCDA sikl bajarildi. A, B, C va D nuqtalardagi gazning ichki energiyalarini taqqoslang. V p A B C D izoterma E",
+   "options": [
+    "UA< UD < UB <UC",
+    "UB=UD < UA <UC",
+    "UA<UB<UD<UC",
+    "UA<UB=UD<UC"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 48
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 16,
+   "question": "Nuqta fokus masofasi 20 cm bo‘lgan yupqa yig‘uvchi linzaning bosh optik o‘qidan 1 cm balandlikda turibdi. Nuqta va linza orasidagi masofa 25 cm. Uning tasviri bu o‘qdan qanday masofada (cm) hosil bo‘lgan?",
+   "options": [
+    "3",
+    "4",
+    "1",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 116,
+    "number": 24
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 18,
+   "question": "Induksiyasi B bo‘lgan magnit maydonda m massali proton v tezlik bilan aylanma harakatlanmoqda. Uning aylanish davri qaysi formula bilan ifodalanadi?",
+   "options": [
+    "2π",
+    "2πm",
+    "2m",
+    "πm"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "magnit",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 99,
+    "number": 19
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 21,
+   "question": "18 g suvda (H2O) nechta proton bor (1 1H, 16 8 O)?",
+   "options": [
+    "6·1024",
+    "9,6·1024",
+    "4,8·1024",
+    "2,4·1024"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 51,
+    "number": 22
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 25,
+   "question": "227 85 At astat yadrosi alfa parchalanishda qanday yadroga aylanadi?",
+   "options": [
+    "217",
+    "221",
+    "223",
+    "218"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 55
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 15,
+   "question": "Agar ideal tebranish konturidagi C sig‘imli kondensatorga C sig‘imli kondensator parallel ulansa, konturning erkin elektromagnit tebranishlar davri qanday o‘zgaradi?",
+   "options": [
+    "√",
+    "√",
+    "2 marta kamayadi",
+    "2 marta ortadi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 107,
+    "number": 25
+   },
+   "variant": 1925912,
+   "file": "1925912.pdf"
+  },
+  {
+   "id": 19,
+   "question": "Protonning tezligi x o‘qi bo‘ylab yo‘nalgan bo‘lsa, Lorens kuchi z o‘qiga qarshi yo‘nalishi uchun magnit maydon induksiyasi qanday yo‘nalgan bo‘lishi kerak?",
+   "options": [
+    "y o‘qi bo‘ylab",
+    "x o‘qi bo‘ylab",
+    "y o‘qiga qarshi",
+    "z o‘qiga qarshi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "magnit",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 98,
+    "number": 11
+   },
+   "variant": 1925912,
+   "file": "1925912.pdf"
+  },
+  {
+   "id": 22,
+   "question": "Tezligi 0,2c bo‘lgan zarra va foton bir-biridan uzoqlashmoqda. Ularning nisbiy tezligi qanday? c - yorug‘lik tezligi.",
+   "options": [
+    "1, 2c",
+    "0, 8c",
+    "0, 2c",
+    "c"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 4
+   },
+   "variant": 1925912,
+   "file": "1925912.pdf"
+  },
+  {
+   "id": 23,
+   "question": "Vodorod atomini ionlashtirish energiyasi E0. Uning asosiy holatidagi elektroni 3E0/4 energiyalik fotonni yutsa, qanday raqamli energetik sathga o‘tadi?",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 56
+   },
+   "variant": 1925912,
+   "file": "1925912.pdf"
+  },
+  {
+   "id": 1,
+   "question": "Tezligi 0,8c bo‘lgan proton tezligi 0,6c bo‘lgan neytronga yetib olmoqda. Ularning nisbiy tezligi qanday? c-yorug‘likning vakuumdagi tezligi.",
+   "options": [
+    "0,46c",
+    "0,38c",
+    "0,53c",
+    "0,29c"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 10
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  },
+  {
+   "id": 7,
+   "question": "Birinchi foton vodorod atomidagi elektronning 8-energetik sathdan 7-sathga o‘tishida nurlangan. Ikkinchi foton elektronning 8- va 6-energetik sathlar orasidagi o‘tishida hosil bo‘lgan. Ikkinchi fotonning impulsi p bo‘lsa, birinchi fotonning energiyasi qanday? c - yorug‘lik tezligi.",
+   "options": [
+    "5pc",
+    "27pc",
+    "49pc",
+    "135pc"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 126,
+    "number": 76
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  },
+  {
+   "id": 20,
+   "question": "Ikki parallel, cheksiz uzun o‘tkazgichlardan bir tomonga tok oqmoqda. A nuqtadagi umumiy magnit induksiya qanday yo‘nalgan? A B C D F L L",
+   "options": [
+    "yuqoriga",
+    "qog‘oz tekisligidan bizga qarab",
+    "pastga",
+    "bizdan qog‘oz tekisligiga qarab"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 97,
+    "number": 1
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  },
+  {
+   "id": 27,
+   "question": "Ikkita vodorod atomi berilgan, ulardagi elektronlarning impuls momentlari nisbati quyidagicha: 2M1 = M2. Ularning energiyalari E1 va E2 qanday munosabatda?",
+   "options": [
+    "2E1 = E2",
+    "E1 = 4E2",
+    "E1 = 2E2",
+    "4E1 = E2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 121,
+    "number": 28
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  }
+ ]
+}

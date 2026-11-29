@@ -1,0 +1,612 @@
+{
+ "file": "1987992.pdf",
+ "subject": "nemis-tili",
+ "subject_title": "Nemis tili",
+ "variant": 1987992,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Welches Wort passt nicht in die Reihe?",
+   "options": [
+    "der Saft",
+    "das Getr¨ank",
+    "der Quark",
+    "der Tee"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 44,
+    "number": 22
+   }
+  },
+  {
+   "id": 2,
+   "question": "Erg¨anzen Sie. Der Bauer h¨alt H¨uhner, . . . Eier zu verkaufen.",
+   "options": [
+    "damit",
+    "statt",
+    "um",
+    "dass"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 42,
+    "number": 19
+   }
+  },
+  {
+   "id": 3,
+   "question": "Erg¨anzen Sie. −Ich habe Ihnen das alles vorher gesagt, . . . Sie nachher nicht entt¨auscht sind.",
+   "options": [
+    "weil",
+    "damit",
+    "dass",
+    "um"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 38,
+    "number": 4
+   }
+  },
+  {
+   "id": 4,
+   "question": "Erg¨anzen Sie. Von dem guten Kuchen . . . nichts ¨ubrig . . . .",
+   "options": [
+    "hat/geblieben",
+    "ist/geblieben",
+    "ist/gebleiben",
+    "hat/gebleibt"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 21,
+    "number": 53
+   }
+  },
+  {
+   "id": 5,
+   "question": "Erg¨anzen Sie. Um 6 Uhr hat ein Wecker geklingelt, . . . ich bin nicht gleich aufgestanden.",
+   "options": [
+    "aber",
+    "sondern",
+    "denn",
+    "oder"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 38,
+    "number": 57
+   }
+  },
+  {
+   "id": 6,
+   "question": "W¨ahlen Sie die richtige Pr¨ateritum-Form. Goethe . . . 1832 in Weimar im Alter von 83 Jahren.",
+   "options": [
+    "sterbt",
+    "stirbt",
+    "starb",
+    "starbt"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 19,
+    "number": 11
+   }
+  },
+  {
+   "id": 7,
+   "question": "Erg¨anzen Sie. Gegenst¨ande aus wertlos.. Material warfen wir in die M¨ulltonne.",
+   "options": [
+    "-es",
+    "-em",
+    "-en",
+    "-e"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 17,
+    "number": 49
+   }
+  },
+  {
+   "id": 8,
+   "question": "Erg¨anzen Sie. Die B¨ucher konnten erst dann f¨ur alle zug¨anglich . . . , als Gutenberg den Buchdruck erfunden hatte.",
+   "options": [
+    "geworden",
+    "wurden",
+    "werden",
+    "worden"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 25,
+    "number": 49
+   }
+  },
+  {
+   "id": 9,
+   "question": "Erg¨anzen Sie. Heute ist es noch . . . als vor 2 Tagen.",
+   "options": [
+    "warmer",
+    "warm",
+    "am w¨armsten",
+    "w¨armer"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 16,
+    "number": 27
+   }
+  },
+  {
+   "id": 10,
+   "question": "Erg¨anzen Sie. Meine Eltern unterst¨utzen . . . .",
+   "options": [
+    "mich",
+    "man",
+    "mir",
+    "ihm"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 11,
+    "number": 13
+   }
+  },
+  {
+   "id": 11,
+   "question": "Erg¨anzen Sie. −Wie lange leben die beiden schon hier? −. . . dem 7.5.2005.",
+   "options": [
+    "In",
+    "Vor",
+    "Seit",
+    "Nach"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 28,
+    "number": 7
+   }
+  },
+  {
+   "id": 12,
+   "question": "Erg¨anzen Sie. Im Wald, in . . . wir oft gehen, wohnen die Rehe.",
+   "options": [
+    "die",
+    "deren",
+    "den",
+    "der"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 14,
+    "number": 55
+   }
+  },
+  {
+   "id": 13,
+   "question": "Erg¨anzen Sie. Meine Mutter ist besch¨aftigt, sonst . . . wir mit ihr unsere Tante . . . .",
+   "options": [
+    "w¨aren/besucht",
+    "h¨atten/besucht",
+    "w¨urden/besuchen",
+    "werden/besucht"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 34,
+    "number": 32
+   }
+  },
+  {
+   "id": 14,
+   "question": "Erg¨anzen Sie. Wasch . . . die H¨ande!",
+   "options": [
+    "du",
+    "sich",
+    "dir",
+    "dich"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 24,
+    "number": 19
+   }
+  },
+  {
+   "id": 15,
+   "question": "Erg¨anzen Sie. Nicht weit von hier gibt es . . . Park. Das ist . . . alter Park. . . . Park ist groß und sch¨on.",
+   "options": [
+    "einen/−/Der",
+    "−/ein/Ein",
+    "den/der/Der",
+    "einen/ein/Der"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 10,
+    "number": 53
+   }
+  },
+  {
+   "id": 16,
+   "question": "Erg¨anzen Sie. Gestern habe ich einen Brief von meinem Bruder bekommen und mich . . . sehr gefreut.",
+   "options": [
+    "daran",
+    "dar¨uber",
+    "damit",
+    "darauf"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 65
+   }
+  },
+  {
+   "id": 17,
+   "question": "Welches Substantiv passt nicht in die Reihe nach seinem Geschlecht?",
+   "options": [
+    "Himmel",
+    "Winter",
+    "Wetter",
+    "Vogel"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 7,
+    "number": 6
+   }
+  },
+  {
+   "id": 18,
+   "question": "W¨ahlen Sie die passende Frage zur Antwort. −Ja, dieses Buch hat mir gefallen.",
+   "options": [
+    "Hat dir gefallen dieses Buch?",
+    "Hat dir dieses Buch gefallen?",
+    "Wem hat dieses Buch gefallen?",
+    "Warum hat dir dieses Buch gefallen?"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 35,
+    "number": 28
+   }
+  },
+  {
+   "id": 19,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Wer kann mitmachen?",
+   "options": [
+    "Nur wer keine Probleme mit Skifahren hat.",
+    "Nur wer schon gut Ski fahren kann.",
+    "Alle Sch¨uler.",
+    "Nur wer nicht Ski fahren kann."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 61,
+    "number": 97
+   }
+  },
+  {
+   "id": 20,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Wer organisiert die weiße Woche?",
+   "options": [
+    "Die Stadt St.Ulrich.",
+    "Die Klasse 7 C.",
+    "Das Hotel.",
+    "Herr Brandt."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 61,
+    "number": 98
+   }
+  },
+  {
+   "id": 21,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante.",
+   "options": [
+    "¨Ubernachtung und Skipass muss man separat",
+    "Im Hotel kann man auch Tanzkurs besuchen.",
+    "Die Kosten f¨ur die weiße Woche in S¨udtirol",
+    "Herr Brandt ist f¨ur Skiwettbewerb w¨ahrend"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 61,
+    "number": 99
+   }
+  },
+  {
+   "id": 22,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Wann kann man sich anmelden?",
+   "options": [
+    "Bis zum 14. Februar.",
+    "Bis zum 20. Januar.",
+    "Vom 14. bis zum 20. Februar.",
+    "Bis zum 20. Februar."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 62,
+    "number": 100
+   }
+  },
+  {
+   "id": 23,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Hani. . . .",
+   "options": [
+    "wohnt seit 3 Jahren in Bergheim",
+    "hatte vor 3 Jahren den k¨urzeren Schulweg",
+    "hat mit ihrer Familie vor, nach Frechen",
+    "wohnt in der N¨ahe der Schule"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 17
+   }
+  },
+  {
+   "id": 24,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. 40 Minuten dauert . . . .",
+   "options": [
+    "die Busfahrt zur Schule",
+    "der Schulweg mit dem Bus hin und zur¨uck",
+    "die Fahrt von der Schule nach Hause",
+    "die Busfahrt von Bergheim nach Frechen"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 18
+   }
+  },
+  {
+   "id": 25,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Damit die Busfahrt nicht so langweilig ist, . . . .",
+   "options": [
+    "lernt Hani viele Leute kennen",
+    "besichtigt Hani riesige Gruben",
+    "h¨ort Hani fast die ganze Zeit Musik",
+    "liest Hani B¨ucher und macht Hausaufgabe"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 19
+   }
+  },
+  {
+   "id": 26,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante.",
+   "options": [
+    "Hani ﬁndet die Gymnasiumlehrer ganz gut.",
+    "Hani will zuk¨unftig die Schule in Frechen",
+    "Hani f¨ahrt mit dem Bus, um Geld zu sparen.",
+    "Hani hat viele Freunde in ihrem neuen"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 20
+   }
+  },
+  {
+   "id": 27,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Mark Twain . . . .",
+   "options": [
+    "war neugierig",
+    "wohnte in einem Hotel",
+    "war arm",
+    "wollte im Hotel essen"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 108,
+    "number": 57
+   }
+  },
+  {
+   "id": 28,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Mark Twain . . . .",
+   "options": [
+    "mochte Jagd und trug Stiefel",
+    "wollte einen Jagdhund bei einem General",
+    "begeisterte den General durch seine Stiefel",
+    "sah einen großen Hund am Hoteleingang"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 108,
+    "number": 58
+   }
+  },
+  {
+   "id": 29,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante.",
+   "options": [
+    "Mark Twain nahm das Geld vom General.",
+    "Mit dem Geld vom General verließ Mark",
+    "Der General verkaufte Mark Twain seinen",
+    "Der General verließ das Hotel mit dem Hund."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 59
+   }
+  },
+  {
+   "id": 30,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante.",
+   "options": [
+    "Der Besitzer des Hundes brauchte seinen",
+    "Der General ¨anderte seine Absicht, den Hund",
+    "Mark Twain verdiente dank dem Hund Geld.",
+    "Mark Twain fand den Hund auf der Treppe."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 60
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

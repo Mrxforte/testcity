@@ -1,0 +1,613 @@
+{
+ "file": "1921917.pdf",
+ "subject": "fizika",
+ "subject_title": "Fizika",
+ "variant": 1921917,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Fotonning energiyasi hν yorug‘lik tezligiga yaqin tezlik bilan harakatlanayotgan elektronning kinetik energiyasiga teng. Elektronning impulsini fotonning impulsiga nisbati qanday? Elektronning tinchlikdagi massasi m. c - yorug‘lik tezligi.",
+   "options": [
+    "2",
+    "p",
+    "2",
+    "p"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 48
+   }
+  },
+  {
+   "id": 2,
+   "question": "Muhitda tezligi 4 m/s, to‘lqin uzunligi 4π m bo‘lgan ko‘ndalang to‘lqin hosil qilinmoqda. Agar muhit zarralarining maksimal tezligi 20 cm/s bo‘lsa, tebranish amplitudasini (cm) aniqlang.",
+   "options": [
+    "20",
+    "15",
+    "5",
+    "10"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "tebranish",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 44,
+    "number": 38
+   }
+  },
+  {
+   "id": 3,
+   "question": "Ulkan kema qirg‘oqqa nisbatan 10 m/s tezlik bilan to‘g‘ri chiziqli harakatlanmoqda. Uning harakatiga qarshi yo‘nalishda kemaga nisbatan 2 m/s2 tezlanish bilan harakat boshlagan kemadagi odamning qirg‘oqqa nisbatan harakat tenglamasini (m) toping. Ox o‘qining musbat yo‘nalishi sifatida kemaning harakat yo‘nalishini tanlab oling.",
+   "options": [
+    "x = 10 −t2",
+    "x = −t2",
+    "x = 10t −t2",
+    "x = 10t + t2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 15,
+    "number": 66
+   }
+  },
+  {
+   "id": 4,
+   "question": "Sochuvchi linza o‘zidan 20 cm masofada turgan buyumning 3 marta kichiklashgan mavhum tasvirini hosil qildi. Shu linzaning optik kuchini (dptr) aniqlang.",
+   "options": [
+    "−25",
+    "−20",
+    "−10",
+    "−15"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 117,
+    "number": 32
+   }
+  },
+  {
+   "id": 5,
+   "question": "O‘tkazgichning uzunligi 800 m, undagi barcha erkin elektronlarning umumiy impulsi 2·10−7 kg·m/s. O‘tkazgichdagi tok kuchi (A) topilsin. Elektron uchun e/m=1,76·1011 C/kg.",
+   "options": [
+    "59",
+    "44",
+    "70",
+    "50"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 88,
+    "number": 64
+   }
+  },
+  {
+   "id": 6,
+   "question": "Uch A, B, C parallel, cheksiz uzun o‘tkazgichlardan bir tomonga har biridan I tok oqmoqda. 6-nuqtadagi umumiy magnit induksiya qanday yo‘nalgan? A B C L L L d",
+   "options": [
+    "chapga",
+    "pastga",
+    "o‘ngga",
+    "yuqoriga"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 97,
+    "number": 3
+   }
+  },
+  {
+   "id": 7,
+   "question": "Radioaktiv preparatning aktivligi 12 yilda 8 marta kamaygan. Preparatning aktivligi 10 yilda necha marta kamayadi?",
+   "options": [
+    "4",
+    "4",
+    "2",
+    "6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "COMPARISON",
+   "answer_missing": true,
+   "source": {
+    "page": 122,
+    "number": 36
+   }
+  },
+  {
+   "id": 8,
+   "question": "Vodorod atomlari 8-energetik sathgacha uyg‘otilgan. Bu gazning nurlanishida maksimal nechta spektral chiziqlar kuzatilishi mumkin?",
+   "options": [
+    "15",
+    "10",
+    "28",
+    "21"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 125,
+    "number": 68
+   }
+  },
+  {
+   "id": 9,
+   "question": "Ko‘char blokka og‘irlik kuchi 20 N bo‘lgan jism ilingan. Ipni rasmda ko‘rsatilgan yo‘nalishda qanday F kuch (N) bilan tortilsa sistema muvozanatda turadi. (bloklar vaznini inobatga olmang) F",
+   "options": [
+    "15",
+    "20",
+    "10",
+    "40"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 13
+   }
+  },
+  {
+   "id": 10,
+   "question": "Quyidagi ﬁkrlarning qaysilari to‘g‘ri? 1) vakuumli diodning zaryad tashuvchilari elektronlar, musbat va manﬁy ionlardan iborat; 2) p turdagi yarimo‘tkazgichlarda asosiy zaryad tashuvchilar-elektronlar; 3) to‘g‘ri p −n o‘tishda yarim o‘tkazgichli diodning berkituvchi qatlami torayadi; 4) yarimo‘tkazgichlarda elektron va kovak uchrashganda neytral atom hosil bo‘ladi",
+   "options": [
+    "1, 4",
+    "2, 3",
+    "3, 4",
+    "1, 2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 94,
+    "number": 18
+   }
+  },
+  {
+   "id": 11,
+   "question": "Prujinali mayatnik gorizontal holatda A amplituda bilan tebranmoqda. Unga biriktirilgan jismning A/2 nuqtadan o‘tayotgandagi kinetik energiyasi E bo‘lsa, A/3 nuqtadan o‘tayotgandagi kinetik energiyasi qanday bo‘ladi?",
+   "options": [
+    "27E",
+    "32E",
+    "9E",
+    "4E"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 35,
+    "number": 31
+   }
+  },
+  {
+   "id": 12,
+   "question": "A aravaning yerga nisbatan tezligi 5 m/s. Unga nisbatan ustida B aravacha 5 m/s2 tezlanish bilan rasmda ko‘rsatilganidek harakatlanmoqda. B aravachaning yerga nisbatan tezlanishini (m/s2) aniqlang. v a A B",
+   "options": [
+    "5",
+    "6, 3",
+    "10",
+    "5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 12
+   }
+  },
+  {
+   "id": 13,
+   "question": "Idishning ostidagi yuzasi 1 cm2 bo‘lgan teshikdan moy oqib chiqmoqda, tezligi 1 m/s. Teshikdan 20 cm pastda moy oqimining kesim yuzasi (cm2) qanday? g=10 m/s2",
+   "options": [
+    "1/2",
+    "1/",
+    "1/",
+    "1/"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "gidrostatika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 45,
+    "number": 11
+   }
+  },
+  {
+   "id": 14,
+   "question": "Ideal gaz T1 temperaturadan T2 temperaturaga dastlab A →B, keyin A →C ko‘rinishda o‘tkazildi. Agar T2/T1=4 bo‘lsa, B va C nuqtalardagi hajmlar nisbati VB/VC ni aniqlang. T p A B C T1 T2",
+   "options": [
+    "4",
+    "1/4",
+    "2",
+    "1/2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 56,
+    "number": 53
+   }
+  },
+  {
+   "id": 15,
+   "question": "Vaznsiz arqonning bir uchiga 4 kg massali jism osilgan. Jismga gorizontal yo‘nalishda qanday minimal doimiy kuch (N) qo‘yilganda, arqon vertikal bilan maksimal 45◦burchak hosil qila oladi? g=10 m/s2",
+   "options": [
+    "40",
+    "16",
+    "24",
+    "32"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 39,
+    "number": 56
+   }
+  },
+  {
+   "id": 16,
+   "question": "Ikki foton solishtirilmoqda, ikkinchisining chastotasi birinchisinikidan 4 marta ortiq. Birinchisining to‘lqin uzunligi 10 m bo‘lsa, ikkinchisining energiyasi (eV) qanday? h = 4, 1 · 10−15 eV · s",
+   "options": [
+    "4, 9 · 10−5",
+    "4, 9 · 10−7",
+    "4, 1 · 10−7",
+    "4, 1 · 10−9"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 45
+   }
+  },
+  {
+   "id": 17,
+   "question": "Dastlabki bosimi p1=120 kPa bo‘lgan ideal gaz 1-holatdan 2-holatga graﬁkda ko‘rsatilganidek o‘tkazildi. Agar uning kengaygandan keyingi bosimi p2=240 kPa bo‘lsa, jarayon oxiriga kelib uning ichki energiyasi necha marta o‘zgarganini aniqlang. V p",
+   "options": [
+    "2 marta ortgan",
+    "3 marta ortgan",
+    "4 marta ortgan",
+    "2,5 marta ortgan"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "COMPARISON",
+   "answer_missing": true,
+   "source": {
+    "page": 70,
+    "number": 55
+   }
+  },
+  {
+   "id": 18,
+   "question": "Arqonga bog‘langan 3 kg massali jism vertikal tekislikda O nuqta atroﬁda radiusi 0,2 m bo‘lgan aylana bo‘ylab harakatlantirilmoqda. Agar B nuqtada uning tezligi 2 m/s bo‘lsa, og‘irligi (N) qanday? g=10 m/s2 O B G D P A F C E",
+   "options": [
+    "45",
+    "15",
+    "20",
+    "30"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 23,
+    "number": 23
+   }
+  },
+  {
+   "id": 19,
+   "question": "100 litr hajmli idishdagi havoning nisbiy namligi 20 %, 250 litr hajmli idishdagi havoning nisbiy namligi 50 %, ularning temperaturalari teng. Ikki idish birlashtirilsa, havoning nisbiy namligi qanday (%) bo‘lib qoladi? (Jarayon izotermik)",
+   "options": [
+    "290/7",
+    "70",
+    "440/7",
+    "50"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "gidrostatika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 60,
+    "number": 23
+   }
+  },
+  {
+   "id": 20,
+   "question": "Yangi topilgan planetada o‘tkazilgan tajribada 0,6 m uzunlikdagi matematik mayatnik 4 rad/s siklik chastota bilan tebrandi. Bu joyda erkin tushish tezlanishi (m/s2) nimaga teng?",
+   "options": [
+    "14,4",
+    "24,5",
+    "9,6",
+    "20"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "tebranish",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 41,
+    "number": 17
+   }
+  },
+  {
+   "id": 21,
+   "question": "Rasmda ikkita bir xil 20 pC dan bo‘lgan nuqtaviy zaryadlar va ularning ekvipotensial sirtlari tasvirlangan. Har bir zaryadning alohida hosil qilayotgan qo‘shni sirtlarining potensiallari 3 V ga farq qiladi. L nuqta ikkala zaryaddan ham bir xil uzoqlikda joylashgan va rL = 2 cm, A nuqtaning potensialini (V) toping. + + A B L C D E",
+   "options": [
+    "9",
+    "18",
+    "15",
+    "12"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 77,
+    "number": 31
+   }
+  },
+  {
+   "id": 22,
+   "question": "A va B moddiy nuqtalar rasmda tasvirlanganidek harakatlanmoqda, tezliklari v1=9 m/s, v2=12 m/s. Nuqtalarning nisbiy tezligi (m/s) aniqlansin. v1 v2 A",
+   "options": [
+    "30◦",
+    "√",
+    "√",
+    "√",
+    "√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 18,
+    "number": 80
+   }
+  },
+  {
+   "id": 23,
+   "question": "Agar R = 5 Ω, zanjirdan o‘tayotgan tok kuchi I = 3 A bo‘lsa, B va A nuqtadagi potensiallar farqi ϕB −ϕA ni (V) toping. A B C R R I",
+   "options": [
+    "−30",
+    "15",
+    "−15",
+    "30"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 82,
+    "number": 15
+   }
+  },
+  {
+   "id": 24,
+   "question": "Tezligi 0,2c bo‘lgan zarraning impulsi p ga teng. Tezligi 2 marta kamaysa, impulsi qanday bo‘ladi? c - yorug‘lik tezligi.",
+   "options": [
+    "√18, 85p",
+    "√0, 24p",
+    "√0, 5p",
+    "√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 110,
+    "number": 16
+   }
+  },
+  {
+   "id": 25,
+   "question": "Rasmda teng miqdorda tok o‘tayotgan o‘zaro perpendikulyar cheksiz uzun o‘tkazgichlar tasvirlangan. Agar I1 tok o‘tayotgan o‘tkazgichning A nuqtada hosil qilgan magnit maydon induksiyasi moduli 5 mT bo‘lsa, bu nuqtadagi natijaviy magnit maydon induksiyasi modulini (mT) aniqlang. I1 2r r J A I2",
+   "options": [
+    "√",
+    "5",
+    "10",
+    "√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 102,
+    "number": 36
+   }
+  },
+  {
+   "id": 26,
+   "question": "Bir jinsli M massali sterjen m=4 kg massali jism va iplar bilan rasmda ko‘rsatilganidek muvozanatga keltirilgan. Agar ipning A nuqtasidagi TA taranglik kuchi 45 N bo‘lsa, M massani (kg) aniqlang. g=10 m/s2 m M TA A",
+   "options": [
+    "5",
+    "5,9",
+    "4,2",
+    "3,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 27,
+    "number": 55
+   }
+  },
+  {
+   "id": 27,
+   "question": "Uran U3+ ioni berilgan. Iondagi barcha elektron, proton va neytronlar soni qanday? (233 92 U)",
+   "options": [
+    "325",
+    "322",
+    "241",
+    "233"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 11
+   }
+  },
+  {
+   "id": 28,
+   "question": "Elektr zanjirdagi har bir qarshilik 6 Ωdan. A va B nuqtalar orasidagi umumiy qarshilikni (Ω) aniqlang. A B",
+   "options": [
+    "5",
+    "6/5",
+    "36/5",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 87,
+    "number": 52
+   }
+  },
+  {
+   "id": 29,
+   "question": "Ideal gazni (bir atomli) 1-holatdan 2-holatga o‘tkazish uchun unga qancha issiqlik miqdori (kJ) berish kerak? Gazning dastlabki bosimi 120 kPa, gaz hajmlari mos ravishda V1=0,3 m3, V2=1 m3. V ,m3 p,kPa V1 V2",
+   "options": [
+    "210",
+    "294",
+    "126",
+    "84"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 65,
+    "number": 18
+   }
+  },
+  {
+   "id": 30,
+   "question": "Ideal gazga (bir atomli) izobarik ravishda issiqlik miqdori berildi. Natijada gaz tashqi kuchlarga qarshi 96 kJ ish bajardi. Gazga berilgan issiqlik miqdorini (kJ) toping.",
+   "options": [
+    "120",
+    "160",
+    "240",
+    "192"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 7
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

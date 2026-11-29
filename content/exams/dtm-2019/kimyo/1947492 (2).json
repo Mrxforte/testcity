@@ -1,0 +1,612 @@
+{
+ "file": "1947492 (2).pdf",
+ "subject": "kimyo",
+ "subject_title": "Kimyo",
+ "variant": 1947492,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Massasi 15 g bo‘lgan alkandagi uglerodning massasi 12 g bo‘lsa, alkan molekulasidagi qutbli kovalent bog‘lar sonini aniqlang.",
+   "options": [
+    "10",
+    "12",
+    "6",
+    "8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 25,
+    "number": 48
+   }
+  },
+  {
+   "id": 2,
+   "question": "Mis va kadmiydan iborat 200 g qotishma tarkibida 64% mis bor. Ushbu qotishmaga qaysi metalldan qanday massada qo‘shilsa, Cd4Cu7 tarkibli qotishmaga aylanadi?",
+   "options": [
+    "56 g Cd",
+    "40 g Cd",
+    "56 g Cu",
+    "40 g Cu"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 81,
+    "number": 48
+   }
+  },
+  {
+   "id": 3,
+   "question": "Alken o‘z tarkibidagi atomlar sonidan 3 marta kam atom tutgan suvni to‘la biriktiradi. Olingan spirt bitta molekulasi tarkibidagi atomlar sonini hisoblang.",
+   "options": [
+    "12",
+    "9",
+    "18",
+    "15"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 98,
+    "number": 33
+   }
+  },
+  {
+   "id": 4,
+   "question": "Quyidagi o‘zgarishlar asosida natriy tutgan X va fosfor tutgan Y moddalarning molar massalari (g/mol) yig‘indisini toping. NaOH(1 mol) 1 mol CO2 −−−−−−−→X t◦ −→ . . . Ba(OH)2(eritma,mo‘l) −−−−−−−−−−−−−→. . . H3PO4 −−−−→ . . . Ca(OH)2(eritma,mo‘l) −−−−−−−−−−−−−→Y",
+   "options": [
+    "416",
+    "448",
+    "410",
+    "394"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 67,
+    "number": 17
+   }
+  },
+  {
+   "id": 5,
+   "question": "298 K haroratdagi 0,1M li XOH eritmasida H+ ionlarining konsentratsiyasi 5 · 10−10M bo‘lsa, shu haroratdagi XOH asosning dissotsilanish konstantasini toping.",
+   "options": [
+    "4·10−5",
+    "4·10−9",
+    "2·10−5",
+    "2·10−9"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "elektroliz",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 51,
+    "number": 50
+   }
+  },
+  {
+   "id": 6,
+   "question": "Sis-buten-2 namunasi kaliy permanganat eritmasi orqali o‘tkazilganda eritma massasi 1,5 g ga kamaydi. Reaksiyada hosil bo‘lgan spirt mo‘l miqdordagi sirka kislota bilan ta’sirlashib (H+ ishtirokida) necha gramm murakkab eﬁr hosil qiladi?",
+   "options": [
+    "157,5",
+    "118",
+    "105",
+    "130,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 118,
+    "number": 80
+   }
+  },
+  {
+   "id": 7,
+   "question": "Valerian kislota molekulasi tarkibidagi ikkilamchi uglerod atomlari sonini aniqlang.",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 103,
+    "number": 7
+   }
+  },
+  {
+   "id": 8,
+   "question": "Quyidagi qaysi elektron konﬁguratsiya s-elementning E+ kationiga taalluqli bo‘lishi mumkin?",
+   "options": [
+    "1s22s2",
+    "1s22s22p4",
+    "1s22s22p5",
+    "1s22s22p6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "elektroliz",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 15,
+    "number": 7
+   }
+  },
+  {
+   "id": 9,
+   "question": "480 g x%li CuSO4 eritmasi elektroliz qilinganda tarkibida 20% sulfat ionini saqlovchi eritma hosil bo‘ldi. Agar hosil bo‘lgan eritmada SO2− va Cu2+ ionlari soni nisbati 3:1 bo‘lsa, eritmadan necha faradey tok o‘tganini aniqlang.",
+   "options": [
+    "1,2",
+    "0,8",
+    "0,6",
+    "1,6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "elektroliz",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 65,
+    "number": 38
+   }
+  },
+  {
+   "id": 10,
+   "question": "Quyidagi qaysi o‘zgarishlarda molekula tarkibidagi uglerod qaytariladi? 1) CH3OH →HCHO; 2) CH3CHO →CH3CH2OH; 3) CH3CH2OH →(C2H5)2O; 4) CH3CH2OH →CH3CH3; 5) CH2CHCH3 →CH2(OH)CH(OH)CH3; 6) CH3CH2CH(Cl)2 →CH3CH2CHO",
+   "options": [
+    "3, 6",
+    "1, 2",
+    "2, 4",
+    "1, 5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 90,
+    "number": 51
+   }
+  },
+  {
+   "id": 11,
+   "question": "Benzol, siklogeksan va siklogeksendan iborat aralashma bromli suv bilan ishlanganda massasi 16 g ga ortdi. Xuddi shunday aralashma to‘liq degidrogenlanganda 0,5 mol benzol va ma’lum miqdor H2 ajraldi. Ajralgan H2 hajmi (n.sh.) dastlabki aralashmani siklogeksangacha gidrogenlash uchun sarﬂanadigan H2 hajmidan 2 marta kam. Boshlang‘ich aralashmadagi benzol massasini (g) hisoblang.",
+   "options": [
+    "15,6",
+    "31,2",
+    "23,4",
+    "7,8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 101,
+    "number": 54
+   }
+  },
+  {
+   "id": 12,
+   "question": "Massasi 36,8 g bo‘lgan spirt va fenol aralashmasiga ortiqcha miqdordagi natriy ta’sir ettirilganda 5,6 l (n.sh.) vodorod ajralib chiqdi. Shuncha miqdordagi aralashmani to‘la neytrallash uchun 50 g 16%li natriy gidroksid eritmasi sarﬂandi. Spirtni aniqlang.",
+   "options": [
+    "metanol",
+    "butanol",
+    "propanol",
+    "etanol"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 64
+   }
+  },
+  {
+   "id": 13,
+   "question": "XY O3 + 2HCl →XCl2 + Y O2 + H2O 31,2 g XY O3 reaksiyaga kirishganda 19,2 g Y O2 va 0,3·NA ta H2O molekulasi hosil bo‘ldi. Olingan tuzning massasini (g) hisoblang.",
+   "options": [
+    "43,5",
+    "40,5",
+    "28,5",
+    "33,3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 11,
+    "number": 52
+   }
+  },
+  {
+   "id": 14,
+   "question": "Qaysi moddalar suvda eritilganda pH qiymati ortadi? 1) CH3ONa; 2) CuCl2; 3) Na2S; 4) Fe(NO3)2",
+   "options": [
+    "2, 3",
+    "1, 4",
+    "1, 3",
+    "2, 4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 19
+   }
+  },
+  {
+   "id": 15,
+   "question": "76 g xrom(III)-oksid namunasi vodorod yordamida qisman qaytarildi. Olingan qattiq qoldiq massasi 64 g bo‘lsa, sarﬂangan vodorod hajmini (l, n.sh.) hisoblang.",
+   "options": [
+    "44,8",
+    "16,8",
+    "33,6",
+    "89,6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 77,
+    "number": 2
+   }
+  },
+  {
+   "id": 16,
+   "question": "Molekulasida 32000 ta atom saqlagan sopolimerning molekular massasini aniqlang. (−CH2 −CH2 −CH2 −CH = CH −CH2−)n",
+   "options": [
+    "164000",
+    "16400",
+    "328000",
+    "32800"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 122,
+    "number": 6
+   }
+  },
+  {
+   "id": 17,
+   "question": "Saxarozaning to‘liq gidrolizi uchun 2 mol suv sarﬂansa, qancha (g) mahsulotlar hosil bo‘ladi?",
+   "options": [
+    "180",
+    "540",
+    "720",
+    "360"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 111,
+    "number": 13
+   }
+  },
+  {
+   "id": 18,
+   "question": "Rux va sulfat kislota ta’sirlashuvida 2,45 g kislota sarﬂandi va H2S ajraldi. Ushbu jarayonda oksidlovchi qabul qilgan elektronlar sonini hisoblang.",
+   "options": [
+    "0,075·NA",
+    "0,025·NA",
+    "0,05·NA",
+    "0,04·NA"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 59,
+    "number": 61
+   }
+  },
+  {
+   "id": 19,
+   "question": "Glitsin gomologi yonish tenglamasidagi koeﬃtsiyentlar yig‘indisi (eng kichik butun sonlar nisbatida) 47 ga teng bo‘lsa, oddiy moddalar oldidagi koeﬃtsiyentlar yig‘indisini ko‘rsating.",
+   "options": [
+    "29",
+    "26",
+    "16",
+    "17"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 118,
+    "number": 2
+   }
+  },
+  {
+   "id": 20,
+   "question": "1 mol CO mo‘l miqdordagi kislorodda yondirilganda hajmlari teng bo‘lgan gazlar aralashmasi olindi. Ushbu gazlar aralashmasi natriy peroksidga yuttirilganda massa ulushi teng bo‘lgan gazlar hosil bo‘ldi. Oxirgi aralashmadagi O2 miqdorini (mol) hisoblang.",
+   "options": [
+    "1,3",
+    "1,4",
+    "1,2",
+    "1,1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 74,
+    "number": 42
+   }
+  },
+  {
+   "id": 21,
+   "question": "A(g) + 2B(g) ↔C(g) ∆H=-75 kJ/mol Muvozanatda turgan sistemaning temperaturasi oshirilganda muvozanat qaysi tomonga siljiydi, muvozanat konstantasining son qiymati qanday o‘zgaradi?",
+   "options": [
+    "o‘ngga; ortadi",
+    "o‘ngga; kamaydi",
+    "chapga; ortadi",
+    "chapga; kamayadi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 34,
+    "number": 58
+   }
+  },
+  {
+   "id": 22,
+   "question": "Qaysi oksid bariy gidroksidning suvli eritmasi bilan ta’sirlashib BaXO4 tarkibli birikma hosil qiladi?",
+   "options": [
+    "SO2",
+    "SO3",
+    "N2O3",
+    "P2O5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 7,
+    "number": 8
+   }
+  },
+  {
+   "id": 23,
+   "question": "40 litr suvda 34,2 g Ba(OH)2 eritildi. Hosil bo‘lgan bariy gidroksid eritmasining pOH qiymatini aniqlang. (α=100%)",
+   "options": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 49,
+    "number": 32
+   }
+  },
+  {
+   "id": 24,
+   "question": "Kremniy atomida n va l ning yig‘indisi 3, ms = −1 2 bo‘lgan eng ko‘pida nechta elektron mavjud?",
+   "options": [
+    "4",
+    "2",
+    "9",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 19,
+    "number": 48
+   }
+  },
+  {
+   "id": 25,
+   "question": "600 ml AgNO3 (C=0,05 mol/l) va 400 ml NaCl (C=0,1 mol/l) eritmalari aralashtirildi. Eritmadan cho‘kma ajratib olingach, barcha ionlar konsentratsiyasini (mol/l) hisoblang. 1) Ag+; 2) NO− 3 ; 3) Na+; 4) Cl−; a) 0,02; b) 0,03; c) 0,04; d) 0,01.",
+   "options": [
+    "3-c; 4-d; 2-b; 1-b",
+    "3-c; 4-b; 2-b",
+    "3-c; 4-d; 2-b; 1-a",
+    "3-c; 4-d; 2-b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "elektroliz",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 40,
+    "number": 27
+   }
+  },
+  {
+   "id": 26,
+   "question": "2A(g) + B(g) ⇄3C(g) sistemada to‘g‘ri reaksiya tezligi υ=3,6 mol/(l·min). Agar tezlik konstantasi k1 = 0, 2 l2/(mol2 · min) va B moddaning konsentratsiyasi 2 mol/l bo‘lsa, A modda konsentratsiyasini (mol/l) hisoblang.",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "9"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 30,
+    "number": 23
+   }
+  },
+  {
+   "id": 27,
+   "question": "NH3 va AsH3 molekulalaridagi bog‘ uzunliklari mos ravishda 0,101 nm va 0,151 nm bo‘lsa, PH3 va SbH3 molekulalari tarkibidagi bog‘ uzunliklari (nm) qanday bo‘lishi mumkin?",
+   "options": [
+    "0,142 va 0,170",
+    "0,074 va 0,161",
+    "0,126 va 0,141",
+    "0,170 va 0,161"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 16
+   }
+  },
+  {
+   "id": 28,
+   "question": "Vodorod sulﬁdning yarmi mo‘l miqdordagi havoda (ϕO2=0,2), qolgan yarmi kislorod yetarli bo‘lmagan sharoitda yondirildi. Ikkinchi reaksiyada 0,4 mol S2 olingan bo‘lsa, birinchi reaksiya uchun sarﬂangan havo miqdorini (mol) hisoblang.",
+   "options": [
+    "4",
+    "8",
+    "6",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 70,
+    "number": 2
+   }
+  },
+  {
+   "id": 29,
+   "question": "300 g eritmadan ma’lum miqdor suv bug‘latilganda tuzning massa ulushi 1,5 marta ortdi. Olingan eritmada 12,5 g shu tuzdan to‘liq eritilganda 20%li eritma hosil bo‘ldi. Dastlabki eritma konsentratsiyasini (%) aniqlang.",
+   "options": [
+    "12",
+    "10",
+    "6",
+    "8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 44,
+    "number": 62
+   }
+  },
+  {
+   "id": 30,
+   "question": "Ekvimolar nisbatda olingan ikki xil alkilgalogenidlar aralashmasining natriy metali bilan reaksiyasidan 0,6 mol alkanlar aralashmasi va 123,6 g tuz hosil bo‘ldi. Galogenni aniqlang.",
+   "options": [
+    "yod",
+    "ftor",
+    "xlor",
+    "brom"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 94,
+    "number": 91
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

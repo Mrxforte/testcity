@@ -1,0 +1,161 @@
+{
+ "subject": "biologiya",
+ "direction": "MULTI_SELECT",
+ "count": 7,
+ "questions": [
+  {
+   "id": 18,
+   "question": "Quyida berilgan fenotiplarning qaysilari AA yoki Aa allellari tomonidan yuzaga chiqadi?",
+   "options": [
+    "xo‘roz tojining no‘xatsimon shakli; xoldor",
+    "no‘xat dukkagining oddiy shakli; no‘xat",
+    "no‘xat dukkagining bo‘g‘imli shakli; no‘xat",
+    "g‘o‘za tolasining novvot rangda bo‘lishi;"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 37,
+    "number": 7
+   },
+   "variant": 1940492,
+   "file": "1940492 (2).pdf"
+  },
+  {
+   "id": 18,
+   "question": "Quyida berilgan fenotiplarning qaysilari AA yoki Aa allellari tomonidan yuzaga chiqadi?",
+   "options": [
+    "xo‘roz tojining no‘xatsimon shakli; xoldor",
+    "no‘xat dukkagining oddiy shakli; no‘xat",
+    "no‘xat dukkagining bo‘g‘imli shakli; no‘xat",
+    "g‘o‘za tolasining novvot rangda bo‘lishi;"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 37,
+    "number": 7
+   },
+   "variant": 1940492,
+   "file": "1940492.pdf"
+  },
+  {
+   "id": 24,
+   "question": "Quyida berilgan fenotiplarning qaysilari AA yoki Aa allellari tomonidan yuzaga chiqadi?",
+   "options": [
+    "g‘o‘za tolasining novvot rangda bo‘lishi;",
+    "no‘xat dukkagining oddiy shakli; no‘xat",
+    "no‘xat dukkagining bo‘g‘imli shakli; no‘xat",
+    "xo‘roz tojining no‘xatsimon shakli; xoldor"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 37,
+    "number": 7
+   },
+   "variant": 1940493,
+   "file": "1940493.pdf"
+  },
+  {
+   "id": 28,
+   "question": "Quyida berilgan fenotiplarning qaysilari BB yoki Bb allellari tomonidan yuzaga chiqadi?",
+   "options": [
+    "nomozshomgul gulining qizil rangi; xo‘roz",
+    "g‘o‘za tolasining novvot rangda bo‘lishi;",
+    "odamda soch tolasining taram-taram shakli;",
+    "no‘xat dukkagining oddiy shakli; no‘xat"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 37,
+    "number": 6
+   },
+   "variant": 1941492,
+   "file": "1941492 (2).pdf"
+  },
+  {
+   "id": 28,
+   "question": "Quyida berilgan fenotiplarning qaysilari BB yoki Bb allellari tomonidan yuzaga chiqadi?",
+   "options": [
+    "nomozshomgul gulining qizil rangi; xo‘roz",
+    "g‘o‘za tolasining novvot rangda bo‘lishi;",
+    "odamda soch tolasining taram-taram shakli;",
+    "no‘xat dukkagining oddiy shakli; no‘xat"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 37,
+    "number": 6
+   },
+   "variant": 1941492,
+   "file": "1941492.pdf"
+  },
+  {
+   "id": 7,
+   "question": "Quyidagilarning qaysilari meva hisoblanmaydi? 1) kartoshkaning tugunagi; 2) jag‘-jag‘ning qo‘zoqchasi; 3) loviyaning dukkagi; 4) batatning tugunagi; 5) lavlagining ildizmevasi; 6) bosh piyozning ko‘sakchasi.",
+   "options": [
+    "2, 5, 6",
+    "2, 3, 4",
+    "1, 4, 5",
+    "3, 4, 6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "o'simlik",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 29,
+    "number": 28
+   },
+   "variant": 1942492,
+   "file": "1942492 (2).pdf"
+  },
+  {
+   "id": 7,
+   "question": "Quyidagilarning qaysilari meva hisoblanmaydi? 1) kartoshkaning tugunagi; 2) jag‘-jag‘ning qo‘zoqchasi; 3) loviyaning dukkagi; 4) batatning tugunagi; 5) lavlagining ildizmevasi; 6) bosh piyozning ko‘sakchasi.",
+   "options": [
+    "2, 5, 6",
+    "2, 3, 4",
+    "1, 4, 5",
+    "3, 4, 6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "o'simlik",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 29,
+    "number": 28
+   },
+   "variant": 1942492,
+   "file": "1942492.pdf"
+  }
+ ]
+}

@@ -1,0 +1,612 @@
+{
+ "file": "1912942.pdf",
+ "subject": "matematika",
+ "subject_title": "Matematika",
+ "variant": 1912942,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Rasmda ABCD parallelogrammga BD diagonal hamda BC va AD tomonlarini mos ravishda teng ikkiga bo‘luvchi AE va CF kesmalar o‘tkazilgan. Agar ABCD parallelogrammning yuzi 72 ga teng bo‘lsa, BEM uchburchakning yuzini toping. B C D A E F M N",
+   "options": [
+    "9",
+    "6",
+    "7,2",
+    "8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 104
+   }
+  },
+  {
+   "id": 2,
+   "question": "y = 3x2 −6x + 7 kvadrat funksiyaning (0; 0) nuqtaga nisbatan simmetrik funksiyasini aniqlang.",
+   "options": [
+    "y = 3x2 + 6x + 7",
+    "y = −3x2 + 6x −7",
+    "y = −3x2 −6x −7",
+    "y = 3x2 −6x + 7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 75,
+    "number": 59
+   }
+  },
+  {
+   "id": 3,
+   "question": "43 · 47 · 28 · 32 −18 · 63 · 27 ayirma qanday raqam bilan tugaydi?",
+   "options": [
+    "8",
+    "4",
+    "6",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 12
+   }
+  },
+  {
+   "id": 4,
+   "question": "Perimetri p ga, diagonali d ga teng bo‘lgan to‘g‘ri to‘rtburchakning yuzasini toping.",
+   "options": [
+    "p2 −2d2",
+    "p2 −4d2",
+    "p2 −4d2",
+    "p2 −2d2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 98,
+    "number": 64
+   }
+  },
+  {
+   "id": 5,
+   "question": "Tenglamani yeching: x −2 3 · 5 + x −2 5 · 7 + x −2 7 · 9 + x −2 9 · 11 = 1 1",
+   "options": [
+    "14",
+    "8",
+    "11",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 62,
+    "number": 35
+   }
+  },
+  {
+   "id": 6,
+   "question": "1 + mn−1 (mn)−1 · m−1 m−1n −n−1m : mn−1 n −m · \u0012 n m \u0013−2 ifodaning m = 4 va n = 2, 5 bo‘lgandagi qiymatini toping.",
+   "options": [
+    "1,6",
+    "10",
+    "16",
+    "−1, 5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 51,
+    "number": 55
+   }
+  },
+  {
+   "id": 7,
+   "question": "Hisoblang: 1 −2 + 3 −4 + 5 −6 + ... + 195 −196",
+   "options": [
+    "−100",
+    "−99",
+    "−97",
+    "−98"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 10,
+    "number": 2
+   }
+  },
+  {
+   "id": 8,
+   "question": "Umumiy hadi xn = 3n 2 + 1 formula bilan berilgan ketma-ketlikning dastlabki yigirmata hadining o‘rta arifmetigini toping",
+   "options": [
+    "161",
+    "141",
+    "143",
+    "163"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 12
+   }
+  },
+  {
+   "id": 9,
+   "question": "Agar f(x) = (3x −2)18 bo‘lsa, f′(1) ni hisoblang.",
+   "options": [
+    "54",
+    "27",
+    "18",
+    "36"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 80,
+    "number": 35
+   }
+  },
+  {
+   "id": 10,
+   "question": "4√ 1 −x−1 + 3 = 10 4q x(x −1)−1 tenglama nechta haqiqiy ildizga ega?",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 66,
+    "number": 70
+   }
+  },
+  {
+   "id": 11,
+   "question": "¯a (−1; 2), b (−2; 1) va c (−3; 2) vektorlar berilgan. k ning qanday qiymatida 2¯a −kb vektor c vektorga perpendikulyar bo‘ladi?",
+   "options": [
+    "4",
+    "−4",
+    "7",
+    "−7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 114,
+    "number": 2
+   }
+  },
+  {
+   "id": 12,
+   "question": "Agar sin α + sin β = − √ 2 va cos α + cos β = −1 bo’lsa, cos (α −β) ning qiymatini toping.",
+   "options": [
+    "0, 2",
+    "−0, 2",
+    "0, 5",
+    "−1, 5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 40,
+    "number": 60
+   }
+  },
+  {
+   "id": 13,
+   "question": "Ifodani soddalashtiring: \u00004a2b3\u00013 : \u0000−2a2b3\u00012",
+   "options": [
+    "−16a2b3",
+    "16a2b3",
+    "3a2b3",
+    "−3a2b3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 46,
+    "number": 15
+   }
+  },
+  {
+   "id": 14,
+   "question": "f(x) = x2 + bx + 3 funksiyaning nollaridan biri 1 bo‘lsa, b ni toping.",
+   "options": [
+    "−3",
+    "3",
+    "4",
+    "−4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 72,
+    "number": 30
+   }
+  },
+  {
+   "id": 15,
+   "question": "Integralni hisoblang: π 2R sin x · cos7 xdx",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 87,
+    "number": 23
+   }
+  },
+  {
+   "id": 16,
+   "question": "√ 10 −3x log2 |x −3| < 0 tengsizlikni yeching.",
+   "options": [
+    "\u0012",
+    "(2; 3) ∪",
+    "\u0012",
+    "\u0012"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 57,
+    "number": 17
+   }
+  },
+  {
+   "id": 17,
+   "question": "A = {a; b; c; d; e; f} to‘plamning nechta qism to‘plamlarida, b elementi bo‘lib, c elementi qatnashmaydi?",
+   "options": [
+    "32",
+    "8",
+    "28",
+    "16"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 119,
+    "number": 2
+   }
+  },
+  {
+   "id": 18,
+   "question": "Radiusi 25 4 bo‘lgan sferaga balandligi 8 ga teng bo‘lgan konus ichki chizilgan. Konusning hajmini toping.",
+   "options": [
+    "144π",
+    "96π",
+    "72π",
+    "192π"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 114,
+    "number": 61
+   }
+  },
+  {
+   "id": 19,
+   "question": "x2 · |x + 2| + x2 + 4x + 4 ≤0 tengsizlik nechta butun yechimga ega?",
+   "options": [
+    "0",
+    "3",
+    "cheksiz ko‘p",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 67,
+    "number": 13
+   }
+  },
+  {
+   "id": 20,
+   "question": "Kesik konusga shar ichki chizilgan. Agar kesik konus asoslarining radiuslari 2 va 4 bo‘lsa, shu konus yon sirtining yuzini toping.",
+   "options": [
+    "48π",
+    "36π",
+    "72π",
+    "24π"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 110,
+    "number": 32
+   }
+  },
+  {
+   "id": 21,
+   "question": "2 ta har xil kitobni 12 ta o‘quvchidan 2 tasiga bittadan berish sharti bilan necha xil usulda berish mumkin?",
+   "options": [
+    "132",
+    "156",
+    "78",
+    "66"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 14
+   }
+  },
+  {
+   "id": 22,
+   "question": "Agar qisqarmaydigan kasrning surati 3 ga orttirilsa, kasrning qiymati 6 7 ga, maxraji 2 ga kamaytirilsa, kasrning qiymati 3 4 ga teng bo‘ladi. Berilgan kasrning 7 27 qismini toping.",
+   "options": [
+    "1",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 51
+   }
+  },
+  {
+   "id": 23,
+   "question": "1 3 va 5 6 sonlar orasida maxraji 24 bo‘lgan, qisqarmaydigan barcha kasrlar yig‘indisini toping.",
+   "options": [
+    "2,5",
+    "41",
+    "1,5",
+    "5,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 15,
+    "number": 55
+   }
+  },
+  {
+   "id": 24,
+   "question": "Hisoblang: p 3 −2 √ 2 + p 3 + 2 √",
+   "options": [
+    "√",
+    "2",
+    "√",
+    "√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 28,
+    "number": 58
+   }
+  },
+  {
+   "id": 25,
+   "question": "Tenglamani yeching: √ 3tg \u0012 4x −π \u0013 = 1",
+   "options": [
+    "x = 5π",
+    "x = 5π",
+    "x = 5π",
+    "x = 5π"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 36,
+    "number": 25
+   }
+  },
+  {
+   "id": 26,
+   "question": "Rasmda y = f (x) funksiya graﬁgi va unga (2; 2) nuqtadan o‘tkazilgan urinmasi tasvirlangan. Agar g (x) = \u0000x2 −2 \u0001 · f (x) bo‘lsa, g′ (2) ni toping. x y f(x)",
+   "options": [
+    "92",
+    "62",
+    "91",
+    "61"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 81,
+    "number": 41
+   }
+  },
+  {
+   "id": 27,
+   "question": "Sayyoh belgilangan yo‘lning 1 6 qismini bosib o‘tgach, yo‘l yarmigacha yana 16 km qolgan bo‘lsa, belgilangan yo‘l uzunligini (km) toping.",
+   "options": [
+    "54",
+    "36",
+    "42",
+    "48"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 19,
+    "number": 32
+   }
+  },
+  {
+   "id": 28,
+   "question": "\u0000 4√ \u00014x+5 = \u0000√ \u0001 −2x tenglamani yeching.",
+   "options": [
+    "−17",
+    "−15",
+    "−9",
+    "−21"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 30
+   }
+  },
+  {
+   "id": 29,
+   "question": "0, 009 · 0, 02 · 106 ko‘paytmani standart shaklga keltiring.",
+   "options": [
+    "1, 8 · 10−1",
+    "1, 8 · 10",
+    "1, 8 · 10−2",
+    "1, 8 · 102"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 24,
+    "number": 21
+   }
+  },
+  {
+   "id": 30,
+   "question": "To‘g‘ri chiziqda bir biri bilan ustma-ust tushmaydigan 5 ta nuqta tanlangan. To‘g‘ri chiziqda jami nechta kesma hosil bo‘ladi?",
+   "options": [
+    "10",
+    "9",
+    "4",
+    "7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 91,
+    "number": 9
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

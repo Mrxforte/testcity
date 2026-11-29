@@ -1,0 +1,612 @@
+{
+ "file": "1940493.pdf",
+ "subject": "biologiya",
+ "subject_title": "Biologiya",
+ "variant": 1940493,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Sog‘lom odamda uzun naysimon suyaklar soni berilgan qatorni aniqlang.",
+   "options": [
+    "16",
+    "15",
+    "14",
+    "12"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 84,
+    "number": 15
+   }
+  },
+  {
+   "id": 2,
+   "question": "Quyidagilardan meyozning bosqichlariga mos keladigan xromosomalar to‘plami to‘g‘ri ko‘rsatilgan javobni belgilang. a) bir DNKli xromosomalarning gaploid to‘plami; b) bir DNKli xromosomalarning diploid to‘plami; c) ikki DNKli xromosomalarning diploid to‘plami; d) bir DNKli xromosomalarning tetraploid to‘plami; e) ikki DNKli xromosomalarning gaploid to‘plami.",
+   "options": [
+    "a - telofaza I; c - profaza I; d - anafaza I;",
+    "b - anafaza II; c - metafaza I; c - anafaza I;",
+    "a - interfaza G1 davri; c - metafaza I;",
+    "b - anafaza II; c - metafaza I; c - anafaza I;"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "genetika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 19
+   }
+  },
+  {
+   "id": 3,
+   "question": "Quyida berilganlardan faqat sharq sauriga (a), faqat saksovulga (b) xos hamda ular uchun umumiy bo‘lgan (c) xususiyatlarni aniqlang. 1) endosperm hujayralari triploid; 2) tuxum hujayra arxegoniyda yetiladi; 3) chang hujayrasini hosil qiladi; 4) urug‘i urug‘kurtakdan rivojlanadi; 5) tuxum hujayra murtak xaltada yetiladi; 6) o‘tkazuvchi sistemaga ega; 7) urug‘langan tuxum hujayradan murtak rivojlana",
+   "options": [
+    "a - 9; b - 7; c - 8",
+    "a - 9; b - 4; c - 1",
+    "a - 3; b - 6; c - 7",
+    "a - 2; b - 5; c - 4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 68,
+    "number": 1
+   }
+  },
+  {
+   "id": 4,
+   "question": "Kashalot (a), ondatra (b), kayra (c) uchun xos bo‘lgan ta’riﬂarni aniqlang.",
+   "options": [
+    "a - bo‘yin umurtqasi 7ta; b - qoziq tishlari",
+    "a - dumi va oldingi suzgichlari yordamida",
+    "a - tishlari bo‘lmaydi; b - qoziq va kurak",
+    "a - batamom suvda yashashga o‘tgan"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 76,
+    "number": 48
+   }
+  },
+  {
+   "id": 5,
+   "question": "Gastrulyatsiya jarayoni blastula devorining qat-qat joylashuv yo‘li bilan amalga oshadigan organizmlarni aniqlang. 1) qutb meduzasi; 2) salamandra; 3) agama; 4) kvaksha baqasi; 5) suqsun; 6) povituxa qurbaqasi; 7) aktiniya; 8) xameleon.",
+   "options": [
+    "2, 6",
+    "3, 4",
+    "1, 7",
+    "5, 8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 35,
+    "number": 17
+   }
+  },
+  {
+   "id": 6,
+   "question": "Hujayrani o‘rganish usullari to‘g‘ri berilgan javobni aniqlang. a) hujayra tarkibidagi oqsillar va nuklein kislotalarni aniqlash; b) hujayraning yadro, xloroplast, mitoxondriyalarini ajratib olish.",
+   "options": [
+    "a - yorug‘lik mikroskopiyasi; b - sitokimyoviy",
+    "a - sentrifugalash; b - sitokimyoviy",
+    "a - sitokimyoviy; b - sentrifugalash",
+    "a - sentrifugalash; b - yorug‘lik"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 10,
+    "number": 32
+   }
+  },
+  {
+   "id": 7,
+   "question": "DNK molekulasini bo‘laklarga bo‘luvchi enzimni (a); DNK bo‘lagini bir-biriga uchma-uch biriktiruvchi enzimni (b); DNK bo‘laklarini uzunligi bo‘yicha bir-biridan ajratish usulini (c) aniqlang.",
+   "options": [
+    "a - endonukleaza; b - transpozaza; c - replika",
+    "a - restriktaza; b - EcoRI; c - elektroforez",
+    "a - polimeraza; b - endonukleaza; c - replika",
+    "a - nukleaza; b - ligaza; c - elektroforez"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 49,
+    "number": 4
+   }
+  },
+  {
+   "id": 8,
+   "question": "Timozin (а), paratgormon (b), tiroksin (c) gormonlarining funksiyalarini aniqlang. 1) reabsorbsiya jarayonini susaytiradi; 2) bolalarda jinsiy bezlar funksiyasini susaytiradi; 3) limfotsitlar hosil bo‘lishini ko‘paytiradi; 4) fosfor almashinuvini boshqaradi; 5) jinsiy bezlar funksiyasini kuchaytiradi; 6) yurakni gumoral boshqarishda ishtirok etadi.",
+   "options": [
+    "a - 5; b - 4; c - 6",
+    "a - 5; b - 6; c - 1",
+    "a - 2; b - 4; c - 1",
+    "a - 1; b - 6; c - 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 93,
+    "number": 4
+   }
+  },
+  {
+   "id": 9,
+   "question": "Qirg‘ovulning xiva va manjur kenja turlarining paydo bo‘lishi (a), Lanao ko‘lida bitta ajdod baliq turidan 18 ta baliq turining kelib chiqishi (b) tur paydo bo‘lishning qaysi yo‘nalishiga misol bo‘ladi?",
+   "options": [
+    "a - simpatrik; b - simpatrik",
+    "a - simpatrik; b - allopatrik",
+    "a - allopatrik; b - simpatrik",
+    "a - allopatrik; b - allopatrik"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "hayvon",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 105,
+    "number": 10
+   }
+  },
+  {
+   "id": 10,
+   "question": "Turkum sistematik birligiga mos keluvchi javobni aniqlang.",
+   "options": [
+    "kaptarsimonlar, g‘o‘za",
+    "yassi chuvalchanglar, burchoqdoshlar",
+    "halqali chuvalchanglar, karamdoshlar",
+    "molluskalar, lolasimonlar"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 28,
+    "number": 18
+   }
+  },
+  {
+   "id": 11,
+   "question": "Proterozoy, paleozoy, mezozoy eralari ketma-ketligida yuz bergan aromorfozlar to‘g‘ri berilgan javobni aniqlang. 1) zamburug‘larning paydo bo‘lishi; 2) xaltali sutemizuvchilar kenja sinf vakillarining paydo bo‘lishi; 3) dastlabki bosh skeletsizlar kenja tipining paydo bo‘lishi; 4) ochiq urug‘li o‘simliklarning paydo bo‘lishi; 5) halqali chuvalchanglar tip vakillarining paydo bo‘lishi.",
+   "options": [
+    "1, 4, 5",
+    "4, 5, 2",
+    "3, 4, 2",
+    "1, 2, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 114,
+    "number": 33
+   }
+  },
+  {
+   "id": 12,
+   "question": "Nuqtalar o‘rniga mos javobni tanlang. Oq zamburug‘ . . . .",
+   "options": [
+    "organik modda bilan oziqlanadi; xloroﬁllga",
+    "geterotrof organizm; yadroga ega emas",
+    "murakkab taraqqiyot davriga ega; fototrof",
+    "tanasi vegetativ organlarga bo‘lingan;"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 37
+   }
+  },
+  {
+   "id": 13,
+   "question": "Biologik jarayon va hodisalarni ular o‘rganadigan fan bilan mos holda juftlangan javobni aniqlang. 1) mitoxondriyadagi metabolizm jarayoni; 2) qazilma holdagi organizmlarni o‘rganish.",
+   "options": [
+    "1 - briologiya; 2 - biogeograﬁya",
+    "1 - sitologiya; 2 - paleontologiya",
+    "1 - morfologiya; 2 - lixenologiya",
+    "1 - anatomiya; 2 - briologiya"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 19
+   }
+  },
+  {
+   "id": 14,
+   "question": "Nuqtalar o‘rniga mos javobni tanlang. Jo‘ka daraxti somatik hujayrasida . . . .",
+   "options": [
+    "glikogenli qobiq va mezosoma bor",
+    "sellulozali qobiq bor",
+    "fotosintez jarayoni xromotofor va",
+    "sitokinez plazmatik membrananing o‘rtasidan"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 12,
+    "number": 11
+   }
+  },
+  {
+   "id": 15,
+   "question": "Laqqa (a) va qora jusan (b) jinsiy hujayralarining rivojlanish jarayoniga xos bo‘lgan ta’riﬂar to‘g‘ri ko‘rsatilgan javobni aniqlang. 1) boshlang‘ich (birlamchi) jinsiy hujayralar mitoz usulida bo‘linadi; 2) boshlang‘ich (birlamchi) jinsiy hujayralar meyoz usulida bo‘linadi; 3) mitozdan so‘ng gaploid to‘plamga ega hujayralar hosil bo‘ladi; 4) meyoz bo‘linishdan so‘ng mitoz bo‘linish kuzatiladi; 5)",
+   "options": [
+    "a - 2, 4, 3; b - 1, 6, 5",
+    "a - 2, 4, 6; b - 1, 3, 5",
+    "a - 1, 6, 5; b - 2, 4, 3",
+    "a - 1, 3, 5; b - 2, 4, 6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 13
+   }
+  },
+  {
+   "id": 16,
+   "question": "Xara (a) va xrokokk (b) uchun mos keluvchi ma’lumotlar to‘g‘ri ko‘rsatilgan javobni aniqlang. 1) mitoxondriyada ATF sintezlanadi; 2) irsiy axborot yadroda joylashmagan; 3) tuban o‘simlik; 4) oqsil sintezi silliq endoplazmatik to‘rda kuzatiladi; 5) lizosomaga ega; 6) mezosomaga ega; 7) mitoz usulida bo‘linadi",
+   "options": [
+    "a - 2, 4; b - 1, 3",
+    "a - 5, 6; b - 2, 7",
+    "a - 1, 7; b - 2, 6",
+    "a - 1, 6; b - 3, 7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 15,
+    "number": 12
+   }
+  },
+  {
+   "id": 17,
+   "question": "Nuqtalar o‘rniga mos javobni tanlang. Tovus kaptar . . . . 1) shamolga qarshi ucha olmaydi; 2) o‘pka arteriyasida arterial qon oqadi; 3) ajdodi ko‘k qoya kaptari hisoblanadi; 4) chug‘urchiq bilan bir turkumga mansub; 5) konsument; 6) quloq suprasiga ega",
+   "options": [
+    "2, 4, 5",
+    "3, 4, 6",
+    "1, 3, 5",
+    "1, 2, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 102,
+    "number": 30
+   }
+  },
+  {
+   "id": 18,
+   "question": "Tovuqlarda toj shakli ikki juft noallel komplementar genlar ta’sirida irsiylanadi. Gomozigota gulsimon tojli (a) va gomozigota no‘xatsimon tojli (b) tovuq va xo‘rozlar o‘zaro chatishtirilsa yong‘oqsimon tojli tovuqlar hosil bo‘ladi. Retsessiv genlar oddiy tojni yuzaga chiqaradi. AB tipdagi gametalari hayotchan bo‘lmagan digeterozigota tovuq va xo‘rozlar o‘zaro chatishtirilib 180ta jo‘ja olindi. Yu",
+   "options": [
+    "a - AABB, AABb, aabb, AaBb, aaBB,",
+    "a - AaBb, AAbb, aaBb, aabb, Aabb aaBB;",
+    "a - AaBB, AABb, AAbb, aaBb, aabb, AaBb;",
+    "a - AABB, AaBB, AABb, AaBb, AAbb,"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "genetika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 46,
+    "number": 70
+   }
+  },
+  {
+   "id": 19,
+   "question": "Treskaning qon aylanish sistemasida venoz qon . . . (I) va arterial qon . . . (II). Nuqtalar o‘rniga mos keluvchi to‘g‘ri ma’lumotlar ko‘rsatilgan javobni belgilang. 1) jabralardan orqa aortaga o‘tadi; 2) qorin aortasidan tana organlariga boradi; 3) qorinchadan qorin aortasiga o‘tadi; 4) orqa aortadan organlarga boradi; 5) qorinchadan orqa aortaga o‘tadi; 6) orqa aortadan jabralarga boradi; 7) jab",
+   "options": [
+    "I - 4, 8; II - 5, 6",
+    "I - 2, 8; II - 3, 7",
+    "I - 3, 8; II - 1, 4",
+    "I - 3, 4; II - 1, 8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 82,
+    "number": 10
+   }
+  },
+  {
+   "id": 20,
+   "question": "Chumolilar haqidagi to‘g‘ri ma’lumotni aniqlang.",
+   "options": [
+    "pardaqanotlilar turkumiga mansub",
+    "termitlar turkumiga mansub",
+    "ishchi chumolilar nasl qoldirish qobiliyatini",
+    "chayonlar turkumiga mansub, eng yirik"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 72,
+    "number": 20
+   }
+  },
+  {
+   "id": 21,
+   "question": "Biotik omil ta’sirini aniqlang.",
+   "options": [
+    "tuproq organik moddalari miqdorining",
+    "ultrabinafsha nurlar ta’sirida terida melanin",
+    "o ‘simliklarning asalarilar tomonidan",
+    "atmosfera bosimining odam qon-tomir"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 116,
+    "number": 11
+   }
+  },
+  {
+   "id": 22,
+   "question": "Litosferaning umurtqali (a) va umurtqasiz (b) zoobiomassasi tarkibini aniqlang. 1) yomg‘ir chuvalchangi; 2) nereida; 3) ko‘rsichqon; 4) beluga; 5) yumronqoziq; 6) kasatka; 7) zaxkash; 8) aureliya.",
+   "options": [
+    "a - 3, 5; b - 1, 7",
+    "a - 4, 6; b - 2, 8",
+    "a - 3, 4; b - 1, 2",
+    "a - 5, 6; b - 2, 7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 119,
+    "number": 32
+   }
+  },
+  {
+   "id": 23,
+   "question": "Odamlarda birinchi qon guruhi I0I0; ikkinchi qon guruhi IAIA, IAI0; uchinchi qon guruhi IBIB, IBI0; to‘rtinchi qon guruhi IAIB genotiplar bilan ifodalanadi. Geterozigotali ikkinchi va uchinchi qon guruhli yigit va qiz turmushidan nazariy jihatdan qanday qon guruhli farzandlar tug‘ilishi mimkin?",
+   "options": [
+    "faqat birinchi guruhga ega farzandlar",
+    "ikkinchi va uchinchi guruhga ega farzandlar",
+    "barcha qon guruhlariga ega farzandlar",
+    "faqat to‘rtinchi guruhga ega farzandlar"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "genetika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 43,
+    "number": 53
+   }
+  },
+  {
+   "id": 24,
+   "question": "Quyida berilgan fenotiplarning qaysilari AA yoki Aa allellari tomonidan yuzaga chiqadi?",
+   "options": [
+    "g‘o‘za tolasining novvot rangda bo‘lishi;",
+    "no‘xat dukkagining oddiy shakli; no‘xat",
+    "no‘xat dukkagining bo‘g‘imli shakli; no‘xat",
+    "xo‘roz tojining no‘xatsimon shakli; xoldor"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 37,
+    "number": 7
+   }
+  },
+  {
+   "id": 25,
+   "question": "Sxemalarda tasvirlangan to‘pgullar qaysi o‘simliklarga xos?",
+   "options": [
+    "1 - olma, 2 - javdar, 3 - piyoz",
+    "1 - ukrop, 2 - suli, 3 - arpa",
+    "1 - piyoz, 2 - sholi, 3 - bug‘doy",
+    "1 - javdar, 2 - makkajo‘xorining changchili"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 66,
+    "number": 34
+   }
+  },
+  {
+   "id": 26,
+   "question": "O‘simlikda fotosintez (а), nafas olish (b)da qanday jarayonlar sodir bo‘ladi? 1) organik moddalar sintezlanadi; 2) energiya sarﬂanadi; 3) energiya ajraladi; 4) CO2 ajralishi; 5) kislorod sarﬂanishi; 6) CO2 sarﬂanishi.",
+   "options": [
+    "a - 2, 3, 6; b - 1, 4, 5",
+    "a - 1, 2, 6; b - 3, 4, 5",
+    "a - 1, 2, 5; b - 3, 4, 6",
+    "a - 3, 4, 5; b - 1, 2, 6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 25,
+    "number": 37
+   }
+  },
+  {
+   "id": 27,
+   "question": "Berilgan organizmlardan birinchi tartibli konsumentlar (birinchi darajali konsumentlar) sonini aniqlang. 1) sakkizoyoq; 2) so‘na; 3) suluv ninachi; 4) sariq ilon; 5) karam kapalagi qurti; 6) kaptar; 7) jayron; 8) jirafa; 9) qirg‘iy; 10) tut ipak qurti; 11) boyo‘g‘li; 12) bo‘ka; 13) bug‘u; 14) qutb meduzasi; 15) qum bo‘g‘ma iloni; 16) qora kalxat; 17) manta.",
+   "options": [
+    "10",
+    "8",
+    "6",
+    "9"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 125,
+    "number": 10
+   }
+  },
+  {
+   "id": 28,
+   "question": "Energetik almashinuv bosqichlarida noma’lum miqdordagi glukoza to‘liq parchalanganda 7680 kJ energiya issiqlik energiyasi sifatida tarqalib ketdi. Shu glukozaning parchalanish jarayonida hosil bo‘lgan ATFda to‘plangan energiya miqdorini (kJ) aniqlang.",
+   "options": [
+    "9120",
+    "7600",
+    "7200",
+    "8640"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 19,
+    "number": 6
+   }
+  },
+  {
+   "id": 29,
+   "question": "Odam organizmi organlar faoliyati to‘g‘ri ko‘rsatilgan javobni aniqlang. 1) katta qon aylanish doirasida arterial qon vena, venoz qon arteriya qon tomirlarida harakatlanadi; 2) simpatik nerv sistemasi siydik qopi muskullarini qisqartirib, siydik ajralishga sharoit yaratadi; 3) qondagi qand miqdori oshqozon osti bezi gormoni ta‘sirida normada saqlanadi; 4) timozin, tiroksin va somatotrop gormonlari",
+   "options": [
+    "3, 4",
+    "1, 4",
+    "1, 2",
+    "2, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 90,
+    "number": 29
+   }
+  },
+  {
+   "id": 30,
+   "question": "Qoramol tasmasimon chuvalchangining hayot sikli tasvirlangan sxemada 1 va 2-raqamlarga mos bosqichlarni aniqlang. ﬁnna odam ichagidagi parazit tuxum qoramol qonidagi lichinka",
+   "options": [
+    "1 - qoramol ichagidagi voyaga yetgan",
+    "1 - odam ichagidagi lichinka; 2 - qoramol",
+    "1 - odam ichagidagi voyaga yetgan organizm;",
+    "1 - qoramol ichagidagi lichinka; 2 - qoramol"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "biologiya",
+   "topic": "odam",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 61,
+    "number": 32
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

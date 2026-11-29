@@ -1,0 +1,612 @@
+{
+ "file": "1913941 (2).pdf",
+ "subject": "matematika",
+ "subject_title": "Matematika",
+ "variant": 1913941,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "f (x) = x2 −x va g(x) = x −5 + 5 berilgan. Agar a = f(5), b = g(6) bo‘lsa, quyidagi tengsizlikalardan qaysi biri to‘g‘ri?",
+   "options": [
+    "13a>12b",
+    "12a<11b",
+    "10a<9b",
+    "9a<8b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 76,
+    "number": 66
+   }
+  },
+  {
+   "id": 2,
+   "question": "Agar a = 2 3 bo‘lsa, a + 4 a2 −5a · s a2 −10a + 25 a2 + 8a + 16 −21 2 ifodaning qiymatini toping.",
+   "options": [
+    "−21",
+    "−1",
+    "−11",
+    "−4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 50,
+    "number": 48
+   }
+  },
+  {
+   "id": 3,
+   "question": "√ 2 −15 q√ 2 + 1 −4 − q√ 2 + 1 ni hisoblang.",
+   "options": [
+    "2",
+    "0",
+    "4",
+    "−2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 25,
+    "number": 34
+   }
+  },
+  {
+   "id": 4,
+   "question": "Agar ¯a (x; 2) va b (5; y) o‘zaro kollinear vektorlar bo‘lsa, 2xy −3 ning qiymatini toping.",
+   "options": [
+    "17",
+    "7",
+    "3",
+    "13"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 114,
+    "number": 3
+   }
+  },
+  {
+   "id": 5,
+   "question": "Uchlari A(1; −1), B(1; 3), C(5; 3) va D(6; −1) nuqtalarda bo‘lgan ABCD to‘rtburchakning yuzasini toping.",
+   "options": [
+    "18",
+    "12",
+    "14",
+    "20"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 99,
+    "number": 68
+   }
+  },
+  {
+   "id": 6,
+   "question": "x −25 5 + √x + x2 −6 √ 6 −x ifodaning x = 6 dagi qiymatini toping.",
+   "options": [
+    "1",
+    "−1",
+    "−2",
+    "−11"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 25,
+    "number": 31
+   }
+  },
+  {
+   "id": 7,
+   "question": "(5a −3b) −(−4b + 7a) ifodani soddalashtiring.",
+   "options": [
+    "2a −b",
+    "2a + b",
+    "−2a −b",
+    "−2a + b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 45,
+    "number": 6
+   }
+  },
+  {
+   "id": 8,
+   "question": "Agar a ∈(−0, 4; 0, 4) bo‘lsa, x4 + 0, 32 = 2a2 tenglamalar nechtadan haqiqiy ildizlarga ega?",
+   "options": [
+    "0 yoki 2",
+    "0",
+    "2",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 62,
+    "number": 30
+   }
+  },
+  {
+   "id": 9,
+   "question": "Detal uzunligi 1:8 masshtabli xaritada 4,5 cm bo‘lsa, 1:5 masshtabli xaritada necha santimetr bo‘ladi?",
+   "options": [
+    "7,2",
+    "7",
+    "7,8",
+    "6,8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 19,
+    "number": 30
+   }
+  },
+  {
+   "id": 10,
+   "question": "Bitta daftar 600 so‘m va u bitta qalamning narxidan 400 so‘mga qimmat. O‘quvchi 3600 so‘mga daftarlar va qalamlar sotib oldi. Quyida keltirilgan sonlardan qaysi biri xarid qilingan qalamlarning soni bo‘la oladi?",
+   "options": [
+    "5",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 21,
+    "number": 47
+   }
+  },
+  {
+   "id": 11,
+   "question": "ABC uchburchakning AC tomonidan D nuqta shunday olinganki, bunda BD = DC (rasm). Agar ∠BAC = 33◦va ∠BDC = 42◦bo‘lsa, ∠ABC ni toping. A B C D",
+   "options": [
+    "78◦",
+    "79◦",
+    "80◦",
+    "75◦"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 92,
+    "number": 18
+   }
+  },
+  {
+   "id": 12,
+   "question": "sin α · cos3 α −cos α · sin3 α ifodaning α = 3π dagi qiymatini toping.",
+   "options": [
+    "√",
+    "1",
+    "−",
+    "√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 40,
+    "number": 55
+   }
+  },
+  {
+   "id": 13,
+   "question": "\u001a 6x > x2 4x2 ≤25 tengsizliklar sistemasining butun yechimlari yig‘indisini toping.",
+   "options": [
+    "12",
+    "7",
+    "4",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 68,
+    "number": 19
+   }
+  },
+  {
+   "id": 14,
+   "question": "Arifmetik progressiyaning dastlabki sakkizta hadi yig‘indisi 248 ga, dastlabki o‘n to‘rtta hadi yig‘indisi esa 686 ga teng. Arifmetik progressiyaning beshinchi hadini toping.",
+   "options": [
+    "36",
+    "34",
+    "40",
+    "42"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 33,
+    "number": 32
+   }
+  },
+  {
+   "id": 15,
+   "question": "Agar f(x) = \u001a x2 + 1, x ≤1 x, x > 1 bo‘lsa, 2R −1 x · f(x)dx integralni hisoblang.",
+   "options": [
+    "7",
+    "4",
+    "5",
+    "8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 88,
+    "number": 29
+   }
+  },
+  {
+   "id": 16,
+   "question": "3|x| −27 x −3 ≥0 tengsizlikni yeching.",
+   "options": [
+    "[−3; +∞)",
+    "[−3; 3) ∪(3; +∞)",
+    "[0; 3) ∪(3; +∞)",
+    "(−∞; 3) ∪(3; +∞)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 54,
+    "number": 22
+   }
+  },
+  {
+   "id": 17,
+   "question": "Konusning to‘la sirti 24 ga teng. Agar konus o‘q kesimi muntazam uchburchakdan iborat bo‘lsa, konus asosining yuzini toping.",
+   "options": [
+    "8",
+    "6",
+    "12",
+    "9,6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 110,
+    "number": 29
+   }
+  },
+  {
+   "id": 18,
+   "question": "Uchlari Oxy tekisligining (0; 0), (3; 0), (2; 3) va (0; 3) nuqtalarida bo‘lgan trapetsiyani Oy o‘qi atroﬁda aylantirishdan hosil bo‘lgan jismning hajmini toping.",
+   "options": [
+    "7π",
+    "18π",
+    "12π",
+    "19π"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 55
+   }
+  },
+  {
+   "id": 19,
+   "question": "Oy o‘qiga perpendikulyar va y = (x −4)2 · ex + 2 funksiya graﬁgiga urinma bo‘lgan to‘g‘ri chiziq tenglamalarini aniqlang.",
+   "options": [
+    "y = 4 · e2 + 2; y = 2",
+    "y = 4 · e2 + 2; y = 4",
+    "y = 2 · e2 + 4; y = 2",
+    "y = 2 · e2 + 4; y = 4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 83,
+    "number": 52
+   }
+  },
+  {
+   "id": 20,
+   "question": "f (x) = 17 3x2 + 75x2 funksiyaning eng kichik qiymatini toping.",
+   "options": [
+    "10",
+    "12",
+    "6",
+    "8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 78,
+    "number": 13
+   }
+  },
+  {
+   "id": 21,
+   "question": "y = log(1−2x) \u00002 −√3 −x \u0001 funksiyaning aniqlanish sohasini toping.",
+   "options": [
+    "(−1; 0) ∪(0; 0, 5)",
+    "(0; 0, 5)",
+    "(−1; 0, 5)",
+    "(0; 0, 5) ∪(0, 5; 3]"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 56,
+    "number": 15
+   }
+  },
+  {
+   "id": 22,
+   "question": "A = {x| x = 4n + 3, n ∈N}, B = {x| x = 6n + 5, n ∈N} bo‘lsa, A ∩B to‘plamni aniqlang.",
+   "options": [
+    "{x| x = 12n −1, n ∈N}",
+    "{x| x = 12n + 11, n ∈N}",
+    "{x| x = 24n −13, n ∈N}",
+    "{x| x = 24n −1, n ∈N}"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 121,
+    "number": 16
+   }
+  },
+  {
+   "id": 23,
+   "question": "2 cos2 x −cos x −1 = 0 tenglamaning eng kichik musbat yechimini toping.",
+   "options": [
+    "3π",
+    "π",
+    "π",
+    "2π"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 43,
+    "number": 80
+   }
+  },
+  {
+   "id": 24,
+   "question": "Hisoblang: 0, 04 · 10−8 · 2, 3 · 1012.",
+   "options": [
+    "92",
+    "920",
+    "9200",
+    "9,2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 13,
+    "number": 30
+   }
+  },
+  {
+   "id": 25,
+   "question": "ABCD parallelogramda C o‘tkir burchak. E nuqta AB tomonda yotadi. Agar AE:EB nisbat 2:3 kabi bo‘lsa, AECD to‘rtburchak yuzining BCE uchburchak yuziga nisbatini toping.",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 102,
+    "number": 89
+   }
+  },
+  {
+   "id": 26,
+   "question": "Ushbu 3n2 + 2n −18 n kasrning qiymati natural son bo‘ladigan n (n ∈N) ning barcha qiymatlari yig‘indisini toping.",
+   "options": [
+    "39",
+    "36",
+    "38",
+    "33"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 14,
+    "number": 48
+   }
+  },
+  {
+   "id": 27,
+   "question": "6 kishidan 4 ta kishini va bu 4 kishidan 2 kishini necha xil usulda tanlab olish mumkin?",
+   "options": [
+    "60",
+    "120",
+    "90",
+    "144"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "masala",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 16
+   }
+  },
+  {
+   "id": 28,
+   "question": "Quyidagi jumlalardan qaysilari noto‘g‘ri? 1) agar natural son 6 ga bo‘linsa, u holda 12 ga ham bo‘linadi; 2) agar natural son 12 ga bo‘linsa, u holda 6 ga ham bo‘linadi; 3) agar natural son 12 ga bo‘linmasa, u holda 6 ga ham bo‘linmaydi; 4) agar natural son 6 ga bo‘linmasa, u holda 12 ga ham bo‘linmaydi.",
+   "options": [
+    "1, 2",
+    "2, 3",
+    "3, 4",
+    "1, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 17
+   }
+  },
+  {
+   "id": 29,
+   "question": "Tenglamani yeching: x + 3 42 −1 + x + 3 62 −1 + x + 3 82 −1 + ... + x + 3 1002 −1 = 49",
+   "options": [
+    "2",
+    "−3",
+    "−1",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 63,
+    "number": 44
+   }
+  },
+  {
+   "id": 30,
+   "question": "f (x) = 1 3x −2 funksiya uchun quyidagi tengliklardan qaysi biri to‘g‘ri?",
+   "options": [
+    "f (6) = 4",
+    "f (9) = −5",
+    "f (−9) = 1",
+    "f (−6) = −4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "algebra",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 36
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

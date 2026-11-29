@@ -1,0 +1,612 @@
+{
+ "file": "1987492.pdf",
+ "subject": "nemis-tili",
+ "subject_title": "Nemis tili",
+ "variant": 1987492,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Erg¨anzen Sie. Das ist . . . Zeitung. . . . Zeitung ist alt.",
+   "options": [
+    "die/−",
+    "eine/Die",
+    "−/Die",
+    "die/Die"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 47
+   }
+  },
+  {
+   "id": 2,
+   "question": "Erg¨anzen Sie. Der Lehrer l¨asst seine Studenten den Text ¨ubersetzen, . . . sie ihn besser verstehen.",
+   "options": [
+    "denn",
+    "dass",
+    "weil",
+    "damit"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 39,
+    "number": 10
+   }
+  },
+  {
+   "id": 3,
+   "question": "Erg¨anzen Sie. Draußen friert es, . . . m¨ussen sie sich warm anziehen.",
+   "options": [
+    "trotzdem",
+    "doch",
+    "außerdem",
+    "deshalb"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 36,
+    "number": 35
+   }
+  },
+  {
+   "id": 4,
+   "question": "Welches Substantiv passt nicht in die Reihe nach seinem Geschlecht?",
+   "options": [
+    "W¨uste",
+    "Steppe",
+    "Gegend",
+    "Tal"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 21
+   }
+  },
+  {
+   "id": 5,
+   "question": "Erg¨anzen Sie. Ihr Bruder arbeitet . . . Mitte des Jahres . . . einem Forschungsinstitut . . . Baden- W¨urttemberg.",
+   "options": [
+    "vor/bei/auf",
+    "am/mit/nach",
+    "ab/bei/an",
+    "seit/an/in"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 28,
+    "number": 14
+   }
+  },
+  {
+   "id": 6,
+   "question": "Erg¨anzen Sie. Die gr¨oßte . . . Organisation in der Welt ist die Organisation der Vereinten Nationen.",
+   "options": [
+    "kulturelle",
+    "milit¨arische",
+    "internationale",
+    "jugendliche"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 43,
+    "number": 8
+   }
+  },
+  {
+   "id": 7,
+   "question": "Erg¨anzen Sie. Er begann erst sp¨at mit der Arbeit. Ich . . . fr¨uher damit begonnen.",
+   "options": [
+    "h¨atte",
+    "w¨urde",
+    "w¨are",
+    "werde"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 1
+   }
+  },
+  {
+   "id": 8,
+   "question": "Erg¨anzen Sie. Wir sind stolz . . . unsere guten Leistungen.",
+   "options": [
+    "auf",
+    "f¨ur",
+    "¨uber",
+    "um"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 60
+   }
+  },
+  {
+   "id": 9,
+   "question": "W¨ahlen Sie die richtige Pr¨ateritum-Form. Sylvia . . . von Tag zu Tag nach langer Krankheit.",
+   "options": [
+    "genast",
+    "genest",
+    "genas",
+    "genießt"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 19,
+    "number": 9
+   }
+  },
+  {
+   "id": 10,
+   "question": "Erg¨anzen Sie. Robert spielt in einer Band und malt Bilder. Diesen Sommer . . . .",
+   "options": [
+    "er unbedingt m¨ochte an einem Kunstkurs in",
+    "er unbedingt an einem Kunstkurs in Italien",
+    "er m¨ochte unbedingt an einem Kunstkurs in",
+    "m¨ochte er unbedingt an einem Kunstkurs in"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 35,
+    "number": 26
+   }
+  },
+  {
+   "id": 11,
+   "question": "Erg¨anzen Sie. Beim Arztbesuch muss ich einen g¨ultig.. Krankenschein vorlegen.",
+   "options": [
+    "-es",
+    "-er",
+    "-en",
+    "-e"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 18,
+    "number": 63
+   }
+  },
+  {
+   "id": 12,
+   "question": "Erg¨anzen Sie. Elkes Mutter hat morgen Geburtstag. Elke . . . den ganzen Tag durch die Gesch¨afte . . ., bis sie das passende Geschenk gefunden hat.",
+   "options": [
+    "ist/gerennt",
+    "hat/gerannt",
+    "hat/gerennt",
+    "ist/gerannt"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 58
+   }
+  },
+  {
+   "id": 13,
+   "question": "Erg¨anzen Sie. Wir h¨orten im Saal die Kinder . . . .",
+   "options": [
+    "gesungen",
+    "zu singen",
+    "singten",
+    "singen"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 43,
+    "number": 33
+   }
+  },
+  {
+   "id": 14,
+   "question": "Erg¨anzen Sie. . . . Nudeln kannst du mit . . . K¨ase vermischen und mit Salz und Pfeﬀer abschmecken.",
+   "options": [
+    "Kochende/ reibendem",
+    "Gekochte/geriebenem",
+    "Gekochte/reibendem",
+    "Kochende/geriebenem"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 26,
+    "number": 56
+   }
+  },
+  {
+   "id": 15,
+   "question": "Erg¨anzen Sie. −Mutti, . . . ich noch Computer spielen? −Nein, das geht nicht. Es ist schon sp¨at.",
+   "options": [
+    "kann",
+    "soll",
+    "will",
+    "darf"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 23,
+    "number": 11
+   }
+  },
+  {
+   "id": 16,
+   "question": "Erg¨anzen Sie. Unterwegs traf der Esel einen alten Jagdhund, . . . m¨ude auf dem Weg lag.",
+   "options": [
+    "dem",
+    "den",
+    "der",
+    "dessen"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 13,
+    "number": 42
+   }
+  },
+  {
+   "id": 17,
+   "question": "Erg¨anzen Sie. Das Auto ist nicht in Ordnung; . . . muss in die Werkstatt.",
+   "options": [
+    "man",
+    "es",
+    "sie",
+    "ihn"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 11,
+    "number": 11
+   }
+  },
+  {
+   "id": 18,
+   "question": "Welche Zahl entspricht dem Zahlwort? sechshundertsiebentausendvierhundertf¨unfzehn",
+   "options": [
+    "607 415",
+    "607 450",
+    "706 415",
+    "706 450"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 16,
+    "number": 17
+   }
+  },
+  {
+   "id": 19,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Die Anzeige interessiert Sch¨uler, die . . . .",
+   "options": [
+    "noch wenig vom Kochen verstehen.",
+    "etwas Leckeres kochen k¨onnen.",
+    "mindestens schon 20 Rezepte kennen.",
+    "schon gut kochen k¨onnen."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 61,
+    "number": 93
+   }
+  },
+  {
+   "id": 20,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Was lernt man in diesem Kochkurs?",
+   "options": [
+    "Wie man Spaghetti mit Ketchup zubereitet.",
+    "Wie man Ravioli aus der Dose kocht.",
+    "Wie man schnell leckere Gerichte zubereitet.",
+    "Wie man Zeit beim Kochen sparen kann."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 61,
+    "number": 94
+   }
+  },
+  {
+   "id": 21,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Der Kurs ﬁndet . . . statt.",
+   "options": [
+    "bei Monika zu Hause",
+    "in der K¨uche der Mensa",
+    "in der Turnhalle",
+    "in der Klasse 9b"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 61,
+    "number": 95
+   }
+  },
+  {
+   "id": 22,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante.",
+   "options": [
+    "Der Kursbeginn ﬁndet Anfang Februar statt.",
+    "Beim Kurs unterrichtet Monika, die",
+    "Der Kochkurs ﬁndet mittwochs vormittags",
+    "F¨ur Zubereitung von schmackhaften Speisen"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 61,
+    "number": 96
+   }
+  },
+  {
+   "id": 23,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante.",
+   "options": [
+    "Hamit war immer mit seiner Arbeit",
+    "Hamit machte eine Berufsausbildung als",
+    "Die Arbeit im Restaurant passt Hamit gut.",
+    "Der Chef von Hamit will ihm k¨undigen."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 95,
+    "number": 133
+   }
+  },
+  {
+   "id": 24,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante.",
+   "options": [
+    "Sp¨at am Abend zu arbeiten, macht Hamit",
+    "Hamit meint, dass seine Arbeit stressig ist.",
+    "Seine Arbeit ist gut bezahlt.",
+    "Hamit ¨argert sich, wenn die G¨aste"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 95,
+    "number": 134
+   }
+  },
+  {
+   "id": 25,
+   "question": "W¨ahlen Sie die dem Textinhalt nicht entsprechende Variante.",
+   "options": [
+    "Hamit tr¨aumt von seinem eigenen",
+    "Hamits Freundin ist bereit, ihm zu helfen.",
+    "Hamit fehlt noch das Geld, um sich",
+    "Die Familie kann Hamit ﬁnanziell"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 95,
+    "number": 135
+   }
+  },
+  {
+   "id": 26,
+   "question": "Auf welche Frage gibt es eine Antwort in diesem Text?",
+   "options": [
+    "Wie hoch ist sein Gehalt?",
+    "Wo arbeitet Hamits Bruder zurzeit?",
+    "Wie lange arbeitet Hamit im Restaurant?",
+    "Wann beginnt sein Arbeitstag?"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 95,
+    "number": 136
+   }
+  },
+  {
+   "id": 27,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Die Nobelpreistr¨ager bekamen eine Medaille, . . . , und ein Preisgeld.",
+   "options": [
+    "ein Formular",
+    "ein Zeugnis",
+    "ein Kundenkonto",
+    "einen Pass"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 99,
+    "number": 13
+   }
+  },
+  {
+   "id": 28,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Seinen Reichtum erwarb Alfred Nobel dank . . . .",
+   "options": [
+    "den wissenschaftlichen Arbeiten in Chemie,",
+    "seiner T¨atigkeit auf dem Gebiet der",
+    "seiner Literatur-und Theatert¨atigkeit",
+    "dem Produzieren von Waﬀen und Munition"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 99,
+    "number": 14
+   }
+  },
+  {
+   "id": 29,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante.",
+   "options": [
+    "Die Nobelstiftung wurde bei ﬁnanzieller",
+    "Alle Preistr¨ager werden durch",
+    "Alle Preistr¨ager sollten Vertreter der",
+    "Alle Anweisungen anl¨asslich"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 99,
+    "number": 15
+   }
+  },
+  {
+   "id": 30,
+   "question": "W¨ahlen Sie die dem Textinhalt entsprechende Variante. Alle Preise werden am Tag ¨uberreicht, als Alfred Nobel . . . .",
+   "options": [
+    "sein Testament geschrieben wurde",
+    "die Nobelstiftung gegr¨undet wurde",
+    "gestorben war",
+    "geboren wurde"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "nemis-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 100,
+    "number": 16
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

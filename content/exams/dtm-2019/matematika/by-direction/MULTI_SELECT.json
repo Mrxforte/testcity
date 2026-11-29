@@ -1,0 +1,51 @@
+{
+ "subject": "matematika",
+ "direction": "MULTI_SELECT",
+ "count": 2,
+ "questions": [
+  {
+   "id": 28,
+   "question": "Quyidagi jumlalardan qaysilari noto‘g‘ri? 1) agar natural son 6 ga bo‘linsa, u holda 12 ga ham bo‘linadi; 2) agar natural son 12 ga bo‘linsa, u holda 6 ga ham bo‘linadi; 3) agar natural son 12 ga bo‘linmasa, u holda 6 ga ham bo‘linmaydi; 4) agar natural son 6 ga bo‘linmasa, u holda 12 ga ham bo‘linmaydi.",
+   "options": [
+    "1, 2",
+    "2, 3",
+    "3, 4",
+    "1, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 17
+   },
+   "variant": 1913941,
+   "file": "1913941 (2).pdf"
+  },
+  {
+   "id": 28,
+   "question": "Quyidagi jumlalardan qaysilari noto‘g‘ri? 1) agar natural son 6 ga bo‘linsa, u holda 12 ga ham bo‘linadi; 2) agar natural son 12 ga bo‘linsa, u holda 6 ga ham bo‘linadi; 3) agar natural son 12 ga bo‘linmasa, u holda 6 ga ham bo‘linmaydi; 4) agar natural son 6 ga bo‘linmasa, u holda 12 ga ham bo‘linmaydi.",
+   "options": [
+    "1, 2",
+    "2, 3",
+    "3, 4",
+    "1, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 17
+   },
+   "variant": 1913941,
+   "file": "1913941.pdf"
+  }
+ ]
+}

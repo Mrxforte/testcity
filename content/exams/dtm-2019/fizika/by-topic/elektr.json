@@ -1,0 +1,3175 @@
+{
+ "subject": "fizika",
+ "topic": "elektr",
+ "count": 144,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Qarshiligi 1 Ωbo‘lgan silindrsimon o‘tkazgich uchlariga 16 V kuchlanish qo‘yilgan. Bu o‘tkazgichning ko‘ndalang kesimidan 5 s da nechta elektron o‘tadi? e = 1, 6 · 10−19 C",
+   "options": [
+    "5 · 1019",
+    "500 · 1019",
+    "50 · 1019",
+    "50 · 1017"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 84,
+    "number": 26
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 3,
+   "question": "Elektroliz jarayoni ikki bosqichda amalga oshirildi. Birinchi bosqichda 2 A tok o‘tkazildi va 1 soat davom etdi. Ikkinchi bosqichda esa 3 A tok o‘tkazildi. Agar katodda har ikki bosqichda ham bir xil massali modda ajralib chiqqan bo‘lsa, ikkinchi bosqich qancha vaqt (h) davom etganini aniqlang.",
+   "options": [
+    "4",
+    "6",
+    "3/2",
+    "2/3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 34
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 10,
+   "question": "Ideal tebranish konturidagi erkin elektromagnit tebranishlar davri 2,5 µs. Agar konturdagi yassi kondensator qoplamalari orasidan dielektrik singdiruvchanligi 6,25 bo‘lgan modda chiqarib olinsa, konturdagi erkin elektromagnit tebranishlar chastotasi (MHz) qanday bo‘ladi?",
+   "options": [
+    "1,2",
+    "1",
+    "1,6",
+    "0,8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 107,
+    "number": 27
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 11,
+   "question": "A va B zaryadlangan, C neytral sfera. B sfera A sferaning ichida, ularning radiuslari uchun RA=2RB=2RC munosabat o‘rinli. Zaryadlari mos ravishda qA=+6q, qB=+3q, qC=0 ga teng. Dastlab, B sferani A sferaga ichkaridan tekkizib olinsa, so‘ngra C sferani tashqaridan tekkizib olinsa jarayon oxirida A, B, C sferalarning zaryadi qanday bo‘ladi? B A C",
+   "options": [
+    "+7q, +q, +q",
+    "+4q, +3q, +2q",
+    "+5q, +2q, +2q",
+    "+6q, 0, +3q"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 80,
+    "number": 54
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 12,
+   "question": "Tok o‘tayotgan silindrsimon o‘tkazgich pressda siqilmoqda. Agar press o‘tkazgichning uzunligini 0,2 % kamaytirgan bo‘lsa, undagi tok kuchi necha foiz ortgan? (O‘tkazgich yasalgan moddaning zichligi o‘zgarmas)",
+   "options": [
+    "0,8",
+    "0,4",
+    "1,2",
+    "0,2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 85,
+    "number": 40
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 14,
+   "question": "Ikki nuqtaviy zaryad o‘zaro itarishadi. Ularning ta’sirlashuv potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "nolga teng",
+    "musbat",
+    "manﬁy",
+    "turli ishorali bo‘lishi mumkin"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 2
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 21,
+   "question": "6 kg massali havo shari 2 m/s2 tezlanish bilan pastga tushmoqda. Undan qanday massali (kg) yuk tashlab yuborilsa, u havoda shunday tezlanish bilan yuqoriga ko‘tariladi? Havoning qarshilik kuchini hisobga olmang. g=10 m/s2",
+   "options": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 47,
+    "number": 27
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 24,
+   "question": "C sig‘imli birinchi kondensatordagi kuchlanish U, 2C sig‘imli ikkinchi kondensatordagi kuchlanish 2U. Kondensatorlarning qoplamalari to‘g‘ri (zaryadlari moslab) ulansa, batareyaning natijaviy energiyasi qanday bo‘ladi?",
+   "options": [
+    "20CU2/3",
+    "16CU2/5",
+    "25CU2/6",
+    "32CU2/5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 78,
+    "number": 40
+   },
+   "variant": 1920941,
+   "file": "1920941 (2).pdf"
+  },
+  {
+   "id": 1,
+   "question": "Qarshiligi 1 Ωbo‘lgan silindrsimon o‘tkazgich uchlariga 16 V kuchlanish qo‘yilgan. Bu o‘tkazgichning ko‘ndalang kesimidan 5 s da nechta elektron o‘tadi? e = 1, 6 · 10−19 C",
+   "options": [
+    "5 · 1019",
+    "500 · 1019",
+    "50 · 1019",
+    "50 · 1017"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 84,
+    "number": 26
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 3,
+   "question": "Elektroliz jarayoni ikki bosqichda amalga oshirildi. Birinchi bosqichda 2 A tok o‘tkazildi va 1 soat davom etdi. Ikkinchi bosqichda esa 3 A tok o‘tkazildi. Agar katodda har ikki bosqichda ham bir xil massali modda ajralib chiqqan bo‘lsa, ikkinchi bosqich qancha vaqt (h) davom etganini aniqlang.",
+   "options": [
+    "4",
+    "6",
+    "3/2",
+    "2/3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 34
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 10,
+   "question": "Ideal tebranish konturidagi erkin elektromagnit tebranishlar davri 2,5 µs. Agar konturdagi yassi kondensator qoplamalari orasidan dielektrik singdiruvchanligi 6,25 bo‘lgan modda chiqarib olinsa, konturdagi erkin elektromagnit tebranishlar chastotasi (MHz) qanday bo‘ladi?",
+   "options": [
+    "1,2",
+    "1",
+    "1,6",
+    "0,8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 107,
+    "number": 27
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 11,
+   "question": "A va B zaryadlangan, C neytral sfera. B sfera A sferaning ichida, ularning radiuslari uchun RA=2RB=2RC munosabat o‘rinli. Zaryadlari mos ravishda qA=+6q, qB=+3q, qC=0 ga teng. Dastlab, B sferani A sferaga ichkaridan tekkizib olinsa, so‘ngra C sferani tashqaridan tekkizib olinsa jarayon oxirida A, B, C sferalarning zaryadi qanday bo‘ladi? B A C",
+   "options": [
+    "+7q, +q, +q",
+    "+4q, +3q, +2q",
+    "+5q, +2q, +2q",
+    "+6q, 0, +3q"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 80,
+    "number": 54
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 12,
+   "question": "Tok o‘tayotgan silindrsimon o‘tkazgich pressda siqilmoqda. Agar press o‘tkazgichning uzunligini 0,2 % kamaytirgan bo‘lsa, undagi tok kuchi necha foiz ortgan? (O‘tkazgich yasalgan moddaning zichligi o‘zgarmas)",
+   "options": [
+    "0,8",
+    "0,4",
+    "1,2",
+    "0,2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 85,
+    "number": 40
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 14,
+   "question": "Ikki nuqtaviy zaryad o‘zaro itarishadi. Ularning ta’sirlashuv potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "nolga teng",
+    "musbat",
+    "manﬁy",
+    "turli ishorali bo‘lishi mumkin"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 2
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 21,
+   "question": "6 kg massali havo shari 2 m/s2 tezlanish bilan pastga tushmoqda. Undan qanday massali (kg) yuk tashlab yuborilsa, u havoda shunday tezlanish bilan yuqoriga ko‘tariladi? Havoning qarshilik kuchini hisobga olmang. g=10 m/s2",
+   "options": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 47,
+    "number": 27
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 24,
+   "question": "C sig‘imli birinchi kondensatordagi kuchlanish U, 2C sig‘imli ikkinchi kondensatordagi kuchlanish 2U. Kondensatorlarning qoplamalari to‘g‘ri (zaryadlari moslab) ulansa, batareyaning natijaviy energiyasi qanday bo‘ladi?",
+   "options": [
+    "20CU2/3",
+    "16CU2/5",
+    "25CU2/6",
+    "32CU2/5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 78,
+    "number": 40
+   },
+   "variant": 1920941,
+   "file": "1920941.pdf"
+  },
+  {
+   "id": 1,
+   "question": "Ikki nuqtaviy zaryad o‘zaro itarishadi. Ularning ta’sirlashuv potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "nolga teng",
+    "manﬁy",
+    "musbat",
+    "turli ishorali bo‘lishi mumkin"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 2
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 2,
+   "question": "50 rad/s siklik chastotali o‘zgaruvchan tok manbayiga sig‘imi 25 µF bo‘lgan kondensator ulangan. Agar manbadagi kuchlanishning maksimal qiymati 2 V bo‘lsa, zanjirdagi tok kuchining maksimal qiymatini (mA) aniqlang.",
+   "options": [
+    "1,6",
+    "5",
+    "2,5",
+    "0,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 105,
+    "number": 13
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 5,
+   "question": "Tebranish konturi induktivligi 0,5 H bo‘lgan g‘altak va sig‘imi 20 mF bo‘lgan kondensatordan iborat. Agar kondensatordagi kuchlanish 2 V bo‘lgan paytda g‘altakdagi tok kuchi 0,3 A bo‘lgan bo‘lsa, konturdagi tok kuchining maksimal qiymatini (A) aniqlang.",
+   "options": [
+    "0,8",
+    "0,5",
+    "0,4",
+    "0,6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 108,
+    "number": 33
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 7,
+   "question": "Qarshiligi 1 Ωbo‘lgan silindrsimon o‘tkazgich uchlariga 16 V kuchlanish qo‘yilgan. Bu o‘tkazgichning ko‘ndalang kesimidan 5 s da nechta elektron o‘tadi? e = 1, 6 · 10−19 C",
+   "options": [
+    "500 · 1019",
+    "5 · 1019",
+    "50 · 1019",
+    "50 · 1017"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 84,
+    "number": 26
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 10,
+   "question": "Tok o‘tayotgan silindrsimon o‘tkazgich pressda siqilmoqda. Agar press o‘tkazgichning uzunligini 0,2 % kamaytirgan bo‘lsa, undagi tok kuchi necha foiz ortgan? (O‘tkazgich yasalgan moddaning zichligi o‘zgarmas)",
+   "options": [
+    "1,2",
+    "0,2",
+    "0,4",
+    "0,8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 85,
+    "number": 40
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 11,
+   "question": "Teng miqdorda tok o‘tayotgan cheksiz uzun parallel o‘tkazgichlarning A nuqtadagi umumiy magnit maydon induksiyasi 15 mT. Agar I1 tok o‘tayotgan o‘tkazgich tarmoqdan uzilsa, A nuqtadagi magnit maydon induksiyasi (mT) qanday bo‘lib qoladi? I1 I2 r r A",
+   "options": [
+    "10",
+    "8",
+    "7,5",
+    "5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 102,
+    "number": 37
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 12,
+   "question": "Vodorod atomidagi 2-energetik sathda bo‘lgan elektronning to‘liq energiyasi (eV) qanday? Asosiy holatdagi vodorod atomini ionlashtirish energiyasi 13,6 eV.",
+   "options": [
+    "−6,8",
+    "−3,4",
+    "−10,2",
+    "−13,6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 58
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 14,
+   "question": "A va B elektrolit vannalar bir-biri bilan rasmda ko‘rsatilganidek ulangan. A vannaga misli eritma, B vannaga kumushli eritma solingan. Agar ma’lum bir vaqtdan keyin A vannaning katodida 6 g mis ajralib chiqqani ma’lum bo‘lsa, bu vaqtda B vannaning katodida qancha massali (g) kumush ajralib chiqqanini aniqlang. kmis=0,33 mg/C, kkumush=1,1 mg/C + − A B",
+   "options": [
+    "2",
+    "18",
+    "1,8",
+    "20"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 95,
+    "number": 26
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 17,
+   "question": "6 kg massali havo shari 2 m/s2 tezlanish bilan pastga tushmoqda. Undan qanday massali (kg) yuk tashlab yuborilsa, u havoda shunday tezlanish bilan yuqoriga ko‘tariladi? Havoning qarshilik kuchini hisobga olmang. g=10 m/s2",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 47,
+    "number": 27
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 24,
+   "question": "Rasmda ikkita bir xil musbat nuqtaviy zaryadlar va ularning ekvipotensial sirtlari tasvirlangan. Har bir zaryadning alohida hosil qilayotgan qo‘shni sirtlarining potensiallari 3 V ga farq qiladi. A nuqtada turgan birlik zaryadni B va C nuqtalarga ko‘chirishda bajarilgan ishlarning modulini taqqoslang. + + A B L C D E",
+   "options": [
+    "AB < AC",
+    "AB = 2AC",
+    "AB > AC",
+    "AB = AC"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 77,
+    "number": 30
+   },
+   "variant": 1920942,
+   "file": "1920942.pdf"
+  },
+  {
+   "id": 1,
+   "question": "Quyidagi ﬁkrlarning qaysilari to‘g‘ri? 1) yarimo‘tkazgichlarda elektron va kovak uchrashganda ion hosil bo‘ladi; 2) yarimo‘tkazgichlarda elektr toki kovaklar va elektronlarning tartibli harakatidan iborat; 3) p turdagi yarimo‘tkazgichlarda asosiy zaryad tashuvchilar - kovaklar; 4) donor aralashmali yarimo‘tkazgichlar p turdagi yarimo‘tkazgichlardir",
+   "options": [
+    "2, 4",
+    "1, 3",
+    "2, 3",
+    "1, 2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 93,
+    "number": 14
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 3,
+   "question": "Fotonning energiyasi hν yorug‘lik tezligiga yaqin tezlik bilan harakatlanayotgan elektronning kinetik energiyasiga teng. Elektronning impulsini fotonning impulsiga nisbati qanday? Elektronning tinchlikdagi massasi m. c - yorug‘lik tezligi.",
+   "options": [
+    "2",
+    "p",
+    "2",
+    "p"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 48
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 14,
+   "question": "Nuqtaviy zaryad xuddi shunday boshqa nuqtaviy zaryad bilan ta’sirlashmoqda. Sistemaning ta’sirlashuv potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "musbat",
+    "nolga teng",
+    "turli ishorali bo‘lishi mumkin",
+    "manﬁy"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 1
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 15,
+   "question": "Elektr zanjirdagi har bir qarshilik 6 Ωdan. A va B nuqtalar orasidagi umumiy qarshilikni (Ω) aniqlang. A B",
+   "options": [
+    "5",
+    "1",
+    "6/5",
+    "36/5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 87,
+    "number": 52
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 17,
+   "question": "Teng miqdorda tok o‘tayotgan cheksiz uzun parallel o‘tkazgichlarning A nuqtadagi umumiy magnit maydon induksiyasi 25 mT. Agar I1 tok o‘tayotgan o‘tkazgich tarmoqdan uzilsa, A nuqtadagi magnit maydon induksiyasi (mT) qanday bo‘lib qoladi? I1 I2 3r 2r A",
+   "options": [
+    "15",
+    "12",
+    "10",
+    "13"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 102,
+    "number": 38
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 20,
+   "question": "Uran U3+ ioni berilgan. Iondagi barcha elektron, proton va neytronlar soni qanday? (233 92 U)",
+   "options": [
+    "325",
+    "241",
+    "322",
+    "233"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 11
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 23,
+   "question": "Rasmda ikkita bir xil 20 pC dan bo‘lgan nuqtaviy zaryadlar va ularning ekvipotensial sirtlari tasvirlangan. Har bir zaryadning alohida hosil qilayotgan qo‘shni sirtlarining potensiallari 3 V ga farq qiladi. L nuqta ikkala zaryaddan ham bir xil uzoqlikda joylashgan va rL = 2 cm, A nuqtaning potensialini (V) toping. + + A B L C D E",
+   "options": [
+    "9",
+    "15",
+    "12",
+    "18"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 77,
+    "number": 31
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 29,
+   "question": "t, s q, mC -2 π π 3π 2π 5π 3π 7π Tebranish konturidagi kondensator elektr zaryadi tebranishlarining graﬁgi keltirilgan. Qaysi graﬁk konturdagi tokning tebranishlarini to‘g‘ri tasvirlaydi?",
+   "options": [
+    "t, s",
+    "t, s",
+    "t, s",
+    "t, s"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 108,
+    "number": 34
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 30,
+   "question": "O‘zgarmas tok manbayiga sig‘imi 6 µF bo‘lgan kondensator va qarshiligi 3 Ωbo‘lgan iste’molchi birgalikda parallel ulangan. Zanjirda muvozanat qaror topgandan so‘ng kondensator 36 µC zaryad to‘plagan bo‘lsa, iste’molchidagi tok kuchini (A) aniqlang.",
+   "options": [
+    "20",
+    "2",
+    "3",
+    "0,2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 83,
+    "number": 23
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 1,
+   "question": "Quyidagi ﬁkrlarning qaysilari to‘g‘ri? 1) yarimo‘tkazgichlarda elektron va kovak uchrashganda ion hosil bo‘ladi; 2) yarimo‘tkazgichlarda elektr toki kovaklar va elektronlarning tartibli harakatidan iborat; 3) p turdagi yarimo‘tkazgichlarda asosiy zaryad tashuvchilar - kovaklar; 4) donor aralashmali yarimo‘tkazgichlar p turdagi yarimo‘tkazgichlardir",
+   "options": [
+    "2, 4",
+    "1, 3",
+    "2, 3",
+    "1, 2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 93,
+    "number": 14
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 3,
+   "question": "Fotonning energiyasi hν yorug‘lik tezligiga yaqin tezlik bilan harakatlanayotgan elektronning kinetik energiyasiga teng. Elektronning impulsini fotonning impulsiga nisbati qanday? Elektronning tinchlikdagi massasi m. c - yorug‘lik tezligi.",
+   "options": [
+    "2",
+    "p",
+    "2",
+    "p"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 48
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 14,
+   "question": "Nuqtaviy zaryad xuddi shunday boshqa nuqtaviy zaryad bilan ta’sirlashmoqda. Sistemaning ta’sirlashuv potensial energiyasi qanday ishoraga ega?",
+   "options": [
+    "musbat",
+    "nolga teng",
+    "turli ishorali bo‘lishi mumkin",
+    "manﬁy"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 1
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 15,
+   "question": "Elektr zanjirdagi har bir qarshilik 6 Ωdan. A va B nuqtalar orasidagi umumiy qarshilikni (Ω) aniqlang. A B",
+   "options": [
+    "5",
+    "1",
+    "6/5",
+    "36/5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 87,
+    "number": 52
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 17,
+   "question": "Teng miqdorda tok o‘tayotgan cheksiz uzun parallel o‘tkazgichlarning A nuqtadagi umumiy magnit maydon induksiyasi 25 mT. Agar I1 tok o‘tayotgan o‘tkazgich tarmoqdan uzilsa, A nuqtadagi magnit maydon induksiyasi (mT) qanday bo‘lib qoladi? I1 I2 3r 2r A",
+   "options": [
+    "15",
+    "12",
+    "10",
+    "13"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 102,
+    "number": 38
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 20,
+   "question": "Uran U3+ ioni berilgan. Iondagi barcha elektron, proton va neytronlar soni qanday? (233 92 U)",
+   "options": [
+    "325",
+    "241",
+    "322",
+    "233"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 11
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 23,
+   "question": "Rasmda ikkita bir xil 20 pC dan bo‘lgan nuqtaviy zaryadlar va ularning ekvipotensial sirtlari tasvirlangan. Har bir zaryadning alohida hosil qilayotgan qo‘shni sirtlarining potensiallari 3 V ga farq qiladi. L nuqta ikkala zaryaddan ham bir xil uzoqlikda joylashgan va rL = 2 cm, A nuqtaning potensialini (V) toping. + + A B L C D E",
+   "options": [
+    "9",
+    "15",
+    "12",
+    "18"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 77,
+    "number": 31
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 29,
+   "question": "t, s q, mC -2 π π 3π 2π 5π 3π 7π Tebranish konturidagi kondensator elektr zaryadi tebranishlarining graﬁgi keltirilgan. Qaysi graﬁk konturdagi tokning tebranishlarini to‘g‘ri tasvirlaydi?",
+   "options": [
+    "t, s",
+    "t, s",
+    "t, s",
+    "t, s"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 108,
+    "number": 34
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 30,
+   "question": "O‘zgarmas tok manbayiga sig‘imi 6 µF bo‘lgan kondensator va qarshiligi 3 Ωbo‘lgan iste’molchi birgalikda parallel ulangan. Zanjirda muvozanat qaror topgandan so‘ng kondensator 36 µC zaryad to‘plagan bo‘lsa, iste’molchidagi tok kuchini (A) aniqlang.",
+   "options": [
+    "20",
+    "2",
+    "3",
+    "0,2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 83,
+    "number": 23
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 1,
+   "question": "Fotonning energiyasi hν yorug‘lik tezligiga yaqin tezlik bilan harakatlanayotgan elektronning kinetik energiyasiga teng. Elektronning impulsini fotonning impulsiga nisbati qanday? Elektronning tinchlikdagi massasi m. c - yorug‘lik tezligi.",
+   "options": [
+    "2",
+    "p",
+    "2",
+    "p"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 48
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 5,
+   "question": "O‘tkazgichning uzunligi 800 m, undagi barcha erkin elektronlarning umumiy impulsi 2·10−7 kg·m/s. O‘tkazgichdagi tok kuchi (A) topilsin. Elektron uchun e/m=1,76·1011 C/kg.",
+   "options": [
+    "59",
+    "44",
+    "70",
+    "50"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 88,
+    "number": 64
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 6,
+   "question": "Uch A, B, C parallel, cheksiz uzun o‘tkazgichlardan bir tomonga har biridan I tok oqmoqda. 6-nuqtadagi umumiy magnit induksiya qanday yo‘nalgan? A B C L L L d",
+   "options": [
+    "chapga",
+    "pastga",
+    "o‘ngga",
+    "yuqoriga"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 97,
+    "number": 3
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 10,
+   "question": "Quyidagi ﬁkrlarning qaysilari to‘g‘ri? 1) vakuumli diodning zaryad tashuvchilari elektronlar, musbat va manﬁy ionlardan iborat; 2) p turdagi yarimo‘tkazgichlarda asosiy zaryad tashuvchilar-elektronlar; 3) to‘g‘ri p −n o‘tishda yarim o‘tkazgichli diodning berkituvchi qatlami torayadi; 4) yarimo‘tkazgichlarda elektron va kovak uchrashganda neytral atom hosil bo‘ladi",
+   "options": [
+    "1, 4",
+    "2, 3",
+    "3, 4",
+    "1, 2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 94,
+    "number": 18
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 21,
+   "question": "Rasmda ikkita bir xil 20 pC dan bo‘lgan nuqtaviy zaryadlar va ularning ekvipotensial sirtlari tasvirlangan. Har bir zaryadning alohida hosil qilayotgan qo‘shni sirtlarining potensiallari 3 V ga farq qiladi. L nuqta ikkala zaryaddan ham bir xil uzoqlikda joylashgan va rL = 2 cm, A nuqtaning potensialini (V) toping. + + A B L C D E",
+   "options": [
+    "9",
+    "18",
+    "15",
+    "12"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 77,
+    "number": 31
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 23,
+   "question": "Agar R = 5 Ω, zanjirdan o‘tayotgan tok kuchi I = 3 A bo‘lsa, B va A nuqtadagi potensiallar farqi ϕB −ϕA ni (V) toping. A B C R R I",
+   "options": [
+    "−30",
+    "15",
+    "−15",
+    "30"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 82,
+    "number": 15
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 25,
+   "question": "Rasmda teng miqdorda tok o‘tayotgan o‘zaro perpendikulyar cheksiz uzun o‘tkazgichlar tasvirlangan. Agar I1 tok o‘tayotgan o‘tkazgichning A nuqtada hosil qilgan magnit maydon induksiyasi moduli 5 mT bo‘lsa, bu nuqtadagi natijaviy magnit maydon induksiyasi modulini (mT) aniqlang. I1 2r r J A I2",
+   "options": [
+    "√",
+    "5",
+    "10",
+    "√"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 102,
+    "number": 36
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 27,
+   "question": "Uran U3+ ioni berilgan. Iondagi barcha elektron, proton va neytronlar soni qanday? (233 92 U)",
+   "options": [
+    "325",
+    "322",
+    "241",
+    "233"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 11
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 28,
+   "question": "Elektr zanjirdagi har bir qarshilik 6 Ωdan. A va B nuqtalar orasidagi umumiy qarshilikni (Ω) aniqlang. A B",
+   "options": [
+    "5",
+    "6/5",
+    "36/5",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 87,
+    "number": 52
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  },
+  {
+   "id": 6,
+   "question": "Vakuumli diod katodidan har sekudda 2·1018 ta elektron chiqmoqda. Dioddagi tok kuchi (A) topilsin.",
+   "options": [
+    "32",
+    "0,32",
+    "0,032",
+    "3,2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 92,
+    "number": 2
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 7,
+   "question": "C va D nuqtalar orasidagi umumiy qarshilik hisoblansin. R R 2R R R A B C D",
+   "options": [
+    "R/6",
+    "2R/3",
+    "R/7",
+    "3R/5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 85,
+    "number": 37
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 9,
+   "question": "O‘zgaruvchan tok zanjirida reaktiv qarshilik 4 Ω, aktiv qarshilik 5 Ω, eﬀektiv tok kuchi 2 A. Tokning o‘rtacha quvvati (W) topilsin.",
+   "options": [
+    "12,5",
+    "20",
+    "39",
+    "25"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 4
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 15,
+   "question": "Rasmda qarama-qarshi yo‘nalishda teng miqdorda tok o‘tayotgan cheksiz uzun parallel o‘tkazgichlar tasvirlangan. Agar bizdan chizma tekisligiga qarab ketayotgan tokning A nuqtada hosil qilgan magnit maydon induksiyasi 24 mT bo‘lsa, bu nuqtadagi natijaviy magnit maydon induksiyasini (mT) aniqlang. ⃝ L A 2r r",
+   "options": [
+    "28",
+    "18",
+    "16",
+    "32"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 101,
+    "number": 34
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 20,
+   "question": "Agar ε=3 V, R=2 Ωbo‘lsa, ampermetrning ko‘rsatishini (A) aniqlang. Tok manbalarining ichki qarshiligi nolga teng. A R R R ε ε",
+   "options": [
+    "3/2",
+    "1/2",
+    "3",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 90,
+    "number": 79
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 26,
+   "question": "A va B elektrolit vannalar bir-biri bilan rasmda ko‘rsatilganidek ulangan. A vannada Cu2+, B vannada Ag+ ionli eritmalar bor. Agar t vaqtda A vanna katodiga 100 ta Cu2+ ionlari kelgan bo‘lsa, B vanna katodiga nechta Ag+ ionlari kelgan? + − A B",
+   "options": [
+    "100",
+    "200",
+    "150",
+    "50"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 29
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 27,
+   "question": "Qarshiliklari R1 = 60 Ω, R2 = 20 Ω, R3 = 40 Ω bo‘lgan lampochkalar o‘zgarmas kuchlanish manbayiga parallel ulangan. Ikkinchi lampochka zanjirdan olib tashlansa birinchi va uchinchi lampochkalarning ravshanligi mos tarzda qanday o‘zgaradi?",
+   "options": [
+    "ortadi, ortadi",
+    "ortadi, kamayadi",
+    "kamayadi, ortadi",
+    "o‘zgarmaydi, o‘zgarmaydi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 82,
+    "number": 7
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 30,
+   "question": "O‘zgarmas tok manbayiga ulangan yassi kondensator berilgan. Uning qoplamalari orasidagi masofa 2 marta orttirilsa, kondensatorning energiyasi qanday o‘zgaradi?",
+   "options": [
+    "4 marta kamayadi",
+    "2 marta kamayadi",
+    "4 marta ortadi",
+    "2 marta ortadi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 78,
+    "number": 43
+   },
+   "variant": 1922941,
+   "file": "1922941 (2).pdf"
+  },
+  {
+   "id": 6,
+   "question": "Vakuumli diod katodidan har sekudda 2·1018 ta elektron chiqmoqda. Dioddagi tok kuchi (A) topilsin.",
+   "options": [
+    "32",
+    "0,32",
+    "0,032",
+    "3,2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 92,
+    "number": 2
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 7,
+   "question": "C va D nuqtalar orasidagi umumiy qarshilik hisoblansin. R R 2R R R A B C D",
+   "options": [
+    "R/6",
+    "2R/3",
+    "R/7",
+    "3R/5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 85,
+    "number": 37
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 9,
+   "question": "O‘zgaruvchan tok zanjirida reaktiv qarshilik 4 Ω, aktiv qarshilik 5 Ω, eﬀektiv tok kuchi 2 A. Tokning o‘rtacha quvvati (W) topilsin.",
+   "options": [
+    "12,5",
+    "20",
+    "39",
+    "25"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 4
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 15,
+   "question": "Rasmda qarama-qarshi yo‘nalishda teng miqdorda tok o‘tayotgan cheksiz uzun parallel o‘tkazgichlar tasvirlangan. Agar bizdan chizma tekisligiga qarab ketayotgan tokning A nuqtada hosil qilgan magnit maydon induksiyasi 24 mT bo‘lsa, bu nuqtadagi natijaviy magnit maydon induksiyasini (mT) aniqlang. ⃝ L A 2r r",
+   "options": [
+    "28",
+    "18",
+    "16",
+    "32"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 101,
+    "number": 34
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 20,
+   "question": "Agar ε=3 V, R=2 Ωbo‘lsa, ampermetrning ko‘rsatishini (A) aniqlang. Tok manbalarining ichki qarshiligi nolga teng. A R R R ε ε",
+   "options": [
+    "3/2",
+    "1/2",
+    "3",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 90,
+    "number": 79
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 26,
+   "question": "A va B elektrolit vannalar bir-biri bilan rasmda ko‘rsatilganidek ulangan. A vannada Cu2+, B vannada Ag+ ionli eritmalar bor. Agar t vaqtda A vanna katodiga 100 ta Cu2+ ionlari kelgan bo‘lsa, B vanna katodiga nechta Ag+ ionlari kelgan? + − A B",
+   "options": [
+    "100",
+    "200",
+    "150",
+    "50"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 29
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 27,
+   "question": "Qarshiliklari R1 = 60 Ω, R2 = 20 Ω, R3 = 40 Ω bo‘lgan lampochkalar o‘zgarmas kuchlanish manbayiga parallel ulangan. Ikkinchi lampochka zanjirdan olib tashlansa birinchi va uchinchi lampochkalarning ravshanligi mos tarzda qanday o‘zgaradi?",
+   "options": [
+    "ortadi, ortadi",
+    "ortadi, kamayadi",
+    "kamayadi, ortadi",
+    "o‘zgarmaydi, o‘zgarmaydi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 82,
+    "number": 7
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 30,
+   "question": "O‘zgarmas tok manbayiga ulangan yassi kondensator berilgan. Uning qoplamalari orasidagi masofa 2 marta orttirilsa, kondensatorning energiyasi qanday o‘zgaradi?",
+   "options": [
+    "4 marta kamayadi",
+    "2 marta kamayadi",
+    "4 marta ortadi",
+    "2 marta ortadi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 78,
+    "number": 43
+   },
+   "variant": 1922941,
+   "file": "1922941.pdf"
+  },
+  {
+   "id": 7,
+   "question": "Zaryadi 2q, radiusi r va zaryadi q, radiusi 2r bo‘lgan sharlar F kuchi bilan ta’sirlashmoqda. Agar ularni o‘zaro tekkizib, avvalgi joyiga qaytarilsa, qanday kuch bilan ta’sirlashishadi?",
+   "options": [
+    "8F/9",
+    "2F",
+    "9F/8",
+    "F"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 80,
+    "number": 57
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 12,
+   "question": "Eritmada oltin ionlari (Au3+) bor. Katod orqali 0,91·1022 ta elementar zaryad o‘tsa, katodda necha gramm oltin ajralib chiqadi? Oltinning molar massasi 197 g/mol.",
+   "options": [
+    "100",
+    "1",
+    "10",
+    "0,001"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 92,
+    "number": 6
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 17,
+   "question": "Ikki kislorod ioni berilgan. Birinchisi bitta, ikkinchisi ikkita elektron yo‘qotgan. Ular bir jinsli magnit maydonga bir xil tezlik bilan induksiya chiziqlariga tik ravishda uchib kirishsa, birinchi va ikkinchi ionlar harakat trayektoriyasining radiuslari r1 va r2 orasidagi munosabat qanday bo‘ladi?",
+   "options": [
+    "r1=4r2",
+    "2r1=r2",
+    "4r1=r2",
+    "r1=2r2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 102,
+    "number": 39
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 19,
+   "question": "Elektr zanjirdagi barcha qarshiliklar teng. Agar A va B nuqtalar orasidagi potensiallar farqi 12 V bo‘lsa, voltmetrning ko‘rsatishini (V) aniqlang. A B V",
+   "options": [
+    "9,6",
+    "2,4",
+    "7,2",
+    "4,8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 86,
+    "number": 46
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 20,
+   "question": "Ichki qarshiligi 2 Ωbo‘lgan manbaning FIK 20 % ga teng bo‘lsa, u qanday qarshilikli (Ω) iste’molchiga ulangan?",
+   "options": [
+    "0,33",
+    "8",
+    "12",
+    "0,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 84,
+    "number": 27
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 25,
+   "question": "O‘zgaruvchan tok zanjirida kuchlanish u = 12 √ 2 sin(2t + 0, 1) [V] qonun bo‘yicha o‘zgaradi. Unga ulangan qarshiligi 6 Ωbo‘lgan rezistordagi o‘rtacha quvvatni (W) aniqlang.",
+   "options": [
+    "18",
+    "48",
+    "36",
+    "24"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 105,
+    "number": 9
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 27,
+   "question": "q zaryadga ega bo‘lgan shar sirtidagi potensial ϕ ga teng. Uning potensialini 3ϕ gacha orttirish uchun sharga qanday zaryad qo‘shish kerak?",
+   "options": [
+    "2q",
+    "4q",
+    "3q",
+    "q"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 75,
+    "number": 19
+   },
+   "variant": 1922942,
+   "file": "1922942.pdf"
+  },
+  {
+   "id": 3,
+   "question": "Rasmda cheksiz uzun parallel o‘tkazgichlar tasvirlangan. Bunda I1=14 A, I2=2 A, o‘tkazgichlar orasidagi masofa 12 cm. I1 tok o‘tayotgan o‘tkazgichdan qanday masofada (cm) natijaviy magnit maydon induksiyasi nol bo‘lishini aniqlang. I1 I2 l L J",
+   "options": [
+    "15",
+    "14",
+    "16",
+    "18"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 103,
+    "number": 46
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 6,
+   "question": "Volframdan elektronning chiqish ishi 4,5 eV ga teng. Agar volframdan yasalgan katodga 5 eV energiyali fotonlar tushsa, fotoelektronlarning maksimal kinetik energiyasi (eV) qancha bo‘ladi?",
+   "options": [
+    "0,4",
+    "0,6",
+    "0,3",
+    "0,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 60
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 7,
+   "question": "Qarshiliklari R1 = 2 Ω, R2 = 4 Ωbo‘lgan iste’molchilar tok manbayiga ketma-ket ulangan. Birinchi iste’molchi Q1 = 13 J energiya sarﬂaganda, ikkinchi iste’molchi qancha energiya (J) sarﬂaydi?",
+   "options": [
+    "26",
+    "13",
+    "6,5",
+    "65"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 83,
+    "number": 24
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 10,
+   "question": "Elektroliz 4 soat davom etdi. Bunda katodda 16 g kumush ajralib chiqdi. Eritmadan qancha tok (A) o‘tkazilgan? Kumushning elektrokimyoviy ekvivalenti 1,118 mg/C.",
+   "options": [
+    "2",
+    "1",
+    "1/2",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 94,
+    "number": 20
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 21,
+   "question": "Rasmda teng miqdorda tok o‘tayotgan 4 ta cheksiz uzun parallel o‘tkazgichlar tasvirlangan. Agar bitta o‘tkazgichning A nuqtada hosil qilgan magnit maydon induksiyasi moduli B bo‘lsa, bu nuqtadagi natijaviy magnit maydon induksiyasi modulini (T) aniqlang. a a A L L L L",
+   "options": [
+    "2B",
+    "4B",
+    "2",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 101,
+    "number": 32
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 22,
+   "question": "O‘zgaruvchan tok zanjirida reaktiv qarshilik 4 Ω, aktiv qarshilik 5 Ω, zanjir uchlaridagi eﬀektiv kuchlanish 2 V. Tokning o‘rtacha quvvati (W) topilsin.",
+   "options": [
+    "4/5",
+    "4/",
+    "28/41",
+    "20/41"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 5
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 23,
+   "question": "Akkumulyator 60 A·h zaryad to‘plagan. Bu necha kulon bo‘ladi?",
+   "options": [
+    "27000",
+    "54000",
+    "216000",
+    "108000"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 7
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 28,
+   "question": "Nuqtaviy zaryad atroﬁdagi ikki nuqtada elektr maydon kuchlanganliklari 81 marta farq qiladi. Bu nuqtalardan zaryadgacha bo‘lgan masofalar nisbati qanday?",
+   "options": [
+    "27",
+    "3",
+    "9",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 74,
+    "number": 13
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 30,
+   "question": "Elektr zanjirdagi har bir qarshilik 6 Ωdan. A va B nuqtalar orasidagi umumiy qarshilikni (Ω) aniqlang. A B",
+   "options": [
+    "6/5",
+    "1",
+    "5",
+    "36/5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 86,
+    "number": 51
+   },
+   "variant": 1923941,
+   "file": "1923941 (2).pdf"
+  },
+  {
+   "id": 3,
+   "question": "Rasmda cheksiz uzun parallel o‘tkazgichlar tasvirlangan. Bunda I1=14 A, I2=2 A, o‘tkazgichlar orasidagi masofa 12 cm. I1 tok o‘tayotgan o‘tkazgichdan qanday masofada (cm) natijaviy magnit maydon induksiyasi nol bo‘lishini aniqlang. I1 I2 l L J",
+   "options": [
+    "15",
+    "14",
+    "16",
+    "18"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 103,
+    "number": 46
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 6,
+   "question": "Volframdan elektronning chiqish ishi 4,5 eV ga teng. Agar volframdan yasalgan katodga 5 eV energiyali fotonlar tushsa, fotoelektronlarning maksimal kinetik energiyasi (eV) qancha bo‘ladi?",
+   "options": [
+    "0,4",
+    "0,6",
+    "0,3",
+    "0,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 60
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 7,
+   "question": "Qarshiliklari R1 = 2 Ω, R2 = 4 Ωbo‘lgan iste’molchilar tok manbayiga ketma-ket ulangan. Birinchi iste’molchi Q1 = 13 J energiya sarﬂaganda, ikkinchi iste’molchi qancha energiya (J) sarﬂaydi?",
+   "options": [
+    "26",
+    "13",
+    "6,5",
+    "65"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 83,
+    "number": 24
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 10,
+   "question": "Elektroliz 4 soat davom etdi. Bunda katodda 16 g kumush ajralib chiqdi. Eritmadan qancha tok (A) o‘tkazilgan? Kumushning elektrokimyoviy ekvivalenti 1,118 mg/C.",
+   "options": [
+    "2",
+    "1",
+    "1/2",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 94,
+    "number": 20
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 21,
+   "question": "Rasmda teng miqdorda tok o‘tayotgan 4 ta cheksiz uzun parallel o‘tkazgichlar tasvirlangan. Agar bitta o‘tkazgichning A nuqtada hosil qilgan magnit maydon induksiyasi moduli B bo‘lsa, bu nuqtadagi natijaviy magnit maydon induksiyasi modulini (T) aniqlang. a a A L L L L",
+   "options": [
+    "2B",
+    "4B",
+    "2",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 101,
+    "number": 32
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 22,
+   "question": "O‘zgaruvchan tok zanjirida reaktiv qarshilik 4 Ω, aktiv qarshilik 5 Ω, zanjir uchlaridagi eﬀektiv kuchlanish 2 V. Tokning o‘rtacha quvvati (W) topilsin.",
+   "options": [
+    "4/5",
+    "4/",
+    "28/41",
+    "20/41"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 5
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 23,
+   "question": "Akkumulyator 60 A·h zaryad to‘plagan. Bu necha kulon bo‘ladi?",
+   "options": [
+    "27000",
+    "54000",
+    "216000",
+    "108000"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 7
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 28,
+   "question": "Nuqtaviy zaryad atroﬁdagi ikki nuqtada elektr maydon kuchlanganliklari 81 marta farq qiladi. Bu nuqtalardan zaryadgacha bo‘lgan masofalar nisbati qanday?",
+   "options": [
+    "27",
+    "3",
+    "9",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 74,
+    "number": 13
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 30,
+   "question": "Elektr zanjirdagi har bir qarshilik 6 Ωdan. A va B nuqtalar orasidagi umumiy qarshilikni (Ω) aniqlang. A B",
+   "options": [
+    "6/5",
+    "1",
+    "5",
+    "36/5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 86,
+    "number": 51
+   },
+   "variant": 1923941,
+   "file": "1923941.pdf"
+  },
+  {
+   "id": 3,
+   "question": "Sig‘imi C bo‘lgan zaryadli kondensatordagi kuchlanish U. Ikkinchi, zaryadsiz kondensator sig‘imi 2C. Kondensatorlar parallel ulansa, bu jarayonda qancha energiya issiqlikka yo‘qotiladi?",
+   "options": [
+    "2CU2/3",
+    "CU2/2",
+    "CU2/4",
+    "CU2/3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 79,
+    "number": 50
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 5,
+   "question": "Volframdan elektronning chiqish ishi 4,5 eV ga teng. Agar volframdan yasalgan katodga 5 eV energiyali fotonlar tushsa, fotoelektronlarning maksimal kinetik energiyasi (eV) qancha bo‘ladi?",
+   "options": [
+    "0,4",
+    "0,5",
+    "0,3",
+    "0,6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 60
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 14,
+   "question": "Ikki azot ioni berilgan. Birinchisi bitta, ikkinchisi ikkita elektron yo‘qotgan. Ular bir jinsli magnit maydonga induksiya chiziqlariga tik ravishda uchib kirishsa, birinchi va ikkinchi ionlar aylanish davrlari T1 va T2 orasidagi munosabat qanday bo‘ladi?",
+   "options": [
+    "2T1=T2",
+    "4T1=T2",
+    "T1=4T2",
+    "T1=2T2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 102,
+    "number": 40
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 19,
+   "question": "Elektroliz 4 soat davom etdi. Bunda katodda 16 g kumush ajralib chiqdi. Eritmadan qancha tok (A) o‘tkazilgan? Kumushning elektrokimyoviy ekvivalenti 1,118 mg/C.",
+   "options": [
+    "1/2",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 94,
+    "number": 20
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 20,
+   "question": "Akkumulyator 60 A·h zaryad to‘plagan. Bu necha kulon bo‘ladi?",
+   "options": [
+    "108000",
+    "54000",
+    "216000",
+    "27000"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 7
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 21,
+   "question": "Fotonning energiyasi hν yorug‘lik tezligiga yaqin tezlik bilan harakatlanayotgan elektronning kinetik energiyasiga teng. Elektronning to‘liq energiyasini fotonning energiyasiga nisbati qanday? Elektronning tinchlikdagi massasi m. c - yorug‘lik tezligi.",
+   "options": [
+    "1 + mc2/hν",
+    "1 + 2mc2/hν",
+    "0, 5 + mc2/hν",
+    "1/4 + mc2/hν"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 47
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 26,
+   "question": "R radiusli q zaryadga ega shar sirtidan R masofadagi nuqtada maydon potensiali ϕ edi. Bu sharga qo‘shimcha zaryad berildi. Natijada shar sirtidan 3R masofadagi maydon potensiali ham ϕ ni tashkil etdi. Qo‘shimcha berilgan zaryad midorini aniqlang.",
+   "options": [
+    "4q",
+    "2q",
+    "q",
+    "3q"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 75,
+    "number": 20
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 30,
+   "question": "50 Hz chastotali o‘zgaruvchan tok manbayiga induktivligi 25 mH bo‘lgan g‘altak ulangan. Agar zanjirdagi tokning maksimal qiymati 2 A bo‘lsa, zanjirdagi kuchlanishning maksimal qiymatini (V) aniqlang.",
+   "options": [
+    "2,5",
+    "2,5π",
+    "5",
+    "5π"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 106,
+    "number": 15
+   },
+   "variant": 1923942,
+   "file": "1923942.pdf"
+  },
+  {
+   "id": 2,
+   "question": "Elektroliz vaqtida eritmadan 3 A tok 2 soat davomida o‘tib turdi. Bu jarayonda katodda qancha (g) kumush ajralib chiqqan? Kumushning elektrokimyoviy ekvivalenti 1,118 mg/C.",
+   "options": [
+    "48",
+    "24",
+    "12",
+    "96"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 94,
+    "number": 19
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 4,
+   "question": "O‘zgaruvchan tok zanjirida reaktiv qarshilik 4 Ω, aktiv qarshilik 5 Ω, o‘zgaruvchan tok amplitudasi 2 √ 2 A. Tokning o‘rtacha quvvati (W) topilsin.",
+   "options": [
+    "12,5",
+    "20",
+    "40",
+    "39"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 6
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 7,
+   "question": "Quyidagi zanjirlarning qaysi biridan 7 V kuchlanish olish mumkin? Manbalarning ichki qarshiliklari nol ga teng. ε1 = 6 V, ε2 = 4 V, ε3 = 3 V",
+   "options": [
+    "ε1",
+    "ε1",
+    "ε1",
+    "ε1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 83,
+    "number": 16
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 8,
+   "question": "Kaliy uchun elektronlarning metalldan chiqish ishi 3, 5 · 10−19 J. Bu energiyaning eV birligidagi qiymati qanday?",
+   "options": [
+    "2,2",
+    "2,3",
+    "4",
+    "2,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 14
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 9,
+   "question": "Tinch holatda alfa-zarra va protonning to‘liq energiyalari nisbati Eα/Ep = 4 ga teng. Bu zarralar ∆ϕ potensiallar farqiga ega bo‘lgan elektr maydonda tezlatilgach, nisbat Eα/Ep = 3, 75 bo‘lib qoldi. Ikkinchi holda alfa-zarraning kinetik energiyasini tinchlikdagi energiyasiga nisbati topilsin.",
+   "options": [
+    "1/12",
+    "1/16",
+    "1/14",
+    "1/44"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 125,
+    "number": 65
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 10,
+   "question": "Zanjirdagi reaktiv qarshilik 6 Ω, aktiv qarshilik 8 Ω, o‘zgaruvchan tokning amplitudasi 12 √ 2 A. Zanjir uchlaridagi kuchlanishning eﬀektiv qiymati (V) topilsin.",
+   "options": [
+    "140",
+    "168",
+    "120",
+    "180"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 3
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 12,
+   "question": "Elektr zanjirdagi har bir qarshilik 4 Ωdan. A va B nuqtalar orasidagi umumiy qarshilikni (Ω) aniqlang. B A",
+   "options": [
+    "4/3",
+    "4",
+    "1",
+    "16/3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 87,
+    "number": 53
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 25,
+   "question": "Rasmda ikkita bir xil musbat nuqtaviy zaryadlar va ularning ekvipotensial sirtlari tasvirlangan. Har bir zaryadning alohida hosil qilayotgan qo‘shni sirtlarining potensiallari 3 V ga farq qiladi. L nuqta ikkala zaryaddan ham bir xil uzoqlikda joylashgan bo‘lsa, B va C nuqtalardagi potensiallarni taqqoslang. + + A B L C D E",
+   "options": [
+    "ϕB < ϕC",
+    "ϕB > ϕC",
+    "ϕB = 2ϕC",
+    "ϕB = ϕC"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 76,
+    "number": 29
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 29,
+   "question": "A neytral, B va C zaryadlangan mis sferalar. B sfera A sferaning ichida, ularning radiuslari uchun RA=2RB=2RC munosabat o‘rinli. Zaryadlari mos ravishda qA=0, qB=+18q, qC=−3q ga teng. Dastlab, B sferani A sferaga ichkaridan tekkizib olinsa, so‘ngra C sferani tashqaridan tekkizib olinsa jarayon oxirida A, B, C sferalarning zaryadi qanday bo‘ladi? B A C",
+   "options": [
+    "+7q, +4q, +4q",
+    "+10q, 0, +5q",
+    "+9q, +3q, +3q",
+    "+6q, +6q, +3q"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 80,
+    "number": 53
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 30,
+   "question": "Elektr zanjir A va B nuqtalari orqali tarmoqqa ulangan, undagi barcha qarshiliklar teng. Agar ampermetrning ko‘rsatishi 1 A, voltmetrning ko‘rsatishi 4 V bo‘lsa, zanjirdagi to‘la quvvatni (W) aniqlang. A B A V",
+   "options": [
+    "10",
+    "15",
+    "5",
+    "20"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 91,
+    "number": 86
+   },
+   "variant": 1924941,
+   "file": "1924941 (2).pdf"
+  },
+  {
+   "id": 2,
+   "question": "Elektroliz vaqtida eritmadan 3 A tok 2 soat davomida o‘tib turdi. Bu jarayonda katodda qancha (g) kumush ajralib chiqqan? Kumushning elektrokimyoviy ekvivalenti 1,118 mg/C.",
+   "options": [
+    "48",
+    "24",
+    "12",
+    "96"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 94,
+    "number": 19
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 4,
+   "question": "O‘zgaruvchan tok zanjirida reaktiv qarshilik 4 Ω, aktiv qarshilik 5 Ω, o‘zgaruvchan tok amplitudasi 2 √ 2 A. Tokning o‘rtacha quvvati (W) topilsin.",
+   "options": [
+    "12,5",
+    "20",
+    "40",
+    "39"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 6
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 7,
+   "question": "Quyidagi zanjirlarning qaysi biridan 7 V kuchlanish olish mumkin? Manbalarning ichki qarshiliklari nol ga teng. ε1 = 6 V, ε2 = 4 V, ε3 = 3 V",
+   "options": [
+    "ε1",
+    "ε1",
+    "ε1",
+    "ε1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 83,
+    "number": 16
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 8,
+   "question": "Kaliy uchun elektronlarning metalldan chiqish ishi 3, 5 · 10−19 J. Bu energiyaning eV birligidagi qiymati qanday?",
+   "options": [
+    "2,2",
+    "2,3",
+    "4",
+    "2,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 120,
+    "number": 14
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 9,
+   "question": "Tinch holatda alfa-zarra va protonning to‘liq energiyalari nisbati Eα/Ep = 4 ga teng. Bu zarralar ∆ϕ potensiallar farqiga ega bo‘lgan elektr maydonda tezlatilgach, nisbat Eα/Ep = 3, 75 bo‘lib qoldi. Ikkinchi holda alfa-zarraning kinetik energiyasini tinchlikdagi energiyasiga nisbati topilsin.",
+   "options": [
+    "1/12",
+    "1/16",
+    "1/14",
+    "1/44"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 125,
+    "number": 65
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 10,
+   "question": "Zanjirdagi reaktiv qarshilik 6 Ω, aktiv qarshilik 8 Ω, o‘zgaruvchan tokning amplitudasi 12 √ 2 A. Zanjir uchlaridagi kuchlanishning eﬀektiv qiymati (V) topilsin.",
+   "options": [
+    "140",
+    "168",
+    "120",
+    "180"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 3
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 12,
+   "question": "Elektr zanjirdagi har bir qarshilik 4 Ωdan. A va B nuqtalar orasidagi umumiy qarshilikni (Ω) aniqlang. B A",
+   "options": [
+    "4/3",
+    "4",
+    "1",
+    "16/3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 87,
+    "number": 53
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 25,
+   "question": "Rasmda ikkita bir xil musbat nuqtaviy zaryadlar va ularning ekvipotensial sirtlari tasvirlangan. Har bir zaryadning alohida hosil qilayotgan qo‘shni sirtlarining potensiallari 3 V ga farq qiladi. L nuqta ikkala zaryaddan ham bir xil uzoqlikda joylashgan bo‘lsa, B va C nuqtalardagi potensiallarni taqqoslang. + + A B L C D E",
+   "options": [
+    "ϕB < ϕC",
+    "ϕB > ϕC",
+    "ϕB = 2ϕC",
+    "ϕB = ϕC"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 76,
+    "number": 29
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 29,
+   "question": "A neytral, B va C zaryadlangan mis sferalar. B sfera A sferaning ichida, ularning radiuslari uchun RA=2RB=2RC munosabat o‘rinli. Zaryadlari mos ravishda qA=0, qB=+18q, qC=−3q ga teng. Dastlab, B sferani A sferaga ichkaridan tekkizib olinsa, so‘ngra C sferani tashqaridan tekkizib olinsa jarayon oxirida A, B, C sferalarning zaryadi qanday bo‘ladi? B A C",
+   "options": [
+    "+7q, +4q, +4q",
+    "+10q, 0, +5q",
+    "+9q, +3q, +3q",
+    "+6q, +6q, +3q"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 80,
+    "number": 53
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 30,
+   "question": "Elektr zanjir A va B nuqtalari orqali tarmoqqa ulangan, undagi barcha qarshiliklar teng. Agar ampermetrning ko‘rsatishi 1 A, voltmetrning ko‘rsatishi 4 V bo‘lsa, zanjirdagi to‘la quvvatni (W) aniqlang. A B A V",
+   "options": [
+    "10",
+    "15",
+    "5",
+    "20"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 91,
+    "number": 86
+   },
+   "variant": 1924941,
+   "file": "1924941.pdf"
+  },
+  {
+   "id": 1,
+   "question": "Akkumulyatorning EYuK 12 V, to‘plagan zaryadi 30 A·h. Akkumulyator qancha energiya (kJ) bera oladi? Akkumulyator FIK ni 100 % deb hisoblang.",
+   "options": [
+    "2376",
+    "1296",
+    "1944",
+    "1728"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 74,
+    "number": 8
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 9,
+   "question": "Berilgan ma’lumotlardan foydalanib zaryadlarning o‘zaro ta’sir potensial energiyalarini taqqoslang. 1) q 4q 2) 2q 2q 3) 3q 6q 2d d d",
+   "options": [
+    "W3 = W2 < W1",
+    "W1 = W2 < W3",
+    "W1 < W2 < W3",
+    "W1 < W2 = W3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 75,
+    "number": 24
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 11,
+   "question": "O‘zgaruvchan tok manbayiga sig‘imi 25 µF bo‘lgan kondensator ulangan. Agar manbadagi kuchlanish u = 100 cos(100πt) [V] qonun bilan o‘zgarsa, zanjirdagi tok qanday qonun bilan o‘zgarishini (mA) aniqlang.",
+   "options": [
+    "i = 250 cos(100πt)",
+    "i = 250π cos(100πt −π",
+    "i = 250π cos(100πt + π",
+    "i = −250 cos(100πt)"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 105,
+    "number": 12
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 15,
+   "question": "Elektrolit vannada Al3+ ionli eritma bor. Katodda 9 g alyuminiy (Al) ajralib chiqishi uchun, katodga kelib yopishib qolgan barcha ionlarning umumiy zaryadi (C) qancha bo‘lishi kerak? M(Al)=27 g/mol",
+   "options": [
+    "96500",
+    "144750",
+    "193000",
+    "48250"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 33
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 24,
+   "question": "O‘zgaruvchan tok manbayiga aktiv qarshilik, induktiv g‘altak va kondensator ketma-ket ulangan. Aktiv qarshilikdagi kuchlanish 2 V, kondensatordagi kuchlanish 6 V. Agar zanjirdagi tok tebranishlari kuchlanish tebranishlaridan faza bo‘yicha π 4 orqada bo‘lsa, induktiv g‘altakdagi kuchlanishni (V) aniqlang.",
+   "options": [
+    "8",
+    "4",
+    "6",
+    "10"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 108,
+    "number": 32
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 29,
+   "question": "Quyidagi zanjirlarning qaysi biridan 7 V kuchlanish olish mumkin? Manbalarning ichki qarshiliklari nol ga teng. ε1 = 6 V, ε2 = 4 V, ε3 = 3 V",
+   "options": [
+    "ε1",
+    "ε1",
+    "ε1",
+    "ε1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 83,
+    "number": 16
+   },
+   "variant": 1924942,
+   "file": "1924942.pdf"
+  },
+  {
+   "id": 4,
+   "question": "Har biridan 6 A dan tok o‘tayotgan 6 ta cheksiz uzun, ingichka, parallel o‘tkazgichlar tomoni 20 cm bo‘lgan muntazam oltiburchakning uchlari orqali o‘tadi. Barcha o‘tkazgichlardan teng uzoqlikda yotgan O nuqtadagi magnit maydon induksiyasini (µT) aniqlang. L J L J L J O",
+   "options": [
+    "6",
+    "12",
+    "6(",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 48
+   },
+   "variant": 1925912,
+   "file": "1925912.pdf"
+  },
+  {
+   "id": 9,
+   "question": "Sig‘imlari C1 = 3C2 = 6C3 bo‘lgan kondensatorlar o‘zgarmas kuchlanish manbayiga parallel ulanib to‘liq zaryadlandi. Bunda C3 sig‘imli kondensator q zaryad to‘plagan bo‘lsa, kalit K ikkinchi holatga o‘tkazilsa R qarshilikdan qancha zaryad oqib o‘tadi? ε C1 C2 C3 K R",
+   "options": [
+    "6q",
+    "10q",
+    "q",
+    "9q"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 6
+   },
+   "variant": 1925912,
+   "file": "1925912.pdf"
+  },
+  {
+   "id": 12,
+   "question": "Turli xil eritmalar quyilgan A va B elektrolit vannalar bir-biri bilan rasmda ko‘rsatilganidek ulangan. Agar ma’lum bir vaqtdan keyin A vannaning katodida 5 g modda ajralib chiqqani ma’lum bo‘lsa, bu vaqtda B vannaning katodida qancha massali (g) modda ajralib chiqqanini aniqlang. Ularning elektrokimyoviy ekvivalentlarining nisbati kA kB = 1 2 ga teng. + − A B",
+   "options": [
+    "5",
+    "2,5",
+    "10",
+    "12,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 95,
+    "number": 28
+   },
+   "variant": 1925912,
+   "file": "1925912.pdf"
+  },
+  {
+   "id": 15,
+   "question": "Agar ideal tebranish konturidagi C sig‘imli kondensatorga C sig‘imli kondensator parallel ulansa, konturning erkin elektromagnit tebranishlar davri qanday o‘zgaradi?",
+   "options": [
+    "√",
+    "√",
+    "2 marta kamayadi",
+    "2 marta ortadi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 107,
+    "number": 25
+   },
+   "variant": 1925912,
+   "file": "1925912.pdf"
+  },
+  {
+   "id": 16,
+   "question": "A va B nuqtalar orasidagi elektr sig‘im hisoblansin. C C 2C C C A B S D",
+   "options": [
+    "C/5",
+    "8C/9",
+    "9C/5",
+    "12C/7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 74,
+    "number": 11
+   },
+   "variant": 1925912,
+   "file": "1925912.pdf"
+  },
+  {
+   "id": 23,
+   "question": "Vodorod atomini ionlashtirish energiyasi E0. Uning asosiy holatidagi elektroni 3E0/4 energiyalik fotonni yutsa, qanday raqamli energetik sathga o‘tadi?",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 56
+   },
+   "variant": 1925912,
+   "file": "1925912.pdf"
+  },
+  {
+   "id": 6,
+   "question": "Rasmda musbat nuqtaviy zaryad va uning ekvipotensial sirtlari tasvirlangan. Agar qo‘shni sirtlarning potensiallari 3 V ga farq qilsa, r2 ni (mm) toping. ϕ1=18 V, r1 = 1 cm ga teng. r1 r2 r3 r4 r5",
+   "options": [
+    "20",
+    "12",
+    "15",
+    "18"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 75,
+    "number": 22
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  },
+  {
+   "id": 7,
+   "question": "Birinchi foton vodorod atomidagi elektronning 8-energetik sathdan 7-sathga o‘tishida nurlangan. Ikkinchi foton elektronning 8- va 6-energetik sathlar orasidagi o‘tishida hosil bo‘lgan. Ikkinchi fotonning impulsi p bo‘lsa, birinchi fotonning energiyasi qanday? c - yorug‘lik tezligi.",
+   "options": [
+    "5pc",
+    "27pc",
+    "49pc",
+    "135pc"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 126,
+    "number": 76
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  },
+  {
+   "id": 10,
+   "question": "Sig‘imlari C1 = 3C2 = 6C3 bo‘lgan kondensatorlar o‘zgarmas kuchlanish manbayiga ketma-ket ulanib to‘liq zaryadlandi. Bunda C3 sig‘imli kondensator q zaryad to‘plagan bo‘lsa, kalit K ikkinchi holatga o‘tkazilsa R qarshilikdan qancha zaryad oqib o‘tadi? ε C1 C2 C3 K R",
+   "options": [
+    "q",
+    "10q",
+    "9q",
+    "3q"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 5
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  },
+  {
+   "id": 13,
+   "question": "Har biridan 6 A dan tok o‘tayotgan 6 ta cheksiz uzun, ingichka, parallel o‘tkazgichlar tomoni 20 cm bo‘lgan muntazam oltiburchakning uchlari orqali o‘tadi. Barcha o‘tkazgichlardan teng uzoqlikda yotgan O nuqtadagi magnit maydon induksiyasini (µT) aniqlang. J L L L J J O J L L L J J",
+   "options": [
+    "12(",
+    "0",
+    "6",
+    "24"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 103,
+    "number": 47
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  },
+  {
+   "id": 18,
+   "question": "Suv ikkita bir xil spiral bilan isitildi. Spirallar dastlab o‘zgarmas kuchlanish manbayiga t vaqt davomida parallel, keyin xuddi shuncha vaqt ketma-ket ulandi. Agar dastlabki t vaqtda suvning temperaturasi 10 ◦C ga ortgan bo‘lsa, 2t umumiy vaqtda qanchaga (◦C) ortgan?",
+   "options": [
+    "15",
+    "12,5",
+    "20",
+    "17,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 86,
+    "number": 49
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  },
+  {
+   "id": 20,
+   "question": "Ikki parallel, cheksiz uzun o‘tkazgichlardan bir tomonga tok oqmoqda. A nuqtadagi umumiy magnit induksiya qanday yo‘nalgan? A B C D F L L",
+   "options": [
+    "yuqoriga",
+    "qog‘oz tekisligidan bizga qarab",
+    "pastga",
+    "bizdan qog‘oz tekisligiga qarab"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 97,
+    "number": 1
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  },
+  {
+   "id": 26,
+   "question": "Vakuumli diod to‘yingan holatda ishlamoqda. Agar unga ketma-ket ulangan ampermetr 32 µA ni ko‘rsatayotgan bo‘lsa, katoddan har 5 sekundda nechta elektron ajralib chiqayotganini aniqlang.",
+   "options": [
+    "1014",
+    "2·1015",
+    "1015",
+    "5·1014"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 93,
+    "number": 11
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  },
+  {
+   "id": 27,
+   "question": "Ikkita vodorod atomi berilgan, ulardagi elektronlarning impuls momentlari nisbati quyidagicha: 2M1 = M2. Ularning energiyalari E1 va E2 qanday munosabatda?",
+   "options": [
+    "2E1 = E2",
+    "E1 = 4E2",
+    "E1 = 2E2",
+    "4E1 = E2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 121,
+    "number": 28
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  },
+  {
+   "id": 28,
+   "question": "O‘zgaruvchan tok zanjirida kuchlanish u = 4 √ 2 sin(5t + 0, 1) [V] qonun bo‘yicha o‘zgaradi. Unga ulangan qarshiligi 2 Ωbo‘lgan rezistordagi tok kuchi qanday qonun bilan (A) o‘zgaradi?",
+   "options": [
+    "i = 20",
+    "i = 2 sin(5t + 0, 1)",
+    "i = 2 cos(5t + 0, 1)",
+    "i = 2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 105,
+    "number": 8
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  },
+  {
+   "id": 30,
+   "question": "Elektr zanjir A va B nuqtalari orqali tarmoqqa ulangan, undagi barcha qarshiliklar teng. Agar ampermetrning ko‘rsatishi 1 A, zanjirdagi to‘la quvvat 15 W bo‘lsa, voltmetrning ko‘rsatishini (V) aniqlang. A B A V",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 91,
+    "number": 87
+   },
+   "variant": 1928864,
+   "file": "1928864.pdf"
+  }
+ ]
+}

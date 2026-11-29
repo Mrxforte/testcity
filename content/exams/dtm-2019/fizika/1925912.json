@@ -1,0 +1,612 @@
+{
+ "file": "1925912.pdf",
+ "subject": "fizika",
+ "subject_title": "Fizika",
+ "variant": 1925912,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "32 kg massali yuk 400 N kuch bilan 42 m balandlikka ko‘tarilgan. Yuqori nuqtada yukning kinetik energiyasi (J) nimaga teng? g=10 m/s2",
+   "options": [
+    "3080",
+    "2840",
+    "3270",
+    "3360"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 33,
+    "number": 8
+   }
+  },
+  {
+   "id": 2,
+   "question": "Tinchlikdagi uzunligi 1,2 m bo‘lgan jism 0,6c tezlik bilan harakatlansa, uning uzunligi qanchaga (cm) o‘zgaradi? c −yorug‘likning vakuumdagi tezligi.",
+   "options": [
+    "24 ga ortadi",
+    "30 ga ortadi",
+    "30 ga kamayadi",
+    "24 ga kamayadi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 111,
+    "number": 32
+   }
+  },
+  {
+   "id": 3,
+   "question": "Optik kuchi 12 dptr bo‘lgan yig‘uvchi linza berilgan. Linza yordamida dastlab buyumning 8 marta kichiklashgan, keyin buyumni surib, 8 marta kattalashgan haqiqiy tasvirlari hosil qilindi. Buyum qanchaga surilganini (m) aniqlang.",
+   "options": [
+    "11/16",
+    "21/32",
+    "21/16",
+    "21/9"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 119,
+    "number": 42
+   }
+  },
+  {
+   "id": 4,
+   "question": "Har biridan 6 A dan tok o‘tayotgan 6 ta cheksiz uzun, ingichka, parallel o‘tkazgichlar tomoni 20 cm bo‘lgan muntazam oltiburchakning uchlari orqali o‘tadi. Barcha o‘tkazgichlardan teng uzoqlikda yotgan O nuqtadagi magnit maydon induksiyasini (µT) aniqlang. L J L J L J O",
+   "options": [
+    "6",
+    "12",
+    "6(",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 48
+   }
+  },
+  {
+   "id": 5,
+   "question": "80 kg massali odam ko‘ldan suzib o‘tish uchun sol yasamoqchi. Agar solning qalinligi 20 cm bo‘lsa, uning yuzasi (m2) kamida qancha bo‘lishi kerak? Sol tayyorlanadigan yog‘ochning zichligi 600 kg/m3, ρsuv=1000 kg/m3",
+   "options": [
+    "1",
+    "1,4",
+    "0,8",
+    "1,2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 47,
+    "number": 29
+   }
+  },
+  {
+   "id": 6,
+   "question": "Vodorod atomining tinchlikdagi energiyasini toping. M(H) = 1 g/mol, NA = 6 · 1023 mol−1",
+   "options": [
+    "9375 MeV",
+    "9, 375 MeV",
+    "937, 5 MeV",
+    "93, 75 MeV"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 113,
+    "number": 49
+   }
+  },
+  {
+   "id": 7,
+   "question": "Ideal gaz p1 bosimdan p2 bosimga dastlab A →B, keyin A →C ko‘rinishda o‘tkazildi. Agar p2/p1=4 bo‘lsa, B va C nuqtadagi hajmlar nisbati VB/VC ni aniqlang. T p A C B p2 p1",
+   "options": [
+    "1/2",
+    "1/4",
+    "2",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "molekulyar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 56,
+    "number": 54
+   }
+  },
+  {
+   "id": 8,
+   "question": "Ideal gazga (bir atomli) izobarik ravishda 240 kJ issiqlik miqdori berildi. Uning ichki energiyasi (kJ) qanchaga o‘zgargan?",
+   "options": [
+    "144",
+    "168",
+    "96",
+    "120"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 64,
+    "number": 5
+   }
+  },
+  {
+   "id": 9,
+   "question": "Sig‘imlari C1 = 3C2 = 6C3 bo‘lgan kondensatorlar o‘zgarmas kuchlanish manbayiga parallel ulanib to‘liq zaryadlandi. Bunda C3 sig‘imli kondensator q zaryad to‘plagan bo‘lsa, kalit K ikkinchi holatga o‘tkazilsa R qarshilikdan qancha zaryad oqib o‘tadi? ε C1 C2 C3 K R",
+   "options": [
+    "6q",
+    "10q",
+    "q",
+    "9q"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 73,
+    "number": 6
+   }
+  },
+  {
+   "id": 10,
+   "question": "Uzunligi 2,5 m bo‘lgan vaznsiz ipning bir uchiga osilgan sharcha 5 cm amplituda bilan tebranmoqda. Sharchaning maksimal tezligini (cm/s) aniqlang. g=10 m/s2",
+   "options": [
+    "2,5",
+    "7,5",
+    "5",
+    "10"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 43,
+    "number": 30
+   }
+  },
+  {
+   "id": 11,
+   "question": "Quyidagi reaksiyadagi noma’lum X zarrani aniqlang. X + 12 6 C ⇒4 2He + 1 0n + 34 17Cl",
+   "options": [
+    "27",
+    "91",
+    "34",
+    "12"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 121,
+    "number": 25
+   }
+  },
+  {
+   "id": 12,
+   "question": "Turli xil eritmalar quyilgan A va B elektrolit vannalar bir-biri bilan rasmda ko‘rsatilganidek ulangan. Agar ma’lum bir vaqtdan keyin A vannaning katodida 5 g modda ajralib chiqqani ma’lum bo‘lsa, bu vaqtda B vannaning katodida qancha massali (g) modda ajralib chiqqanini aniqlang. Ularning elektrokimyoviy ekvivalentlarining nisbati kA kB = 1 2 ga teng. + − A B",
+   "options": [
+    "5",
+    "2,5",
+    "10",
+    "12,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 95,
+    "number": 28
+   }
+  },
+  {
+   "id": 13,
+   "question": "Ideal gaz (bir atomli) ustida avval izobarik, keyin izotermik jarayon amalga oshirildi. Bu ikki jarayonda gazga 84 kJ issiqlik miqdori berildi. Agar ikkinchi jarayonda gaz 24 kJ ish bajargan bo‘lsa, gazning birinchi jarayonda qancha ish (kJ) bajarganini aniqlang.",
+   "options": [
+    "25",
+    "50",
+    "24",
+    "36"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 72,
+    "number": 64
+   }
+  },
+  {
+   "id": 14,
+   "question": "Og‘irlik kuchi P bo‘lgan jism gorizontga nisbatan 30◦qiyalatib E kinetik energiya bilan otildi. U qanday maksimal balandlikka ko‘tariladi?",
+   "options": [
+    "E",
+    "E",
+    "E",
+    "3E"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 39,
+    "number": 58
+   }
+  },
+  {
+   "id": 15,
+   "question": "Agar ideal tebranish konturidagi C sig‘imli kondensatorga C sig‘imli kondensator parallel ulansa, konturning erkin elektromagnit tebranishlar davri qanday o‘zgaradi?",
+   "options": [
+    "√",
+    "√",
+    "2 marta kamayadi",
+    "2 marta ortadi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 107,
+    "number": 25
+   }
+  },
+  {
+   "id": 16,
+   "question": "A va B nuqtalar orasidagi elektr sig‘im hisoblansin. C C 2C C C A B S D",
+   "options": [
+    "C/5",
+    "8C/9",
+    "9C/5",
+    "12C/7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 74,
+    "number": 11
+   }
+  },
+  {
+   "id": 17,
+   "question": "Sovun eritmasining (σ=0,04 N/m) pardasi tortilgan to‘g‘ri to‘rtburchak shaklidagi ramkaning AB tomoni qo‘zg‘aluvchan. Uni o‘ng tomonga 8 cm ga surish uchun 1,28 mJ ish bajarildi. AB ning uzunligini (cm) aniqlang. B A",
+   "options": [
+    "30",
+    "40",
+    "20",
+    "10"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 62,
+    "number": 43
+   }
+  },
+  {
+   "id": 18,
+   "question": "Odamning tezligi v, ko‘zguning tezligi 2v, ular bir-biriga qarab harakatlanmoqda. Ko‘zgudagi tasvir odamga qanday tezlik (m/s) bilan yaqinlashadi? (tezliklar yerga nisbatan berilgan)",
+   "options": [
+    "6v",
+    "5v",
+    "3v",
+    "4v"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 116,
+    "number": 20
+   }
+  },
+  {
+   "id": 19,
+   "question": "Protonning tezligi x o‘qi bo‘ylab yo‘nalgan bo‘lsa, Lorens kuchi z o‘qiga qarshi yo‘nalishi uchun magnit maydon induksiyasi qanday yo‘nalgan bo‘lishi kerak?",
+   "options": [
+    "y o‘qi bo‘ylab",
+    "x o‘qi bo‘ylab",
+    "y o‘qiga qarshi",
+    "z o‘qiga qarshi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "magnit",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 98,
+    "number": 11
+   }
+  },
+  {
+   "id": 20,
+   "question": "Jismning (2-6) s vaqt intervalidagi yo‘lini (m) toping. t,s v,m/s -8",
+   "options": [
+    "32",
+    "24",
+    "16",
+    "0"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 11,
+    "number": 44
+   }
+  },
+  {
+   "id": 21,
+   "question": "B va C sistemalar yordamida massalari 2 kg dan bo‘lgan yuklar h =2 m balandlikka tekis ko‘tarildi. Yukning bunday ko‘tarilishida B sistemada bajarilgan ishning C sistemada bajarilgan ishga nisbatini aniqlang (bloklar vaznini inobatga olmang). h B C",
+   "options": [
+    "3/4",
+    "1/2",
+    "2",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 32,
+    "number": 1
+   }
+  },
+  {
+   "id": 22,
+   "question": "Tezligi 0,2c bo‘lgan zarra va foton bir-biridan uzoqlashmoqda. Ularning nisbiy tezligi qanday? c - yorug‘lik tezligi.",
+   "options": [
+    "1, 2c",
+    "0, 8c",
+    "0, 2c",
+    "c"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "optika",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 4
+   }
+  },
+  {
+   "id": 23,
+   "question": "Vodorod atomini ionlashtirish energiyasi E0. Uning asosiy holatidagi elektroni 3E0/4 energiyalik fotonni yutsa, qanday raqamli energetik sathga o‘tadi?",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 124,
+    "number": 56
+   }
+  },
+  {
+   "id": 24,
+   "question": "Qavariq ko‘prikning yuqori nuqtasidan doimiy tezlik bilan o‘tayotgan 1 t massali mashinaning og‘irligi 8 kN ga teng. Unga ta’sir qilayotgan natijaviy kuch (kN) qanday? g=10 m/s2.",
+   "options": [
+    "18",
+    "8",
+    "10",
+    "2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 24,
+    "number": 33
+   }
+  },
+  {
+   "id": 25,
+   "question": "Bir jinsli M massali sterjen rasmda ko‘rsatilganidek m=3,2 kg massali yuk bilan muvozanatga keltirilgan. M massani (kg) aniqlang. Blokning massasini e’tiborga olmang. m M",
+   "options": [
+    "1,6",
+    "2,56",
+    "3,5",
+    "4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 26,
+    "number": 51
+   }
+  },
+  {
+   "id": 26,
+   "question": "Quyida moddiy nuqtaning tezlik graﬁgi berilgan. Moddiy nuqta harakatlanish vaqtining birinchi yarmida bosib o‘tgan yo‘lining ikkinchi yarmida bosib o‘tgan yo‘liga nisbatini aniqlang. t,s v,m/s",
+   "options": [
+    "3/5",
+    "2/3",
+    "5/3",
+    "3/2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 12,
+    "number": 48
+   }
+  },
+  {
+   "id": 27,
+   "question": "Zanjirga ulangan 1-ampermetr 6 A ni ko‘rsatayotgan bo‘lsa, 2-ampermetr ko‘rsatishini (A) aniqlang. R 2R R A2 A1 − +",
+   "options": [
+    "2,4",
+    "3,6",
+    "3,4",
+    "2,6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "magnit",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 85,
+    "number": 43
+   }
+  },
+  {
+   "id": 28,
+   "question": "Ideal gaz (bir atomli) T1 temperaturadan T2 temperaturaga dastlab A →B, keyin A →C ko‘rinishda o‘tkazildi. Agar A →B jarayonda gazga 120 kJ issiqlik miqdori berilgan bo‘lsa, A →C jarayonda gazga berilgan issiqlik miqdorini (kJ) aniqlang. T V A B C T1 T2",
+   "options": [
+    "72",
+    "48",
+    "200",
+    "100"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "atom",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 68,
+    "number": 41
+   }
+  },
+  {
+   "id": 29,
+   "question": "Avtomobilning dastlabki tezligi 10 m/s, oxirgisi 2 m/s. Agar tezlanish −2 m/s2 bo‘lsa, tezlikning bunday o‘zgarishi qanday yo‘lda (m) amalga oshdi?",
+   "options": [
+    "32",
+    "18",
+    "26",
+    "24"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 7,
+    "number": 3
+   }
+  },
+  {
+   "id": 30,
+   "question": "1 kg massali jism gorizontga nisbatan 37◦ burchak ostida pastga yo‘nalgan 10 N kuch bilan gorizontal sirtda itarib ketilmoqda. Agar jism va sirt orasidagi ishqalanish koeﬃtsiyenti 0,2 bo‘lsa, jismning tezlanishini (m/s2) aniqlang. g=10 m/s2, sin 37◦=0,6",
+   "options": [
+    "2,4",
+    "4,8",
+    "6",
+    "3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "mexanika",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 32,
+    "number": 84
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

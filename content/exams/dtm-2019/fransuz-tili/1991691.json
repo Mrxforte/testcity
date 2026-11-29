@@ -1,0 +1,612 @@
+{
+ "file": "1991691.pdf",
+ "subject": "fransuz-tili",
+ "subject_title": "Fransuz tili",
+ "variant": 1991691,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Choisissez le mot convenable. Notre gardienne est tr`es . . . .",
+   "options": [
+    "charmant",
+    "serviable",
+    "sombre",
+    "agressif"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 44,
+    "number": 29
+   }
+  },
+  {
+   "id": 2,
+   "question": "Choisissez le subjonctif. Il est m´econtent . . . .",
+   "options": [
+    "que vous n’allez pas chez lui",
+    "que vous vous occupez du m´enage",
+    "que vous refusiez sa proposition",
+    "que nous ne faisons pas vite ce travail"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 3
+   }
+  },
+  {
+   "id": 3,
+   "question": "Choisissez la variante correcte. Chez . . . r´eunissez-vous?",
+   "options": [
+    "qui",
+    "que",
+    "quand",
+    "o`u"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 36,
+    "number": 37
+   }
+  },
+  {
+   "id": 4,
+   "question": "Choisissez le temps qui convient. Si Papa ´ecrivait plus clairement, je . . . copier et sauvegarder tous ses textes.",
+   "options": [
+    "aurai pu",
+    "pourrais",
+    "pouvais",
+    "pourrai"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 39,
+    "number": 19
+   }
+  },
+  {
+   "id": 5,
+   "question": "Choisissez la variante correcte. −Est-ce ton cartable? −Oui, passe-. . .!",
+   "options": [
+    "la leur",
+    "la moi",
+    "le moi",
+    "la lui"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 17,
+    "number": 10
+   }
+  },
+  {
+   "id": 6,
+   "question": "Choisissez le futur simple. Nous vous . . . nos parents.",
+   "options": [
+    "pr´esenterons",
+    "pr´esentons",
+    "pr´esenterez",
+    "pr´esenterions"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 28,
+    "number": 18
+   }
+  },
+  {
+   "id": 7,
+   "question": "Trouvez le nom qui diﬀ`ere d’apr`es le genre.",
+   "options": [
+    "tigre",
+    "singe",
+    "lion",
+    "girafe"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 55
+   }
+  },
+  {
+   "id": 8,
+   "question": "Choisissez la variante correcte. Je fais . . . vaisselle.",
+   "options": [
+    "une",
+    "le",
+    "un",
+    "la"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 8,
+    "number": 21
+   }
+  },
+  {
+   "id": 9,
+   "question": "Choisissez la variante correcte. En analysant . . . photos, on ´etablira un portrait.",
+   "options": [
+    "ces",
+    "ceux",
+    "cette",
+    "celle"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 10,
+    "number": 4
+   }
+  },
+  {
+   "id": 10,
+   "question": "Choisissez la variante correcte. Isabelle est (doux) de toutes.",
+   "options": [
+    "plus doux",
+    "moins douce",
+    "la plus douce",
+    "plus douce"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 12,
+    "number": 1
+   }
+  },
+  {
+   "id": 11,
+   "question": "Mettez `a la forme active. La chapelle Sixtine a ´et´e peinte par Michel-Ange.",
+   "options": [
+    "Michel-Ange peint la chapelle Sixtine.",
+    "Michel-Ange a peint la chapelle Sixtine.",
+    "Michel-Ange a peinte la chapelle Sixtine.",
+    "Michel-Ange avait peint la chapelle Sixtine."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 27,
+    "number": 65
+   }
+  },
+  {
+   "id": 12,
+   "question": "Choisissez la forme correcte du verbe. Les renseignements qu’on vous . . . vous seront utiles.",
+   "options": [
+    "avez fourni",
+    "a fournis",
+    "avez fournis",
+    "a fourni"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 30,
+    "number": 37
+   }
+  },
+  {
+   "id": 13,
+   "question": "Choisissez la variante correcte. Il ´etudie les coutumes du pays . . . il doit passer quelques ann´ees.",
+   "options": [
+    "que",
+    "o`u",
+    "qui",
+    "dont"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 20,
+    "number": 5
+   }
+  },
+  {
+   "id": 14,
+   "question": "Choisissez la variante correcte. J’ai mis mon livre sur la table autour . . . se trouvent mes amis.",
+   "options": [
+    "dont",
+    "auquel",
+    "de laquelle",
+    "`a laquelle"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 23,
+    "number": 64
+   }
+  },
+  {
+   "id": 15,
+   "question": "Tournez le discours direct en discours indirect. Mon p`ere m’a demand´e: «D’o`u vient ton fr`ere?» Il m’a demand´e . . .",
+   "options": [
+    "d’o`u mon fr`ere est venu.",
+    "d’o`u mon fr`ere vient.",
+    "d’o`u mon fr`ere venait.",
+    "d’o`u mon fr`ere viendra."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 42,
+    "number": 30
+   }
+  },
+  {
+   "id": 16,
+   "question": "Remplacez la pr´eposition «`a» et le pronom personnel par le pronom possessif convenable. Ce jardin est `a eux.",
+   "options": [
+    "Ce jardin est le mien.",
+    "Ce jardin est le tien.",
+    "Ce jardin est le leur.",
+    "Ce jardin est le nˆotre."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 16,
+    "number": 24
+   }
+  },
+  {
+   "id": 17,
+   "question": "Choisissez la variante correcte. Le garcon est tomb´e . . . l’escalier quatre `a quatre.",
+   "options": [
+    "descandante",
+    "descendant",
+    "en descendant",
+    "descendre"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 25,
+    "number": 33
+   }
+  },
+  {
+   "id": 18,
+   "question": "Choisissez la variante correcte. De tous ces livres, . . . seront encore lus dans cent ans?",
+   "options": [
+    "lesquels",
+    "lesquelles",
+    "lequel",
+    "laquelle"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 34,
+    "number": 2
+   }
+  },
+  {
+   "id": 19,
+   "question": "Choisissez la phrase qui correspond au texte.",
+   "options": [
+    "La France compte aujourd’hui cinq centrales",
+    "La France a choisi l’´energie nucl´eaire pour",
+    "En mille neuf cent soixante la France a choisi",
+    "Les ´ecologistes n’´etaient pas contre `a"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 56,
+    "number": 61
+   }
+  },
+  {
+   "id": 20,
+   "question": "Choisissez la question `a laquelle il n’y a pas de r´eponse dans le texte.",
+   "options": [
+    "Quel est le pourcentage des Fran¸cais qui",
+    "Combien de sites fournissent 78% de la",
+    "Quand la France a choisi l’´energie nucl´eaire?",
+    "Combien de centres des ´energies"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 56,
+    "number": 62
+   }
+  },
+  {
+   "id": 21,
+   "question": "A quoi sert le nucl´eaire?",
+   "options": [
+    "Il sert `a ´etablir l’ordre sur les prix d’uranium.",
+    "Il sert `a avoir des prix de l’´energie constants.",
+    "Il sert `a d´evelopper le terrorisme.",
+    "Il sert `a cesser d’augmenter le prix du coton."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 56,
+    "number": 63
+   }
+  },
+  {
+   "id": 22,
+   "question": "Choisissez la suite correcte. La plupart des Fran¸cais souhaitent que . . . .",
+   "options": [
+    "la proportion d’´energie nucl´eaire se diminue",
+    "l’´energie nucl´eaire remplace l’hydro´electricit´e",
+    "la proportion d’´energie nucl´eaire s’augmente",
+    "on abolie l’´energie nucl´eaire en France"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 56,
+    "number": 64
+   }
+  },
+  {
+   "id": 23,
+   "question": "En quelle saison a eu lieu la premi`ere s´eance?",
+   "options": [
+    "en automne",
+    "au printemps",
+    "en ´et´e",
+    "en hiver"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 141
+   }
+  },
+  {
+   "id": 24,
+   "question": "Choisissez la phrase qui correspond bien au sens du texte.",
+   "options": [
+    "Le prix des places avait ´et´e ﬁx´e `a deux francs",
+    "La veille au soir, avait eu lieu une r´ep´etition",
+    "Les membres de la presse n’ont pas ´et´e",
+    "Le prix des places avait ´et´e ﬁx´e `a un franc"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 142
+   }
+  },
+  {
+   "id": 25,
+   "question": "Qui sont-ils les fr`eres Lumi`eres?",
+   "options": [
+    "Les inventeurs du th´eˆatre",
+    "Les c´el`ebres acteurs fran¸cais",
+    "Les inventeurs de la cin´ematographie",
+    "Les metteurs en sc`ene espagnols"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 143
+   }
+  },
+  {
+   "id": 26,
+   "question": "Choisissez la phrase qui ne correspond pas au sens du texte.",
+   "options": [
+    "La premi`ere s´eance publique payante de",
+    "La premi`ere s´eance publique payante de",
+    "Toute l’animation de la rue apparaissait sur",
+    "Le prix des places avait ´et´e ﬁx´e `a un franc."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 144
+   }
+  },
+  {
+   "id": 27,
+   "question": "Choisissez la question `a laquelle il n’y a pas de r´eponse dans le texte.",
+   "options": [
+    "Comment doit ˆetre appris l’hymne national?",
+    "Qu’est-ce que la loi de l’Assembl´ee nationale",
+    "Quand et o`u est n´e Pr´evert?",
+    "Qu’est-ce que l’Assembl´ee nationale a rendu"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 61
+   }
+  },
+  {
+   "id": 28,
+   "question": "Choisissez la phrase qui correspond bien au texte.",
+   "options": [
+    "L’´ecole a un rˆole essentiel dans la",
+    "La Marseillaise a ´et´e cr´e´ee en 1782 par",
+    "Rouget de Lisle ´etait un grand homme",
+    "La loi exige de mettre les enfants en rang par"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 112,
+    "number": 62
+   }
+  },
+  {
+   "id": 29,
+   "question": "Choisissez la suite correcte. Les paroles de \"La Marseillaise\" sont . . . .",
+   "options": [
+    "combatives",
+    "traumatis´ees",
+    "faciles `a comprendre",
+    "comiques"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 63
+   }
+  },
+  {
+   "id": 30,
+   "question": "Choisissez la suite correcte de la derni`ere phrase d’apr`es le sens du texte. La loi impose seulement . . . .",
+   "options": [
+    "que les cours comprennent l’enseignement de",
+    "que les cours comprennent l’enseignement de",
+    "que les cours comprennent l’enseignement de",
+    "que les cours comprennent l’enseignement"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fransuz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 109,
+    "number": 64
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

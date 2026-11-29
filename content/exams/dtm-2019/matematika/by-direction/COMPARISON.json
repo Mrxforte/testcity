@@ -1,0 +1,51 @@
+{
+ "subject": "matematika",
+ "direction": "COMPARISON",
+ "count": 2,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Ikki natural sonning EKUKi va EKUBi mos ravishda 420 va 35 ga teng bo‘lsa, ularning ko‘paytmasi 352 dan necha marta katta?",
+   "options": [
+    "16",
+    "12",
+    "15",
+    "10"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "sonlar",
+   "direction": "COMPARISON",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 26
+   },
+   "variant": 1911942,
+   "file": "1911942.pdf"
+  },
+  {
+   "id": 19,
+   "question": "Agar charxpalak 5 minutda 233 4 marta aylansa, u 12 minutda necha marta aylanadi?",
+   "options": [
+    "53",
+    "61",
+    "541",
+    "57"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "matematika",
+   "topic": "geometriya",
+   "direction": "COMPARISON",
+   "answer_missing": true,
+   "source": {
+    "page": 17,
+    "number": 15
+   },
+   "variant": 1911942,
+   "file": "1911942.pdf"
+  }
+ ]
+}

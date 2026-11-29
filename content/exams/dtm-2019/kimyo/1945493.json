@@ -1,0 +1,612 @@
+{
+ "file": "1945493.pdf",
+ "subject": "kimyo",
+ "subject_title": "Kimyo",
+ "variant": 1945493,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Tarkibi alangani sariq rangga bo‘yaydigan aktiv metall kationidan va kumush ioni bilan sariq cho‘kma hosil qiladigan aniondan iborat tuzning molar massasini (g/mol) toping.",
+   "options": [
+    "212",
+    "310",
+    "164",
+    "149"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "elektroliz",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 46,
+    "number": 11
+   }
+  },
+  {
+   "id": 2,
+   "question": "Mis (I)-oksid va mis (I)-sulﬁdlar aralashmasi o‘zaro ta’sirlashganda tarkibida 0,8 mol Cu va 3,2 g S atomlari tutgan qattiq qoldiq olindi. Reaksiyada ajralgan gaz hajmini (l, n.sh.) aniqlang.",
+   "options": [
+    "3,36",
+    "1,12",
+    "2,24",
+    "4,48"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 80,
+    "number": 35
+   }
+  },
+  {
+   "id": 3,
+   "question": "Kaliy permanganatning neytral eritmasi orqali eten va propen aralashmasi o‘tkazilganda 1,74 g cho‘kma olindi. Hosil bo‘lgan spirtlar toza holda ajratib olindi va 1,15 g Na bilan ishlandi. Reaksiyada ajralgan vodorod hajmini (l, n.sh.) aniqlang.",
+   "options": [
+    "0,56",
+    "0,672",
+    "0,112",
+    "0,336"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 106,
+    "number": 44
+   }
+  },
+  {
+   "id": 4,
+   "question": "2,3,3-trimetil-2-xlorbutanga natriy gidroksidning spirtdagi eritmasi bilan ta’sirlashishidan olingan mahsulotga dastlab vodorod bromid, so‘ngra natriy metali ta’sir ettirildi. Oxirgi moddaning nomini aniqlang.",
+   "options": [
+    "2,2,3,3-tetrametilgeksan",
+    "2,2,3,3,5,5-geksametilgeksan",
+    "2,3,3-trimetilbuten-1",
+    "2,2,3,3,4,4,5,5-oktametilgeksan"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 90,
+    "number": 56
+   }
+  },
+  {
+   "id": 5,
+   "question": "X−2, Y +3, Z0 zarrachalari ikkitadan elektron chiqarsa, qanday zarracha holiga o‘tadi?",
+   "options": [
+    "−4; +5; +2",
+    "0; +5; +2",
+    "0; +1; −2",
+    "−4; +1; −2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 57,
+    "number": 45
+   }
+  },
+  {
+   "id": 6,
+   "question": "Qaysi zarrachalar tarkibidagi elektronlar farqi 2 ga teng?",
+   "options": [
+    "S0 va Cl−",
+    "Ca+2 va Cl+5",
+    "N−3 va P −3",
+    "Al+3 va N−3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 14,
+    "number": 3
+   }
+  },
+  {
+   "id": 7,
+   "question": "Quyidagi o‘zgarishlar asosida uglerod tutgan X va kremniy tutgan Y moddalarning molar massalari (g/mol) yig‘indisini toping. 1 mol K2O CO2 −−−→. . . CO2/H2O −−−−−−→X SiO2(1 mol),t◦ −−−−−−−−−→ . . . HCl −−−→. . . Ba(OH)2(1 mol),t◦ −−−−−−−−−−−−→Y",
+   "options": [
+    "270",
+    "313",
+    "194",
+    "260"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 68,
+    "number": 22
+   }
+  },
+  {
+   "id": 8,
+   "question": "Qizdirilgan mis (II)-oksidi ustidan 44,8 l (n.sh.) ammiak gazi o‘tkazildi. Olingan gazlar aralashmasi (n.sh.) HCl eritmasidan o‘tkazilganda 5,6 l (n.sh.) gaz kislota eritmasiga yutilmay qoldi. Ammiakning qancha qismi CuO bilan ta’sirlashgan?",
+   "options": [
+    "1/4",
+    "2/3",
+    "1/3",
+    "3/4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 70,
+    "number": 4
+   }
+  },
+  {
+   "id": 9,
+   "question": "Poliizopren molekular massasi 13600 ga teng bo‘lsa, polimer tarkibida necha dona gibrid orbitallar mavjudligini aniqlang.",
+   "options": [
+    "7200",
+    "4500",
+    "3600",
+    "5400"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 123,
+    "number": 25
+   }
+  },
+  {
+   "id": 10,
+   "question": "Quyidagi o‘zgarishlar asosida hosil bo‘lgan X va Y organik moddalarning molar massalari (g/mol) yig‘indisini toping. Siklogeksan t,p,kat −−−−→ −3H2 A(1 mol) (1mol)HNO3/H2SO4(kons) −−−−−−−−−−−−−−−−−→X 3Zn+6HCl −−−−−−−→ . . . HBr −−−→. . . NaOH −−−−→Y",
+   "options": [
+    "224",
+    "267",
+    "297",
+    "216"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 94,
+    "number": 94
+   }
+  },
+  {
+   "id": 11,
+   "question": "Mr(propanon) Mr(butanon) Mr(pentanon) X Y X va Y ni hisoblang. (Ar(H) = 1; Ar(C) = 12)",
+   "options": [
+    "X - 70; Y - 82",
+    "X - 86; Y - 100",
+    "X - 72; Y - 86",
+    "X - 72; Y - 82"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 104,
+    "number": 18
+   }
+  },
+  {
+   "id": 12,
+   "question": "CH4 1500◦C da qizdirilganda atsetilen hosil qiladi. Agar olingan gazlar aralashmasida hajm jihatdan 1/7 qismi atsetilen bo‘lsa, reaksiya unumini (%) toping.",
+   "options": [
+    "40",
+    "50",
+    "75",
+    "60"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 98,
+    "number": 32
+   }
+  },
+  {
+   "id": 13,
+   "question": "Quyidagilardan qaysi biri to‘yingan yog‘ kislota hisoblanadi? 1) palmitin kislota; 2) olein kislota; 3) linol kislota; 4) stearin kilota",
+   "options": [
+    "2, 4",
+    "2, 3",
+    "1, 4",
+    "1, 3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 111,
+    "number": 8
+   }
+  },
+  {
+   "id": 14,
+   "question": "8,83 g ammoniy karbonat va natriy nitrat aralashmasi to‘liq parchalanganda 4,83 g qattiq qoldiq olindi. Dastlabki aralashmadagi azot atomlari sonini aniqlang.",
+   "options": [
+    "0,34·NA",
+    "0,18·NA",
+    "0,13·NA",
+    "0,1·NA"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 72,
+    "number": 15
+   }
+  },
+  {
+   "id": 15,
+   "question": "Monoaminomonokarbon kislota molekulasidagi bog‘larni hosil qilishda 20ta elektron qatnashgan bo‘lsa, 1 mol aminokislotadan foydalanib qancha (g) dipeptid olish mumkin?",
+   "options": [
+    "66",
+    "75",
+    "80",
+    "89"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 119,
+    "number": 11
+   }
+  },
+  {
+   "id": 16,
+   "question": "n(O)=1,5 mol bo‘lgan KNO3 va Cu(NO3)2 aralashmasida kaliy atomlari umumiy atomlarning 1/8 qismini tashkil etadi. Ushbu aralashma to‘liq parchalanganda hosil bo‘lgan gazlar hajmini (l, n.sh.) hisoblang.",
+   "options": [
+    "8,96",
+    "6,72",
+    "11,2",
+    "4,48"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 84,
+    "number": 68
+   }
+  },
+  {
+   "id": 17,
+   "question": "Benzoy kislota va bir atomli to‘yingan spirtdan hosil bo‘lgan murakkab eﬁr namunasida [N(H)/N(O)=6] kislorod atomlari uglerod atomlaridan 1,6 molga kam bo‘lsa, ushbu namuna gidrolizidan necha gramm spirt hosil bo‘ladi?",
+   "options": [
+    "13,8",
+    "6",
+    "6,9",
+    "12"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 117,
+    "number": 77
+   }
+  },
+  {
+   "id": 18,
+   "question": "Geliy bilan qaysi gaz teng massada aralashtirilsa, molar massa 7,0 g/mol bo‘ladi?",
+   "options": [
+    "azot",
+    "metan",
+    "fosﬁn",
+    "kislorod"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 12,
+    "number": 67
+   }
+  },
+  {
+   "id": 19,
+   "question": "C6H5CH2CH3 + KMnO4 + H2SO4 →. . . Oksidlanish-qaytarilish reaksiyasini tugallang hamda chap tomondagi koeﬃtsiyentlar yig‘indisini aniqlang.",
+   "options": [
+    "56",
+    "35",
+    "84",
+    "50"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "elektroliz",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 49
+   }
+  },
+  {
+   "id": 20,
+   "question": "Quyidagi moddalarni bog‘ energiyasi ortish tartibida joylashtiring. 1) HCl; 2) HF; 3) HI; 4) HBr",
+   "options": [
+    "4, 3, 1, 2",
+    "2, 1, 4, 3",
+    "3, 4, 1, 2",
+    "2, 1, 3, 4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 6
+   }
+  },
+  {
+   "id": 21,
+   "question": "254 102No →x4 2α + y0 −β +238 96 Cm yadro reaksiyasi asosida 6, 02 · 1019 dona elektron hosil bo‘lgan bo‘lsa, yemirilgan nobeliy izotopi massasini (mg) hisoblang.",
+   "options": [
+    "25,4",
+    "12,7",
+    "38,1",
+    "6,35"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 20,
+    "number": 68
+   }
+  },
+  {
+   "id": 22,
+   "question": "Zichligi 1,2 g/ml bo‘lgan 600 g eritmada 147 g ortofosfat kislota mavjud. Eritma konsentratsiyasini (mol/l) hisoblang. (Zichlik nisbiy olingan)",
+   "options": [
+    "3",
+    "2",
+    "5",
+    "1"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 38,
+    "number": 3
+   }
+  },
+  {
+   "id": 23,
+   "question": "Quyidagi jadvaldan foydalanib, oddiy eﬁr molekulasidagi qutbli bog‘lar sonini toping. Oddiy eﬁr C −H C −C bog‘lar soni bog‘lar soni X a+7 a-2",
+   "options": [
+    "a+10",
+    "a+5",
+    "a+9",
+    "a+8"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "tuzilish",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 25,
+    "number": 46
+   }
+  },
+  {
+   "id": 24,
+   "question": "25◦C da tayyorlangan eritmaning pH qiymati pOH qiymatidan to‘rt birlikka ko‘p bo‘lsa, quyidagi ﬁkrlardan qaysilari to‘g‘ri? a) [H+] = 1 · 10−5; b) [OH−] = 1 · 10−5; c) fenolftalein to‘q qizil ranga kiradi; d) metil zarg‘aldog‘i pushti ranga kiradi; e) pH < 7; f) [OH−] > [H+]",
+   "options": [
+    "b, d, f",
+    "a, c, e",
+    "b, c, f",
+    "a, d, e"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 50,
+    "number": 42
+   }
+  },
+  {
+   "id": 25,
+   "question": "Qaysi birikma(lar)da fosfor III valentli hisoblanadi? 1) PCl5; 2) PCl3; 3) P4; 4) P2O5",
+   "options": [
+    "faqat 1",
+    "faqat 2",
+    "2, 3",
+    "1, 4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 7,
+    "number": 10
+   }
+  },
+  {
+   "id": 26,
+   "question": "Metan, etin va etandan iborat aralashmani gidrogenlash uchun sarﬂangan vodorod hajmi aralashma hajmiga teng. Xuddi shunday aralashmani yoqish uchun sarﬂangan kislorod hajmi aralashma hajmidan 2,55 marta ko‘p bo‘lsa, dastlabki gazlar aralashmasidagi ϕ(CH4) ni aniqlang.",
+   "options": [
+    "0,3",
+    "0,2",
+    "0,25",
+    "0,4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 101,
+    "number": 56
+   }
+  },
+  {
+   "id": 27,
+   "question": "A(g) + 3B(g) = C(g) + 2D(g) reaksiyada A va B moddaning boshlang‘ich konsentratsiyalari mos ravishda 5 va 9 mol/l ga teng. 20 sekunddan so‘ng ularning konsentratsiyalari tenglashgan bo‘lsa, D moddaning hosil bo‘lish tezligini (mol/(l· sek)) hisoblang.",
+   "options": [
+    "0,2",
+    "0,1",
+    "0,6",
+    "1,2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "eritma",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 31
+   }
+  },
+  {
+   "id": 28,
+   "question": "100 ml (ρ=1,006 g/ml) 2M li sulfat kislota suvli eritmasi necha gramm kaliy gidrid bilan to‘liq reaksiyaga kirshadi? (Zichlik nisbiy olingan)",
+   "options": [
+    "98",
+    "196",
+    "16",
+    "32"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "organik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 43,
+    "number": 52
+   }
+  },
+  {
+   "id": 29,
+   "question": "H2 + Cl2 = 2HCl sistemada muvozanat holatdagi moddalarning miqdorlari mos ravishda 2 mol, 2 mol va 4 molga teng. Sistemaga qancha (mol) H2 qo‘shilsa, yangi muvozanat qaror topgandan keyin HCl ning miqdori 5 mol bo‘ladi? (V=2 litr, T=const.)",
+   "options": [
+    "16/3",
+    "7/3",
+    "3/18",
+    "8/3"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "reaksiya",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 32,
+    "number": 39
+   }
+  },
+  {
+   "id": 30,
+   "question": "200 g 5%li natriy gidroksid eritmasi elektroliz qilinishi natijasida molyal konsentratsiyasi 2,5 mol/kg bo‘lgan eritma hosil bo‘ldi. Elektroliz jarayoni uchun sarﬂangan faradey miqdorini aniqlang.",
+   "options": [
+    "2,5",
+    "5",
+    "10",
+    "7,5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "kimyo",
+   "topic": "elektroliz",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 62,
+    "number": 7
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

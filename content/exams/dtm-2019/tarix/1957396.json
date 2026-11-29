@@ -1,0 +1,612 @@
+{
+ "file": "1957396.pdf",
+ "subject": "tarix",
+ "subject_title": "Tarix",
+ "variant": 1957396,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Quyidagilardan qaysilari Aﬁnada Solon hukmronligi davrida sodir bo‘lgan? 1) dehqonlarning qarzlari bekor qilindi; 2) qarzdorlarni qul qilish bekor qilindi; 3) faqat zodagonlar davlat boshqaruviga ishtirok etadigan bo‘ldi; 4) nasl-nasabidan qat’i nazar, aﬁnaliklarga davlat mansablarini egallash imkoniyati berildi; 5) Xalq Majlisi faoliyati tiklandi; 6) Xalq majlisi lavozimlariga ish haqi to‘lash jo",
+   "options": [
+    "2, 3, 5, 6",
+    "1, 2, 4, 5",
+    "2, 3, 4, 6",
+    "1, 3, 4, 6"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 16,
+    "number": 82
+   }
+  },
+  {
+   "id": 2,
+   "question": "O‘rta Yunonistonning qaysi qismida Attika viloyati joylashgan edi?",
+   "options": [
+    "Janubi-sharqiy",
+    "Janubi-g‘arbiy",
+    "Shimoli-sharqiy",
+    "Shimoliy-g‘arbiy"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 7,
+    "number": 4
+   }
+  },
+  {
+   "id": 3,
+   "question": "Quyidagilardan Xorazmda Anushteginiylar sulolasi hukmronlik qilgan yillar oralig‘ida barham topgan davlatni toping.",
+   "options": [
+    "Tohiriylar",
+    "Qoraxoniylar",
+    "Somoniylar",
+    "Saﬀoriylar"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 38
+   }
+  },
+  {
+   "id": 4,
+   "question": "Quyidagilardan o‘rta asrlarda hukmronlik qilgan mahalliy hokimliklardan biri − Toxariston bilan bog‘liq to‘g‘ri ma’lumotlar ko‘rsatilgan javobni belgilang. 1) kumush va qo‘rg‘oshin konlari hamda kumush tanga chiqaradigan zarbxonasi bilan mashhur bo‘lgan; 2) Hindiston, Yaqin va Uzoq Sharq mamlakatlari bilan savdo-madaniy aloqalar o‘rnatgan; 3) Qunduz, Termiz, Chag‘oniyon, Xuttal va boshqa 27 ta tog",
+   "options": [
+    "1, 3",
+    "2, 3",
+    "1, 4",
+    "2, 4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 42
+   }
+  },
+  {
+   "id": 5,
+   "question": "Quyidagi shaxslardan qaysi biri rus yozuvchisi Lev Tolstoy bilan yozishmalar olib borgan?",
+   "options": [
+    "Asadullaxo‘ja o‘g‘li Ubaydullaxo‘ja",
+    "Abdulla Avloniy",
+    "Abdurauf Fitrat",
+    "Fayzulla Xo‘jayev"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 41,
+    "number": 15
+   }
+  },
+  {
+   "id": 6,
+   "question": "\"O‘zbekiston Respublikasining Davlat Mustaqilligi asoslari to‘g‘risida\"gi qonun nechta moddadan iborat?",
+   "options": [
+    "27 modda",
+    "25 modda",
+    "17 modda",
+    "23 modda"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 49,
+    "number": 6
+   }
+  },
+  {
+   "id": 7,
+   "question": "Quyidagi qaysi shaxsning esdaliklari Xiva xonligining XVI asr tarixi haqida muhim ma’lumotlar beradi?",
+   "options": [
+    "N.I.Muravyov",
+    "F.Beneveni",
+    "A.Jenkinson",
+    "R.Baziner"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 37,
+    "number": 76
+   }
+  },
+  {
+   "id": 8,
+   "question": "Versal shartnomasiga ko‘ra, Elzas va Lotaringiya masalasi qanday hal etilgan?",
+   "options": [
+    "Germaniya ixtiyorida qoldirildi",
+    "Fransiyaga berildi",
+    "Millatlar Ligasi mandatiga o‘tdi",
+    "Buyuk Britaniya nazoratiga o‘tdi"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 96,
+    "number": 61
+   }
+  },
+  {
+   "id": 9,
+   "question": "XIX asr oxiri −XX asr boshlarida Yaponiyaning qaysi harakati uning AQSH va Buyuk Britaniya bilan munosabatlarining yomonlashuviga olib keldi?",
+   "options": [
+    "10 yillik qurollanish dasturini qabul qilishi",
+    "sanoat ishlab chiqarish hajmi bo‘yicha AQSH",
+    "Koreya yarimorolini harbiy kuch bilan o‘ziga",
+    "Xitoy mulklaridan foydalanishga harakat"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 81,
+    "number": 62
+   }
+  },
+  {
+   "id": 10,
+   "question": "XX asr boshida Vengriyaning asosiy shahri Budapeshtda ko‘p ming kishilik namoyish . . . qarshi o‘tkazilgan. 1) Avstriya-Vengriya ittifoqi tarkibida qolishga; 2) mamlakatni harbiylashtirishga; 3) milliy zulmga; 4) urushga tayyorgarlik ko‘rilayotganligiga; 5) monarxiya tuzumini saqlab qolishga",
+   "options": [
+    "1, 4, 5",
+    "2, 3, 4",
+    "2, 3, 5",
+    "1, 3, 5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 89,
+    "number": 126
+   }
+  },
+  {
+   "id": 11,
+   "question": "Quyidagi qaysi din miloddan avvalgi I ming yillikda hali odamlar tabiatni ilohiylashtirgan kezlarda vujudga kela boshlagan?",
+   "options": [
+    "animizm",
+    "moniylik",
+    "nasroniylik",
+    "zardushtiylik"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 25
+   }
+  },
+  {
+   "id": 12,
+   "question": "SSSR davlat rahbari I.Stalin vafot etgan yilni belgilang.",
+   "options": [
+    "1959-yil",
+    "1960-yil",
+    "1956-yil",
+    "1953-yil"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 91,
+    "number": 5
+   }
+  },
+  {
+   "id": 13,
+   "question": "1906-yilda nashr etila boshlagan \"Xurshid\" gazetasi muharriri bo‘lgan, quyidagi rasmda tasvirlangan vatandoshimiz faoliyati bilan bog‘liq to‘g‘ri ma’lumotni belgilang.",
+   "options": [
+    "Uning tashabbusi bilan o‘z otasi sharaﬁga",
+    "Jadid maktablari uchun \"Adibi avval\",",
+    "O‘zi tashkil qilgan yangi usul maktabi uchun",
+    "Buxoroda \"Tarbiyai atfol\" (\"Bolalar"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "DIAGRAM",
+   "answer_missing": true,
+   "source": {
+    "page": 112,
+    "number": 12
+   }
+  },
+  {
+   "id": 14,
+   "question": "Iqtisodiy va siyosiy hukmronlikning bir hovuch ulkan sarmoya egalari qo‘lida to‘planishi nima deb ataladi?",
+   "options": [
+    "Moliya",
+    "Konsern",
+    "Kartel",
+    "Oligarxiya"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 75,
+    "number": 1
+   }
+  },
+  {
+   "id": 15,
+   "question": "XIX asrning oxiriga kelib, iqtisodiy ko‘rsatkichlar bo‘yicha Yevropada birinchi, dunyoda ikkinchi o‘rinni muqim egallab olgan davlatni aniqlang.",
+   "options": [
+    "Germaniya",
+    "Buyuk Britaniya",
+    "Fransiya",
+    "Italiya"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 78,
+    "number": 39
+   }
+  },
+  {
+   "id": 16,
+   "question": "XVIII asr oxirida Fransiyada Konstitutsiyalar qabul qilingan yillarni belgilang. 1) 1789-yil; 2) 1790-yil; 3) 1791-yil; 4) 1792-yil; 5) 1793-yil; 6) 1794-yil; 7) 1795-yil",
+   "options": [
+    "3, 4, 6",
+    "1, 2, 5",
+    "3, 5, 7",
+    "1, 4, 7"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "mustaqillik",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 74,
+    "number": 86
+   }
+  },
+  {
+   "id": 17,
+   "question": "1688-yilgi \"Sharaﬂi inqilob\" natijasida taxtdan ag‘darilgan Angliya qirolini aniqlang.",
+   "options": [
+    "Yakov I",
+    "Yakov II",
+    "Karl II",
+    "Karl I"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 69,
+    "number": 49
+   }
+  },
+  {
+   "id": 18,
+   "question": "Quyidagilardan IX asrda bo‘lib o‘tgan voqeani belgilang.",
+   "options": [
+    "Xitoyda Xanlin akademiyasi tashkil etildi.",
+    "Konstantinopolda Magnavr oliy maktabi",
+    "Yevropaning yirik shaharlarida dastlabki",
+    "Italiyada Neapol universiteti tashkil etildi."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 15
+   }
+  },
+  {
+   "id": 19,
+   "question": "Quyidagilardan to‘g‘ri ma’lumotlar berilgan javobni toping. 1) Abdulatif Hirot taxtini tashlab, Movarounnahrga qaytgach, Ulug‘bek tomonidan Buxoroga noib qilib tayinlanadi; 2) Shohruxning vafotidan so‘ng Xuroson taxtini Boysung‘urning o‘g‘li Alouddavla egallaydi; 3) 1448-yilda Abdulatif Movarounnahr taxtini egalladi; 4) 1425-yilda Ulug‘bek tomonidan qoyatoshga yozdirilgan o‘ziga xos “zafarnoma” ho",
+   "options": [
+    "2, 4, 5",
+    "1, 3, 6",
+    "2, 4, 6",
+    "1, 3, 5"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 29,
+    "number": 93
+   }
+  },
+  {
+   "id": 20,
+   "question": "1990-yil 20-iyunda bo‘lib o‘tgan O‘zbekiston Respublikasi Oliy Kengashining II sessiyasida Konstitutsiya loyihasini tayyorlash bo‘yicha Prezident I.A.Karimov boshchiligida necha kishidan iborat komissiya tuzish to‘g‘risida qaror qabul qilgan?",
+   "options": [
+    "40 kishidan",
+    "54 kishidan",
+    "64 kishidan",
+    "32 kishidan"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "mustaqillik",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 49,
+    "number": 15
+   }
+  },
+  {
+   "id": 21,
+   "question": "1908-1910-yillarda Turkiston o‘lkasini Rossiya podshosi topshirig‘i bilan taftish qilgan shaxsni aniqlang.",
+   "options": [
+    "K.Palen",
+    "P.Lessar",
+    "F.Girs",
+    "N.Korolkov"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 43,
+    "number": 29
+   }
+  },
+  {
+   "id": 22,
+   "question": "Qo‘qon xoni Umarxon hukmronligining dastlabki paytlarida Buxoro bilan o‘rnatilgan do‘stona munosabatlar qaysi hududlar uchun azaliy kurash oqibatida yana uzilib qoldi?",
+   "options": [
+    "Ko‘lob va Marv",
+    "Ko‘lob va Chimkent",
+    "Jizzax va Balx",
+    "Jizzax va O‘ratepa"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 38,
+    "number": 86
+   }
+  },
+  {
+   "id": 23,
+   "question": "2001-yilda O‘zbekiston \"Shanxay forumi\"ga kirishi munosabati bilan uning (\"Shanxay forumi\"ning) nomi qanday ataladigan bo‘ldi?",
+   "options": [
+    "Toshkent forumi",
+    "Shanxay Hamkorlik Tashkiloti",
+    "Shanxay Beshligi",
+    "Osiyo Hamkorlik Tashkiloti"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 52,
+    "number": 40
+   }
+  },
+  {
+   "id": 24,
+   "question": "VII asrda arablarga qarshi qaysi hududda qo‘zg‘olon ko‘tarilgan?",
+   "options": [
+    "Iroqning Kufa shahrida",
+    "Marv vohasida",
+    "Ozarbayjonda",
+    "Sug‘diyonada"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 55,
+    "number": 16
+   }
+  },
+  {
+   "id": 25,
+   "question": "XI asrda hukmronlik qilgan Angliya qirollarini toping. 1) Genrix II; 2) Garold; 3) Vilgelm I; 4) Richard II",
+   "options": [
+    "2, 3",
+    "1, 3",
+    "1, 4",
+    "2, 4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 59,
+    "number": 62
+   }
+  },
+  {
+   "id": 26,
+   "question": "Quyidagilardan XVI asrda bo‘lib o‘tgan voqeani belgilang.",
+   "options": [
+    "Fransiyada burjua inqilobi boshlandi.",
+    "Yangi mustaqil davlat −Amerika Qo‘shma",
+    "Fransiyada 36 yil davom etgan diniy urushlar",
+    "Angliyada burjua inqilobi boshlandi."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 66,
+    "number": 20
+   }
+  },
+  {
+   "id": 27,
+   "question": "Quyidagi ijodkorlardan qaysi biri Abdullaxon II saroyida xizmat qilgan va \"Malik ush-shuaro\" unvoniga sazovor bo‘lgan?",
+   "options": [
+    "Muhammadniyoz Nishotiy",
+    "Mirzo Sodiq Jondoriy",
+    "Mushﬁqiy",
+    "Kamoliddin Binoiy"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 34,
+    "number": 40
+   }
+  },
+  {
+   "id": 28,
+   "question": "AQSH Vyetnamda urush harakatlarini olib borgan yillarni belgilang.",
+   "options": [
+    "1975-1983-yillar",
+    "1960-1968-yillar",
+    "1965-1973-yillar",
+    "1980-1988-yillar"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 91,
+    "number": 4
+   }
+  },
+  {
+   "id": 29,
+   "question": "Yulduzcha bilan belgilangan davlat(yarimorol) hududida nechanchi yilda birlashgan qirollik vujudga keldi? Atlantika okeani Shimoliy dengiz Qora dengiz O‘rta yer dengizi",
+   "options": [
+    "1861-yilda",
+    "1792-yilda",
+    "1848-yilda",
+    "1649-yilda"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "boshqa",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 107,
+    "number": 35
+   }
+  },
+  {
+   "id": 30,
+   "question": "Jadvalda harﬂar bilan belgilangan kataklarga mos keluvchi ma’lumotlar to‘g‘ri ko‘rsatilgan javobni toping. Hukmdorning otasi Hukmdor Hukmdorning vorisi knyaz Vladimir knyaz Yaroslav a b Buxoro xoni Subhonqulixon c Qo‘qon xoni Norbo‘tabiy d Qo‘qon xoni Murodxon Ma’lumotlar: 1) Buxoro xoni Nodir Muhammad; 2) Buxoro xoni Abdulazizxon; 3) Qo‘qon xoni Olimxon; 4) Qo‘qon xoni Umarxon; 5) Buxoro xoni Uba",
+   "options": [
+    "a-8, b-2, c-5, d-3",
+    "a-7, b-2, c-6, d-4",
+    "a-8, b-1, c-5, d-3",
+    "a-7, b-1, c-6, d-4"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "tarix",
+   "topic": "o'rta_asrlar",
+   "direction": "CALCULATION",
+   "answer_missing": true,
+   "source": {
+    "page": 121,
+    "number": 17
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}

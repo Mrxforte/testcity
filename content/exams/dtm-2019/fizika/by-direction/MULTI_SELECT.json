@@ -1,0 +1,73 @@
+{
+ "subject": "fizika",
+ "direction": "MULTI_SELECT",
+ "count": 3,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Quyidagi ﬁkrlarning qaysilari to‘g‘ri? 1) yarimo‘tkazgichlarda elektron va kovak uchrashganda ion hosil bo‘ladi; 2) yarimo‘tkazgichlarda elektr toki kovaklar va elektronlarning tartibli harakatidan iborat; 3) p turdagi yarimo‘tkazgichlarda asosiy zaryad tashuvchilar - kovaklar; 4) donor aralashmali yarimo‘tkazgichlar p turdagi yarimo‘tkazgichlardir",
+   "options": [
+    "2, 4",
+    "1, 3",
+    "2, 3",
+    "1, 2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 93,
+    "number": 14
+   },
+   "variant": 1921916,
+   "file": "1921916 (2).pdf"
+  },
+  {
+   "id": 1,
+   "question": "Quyidagi ﬁkrlarning qaysilari to‘g‘ri? 1) yarimo‘tkazgichlarda elektron va kovak uchrashganda ion hosil bo‘ladi; 2) yarimo‘tkazgichlarda elektr toki kovaklar va elektronlarning tartibli harakatidan iborat; 3) p turdagi yarimo‘tkazgichlarda asosiy zaryad tashuvchilar - kovaklar; 4) donor aralashmali yarimo‘tkazgichlar p turdagi yarimo‘tkazgichlardir",
+   "options": [
+    "2, 4",
+    "1, 3",
+    "2, 3",
+    "1, 2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 93,
+    "number": 14
+   },
+   "variant": 1921916,
+   "file": "1921916.pdf"
+  },
+  {
+   "id": 10,
+   "question": "Quyidagi ﬁkrlarning qaysilari to‘g‘ri? 1) vakuumli diodning zaryad tashuvchilari elektronlar, musbat va manﬁy ionlardan iborat; 2) p turdagi yarimo‘tkazgichlarda asosiy zaryad tashuvchilar-elektronlar; 3) to‘g‘ri p −n o‘tishda yarim o‘tkazgichli diodning berkituvchi qatlami torayadi; 4) yarimo‘tkazgichlarda elektron va kovak uchrashganda neytral atom hosil bo‘ladi",
+   "options": [
+    "1, 4",
+    "2, 3",
+    "3, 4",
+    "1, 2"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "fizika",
+   "topic": "elektr",
+   "direction": "MULTI_SELECT",
+   "answer_missing": true,
+   "source": {
+    "page": 94,
+    "number": 18
+   },
+   "variant": 1921917,
+   "file": "1921917.pdf"
+  }
+ ]
+}

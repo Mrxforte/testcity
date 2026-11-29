@@ -1,0 +1,612 @@
+{
+ "file": "1933992.pdf",
+ "subject": "ingliz-tili",
+ "subject_title": "Ingliz tili",
+ "variant": 1933992,
+ "grade": null,
+ "questions": [
+  {
+   "id": 1,
+   "question": "Choose the correct answer. Jane and Mike didn’t join the rest of us, . . . sat in the back of the room speaking to each other.",
+   "options": [
+    "our",
+    "he",
+    "she",
+    "they"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 14,
+    "number": 61
+   }
+  },
+  {
+   "id": 2,
+   "question": "Choose the correct answer. Take an umbrella. It . . . rain later.",
+   "options": [
+    "has to",
+    "shouldn’t",
+    "might",
+    "can’t"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 26,
+    "number": 23
+   }
+  },
+  {
+   "id": 3,
+   "question": "Choose the correct answer. What a pleasant holiday this one has been, . . . it?",
+   "options": [
+    "hasn’t",
+    "wasn’t",
+    "isn’t",
+    "doesn’t"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 31,
+    "number": 5
+   }
+  },
+  {
+   "id": 4,
+   "question": "Choose the correct answer. Those animals are very . . . . Be careful!",
+   "options": [
+    "dangerously",
+    "more dangerous",
+    "dangerous",
+    "the most dangerous"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 16,
+    "number": 18
+   }
+  },
+  {
+   "id": 5,
+   "question": "Choose the correct answer. If she doesn’t have much time, she normally . . . a sandwich for lunch.",
+   "options": [
+    "would have",
+    "had",
+    "had had",
+    "has"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 40,
+    "number": 29
+   }
+  },
+  {
+   "id": 6,
+   "question": "Choose the correct answer. The children are allowed . . . in the river.",
+   "options": [
+    "to swim",
+    "swimming",
+    "swam",
+    "swim"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 24,
+    "number": 21
+   }
+  },
+  {
+   "id": 7,
+   "question": "Choose the correct answer. Henry said, \"We are staying in Paris\". Henry said that . . . in Paris.",
+   "options": [
+    "they have been staying",
+    "they had stayed",
+    "they had been staying",
+    "they were staying"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 37,
+    "number": 27
+   }
+  },
+  {
+   "id": 8,
+   "question": "Choose the correct answer. You are . . . student.",
+   "options": [
+    "an",
+    "a",
+    "−",
+    "the"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 7,
+    "number": 18
+   }
+  },
+  {
+   "id": 9,
+   "question": "Choose the correct answer. If they . . . so much time surﬁng the internet, they would have got better marks in their exams.",
+   "options": [
+    "won’t spend",
+    "wouldn’t spend",
+    "don’t spend",
+    "hadn’t spent"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 40,
+    "number": 39
+   }
+  },
+  {
+   "id": 10,
+   "question": "Choose the correct answer. Bob’s keeping his car in our garage . . . the time being.",
+   "options": [
+    "on",
+    "for",
+    "at",
+    "in"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 30,
+    "number": 55
+   }
+  },
+  {
+   "id": 11,
+   "question": "Choose the correct answer. The rainfall was . . . over a month period. It was less than 10 centimeters.",
+   "options": [
+    "informed",
+    "inﬂuenced",
+    "produced",
+    "measured"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 44,
+    "number": 29
+   }
+  },
+  {
+   "id": 12,
+   "question": "Choose the correct answer. In the UK, school . . . are not allowed to work more than two hours on a school . . ., or more than twelve hours in total during a school . . . .",
+   "options": [
+    "students/days/weeks",
+    "student/days/week",
+    "students/day/week",
+    "student/day/week"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 9,
+    "number": 48
+   }
+  },
+  {
+   "id": 13,
+   "question": "Choose the correct answer. Jane . . . there for 2 years by the end of this month.",
+   "options": [
+    "has been working",
+    "will have been working",
+    "was working",
+    "will work"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 22,
+    "number": 60
+   }
+  },
+  {
+   "id": 14,
+   "question": "Choose the correct answer. . . . some lions in the zoo.",
+   "options": [
+    "There is",
+    "Those is",
+    "It isn’t",
+    "There are"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 19,
+    "number": 14
+   }
+  },
+  {
+   "id": 15,
+   "question": "Choose the correct answer. Hotels are becoming . . . nowadays than they used to be.",
+   "options": [
+    "expensiver",
+    "the expensive",
+    "the most expensive",
+    "more expensive"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 17,
+    "number": 45
+   }
+  },
+  {
+   "id": 16,
+   "question": "Choose the correct answer. The house is empty. . . . lives there.",
+   "options": [
+    "Somebody",
+    "Anybody",
+    "Nothing",
+    "Nobody"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 11,
+    "number": 3
+   }
+  },
+  {
+   "id": 17,
+   "question": "Choose the correct answer. −Her son has to wear a uniform in his new school. −. . . .",
+   "options": [
+    "So does Jim",
+    "Neither have they",
+    "So has Mary",
+    "Nor is Peter"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 33,
+    "number": 36
+   }
+  },
+  {
+   "id": 18,
+   "question": "Choose the correct answer. Don’t expect him to approve . . . your design at once.",
+   "options": [
+    "at",
+    "with",
+    "on",
+    "of"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "grammar",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 27,
+    "number": 10
+   }
+  },
+  {
+   "id": 19,
+   "question": "What is the main idea of the text?",
+   "options": [
+    "The force which pulls things up to the sky",
+    "The notion of gravity and its importance",
+    "The Isaac Newton’s prediction of weather",
+    "The apple which falls from a tree in the"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 93
+   }
+  },
+  {
+   "id": 20,
+   "question": "According to the passage, what do we call the force that pulls things to the ground?",
+   "options": [
+    "gravity",
+    "space",
+    "the Earth",
+    "the Moon"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 94
+   }
+  },
+  {
+   "id": 21,
+   "question": "According to the passage, you can tell that . . . .",
+   "options": [
+    "gravity is important to the weather",
+    "gravity has nothing to do with the weather",
+    "gravity makes the Earth touch the moon",
+    "gravity deals only with apples in the garden"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 95
+   }
+  },
+  {
+   "id": 22,
+   "question": "All of the following statements are TRUE about gravity, EXCEPT . . . .",
+   "options": [
+    "Gravity deals with the weather on the Earth",
+    "Gravity helps things to ﬂy up into space",
+    "Gravity makes the Earth go round the Sun",
+    "Gravity keeps the Earth’s atmosphere"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 58,
+    "number": 96
+   }
+  },
+  {
+   "id": 23,
+   "question": "What is the author’s purpose for writing this article?",
+   "options": [
+    "to show how dangerous octopuses are",
+    "to explain how octopuses eat, live, and play",
+    "to describe the origin of octopuses",
+    "to explain how octopuses protect themselves"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 81,
+    "number": 53
+   }
+  },
+  {
+   "id": 24,
+   "question": "What happens to an octopus after it shoots ink into the water?",
+   "options": [
+    "It can hide.",
+    "It is no longer poisonous.",
+    "It will grow a little.",
+    "It will die."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 81,
+    "number": 54
+   }
+  },
+  {
+   "id": 25,
+   "question": "How are an octopus and a chameleon alike?",
+   "options": [
+    "They both like to hide on the ocean ﬂoor.",
+    "They can both change the colour of their",
+    "They both use their arms to kill animals.",
+    "They are both invertebrates."
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 81,
+    "number": 55
+   }
+  },
+  {
+   "id": 26,
+   "question": "All of the following statements are FALSE, EXCEPT . . .",
+   "options": [
+    "The octopus and chameleon have nothing in",
+    "Octopuses can squeeze themselves and shoot",
+    "Octopuses are vertebrates living on lands.",
+    "The octopus is able to change its colour in"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 81,
+    "number": 56
+   }
+  },
+  {
+   "id": 27,
+   "question": "According to the passage, Chinese literature . . . .",
+   "options": [
+    "appeals to the eye rather than to the mind",
+    "is the largest in the world with a great",
+    "is using the same writing for over three",
+    "contains the same writing that any other"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 100,
+    "number": 13
+   }
+  },
+  {
+   "id": 28,
+   "question": "The main reason why written Chinese has changed so little over the years is that . . . .",
+   "options": [
+    "the Chinese start learning to write at an",
+    "the Chinese all have much the same ideas",
+    "China has always been a large country in",
+    "it has no relationship to the spoken words"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 100,
+    "number": 14
+   }
+  },
+  {
+   "id": 29,
+   "question": "According to the passage, calligraphy . . . .",
+   "options": [
+    "is considered easier than painting by the",
+    "was mainly founded in China in the 16th",
+    "contains 1,000 diﬀerent symbols in Chinese",
+    "is considered as important as painting in"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "reading",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 100,
+    "number": 15
+   }
+  },
+  {
+   "id": 30,
+   "question": "All of the following statements are TRUE, EXCEPT . . . .",
+   "options": [
+    "Symbols and letters are used in the Chinese",
+    "Symbols represent things or ideas in the",
+    "Basic reading requires more than a thousand",
+    "China has had literature in one writing for a"
+   ],
+   "answer": null,
+   "needs_review": false,
+   "subject": "ingliz-tili",
+   "topic": "boshqa",
+   "direction": "CONCEPT",
+   "answer_missing": true,
+   "source": {
+    "page": 100,
+    "number": 16
+   }
+  }
+ ],
+ "questions_count": 30,
+ "with_source_map": 30,
+ "answered": 0
+}
