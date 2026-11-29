@@ -77,6 +77,7 @@ def build_subject_ticket(
 
     matching: list[dict[str, Any]] = []
     seen: set[str] = set()
+    seen_questions: set[str] = set()
     for row in items:
         if row.get("subject") != request.subject or not _is_verified(row):
             continue
@@ -100,9 +101,13 @@ def build_subject_ticket(
         if not isinstance(row.get("answer_index"), int) or row["answer_index"] not in range(4):
             continue
         key = _identity(row)
-        if key in seen:
+        # Stable IDs alone do not prevent the same question from appearing in
+        # multiple imports. Collapse normalized duplicates across different IDs.
+        normalized_question = " ".join(str(row.get("question") or "").casefold().split())
+        if not normalized_question or key in seen or normalized_question in seen_questions:
             continue
         seen.add(key)
+        seen_questions.add(normalized_question)
         matching.append(row)
 
     # Seeded deterministic sampling across algorithm/grade/difficulty, without
