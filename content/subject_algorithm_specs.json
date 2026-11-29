@@ -1,0 +1,2014 @@
+{
+  "schema_version": 1,
+  "origin": "TarixUstoz 20 combination-type principles; distinct subject-native competencies, not cloned history algorithms",
+  "notice": "SPEC_ONLY entries are not implemented generators and MUST NOT count toward implemented or verified totals.",
+  "requirements": {
+    "min_algorithms_per_subject": 20,
+    "source_provenance": true,
+    "independent_validation": true,
+    "three_justified_distractors": true,
+    "topic_grade_book_filters": true
+  },
+  "algorithms": [
+    {
+      "code": "matematika-spec-01",
+      "subject": "matematika",
+      "domain": "algebra",
+      "competence": "linear_equation",
+      "misconception": "sign_or_transposition_error",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-02",
+      "subject": "matematika",
+      "domain": "algebra",
+      "competence": "system_of_equations",
+      "misconception": "elimination_error",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-03",
+      "subject": "matematika",
+      "domain": "algebra",
+      "competence": "quadratic_roots",
+      "misconception": "discriminant_or_vieta_error",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-04",
+      "subject": "matematika",
+      "domain": "algebra",
+      "competence": "parameter_constraints",
+      "misconception": "domain_or_parameter_error",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-05",
+      "subject": "matematika",
+      "domain": "algebra",
+      "competence": "inequalities",
+      "misconception": "inequality_flip_error",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-06",
+      "subject": "matematika",
+      "domain": "algebra",
+      "competence": "polynomial_expansion",
+      "misconception": "missing_cross_term",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-07",
+      "subject": "matematika",
+      "domain": "algebra",
+      "competence": "rational_expressions",
+      "misconception": "excluded_domain",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-08",
+      "subject": "matematika",
+      "domain": "numbers",
+      "competence": "radicals",
+      "misconception": "root_simplification",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-09",
+      "subject": "matematika",
+      "domain": "numbers",
+      "competence": "powers",
+      "misconception": "exponent_rule",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-10",
+      "subject": "matematika",
+      "domain": "functions",
+      "competence": "function_evaluation",
+      "misconception": "substitution_error",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-11",
+      "subject": "matematika",
+      "domain": "sequences",
+      "competence": "arithmetic_progression",
+      "misconception": "index_offset",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-12",
+      "subject": "matematika",
+      "domain": "sequences",
+      "competence": "geometric_progression",
+      "misconception": "sum_formula",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-13",
+      "subject": "matematika",
+      "domain": "geometry",
+      "competence": "pythagorean_theorem",
+      "misconception": "square_root_error",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-14",
+      "subject": "matematika",
+      "domain": "geometry",
+      "competence": "coordinate_distance",
+      "misconception": "axis_difference",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-15",
+      "subject": "matematika",
+      "domain": "geometry",
+      "competence": "solids_volume",
+      "misconception": "area_volume_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-16",
+      "subject": "matematika",
+      "domain": "combinatorics",
+      "competence": "combinations",
+      "misconception": "permutation_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-17",
+      "subject": "matematika",
+      "domain": "probability",
+      "competence": "dice_probability",
+      "misconception": "sample_space",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-18",
+      "subject": "matematika",
+      "domain": "statistics",
+      "competence": "mean",
+      "misconception": "division_by_count",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-19",
+      "subject": "matematika",
+      "domain": "numbers",
+      "competence": "percent_change",
+      "misconception": "base_percent_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "matematika-spec-20",
+      "subject": "matematika",
+      "domain": "functions",
+      "competence": "quadratic_extremum",
+      "misconception": "vertex_sign",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-01",
+      "subject": "ona-tili",
+      "domain": "phonetics",
+      "competence": "sound_letter",
+      "misconception": "letter_sound_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-02",
+      "subject": "ona-tili",
+      "domain": "phonetics",
+      "competence": "syllable_division",
+      "misconception": "syllable_boundary",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-03",
+      "subject": "ona-tili",
+      "domain": "phonetics",
+      "competence": "stress",
+      "misconception": "stress_placement",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-04",
+      "subject": "ona-tili",
+      "domain": "orthography",
+      "competence": "vowel_spelling",
+      "misconception": "vowel_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-05",
+      "subject": "ona-tili",
+      "domain": "orthography",
+      "competence": "consonant_spelling",
+      "misconception": "consonant_pair",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-06",
+      "subject": "ona-tili",
+      "domain": "orthography",
+      "competence": "apostrophe",
+      "misconception": "apostrophe_misuse",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-07",
+      "subject": "ona-tili",
+      "domain": "morphology",
+      "competence": "word_formation",
+      "misconception": "root_suffix",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-08",
+      "subject": "ona-tili",
+      "domain": "morphology",
+      "competence": "word_class",
+      "misconception": "part_of_speech",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-09",
+      "subject": "ona-tili",
+      "domain": "morphology",
+      "competence": "noun_case",
+      "misconception": "case_marker",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-10",
+      "subject": "ona-tili",
+      "domain": "morphology",
+      "competence": "possessive",
+      "misconception": "possessive_person",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-11",
+      "subject": "ona-tili",
+      "domain": "morphology",
+      "competence": "verb_tense",
+      "misconception": "tense_marker",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-12",
+      "subject": "ona-tili",
+      "domain": "morphology",
+      "competence": "verb_mood",
+      "misconception": "mood_marker",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-13",
+      "subject": "ona-tili",
+      "domain": "syntax",
+      "competence": "subject_predicate",
+      "misconception": "sentence_role",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-14",
+      "subject": "ona-tili",
+      "domain": "syntax",
+      "competence": "phrase_relation",
+      "misconception": "agreement",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-15",
+      "subject": "ona-tili",
+      "domain": "syntax",
+      "competence": "simple_complex_sentence",
+      "misconception": "clause_count",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-16",
+      "subject": "ona-tili",
+      "domain": "syntax",
+      "competence": "homogeneous_members",
+      "misconception": "coordination",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-17",
+      "subject": "ona-tili",
+      "domain": "punctuation",
+      "competence": "comma_usage",
+      "misconception": "comma_position",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-18",
+      "subject": "ona-tili",
+      "domain": "punctuation",
+      "competence": "direct_speech",
+      "misconception": "quotation_marks",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-19",
+      "subject": "ona-tili",
+      "domain": "semantics",
+      "competence": "synonym_antonym",
+      "misconception": "semantic_nearness",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ona-tili-spec-20",
+      "subject": "ona-tili",
+      "domain": "text",
+      "competence": "coherence",
+      "misconception": "cohesion_error",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-01",
+      "subject": "adabiyot",
+      "domain": "author_work",
+      "competence": "work_attribution",
+      "misconception": "same_epoch_author",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-02",
+      "subject": "adabiyot",
+      "domain": "author_work",
+      "competence": "genre_identification",
+      "misconception": "similar_genre",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-03",
+      "subject": "adabiyot",
+      "domain": "narrative",
+      "competence": "character_action",
+      "misconception": "character_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-04",
+      "subject": "adabiyot",
+      "domain": "narrative",
+      "competence": "character_motivation",
+      "misconception": "motivation_inference",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-05",
+      "subject": "adabiyot",
+      "domain": "narrative",
+      "competence": "plot_sequence",
+      "misconception": "scene_order",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-06",
+      "subject": "adabiyot",
+      "domain": "narrative",
+      "competence": "conflict",
+      "misconception": "theme_conflict",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-07",
+      "subject": "adabiyot",
+      "domain": "narrative",
+      "competence": "narrator",
+      "misconception": "narrator_author_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-08",
+      "subject": "adabiyot",
+      "domain": "poetics",
+      "competence": "metaphor",
+      "misconception": "simile_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-09",
+      "subject": "adabiyot",
+      "domain": "poetics",
+      "competence": "simile",
+      "misconception": "literal_comparison",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-10",
+      "subject": "adabiyot",
+      "domain": "poetics",
+      "competence": "personification",
+      "misconception": "metaphor_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-11",
+      "subject": "adabiyot",
+      "domain": "poetics",
+      "competence": "hyperbole",
+      "misconception": "understatement",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-12",
+      "subject": "adabiyot",
+      "domain": "poetics",
+      "competence": "epithet",
+      "misconception": "neutral_descriptor",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-13",
+      "subject": "adabiyot",
+      "domain": "poetics",
+      "competence": "rhyme",
+      "misconception": "rhyme_scheme",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-14",
+      "subject": "adabiyot",
+      "domain": "poetics",
+      "competence": "meter",
+      "misconception": "syllabic_pattern",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-15",
+      "subject": "adabiyot",
+      "domain": "context",
+      "competence": "historical_setting",
+      "misconception": "period_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-16",
+      "subject": "adabiyot",
+      "domain": "context",
+      "competence": "literary_movement",
+      "misconception": "movement_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-17",
+      "subject": "adabiyot",
+      "domain": "text",
+      "competence": "passage_meaning",
+      "misconception": "nearby_interpretation",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-18",
+      "subject": "adabiyot",
+      "domain": "text",
+      "competence": "theme",
+      "misconception": "motif_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-19",
+      "subject": "adabiyot",
+      "domain": "text",
+      "competence": "symbol",
+      "misconception": "literal_symbol",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "adabiyot-spec-20",
+      "subject": "adabiyot",
+      "domain": "text",
+      "competence": "evidence_based_inference",
+      "misconception": "unsupported_inference",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-01",
+      "subject": "ingliz-tili",
+      "domain": "grammar",
+      "competence": "tense_aspect",
+      "misconception": "tense_context",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-02",
+      "subject": "ingliz-tili",
+      "domain": "grammar",
+      "competence": "articles",
+      "misconception": "a_an_the",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-03",
+      "subject": "ingliz-tili",
+      "domain": "grammar",
+      "competence": "prepositions",
+      "misconception": "collocation_preposition",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-04",
+      "subject": "ingliz-tili",
+      "domain": "grammar",
+      "competence": "conditionals",
+      "misconception": "conditional_form",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-05",
+      "subject": "ingliz-tili",
+      "domain": "grammar",
+      "competence": "passive_voice",
+      "misconception": "voice_transformation",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-06",
+      "subject": "ingliz-tili",
+      "domain": "grammar",
+      "competence": "modals",
+      "misconception": "modality_strength",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-07",
+      "subject": "ingliz-tili",
+      "domain": "grammar",
+      "competence": "reported_speech",
+      "misconception": "tense_backshift",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-08",
+      "subject": "ingliz-tili",
+      "domain": "grammar",
+      "competence": "relative_clauses",
+      "misconception": "relative_pronoun",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-09",
+      "subject": "ingliz-tili",
+      "domain": "grammar",
+      "competence": "subject_verb_agreement",
+      "misconception": "agreement",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-10",
+      "subject": "ingliz-tili",
+      "domain": "grammar",
+      "competence": "comparatives",
+      "misconception": "degree",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-11",
+      "subject": "ingliz-tili",
+      "domain": "lexis",
+      "competence": "collocations",
+      "misconception": "near_collocate",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-12",
+      "subject": "ingliz-tili",
+      "domain": "lexis",
+      "competence": "phrasal_verbs",
+      "misconception": "particle",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-13",
+      "subject": "ingliz-tili",
+      "domain": "lexis",
+      "competence": "word_formation",
+      "misconception": "affix",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-14",
+      "subject": "ingliz-tili",
+      "domain": "lexis",
+      "competence": "contextual_meaning",
+      "misconception": "near_synonym",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-15",
+      "subject": "ingliz-tili",
+      "domain": "reading",
+      "competence": "main_idea",
+      "misconception": "topic_detail",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-16",
+      "subject": "ingliz-tili",
+      "domain": "reading",
+      "competence": "inference",
+      "misconception": "unsupported_inference",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-17",
+      "subject": "ingliz-tili",
+      "domain": "reading",
+      "competence": "reference_tracking",
+      "misconception": "antecedent",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-18",
+      "subject": "ingliz-tili",
+      "domain": "reading",
+      "competence": "fact_detail",
+      "misconception": "nearby_detail",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-19",
+      "subject": "ingliz-tili",
+      "domain": "listening",
+      "competence": "gist",
+      "misconception": "audio_distractor",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "ingliz-tili-spec-20",
+      "subject": "ingliz-tili",
+      "domain": "functional",
+      "competence": "register",
+      "misconception": "politeness_context",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-01",
+      "subject": "rus-tili",
+      "domain": "orthography",
+      "competence": "unstressed_vowels",
+      "misconception": "root_vowel",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-02",
+      "subject": "rus-tili",
+      "domain": "orthography",
+      "competence": "paired_consonants",
+      "misconception": "voicing",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-03",
+      "subject": "rus-tili",
+      "domain": "orthography",
+      "competence": "soft_sign",
+      "misconception": "soft_sign_placement",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-04",
+      "subject": "rus-tili",
+      "domain": "orthography",
+      "competence": "prefixes",
+      "misconception": "prefix_rule",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-05",
+      "subject": "rus-tili",
+      "domain": "orthography",
+      "competence": "suffixes",
+      "misconception": "suffix_choice",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-06",
+      "subject": "rus-tili",
+      "domain": "morphology",
+      "competence": "noun_case",
+      "misconception": "case_ending",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-07",
+      "subject": "rus-tili",
+      "domain": "morphology",
+      "competence": "noun_gender",
+      "misconception": "gender_agreement",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-08",
+      "subject": "rus-tili",
+      "domain": "morphology",
+      "competence": "adjective_agreement",
+      "misconception": "agreement",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-09",
+      "subject": "rus-tili",
+      "domain": "morphology",
+      "competence": "verb_aspect",
+      "misconception": "aspect",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-10",
+      "subject": "rus-tili",
+      "domain": "morphology",
+      "competence": "verb_conjugation",
+      "misconception": "conjugation",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-11",
+      "subject": "rus-tili",
+      "domain": "morphology",
+      "competence": "participles",
+      "misconception": "participle_form",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-12",
+      "subject": "rus-tili",
+      "domain": "morphology",
+      "competence": "gerunds",
+      "misconception": "gerund_form",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-13",
+      "subject": "rus-tili",
+      "domain": "syntax",
+      "competence": "sentence_parts",
+      "misconception": "syntactic_function",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-14",
+      "subject": "rus-tili",
+      "domain": "syntax",
+      "competence": "complex_sentence",
+      "misconception": "clause_relation",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-15",
+      "subject": "rus-tili",
+      "domain": "syntax",
+      "competence": "government",
+      "misconception": "case_government",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-16",
+      "subject": "rus-tili",
+      "domain": "syntax",
+      "competence": "coordination",
+      "misconception": "parallelism",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-17",
+      "subject": "rus-tili",
+      "domain": "punctuation",
+      "competence": "comma_complex",
+      "misconception": "comma_boundary",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-18",
+      "subject": "rus-tili",
+      "domain": "punctuation",
+      "competence": "direct_speech",
+      "misconception": "quotation",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-19",
+      "subject": "rus-tili",
+      "domain": "lexis",
+      "competence": "paronyms",
+      "misconception": "paronym",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "rus-tili-spec-20",
+      "subject": "rus-tili",
+      "domain": "text",
+      "competence": "contextual_meaning",
+      "misconception": "context_inference",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-01",
+      "subject": "fizika",
+      "domain": "mechanics",
+      "competence": "speed",
+      "misconception": "divide_multiply",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-02",
+      "subject": "fizika",
+      "domain": "mechanics",
+      "competence": "acceleration",
+      "misconception": "velocity_delta",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-03",
+      "subject": "fizika",
+      "domain": "mechanics",
+      "competence": "force",
+      "misconception": "mass_acceleration",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-04",
+      "subject": "fizika",
+      "domain": "mechanics",
+      "competence": "momentum",
+      "misconception": "mass_velocity",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-05",
+      "subject": "fizika",
+      "domain": "mechanics",
+      "competence": "kinetic_energy",
+      "misconception": "velocity_square",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-06",
+      "subject": "fizika",
+      "domain": "mechanics",
+      "competence": "potential_energy",
+      "misconception": "height_mass",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-07",
+      "subject": "fizika",
+      "domain": "mechanics",
+      "competence": "work",
+      "misconception": "displacement_force",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-08",
+      "subject": "fizika",
+      "domain": "mechanics",
+      "competence": "power",
+      "misconception": "work_time",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-09",
+      "subject": "fizika",
+      "domain": "mechanics",
+      "competence": "pressure",
+      "misconception": "area_force",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-10",
+      "subject": "fizika",
+      "domain": "fluids",
+      "competence": "hydrostatic_pressure",
+      "misconception": "density_depth",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-11",
+      "subject": "fizika",
+      "domain": "fluids",
+      "competence": "buoyancy",
+      "misconception": "displaced_volume",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-12",
+      "subject": "fizika",
+      "domain": "heat",
+      "competence": "specific_heat",
+      "misconception": "temperature_difference",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-13",
+      "subject": "fizika",
+      "domain": "heat",
+      "competence": "thermal_balance",
+      "misconception": "energy_conservation",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-14",
+      "subject": "fizika",
+      "domain": "electricity",
+      "competence": "ohms_law",
+      "misconception": "current_voltage",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-15",
+      "subject": "fizika",
+      "domain": "electricity",
+      "competence": "resistance_series",
+      "misconception": "series_parallel",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-16",
+      "subject": "fizika",
+      "domain": "electricity",
+      "competence": "electric_power",
+      "misconception": "current_voltage",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-17",
+      "subject": "fizika",
+      "domain": "electricity",
+      "competence": "electric_charge",
+      "misconception": "current_time",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-18",
+      "subject": "fizika",
+      "domain": "optics",
+      "competence": "lens_equation",
+      "misconception": "focal_distance",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-19",
+      "subject": "fizika",
+      "domain": "waves",
+      "competence": "wave_speed",
+      "misconception": "frequency_wavelength",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "fizika-spec-20",
+      "subject": "fizika",
+      "domain": "measurement",
+      "competence": "unit_conversion",
+      "misconception": "prefix_conversion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-01",
+      "subject": "kimyo",
+      "domain": "stoichiometry",
+      "competence": "moles",
+      "misconception": "mass_molar_mass",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-02",
+      "subject": "kimyo",
+      "domain": "stoichiometry",
+      "competence": "molar_mass",
+      "misconception": "atomic_mass_sum",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-03",
+      "subject": "kimyo",
+      "domain": "stoichiometry",
+      "competence": "gas_volume",
+      "misconception": "normal_conditions",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-04",
+      "subject": "kimyo",
+      "domain": "stoichiometry",
+      "competence": "mass_conservation",
+      "misconception": "balanced_mass",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-05",
+      "subject": "kimyo",
+      "domain": "stoichiometry",
+      "competence": "limiting_reagent",
+      "misconception": "mole_ratio",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-06",
+      "subject": "kimyo",
+      "domain": "solutions",
+      "competence": "mass_fraction",
+      "misconception": "percent_denominator",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-07",
+      "subject": "kimyo",
+      "domain": "solutions",
+      "competence": "dilution",
+      "misconception": "conservation_solute",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-08",
+      "subject": "kimyo",
+      "domain": "solutions",
+      "competence": "molar_concentration",
+      "misconception": "volume_unit",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-09",
+      "subject": "kimyo",
+      "domain": "solutions",
+      "competence": "solution_mass",
+      "misconception": "solute_solvent",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-10",
+      "subject": "kimyo",
+      "domain": "atomic",
+      "competence": "atomic_number",
+      "misconception": "proton_neutron",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-11",
+      "subject": "kimyo",
+      "domain": "atomic",
+      "competence": "isotopes",
+      "misconception": "mass_number",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-12",
+      "subject": "kimyo",
+      "domain": "periodic",
+      "competence": "valency",
+      "misconception": "oxidation_state",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-13",
+      "subject": "kimyo",
+      "domain": "periodic",
+      "competence": "group_period",
+      "misconception": "electron_shell",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-14",
+      "subject": "kimyo",
+      "domain": "reactions",
+      "competence": "equation_balance",
+      "misconception": "atom_conservation",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-15",
+      "subject": "kimyo",
+      "domain": "reactions",
+      "competence": "reaction_type",
+      "misconception": "decomposition_exchange",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-16",
+      "subject": "kimyo",
+      "domain": "reactions",
+      "competence": "oxidation_reduction",
+      "misconception": "electron_balance",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-17",
+      "subject": "kimyo",
+      "domain": "reactions",
+      "competence": "precipitation",
+      "misconception": "solubility",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-18",
+      "subject": "kimyo",
+      "domain": "organic",
+      "competence": "functional_groups",
+      "misconception": "isomer_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-19",
+      "subject": "kimyo",
+      "domain": "organic",
+      "competence": "hydrocarbon_formula",
+      "misconception": "homologous_series",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "kimyo-spec-20",
+      "subject": "kimyo",
+      "domain": "lab",
+      "competence": "experimental_yield",
+      "misconception": "theoretical_actual",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-01",
+      "subject": "biologiya",
+      "domain": "cell",
+      "competence": "mitosis_count",
+      "misconception": "division_exponent",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-02",
+      "subject": "biologiya",
+      "domain": "cell",
+      "competence": "meiosis_products",
+      "misconception": "mitosis_meiosis",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-03",
+      "subject": "biologiya",
+      "domain": "cell",
+      "competence": "organelles",
+      "misconception": "organelle_function",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-04",
+      "subject": "biologiya",
+      "domain": "cell",
+      "competence": "membrane_transport",
+      "misconception": "osmosis_diffusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-05",
+      "subject": "biologiya",
+      "domain": "genetics",
+      "competence": "monohybrid_ratio",
+      "misconception": "genotype_phenotype",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-06",
+      "subject": "biologiya",
+      "domain": "genetics",
+      "competence": "dihybrid_ratio",
+      "misconception": "independent_assortment",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-07",
+      "subject": "biologiya",
+      "domain": "genetics",
+      "competence": "dna_complementarity",
+      "misconception": "base_pair",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-08",
+      "subject": "biologiya",
+      "domain": "genetics",
+      "competence": "dna_length",
+      "misconception": "base_pair_spacing",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-09",
+      "subject": "biologiya",
+      "domain": "genetics",
+      "competence": "protein_translation",
+      "misconception": "codon_amino_acid",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-10",
+      "subject": "biologiya",
+      "domain": "genetics",
+      "competence": "mutation",
+      "misconception": "mutation_type",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-11",
+      "subject": "biologiya",
+      "domain": "human",
+      "competence": "circulation",
+      "misconception": "artery_vein",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-12",
+      "subject": "biologiya",
+      "domain": "human",
+      "competence": "respiration",
+      "misconception": "gas_exchange",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-13",
+      "subject": "biologiya",
+      "domain": "human",
+      "competence": "digestion",
+      "misconception": "enzyme_location",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-14",
+      "subject": "biologiya",
+      "domain": "human",
+      "competence": "nervous_system",
+      "misconception": "reflex_arc",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-15",
+      "subject": "biologiya",
+      "domain": "botany",
+      "competence": "photosynthesis",
+      "misconception": "reactants_products",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-16",
+      "subject": "biologiya",
+      "domain": "botany",
+      "competence": "plant_tissues",
+      "misconception": "tissue_function",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-17",
+      "subject": "biologiya",
+      "domain": "zoology",
+      "competence": "classification",
+      "misconception": "taxonomic_rank",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-18",
+      "subject": "biologiya",
+      "domain": "ecology",
+      "competence": "energy_pyramid",
+      "misconception": "trophic_transfer",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-19",
+      "subject": "biologiya",
+      "domain": "ecology",
+      "competence": "population_growth",
+      "misconception": "growth_rate",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "biologiya-spec-20",
+      "subject": "biologiya",
+      "domain": "experiment",
+      "competence": "control_variable",
+      "misconception": "causal_inference",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-01",
+      "subject": "geografiya",
+      "domain": "cartography",
+      "competence": "map_scale",
+      "misconception": "unit_scale",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-02",
+      "subject": "geografiya",
+      "domain": "cartography",
+      "competence": "ground_distance",
+      "misconception": "scale_direction",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-03",
+      "subject": "geografiya",
+      "domain": "cartography",
+      "competence": "latitude_longitude",
+      "misconception": "coordinate_axis",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-04",
+      "subject": "geografiya",
+      "domain": "cartography",
+      "competence": "time_zones",
+      "misconception": "longitude_time",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-05",
+      "subject": "geografiya",
+      "domain": "cartography",
+      "competence": "azimuth",
+      "misconception": "bearing_direction",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-06",
+      "subject": "geografiya",
+      "domain": "physical",
+      "competence": "altitude_temperature",
+      "misconception": "lapse_rate",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-07",
+      "subject": "geografiya",
+      "domain": "physical",
+      "competence": "air_pressure",
+      "misconception": "pressure_height",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-08",
+      "subject": "geografiya",
+      "domain": "physical",
+      "competence": "rainfall_totals",
+      "misconception": "aggregation",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-09",
+      "subject": "geografiya",
+      "domain": "physical",
+      "competence": "climate_amplitude",
+      "misconception": "max_min",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-10",
+      "subject": "geografiya",
+      "domain": "physical",
+      "competence": "river_gradient",
+      "misconception": "height_length",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-11",
+      "subject": "geografiya",
+      "domain": "physical",
+      "competence": "river_discharge",
+      "misconception": "area_velocity",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-12",
+      "subject": "geografiya",
+      "domain": "population",
+      "competence": "population_density",
+      "misconception": "population_area",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-13",
+      "subject": "geografiya",
+      "domain": "population",
+      "competence": "natural_growth",
+      "misconception": "birth_death",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-14",
+      "subject": "geografiya",
+      "domain": "population",
+      "competence": "migration_balance",
+      "misconception": "in_out",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-15",
+      "subject": "geografiya",
+      "domain": "economy",
+      "competence": "growth_percentage",
+      "misconception": "base_change",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-16",
+      "subject": "geografiya",
+      "domain": "economy",
+      "competence": "sector_share",
+      "misconception": "part_whole",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-17",
+      "subject": "geografiya",
+      "domain": "regional",
+      "competence": "country_capital",
+      "misconception": "neighbor_confusion",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-18",
+      "subject": "geografiya",
+      "domain": "regional",
+      "competence": "physical_regions",
+      "misconception": "region_boundary",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-19",
+      "subject": "geografiya",
+      "domain": "data",
+      "competence": "climograph_reading",
+      "misconception": "seasonal_cycle",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "geografiya-spec-20",
+      "subject": "geografiya",
+      "domain": "data",
+      "competence": "table_interpretation",
+      "misconception": "trend_inference",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-01",
+      "subject": "informatika",
+      "domain": "logic",
+      "competence": "truth_tables",
+      "misconception": "operator_order",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-02",
+      "subject": "informatika",
+      "domain": "logic",
+      "competence": "boolean_equivalence",
+      "misconception": "demorgan",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-03",
+      "subject": "informatika",
+      "domain": "logic",
+      "competence": "binary_conversion",
+      "misconception": "base_place",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-04",
+      "subject": "informatika",
+      "domain": "logic",
+      "competence": "hex_conversion",
+      "misconception": "hex_digit",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-05",
+      "subject": "informatika",
+      "domain": "logic",
+      "competence": "bitwise_operations",
+      "misconception": "bit_mask",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-06",
+      "subject": "informatika",
+      "domain": "algorithms",
+      "competence": "trace_loop",
+      "misconception": "off_by_one",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-07",
+      "subject": "informatika",
+      "domain": "algorithms",
+      "competence": "trace_condition",
+      "misconception": "branch_order",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-08",
+      "subject": "informatika",
+      "domain": "algorithms",
+      "competence": "recursion",
+      "misconception": "base_case",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-09",
+      "subject": "informatika",
+      "domain": "algorithms",
+      "competence": "sorting",
+      "misconception": "algorithm_step",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-10",
+      "subject": "informatika",
+      "domain": "algorithms",
+      "competence": "search",
+      "misconception": "binary_search_invariant",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-11",
+      "subject": "informatika",
+      "domain": "programming",
+      "competence": "variables",
+      "misconception": "scope",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-12",
+      "subject": "informatika",
+      "domain": "programming",
+      "competence": "expressions",
+      "misconception": "precedence",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-13",
+      "subject": "informatika",
+      "domain": "programming",
+      "competence": "arrays",
+      "misconception": "index_boundary",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-14",
+      "subject": "informatika",
+      "domain": "programming",
+      "competence": "strings",
+      "misconception": "slice_boundary",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-15",
+      "subject": "informatika",
+      "domain": "programming",
+      "competence": "functions",
+      "misconception": "parameter_binding",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-16",
+      "subject": "informatika",
+      "domain": "data",
+      "competence": "data_structures",
+      "misconception": "stack_queue",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-17",
+      "subject": "informatika",
+      "domain": "data",
+      "competence": "database_queries",
+      "misconception": "filter_join",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-18",
+      "subject": "informatika",
+      "domain": "networks",
+      "competence": "ip_subnets",
+      "misconception": "network_mask",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-19",
+      "subject": "informatika",
+      "domain": "security",
+      "competence": "authentication",
+      "misconception": "security_principle",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    },
+    {
+      "code": "informatika-spec-20",
+      "subject": "informatika",
+      "domain": "complexity",
+      "competence": "time_complexity",
+      "misconception": "operation_count",
+      "status": "SPEC_ONLY",
+      "implementation": "",
+      "criteria": "Needs source-pinned builder, independent answer validator, 3 justified wrong answers, per-topic QA"
+    }
+  ]
+}
