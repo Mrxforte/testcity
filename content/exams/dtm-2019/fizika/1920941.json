@@ -182,7 +182,7 @@
     "360",
     "240"
    ],
-   "answer": null,
+   "answer": "B",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -192,7 +192,11 @@
    "source": {
     "page": 64,
     "number": 8
-   }
+   },
+   "answer_value": 144.0,
+   "answer_method": "izoxorik_Q_du",
+   "answer_source": "computed",
+   "answer_options_matched": 1
   },
   {
    "id": 10,
@@ -413,7 +417,7 @@
     "38,4",
     "40,8"
    ],
-   "answer": null,
+   "answer": "C",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -423,7 +427,11 @@
    "source": {
     "page": 33,
     "number": 9
-   }
+   },
+   "answer_value": 38.4,
+   "answer_method": "reaktiv_tortish",
+   "answer_source": "computed",
+   "answer_options_matched": 1
   },
   {
    "id": 21,
@@ -638,5 +646,5 @@
  ],
  "questions_count": 30,
  "with_source_map": 30,
- "answered": 0
+ "answered": 2
 }

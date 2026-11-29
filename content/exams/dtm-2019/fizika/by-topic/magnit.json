@@ -12,7 +12,7 @@
     "y o‘qiga qarshi",
     "x o‘qi bo‘ylab"
    ],
-   "answer": null,
+   "answer": "A",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -23,8 +23,12 @@
     "page": 98,
     "number": 13
    },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "v x B = F: B||x, F||y -> v||z",
    "variant": 1920941,
-   "file": "1920941 (2).pdf"
+   "file": "1920941 (2).json"
   },
   {
    "id": 6,
@@ -47,7 +51,7 @@
     "number": 13
    },
    "variant": 1920941,
-   "file": "1920941.pdf"
+   "file": "1920941.json"
   },
   {
    "id": 19,
@@ -70,7 +74,7 @@
     "number": 44
    },
    "variant": 1922941,
-   "file": "1922941 (2).pdf"
+   "file": "1922941 (2).json"
   },
   {
    "id": 19,
@@ -93,7 +97,7 @@
     "number": 44
    },
    "variant": 1922941,
-   "file": "1922941.pdf"
+   "file": "1922941.json"
   },
   {
    "id": 26,
@@ -116,7 +120,7 @@
     "number": 70
    },
    "variant": 1922942,
-   "file": "1922942.pdf"
+   "file": "1922942.json"
   },
   {
    "id": 17,
@@ -139,7 +143,7 @@
     "number": 19
    },
    "variant": 1924941,
-   "file": "1924941 (2).pdf"
+   "file": "1924941 (2).json"
   },
   {
    "id": 17,
@@ -162,7 +166,7 @@
     "number": 19
    },
    "variant": 1924941,
-   "file": "1924941.pdf"
+   "file": "1924941.json"
   },
   {
    "id": 18,
@@ -185,7 +189,7 @@
     "number": 19
    },
    "variant": 1924942,
-   "file": "1924942.pdf"
+   "file": "1924942.json"
   },
   {
    "id": 19,
@@ -208,7 +212,7 @@
     "number": 11
    },
    "variant": 1925912,
-   "file": "1925912.pdf"
+   "file": "1925912.json"
   },
   {
    "id": 27,
@@ -231,7 +235,7 @@
     "number": 43
    },
    "variant": 1925912,
-   "file": "1925912.pdf"
+   "file": "1925912.json"
   },
   {
    "id": 14,
@@ -254,7 +258,7 @@
     "number": 22
    },
    "variant": 1928864,
-   "file": "1928864.pdf"
+   "file": "1928864.json"
   }
  ]
 }

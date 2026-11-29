@@ -14,7 +14,7 @@
     "50 · 1019",
     "50 · 1017"
    ],
-   "answer": null,
+   "answer": "C",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -24,7 +24,11 @@
    "source": {
     "page": 84,
     "number": 26
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "N=q/e=(U/R)*t/e=80/1,6e-19=50*10^19"
   },
   {
    "id": 2,
@@ -56,7 +60,7 @@
     "3/2",
     "2/3"
    ],
-   "answer": null,
+   "answer": "D",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -66,7 +70,11 @@
    "source": {
     "page": 96,
     "number": 34
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "m=kIt teng: 2*1=3*t -> t=2/3 h"
   },
   {
    "id": 4,
@@ -98,7 +106,7 @@
     "7/6",
     "6/5"
    ],
-   "answer": null,
+   "answer": "A",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -108,7 +116,11 @@
    "source": {
     "page": 36,
     "number": 39
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "qayiq siljishi m/(M+m)*L=60/210*3=6/7"
   },
   {
    "id": 6,
@@ -119,7 +131,7 @@
     "y o‘qiga qarshi",
     "x o‘qi bo‘ylab"
    ],
-   "answer": null,
+   "answer": "A",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -129,7 +141,11 @@
    "source": {
     "page": 98,
     "number": 13
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "v x B = F: B||x, F||y -> v||z"
   },
   {
    "id": 7,
@@ -161,7 +177,7 @@
     "4πA/5",
     "4πA/3"
    ],
-   "answer": null,
+   "answer": "B",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -171,7 +187,11 @@
    "source": {
     "page": 40,
     "number": 8
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "v_max=A*w, w=pi/3"
   },
   {
    "id": 9,
@@ -182,7 +202,7 @@
     "360",
     "240"
    ],
-   "answer": null,
+   "answer": "B",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -192,7 +212,13 @@
    "source": {
     "page": 64,
     "number": 8
-   }
+   },
+   "answer_value": 144.0,
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_options_matched": 1,
+   "answer_check": "option_match",
+   "answer_work": "izoxorik: Q=dU=144 kJ"
   },
   {
    "id": 10,
@@ -203,7 +229,7 @@
     "1,6",
     "0,8"
    ],
-   "answer": null,
+   "answer": "B",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -213,7 +239,11 @@
    "source": {
     "page": 107,
     "number": 27
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "T~sqrt(C): 2,5/2,5=1 mks -> f=1 MHz"
   },
   {
    "id": 11,
@@ -245,7 +275,7 @@
     "1,2",
     "0,2"
    ],
-   "answer": null,
+   "answer": "B",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -255,7 +285,11 @@
    "source": {
     "page": 85,
     "number": 40
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "R~L^2 -> dI/I=-2dL/L=0,4%"
   },
   {
    "id": 13,
@@ -266,7 +300,7 @@
     "9E",
     "√1, 06E"
    ],
-   "answer": null,
+   "answer": "A",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -276,7 +310,11 @@
    "source": {
     "page": 109,
     "number": 12
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "E'/E=sqrt(0,99/0,91)=sqrt(1,09)"
   },
   {
    "id": 14,
@@ -287,7 +325,7 @@
     "manﬁy",
     "turli ishorali bo‘lishi mumkin"
    ],
-   "answer": null,
+   "answer": "B",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -297,7 +335,11 @@
    "source": {
     "page": 73,
     "number": 2
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "bir xil ishorali zaryadlar itarishadi -> W>0"
   },
   {
    "id": 15,
@@ -308,7 +350,7 @@
     "0,18",
     "0,36"
    ],
-   "answer": null,
+   "answer": "A",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -318,7 +360,11 @@
    "source": {
     "page": 59,
     "number": 19
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "r=2s/(rho g h)=2*0,073/(1000*10*0,01)=1,46 mm"
   },
   {
    "id": 16,
@@ -350,7 +396,7 @@
     "30",
     "40"
    ],
-   "answer": null,
+   "answer": "D",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -360,7 +406,11 @@
    "source": {
     "page": 116,
     "number": 23
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "d=f(1-1/k)=10; L=d(1+k)=40"
   },
   {
    "id": 18,
@@ -371,7 +421,7 @@
     "v",
     "4v"
    ],
-   "answer": null,
+   "answer": "C",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -381,7 +431,11 @@
    "source": {
     "page": 30,
     "number": 72
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "p_tot: sqrt((3mp v)^2+(4mp v)^2)/(5mp)=v"
   },
   {
    "id": 19,
@@ -413,7 +467,7 @@
     "38,4",
     "40,8"
    ],
-   "answer": null,
+   "answer": "C",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -423,7 +477,13 @@
    "source": {
     "page": 33,
     "number": 9
-   }
+   },
+   "answer_value": 38.4,
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_options_matched": 1,
+   "answer_check": "option_match",
+   "answer_work": "F=12*3200=38,4 kN"
   },
   {
    "id": 21,
@@ -434,7 +494,7 @@
     "4",
     "2"
    ],
-   "answer": null,
+   "answer": "D",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -444,7 +504,11 @@
    "source": {
     "page": 47,
     "number": 27
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "F_ko't=48 N; 48-(6-m)10=(6-m)2 -> m=2 kg"
   },
   {
    "id": 22,
@@ -476,7 +540,7 @@
     "shisha",
     "suv"
    ],
-   "answer": null,
+   "answer": "B",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -486,7 +550,11 @@
    "source": {
     "page": 114,
     "number": 5
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "n=3e8/1,24e8=2,42 -> olmos"
   },
   {
    "id": 24,
@@ -497,7 +565,7 @@
     "25CU2/6",
     "32CU2/5"
    ],
-   "answer": null,
+   "answer": "C",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -507,7 +575,11 @@
    "source": {
     "page": 78,
     "number": 40
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "Q=5CU; C_eq=3C; E=(5CU)^2/(2*3C)=25CU^2/6"
   },
   {
    "id": 25,
@@ -518,7 +590,7 @@
     "20/3",
     "16/3"
    ],
-   "answer": null,
+   "answer": "D",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -528,7 +600,11 @@
    "source": {
     "page": 42,
     "number": 22
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "cos(pi t/8)=-0,5 -> t=16/3 s"
   },
   {
    "id": 26,
@@ -560,7 +636,7 @@
     "4/3 marta kamaygan",
     "5/3 marta ortgan"
    ],
-   "answer": null,
+   "answer": "A",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -570,7 +646,11 @@
    "source": {
     "page": 55,
     "number": 45
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "V'=V*T'/T*p/p'=V*2/1,5=4/3 V"
   },
   {
    "id": 28,
@@ -581,7 +661,7 @@
     "pc2",
     "5E"
    ],
-   "answer": null,
+   "answer": "C",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -591,7 +671,11 @@
    "source": {
     "page": 112,
     "number": 43
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "v=pc^2/E"
   },
   {
    "id": 29,
@@ -602,7 +686,7 @@
     "0,6",
     "0,45"
    ],
-   "answer": null,
+   "answer": "C",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -612,7 +696,11 @@
    "source": {
     "page": 122,
     "number": 29
-   }
+   },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "F=(P/c)(1+r)=100/3e8*1,8=0,6 mkN"
   },
   {
    "id": 30,
@@ -638,5 +726,5 @@
  ],
  "questions_count": 30,
  "with_source_map": 30,
- "answered": 0
+ "answered": 21
 }

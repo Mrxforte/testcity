@@ -1038,7 +1038,8 @@
     "MULTI_SELECT": 7
    },
    "with_source": 537,
-   "four_options": 510
+   "four_options": 510,
+   "answered": 0
   },
   "fizika": {
    "questions": 510,
@@ -1062,7 +1063,8 @@
     "MULTI_SELECT": 3
    },
    "with_source": 510,
-   "four_options": 509
+   "four_options": 509,
+   "answered": 23
   },
   "fransuz-tili": {
    "questions": 480,
@@ -1078,7 +1080,8 @@
     "CALCULATION": 1
    },
    "with_source": 480,
-   "four_options": 480
+   "four_options": 480,
+   "answered": 0
   },
   "geografiya": {
    "questions": 540,
@@ -1099,7 +1102,8 @@
     "COMPARISON": 1
    },
    "with_source": 540,
-   "four_options": 537
+   "four_options": 537,
+   "answered": 0
   },
   "ingliz-tili": {
    "questions": 480,
@@ -1114,7 +1118,8 @@
     "CONCEPT": 480
    },
    "with_source": 480,
-   "four_options": 480
+   "four_options": 480,
+   "answered": 0
   },
   "kimyo": {
    "questions": 510,
@@ -1133,7 +1138,8 @@
     "MULTI_SELECT": 4
    },
    "with_source": 510,
-   "four_options": 510
+   "four_options": 510,
+   "answered": 0
   },
   "matematika": {
    "questions": 510,
@@ -1153,7 +1159,8 @@
     "MULTI_SELECT": 2
    },
    "with_source": 510,
-   "four_options": 510
+   "four_options": 510,
+   "answered": 0
   },
   "nemis-tili": {
    "questions": 511,
@@ -1168,7 +1175,8 @@
     "CALCULATION": 6
    },
    "with_source": 510,
-   "four_options": 510
+   "four_options": 510,
+   "answered": 0
   },
   "ona-tili": {
    "questions": 520,
@@ -1187,7 +1195,8 @@
     "MULTI_SELECT": 2
    },
    "with_source": 520,
-   "four_options": 510
+   "four_options": 510,
+   "answered": 0
   },
   "tarix": {
    "questions": 492,
@@ -1207,7 +1216,8 @@
     "MULTI_SELECT": 6
    },
    "with_source": 492,
-   "four_options": 449
+   "four_options": 449,
+   "answered": 0
   }
  }
 }

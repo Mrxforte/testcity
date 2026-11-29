@@ -12,7 +12,7 @@
     "y o‘qiga qarshi",
     "x o‘qi bo‘ylab"
    ],
-   "answer": null,
+   "answer": "A",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -23,8 +23,12 @@
     "page": 98,
     "number": 13
    },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "v x B = F: B||x, F||y -> v||z",
    "variant": 1920941,
-   "file": "1920941 (2).pdf"
+   "file": "1920941 (2).json"
   },
   {
    "id": 13,
@@ -35,7 +39,7 @@
     "9E",
     "√1, 06E"
    ],
-   "answer": null,
+   "answer": "A",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -46,8 +50,12 @@
     "page": 109,
     "number": 12
    },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "E'/E=sqrt(0,99/0,91)=sqrt(1,09)",
    "variant": 1920941,
-   "file": "1920941 (2).pdf"
+   "file": "1920941 (2).json"
   },
   {
    "id": 14,
@@ -58,7 +66,7 @@
     "manﬁy",
     "turli ishorali bo‘lishi mumkin"
    ],
-   "answer": null,
+   "answer": "B",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -69,8 +77,12 @@
     "page": 73,
     "number": 2
    },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "bir xil ishorali zaryadlar itarishadi -> W>0",
    "variant": 1920941,
-   "file": "1920941 (2).pdf"
+   "file": "1920941 (2).json"
   },
   {
    "id": 18,
@@ -81,7 +93,7 @@
     "v",
     "4v"
    ],
-   "answer": null,
+   "answer": "C",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -92,8 +104,12 @@
     "page": 30,
     "number": 72
    },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "p_tot: sqrt((3mp v)^2+(4mp v)^2)/(5mp)=v",
    "variant": 1920941,
-   "file": "1920941 (2).pdf"
+   "file": "1920941 (2).json"
   },
   {
    "id": 24,
@@ -104,7 +120,7 @@
     "25CU2/6",
     "32CU2/5"
    ],
-   "answer": null,
+   "answer": "C",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -115,8 +131,12 @@
     "page": 78,
     "number": 40
    },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "Q=5CU; C_eq=3C; E=(5CU)^2/(2*3C)=25CU^2/6",
    "variant": 1920941,
-   "file": "1920941 (2).pdf"
+   "file": "1920941 (2).json"
   },
   {
    "id": 28,
@@ -127,7 +147,7 @@
     "pc2",
     "5E"
    ],
-   "answer": null,
+   "answer": "C",
    "needs_review": false,
    "subject": "fizika",
    "grade": 11,
@@ -138,8 +158,12 @@
     "page": 112,
     "number": 43
    },
+   "answer_method": "manual_reasoning",
+   "answer_source": "computed",
+   "answer_check": "option_match",
+   "answer_work": "v=pc^2/E",
    "variant": 1920941,
-   "file": "1920941 (2).pdf"
+   "file": "1920941 (2).json"
   },
   {
    "id": 6,
@@ -162,7 +186,7 @@
     "number": 13
    },
    "variant": 1920941,
-   "file": "1920941.pdf"
+   "file": "1920941.json"
   },
   {
    "id": 13,
@@ -185,7 +209,7 @@
     "number": 12
    },
    "variant": 1920941,
-   "file": "1920941.pdf"
+   "file": "1920941.json"
   },
   {
    "id": 14,
@@ -208,7 +232,7 @@
     "number": 2
    },
    "variant": 1920941,
-   "file": "1920941.pdf"
+   "file": "1920941.json"
   },
   {
    "id": 18,
@@ -231,7 +255,7 @@
     "number": 72
    },
    "variant": 1920941,
-   "file": "1920941.pdf"
+   "file": "1920941.json"
   },
   {
    "id": 24,
@@ -254,7 +278,7 @@
     "number": 40
    },
    "variant": 1920941,
-   "file": "1920941.pdf"
+   "file": "1920941.json"
   },
   {
    "id": 28,
@@ -277,7 +301,7 @@
     "number": 43
    },
    "variant": 1920941,
-   "file": "1920941.pdf"
+   "file": "1920941.json"
   },
   {
    "id": 1,
@@ -300,7 +324,7 @@
     "number": 2
    },
    "variant": 1920942,
-   "file": "1920942.pdf"
+   "file": "1920942.json"
   },
   {
    "id": 8,
@@ -323,7 +347,7 @@
     "number": 43
    },
    "variant": 1920942,
-   "file": "1920942.pdf"
+   "file": "1920942.json"
   },
   {
    "id": 16,
@@ -346,7 +370,7 @@
     "number": 14
    },
    "variant": 1920942,
-   "file": "1920942.pdf"
+   "file": "1920942.json"
   },
   {
    "id": 18,
@@ -369,7 +393,7 @@
     "number": 15
    },
    "variant": 1920942,
-   "file": "1920942.pdf"
+   "file": "1920942.json"
   },
   {
    "id": 19,
@@ -392,7 +416,7 @@
     "number": 1
    },
    "variant": 1920942,
-   "file": "1920942.pdf"
+   "file": "1920942.json"
   },
   {
    "id": 23,
@@ -415,7 +439,7 @@
     "number": 12
    },
    "variant": 1920942,
-   "file": "1920942.pdf"
+   "file": "1920942.json"
   },
   {
    "id": 3,
@@ -438,7 +462,7 @@
     "number": 48
    },
    "variant": 1921916,
-   "file": "1921916 (2).pdf"
+   "file": "1921916 (2).json"
   },
   {
    "id": 4,
@@ -461,7 +485,7 @@
     "number": 10
    },
    "variant": 1921916,
-   "file": "1921916 (2).pdf"
+   "file": "1921916 (2).json"
   },
   {
    "id": 10,
@@ -484,7 +508,7 @@
     "number": 56
    },
    "variant": 1921916,
-   "file": "1921916 (2).pdf"
+   "file": "1921916 (2).json"
   },
   {
    "id": 13,
@@ -507,7 +531,7 @@
     "number": 70
    },
    "variant": 1921916,
-   "file": "1921916 (2).pdf"
+   "file": "1921916 (2).json"
   },
   {
    "id": 14,
@@ -530,7 +554,7 @@
     "number": 1
    },
    "variant": 1921916,
-   "file": "1921916 (2).pdf"
+   "file": "1921916 (2).json"
   },
   {
    "id": 20,
@@ -553,7 +577,7 @@
     "number": 11
    },
    "variant": 1921916,
-   "file": "1921916 (2).pdf"
+   "file": "1921916 (2).json"
   },
   {
    "id": 25,
@@ -576,7 +600,7 @@
     "number": 11
    },
    "variant": 1921916,
-   "file": "1921916 (2).pdf"
+   "file": "1921916 (2).json"
   },
   {
    "id": 29,
@@ -599,7 +623,7 @@
     "number": 34
    },
    "variant": 1921916,
-   "file": "1921916 (2).pdf"
+   "file": "1921916 (2).json"
   },
   {
    "id": 3,
@@ -622,7 +646,7 @@
     "number": 48
    },
    "variant": 1921916,
-   "file": "1921916.pdf"
+   "file": "1921916.json"
   },
   {
    "id": 4,
@@ -645,7 +669,7 @@
     "number": 10
    },
    "variant": 1921916,
-   "file": "1921916.pdf"
+   "file": "1921916.json"
   },
   {
    "id": 10,
@@ -668,7 +692,7 @@
     "number": 56
    },
    "variant": 1921916,
-   "file": "1921916.pdf"
+   "file": "1921916.json"
   },
   {
    "id": 13,
@@ -691,7 +715,7 @@
     "number": 70
    },
    "variant": 1921916,
-   "file": "1921916.pdf"
+   "file": "1921916.json"
   },
   {
    "id": 14,
@@ -714,7 +738,7 @@
     "number": 1
    },
    "variant": 1921916,
-   "file": "1921916.pdf"
+   "file": "1921916.json"
   },
   {
    "id": 20,
@@ -737,7 +761,7 @@
     "number": 11
    },
    "variant": 1921916,
-   "file": "1921916.pdf"
+   "file": "1921916.json"
   },
   {
    "id": 25,
@@ -760,7 +784,7 @@
     "number": 11
    },
    "variant": 1921916,
-   "file": "1921916.pdf"
+   "file": "1921916.json"
   },
   {
    "id": 29,
@@ -783,7 +807,7 @@
     "number": 34
    },
    "variant": 1921916,
-   "file": "1921916.pdf"
+   "file": "1921916.json"
   },
   {
    "id": 1,
@@ -806,7 +830,7 @@
     "number": 48
    },
    "variant": 1921917,
-   "file": "1921917.pdf"
+   "file": "1921917.json"
   },
   {
    "id": 8,
@@ -829,7 +853,7 @@
     "number": 68
    },
    "variant": 1921917,
-   "file": "1921917.pdf"
+   "file": "1921917.json"
   },
   {
    "id": 24,
@@ -852,7 +876,7 @@
     "number": 16
    },
    "variant": 1921917,
-   "file": "1921917.pdf"
+   "file": "1921917.json"
   },
   {
    "id": 27,
@@ -875,7 +899,7 @@
     "number": 11
    },
    "variant": 1921917,
-   "file": "1921917.pdf"
+   "file": "1921917.json"
   },
   {
    "id": 2,
@@ -898,7 +922,7 @@
     "number": 1
    },
    "variant": 1922941,
-   "file": "1922941 (2).pdf"
+   "file": "1922941 (2).json"
   },
   {
    "id": 5,
@@ -921,7 +945,7 @@
     "number": 53
    },
    "variant": 1922941,
-   "file": "1922941 (2).pdf"
+   "file": "1922941 (2).json"
   },
   {
    "id": 12,
@@ -944,7 +968,7 @@
     "number": 50
    },
    "variant": 1922941,
-   "file": "1922941 (2).pdf"
+   "file": "1922941 (2).json"
   },
   {
    "id": 18,
@@ -967,7 +991,7 @@
     "number": 10
    },
    "variant": 1922941,
-   "file": "1922941 (2).pdf"
+   "file": "1922941 (2).json"
   },
   {
    "id": 23,
@@ -990,7 +1014,7 @@
     "number": 43
    },
    "variant": 1922941,
-   "file": "1922941 (2).pdf"
+   "file": "1922941 (2).json"
   },
   {
    "id": 25,
@@ -1013,7 +1037,7 @@
     "number": 9
    },
    "variant": 1922941,
-   "file": "1922941 (2).pdf"
+   "file": "1922941 (2).json"
   },
   {
    "id": 27,
@@ -1036,7 +1060,7 @@
     "number": 7
    },
    "variant": 1922941,
-   "file": "1922941 (2).pdf"
+   "file": "1922941 (2).json"
   },
   {
    "id": 28,
@@ -1059,7 +1083,7 @@
     "number": 40
    },
    "variant": 1922941,
-   "file": "1922941 (2).pdf"
+   "file": "1922941 (2).json"
   },
   {
    "id": 30,
@@ -1082,7 +1106,7 @@
     "number": 43
    },
    "variant": 1922941,
-   "file": "1922941 (2).pdf"
+   "file": "1922941 (2).json"
   },
   {
    "id": 2,
@@ -1105,7 +1129,7 @@
     "number": 1
    },
    "variant": 1922941,
-   "file": "1922941.pdf"
+   "file": "1922941.json"
   },
   {
    "id": 5,
@@ -1128,7 +1152,7 @@
     "number": 53
    },
    "variant": 1922941,
-   "file": "1922941.pdf"
+   "file": "1922941.json"
   },
   {
    "id": 12,
@@ -1151,7 +1175,7 @@
     "number": 50
    },
    "variant": 1922941,
-   "file": "1922941.pdf"
+   "file": "1922941.json"
   },
   {
    "id": 18,
@@ -1174,7 +1198,7 @@
     "number": 10
    },
    "variant": 1922941,
-   "file": "1922941.pdf"
+   "file": "1922941.json"
   },
   {
    "id": 23,
@@ -1197,7 +1221,7 @@
     "number": 43
    },
    "variant": 1922941,
-   "file": "1922941.pdf"
+   "file": "1922941.json"
   },
   {
    "id": 25,
@@ -1220,7 +1244,7 @@
     "number": 9
    },
    "variant": 1922941,
-   "file": "1922941.pdf"
+   "file": "1922941.json"
   },
   {
    "id": 27,
@@ -1243,7 +1267,7 @@
     "number": 7
    },
    "variant": 1922941,
-   "file": "1922941.pdf"
+   "file": "1922941.json"
   },
   {
    "id": 28,
@@ -1266,7 +1290,7 @@
     "number": 40
    },
    "variant": 1922941,
-   "file": "1922941.pdf"
+   "file": "1922941.json"
   },
   {
    "id": 30,
@@ -1289,7 +1313,7 @@
     "number": 43
    },
    "variant": 1922941,
-   "file": "1922941.pdf"
+   "file": "1922941.json"
   },
   {
    "id": 5,
@@ -1312,7 +1336,7 @@
     "number": 8
    },
    "variant": 1922942,
-   "file": "1922942.pdf"
+   "file": "1922942.json"
   },
   {
    "id": 7,
@@ -1335,7 +1359,7 @@
     "number": 57
    },
    "variant": 1922942,
-   "file": "1922942.pdf"
+   "file": "1922942.json"
   },
   {
    "id": 8,
@@ -1358,7 +1382,7 @@
     "number": 8
    },
    "variant": 1922942,
-   "file": "1922942.pdf"
+   "file": "1922942.json"
   },
   {
    "id": 14,
@@ -1381,7 +1405,7 @@
     "number": 2
    },
    "variant": 1922942,
-   "file": "1922942.pdf"
+   "file": "1922942.json"
   },
   {
    "id": 17,
@@ -1404,7 +1428,7 @@
     "number": 39
    },
    "variant": 1922942,
-   "file": "1922942.pdf"
+   "file": "1922942.json"
   },
   {
    "id": 18,
@@ -1427,7 +1451,7 @@
     "number": 54
    },
    "variant": 1922942,
-   "file": "1922942.pdf"
+   "file": "1922942.json"
   },
   {
    "id": 27,
@@ -1450,7 +1474,7 @@
     "number": 19
    },
    "variant": 1922942,
-   "file": "1922942.pdf"
+   "file": "1922942.json"
   },
   {
    "id": 28,
@@ -1473,7 +1497,7 @@
     "number": 30
    },
    "variant": 1922942,
-   "file": "1922942.pdf"
+   "file": "1922942.json"
   },
   {
    "id": 29,
@@ -1496,7 +1520,7 @@
     "number": 21
    },
    "variant": 1922942,
-   "file": "1922942.pdf"
+   "file": "1922942.json"
   },
   {
    "id": 1,
@@ -1519,7 +1543,7 @@
     "number": 22
    },
    "variant": 1923941,
-   "file": "1923941 (2).pdf"
+   "file": "1923941 (2).json"
   },
   {
    "id": 5,
@@ -1542,7 +1566,7 @@
     "number": 22
    },
    "variant": 1923941,
-   "file": "1923941 (2).pdf"
+   "file": "1923941 (2).json"
   },
   {
    "id": 8,
@@ -1565,7 +1589,7 @@
     "number": 8
    },
    "variant": 1923941,
-   "file": "1923941 (2).pdf"
+   "file": "1923941 (2).json"
   },
   {
    "id": 16,
@@ -1588,7 +1612,7 @@
     "number": 39
    },
    "variant": 1923941,
-   "file": "1923941 (2).pdf"
+   "file": "1923941 (2).json"
   },
   {
    "id": 18,
@@ -1611,7 +1635,7 @@
     "number": 19
    },
    "variant": 1923941,
-   "file": "1923941 (2).pdf"
+   "file": "1923941 (2).json"
   },
   {
    "id": 19,
@@ -1634,7 +1658,7 @@
     "number": 45
    },
    "variant": 1923941,
-   "file": "1923941 (2).pdf"
+   "file": "1923941 (2).json"
   },
   {
    "id": 25,
@@ -1657,7 +1681,7 @@
     "number": 19
    },
    "variant": 1923941,
-   "file": "1923941 (2).pdf"
+   "file": "1923941 (2).json"
   },
   {
    "id": 28,
@@ -1680,7 +1704,7 @@
     "number": 13
    },
    "variant": 1923941,
-   "file": "1923941 (2).pdf"
+   "file": "1923941 (2).json"
   },
   {
    "id": 1,
@@ -1703,7 +1727,7 @@
     "number": 22
    },
    "variant": 1923941,
-   "file": "1923941.pdf"
+   "file": "1923941.json"
   },
   {
    "id": 5,
@@ -1726,7 +1750,7 @@
     "number": 22
    },
    "variant": 1923941,
-   "file": "1923941.pdf"
+   "file": "1923941.json"
   },
   {
    "id": 8,
@@ -1749,7 +1773,7 @@
     "number": 8
    },
    "variant": 1923941,
-   "file": "1923941.pdf"
+   "file": "1923941.json"
   },
   {
    "id": 16,
@@ -1772,7 +1796,7 @@
     "number": 39
    },
    "variant": 1923941,
-   "file": "1923941.pdf"
+   "file": "1923941.json"
   },
   {
    "id": 18,
@@ -1795,7 +1819,7 @@
     "number": 19
    },
    "variant": 1923941,
-   "file": "1923941.pdf"
+   "file": "1923941.json"
   },
   {
    "id": 19,
@@ -1818,7 +1842,7 @@
     "number": 45
    },
    "variant": 1923941,
-   "file": "1923941.pdf"
+   "file": "1923941.json"
   },
   {
    "id": 25,
@@ -1841,7 +1865,7 @@
     "number": 19
    },
    "variant": 1923941,
-   "file": "1923941.pdf"
+   "file": "1923941.json"
   },
   {
    "id": 28,
@@ -1864,7 +1888,7 @@
     "number": 13
    },
    "variant": 1923941,
-   "file": "1923941.pdf"
+   "file": "1923941.json"
   },
   {
    "id": 12,
@@ -1887,7 +1911,7 @@
     "number": 19
    },
    "variant": 1923942,
-   "file": "1923942.pdf"
+   "file": "1923942.json"
   },
   {
    "id": 14,
@@ -1910,7 +1934,7 @@
     "number": 40
    },
    "variant": 1923942,
-   "file": "1923942.pdf"
+   "file": "1923942.json"
   },
   {
    "id": 21,
@@ -1933,7 +1957,7 @@
     "number": 47
    },
    "variant": 1923942,
-   "file": "1923942.pdf"
+   "file": "1923942.json"
   },
   {
    "id": 24,
@@ -1956,7 +1980,7 @@
     "number": 19
    },
    "variant": 1923942,
-   "file": "1923942.pdf"
+   "file": "1923942.json"
   },
   {
    "id": 27,
@@ -1979,7 +2003,7 @@
     "number": 19
    },
    "variant": 1923942,
-   "file": "1923942.pdf"
+   "file": "1923942.json"
   },
   {
    "id": 9,
@@ -2002,7 +2026,7 @@
     "number": 65
    },
    "variant": 1924941,
-   "file": "1924941 (2).pdf"
+   "file": "1924941 (2).json"
   },
   {
    "id": 16,
@@ -2025,7 +2049,7 @@
     "number": 24
    },
    "variant": 1924941,
-   "file": "1924941 (2).pdf"
+   "file": "1924941 (2).json"
   },
   {
    "id": 17,
@@ -2048,7 +2072,7 @@
     "number": 19
    },
    "variant": 1924941,
-   "file": "1924941 (2).pdf"
+   "file": "1924941 (2).json"
   },
   {
    "id": 19,
@@ -2071,7 +2095,7 @@
     "number": 40
    },
    "variant": 1924941,
-   "file": "1924941 (2).pdf"
+   "file": "1924941 (2).json"
   },
   {
    "id": 9,
@@ -2094,7 +2118,7 @@
     "number": 65
    },
    "variant": 1924941,
-   "file": "1924941.pdf"
+   "file": "1924941.json"
   },
   {
    "id": 16,
@@ -2117,7 +2141,7 @@
     "number": 24
    },
    "variant": 1924941,
-   "file": "1924941.pdf"
+   "file": "1924941.json"
   },
   {
    "id": 17,
@@ -2140,7 +2164,7 @@
     "number": 19
    },
    "variant": 1924941,
-   "file": "1924941.pdf"
+   "file": "1924941.json"
   },
   {
    "id": 19,
@@ -2163,7 +2187,7 @@
     "number": 40
    },
    "variant": 1924941,
-   "file": "1924941.pdf"
+   "file": "1924941.json"
   },
   {
    "id": 3,
@@ -2186,7 +2210,7 @@
     "number": 46
    },
    "variant": 1924942,
-   "file": "1924942.pdf"
+   "file": "1924942.json"
   },
   {
    "id": 9,
@@ -2209,7 +2233,7 @@
     "number": 24
    },
    "variant": 1924942,
-   "file": "1924942.pdf"
+   "file": "1924942.json"
   },
   {
    "id": 14,
@@ -2232,7 +2256,7 @@
     "number": 48
    },
    "variant": 1924942,
-   "file": "1924942.pdf"
+   "file": "1924942.json"
   },
   {
    "id": 16,
@@ -2255,7 +2279,7 @@
     "number": 24
    },
    "variant": 1924942,
-   "file": "1924942.pdf"
+   "file": "1924942.json"
   },
   {
    "id": 18,
@@ -2278,7 +2302,7 @@
     "number": 19
    },
    "variant": 1924942,
-   "file": "1924942.pdf"
+   "file": "1924942.json"
   },
   {
    "id": 21,
@@ -2301,7 +2325,7 @@
     "number": 22
    },
    "variant": 1924942,
-   "file": "1924942.pdf"
+   "file": "1924942.json"
   },
   {
    "id": 25,
@@ -2324,7 +2348,7 @@
     "number": 55
    },
    "variant": 1924942,
-   "file": "1924942.pdf"
+   "file": "1924942.json"
   },
   {
    "id": 15,
@@ -2347,7 +2371,7 @@
     "number": 25
    },
    "variant": 1925912,
-   "file": "1925912.pdf"
+   "file": "1925912.json"
   },
   {
    "id": 19,
@@ -2370,7 +2394,7 @@
     "number": 11
    },
    "variant": 1925912,
-   "file": "1925912.pdf"
+   "file": "1925912.json"
   },
   {
    "id": 22,
@@ -2393,7 +2417,7 @@
     "number": 4
    },
    "variant": 1925912,
-   "file": "1925912.pdf"
+   "file": "1925912.json"
   },
   {
    "id": 23,
@@ -2416,7 +2440,7 @@
     "number": 56
    },
    "variant": 1925912,
-   "file": "1925912.pdf"
+   "file": "1925912.json"
   },
   {
    "id": 1,
@@ -2439,7 +2463,7 @@
     "number": 10
    },
    "variant": 1928864,
-   "file": "1928864.pdf"
+   "file": "1928864.json"
   },
   {
    "id": 7,
@@ -2462,7 +2486,7 @@
     "number": 76
    },
    "variant": 1928864,
-   "file": "1928864.pdf"
+   "file": "1928864.json"
   },
   {
    "id": 20,
@@ -2485,7 +2509,7 @@
     "number": 1
    },
    "variant": 1928864,
-   "file": "1928864.pdf"
+   "file": "1928864.json"
   },
   {
    "id": 27,
@@ -2508,7 +2532,7 @@
     "number": 28
    },
    "variant": 1928864,
-   "file": "1928864.pdf"
+   "file": "1928864.json"
   }
  ]
 }
