@@ -19,10 +19,10 @@ from itemgen.contracts import Evidence, Item, ItemError, validate_item
 SUBJECTS = ("matematika", "chizmachilik")
 GEOMETRY_FAMILIES = (
     "RECTANGLE_AREA", "RECTANGLE_PERIMETER", "RECTANGLE_MISSING_SIDE",
-    "RECTANGLE_COMPARISON", "RECTANGLE_MATCHING",
+    "RECTANGLE_COMPARISON",
     "PRISM_VOLUME", "PRISM_SURFACE_AREA", "PRISM_MISSING_HEIGHT",
     "ORTHOGRAPHIC_FRONT", "ORTHOGRAPHIC_TOP", "ORTHOGRAPHIC_SIDE",
-    "VIEW_MATCHING", "PRISM_PROJECTION_REASONING",
+    "PRISM_PROJECTION_REASONING",
 )
 SHAPES = ("rectangle", "rectangular_prism")
 
@@ -218,3 +218,60 @@ def verify_geometry_item(item: Item) -> str:
     if answer is None:
         raise ItemError(f"No independent validator for {family}")
     return str(answer)
+
+# History's MATCHING is adapted to independently derived geometry relationships.
+# All four options are complete permutations of the same four mathematical pairs.
+def geometry_matching_item(
+    *, subject: str, evidence: Evidence, topic: str, grade: int, seed: int = 0
+) -> Item:
+    import itertools
+    rng = Random(seed)
+    w, d, h = rng.sample(range(3, 13), 3)
+    p = Prism(w, d, h)
+    labels = [
+        "Old proyeksiyaning yuzi",
+        "Ust proyeksiyaning yuzi",
+        "Yon proyeksiyaning yuzi",
+        "Jismning hajmi",
+    ]
+    values = [w*h, w*d, d*h, p.volume]
+    if len(set(values)) != 4:
+        raise ItemError("Projection matching requires four distinct results")
+    order = rng.sample(range(4), 4)
+    shown = [values[i] for i in order]
+    right = tuple(order.index(i) for i in range(4))
+    candidates = [x for x in itertools.permutations(range(4)) if x != right]
+    # Prefer close matching distractors: only swap two linked pairs.
+    candidates.sort(key=lambda x: (sum(a != b for a,b in zip(x, right)), x))
+    wrong = [", ".join(f"{j+1}-{chr(65+x[j])}" for j in range(4))
+             for x in candidates[:3]]
+    answer = ", ".join(f"{j+1}-{chr(65+right[j])}" for j in range(4))
+    described = "\\n".join(f"{i+1}) {label}" for i, label in enumerate(labels))
+    marked = "\\n".join(f"{chr(65+i)}) {value}" for i, value in enumerate(shown))
+    return _create(
+        subject, "GEOMETRY_MATCHING",
+        f"Eni {w}, chuqurligi {d}, balandligi {h} sm. "
+        "Proyeksiya va geometrik qiymatlarni moslashtiring:\\n"
+        f"{described}\\n{marked}",
+        answer, wrong,
+        f"Old={w*h}, ust={w*d}, yon={d*h}, hajm={p.volume}. "
+        f"To'g'ri juftlash: {answer}.",
+        evidence, topic, grade, rng,
+        (f"prism={w},{d},{h}", f"matching_order={','.join(map(str, order))}"),
+    )
+
+
+_previous_verify_geometry_item = verify_geometry_item
+
+
+def verify_geometry_item(item: Item) -> str:
+    if item.algorithm.endswith("-geometry-geometry_matching"):
+        tags = dict(t.split("=", 1) for t in item.tags if "=" in t)
+        w, d, h = map(int, tags["prism"].split(","))
+        values = [w*h, w*d, d*h, w*d*h]
+        order = list(map(int, tags["matching_order"].split(",")))
+        if sorted(order) != [0, 1, 2, 3] or len(set(values)) != 4:
+            raise ItemError("Invalid geometry matching inputs")
+        mapping = [order.index(i) for i in range(4)]
+        return ", ".join(f"{j+1}-{chr(65+mapping[j])}" for j in range(4))
+    return _previous_verify_geometry_item(item)
