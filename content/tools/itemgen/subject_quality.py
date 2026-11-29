@@ -15,6 +15,13 @@ from typing import Any
 NON_HISTORY_SUBJECTS = (
     "matematika", "ona-tili", "adabiyot", "ingliz-tili", "rus-tili",
     "fizika", "kimyo", "biologiya", "geografiya", "informatika",
+    "fransuz-tili", "nemis-tili", "ozbek-tili", "astronomiya",
+    "tabiatshunoslik", "tabiiy-fanlar", "dunyo-dinlari-tarixi",
+    "huquq", "manaviyat-asoslari", "milliy-istiqlol-goyasi",
+    "odobnoma", "tarbiya", "vatan-tuygusi",
+    "chaqiruv-tayyorgarligi", "chizmachilik",
+    "jismoniy-tarbiya", "musiqa", "tasviriy-sanat",
+    "texnologiya", "iqtisod",
 )
 
 @dataclass(frozen=True)
@@ -51,6 +58,36 @@ POLICIES = {
     "informatika": SubjectQualityPolicy("informatika", Decimal("0.25"), 1.55, True, True,
         ("off_by_one", "operator_precedence", "binary_base", "type", "algorithm_trace")),
 }
+
+# Independent discipline policies for subjects not yet visible in the mobile catalogue.
+# Policies are audit rules, not proof that 20 generation algorithms exist.
+_ADDITIONAL_POLICIES = {
+    "fransuz-tili": (None, 1.5, False, ("accord", "genre", "temps", "preposition", "register")),
+    "nemis-tili": (None, 1.5, False, ("kasus", "genus", "wortstellung", "konjugation", "artikel")),
+    "ozbek-tili": (None, 1.5, False, ("imlo", "kelishik", "zamon", "gap_bolagi", "tinish")),
+    "astronomiya": (Decimal("0.25"), 1.6, True, ("orbital_period", "coordinates", "scale", "units")),
+    "tabiatshunoslik": (Decimal("0.25"), 1.55, True, ("classification", "process", "cause", "measurement")),
+    "tabiiy-fanlar": (Decimal("0.25"), 1.55, True, ("experiment", "unit", "process", "graph")),
+    "dunyo-dinlari-tarixi": (None, 1.6, False, ("source", "era", "tradition", "region")),
+    "huquq": (None, 1.55, False, ("exception", "authority", "legal_scope", "rights")),
+    "manaviyat-asoslari": (None, 1.55, False, ("values", "ethical_reasoning", "case", "context")),
+    "milliy-istiqlol-goyasi": (None, 1.55, False, ("principle", "document", "chronology", "cause")),
+    "odobnoma": (None, 1.55, False, ("etiquette", "context", "consequence", "empathy")),
+    "tarbiya": (None, 1.55, False, ("responsibility", "choice", "context", "consequence")),
+    "vatan-tuygusi": (None, 1.55, False, ("region", "heritage", "symbol", "source")),
+    "chaqiruv-tayyorgarligi": (Decimal("0.25"), 1.55, True, ("safety", "procedure", "orientation", "first_aid")),
+    "chizmachilik": (Decimal("0.25"), 1.55, True, ("projection", "dimension", "scale", "view")),
+    "jismoniy-tarbiya": (Decimal("0.25"), 1.55, False, ("safety", "rule", "physiology", "technique")),
+    "musiqa": (Decimal("0.25"), 1.55, True, ("notation", "rhythm", "interval", "form")),
+    "tasviriy-sanat": (None, 1.55, True, ("composition", "perspective", "color", "technique")),
+    "texnologiya": (Decimal("0.25"), 1.55, True, ("measurement", "material", "safety", "process")),
+    "iqtisod": (Decimal("0.25"), 1.55, True, ("cost", "elasticity", "percent", "opportunity_cost")),
+}
+for _subject, (_ratio, _length, _visual, _errors) in _ADDITIONAL_POLICIES.items():
+    POLICIES[_subject] = SubjectQualityPolicy(
+        _subject, _ratio, _length, True, _visual, _errors
+    )
+assert set(POLICIES) == set(NON_HISTORY_SUBJECTS), "Every non-History subject needs a quality policy"
 
 _NUMERIC = re.compile(r"^\s*([+-]?\d+(?:[.,]\d+)?)\s*(.*?)\s*$")
 _YEAR = re.compile(r"^\s*(mil\.\s*avv\.\s*)?(\d{3,4})(?:\s*[-–]?\s*yil(?:da)?)?\s*$", re.I)
