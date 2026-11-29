@@ -1,6 +1,7 @@
 name: Backend Architecture TDD
 
 on:
+  workflow_dispatch:
   push:
     branches: [master]
     paths:
@@ -10,6 +11,7 @@ on:
       - "data/external_exams.py"
       - "presentation/http/external_exam_views.py"
       - "presentation/http/urls.py"
+      - "scripts/smoke_external_exams.py"
       - "docs/BACKEND_REFACTOR_TDD.md"
       - ".github/workflows/backend-architecture-tdd.yml"
   pull_request:
@@ -39,6 +41,8 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Check Django configuration
         run: python manage.py check
+      - name: Run live upstream smoke checks
+        run: python -m scripts.smoke_external_exams
       - name: Run architecture and ticket TDD contracts
         run: |
           python manage.py test \
