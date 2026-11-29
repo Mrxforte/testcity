@@ -11,7 +11,6 @@ is required before promotion to VERIFIED or production tickets.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from fractions import Fraction
 from random import Random
 
 from itemgen.contracts import Evidence, Item, ItemError, validate_item
@@ -22,7 +21,7 @@ GEOMETRY_FAMILIES = (
     "RECTANGLE_COMPARISON",
     "PRISM_VOLUME", "PRISM_SURFACE_AREA", "PRISM_MISSING_HEIGHT",
     "ORTHOGRAPHIC_FRONT", "ORTHOGRAPHIC_TOP", "ORTHOGRAPHIC_SIDE",
-    "PRISM_PROJECTION_REASONING",
+    "PRISM_PROJECTION_REASONING", "GEOMETRY_MATCHING",
 )
 SHAPES = ("rectangle", "rectangular_prism")
 
@@ -188,7 +187,7 @@ def prism_item(
                    evidence, topic, grade, rng, (f"prism={w},{d},{h}",))
 
 
-def verify_geometry_item(item: Item) -> str:
+def _verify_geometry_base(item: Item) -> str:
     """Recompute the mathematical answer from raw dimensions, independently."""
     tag = dict(t.split("=", 1) for t in item.tags if "=" in t)
     family = item.algorithm.rsplit("-geometry-", 1)[-1].upper()
@@ -261,9 +260,6 @@ def geometry_matching_item(
     )
 
 
-_previous_verify_geometry_item = verify_geometry_item
-
-
 def verify_geometry_item(item: Item) -> str:
     if item.algorithm.endswith("-geometry-geometry_matching"):
         tags = dict(t.split("=", 1) for t in item.tags if "=" in t)
@@ -274,4 +270,4 @@ def verify_geometry_item(item: Item) -> str:
             raise ItemError("Invalid geometry matching inputs")
         mapping = [order.index(i) for i in range(4)]
         return ", ".join(f"{j+1}-{chr(65+mapping[j])}" for j in range(4))
-    return _previous_verify_geometry_item(item)
+    return _verify_geometry_base(item)
