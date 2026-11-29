@@ -17,7 +17,7 @@ from its fact is rejected.
 from __future__ import annotations
 
 import sys
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any
 
@@ -25,6 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from contentlib import jsonio, paths  # noqa: E402
 from itemgen.contracts import Item, ItemError
+from itemgen.evidence import page_of_quote  # noqa: E402
 from itemgen.registry import algorithm, algorithms_for, attach_validator  # noqa: E402
 
 BATCH = ({"level": "easy"}, {"level": "medium"}, {"level": "hard"})
@@ -82,7 +83,13 @@ def _facts_from(path: Path, subject: str) -> list[Fact]:
 
 
 def facts_for(subject: str) -> tuple[Fact, ...]:
-    """All usable facts of a subject, stable order (cached per process)."""
+    """All usable facts of a subject, stable order (cached per process).
+
+    The page recorded by the extractor is the page the *topic* starts on, so a
+    fact whose sentence sits further inside the topic would fail the verbatim
+    source check. The real page is looked up in the book text; a fact whose
+    sentence cannot be found anywhere is dropped instead of shipping a wrong page.
+    """
     cached = _CACHE.get(subject)
     if cached is not None:
         return cached
@@ -91,8 +98,14 @@ def facts_for(subject: str) -> tuple[Fact, ...]:
         fact_dir = book_dir / "facts"
         if not fact_dir.exists():
             continue
+        found: list[Fact] = []
         for path in sorted(fact_dir.glob("*.json")):
-            result.extend(_facts_from(path, subject))
+            found.extend(_facts_from(path, subject))
+        for fact in found:
+            page = page_of_quote(subject, fact.book, fact.statement)
+            if page is None:
+                continue
+            result.append(fact if page == fact.page else replace(fact, page=page))
     _CACHE[subject] = tuple(result)
     return _CACHE[subject]
 
@@ -110,10 +123,14 @@ def cloze_statement(fact: Fact) -> str:
 
 def build_item(fact: Fact, distractors: list[str], rng) -> Item:
     blanked = cloze_statement(fact)
+    # Option uniqueness is case-insensitive: «Natija» and «natija» are one option.
     options = [fact.name]
+    seen = {fact.name.lower()}
     for candidate in distractors:
-        if candidate and candidate.lower() != fact.name.lower() and candidate not in options:
+        lowered = candidate.strip().lower()
+        if lowered and lowered not in seen:
             options.append(candidate)
+            seen.add(lowered)
     if len(options) < 4:
         raise ItemError(f"{fact.name}: 4 variant uchun yetarli tushuncha yo'q")
     rng.shuffle(options)
@@ -141,18 +158,20 @@ def register_subject(subject: str) -> int:
         return len(usable)
     by_kind: dict[str, list[str]] = {}
     for fact in usable:
-        by_kind.setdefault(fact.kind, [])
-        if fact.name not in by_kind[fact.kind]:
-            by_kind[fact.kind].append(fact.name)
+        bucket = by_kind.setdefault(fact.kind, [])
+        if fact.name.lower() not in {name.lower() for name in bucket}:
+            bucket.append(fact.name)
 
     @algorithm(f"{subject}-facts", subject, "Darslik faktlari (cloze)", "medium", BATCH,
                competence=f"{subject}.faktlar")
     def builder(rng, level="medium"):
         fact = rng.choice(list(usable))
-        pool = [name for name in by_kind.get(fact.kind, []) if name != fact.name]
+        pool = [name for name in by_kind.get(fact.kind, [])
+                if name.lower() != fact.name.lower()]
         rng.shuffle(pool)
         if len(pool) < 3:
-            others = [name for name in by_kind_output(by_kind) if name != fact.name]
+            others = [name for name in by_kind_output(by_kind)
+                      if name.lower() != fact.name.lower()]
             rng.shuffle(others)
             pool = pool + others
         return build_item(fact, pool[:3], rng)

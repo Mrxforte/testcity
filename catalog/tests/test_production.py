@@ -202,6 +202,22 @@ class VerifierTests(SimpleTestCase):
         self.assertFalse(result.ok)
         self.assertIn("distractors", result.checks)
 
+    def test_multi_line_question_keeps_intentional_line_breaks(self):
+        row, validator = self._items()[0]
+        multi = json.loads(json.dumps(row))
+        multi["question"] = "1) birinchi\nA) ikkinchi"
+        result = verify.verify_row(multi, validators={"matematika-25": validator},
+                                   subject="matematika")
+        self.assertNotIn("contract", result.checks)
+
+    def test_doubled_space_inside_a_line_is_rejected(self):
+        row, validator = self._items()[0]
+        tampered = json.loads(json.dumps(row))
+        tampered["question"] = "Savol  ortiqcha bo'shliq bilan"
+        result = verify.verify_row(tampered, validators={"matematika-25": validator},
+                                   subject="matematika")
+        self.assertIn("contract", result.checks)
+
 
 class UnitTests(SimpleTestCase):
     def test_unit_is_atomic_and_resumable(self):

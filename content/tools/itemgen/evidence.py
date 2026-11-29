@@ -19,10 +19,39 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from contentlib import jsonio, paths  # noqa: E402
+from contentlib import jsonio, pages, paths  # noqa: E402
 from itemgen.contracts import Evidence, ItemError  # noqa: E402
 
 SENTENCE = re.compile(r"[^.!?\n]{15,240}[.!?]?")
+
+
+@lru_cache(maxsize=None)
+def _flat_pages(subject: str, book: str) -> tuple[tuple[int, str], ...]:
+    """(page number, whitespace-flattened real text) of one book, read once."""
+    book_dir = paths.CONTENT / subject / "books" / book
+    source = paths.preferred_source(book_dir)
+    if source is None:
+        return ()
+    bodies = pages.page_bodies(source.read_text(encoding="utf-8", errors="replace"))
+    return tuple((number, " ".join(pages.page_text(body).split()))
+                 for number, body in sorted(bodies.items()))
+
+
+def page_of_quote(subject: str, book: str, quote: str) -> int | None:
+    """The page whose real text contains `quote` verbatim (None when absent).
+
+    `topics.json` records the page a topic *starts* on, while a topic body spans
+    several pages; using that start page as the evidence page makes the verbatim
+    source check fail. Every layer that quotes a sentence must ask this function
+    for the page the sentence is actually printed on.
+    """
+    target = " ".join(str(quote).split())
+    if not target:
+        return None
+    for number, body in _flat_pages(subject, book):
+        if target in body:
+            return number
+    return None
 
 
 @dataclass(frozen=True)
@@ -142,20 +171,30 @@ def _evidence_cached(subject: str, words: tuple[str, ...], grade: int,
         if title_hit(topic):
             quote = _sentence_with(topic.text, next(
                 word for word in words if _has_word(topic.title, word)))
-            return Evidence(book=topic.book, page=topic.page,
-                            quote=(quote or topic.title)[:240])
+            quote = (quote or topic.title)[:240]
+            page = page_of_quote(subject, topic.book, quote)
+            if page is not None:
+                return Evidence(book=topic.book, page=page, quote=quote)
     for topic in scope:
         for needle in words:
             quote = _sentence_with(topic.text, needle)
-            if quote:
-                return Evidence(book=topic.book, page=topic.page, quote=quote[:240])
+            if not quote:
+                continue
+            page = page_of_quote(subject, topic.book, quote)
+            if page is not None:
+                return Evidence(book=topic.book, page=page, quote=quote[:240])
     if allow_fallback:
         # Grade-matched topic with any real sentence: young-grade books (1-4)
         # are segmented into page bands, so the topic title carries no keyword.
         for topic in scope:
             quote = _plain_sentence(topic.text)
-            if quote:
-                return Evidence(book=topic.book, page=topic.page, quote=quote[:240])
-        topic = ordered[0]
-        return Evidence(book=topic.book, page=topic.page, quote=topic.title[:240])
+            if not quote:
+                continue
+            page = page_of_quote(subject, topic.book, quote)
+            if page is not None:
+                return Evidence(book=topic.book, page=page, quote=quote[:240])
+        for topic in scope:
+            page = page_of_quote(subject, topic.book, topic.title)
+            if page is not None:
+                return Evidence(book=topic.book, page=page, quote=topic.title[:240])
     raise ItemError(f"{subject}: '{words[0]}' uchun darslik dalili topilmadi")

@@ -77,3 +77,14 @@ class FactItemTests(SimpleTestCase):
         with self.assertRaises(ItemError):
             facts.build_item(self._fact(), ["burch"], rng_for("t", "huquq", "huquq-facts", "", {}))
 
+    def test_options_are_unique_case_insensitively(self):
+        with self.assertRaises(ItemError):
+            facts.build_item(self._fact(), ["burch", "Burch", "modda", "Modda"],
+                             rng_for("t", "huquq", "huquq-facts", "", {}))
+
+        item = facts.build_item(self._fact(), ["burch", "Burch", "modda", "majburiyat"],
+                                rng_for("t", "huquq", "huquq-facts", "", {}))
+        lowered = [option.lower() for option in item.options]
+        self.assertEqual(len(lowered), len(set(lowered)))
+        self.assertEqual(4, len(item.options))
+

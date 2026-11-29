@@ -1,0 +1,2184 @@
+{
+ "target_total": 3000000,
+ "subjects": [
+  {
+   "subject": "matematika",
+   "books": 17,
+   "topics": 415,
+   "topic_sentences": 2948,
+   "facts": 62,
+   "matching_pairs": 1273,
+   "native_algorithms": [
+    "matematika-01",
+    "matematika-02",
+    "matematika-03",
+    "matematika-04",
+    "matematika-05",
+    "matematika-06",
+    "matematika-07",
+    "matematika-08",
+    "matematika-09",
+    "matematika-10",
+    "matematika-11",
+    "matematika-12",
+    "matematika-13",
+    "matematika-14",
+    "matematika-15",
+    "matematika-16",
+    "matematika-17",
+    "matematika-18",
+    "matematika-19",
+    "matematika-20",
+    "matematika-21",
+    "matematika-22",
+    "matematika-23",
+    "matematika-24",
+    "matematika-25",
+    "matematika-26",
+    "matematika-27",
+    "matematika-28",
+    "matematika-29",
+    "matematika-30"
+   ],
+   "capacity": {
+    "topics": 2948,
+    "facts": 62,
+    "matching": 108906435730,
+    "native": 90
+   },
+   "book_volume": [
+    {
+     "book": "1-sinf-matematika",
+     "grade": 1,
+     "topics": 20,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "1-sinf-matematika-daftari",
+     "grade": 1,
+     "topics": 9,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "10-sinf-matematika",
+     "grade": 10,
+     "topics": 18,
+     "sentences": 320,
+     "facts": 8
+    },
+    {
+     "book": "11-sinf-matematika-1-qism",
+     "grade": 11,
+     "topics": 24,
+     "sentences": 332,
+     "facts": 16
+    },
+    {
+     "book": "11-sinf-matematika-2-qism",
+     "grade": 11,
+     "topics": 7,
+     "sentences": 145,
+     "facts": 4
+    },
+    {
+     "book": "2-sinf-matematika",
+     "grade": 2,
+     "topics": 26,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-matematika",
+     "grade": 3,
+     "topics": 27,
+     "sentences": 2,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-matematika",
+     "grade": 4,
+     "topics": 27,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-matematika-1-qism",
+     "grade": 5,
+     "topics": 23,
+     "sentences": 388,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-matematika-2-qism",
+     "grade": 5,
+     "topics": 21,
+     "sentences": 450,
+     "facts": 0
+    },
+    {
+     "book": "6-sinf-matematika",
+     "grade": 6,
+     "topics": 30,
+     "sentences": 141,
+     "facts": 0
+    },
+    {
+     "book": "7-sinf-algebra",
+     "grade": 7,
+     "topics": 24,
+     "sentences": 39,
+     "facts": 0
+    },
+    {
+     "book": "7-sinf-geometriya",
+     "grade": 7,
+     "topics": 45,
+     "sentences": 302,
+     "facts": 17
+    },
+    {
+     "book": "8-sinf-algebra",
+     "grade": 8,
+     "topics": 30,
+     "sentences": 283,
+     "facts": 4
+    },
+    {
+     "book": "8-sinf-geometriya",
+     "grade": 8,
+     "topics": 20,
+     "sentences": 22,
+     "facts": 0
+    },
+    {
+     "book": "9-sinf-algebra",
+     "grade": 9,
+     "topics": 30,
+     "sentences": 302,
+     "facts": 7
+    },
+    {
+     "book": "9-sinf-geometriya",
+     "grade": 9,
+     "topics": 34,
+     "sentences": 220,
+     "facts": 6
+    }
+   ],
+   "safe_total": 3100,
+   "estimated_total": 108906438830,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "ona-tili",
+   "books": 10,
+   "topics": 163,
+   "topic_sentences": 874,
+   "facts": 0,
+   "matching_pairs": 316,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 874,
+    "facts": 0,
+    "matching": 407624595,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "1-sinf-ona-tili",
+     "grade": 1,
+     "topics": 7,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "10-sinf-ona-tili",
+     "grade": 10,
+     "topics": 8,
+     "sentences": 143,
+     "facts": 0
+    },
+    {
+     "book": "11-sinf-ona-tili-2-qism",
+     "grade": 11,
+     "topics": 4,
+     "sentences": 217,
+     "facts": 0
+    },
+    {
+     "book": "2-sinf-ona-tili",
+     "grade": 2,
+     "topics": 13,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "2-sinf-oqish",
+     "grade": 2,
+     "topics": 41,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-ona-tili",
+     "grade": 4,
+     "topics": 3,
+     "sentences": 2,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-oqish",
+     "grade": 4,
+     "topics": 14,
+     "sentences": 3,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-oqish-metodika",
+     "grade": 4,
+     "topics": 13,
+     "sentences": 286,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-ona-tili",
+     "grade": 5,
+     "topics": 33,
+     "sentences": 156,
+     "facts": 0
+    },
+    {
+     "book": "8-sinf-ona-tili",
+     "grade": 8,
+     "topics": 27,
+     "sentences": 67,
+     "facts": 0
+    }
+   ],
+   "safe_total": 874,
+   "estimated_total": 407625469,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "adabiyot",
+   "books": 2,
+   "topics": 34,
+   "topic_sentences": 340,
+   "facts": 52,
+   "matching_pairs": 106,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 340,
+    "facts": 52,
+    "matching": 4967690,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "10-sinf-adabiyot-1-qism",
+     "grade": 10,
+     "topics": 0,
+     "sentences": 0,
+     "facts": 7
+    },
+    {
+     "book": "10-sinf-adabiyot-2-qism",
+     "grade": 10,
+     "topics": 0,
+     "sentences": 0,
+     "facts": 5
+    },
+    {
+     "book": "11-sinf-adabiyot",
+     "grade": 11,
+     "topics": 0,
+     "sentences": 0,
+     "facts": 7
+    },
+    {
+     "book": "5-sinf-adabiyot",
+     "grade": 5,
+     "topics": 11,
+     "sentences": 39,
+     "facts": 2
+    },
+    {
+     "book": "6-sinf-adabiyot-1-qism",
+     "grade": 6,
+     "topics": 0,
+     "sentences": 0,
+     "facts": 4
+    },
+    {
+     "book": "6-sinf-adabiyot-2-qism",
+     "grade": 6,
+     "topics": 0,
+     "sentences": 0,
+     "facts": 5
+    },
+    {
+     "book": "7-sinf-adabiyot",
+     "grade": 7,
+     "topics": 0,
+     "sentences": 0,
+     "facts": 4
+    },
+    {
+     "book": "8-sinf-adabiyot",
+     "grade": 8,
+     "topics": 0,
+     "sentences": 0,
+     "facts": 11
+    },
+    {
+     "book": "9-sinf-adabiyot",
+     "grade": 9,
+     "topics": 23,
+     "sentences": 301,
+     "facts": 3
+    },
+    {
+     "book": "adabiyot-11-sinf-2-qism",
+     "grade": 11,
+     "topics": 0,
+     "sentences": 0,
+     "facts": 4
+    }
+   ],
+   "safe_total": 392,
+   "estimated_total": 4968082,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "ingliz-tili",
+   "books": 16,
+   "topics": 289,
+   "topic_sentences": 1775,
+   "facts": 0,
+   "matching_pairs": 811,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 1775,
+    "facts": 0,
+    "matching": 17891819730,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "1-sinf-ingliz-tili",
+     "grade": 1,
+     "topics": 13,
+     "sentences": 42,
+     "facts": 0
+    },
+    {
+     "book": "10-sinf-ingliz-tili",
+     "grade": 10,
+     "topics": 28,
+     "sentences": 172,
+     "facts": 0
+    },
+    {
+     "book": "11-sinf-ingliz-tili",
+     "grade": 11,
+     "topics": 28,
+     "sentences": 136,
+     "facts": 0
+    },
+    {
+     "book": "2-sinf-ingliz-tili",
+     "grade": 2,
+     "topics": 16,
+     "sentences": 20,
+     "facts": 0
+    },
+    {
+     "book": "2-sinf-ingliz-tili-daftar",
+     "grade": 2,
+     "topics": 10,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-ingliz-tili",
+     "grade": 3,
+     "topics": 15,
+     "sentences": 26,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-ingliz-tili-daftar",
+     "grade": 3,
+     "topics": 11,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-ingliz-tili",
+     "grade": 4,
+     "topics": 11,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-ingliz-tili-daftar",
+     "grade": 4,
+     "topics": 11,
+     "sentences": 2,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-ingliz-tili",
+     "grade": 5,
+     "topics": 20,
+     "sentences": 102,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-ingliz-tili-metodika",
+     "grade": 5,
+     "topics": 20,
+     "sentences": 352,
+     "facts": 0
+    },
+    {
+     "book": "6-sinf-ingliz-tili",
+     "grade": 6,
+     "topics": 20,
+     "sentences": 71,
+     "facts": 0
+    },
+    {
+     "book": "6-sinf-ingliz-tili-metodika",
+     "grade": 6,
+     "topics": 24,
+     "sentences": 292,
+     "facts": 0
+    },
+    {
+     "book": "7-sinf-ingliz-tili",
+     "grade": 7,
+     "topics": 20,
+     "sentences": 141,
+     "facts": 0
+    },
+    {
+     "book": "8-sinf-ingliz-tili",
+     "grade": 8,
+     "topics": 20,
+     "sentences": 189,
+     "facts": 0
+    },
+    {
+     "book": "9-sinf-ingliz-tili",
+     "grade": 9,
+     "topics": 22,
+     "sentences": 228,
+     "facts": 0
+    }
+   ],
+   "safe_total": 1775,
+   "estimated_total": 17891821505,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "rus-tili",
+   "books": 10,
+   "topics": 215,
+   "topic_sentences": 8,
+   "facts": 0,
+   "matching_pairs": 0,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 8,
+    "facts": 0,
+    "matching": 0,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "10-sinf-rus-tili",
+     "grade": 10,
+     "topics": 24,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "11-sinf-rus-tili",
+     "grade": 11,
+     "topics": 24,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "2-sinf-rus-tili",
+     "grade": 2,
+     "topics": 16,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-rus-tili",
+     "grade": 3,
+     "topics": 22,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-rus-tili",
+     "grade": 4,
+     "topics": 20,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-rus-tili",
+     "grade": 5,
+     "topics": 30,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "6-sinf-rus-tili",
+     "grade": 6,
+     "topics": 19,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "7-sinf-rus-tili",
+     "grade": 7,
+     "topics": 22,
+     "sentences": 6,
+     "facts": 0
+    },
+    {
+     "book": "8-sinf-rus-tili-uz",
+     "grade": 8,
+     "topics": 18,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "9-sinf-rus-tili",
+     "grade": 9,
+     "topics": 20,
+     "sentences": 0,
+     "facts": 0
+    }
+   ],
+   "safe_total": 8,
+   "estimated_total": 8,
+   "errors": [],
+   "allocation": 8,
+   "shortfall": 99992
+  },
+  {
+   "subject": "fizika",
+   "books": 7,
+   "topics": 297,
+   "topic_sentences": 1885,
+   "facts": 511,
+   "matching_pairs": 1125,
+   "native_algorithms": [
+    "fizika-01",
+    "fizika-02",
+    "fizika-03",
+    "fizika-04",
+    "fizika-05",
+    "fizika-06",
+    "fizika-07",
+    "fizika-08",
+    "fizika-09",
+    "fizika-10",
+    "fizika-11",
+    "fizika-12",
+    "fizika-13",
+    "fizika-14",
+    "fizika-15",
+    "fizika-16",
+    "fizika-17",
+    "fizika-18",
+    "fizika-19",
+    "fizika-20",
+    "fizika-7-01",
+    "fizika-7-02",
+    "fizika-7-03",
+    "fizika-7-04",
+    "fizika-7-05",
+    "fizika-7-06",
+    "fizika-7-07",
+    "fizika-7-08",
+    "fizika-7-09"
+   ],
+   "capacity": {
+    "topics": 1885,
+    "facts": 511,
+    "matching": 66386566125,
+    "native": 87
+   },
+   "book_volume": [
+    {
+     "book": "10-sinf_Fizika",
+     "grade": 10,
+     "topics": 45,
+     "sentences": 264,
+     "facts": 87
+    },
+    {
+     "book": "11-sinf_Fizika",
+     "grade": 11,
+     "topics": 45,
+     "sentences": 297,
+     "facts": 97
+    },
+    {
+     "book": "6-sinf-fizika-afudm",
+     "grade": 6,
+     "topics": 64,
+     "sentences": 195,
+     "facts": 69
+    },
+    {
+     "book": "6-sinf_Fizika",
+     "grade": 6,
+     "topics": 53,
+     "sentences": 221,
+     "facts": 62
+    },
+    {
+     "book": "7-sinf_Fizika",
+     "grade": 7,
+     "topics": 35,
+     "sentences": 296,
+     "facts": 45
+    },
+    {
+     "book": "8-sinf_Fizika",
+     "grade": 8,
+     "topics": 1,
+     "sentences": 0,
+     "facts": 79
+    },
+    {
+     "book": "9-sinf_Fizika",
+     "grade": 9,
+     "topics": 54,
+     "sentences": 612,
+     "facts": 72
+    }
+   ],
+   "safe_total": 2483,
+   "estimated_total": 66386568608,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "kimyo",
+   "books": 5,
+   "topics": 196,
+   "topic_sentences": 1261,
+   "facts": 267,
+   "matching_pairs": 806,
+   "native_algorithms": [
+    "kimyo-01",
+    "kimyo-02",
+    "kimyo-03",
+    "kimyo-04",
+    "kimyo-05",
+    "kimyo-06",
+    "kimyo-07",
+    "kimyo-08",
+    "kimyo-09",
+    "kimyo-10",
+    "kimyo-11",
+    "kimyo-12",
+    "kimyo-13",
+    "kimyo-14",
+    "kimyo-15",
+    "kimyo-16",
+    "kimyo-17",
+    "kimyo-18",
+    "kimyo-19",
+    "kimyo-20",
+    "kimyo-21",
+    "kimyo-22"
+   ],
+   "capacity": {
+    "topics": 1261,
+    "facts": 267,
+    "matching": 17453851415,
+    "native": 66
+   },
+   "book_volume": [
+    {
+     "book": "10-sinf_Kimyo",
+     "grade": 10,
+     "topics": 35,
+     "sentences": 409,
+     "facts": 35
+    },
+    {
+     "book": "11-sinf_Kimyo",
+     "grade": 11,
+     "topics": 26,
+     "sentences": 451,
+     "facts": 86
+    },
+    {
+     "book": "7-sinf_Kimyo",
+     "grade": 7,
+     "topics": 50,
+     "sentences": 206,
+     "facts": 74
+    },
+    {
+     "book": "8-sinf_Kimyo",
+     "grade": 8,
+     "topics": 44,
+     "sentences": 136,
+     "facts": 33
+    },
+    {
+     "book": "9-sinf_Kimyo",
+     "grade": 9,
+     "topics": 41,
+     "sentences": 59,
+     "facts": 39
+    }
+   ],
+   "safe_total": 1594,
+   "estimated_total": 17453853009,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "biologiya",
+   "books": 5,
+   "topics": 246,
+   "topic_sentences": 1469,
+   "facts": 382,
+   "matching_pairs": 660,
+   "native_algorithms": [
+    "biologiya-01",
+    "biologiya-02",
+    "biologiya-03",
+    "biologiya-04",
+    "biologiya-05",
+    "biologiya-06",
+    "biologiya-07",
+    "biologiya-08",
+    "biologiya-09",
+    "biologiya-10",
+    "biologiya-11",
+    "biologiya-12",
+    "biologiya-13",
+    "biologiya-14",
+    "biologiya-15",
+    "biologiya-16",
+    "biologiya-17",
+    "biologiya-18",
+    "biologiya-19",
+    "biologiya-20"
+   ],
+   "capacity": {
+    "topics": 1469,
+    "facts": 382,
+    "matching": 7834465485,
+    "native": 60
+   },
+   "book_volume": [
+    {
+     "book": "10-sinf-biologiya",
+     "grade": 10,
+     "topics": 58,
+     "sentences": 499,
+     "facts": 156
+    },
+    {
+     "book": "11-sinf-biologiya",
+     "grade": 11,
+     "topics": 44,
+     "sentences": 541,
+     "facts": 39
+    },
+    {
+     "book": "5-sinf-biologiya",
+     "grade": 5,
+     "topics": 18,
+     "sentences": 39,
+     "facts": 16
+    },
+    {
+     "book": "6-sinf-botanika",
+     "grade": 6,
+     "topics": 0,
+     "sentences": 0,
+     "facts": 19
+    },
+    {
+     "book": "8-sinf-odam-va-uning-salomatligi",
+     "grade": 8,
+     "topics": 0,
+     "sentences": 0,
+     "facts": 82
+    },
+    {
+     "book": "9-sinf-biologiya",
+     "grade": 9,
+     "topics": 67,
+     "sentences": 140,
+     "facts": 63
+    },
+    {
+     "book": "biologiya-7-sinf",
+     "grade": 7,
+     "topics": 59,
+     "sentences": 250,
+     "facts": 7
+    }
+   ],
+   "safe_total": 1911,
+   "estimated_total": 7834467396,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "geografiya",
+   "books": 5,
+   "topics": 229,
+   "topic_sentences": 904,
+   "facts": 52,
+   "matching_pairs": 295,
+   "native_algorithms": [
+    "geografiya-01",
+    "geografiya-02",
+    "geografiya-03",
+    "geografiya-04",
+    "geografiya-05",
+    "geografiya-06",
+    "geografiya-07",
+    "geografiya-08",
+    "geografiya-09",
+    "geografiya-10",
+    "geografiya-11",
+    "geografiya-12",
+    "geografiya-13",
+    "geografiya-14",
+    "geografiya-15",
+    "geografiya-16",
+    "geografiya-17",
+    "geografiya-18",
+    "geografiya-19",
+    "geografiya-20"
+   ],
+   "capacity": {
+    "topics": 904,
+    "facts": 52,
+    "matching": 309177995,
+    "native": 60
+   },
+   "book_volume": [
+    {
+     "book": "10-sinf-geografiya",
+     "grade": 10,
+     "topics": 34,
+     "sentences": 280,
+     "facts": 17
+    },
+    {
+     "book": "5-sinf-geografiya",
+     "grade": 5,
+     "topics": 3,
+     "sentences": 118,
+     "facts": 11
+    },
+    {
+     "book": "6-sinf-geografiya",
+     "grade": 6,
+     "topics": 64,
+     "sentences": 85,
+     "facts": 9
+    },
+    {
+     "book": "7-sinf-geografiya",
+     "grade": 7,
+     "topics": 68,
+     "sentences": 96,
+     "facts": 7
+    },
+    {
+     "book": "9-sinf-jahon-ijtimoiy-iqtisodiy-geografiyasi",
+     "grade": 9,
+     "topics": 60,
+     "sentences": 325,
+     "facts": 8
+    }
+   ],
+   "safe_total": 1016,
+   "estimated_total": 309179011,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "informatika",
+   "books": 7,
+   "topics": 131,
+   "topic_sentences": 2443,
+   "facts": 271,
+   "matching_pairs": 1372,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 2443,
+    "facts": 271,
+    "matching": 146995601515,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "10-sinf-informatika",
+     "grade": 10,
+     "topics": 20,
+     "sentences": 93,
+     "facts": 43
+    },
+    {
+     "book": "11-sinf-informatika",
+     "grade": 11,
+     "topics": 47,
+     "sentences": 957,
+     "facts": 92
+    },
+    {
+     "book": "5-sinf-informatika",
+     "grade": 5,
+     "topics": 15,
+     "sentences": 299,
+     "facts": 33
+    },
+    {
+     "book": "6-sinf-informatika",
+     "grade": 6,
+     "topics": 8,
+     "sentences": 405,
+     "facts": 28
+    },
+    {
+     "book": "7-sinf-informatika",
+     "grade": 7,
+     "topics": 12,
+     "sentences": 53,
+     "facts": 8
+    },
+    {
+     "book": "8-sinf-informatika",
+     "grade": 8,
+     "topics": 14,
+     "sentences": 340,
+     "facts": 1
+    },
+    {
+     "book": "9-sinf-informatika",
+     "grade": 9,
+     "topics": 15,
+     "sentences": 296,
+     "facts": 66
+    }
+   ],
+   "safe_total": 2714,
+   "estimated_total": 146995604229,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "astronomiya",
+   "books": 1,
+   "topics": 22,
+   "topic_sentences": 359,
+   "facts": 63,
+   "matching_pairs": 104,
+   "native_algorithms": [
+    "astronomiya-01",
+    "astronomiya-02",
+    "astronomiya-03",
+    "astronomiya-04",
+    "astronomiya-05",
+    "astronomiya-06",
+    "astronomiya-07",
+    "astronomiya-08",
+    "astronomiya-09",
+    "astronomiya-10",
+    "astronomiya-11",
+    "astronomiya-12",
+    "astronomiya-13",
+    "astronomiya-14",
+    "astronomiya-15",
+    "astronomiya-16",
+    "astronomiya-17",
+    "astronomiya-18",
+    "astronomiya-19",
+    "astronomiya-20"
+   ],
+   "capacity": {
+    "topics": 359,
+    "facts": 63,
+    "matching": 4598126,
+    "native": 60
+   },
+   "book_volume": [
+    {
+     "book": "11-sinf-astronomiya",
+     "grade": 11,
+     "topics": 22,
+     "sentences": 359,
+     "facts": 63
+    }
+   ],
+   "safe_total": 482,
+   "estimated_total": 4598608,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "chaqiruv-tayyorgarligi",
+   "books": 3,
+   "topics": 55,
+   "topic_sentences": 840,
+   "facts": 114,
+   "matching_pairs": 330,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 840,
+    "facts": 114,
+    "matching": 485199330,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+     "grade": 10,
+     "topics": 20,
+     "sentences": 381,
+     "facts": 60
+    },
+    {
+     "book": "10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik-2017-1nashr",
+     "grade": 10,
+     "topics": 24,
+     "sentences": 328,
+     "facts": 19
+    },
+    {
+     "book": "11-sinf-chaquvga-qadar-boshlangich-tayyorgarlik",
+     "grade": 11,
+     "topics": 11,
+     "sentences": 131,
+     "facts": 35
+    }
+   ],
+   "safe_total": 954,
+   "estimated_total": 485200284,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "chizmachilik",
+   "books": 2,
+   "topics": 26,
+   "topic_sentences": 410,
+   "facts": 181,
+   "matching_pairs": 329,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 410,
+    "facts": 181,
+    "matching": 479318126,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "8-sinf-chizmachilik",
+     "grade": 8,
+     "topics": 12,
+     "sentences": 297,
+     "facts": 147
+    },
+    {
+     "book": "9-sinf-chizmachilik",
+     "grade": 9,
+     "topics": 14,
+     "sentences": 113,
+     "facts": 34
+    }
+   ],
+   "safe_total": 591,
+   "estimated_total": 479318717,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "dunyo-dinlari-tarixi",
+   "books": 2,
+   "topics": 36,
+   "topic_sentences": 124,
+   "facts": 12,
+   "matching_pairs": 35,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 124,
+    "facts": 12,
+    "matching": 52360,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "10-sinf-dunyo-dinlari-tarixi",
+     "grade": 10,
+     "topics": 18,
+     "sentences": 84,
+     "facts": 8
+    },
+    {
+     "book": "11-sinf-dunyo-dinlari-tarixi",
+     "grade": 11,
+     "topics": 18,
+     "sentences": 40,
+     "facts": 4
+    }
+   ],
+   "safe_total": 136,
+   "estimated_total": 52496,
+   "errors": [],
+   "allocation": 52496,
+   "shortfall": 47504
+  },
+  {
+   "subject": "fransuz-tili",
+   "books": 15,
+   "topics": 280,
+   "topic_sentences": 2765,
+   "facts": 0,
+   "matching_pairs": 1311,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 2765,
+    "facts": 0,
+    "matching": 122520888105,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "1-sinf-fransuz-tili",
+     "grade": 1,
+     "topics": 13,
+     "sentences": 29,
+     "facts": 0
+    },
+    {
+     "book": "10-sinf-fransuz-tili",
+     "grade": 10,
+     "topics": 28,
+     "sentences": 628,
+     "facts": 0
+    },
+    {
+     "book": "11-sinf-fransuz-tili",
+     "grade": 11,
+     "topics": 28,
+     "sentences": 494,
+     "facts": 0
+    },
+    {
+     "book": "2-sinf-fransuz-tili-daftar",
+     "grade": 2,
+     "topics": 10,
+     "sentences": 5,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-fransuz-tili",
+     "grade": 3,
+     "topics": 15,
+     "sentences": 70,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-fransuz-tili-daftar",
+     "grade": 3,
+     "topics": 10,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-fransuz-tili",
+     "grade": 4,
+     "topics": 11,
+     "sentences": 4,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-fransuz-tili",
+     "grade": 5,
+     "topics": 20,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-fransuz-tili-daftar",
+     "grade": 5,
+     "topics": 20,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-fransuz-tili-metodika",
+     "grade": 5,
+     "topics": 20,
+     "sentences": 368,
+     "facts": 0
+    },
+    {
+     "book": "6-sinf-fransuz-tili",
+     "grade": 6,
+     "topics": 21,
+     "sentences": 173,
+     "facts": 0
+    },
+    {
+     "book": "6-sinf-fransuz-tili-metodika",
+     "grade": 6,
+     "topics": 24,
+     "sentences": 376,
+     "facts": 0
+    },
+    {
+     "book": "7-sinf-fransuz-tili",
+     "grade": 7,
+     "topics": 20,
+     "sentences": 139,
+     "facts": 0
+    },
+    {
+     "book": "8-sinf-fransuz-tili",
+     "grade": 8,
+     "topics": 20,
+     "sentences": 220,
+     "facts": 0
+    },
+    {
+     "book": "9-sinf-fransuz-tili",
+     "grade": 9,
+     "topics": 20,
+     "sentences": 259,
+     "facts": 0
+    }
+   ],
+   "safe_total": 2765,
+   "estimated_total": 122520890870,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "huquq",
+   "books": 4,
+   "topics": 86,
+   "topic_sentences": 624,
+   "facts": 272,
+   "matching_pairs": 380,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 624,
+    "facts": 272,
+    "matching": 855154755,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "10-sinf-davlat-va-huquq",
+     "grade": 10,
+     "topics": 18,
+     "sentences": 135,
+     "facts": 73
+    },
+    {
+     "book": "11-sinf-davlat-va-huquq",
+     "grade": 11,
+     "topics": 18,
+     "sentences": 26,
+     "facts": 9
+    },
+    {
+     "book": "8-sinf-ozbekiston-davlati-va-huquqi-asoslari",
+     "grade": 8,
+     "topics": 24,
+     "sentences": 274,
+     "facts": 110
+    },
+    {
+     "book": "9-sinf-konstitutsiyaviy-huquq-asoslari",
+     "grade": 9,
+     "topics": 26,
+     "sentences": 189,
+     "facts": 80
+    }
+   ],
+   "safe_total": 896,
+   "estimated_total": 855155651,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "iqtisod",
+   "books": 3,
+   "topics": 58,
+   "topic_sentences": 716,
+   "facts": 261,
+   "matching_pairs": 396,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 716,
+    "facts": 261,
+    "matching": 1009182735,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "11-sinf-tadbirkorlik",
+     "grade": 11,
+     "topics": 18,
+     "sentences": 176,
+     "facts": 64
+    },
+    {
+     "book": "8-sinf-iqtisodiy-bilim-asoslari",
+     "grade": 8,
+     "topics": 20,
+     "sentences": 262,
+     "facts": 114
+    },
+    {
+     "book": "9-sinf-iqtisodiy-bilimlar",
+     "grade": 9,
+     "topics": 20,
+     "sentences": 278,
+     "facts": 83
+    }
+   ],
+   "safe_total": 977,
+   "estimated_total": 1009183712,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "jismoniy-tarbiya",
+   "books": 8,
+   "topics": 141,
+   "topic_sentences": 62,
+   "facts": 16,
+   "matching_pairs": 11,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 62,
+    "facts": 16,
+    "matching": 0,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "1-sinf-jismoniy-tarbiya",
+     "grade": 1,
+     "topics": 8,
+     "sentences": 2,
+     "facts": 0
+    },
+    {
+     "book": "2-sinf-jismoniy-tarbiya",
+     "grade": 2,
+     "topics": 17,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-jismoniy-tarbiya",
+     "grade": 3,
+     "topics": 16,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-jismoniy-tarbiya",
+     "grade": 4,
+     "topics": 22,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-jismoniy-tarbiya-5-6",
+     "grade": 5,
+     "topics": 20,
+     "sentences": 30,
+     "facts": 7
+    },
+    {
+     "book": "6-sinf-jismoniy-tarbiya",
+     "grade": 6,
+     "topics": 20,
+     "sentences": 30,
+     "facts": 7
+    },
+    {
+     "book": "7-sinf-jismoniy-tarbiya",
+     "grade": 7,
+     "topics": 19,
+     "sentences": 0,
+     "facts": 1
+    },
+    {
+     "book": "8-sinf-jismoniy-tarbiya",
+     "grade": 8,
+     "topics": 19,
+     "sentences": 0,
+     "facts": 1
+    }
+   ],
+   "safe_total": 78,
+   "estimated_total": 78,
+   "errors": [],
+   "allocation": 78,
+   "shortfall": 99922
+  },
+  {
+   "subject": "manaviyat-asoslari",
+   "books": 2,
+   "topics": 36,
+   "topic_sentences": 296,
+   "facts": 26,
+   "matching_pairs": 35,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 296,
+    "facts": 26,
+    "matching": 52360,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "10-sinf-manaviyat-asoslari",
+     "grade": 10,
+     "topics": 18,
+     "sentences": 148,
+     "facts": 13
+    },
+    {
+     "book": "11-sinf-manaviyat-asoslari",
+     "grade": 11,
+     "topics": 18,
+     "sentences": 148,
+     "facts": 13
+    }
+   ],
+   "safe_total": 322,
+   "estimated_total": 52682,
+   "errors": [],
+   "allocation": 52682,
+   "shortfall": 47318
+  },
+  {
+   "subject": "milliy-istiqlol-goyasi",
+   "books": 3,
+   "topics": 47,
+   "topic_sentences": 253,
+   "facts": 27,
+   "matching_pairs": 56,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 253,
+    "facts": 27,
+    "matching": 367290,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "7-sinf-milliy-istiqlol-goyasi",
+     "grade": 7,
+     "topics": 15,
+     "sentences": 148,
+     "facts": 9
+    },
+    {
+     "book": "8-sinf-milliy-istiqlol-goyasi",
+     "grade": 8,
+     "topics": 16,
+     "sentences": 57,
+     "facts": 11
+    },
+    {
+     "book": "9-sinf-milliy-istiqlol-goyasi",
+     "grade": 9,
+     "topics": 16,
+     "sentences": 48,
+     "facts": 7
+    }
+   ],
+   "safe_total": 280,
+   "estimated_total": 367570,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "musiqa",
+   "books": 7,
+   "topics": 89,
+   "topic_sentences": 172,
+   "facts": 40,
+   "matching_pairs": 108,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 172,
+    "facts": 40,
+    "matching": 5359095,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "1-sinf-musiqa",
+     "grade": 1,
+     "topics": 8,
+     "sentences": 2,
+     "facts": 1
+    },
+    {
+     "book": "2-sinf-musiqa",
+     "grade": 2,
+     "topics": 9,
+     "sentences": 6,
+     "facts": 1
+    },
+    {
+     "book": "3-sinf-musiqa",
+     "grade": 3,
+     "topics": 14,
+     "sentences": 5,
+     "facts": 1
+    },
+    {
+     "book": "4-sinf-musiqa",
+     "grade": 4,
+     "topics": 15,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-musiqa",
+     "grade": 5,
+     "topics": 12,
+     "sentences": 27,
+     "facts": 1
+    },
+    {
+     "book": "6-sinf-musiqa",
+     "grade": 6,
+     "topics": 11,
+     "sentences": 95,
+     "facts": 17
+    },
+    {
+     "book": "7-sinf-musiqa",
+     "grade": 7,
+     "topics": 20,
+     "sentences": 37,
+     "facts": 19
+    }
+   ],
+   "safe_total": 212,
+   "estimated_total": 5359307,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "nemis-tili",
+   "books": 14,
+   "topics": 241,
+   "topic_sentences": 632,
+   "facts": 0,
+   "matching_pairs": 319,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 632,
+    "facts": 0,
+    "matching": 423402001,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "1-sinf-nemis-tili",
+     "grade": 1,
+     "topics": 13,
+     "sentences": 25,
+     "facts": 0
+    },
+    {
+     "book": "11-sinf-nemis-tili",
+     "grade": 11,
+     "topics": 28,
+     "sentences": 139,
+     "facts": 0
+    },
+    {
+     "book": "2-sinf-nemis-tili",
+     "grade": 2,
+     "topics": 15,
+     "sentences": 13,
+     "facts": 0
+    },
+    {
+     "book": "2-sinf-nemis-tili-daftar",
+     "grade": 2,
+     "topics": 10,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-nemis-tili",
+     "grade": 3,
+     "topics": 15,
+     "sentences": 6,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-nemis-tili-daftar",
+     "grade": 3,
+     "topics": 10,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-nemis-tili",
+     "grade": 4,
+     "topics": 15,
+     "sentences": 41,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-nemis-tili-daftar",
+     "grade": 4,
+     "topics": 10,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-nemis-tili",
+     "grade": 5,
+     "topics": 20,
+     "sentences": 56,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-nemis-tili-metodika",
+     "grade": 5,
+     "topics": 24,
+     "sentences": 18,
+     "facts": 0
+    },
+    {
+     "book": "6-sinf-nemis-tili",
+     "grade": 6,
+     "topics": 20,
+     "sentences": 28,
+     "facts": 0
+    },
+    {
+     "book": "7-sinf-nemis-tili",
+     "grade": 7,
+     "topics": 21,
+     "sentences": 63,
+     "facts": 0
+    },
+    {
+     "book": "8-sinf-nemis-tili",
+     "grade": 8,
+     "topics": 20,
+     "sentences": 94,
+     "facts": 0
+    },
+    {
+     "book": "9-sinf-nemis-tili",
+     "grade": 9,
+     "topics": 20,
+     "sentences": 147,
+     "facts": 0
+    }
+   ],
+   "safe_total": 632,
+   "estimated_total": 423402633,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "odobnoma",
+   "books": 4,
+   "topics": 42,
+   "topic_sentences": 4,
+   "facts": 2,
+   "matching_pairs": 4,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 4,
+    "facts": 2,
+    "matching": 0,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "1-sinf-odobnoma",
+     "grade": 1,
+     "topics": 8,
+     "sentences": 2,
+     "facts": 2
+    },
+    {
+     "book": "2-sinf-odobnoma",
+     "grade": 2,
+     "topics": 10,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-odobnoma",
+     "grade": 3,
+     "topics": 12,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-odobnoma",
+     "grade": 4,
+     "topics": 12,
+     "sentences": 0,
+     "facts": 0
+    }
+   ],
+   "safe_total": 6,
+   "estimated_total": 6,
+   "errors": [],
+   "allocation": 6,
+   "shortfall": 99994
+  },
+  {
+   "subject": "ozbek-tili",
+   "books": 4,
+   "topics": 75,
+   "topic_sentences": 522,
+   "facts": 0,
+   "matching_pairs": 263,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 522,
+    "facts": 0,
+    "matching": 194831715,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "5-sinf-ozbek-tili",
+     "grade": 5,
+     "topics": 21,
+     "sentences": 92,
+     "facts": 0
+    },
+    {
+     "book": "6-sinf-ozbek-tili",
+     "grade": 6,
+     "topics": 22,
+     "sentences": 157,
+     "facts": 0
+    },
+    {
+     "book": "8-sinf-ozbek-tili",
+     "grade": 8,
+     "topics": 16,
+     "sentences": 195,
+     "facts": 0
+    },
+    {
+     "book": "9-sinf-ozbek-tili",
+     "grade": 9,
+     "topics": 16,
+     "sentences": 78,
+     "facts": 0
+    }
+   ],
+   "safe_total": 522,
+   "estimated_total": 194832237,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "tabiatshunoslik",
+   "books": 4,
+   "topics": 72,
+   "topic_sentences": 3,
+   "facts": 0,
+   "matching_pairs": 1,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 3,
+    "facts": 0,
+    "matching": 0,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "1-sinf-atrofimizdagi-olam",
+     "grade": 1,
+     "topics": 28,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "2-sinf-atrofimizdagi-olam",
+     "grade": 2,
+     "topics": 13,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-tabiatshunoslik",
+     "grade": 3,
+     "topics": 16,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-tabiatshunoslik",
+     "grade": 4,
+     "topics": 15,
+     "sentences": 3,
+     "facts": 0
+    }
+   ],
+   "safe_total": 3,
+   "estimated_total": 3,
+   "errors": [],
+   "allocation": 3,
+   "shortfall": 99997
+  },
+  {
+   "subject": "tabiiy-fanlar",
+   "books": 1,
+   "topics": 21,
+   "topic_sentences": 189,
+   "facts": 8,
+   "matching_pairs": 118,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 189,
+    "facts": 8,
+    "matching": 7673835,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "5-sinf-tabiiy-fanlar",
+     "grade": 5,
+     "topics": 21,
+     "sentences": 189,
+     "facts": 8
+    }
+   ],
+   "safe_total": 197,
+   "estimated_total": 7674032,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "tarbiya",
+   "books": 7,
+   "topics": 92,
+   "topic_sentences": 580,
+   "facts": 32,
+   "matching_pairs": 216,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 580,
+    "facts": 32,
+    "matching": 88201170,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "1-sinf-tarbiya",
+     "grade": 1,
+     "topics": 8,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "10-sinf-tarbiya",
+     "grade": 10,
+     "topics": 16,
+     "sentences": 211,
+     "facts": 3
+    },
+    {
+     "book": "2-sinf-tarbiya",
+     "grade": 2,
+     "topics": 10,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-tarbiya",
+     "grade": 3,
+     "topics": 12,
+     "sentences": 8,
+     "facts": 1
+    },
+    {
+     "book": "7-sinf-tarbiya",
+     "grade": 7,
+     "topics": 15,
+     "sentences": 22,
+     "facts": 2
+    },
+    {
+     "book": "8-sinf-tarbiya",
+     "grade": 8,
+     "topics": 15,
+     "sentences": 126,
+     "facts": 4
+    },
+    {
+     "book": "9-sinf-tarbiya",
+     "grade": 9,
+     "topics": 16,
+     "sentences": 213,
+     "facts": 22
+    }
+   ],
+   "safe_total": 612,
+   "estimated_total": 88201782,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "tasviriy-sanat",
+   "books": 7,
+   "topics": 98,
+   "topic_sentences": 356,
+   "facts": 105,
+   "matching_pairs": 211,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 356,
+    "facts": 105,
+    "matching": 80260180,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "1-sinf-tasviriy-sanat",
+     "grade": 1,
+     "topics": 7,
+     "sentences": 5,
+     "facts": 1
+    },
+    {
+     "book": "2-sinf-tasviriy-sanat",
+     "grade": 2,
+     "topics": 16,
+     "sentences": 26,
+     "facts": 2
+    },
+    {
+     "book": "3-sinf-tasviriy-sanat",
+     "grade": 3,
+     "topics": 19,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-tasviriy-sanat",
+     "grade": 4,
+     "topics": 15,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-tasviriy-sanat",
+     "grade": 5,
+     "topics": 16,
+     "sentences": 102,
+     "facts": 19
+    },
+    {
+     "book": "6-sinf-tasviriy-sanat",
+     "grade": 6,
+     "topics": 15,
+     "sentences": 75,
+     "facts": 38
+    },
+    {
+     "book": "7-sinf-tasviriy-sanat",
+     "grade": 7,
+     "topics": 10,
+     "sentences": 147,
+     "facts": 45
+    }
+   ],
+   "safe_total": 461,
+   "estimated_total": 80260641,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "texnologiya",
+   "books": 9,
+   "topics": 174,
+   "topic_sentences": 648,
+   "facts": 227,
+   "matching_pairs": 406,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 648,
+    "facts": 227,
+    "matching": 1115465715,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "1-sinf-texnologiya",
+     "grade": 1,
+     "topics": 10,
+     "sentences": 9,
+     "facts": 9
+    },
+    {
+     "book": "2-sinf-texnologiya",
+     "grade": 2,
+     "topics": 11,
+     "sentences": 0,
+     "facts": 0
+    },
+    {
+     "book": "3-sinf-texnologiya",
+     "grade": 3,
+     "topics": 10,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "4-sinf-texnologiya",
+     "grade": 4,
+     "topics": 14,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "5-sinf-texnologiya",
+     "grade": 5,
+     "topics": 30,
+     "sentences": 77,
+     "facts": 33
+    },
+    {
+     "book": "6-sinf-texnologiya",
+     "grade": 6,
+     "topics": 30,
+     "sentences": 191,
+     "facts": 64
+    },
+    {
+     "book": "7-sinf-texnologiya",
+     "grade": 7,
+     "topics": 30,
+     "sentences": 113,
+     "facts": 44
+    },
+    {
+     "book": "8-sinf-texnologiya",
+     "grade": 8,
+     "topics": 19,
+     "sentences": 1,
+     "facts": 0
+    },
+    {
+     "book": "9-sinf-texnologiya",
+     "grade": 9,
+     "topics": 20,
+     "sentences": 255,
+     "facts": 77
+    }
+   ],
+   "safe_total": 875,
+   "estimated_total": 1115466590,
+   "errors": [],
+   "allocation": 100000,
+   "shortfall": 0
+  },
+  {
+   "subject": "vatan-tuygusi",
+   "books": 2,
+   "topics": 29,
+   "topic_sentences": 157,
+   "facts": 9,
+   "matching_pairs": 34,
+   "native_algorithms": [],
+   "capacity": {
+    "topics": 157,
+    "facts": 9,
+    "matching": 46376,
+    "native": 0
+   },
+   "book_volume": [
+    {
+     "book": "5-sinf-vatan-tuygusi",
+     "grade": 5,
+     "topics": 14,
+     "sentences": 69,
+     "facts": 8
+    },
+    {
+     "book": "6-sinf-vatan-tuygusi",
+     "grade": 6,
+     "topics": 15,
+     "sentences": 88,
+     "facts": 1
+    }
+   ],
+   "safe_total": 166,
+   "estimated_total": 46542,
+   "errors": [],
+   "allocation": 46542,
+   "shortfall": 53458
+  }
+ ]
+}

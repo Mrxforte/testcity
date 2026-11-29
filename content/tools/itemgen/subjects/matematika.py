@@ -74,6 +74,8 @@ def _item(algorithm_code: str, question: str, answer, wrong, rng, explanation: s
     options, index = _options(_fmt(answer), wrong, rng)
     evidence = evidence_for(SUBJECT, keywords)
     grade = grade_from_book(evidence.book)
+    if len(explanation) < 40:
+        explanation = f"{explanation} Manba: {evidence.book}, {evidence.page}-bet."
     return Item(subject=SUBJECT, algorithm=algorithm_code, grade=grade,
                 question=question, options=options, answer_index=index,
                 explanation=explanation, evidence=evidence, difficulty=difficulty,
@@ -263,7 +265,7 @@ def right_triangle(rng, level="easy"):
     a, b, c = a * factor, b * factor, c * factor
     question = f"Katetlari {a} sm va {b} sm bo\u2018lgan to\u2018g\u2018ri burchakli uchburchak gipotenuzasini toping."
     answer = c
-    wrong = [a + b, c + factor, b + factor]
+    wrong = [a + b, c + a, c - b, c + factor]
     return _item("matematika-13", question, answer, wrong, rng,
                  f"Pifagor: \u221a({a}\u00b2+{b}\u00b2) = {c}.",
                  ("pifagor", "gipotenuza"), level, (f"legs={a},{b}",))
@@ -303,7 +305,9 @@ def combinations(rng, level="medium"):
     k = rng.randint(2, 4)
     answer = sp.binomial(n, k)
     question = f"{n} ta o\u2018quvchidan {k} kishilik komissiya necha xil usulda tanlanadi?"
-    wrong = [sp.binomial(n, k) * sp.factorial(k), sp.factorial(n) // sp.factorial(n - k), n * k]
+    # `C(n,k)·k!` and `n!/(n−k)!` are the same number, so the old pair collapsed to
+    # one option and every draw was rejected. Keep three genuinely different paths.
+    wrong = [sp.factorial(n) // sp.factorial(n - k), sp.binomial(n, k) * k, n ** k, n * k]
     return _item("matematika-16", question, answer, wrong, rng,
                  f"Tartib muhim emas, shuning uchun C({n},{k}) = {n}!/({k}!\u00b7{n - k}!) = {answer}.",
                  ("kombinatsiya", "tanlash"), level, (f"comb={n},{k}",))
@@ -317,7 +321,7 @@ def probability(rng, level="hard"):
     answer = Fraction(favourable, 36)
     question = (f"Ikki o\u2018yin kubini tashlashda tushgan ochkolar yig\u2018indisi {target} ga teng "
                 f"bo\u2018lish ehtimolini toping.")
-    wrong = [Fraction(favourable, 12), Fraction(target, 36), Fraction(favourable + 1, 36)]
+    wrong = [Fraction(favourable, 12), Fraction(target, 36), Fraction(favourable - 1, 36)]
     return _item("matematika-17", question, _fmt(answer), [_fmt(w) for w in wrong], rng,
                  f"Qulay holatlar {favourable} ta, jami 36 ta: {_fmt(answer)}.",
                  ("ehtimollik",), level, (f"prob={target}",))

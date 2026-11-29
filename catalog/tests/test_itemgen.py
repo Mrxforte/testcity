@@ -79,6 +79,31 @@ class GenerationTests(SimpleTestCase):
         self.assertGreater(report.rejected_duplicate, 0)
 
 
+class StructuralKeyTests(SimpleTestCase):
+    def _item(self, question: str, answer: str):
+        return contracts.Item(
+            subject="biologiya", algorithm="biologiya-matching", grade=9,
+            question=question,
+            options=("1-A, 2-B, 3-C, 4-D", "1-B, 2-A, 3-C, 4-D",
+                     "1-C, 2-B, 3-A, 4-D", "1-D, 2-B, 3-C, 4-A"),
+            answer_index=0, explanation="x" * 40,
+            evidence=contracts.Evidence(book="9-sinf-biologiya", page=1, quote="y" * 20),
+            difficulty="hard", topic="moslashtirish", competency="biologiya.moslashtirish",
+            seed="", tags=())
+
+    def test_numberless_items_do_not_collapse_on_a_shared_answer(self):
+        first = self._item("1) yurak\nA) qon aylanish", "1-A, 2-B, 3-C, 4-D")
+        second = self._item("1) o'pka\nA) gaz almashinuvi", "1-A, 2-B, 3-C, 4-D")
+
+        self.assertNotEqual(dedupe.struct_key(first), dedupe.struct_key(second))
+
+    def test_numeric_items_still_deduplicate_on_answer_and_leading_numbers(self):
+        first = self._item("3x + 5 = 11 tenglamani yeching.", "2")
+        second = self._item("3x + 5 = 11 tenglama nechta yechimga ega?", "2")
+
+        self.assertEqual(dedupe.struct_key(first), dedupe.struct_key(second))
+
+
 class ValidatorTests(SimpleTestCase):
     def make_item(self, **overrides):
         base = dict(subject="matematika", algorithm="matematika-01", grade=7,

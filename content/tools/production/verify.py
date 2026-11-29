@@ -133,7 +133,9 @@ def verify_row(row: dict, *,
         fail("contract", str(exc))
     if len(item.explanation) < MIN_EXPLANATION:
         fail("explanation", f"izoh juda qisqa ({len(item.explanation)} belgi)")
-    if item.question != _flatten(item.question):
+    # Multi-line questions (matching) keep their intentional line breaks; only
+    # doubled spaces / tabs inside a line are a contract violation.
+    if "\n".join(_flatten(line) for line in item.question.splitlines()) != item.question:
         fail("contract", "savolda ortiqcha bo'shliq")
 
     tags = dict(tag.split("=", 1) for tag in item.tags if "=" in tag)

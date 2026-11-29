@@ -90,9 +90,35 @@ papkada turadi, lekin batch manifesti umumiy sonlarni saqlaydi.
 5. **Manba** — iqtibos kitobning o'sha sahifasida **so'zma-so'z** uchraydi
    (kitob matni qayta o'qiladi) va `pin=` mavzu oralig'i ichida yotadi.
 
-Faqat pinlangan oilalar (`itemgen/curriculum.py`) shu darajada tekshiriladi.
-Shu sababli `run` sukut bo'yicha faqat ularni ishlatadi; `--allow-legacy` va
-`--allow-generic` — ongli ravishda past sifat darajasi.
+Faqat pinlangan oilalar (`itemgen/curriculum.py`) to'liq chuqurlikda tekshiriladi
+(mavzu oralig'i + yo'nalish tegi). `--allow-legacy` va `--allow-generic` bilan
+ochiladigan qatlamlar ham kontrakt, validator, manba va balans tekshiruvlaridan
+o'tadi — ular faqat pin oralig'i va e'lon qilingan distraktor modeli
+tekshiruvidan ozod, shuning uchun sukut bo'yicha o'chirilgan.
+
+**Sahifa manzili (`page_of_quote`):** `topics.json` mavzuning *boshlanish*
+betini yozadi, mavzu matni esa bir necha betga cho'ziladi. Shu sababli har bir
+iqtibosning haqiqiy beti `itemgen/evidence.py: page_of_quote()` bilan kitob
+matnidan qidirib topiladi (mavzu, fakt, matching va eski algebra builderlari
+uchun bir xil). Topilmasa qator chiqarilmaydi — noto'g'ri bet yozilmaydi.
+
+## 3 mln reja: 30 fan × 100 000
+
+`content/bank_schedule_30.json` 30 raundni (har biri 100 000, 20 shard) belgilaydi;
+`docs/NON_HISTORY_SUBJECT_ROLLOUT.md` fan tartibini beradi. Har raund bitta fan
+bo'ladi: fan algoritmlari `gap` bo'lgach `run-all` keyingi fanga o'tadi.
+
+Sig'imni avval hisoblab olish (kitob hajmi → kutiladigan savol soni):
+
+```bash
+python content/tools/capacity_plan.py                 # jadval
+python content/tools/capacity_plan.py --json content/capacity_plan.json
+```
+
+Ustunlar: `kitob` (darsliklar), `mavzu` (topics.json), `gap` (manba topilgan
+gaplar), `fakt`, `native` (ro'yxatdagi algoritmlar), `real` (mavzu+fakt+native),
+`kombin` (matching: C(juftlik, 4)), `reja` / `yetishmaydi` (100 000 ga nisbatan).
+`book_volume` maydoni har bir kitob bo'yicha mavzu/gap/fakt kesimini beradi.
 
 ## Muharrir tasdig'i
 

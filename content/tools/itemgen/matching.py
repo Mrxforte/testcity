@@ -108,6 +108,15 @@ def register_subject(subject: str, pairs: list[Pair] | None = None) -> int:
         return len(statement.split()) >= 8
 
     usable = [pair for pair in pairs if len(pair.statement) >= MIN_QUOTE and clean(pair)]
+    deduped: list[Pair] = []
+    seen_statements: set[str] = set()
+    for pair in usable:
+        key = " ".join(pair.statement.lower().split())
+        if key in seen_statements:
+            continue
+        seen_statements.add(key)
+        deduped.append(pair)
+    usable = deduped
     if len(usable) < 8:
         return 0
     code = f"{subject}-matching"
@@ -118,10 +127,13 @@ def register_subject(subject: str, pairs: list[Pair] | None = None) -> int:
                competence=f"{subject}.moslashtirish")
     def builder(rng, level="hard"):
         picked = rng.sample(usable, 4)
-        order = [pair.statement for pair in picked]
-        rng.shuffle(order)
-        position = [order.index(pair.statement) for pair in picked]
-        return build_item(subject, picked, order, rng, correct=position)
+        for _ in range(8):
+            order = [pair.statement for pair in picked]
+            rng.shuffle(order)
+            position = [order.index(pair.statement) for pair in picked]
+            if position != list(range(len(picked))):
+                return build_item(subject, picked, order, rng, correct=position)
+        raise ItemError(f"{subject}-matching: moslik aylantirilmadi")
 
     @attach_validator(code)
     def validator(item: Item) -> str:

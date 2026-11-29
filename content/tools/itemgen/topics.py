@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from contentlib import jsonio, paths  # noqa: E402
 from itemgen.contracts import Evidence, Item, ItemError  # noqa: E402
-from itemgen.evidence import grade_from_book  # noqa: E402
+from itemgen.evidence import grade_from_book, page_of_quote  # noqa: E402
 from itemgen.registry import algorithm, algorithms_for, attach_validator  # noqa: E402
 
 BATCH = ({"level": "easy"}, {"level": "medium"}, {"level": "hard"})
@@ -83,7 +83,8 @@ def sentences(topic: TopicText) -> list[str]:
             if _clean(match.group(0).strip())]
 
 
-def build_item(topic: TopicText, quote: str, distractors: list[str], rng) -> Item:
+def build_item(topic: TopicText, quote: str, distractors: list[str], rng,
+               page: int | None = None) -> Item:
     options = [topic.title]
     for candidate in distractors:
         if candidate and candidate != topic.title and candidate not in options:
@@ -91,16 +92,30 @@ def build_item(topic: TopicText, quote: str, distractors: list[str], rng) -> Ite
     if len(options) < 4:
         raise ItemError(f"{topic.title}: 4 variant uchun mavzu yetarli emas")
     rng.shuffle(options)
+    evidence_page = page if page is not None else topic.page
     return Item(subject=topic.subject, algorithm=f"{topic.subject}-topics",
                 grade=topic.grade,
                 question=f"Ushbu gap qaysi mavzudan olingan? «{quote}»",
                 options=tuple(options), answer_index=options.index(topic.title),
                 explanation=f"Gap «{topic.title}» mavzusida uchraydi "
-                            f"({topic.book}, {topic.page}-bet).",
-                evidence=Evidence(book=topic.book, page=topic.page, quote=quote[:240]),
+                            f"({topic.book}, {evidence_page}-bet).",
+                evidence=Evidence(book=topic.book, page=evidence_page, quote=quote[:240]),
                 difficulty="medium", topic=topic.title,
                 competency=f"{topic.subject}.mavzu", seed="",
                 tags=(f"topic_title={topic.title}", f"book={topic.book}"))
+
+
+def usable_pairs(subject: str) -> list[tuple[TopicText, str, int]]:
+    """(topic, sentence, real page): exactly what the `-topics` builder may use."""
+    pairs: list[tuple[TopicText, str, int]] = []
+    for topic in topics_for(subject):
+        for sentence in sentences(topic):
+            if len(sentence.strip()) < MIN_QUOTE:
+                continue
+            page = page_of_quote(subject, topic.book, sentence)
+            if page is not None:
+                pairs.append((topic, sentence, page))
+    return pairs
 
 
 def register_subject(subject: str) -> int:
@@ -111,8 +126,8 @@ def register_subject(subject: str) -> int:
         by_book.setdefault(topic.book, [])
         if topic.title not in by_book[topic.book]:
             by_book[topic.book].append(topic.title)
-    usable_pairs = [(topic, sentence) for topic in usable for sentence in sentences(topic)]
-    if not usable_pairs:
+    pairs = usable_pairs(subject)
+    if not pairs:
         return 0
     code = f"{subject}-topics"
     if any(entry.code == code for entry in algorithms_for(subject)):
@@ -121,10 +136,10 @@ def register_subject(subject: str) -> int:
     @algorithm(code, subject, "Mavzuni aniqlash (darslik gapi)", "medium", BATCH,
                competence=f"{subject}.mavzu")
     def builder(rng, level="medium"):
-        topic, quote = rng.choice(usable_pairs)
+        topic, quote, page = rng.choice(pairs)
         pool = [title for title in by_book.get(topic.book, []) if title != topic.title]
         rng.shuffle(pool)
-        return build_item(topic, quote, pool[:3], rng)
+        return build_item(topic, quote, pool[:3], rng, page)
 
     @attach_validator(code)
     def validator(item: Item) -> str:
@@ -136,7 +151,7 @@ def register_subject(subject: str) -> int:
             raise ItemError(f"{item.algorithm}: dalil gapi juda qisqa")
         return title
 
-    return len(usable_pairs)
+    return len(pairs)
 
 
 STOPWORDS = frozenset("""
@@ -147,9 +162,9 @@ ular uning buning shuning shu u bu men sen biz siz ularning o'z
 TERM = re.compile(r"[A-Za-z\u0400-\u04ff][A-Za-z\u0400-\u04ff'-]{3,}")
 
 
-def name_pairs(subject: str) -> list[tuple[str, str]]:
-    """(term, sentence) pairs from topic text: term must occur once in a clean sentence."""
-    pairs: list[tuple[str, str]] = []
+def name_pairs(subject: str) -> list[tuple[str, str, str, int, int]]:
+    """(term, sentence, book, page, grade): term occurs once in a real sentence."""
+    pairs: list[tuple[str, str, str, int, int]] = []
     seen: set[str] = set()
     banned = ("chop etildi", "jamg'armasi", "nashriyot", "isbn", "muqova", "sahifalash")
     for topic in topics_for(subject):
@@ -172,9 +187,13 @@ def name_pairs(subject: str) -> list[tuple[str, str]]:
             key = f"{term.lower()}|{sentence[:60].lower()}"
             if key in seen:
                 continue
+            page = page_of_quote(subject, topic.book, sentence)
+            if page is None:
+                continue
             seen.add(key)
-            pairs.append((term, sentence))
+            pairs.append((term, sentence, topic.book, page, topic.grade))
     return pairs
 
 
-__all__ = ["TopicText", "build_item", "name_pairs", "register_subject", "sentences", "topics_for"]
+__all__ = ["TopicText", "build_item", "name_pairs", "register_subject", "sentences",
+           "topics_for", "usable_pairs"]

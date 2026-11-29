@@ -70,3 +70,11 @@ class TopicItemTests(SimpleTestCase):
         with self.assertRaises(ItemError):
             topics.build_item(topic(), GOOD, ["Kasrlar"],
                               rng_for("t", "matematika", "matematika-topics", "", {}))
+
+    def test_evidence_uses_the_page_the_sentence_is_printed_on(self):
+        item = topics.build_item(topic(), GOOD, ["Kasrlar", "Tenglama", "Foiz"],
+                                 rng_for("t", "matematika", "matematika-topics", "", {}),
+                                 page=19)
+
+        self.assertEqual(19, item.evidence.page)
+        self.assertIn("19-bet", item.explanation)

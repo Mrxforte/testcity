@@ -29,13 +29,24 @@ def normalize(text: str) -> str:
     return text.strip(" .")
 
 
+# `1) ...` / `A) ...` are layout markers, not problem data: without removing them
+# every matching item shares the numbers 1..4 and collapses into one bucket.
+LIST_MARKER = re.compile(r"(?m)^\s*(?:\d{1,2}|[A-D])\)\s*")
+
+
 def text_key(item: Item) -> str:
     return normalize(item.question)
 
 
 def struct_key(item: Item) -> str:
-    numbers = NUMBERS.findall(normalize(item.question))
+    textual = normalize(item.question)
+    numbers = NUMBERS.findall(normalize(LIST_MARKER.sub("", item.question)))
     head = numbers[:4]
+    if not head:
+        # An item without numbers (matching, cloze, attribution) has no numeric
+        # shape: "same answer" alone would collapse every distinct matching set
+        # that happens to share a permutation into one bucket. The text is the shape.
+        return f"text:{textual}"
     return f"{item.subject}|{item.algorithm}|{item.answer}|{'/'.join(head)}"
 
 
@@ -74,9 +85,12 @@ class DuplicateFilter:
                 except json.JSONDecodeError:
                     continue
                 textual = normalize(str(row.get("question", "")))
-                structural = (f"{row.get('subject')}|{row.get('algorithm')}|"
-                              f"{row.get('answer')}|"
-                              f"{'/'.join(NUMBERS.findall(textual)[:4])}")
+                numbers = NUMBERS.findall(
+                    normalize(LIST_MARKER.sub("", str(row.get("question", "")))))
+                structural = (
+                    f"{row.get('subject')}|{row.get('algorithm')}|{row.get('answer')}|"
+                    f"{'/'.join(numbers[:4])}" if numbers else f"text:{textual}"
+                )
                 if textual:
                     self._text.add(textual)
                     self._struct.add(structural)

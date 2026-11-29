@@ -128,10 +128,14 @@ def load_subject(subject: str) -> None:
 
     if topics.register_subject(subject):
         facts.register_subject(subject)
-        # Facts are OCR-noisy; topic sentences give clean term-definition pairs.
-        extra = [Pair(name=term, statement=sentence, book="", page=1, grade=0)
-                 for term, sentence in topics.name_pairs(subject)]
-        matching.register_subject(subject, pairs=extra or None)
+        # Facts carry a real book/page; topic sentences are the fallback for
+        # subjects without a facts layer.
+        fact_pairs = [Pair(name=fact.name, statement=fact.statement, book=fact.book,
+                           page=fact.page, grade=fact.grade)
+                      for fact in facts.facts_for(subject)]
+        topic_pairs = [Pair(name=term, statement=sentence, book=book, page=page, grade=grade)
+                       for term, sentence, book, page, grade in topics.name_pairs(subject)]
+        matching.register_subject(subject, pairs=(fact_pairs + topic_pairs) or None)
     elif not facts.register_subject(subject) and not algorithms_for(subject):
         raise ValueError(
             f"{subject}: na algoritm moduli, na mavzu/fakt topildi ? "
